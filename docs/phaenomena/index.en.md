@@ -26,11 +26,11 @@ Every page follows the same plan:
 | [Adjectives and participles used as nouns](substantiuum.md) | NOUN under the dictionary noun, or ADJ / VERB under the source word |
 | [Possessive genitive: *eius*, *illius*](possessiuus.md) | `det` or `nmod`; DET or PRON; lemma of the possessive used on its own |
 | [Agent complement](agens.md) | `obl:agent`, `obl` or `obl:arg`; ablative of a force; dative of agent |
+| [Comparison](comparatio.md) | nominal second term `advcl:cmp` or `obl:cmp`; ablative `obl:cmp` or `obl`; attachment to the verb or the adverb; *quam* as head in PROIEL |
+| [Object complement](complementum-obiecti.md) | `xcomp` or `advcl:pred`; complement or accusative and infinitive without *esse* |
 
 ## Coming next
 
-- Comparison: *quam*, ablative of comparison (`obl:cmp`, `advcl:cmp`)
-- Object complements (`xcomp`, `OCOMP`, `xobj`)
 - Reported speech: *inquit*, direct speech (`parataxis:reporting`, `ccomp:reported`)
 - Place and time (`obl:lmod`, `obl:tmod`, `advmod:lmod`)
 - Determiners and pronouns (`DET` or `PRON` for *hic*, *ille*, *is*)

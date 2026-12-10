@@ -26,11 +26,11 @@ Chaque fiche suit le même plan :
 | [Adjectif et participe substantivés](substantiuum.md) | NOUN sous le nom du dictionnaire, ou ADJ / VERB sous le mot d'origine |
 | [Génitif possessif : *eius*, *illius*](possessiuus.md) | `det` ou `nmod` ; DET ou PRON ; lemme du possessif employé seul |
 | [Complément d'agent](agens.md) | `obl:agent`, `obl` ou `obl:arg` ; ablatif d'une force ; datif d'agent |
+| [Comparaison](comparatio.md) | second terme nominal `advcl:cmp` ou `obl:cmp` ; ablatif `obl:cmp` ou `obl` ; rattachement au verbe ou à l'adverbe ; *quam* tête dans PROIEL |
+| [Attribut de l'objet](complementum-obiecti.md) | `xcomp` ou `advcl:pred` ; attribut ou infinitive sans *esse* |
 
 ## À venir
 
-- Comparaison : *quam*, ablatif de comparaison (`obl:cmp`, `advcl:cmp`)
-- Attribut de l'objet (`xcomp`, `OCOMP`, `xobj`)
 - Discours rapporté : *inquit*, discours direct (`parataxis:reporting`, `ccomp:reported`)
 - Lieu et temps (`obl:lmod`, `obl:tmod`, `advmod:lmod`)
 - Déterminants et pronoms (`DET` ou `PRON` pour *hic*, *ille*, *is*)

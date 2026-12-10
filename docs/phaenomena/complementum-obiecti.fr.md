@@ -1,0 +1,38 @@
+# Attribut de l'objet
+
+*consulem eum creant*, *te felicem puto*, *irritum facitis praeceptum*, *quod ipsi glesum uocant* : avec les verbes qui signifient faire, rendre, élire, estimer, appeler, un second accusatif dit ce que devient ou ce qu'est l'objet. Pinkster (*Oxford Latin Syntax*, I, § 4.87) en fait un troisième argument du verbe, l'« object complement », et non un prédicatif libre. Au passif, l'objet devient sujet et l'attribut passe au nominatif (*consul creatur*, *dicitur deus optimus*). UD donne ici une règle nette : l'attribut obligatoire est `xcomp` du verbe, l'objet `obj`. Les treebanks la suivent presque tous ; reste à savoir où passe la frontière avec le prédicatif libre et avec l'infinitive sans *esse*.
+
+## En bref
+
+| Norme | *me desomnem facere* | Au passif (*Casa noua dicitur*) | *te felicem puto* |
+|---|---|---|---|
+| UD (règle générale) | objet `obj`, attribut `xcomp` du verbe | sujet `nsubj:pass`, attribut `xcomp` | `obj` + `xcomp` |
+| [CIRCSE](../normes/circse.md) | `obj` + `xcomp` (17) ; **`advcl:pred`** pour 4 adjectifs (*reddo*, *praesto*, *habeo*) | `nsubj:pass` + `xcomp` | `obj` + `xcomp` (`ccomp` 1 fois) |
+| [Perseus](../normes/perseus.md) | `obj` + `xcomp` | `nsubj:pass` + `xcomp` | `obj` + `xcomp` |
+| [PROIEL (UD)](../normes/proiel-ud.md) | `obj` + `xcomp` | `nsubj:pass` + `xcomp` | `obj` + `xcomp` (48) ; `ccomp` 4 fois |
+| [ITTB](../normes/ittb.md) | `obj` + `xcomp` | `nsubj:pass` + `xcomp` (le plus fréquent du treebank) | `obj` + `xcomp` |
+| [LLCT](../normes/llct.md) | `obj` + `xcomp` | `nsubj:pass` + `xcomp` (*qui dicitur*, *qui uocatur*) | — |
+| [UDante](../normes/udante.md) | `obj` + `xcomp` ; `advcl:pred` 5 fois | `nsubj:pass` + `xcomp` | `obj` + `xcomp` ; `ccomp` 3 fois |
+| [LDT](../normes/ldt.md) | objet `OBJ`, attribut **`OCOMP`** | `SBJ` + `PNOM` | `OBJ` + `OCOMP` |
+| [PROIEL](../normes/proiel.md) | objet `obj`, attribut **`xobj`**, avec une arête secondaire `xsub` vers l'objet | `sub` + `xobj` | `obj` + `xobj` |
+| [adnotationes-latinae](../normes/adnotationes.md) | `obj` + `xcomp` (attribut des verbes à attribut, décision 28 ; *te imperatorem desiderant*) | `nsubj:pass` + `xcomp` (*appellor*) | non précisé |
+
+### Points de divergence
+
+- **Accord général.** C'est l'un des rares phénomènes où les six treebanks UD concordent : l'objet est `obj`, l'attribut `xcomp` du verbe, jamais de l'objet. Les formats d'origine avaient une relation propre (`OCOMP` dans le LDT, `xobj` dans PROIEL), et les conversions l'ont rendue par `xcomp`.
+- **`advcl:pred` pour certains adjectifs.** CIRCSE, qui réserve en principe `advcl:pred` au prédicatif libre (voir [Adjectif prédicatif](praedicatiuum.md)), l'emploie aussi pour 4 adjectifs attributs de l'objet sur 21 : après *praesto* (*te … praestare … insontem*, *securum … cultorem praestat*), *reddo* (*quae … inuiolata ac digna reddat*) et *habeo* (*quod habet proprium furor*), alors que *facio miserum*, *facere innocentes* sont `xcomp`. UDante fait de même 5 fois. Rien ne distingue ces verbes des autres : l'attribut y est aussi obligatoire.
+- **Attribut ou infinitive sans *esse*.** Après les verbes d'opinion (*puto*, *existimo*, *credo*, *duco*, *iudico*), on hésite entre l'objet suivi de son attribut et une proposition infinitive dont *esse* serait sous-entendu (Pinkster, § 4.87 : *Afros Romanam crederes aciem*). Les treebanks lisent presque toujours un attribut (`obj` + `xcomp`) ; quelques phrases seulement ont l'adjectif ou le nom en `ccomp`, avec l'accusatif pour sujet (CIRCSE 1, Perseus 1, PROIEL 4, UDante 3). Quand *esse* est écrit, c'est une infinitive (voir [Proposition infinitive](accusativus-cum-infinitivo.md)).
+- **Attribut non accordé.** Pinkster compte aussi parmi les attributs de l'objet un groupe prépositionnel (*pro castris habete*), un adverbe (*sic habent*) et le datif prédicatif (*odio habeo*). Ils ne sont pas comptés ici. UD rattache de même un attribut introduit par *comme* (*regard her as honest*) en `xcomp`.
+- **Le passif.** Le sujet du passif est `nsubj:pass` et l'attribut au nominatif `xcomp`, partout. CIRCSE a une fois `nsubj` (*scelus uirtus uocatur*). Le passif de ces verbes ressemble à la copule : *dicitur*, *uocatur*, *appellatur* sont des verbes pleins, et seul *sum* est `cop` (voir [Copule](copula.md)).
+
+## Fréquences
+
+Après un verbe qui signifie faire, rendre, élire (*facio*, *efficio*, *reddo*, *creo*, *declaro*, *designo*, *eligo*, *constituo*), estimer (*puto*, *existimo*, *duco*, *iudico*, *arbitror*, *habeo*, *credo*, *numero*, *aestimo*), appeler (*appello*, *uoco*, *nomino*, *nuncupo*, *dico*) ou montrer (*praesto*, *praebeo*) : à l'actif, deux accusatifs nominaux sans préposition dépendant du verbe, hors sujet d'infinitive et objet disloqué, ou un adjectif ou nom en `ccomp` qui porte un sujet à l'accusatif sans *esse* ; au passif, deux nominatifs dépendant du verbe. Les attributs qui portent *esse* sont laissés de côté. Analyse : voix, et relations des deux mots.
+
+--8<-- "complementum-obiecti-frequences.fr.md"
+
+## Exemples
+
+Les mots en couleur sont le verbe, l'objet (ou le sujet) et l'attribut. Le dernier exemple montre un attribut de l'objet en `advcl:pred` dans CIRCSE.
+
+--8<-- "complementum-obiecti-exemples.fr.md"

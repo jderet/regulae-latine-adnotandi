@@ -1,0 +1,38 @@
+# Comparison: *quam* and the ablative of comparison
+
+*maior quam frater*, *maior fratre*, *magis amat quam timet*: the second term of a comparison of inequality is introduced by *quam* or put in the ablative. Pinkster (*Oxford Latin Syntax*, II, § 14.1 and ch. 20) stresses that this second term is almost never a full clause: the comparison holds between two constituents of one clause, much as in coordination. UD leaves the choice to Latin. The Latin subtypes `obl:cmp` and `advcl:cmp` exist, but the treebanks agree neither on their use, nor on the category of *quam*, nor on the word the second term attaches to.
+
+## At a glance
+
+| Standard | *bove latior* (ablative) | *melior quam reditus* (noun) | *magis … quam* (adverb) |
+|---|---|---|---|
+| UD (general rule) | `obl`; `obl:cmp` subtype specific to Latin | no common rule | — |
+| [CIRCSE](../normes/circse.md) | **`obl:cmp`** | `advcl:cmp` (16), `obl:cmp` (2); *quam* SCONJ `mark` | term on **the verb** |
+| [Perseus](../normes/perseus.md) | `obl` | `advcl:cmp`; *quam* SCONJ `mark` | term on the comparative |
+| [PROIEL (UD)](../normes/proiel-ud.md) | `obl` or `obl:arg` | **term under *quam***, with the relation of its case (`nsubj`, `obj`, `obl`); *quam* ADV `advmod` of the comparative | term under *quam* |
+| [ITTB](../normes/ittb.md) | `obl` | `advcl:cmp`; *quam* SCONJ `mark` | term on the comparative |
+| [LLCT](../normes/llct.md) | (2 occurrences) | (1 occurrence, `nmod`) | — |
+| [UDante](../normes/udante.md) | **`obl:cmp`** (22 against 6 `obl`) | `advcl:cmp`; *quam* SCONJ `mark` | term on the verb |
+| [LDT](../normes/ldt.md) | `ADV` | *quam* `AuxC` under the comparative, term `ADV` (or `SBJ`, `OBJ`) under *quam* | under *quam* |
+| [PROIEL](../normes/proiel.md) | `obl` | *quam* `obl` of the comparative, term `comp` (clause) or with the function of its case | under *quam* |
+| [adnotationes-latinae](../normes/adnotationes.md) | `obl:cmp` | **`obl:cmp`** (decision 33); clause `advcl:cmp`; *quam* SCONJ `mark` | not specified |
+
+### Points of divergence
+
+- **The nominal second term: `advcl:cmp` or `obl:cmp`.** After *quam*, the noun agrees in case with the first term (*melius exilium est quam reditus*): it can be read as an elliptical clause (*quam reditus [est]*) or as a plain constituent. The four UD treebanks that have the subtype choose the clause: `advcl:cmp`, even with no verb (CIRCSE 16 times out of 18, Perseus, ITTB, UDante). CIRCSE keeps `obl:cmp` for the ablative only. The adnotationes-latinae standard does the opposite for the noun (decision 33: `obl:cmp`), which sets it apart from CIRCSE; this is also Pinkster's reading, for whom the verb is "very rarely" expressed after *quam*.
+- **The ablative of comparison.** CIRCSE and UDante mark it `obl:cmp`; Perseus, ITTB and PROIEL leave it as `obl` (the LDT had `ADV`), and PROIEL often makes it a governed complement (`obl:arg`, 56 times). The ablative of comparison differs from an ordinary ablative only by the presence of the comparative: the measure of difference (*multo maior*, *eo magis*) is not a second term and stays `obl`.
+- **Attachment.** When the comparative is an adjective (*latior*, *nobiliori*), all attach the second term to the adjective. When it is an adverb (*magis*, *potius*, *patientius*), CIRCSE and UDante attach the term to the verb the adverb modifies (CIRCSE 13 times out of 17, UDante 18 out of 29), Perseus and ITTB to the adverb itself.
+- **PROIEL.** The original format makes *quam* the head of the second term, which is analysed as a clause (`comp`) or according to its case. The conversion keeps this structure: *quam* is an adverb (`advmod`) of the comparative and the term depends on it as `nsubj`, `obj`, `obl` or `ccomp`. The second term is thus never marked as such.
+- ***quam* in other uses.** Exclamative or interrogative *quam* (*quam pulcher!*), *quam* + superlative (*quam primum*), *tam … quam* (equality) and *priusquam*, *postquam* are not counted here. *tam … quam* raises the same question as inequality.
+
+## Frequencies
+
+Each *quam* that follows a comparative within six words (a form with `Degree=Cmp`, or *magis*, *plus*, *potius*, *prius*, *malo*, *minus*, *amplius*), unless it precedes a superlative; each ablative without preposition that depends on a comparative adjective or adverb, except ablatives of measure (*multo*, *paulo*, *eo*, *quo*, *tanto*, *quanto*, *nihilo*). Analysis: for *quam*, the form of the second term (noun or clause), the relation of *quam*, the relation of the term and the word it attaches to; for the ablative, its relation.
+
+--8<-- "comparatio-frequences.en.md"
+
+## Examples
+
+Highlighted words are the second term and the comparative (and *quam*). The last two examples show, in CIRCSE, a nominal second term in `advcl:cmp` attached to the verb, then one of the two second terms in `obl:cmp`.
+
+--8<-- "comparatio-exemples.en.md"

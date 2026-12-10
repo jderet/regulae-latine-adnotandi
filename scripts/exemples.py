@@ -40,6 +40,7 @@ TEXTES = {
            "@premier": "premier membre", "@suivant": "membre suivant", "@seule": "proposition seule",
            "@surnom": "nom", "@surverbe": "verbe", "@liaison": "relatif de liaison",
            "@propre": "lemme propre", "@origine": "lemme d'origine",
+           "@cmp": "comparatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "supplement": "autre analyse"},
     "en": {"dp": ":", "phrase": "sentence", "freq_tb": "Treebank", "freq_n": "Occurrences", "freq_an": "Most frequent analyses",
            "source": "Source", "licence": "licence", "conllu": "CoNLL-U lines",
@@ -51,6 +52,7 @@ TEXTES = {
            "@premier": "first conjunct", "@suivant": "later conjunct", "@seule": "standalone clause",
            "@surnom": "noun", "@surverbe": "verb", "@liaison": "connecting relative",
            "@propre": "own lemma", "@origine": "source lemma",
+           "@cmp": "comparative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "supplement": "another analysis"},
 }
 
@@ -452,6 +454,83 @@ def agens(p):
             yield "Abl : obl:agent", [m["id"], h["id"]], m["upos"] == "NOUN"
 
 
+# Comparatifs analytiques (magis doctus, plus quam) ; ablatifs de mesure de la différence (multo maior).
+COMPARATIFS = {"magis", "plus", "potius", "prius", "malo", "minus", "amplius"}
+MESURES = {"multus", "paulus", "is", "qui", "tantus", "quantus", "aliquantus", "nihil", "hic", "nimius"}
+
+
+def comparatio(p):
+    """Second terme d'une comparaison d'inégalité : quam après un comparatif (forme en Degree=Cmp ou mot
+    de COMPARATIFS, au plus six mots avant ; quam suivi d'un superlatif est laissé de côté) ; ablatif sans
+    préposition d'un adjectif ou d'un adverbe au comparatif, hors mesure de la différence (multo, eo,
+    quo). Analyse : forme du second terme (nom ou proposition), relation de quam, relation du terme et
+    mot auquel il est rattaché (le comparatif, quam, ou un autre mot, le plus souvent le verbe)."""
+    for m in p["mots"]:
+        if u_i(m["lemme"]) == "quam":
+            suiv = par_id(p, m["id"] + 1)
+            if suiv is not None and suiv["feats"].get("Degree") == "Sup":
+                continue
+            avant = [k for k in p["mots"] if 0 < m["id"] - k["id"] <= 6
+                     and (k["feats"].get("Degree") == "Cmp" or u_i(k["lemme"]) in COMPARATIFS)]
+            if not avant:
+                continue
+            c = avant[-1]
+            sous = [k for k in enfants(p, m) if k["upos"] != "PUNCT"
+                    and k["rel"] not in ("cc", "advmod", "fixed", "discourse", "mark")]
+            t = sous[0] if sous else (par_id(p, m["tete"]) if m["tete"] else None)
+            if t is None or t["id"] == c["id"]:
+                continue
+            prop = t["upos"] in ("VERB", "AUX") or any(k["rel"] in ("cop", "aux") for k in enfants(p, t))
+            sur = "@cmp" if t["tete"] == c["id"] else "quam" if t["tete"] == m["id"] else "@ailleurs"
+            yield (f"quam + {'@prop' if prop else '@nom'} : {m['rel']} · {t['rel']} → {sur}", [m["id"], t["id"], c["id"]],
+                   not prop and c["upos"] == "ADJ")
+        elif m["feats"].get("Case") == "Abl" and m["upos"] in NOMINAUX and m["tete"]:
+            h = par_id(p, m["tete"])
+            if (h["feats"].get("Degree") != "Cmp" or h["upos"] not in ("ADJ", "ADV", "DET")
+                    or u_i(m["lemme"]) in MESURES or any(k["upos"] == "ADP" for k in enfants(p, m))):
+                continue
+            yield f"Abl : {m['rel']}", [m["id"], h["id"]], m["upos"] in ("NOUN", "PROPN")
+
+
+# Verbes à attribut de l'objet (Pinkster, § 4.87) : faire, rendre, élire ; estimer, tenir pour ; appeler ;
+# se montrer.
+VERBA_OBIECTI = {"facio", "efficio", "reddo", "creo", "declaro", "designo", "eligo", "constituo",
+                 "puto", "existimo", "duco", "iudico", "arbitror", "habeo", "credo", "numero", "aestimo",
+                 "appello", "uoco", "nomino", "nuncupo", "dico", "praesto", "praebeo"}
+
+
+def complementum_obiecti(p):
+    """Attribut de l'objet (consulem creant, te felicem puto) après un verbe de VERBA_OBIECTI à l'actif :
+    deux accusatifs nominaux sans préposition sur le verbe, hors sujet (d'une infinitive) et objet disloqué
+    (analyse : leurs deux relations), ou un
+    adjectif ou nom à l'accusatif en ccomp, sans copule ni infinitif, qui porte lui-même un sujet à
+    l'accusatif (lu comme une infinitive sans esse). Au passif (consul creatur, sapiens appellatur) :
+    deux nominatifs sur le verbe. Un attribut qui porte esse (dicitur esse infinitum) est laissé de côté."""
+    for v in p["mots"]:
+        if v["upos"] != "VERB" or u_i(v["lemme"]) not in VERBA_OBIECTI:
+            continue
+        ks = [k for k in enfants(p, v) if k["upos"] in NOMINAUX and not k["rel"].startswith("conj")
+              and k["feats"].get("VerbForm") not in ("Inf", "Ger", "Sup")
+              and not any(x["upos"] == "ADP" or x["rel"] in ("cop", "aux") for x in enfants(p, k))]
+        if passif(p, v):
+            nom = [k for k in ks if k["feats"].get("Case") == "Nom"]
+            if len(nom) >= 2:
+                yield (f"@pass : {' + '.join(sorted(k['rel'] for k in nom[:2]))}", [v["id"]] + [k["id"] for k in nom[:2]],
+                       nom[0]["upos"] != "PRON")
+            continue
+        acc = [k for k in ks if k["feats"].get("Case") == "Acc"
+               and not k["rel"].startswith(("nsubj", "csubj", "dislocated"))]
+        if len(acc) >= 2:
+            yield (f"@act : {' + '.join(sorted(k['rel'] for k in acc[:2]))}", [v["id"]] + [k["id"] for k in acc[:2]],
+                   any(k["upos"] == "ADJ" for k in acc[:2]))
+            continue
+        for k in acc:
+            sujet = [x for x in enfants(p, k) if x["rel"].startswith("nsubj") and x["feats"].get("Case") == "Acc"]
+            if (k["rel"] == "ccomp" and k["upos"] in ("ADJ", "NOUN", "PROPN") and sujet
+                    and not any(x["rel"] in ("cop", "aux") for x in enfants(p, k))):
+                yield f"@act : ccomp ({sujet[0]['rel']})", [v["id"], k["id"], sujet[0]["id"]], k["upos"] == "ADJ"
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -468,6 +547,8 @@ PHENOMENES = {
     "substantiuum": substantiuum,
     "possessiuus": possessiuus,
     "agens": agens,
+    "comparatio": comparatio,
+    "complementum-obiecti": complementum_obiecti,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -479,6 +560,9 @@ SUPPLEMENTS = {
     "relativa": [("Perseus", "acl:relcl → @surverbe", lambda p: p["sent_id"].startswith("phi0631.phi001"))],
     "praedicatiuum": [("Perseus", "xcomp → @surnom", lambda p: p["sent_id"].startswith("phi0975.phi001"))],
     "agens": [("CIRCSE", "a/ab : obl:agent", lambda p: True)],
+    "comparatio": [("CIRCSE", "quam + @nom : mark · advcl:cmp → @ailleurs", lambda p: True),
+                   ("CIRCSE", "quam + @nom : mark · obl:cmp → @cmp", lambda p: True)],
+    "complementum-obiecti": [("CIRCSE", "@act : advcl:pred + obj", lambda p: True)],
 }
 
 
@@ -595,7 +679,7 @@ def svg_proiel(phrase, cibles):
 # --- Écriture des fragments ----------------------------------------------------------------------
 
 def libelle(analyse, t):
-    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine"):
+    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act"):
         analyse = analyse.replace(cle, t[cle])
     return analyse.replace("|", "/")
 
