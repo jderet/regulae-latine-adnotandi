@@ -409,6 +409,49 @@ def substantiuum(p):
         yield f"{m['upos']} @{cle[1:]}", [m["id"]], m["upos"] != "VERB"
 
 
+DEMONSTRATIFS = {"is", "ille", "hic", "iste", "ipse", "idem"}
+
+
+def possessiuus(p):
+    """Génitif d'un démonstratif qui dépend d'un nom sans s'accorder avec lui (eius, illius, huius
+    « son, sa ») : catégorie et relation. Les génitifs accordés (huius rei) sont laissés de côté."""
+    for m in p["mots"]:
+        if u_i(m["lemme"]) not in DEMONSTRATIFS or m["feats"].get("Case") != "Gen" or not m["tete"]:
+            continue
+        h = par_id(p, m["tete"])
+        if h["upos"] in ("NOUN", "PROPN") and h["feats"].get("Case") != "Gen":
+            yield f"{m['upos']} {m['rel']}", [m["id"], h["id"]], u_i(m["lemme"]) in ("is", "ille")
+
+
+def passif(p, h):
+    return h["feats"].get("Voice") == "Pass" or any(k["rel"].startswith("aux:pass") for k in enfants(p, h))
+
+
+def adjectif_verbal(h):
+    f = h["feats"]
+    return f.get("VerbForm") == "Gdv" or (f.get("VerbForm") == "Part" and f.get("Aspect") == "Prosp"
+                                          and f.get("Voice") != "Act")
+
+
+def agens(p):
+    """Complément d'un verbe au passif introduit par a/ab ; datif d'un adjectif verbal construit avec sum
+    (mihi faciendum est) ; ablatif sans préposition que le treebank marque obl:agent (uentis agitata).
+    Analyse : construction et relation."""
+    for m in p["mots"]:
+        h = par_id(p, m["tete"]) if m["tete"] else None
+        if h is None or h["upos"] != "VERB" or m["upos"] not in NOMINAUX:
+            continue
+        preps = [u_i(k["lemme"]) for k in enfants(p, m) if k["upos"] == "ADP"]
+        cas = m["feats"].get("Case")
+        if preps in (["ab"], ["a"]) and cas in ("Abl", None) and passif(p, h) and not adjectif_verbal(h):
+            yield f"a/ab : {m['rel']}", [m["id"], h["id"]], m["upos"] == "PRON"
+        elif (not preps and cas == "Dat" and adjectif_verbal(h)
+              and any(u_i(k["lemme"]) == "sum" for k in enfants(p, h))):
+            yield f"Dat : {m['rel']}", [m["id"], h["id"]], True
+        elif not preps and cas == "Abl" and m["rel"] == "obl:agent":
+            yield "Abl : obl:agent", [m["id"], h["id"]], m["upos"] == "NOUN"
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -423,6 +466,8 @@ PHENOMENES = {
     "ut-completiva": ut_completiva,
     "praedicatiuum": praedicatiuum,
     "substantiuum": substantiuum,
+    "possessiuus": possessiuus,
+    "agens": agens,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -433,6 +478,7 @@ SUPPLEMENTS = {
     "participium": [("Perseus", "amod → @surnom", lambda p: p["sent_id"].startswith("phi0474.phi013"))],
     "relativa": [("Perseus", "acl:relcl → @surverbe", lambda p: p["sent_id"].startswith("phi0631.phi001"))],
     "praedicatiuum": [("Perseus", "xcomp → @surnom", lambda p: p["sent_id"].startswith("phi0975.phi001"))],
+    "agens": [("CIRCSE", "a/ab : obl:agent", lambda p: True)],
 }
 
 

@@ -24,11 +24,12 @@ Every page follows the same plan:
 | [Completive *ut* clauses](ut-completiva.md) | `ccomp` or `advcl` after verbs of asking, ordering and fearing |
 | [Predicative adjectives](praedicatiuum.md) | `advcl:pred` or `xcomp`; attachment to the verb or the noun |
 | [Adjectives and participles used as nouns](substantiuum.md) | NOUN under the dictionary noun, or ADJ / VERB under the source word |
+| [Possessive genitive: *eius*, *illius*](possessiuus.md) | `det` or `nmod`; DET or PRON; lemma of the possessive used on its own |
+| [Agent complement](agens.md) | `obl:agent`, `obl` or `obl:arg`; ablative of a force; dative of agent |
 
 ## Coming next
 
 - Comparison: *quam*, ablative of comparison (`obl:cmp`, `advcl:cmp`)
-- Agent and dative of agent (`obl:agent`)
 - Object complements (`xcomp`, `OCOMP`, `xobj`)
 - Reported speech: *inquit*, direct speech (`parataxis:reporting`, `ccomp:reported`)
 - Place and time (`obl:lmod`, `obl:tmod`, `advmod:lmod`)

@@ -20,7 +20,7 @@
 
 ## Conventions comparées à CIRCSE
 
-UD Perseus et CIRCSE ont presque la même taille (29 223 et 29 055 mots) et couvrent tous deux la littérature classique, mais ils n'annotent pas de la même façon. Un analyseur qui suit CIRCSE perd des points sur Perseus sans faire de vraie erreur. Les écarts ci-dessous ont été relevés en évaluant la chaîne [adnotationes-latinae](adnotationes.md) sur les *Catilinaires* de Cicéron, le *Catilina* de Salluste et des extraits de Properce, Phèdre, Ovide et Virgile, puis comptés sur tout le treebank (UD 2.18).
+UD Perseus et CIRCSE ont presque la même taille (29 223 et 29 055 mots) et couvrent tous deux la littérature classique, mais ils n'annotent pas de la même façon. Un analyseur qui suit CIRCSE perd des points sur Perseus sans faire de vraie erreur. Les écarts ci-dessous ont été relevés en évaluant la chaîne [adnotationes-latinae](adnotationes.md) sur les *Catilinaires* de Cicéron, le *Catilina* de Salluste et des extraits de Properce, Phèdre, Ovide, Virgile et Pétrone, puis comptés sur tout le treebank (UD 2.18).
 
 ### Catégories
 
@@ -51,7 +51,7 @@ UD Perseus et CIRCSE ont presque la même taille (29 223 et 29 055 mots) et couv
 ### Lemmes
 
 - **Adverbes sous l'adjectif** : 226 adverbes sur 1 851 (12 %) ont pour lemme un adjectif du treebank (*facile* → *facilis*, *parum* → *parvus*, *longe* → *longus*, *male* → *malus*) ; 11 sur 1 491 dans CIRCSE.
-- ***vos*, *vobis*** sous *tu* ; *mehercle* sous *Hercules* (INTJ).
+- ***vos*, *vobis*** sous *tu* ; *mehercle*, *mehercules* sous *Hercules* (INTJ) ; *videor* sous *video*.
 - **Pluriels** : *castrum* (8) à côté de *castra* (3), *comitium*, *locum* pour *loca*.
 - **Interrogatif adjectif** sous *qui*, non sous *quis* ; quelques relatifs de liaison sous *quis* (*quibus mihi videntur*).
 - **Adverbes figés** sous le mot d'origine : *facile* sous *facilis* (14), *primum* sous *primus* (10), *merito* sous *mereo* (7), *paulo* sous *paulum* NOUN.
@@ -82,4 +82,14 @@ La convention de Perseus est proche de celle de Tacite dans CIRCSE (voir [CIRCSE
 - **Adjectif prédicatif** : `xcomp`, rattaché au verbe ou au nom selon le LDT (`AtvV` ou `ATV`), presque jamais `advcl:pred`. Voir [Adjectif prédicatif](../phaenomena/praedicatiuum.md).
 - **Proposition à copule en position d'objet** (*ne solus esset studui*) : la tête attribut garde la relation d'un nom, `obj` (3), là où CIRCSE met `advcl` ou `ccomp`.
 - ***domum* de direction** : `obj` (10), comme dans CIRCSE (16 `obj`, 3 `obl:lmod`).
+- **Génitif possessif** (*eius*, *illius sinu*) : toujours `nmod` (79 sur 79), comme le plus souvent dans CIRCSE ; PROIEL en fait un `det`. Voir [Génitif possessif](../phaenomena/possessiuus.md).
+- **Complément d'agent** : simple `obl`, sans sous-type, que le LDT annotait `OBJ`. Voir [Complément d'agent](../phaenomena/agens.md).
+
+### Défauts relevés dans Pétrone
+
+La *Cena* de Pétrone (547 phrases, 5 955 mots) est la partie de Perseus dont l'annotation est la plus fautive. Une évaluation qui la prend pour référence compte comme erreurs des analyses justes :
+
+- **Lemmes** : virgule collée au lemme (*amicio,*, *pervenio,*, *tergeo,*, *tribunal,*) ; mauvais verbe (*pendebat* sous *pendo*, *dedit* sous *dedo*, *putes* sous *puteo*, *redemi* sous *redemo*) ; nominatif mal reconstruit (*ossum*, *frigor*, *vasum*, *carnis*, *bovis*, *lepor* pour le lièvre).
+- **Catégories** : *cum* préposition en SCONJ (6 fois), *de* et *inter* en ADV, *Gallus* (le coq), *Sonus*, *Musa* en PROPN.
+- **Texte** : mots collés ou coupés venus de l'édition numérisée (*iamveterem*, *tamengenio*, *mih icurae*, *Iiberta*, *done*).
 

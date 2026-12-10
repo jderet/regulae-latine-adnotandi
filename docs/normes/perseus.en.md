@@ -20,7 +20,7 @@
 
 ## Conventions compared with CIRCSE
 
-UD Perseus and CIRCSE are almost the same size (29,223 and 29,055 words) and both cover classical literature, but they do not annotate in the same way. A parser that follows CIRCSE loses points on Perseus without making real errors. The differences below were found while evaluating the [adnotationes-latinae](adnotationes.md) pipeline on Cicero's *Catilinarians*, Sallust's *Catiline* and extracts from Propertius, Phaedrus, Ovid and Virgil, then counted over the whole treebank (UD 2.18).
+UD Perseus and CIRCSE are almost the same size (29,223 and 29,055 words) and both cover classical literature, but they do not annotate in the same way. A parser that follows CIRCSE loses points on Perseus without making real errors. The differences below were found while evaluating the [adnotationes-latinae](adnotationes.md) pipeline on Cicero's *Catilinarians*, Sallust's *Catiline* and extracts from Propertius, Phaedrus, Ovid, Virgil and Petronius, then counted over the whole treebank (UD 2.18).
 
 ### Parts of speech
 
@@ -51,7 +51,7 @@ UD Perseus and CIRCSE are almost the same size (29,223 and 29,055 words) and bot
 ### Lemmas
 
 - **Adverbs under the adjective**: 226 adverbs out of 1,851 (12%) have an adjective of the treebank as their lemma (*facile* → *facilis*, *parum* → *parvus*, *longe* → *longus*, *male* → *malus*); 11 out of 1,491 in CIRCSE.
-- ***vos*, *vobis*** under *tu*; *mehercle* under *Hercules* (INTJ).
+- ***vos*, *vobis*** under *tu*; *mehercle*, *mehercules* under *Hercules* (INTJ); *videor* under *video*.
 - **Plurals**: *castrum* (8) beside *castra* (3), *comitium*, *locum* for *loca*.
 - **Interrogative adjective** under *qui*, not *quis*; a few connecting relatives under *quis* (*quibus mihi videntur*).
 - **Fixed adverbs** under their source word: *facile* under *facilis* (14), *primum* under *primus* (10), *merito* under *mereo* (7), *paulo* under the noun *paulum*.
@@ -82,4 +82,14 @@ Perseus's convention is close to that of Tacitus in CIRCSE (see [CIRCSE](circse.
 - **Predicative adjective**: `xcomp`, attached to the verb or to the noun following the LDT (`AtvV` or `ATV`), almost never `advcl:pred`. See [Predicative adjectives](../phaenomena/praedicatiuum.md).
 - **Copular clause in object position** (*ne solus esset studui*): the predicate head keeps a nominal relation, `obj` (3), where CIRCSE has `advcl` or `ccomp`.
 - **Directional *domum***: `obj` (10), as in CIRCSE (16 `obj`, 3 `obl:lmod`).
+- **Possessive genitive** (*eius*, *illius sinu*): always `nmod` (79 of 79), as mostly in CIRCSE; PROIEL makes it `det`. See [Possessive genitive](../phaenomena/possessiuus.md).
+- **Agent complement**: a plain `obl`, with no subtype, which the LDT annotated `OBJ`. See [Agent complement](../phaenomena/agens.md).
+
+### Flaws found in Petronius
+
+Petronius' *Cena* (547 sentences, 5,955 words) is the part of Perseus with the most annotation errors. An evaluation that takes it as the reference counts correct analyses as errors:
+
+- **Lemmas**: a comma stuck to the lemma (*amicio,*, *pervenio,*, *tergeo,*, *tribunal,*); the wrong verb (*pendebat* under *pendo*, *dedit* under *dedo*, *putes* under *puteo*, *redemi* under *redemo*); a badly rebuilt nominative (*ossum*, *frigor*, *vasum*, *carnis*, *bovis*, *lepor* for the hare).
+- **Parts of speech**: the preposition *cum* as SCONJ (6 times), *de* and *inter* as ADV, *Gallus* (the cock), *Sonus*, *Musa* as PROPN.
+- **Text**: words run together or split, inherited from the digitised edition (*iamveterem*, *tamengenio*, *mih icurae*, *Iiberta*, *done*).
 

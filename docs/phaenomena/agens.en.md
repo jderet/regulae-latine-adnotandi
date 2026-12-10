@@ -1,0 +1,38 @@
+# Agent complement
+
+*a nemine iudicatur*, *uentis agitata*, *mihi faciendum est*: whoever or whatever performs the action of a passive verb is expressed by *a/ab* with the ablative, by the bare ablative for a force or a thing, and by the dative with the gerundive. UD offers the `obl:agent` subtype, which not every treebank uses. The question is which of these three constructions it covers.
+
+## At a glance
+
+| Standard | *a me factum* | *uentis agitata* (force) | *mihi faciendum est* |
+|---|---|---|---|
+| UD (general rule) | `obl:agent` (optional subtype) or `obl` | `obl` | `obl` or `obl:agent` |
+| [CIRCSE](../normes/circse.md) | `obl:agent` | **`obl:agent`** (106), `obl` for the instrument (236) | `obl:agent` |
+| [Perseus](../normes/perseus.md) | `obl` (no subtype) | `obl` or `obj` | `obl` |
+| [PROIEL (UD)](../normes/proiel-ud.md) | **`obl:agent`** (from `ag`) | `obl` (`obl:agent` 27 times) | `obl:agent` (43) or `obl:arg` |
+| [ITTB](../normes/ittb.md) | **`obl:agent`** (85%) | `obl` (`obl:agent` 15 times) | `obl:arg` |
+| [LLCT](../normes/llct.md) | **`obl:arg`** (99%) | `obl` | `obl:arg` |
+| [UDante](../normes/udante.md) | `obl:agent`, `obl` or `obl:arg` | `obl:agent` (83) or `obl` (115) | `obl:arg` or `obl` |
+| [LDT](../normes/ldt.md) | `OBJ` under `AuxP` (44 of 50) | `ADV` or `OBJ` | `OBJ` |
+| [PROIEL](../normes/proiel.md) | `ag` on the preposition | `ag` (rare) | `ag` |
+| [adnotationes-latinae](../normes/adnotationes.md) | `obl:agent` | `obl:agent` (decision 105) | `obl:agent` (decision 34) |
+
+### Points of divergence
+
+- **Subtype or not.** Perseus has no `obl:agent`: its agent is a plain `obl`, which the LDT annotated `OBJ` (44 *a/ab* complements out of 50 under a passive). LLCT, which has the subtype, uses it only twice. It files the agent with governed complements (`obl:arg`), including in charter formulas (*a me factum*, *rogatus a*). In PROIEL and ITTB the distinction is clear: the native `ag` becomes `obl:agent`.
+- ***a/ab* is not always the agent.** Under a passive, *a/ab* also marks separation or origin (*a Sarmatis separatur*, *ab inferis reuersus*). In CIRCSE, 10 of 23 *a/ab* complements are agents; the others are `obl:lmod`, `obl:arg` or `obl`. In PROIEL, 28% remain `obl` (`obl` or `adv` in the native format).
+- **The ablative of a force.** CIRCSE also gives `obl:agent` to the bare ablative of an acting thing (*deserta uento*, *iugo premitur*, *manu* 10 times) and to the parent after *natus* (*Ioue natus*, 8 times out of 12). This is the bulk of its agents: 112 of its 138 `obl:agent` are bare ablatives. Instrument and means stay `obl`, twice as many (236). UDante goes the same way (83 `obl:agent`, 115 `obl`). PROIEL and ITTB almost always keep the subtype for the *a/ab* complement and leave the bare ablative as `obl`.
+- **The dative of agent.** CIRCSE and PROIEL make it `obl:agent`; ITTB, LLCT and UDante `obl:arg`, like a governed dative; Perseus `obl`.
+- **adnotationes-latinae** follows CIRCSE on all three points (decisions 34 and 105). For the bare ablative, the line between force and instrument is a matter of meaning: the pipeline does not draw it by rule.
+
+## Frequencies
+
+Every nominal complement of a passive verb introduced by *a* or *ab* (`a/ab`); every bare dative of a gerundive construed with *sum* (`Dat`); every bare ablative that the treebank marks `obl:agent` (`Abl`). Analysis: construction and relation of the complement.
+
+--8<-- "agens-frequences.en.md"
+
+## Examples
+
+The highlighted words are the complement and the verb. The last example shows an *a/ab* agent in CIRCSE, where most agents are bare ablatives.
+
+--8<-- "agens-exemples.en.md"

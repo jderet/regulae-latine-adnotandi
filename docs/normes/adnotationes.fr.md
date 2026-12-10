@@ -4,8 +4,8 @@ Le projet *adnotationes-latinae* annote automatiquement l'ensemble du corpus lat
 
 ## Ce qui est repris de CIRCSE
 
-- Les catégories : *sum* toujours AUX ; démonstratifs, possessifs et quantifieurs toujours DET ; *nam*, *enim*, *autem* PART en `discourse`.
-- Les relations : `advcl:abs` pour l'ablatif absolu (le participe tête, le nom `nsubj` ou `nsubj:pass`), `advcl:pred` pour le prédicatif, `obl:arg` pour tout oblique régi (le datif de *parco* comme le destinataire de *do*), `obl:agent` (y compris le datif d'agent), les relatives sans antécédent en `:relcl`, `ccomp:reported` et `parataxis:reporting`.
+- Les catégories : *sum* toujours AUX ; démonstratifs, possessifs et quantifieurs toujours DET, y compris *paucus*, *cunctus*, *reliquus*, *quidam* et *quicumque* (décision 105), que PROIEL met en ADJ ou PRON ; *nam*, *enim*, *autem* PART en `discourse`.
+- Les relations : `advcl:abs` pour l'ablatif absolu (le participe tête, le nom `nsubj` ou `nsubj:pass`), `advcl:pred` pour le prédicatif, `obl:arg` pour tout oblique régi (le datif de *parco* comme le destinataire de *do*), `obl:agent` (y compris le datif d'agent, l'ablatif d'une force qui agit et le parent après *natus* : voir [Complément d'agent](../phaenomena/agens.md)), les relatives sans antécédent en `:relcl`, `ccomp:reported` et `parataxis:reporting`.
 - La copule : seul *sum* est `cop`. *fio*, *uideor*, *appellor* sont des verbes pleins, et leur attribut est `xcomp`. Dans la périphrase obligative (*delenda est*), *sum* est `aux:pass`.
 - La coordination : *-que* est `cc` sur la tête du conjoint qui le porte ; les enclitiques sont des mots multi-tokens.
 - L'ellipse : la [proposition sans verbe](../phaenomena/sine-verbo.md) est analysée comme si *sum* était écrit, l'attribut tête, même au datif, au génitif ou adverbe (*hic Suebiae finis* : *hic*) ; dans l'[ellipse du verbe](../phaenomena/ellipsis.md), le reste le plus central est tête et les autres `orphan`, y compris quand le verbe manque dans le premier membre (*raro armis nostris, saepius pecunia iuuantur* : *armis* racine, *iuuantur* `conj`). Ces deux règles, suivies par CIRCSE dans la *Germanie*, ont été écrites dans la norme après un essai sur Tacite.
@@ -43,18 +43,19 @@ Les scores calculés sur la partie de Tacite comptent donc comme erreurs des éc
 
 ## Questions ouvertes
 
-L'évaluation sur les *Catilinaires*, le *Catilina* et des poètes (UD Perseus) a fait apparaître des cas que la norme ne tranche pas encore, ou tranche autrement que CIRCSE :
+L'évaluation sur les *Catilinaires*, le *Catilina*, des poètes et Pétrone (UD Perseus), puis sur le test de CIRCSE, a fait apparaître des cas que la norme ne tranche pas encore, ou tranche autrement que CIRCSE :
 
 - **nom attribut d'un pronom** (*nos consules perferemus*, *ego video consul*) : `xcomp` dans Perseus, et dans CIRCSE pour des noms après *videor* et *fio* ; `appos` est l'autre lecture ;
 - ***iam pridem*, *iam diu*** : chaîne d'adverbes (Perseus) ou expression figée (`fixed`) ;
 - **rattachement des adverbes** : au verbe, ou à l'adverbe, la préposition ou le nom qu'ils modifient, comme le fait souvent Perseus ;
 - **complétive en *ut* et *ne*** après un verbe de demande, d'ordre ou de crainte : la norme écrit `ccomp`, comme UD et PROIEL ; CIRCSE et Perseus ont `advcl` (voir [Complétive en *ut*](../phaenomena/ut-completiva.md)) ;
 - ***videor*** : la norme le nomme parmi les verbes pleins et lui donne son propre lemme ; CIRCSE et Perseus n'ont que *video* ;
-- ***paucus*, *cunctus*, *reliquus*** : DET dans Perseus, ITTB et (pour les deux premiers) CIRCSE, ADJ dans PROIEL ; la liste des DET de la norme ne les nomme pas ;
 - ***igitur*, *ergo*** : CCONJ `cc` dans la norme (décision 15, « comme CIRCSE »), mais CIRCSE n'a que 4 *igitur* et 6 *ergo*, partagés à égalité entre `cc` et `discourse` ; Perseus, ITTB, LLCT et UDante mettent *igitur* en PART `discourse`, PROIEL en ADV `discourse`, et Perseus *ergo* en ADV `discourse` (25 sur 25). *itaque* (décision 38) est dans le même cas ;
-- ***quidam*, *quicumque*** employés seuls : DET dans CIRCSE (19, 10) comme dans Perseus (24, 12) ; la liste des DET de la norme ne les nomme pas ;
 - ***domum*, *rus* de direction** : `obl:lmod` pour la norme ; `obj` dans CIRCSE (16 contre 3) comme dans Perseus ;
-- **adjectifs substantivés à article de renvoi** (*malum*, *fera*, *bonum*) : NOUN sous le nom pour la norme et pour CIRCSE, ADJ sous l'adjectif pour Perseus et PROIEL (voir [Substantivés](../phaenomena/substantiuum.md)).
+- **adjectifs substantivés à article de renvoi** (*malum*, *fera*, *bonum*) : NOUN sous le nom pour la norme et pour CIRCSE, ADJ sous l'adjectif pour Perseus et PROIEL (voir [Substantivés](../phaenomena/substantiuum.md)) ;
+- **génitif possessif non accordé** (*pater eius*, *patrimonium illius*) : la norme met *is* en DET mais ne dit pas si son génitif est `det` ou `nmod`, et les annotations produites sont partagées (`nmod` 64 % du temps sur un échantillon de Perseus, 45 % sur le CSEL) ; CIRCSE, Perseus, ITTB et UDante ont `nmod`, PROIEL `det` (voir [Génitif possessif](../phaenomena/possessiuus.md)) ;
+- **possessif employé seul** (*suos*, *meis* « les siens », « les miens ») : sous *sui*, *mei* dans CIRCSE (15 fois sur 17 dans UD 2.18, mais 2 sur 4 hors du test), sous *suus*, *meus* dans la norme comme dans Perseus et PROIEL ;
+- **ablatif sans préposition sous un passif** : `obl:agent` pour une force qui agit, `obl` pour l'instrument ; CIRCSE en fait 106 `obl:agent` et 236 `obl`, et la frontière tient au sens (voir [Complément d'agent](../phaenomena/agens.md)).
 
 Sur ces textes, Perseus suit en outre des conventions propres (catégories, traits, `obj` à l'ablatif, participes, relatives), décrites sur la [page de Perseus](perseus.md#conventions-comparees-a-circse).
 

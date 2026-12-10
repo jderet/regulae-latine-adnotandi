@@ -1,0 +1,38 @@
+# Possessive genitive: *eius*, *illius*
+
+*pater eius*, *in synagoga eorum*, *patrimonium illius*: Latin has no non-reflexive possessive of the third person. To say "his, her, their", it uses the genitive of a demonstrative, which does not agree with the noun. *suus*, *meus*, *noster*, by contrast, are agreeing adjectives, which every treebank attaches as `det`. Is the genitive *eius* a possessive determiner (`det`) or a genitive noun modifier (`nmod`)?
+
+## At a glance
+
+| Standard | *pater eius* | Category of *is* | *pater suus* |
+|---|---|---|---|
+| UD (general rule) | `nmod` (noun or pronoun in the genitive); `det` for agreeing possessives | PRON | `det` |
+| [CIRCSE](../normes/circse.md) | **`nmod`** (14 of 17) | DET in Seneca, PRON in Tacitus | `det` |
+| [Perseus](../normes/perseus.md) | **`nmod`** (79 of 79) | PRON (*is*), DET (*ille*, *hic*) | `det` |
+| [PROIEL (UD)](../normes/proiel-ud.md) | **`det`** (94%); `nmod` for a complement or partitive genitive | PRON | `det` |
+| [ITTB](../normes/ittb.md) | `nmod` (99%) | PRON (*is*), DET (*ipse*, *hic*) | `det` |
+| [LLCT](../normes/llct.md) | `det` or `nmod` (62% and 38%) | PRON (*is*), DET (*ipse*) | `det` |
+| [UDante](../normes/udante.md) | `nmod` (91%) | PRON (*is*), DET (*hic*, *ille*) | `det` |
+| [LDT](../normes/ldt.md) | `ATR` | pronoun | `ATR` |
+| [PROIEL](../normes/proiel.md) | `atr` (possessor); `narg` or `part` (complement or partitive genitive) | pronoun | `atr` |
+| [adnotationes-latinae](../normes/adnotationes.md) | not specified | DET (decisions 16 and 17) | `det` |
+
+### Points of divergence
+
+- **`det` or `nmod`.** For UD, a pronoun in the genitive is still a nominal: `nmod`. This is the choice of CIRCSE, Perseus, ITTB and UDante. PROIEL does otherwise. Its native format separates the possessor genitive (`atr`), the complement genitive (`narg`) and the partitive (`part`). Its conversion turns the first into `det` and the other two into `nmod`: 907 possessive pronoun genitives (*eius*, *eorum*) are `det` of their noun, as *suus* would be. LLCT wavers between the two for *eius* (221 `det`, 201 `nmod`).
+- **Agreement.** A demonstrative agreeing in the genitive (*huius rei*, *eius belli*) is `det` everywhere. Only the non-agreeing genitive is counted here; *eius modi* ("of this kind"), where both words are genitive, is left aside.
+- **The category does not decide the relation.** CIRCSE (Seneca) and the adnotationes-latinae standard tag *is* as DET, but a DET can be `nmod`: 8 of CIRCSE's 17 genitives are DETs (*huius*, *ipsius*) in `nmod`. The treebanks that tag *is* as PRON (Perseus, ITTB, UDante) often leave *hic*, *ille*, *ipse* as DET, for the same function.
+- **adnotationes-latinae.** The standard fixes the category (DET) but not the relation, and the annotations produced are split: in a sample of Perseus *latinLit*, non-agreeing *eius* is `nmod` 1,914 times and `det` 1,086 times. Following CIRCSE would mean `nmod`.
+- **Possessive used on its own** (*suos*, *meis*: "his people", "my people"). CIRCSE files it under the personal pronoun (*sui*, *mei*, *tui*) as DET, 15 times out of 17. Perseus and LLCT keep it under *suus*, *meus* (DET), as does PROIEL, but as PRON (145 times). The adnotationes-latinae standard keeps *suus*: CIRCSE's convention appears only 2 times out of 4 outside the test set (decision 101).
+
+## Frequencies
+
+Every genitive of *is*, *ille*, *hic*, *iste*, *ipse* or *idem* that depends on a noun (NOUN, PROPN) which is not itself in the genitive. Analysis: category and relation of the pronoun.
+
+--8<-- "possessiuus-frequences.en.md"
+
+## Examples
+
+The highlighted words are the pronoun and the noun it depends on.
+
+--8<-- "possessiuus-exemples.en.md"
