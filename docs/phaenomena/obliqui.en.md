@@ -2,6 +2,40 @@
 
 *Abutere patientia nostra*, *obliuiscere caedis*, *parcere subiectis*: some verbs govern a case other than the accusative. Their complement is an argument, just like a direct object, but it does not have that form. UD reserves `obj` for the direct object (in Latin, the accusative) and classes other complements as obliques (`obl`), sometimes marked by the subtype `obl:arg`. Should these complements be `obj`, `obl:arg` or plain `obl`?
 
+## Rule
+
+!!! abstract "Standard"
+    **OBQ-1.** Only the accusative object is `obj`. A complement that the verb requires in another case is `obl:arg`:
+
+    - in the ablative: *utor*, *fruor*, *potior*, *careo*, *egeo*, *abundo*;
+    - in the genitive: *obliuiscor*, *memini*, *misereor*;
+    - in the dative: *parco*, *noceo*, *impero*, *pareo*, *faueo*, *studeo*, *credo*, and compounds such as *praesum* and *insto*.
+
+    **OBQ-2.** The dative recipient of three-place verbs (*do*, *dico*, *mitto*, *promitto*, *ostendo*) is `obl:arg`. `iobj` is not used for Latin.
+
+    **OBQ-3.** A free dative (interest, ethical, judgement) is `obl`. The possessive dative with *sum* is the predicate ([COP-1](copula.md#rule)).
+
+    **OBQ-4.** The complement that a two-place adjective requires is also `obl:arg`: *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*. The genitive of quantity (*satis pecuniae*) is `nmod`.
+
+    **OBQ-5.** Price and value (*magni aestimo*, *uendo decem denariis*) are `obl:arg` of verbs of valuing, costing and buying.
+
+**Tests.** A complement is required if either condition holds:
+
+- Lewis & Short or Latin-VALLEX gives the verb or adjective this construction, in this sense;
+- or, without the complement, the verb changes meaning or becomes incomplete (*utor* alone, *parco* alone).
+
+Otherwise the complement is `obl`. A doubt between `obl:arg` and `obl` is settled by the valency list, not by intuition.
+
+**Grounds.**
+
+- Pinkster (I, § 4.23–4.36) treats these complements as the objects of two-place verbs governing a case other than the accusative: dative (§ 4.24–4.25), ablative (§ 4.28–4.32), genitive (§ 4.34–4.36).
+- He treats the recipient as the third argument of three-place verbs (§ 4.52), and the adjective's complement as an argument (§ 4.92: *dignus verberibus*).
+- UD keeps `obj` for the direct object and classes the other arguments as obliques.
+- The subtype `obl:arg` is used by CIRCSE, PROIEL, ITTB and UDante.
+- Perseus uses `obj` for ablatives and genitives. This is a leftover of the LDT's `OBJ` relation, which did not distinguish cases, and the standard does not follow it.
+
+**Compared with adnotationes-latinae.** The rule is the same (decision 21), except on one point: complements of adjectives, which the norm left as `obl` or `nmod`, are `obl:arg` here (OBQ-4).
+
 ## At a glance
 
 | Standard | *utor*, *careo* + abl. | *obliuiscor* + gen. | *parco*, *impero* + dat. | Recipient of *do*, *dico* |

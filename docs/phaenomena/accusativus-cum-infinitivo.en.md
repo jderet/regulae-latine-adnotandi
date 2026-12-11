@@ -2,6 +2,38 @@
 
 *Dico te errare*, *oportet deum esse*, *sinite paruulos uenire*: an infinitive with an accusative subject forms a complement clause. It is the object of a verb of saying, thinking or wanting, or the subject of an impersonal verb. Two questions arise: which relation links the infinitive to its verb, and what does the accusative depend on?
 
+## Rule
+
+!!! abstract "Standard"
+    **ACI-1.** The infinitive clause (accusative + infinitive) is headed by the infinitive. The infinitive depends on the main verb as `ccomp` if the clause is the object, and as `csubj` if it is the subject (*necesse est*, *oportet*, *constat*, and any verb in the impersonal passive: *traditur*). The accusative is the subject of the infinitive: `nsubj`, or `nsubj:pass` if the infinitive is passive.
+
+    **ACI-2.** An infinitive with no subject of its own, whose subject is the subject of the main verb, is `xcomp`. This is the case after *possum*, *uolo* without an accusative, *incipio*, *debeo* and *statuo*.
+
+    **ACI-3.** Verbs of ordering and allowing. The accusative may be the addressee of the order or permission. It is then the object of the main verb, and the infinitive is `xcomp`.
+
+    - *iubeo*, *ueto*, *sino*: with an active infinitive, the accusative is `obj` and the infinitive `xcomp` (*iubet eos castra munire*). With a passive infinitive (*pontem rescindi iubet*), or with no accusative, the clause is an infinitive clause, `ccomp`.
+    - *cogo*, *prohibeo*, *doceo*, *adigo*, *impello*: always `obj` + `xcomp`.
+    - *patior*, *uolo*, *nolo*, *malo*, *cupio*, *postulo*, *impero* (+ infinitive): always an infinitive clause, `ccomp`.
+
+    **ACI-4.** Nominative + infinitive (*dicitur esse*, *uidetur fecisse*). The nominative is the subject of the main verb (`nsubj:pass` of *dicitur*, `nsubj` of *uidetur*), and the infinitive is `xcomp`.
+
+    **ACI-5.** A root infinitive stays the root. This covers continuous indirect speech and the historical infinitive. The accusative keeps the `nsubj` relation.
+
+**Tests.** For a verb missing from the ACI-3 lists, ask whether it makes sense with the accusative alone. If it does (*iubeo te* "I give you an order", *cogo te*), use `obj` + `xcomp`. If it does not (*uolo te*), use `ccomp`.
+
+**Grounds.**
+
+- Pinkster (II, § 15.91–15.110) treats the AcI as an argument clause whose accusative is its subject. Every standard has this analysis.
+- For *iubeo*, he keeps two verb frames (§ 15.100 (vi)):
+    - a three-place frame, with an object (the addressee) and a prolative infinitive;
+    - a two-place frame, filled by a non-declarative AcI with an active or passive infinitive.
+- For *patior* he finds no evidence of a three-place frame. For *sino* and *ueto* he follows the OLD's two frames.
+- The standard makes this distinction applicable with a formal criterion: the voice of the infinitive. A passive infinitive cannot have the addressee as its subject, which rules out the three-place frame.
+- Verbs of wishing (§ 15.100 (i)) take the AcI (`ccomp`).
+- UD draws the same line: `xcomp` for a controlled subject, `ccomp` for a clause with its own subject.
+
+**Compared with adnotationes-latinae.** The principle is the same. The standard settles the case of verbs of ordering, which the written norm left open. On this point CIRCSE prefers `xcomp`, Perseus and PROIEL `ccomp`.
+
 ## Summary
 
 | Standard | Infinitive → verb | Accusative → |

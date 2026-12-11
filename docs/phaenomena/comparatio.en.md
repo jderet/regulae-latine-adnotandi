@@ -2,6 +2,38 @@
 
 *maior quam frater*, *maior fratre*, *magis amat quam timet*: the second term of a comparison of inequality is introduced by *quam* or put in the ablative. Pinkster (*Oxford Latin Syntax*, II, § 14.1 and ch. 20) stresses that this second term is almost never a full clause: the comparison holds between two constituents of one clause, much as in coordination. UD leaves the choice to Latin. The Latin subtypes `obl:cmp` and `advcl:cmp` exist, but the treebanks agree neither on their use, nor on the category of *quam*, nor on the word the second term attaches to.
 
+## Rule
+
+!!! abstract "Standard"
+    **CMP-1.** *quam* is `SCONJ` `mark`. It depends on the second term of the comparison. So does *atque* / *ac* after *alius*, *idem*, *aeque*, *par*, *similis* and *contra*.
+
+    **CMP-2.** A verbless second term is `obl:cmp`, whether it is a nominal (noun, pronoun, substantivized adjective) or a prepositional phrase: *melior quam reditus*, *plus quam semel*. It keeps the case it would have in the clause, and its own dependents stay attached to it. There is no `orphan`.
+
+    **CMP-3.** A second term that contains a verb (finite, infinitive or participle) is `advcl:cmp`: *maior quam putabam*. So is a verbless second term that keeps two constituents, each of which would depend on the verb: *plus Caesar quam Pompeius equitibus ualebat*. It is `advcl:cmp`, with the first remnant promoted and the others as `orphan` ([ELL-1](ellipsis.md#rule)).
+
+    **CMP-4.** The ablative of comparison (*bove latior*, *luce clarius*) is `obl:cmp` of the comparative.
+
+    **CMP-5.** The second term attaches to the word that carries the degree:
+
+    - the synthetic comparative (*melior*, *latius*);
+    - with *magis*, *plus*, *minus* or *potius*, the word that this adverb modifies (*magis idoneus quam…*: the term goes under *idoneus*);
+    - with *malo*, *praestat*, *prius* or *ante*, the verb or adverb itself.
+
+    **CMP-6.** The measure of difference (*multo maior*, *paulo ante*, *eo magis*) is `obl` of the comparative, not `obl:cmp`.
+
+**Tests.** A verbless second term that could be a subject or an object (*quam Pompeius*) stays a single term, so CMP-2 applies. No clause is rebuilt. CMP-3 applies only when at least two constituents remain.
+
+**Grounds.**
+
+- Pinkster (II, ch. 20; § 14.1 (iii)) describes degree comparison as a relation "between two constituents within the same clause". It resembles coordination, and the verb is rarely expressed after *quam* (§ 20.5).
+- *atque* is used after expressions of identity and difference (§ 20.6).
+- The ablative of comparison is mostly restricted to comparative adjectives and adverbs (§ 20.7).
+- A single term is therefore not a reduced clause: it is `obl:cmp`, not `advcl:cmp`.
+- UD attaches the second term to the word that carries the degree (in English, *than John* depends on *taller*, not on *more*).
+- The subtype `obl:cmp` is used by CIRCSE and UDante for the ablative.
+
+**Compared with adnotationes-latinae.** The rule is the same (decision 33). This page settles the attachment after *magis* (CMP-5), on which CIRCSE (on the verb) and Perseus (on the comparative) disagree, and the threshold for an elliptical clause (CMP-3).
+
 ## At a glance
 
 | Standard | *bove latior* (ablative) | *melior quam reditus* (noun) | *magis … quam* (adverb) |

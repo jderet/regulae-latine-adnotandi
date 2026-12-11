@@ -2,6 +2,27 @@
 
 *Libera patriam metu, luctu parentes*; *lamenta ac lacrimas cito, dolorem et tristitiam tarde ponunt*: in a coordination, the verb is often written only once. The conjunct that has lost it (gapping) keeps remnants, here *luctu* and *parentes*, which no longer have a head. Latin, which readily puts the verb last, also leaves it out **in the first conjunct**, not only in later ones.
 
+## Rule
+
+!!! abstract "Standard"
+    **ELL-1.** When a full verb is missing, one remnant is promoted to head. Take the first one available in this order: `nsubj` > `obj` > `obl:arg` > `obl` > `advmod` > `ccomp` / `xcomp` / `advcl` > others. At equal rank, take the leftmost. The other remnants depend on the promoted one as `orphan`. The promoted remnant takes the relation the verb would have had (`conj`, `advcl`, root…).
+
+    **ELL-2.** The order of the members decides the structure, not where the verb is. In *partem tributorum Sarmatae, partem Quadi… imponunt*, the verb is written only in the second member. The first, verbless member is then the head of the coordination. The member that contains the verb depends on it as `conj`.
+
+    **ELL-3.** ELL-1 also applies outside coordination: in answers, in isolated sentences, and in clauses of manner (*sicut…*, *ut…*). The one exception is degree comparison with a single second term (*melior quam reditus*): it is not an ellipsis, see [CMP-2](comparatio.md#rule).
+
+    **ELL-4.** If the missing verb is *sum*, the verbless-clause rule applies ([SV-1](sine-verbo.md#rule)), not ELL-1.
+
+**Tests.** A word is a remnant only if it would depend on the missing verb. A dependent of a remnant keeps its head: in *partem tributorum*, *tributorum* stays `nmod` of *partem*. A coordinating conjunction (`cc`) attaches to the promoted remnant of its member.
+
+**Grounds.**
+
+- These are UD's ellipsis rules: promotion along the function hierarchy, and `orphan` for the other remnants.
+- Pinkster (II, ch. 19) describes coordination as joining constituents of the same level, the second of which may be reduced.
+- The standard does not rebuild the verb, as PROIEL does in its native format. Nor does it record it in a label, like the LDT's `ExD` suffix. UD requires a tree without empty nodes.
+
+**Compared with adnotationes-latinae.** The rule is the same (decision 50). This page adds the full promotion order and the exception for comparison.
+
 ## At a glance
 
 | Standard | Elliptical conjunct | Remnants | Verb missing from the first conjunct |

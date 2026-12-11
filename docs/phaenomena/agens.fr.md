@@ -2,6 +2,23 @@
 
 *a nemine iudicatur*, *uentis agitata*, *mihi faciendum est* : celui ou ce qui fait l'action d'un verbe passif s'exprime par *a/ab* et l'ablatif, par l'ablatif seul pour une force ou une chose, et par le datif auprès de l'adjectif verbal. UD offre le sous-type `obl:agent`, que tous les treebanks n'emploient pas. Reste à savoir lesquelles de ces trois constructions il couvre.
 
+## Règle
+
+!!! abstract "Norme"
+    **AG-1.** Le complément en *a/ab* + ablatif d'un verbe passif est `obl:agent` s'il désigne celui qui serait le sujet du verbe actif (*a me factum*, *a Caesare uictus*). *a/ab* est `case`.
+
+    **AG-2.** Le datif d'agent est `obl:agent`, avec l'adjectif verbal (*mihi faciendum est*) et avec le parfait passif (*mihi consilium captum est*).
+
+    **AG-3.** L'ablatif sans préposition d'une chose qui agit, cause ou moyen, est `obl`, même sous un passif : *uentis agitata*, *iugo premitur*, *fame interierunt*.
+
+    **AG-4.** L'origine après *natus*, *ortus* ou *genitus* (*Ioue natus*, *ab Hercule ortus*) est `obl`. L'éloignement ou la séparation en *a/ab* sous un passif (*a Sarmatis separatur*) est `obl` ou `obl:lmod` ([LT-1](loca-tempora.md#regle)).
+
+**Tests.** On met la phrase à l'actif. Si le complément devient le sujet (*Caesar uicit*), on applique AG-1 ou AG-2. Sinon, on applique AG-3 ou AG-4. Un ablatif sans préposition n'est jamais `obl:agent`, même s'il désigne une personne.
+
+**Fondements.** Pinkster (I, § 5.8) oppose l'agent, marqué par *ab* + ablatif et, avec des restrictions, par le datif, à la cause, marquée par l'ablatif sans préposition : *ventisque fluctibusque iactatae*, *interierint fame*. L'origine (*natus*) relève pour lui des verbes de descendance (I, § 4.45). UD propose le sous-type `obl:agent` pour l'agent du passif. PROIEL et ITTB le réservent à *a/ab* (et au datif) : ils suivent ainsi la distinction de Pinkster.
+
+**Par rapport à adnotationes-latinae.** La norme est la même pour AG-1 et AG-2 (décision 34). Elle s'en écarte pour AG-3 et AG-4. CIRCSE et la décision 105 donnent `obl:agent` à l'ablatif d'une force et au parent après *natus*. La norme proposée suit Pinkster : l'ablatif sans préposition est une cause (`obl`). C'est aussi un critère formel, alors que la frontière entre force et instrument dépendait du sens.
+
 ## En bref
 
 | Norme | *a me factum* | *uentis agitata* (force) | *mihi faciendum est* |

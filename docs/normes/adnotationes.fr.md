@@ -43,6 +43,8 @@ Les scores calculés sur la partie de Tacite comptent donc comme erreurs des éc
 
 ## Questions ouvertes
 
+Les [règles](../regulae.md) de ce site tranchent chacune de ces questions.
+
 L'évaluation sur les *Catilinaires*, le *Catilina*, des poètes et Pétrone (UD Perseus), puis sur le test de CIRCSE, a fait apparaître des cas que la norme ne tranche pas encore, ou tranche autrement que CIRCSE :
 
 - **nom attribut d'un pronom** (*nos consules perferemus*, *ego video consul*) : `xcomp` dans Perseus, et dans CIRCSE pour des noms après *videor* et *fio* ; `appos` est l'autre lecture ;

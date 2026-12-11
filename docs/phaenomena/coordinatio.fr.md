@@ -2,6 +2,27 @@
 
 *Senatus populusque Romanus*, *Lauiniaque uenit litora* : l'enclitique *-que* coordonne en se collant au premier mot du second conjoint. Pour *et*, les treebanks UD s'accordent : le premier conjoint est tête, les suivants sont `conj`, et la conjonction est `cc` sur le conjoint qu'elle introduit. *-que* pose en plus deux questions. Faut-il le séparer de son hôte, et comment ? Faut-il le rattacher à son hôte, ou à la tête du conjoint, qui n'est pas toujours le même mot ?
 
+## Règle
+
+!!! abstract "Norme"
+    **CO-1.** Le premier conjoint est la tête de la coordination. Chacun des suivants dépend de lui en `conj`.
+
+    **CO-2.** Une conjonction de coordination (`CCONJ`, `cc`) dépend de la tête du conjoint qu'elle introduit, et non du mot auquel elle est attachée. C'est le cas de *et*, *atque*, *ac*, *-que*, *aut*, *uel*, *-ue*, *sed*, *nec*, *neque*. Dans *studiisque ardentibus ausum talia deposcunt*, *que* est rattaché à *deposcunt*. Dans une coordination à deux termes (*et… et*, *neque… neque*, *aut… aut*), chaque conjonction dépend de la tête de son propre conjoint, le premier compris.
+
+    **CO-3.** *-que*, *-ue* et *-ne* forment avec leur hôte un mot multi-token (`4-5 uirumque` → `uirum` + `que`). *neque*, *nec* et *atque* restent un seul mot.
+
+    **CO-4.** Un dépendant commun à tous les conjoints dépend du premier conjoint. Un dépendant propre à un conjoint dépend de ce conjoint.
+
+    **CO-5.** Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction et d'être sur le même plan (*ueni, uidi, uici*). Deux propositions indépendantes juxtaposées sans rapport de série sont `parataxis` : incise, explication, discours direct introduit sans verbe.
+
+    **CO-6.** Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations. *non* et *solum* restent `advmod`, *sed* est `cc`, *etiam* `advmod`, *cum* et *tum* `cc`.
+
+**Tests.** Juxtaposition sans conjonction : si on peut ajouter *et* entre les deux sans changer le sens, on applique CO-5 (`conj`). Sinon, c'est une `parataxis`.
+
+**Fondements.** Pinkster (II, ch. 19) distingue la coordination avec conjonction (§ 19.2) et sans conjonction (§ 19.14), les conjonctions copulatives et disjonctives (§ 19.23, § 19.43), l'adversative (§ 19.61) et les quasi-coordinations (§ 19.71). UD analyse la coordination en mettant le premier conjoint en tête et en rattachant la conjonction au conjoint qui la suit. C'est sa règle générale. Elle est appliquée par CIRCSE, PROIEL, ITTB, LLCT et UDante (de 0 à 7 % d'écarts). Perseus est le seul à rattacher la conjonction à son hôte, dans 65 % des cas. Cela vient de la conversion du LDT.
+
+**Par rapport à adnotationes-latinae.** La norme est la même.
+
 ## En bref
 
 | Norme | Découpage de *-que* | *-que* rattaché à | *neque*, *nec* |

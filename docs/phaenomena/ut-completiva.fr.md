@@ -2,6 +2,27 @@
 
 *Rogabat eum ut daemonium eiceret*, *decreuit ne quid res publica detrimenti caperet*, *timui ne… descenderet* : après les verbes de demande, d'ordre, d'effort et de crainte, la proposition en *ut* ou *ne* au subjonctif dit ce qui est demandé, ordonné ou craint. Elle tient la place d'un objet, comme l'infinitive après *iubeo* ; mais elle a la forme d'une finale (*ut* + subjonctif), que UD range parmi les circonstancielles. Est-elle `ccomp` ou `advcl` ?
 
+## Règle
+
+!!! abstract "Norme"
+    **UT-1.** Une proposition en *ut*, *ne*, *ut non* ou *quominus* au subjonctif est `ccomp` du verbe dont elle est l'argument, ou `csubj` si elle est sujet. *ut* / *ne* est `SCONJ` `mark`. Cela vaut pour les verbes de :
+
+    - demande, ordre, conseil, effort (*rogo*, *oro*, *impero*, *hortor*, *curo*, *operam do*, *decerno*) ;
+    - crainte (*timeo ne*, *uereor ut*) ;
+    - empêchement (*impedio*, *obsto quominus*) ;
+    - réalisation (*facio*, *efficio*, *committo ut*) ;
+    - et pour les impersonnels qui expriment un événement (*accidit*, *fit*, *sequitur ut* : `csubj`).
+
+    **UT-2.** Une proposition finale ou consécutive circonstancielle est `advcl`. Elle n'est requise par aucun verbe (*uenit ut uideret* ; *tanta uis fuit ut…*).
+
+    **UT-3.** Une proposition en *ut* qui complète un nom (*spes ut…*, *consilium ne…*) est `acl`.
+
+**Tests.** On remplace la proposition par *id* ou *hoc*. Si le verbe peut prendre cet objet (*id rogo*, *id timeo*, *id efficio*), on applique UT-1. Si la proposition répond à « pour quoi faire ? » et que le verbe est complet sans elle, on applique UT-2.
+
+**Fondements.** Pinkster (II, § 15.64) appelle ces propositions « finite imperative argument clauses ». Il dit de la proposition en *ne* après *dico* qu'elle « functions as the object of the verb ». Les propositions en *ne* après les verbes de crainte sont pour lui des propositions arguments déclaratives (II, § 15.4 et suivants). Il en va de même des propositions en *ut* après *committo*, *efficio* et *accidit*. Les finales et les consécutives circonstancielles sont des satellites (ch. 16). La distinction d'UD (`ccomp` pour l'argument, `advcl` pour le circonstant) recouvre exactement celle de Pinkster. PROIEL (83 %) et LLCT (76 %) la suivent. CIRCSE annote d'après la forme et met ces propositions en `advcl`.
+
+**Par rapport à adnotationes-latinae.** La norme est la même. Elle tranche contre CIRCSE la question que la norme laissait ouverte.
+
 ## En bref
 
 | Norme | *rogo ut*, *impero ut*, *timeo ne* | Finale (*uenit ut uideret*) |

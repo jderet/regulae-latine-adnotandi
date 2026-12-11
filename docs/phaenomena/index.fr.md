@@ -1,6 +1,6 @@
 # Phénomènes
 
-Chaque fiche suit le même plan :
+Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique que propose ce site, avec des tests pour les cas douteux et ses fondements chez Pinkster, dans UD et dans les treebanks. Toutes les règles sont réunies sur la page [Règles](../regulae.md). La fiche suit ensuite le même plan :
 
 1. **En bref** : un tableau qui donne, norme par norme, l'analyse du phénomène, des treebanks UD aux formats d'origine et à la norme adnotationes-latinae ;
 2. **Points de divergence** : ce qui sépare réellement les normes, chiffres à l'appui ;

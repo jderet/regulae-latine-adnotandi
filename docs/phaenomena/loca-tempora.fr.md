@@ -2,6 +2,31 @@
 
 *in Italia*, *Romam uenit*, *domi manet*, *eo die*, *multos annos regnauit*, *ibi*, *tum* : le lieu et le temps s'expriment par un groupe prépositionnel, par un cas seul (locatif, accusatif de direction, ablatif de temps, accusatif de durée) ou par un adverbe. Pinkster (*Oxford Latin Syntax*, I, ch. 10) les range parmi les circonstants (*adjuncts*), en notant qu'après un verbe de mouvement on ne sait pas toujours si la direction est circonstant ou argument (§ 10.7). UD offre pour le latin quatre sous-types : `obl:lmod` et `obl:tmod` pour les noms, `advmod:lmod` et `advmod:tmod` pour les adverbes. Les treebanks les emploient très inégalement, et ne s'accordent pas sur la relation de l'accusatif de direction.
 
+## Règle
+
+!!! abstract "Norme"
+    **LT-1.** Un complément de lieu au sens propre est `obl:lmod`, avec ou sans préposition : situation (*in Italia*), direction (*in urbem*, *Romam*, *domum*, *rus*), origine (*ex urbe*, *Roma*, *domo*), passage (*per agros*, *ea uia*). Le locatif (*Romae*, *domi*, *ruri*, *humi*) est aussi `obl:lmod`, avec `Case=Loc`.
+
+    **LT-2.** Un complément de temps est `obl:tmod`, avec ou sans préposition : date (*eo die*, *hieme*, *in tempore*), durée (*tres annos*, *per triennium*), délai (*paucis diebus*).
+
+    **LT-3.** Un adverbe de lieu (*ibi*, *hic*, *illuc*, *inde*, *ubi*) est `advmod:lmod`. Un adverbe de temps (*tum*, *nunc*, *iam*, *postea*, *semper*, *cotidie*) est `advmod:tmod`. Les listes sont fermées, voir la norme adnotationes-latinae.
+
+    **LT-4.** Un lieu figuré (*in eo errore*, *ex eo*, « de là » au sens de « par suite ») est `obl`, avec `LocFig=Yes` dans MISC.
+
+    **LT-5.** Ces sous-types s'appliquent aussi quand le lieu est exigé par le verbe (*eo Romam*, *habito Romae*, *uenio ex urbe*). La direction n'est jamais `obj`, même sans préposition.
+
+    **LT-6.** Un lieu ou un temps prédicat de *sum* est la tête de la proposition ([COP-1](copula.md#regle)). Il n'a donc pas de relation `obl`.
+
+**Tests.**
+
+1. Lieu propre ou figuré : on remplace par *ibi* / *eo* / *inde*. Si le sens spatial est gardé, on applique LT-1. Sinon, on applique LT-4.
+2. Temps ou autre ablatif : l'ablatif d'un nom de temps (*die*, *nocte*, *anno*, *hora*, *aetate*, *bello* au sens de « en temps de guerre ») répond à « quand ? ». Il est `obl:tmod`, sauf s'il est régi par le verbe ([OBQ-1](obliqui.md#regle)).
+3. Accusatif de durée ou objet : un accusatif de temps accompagné d'un numéral ou d'un quantifiant (*tres annos*, *multos dies*) est `obl:tmod`. Sans eux, et après un verbe transitif, c'est un objet (*noctes exercet*).
+
+**Fondements.** Pinkster (I, ch. 10) traite ensemble les compléments de lieu et de temps, qu'ils soient arguments ou satellites. La direction et l'origine peuvent être des arguments (§ 10.7 ; I, § 4.41–4.45). L'accusatif sans préposition de *domus*, *rus* et des noms de ville marque la direction (§ 10.8, § 10.17), et le locatif la situation (§ 10.4). L'ablatif marque le temps (§ 10.28), l'accusatif l'étendue (§ 10.32). Rien chez Pinkster ne fait de *Romam* un objet : la direction sans préposition a la même fonction que *in urbem*. Les sous-types `obl:lmod`, `obl:tmod`, `advmod:lmod` et `advmod:tmod` sont ceux d'UD pour le latin, employés par CIRCSE, UDante et ITTB.
+
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 37). Elle étend `obl:lmod` aux noms de ville, à l'origine et au passage. Elle étend `obl:tmod` à l'accusatif de durée. Ces points étaient ouverts dans la norme.
+
 ## En bref
 
 | Norme | *in Italia*, *Romae* (lieu) | *eo die* (temps) | *Romam*, *domum* (direction) | *ibi*, *tum* (adverbes) |

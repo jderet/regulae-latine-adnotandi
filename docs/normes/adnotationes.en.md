@@ -43,6 +43,8 @@ Scores computed on the Tacitus part therefore count differences of convention as
 
 ## Open questions
 
+The [rules](../regulae.md) of this site settle each of these questions.
+
 The evaluation on the *Catilinarians*, the *Catiline*, the poets and Petronius (UD Perseus), then on the CIRCSE test set, brought up cases the standard does not settle yet, or settles differently from CIRCSE:
 
 - **noun predicated of a pronoun** (*nos consules perferemus*, *ego video consul*): `xcomp` in Perseus, and in CIRCSE for nouns after *videor* and *fio*; `appos` is the other reading;

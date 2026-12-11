@@ -2,6 +2,33 @@
 
 *haec omnia comperi*, *ille portus*, *hoc impossibile est*, *curauit eos omnes* : les démonstratifs (*hic*, *iste*, *ille*), l'anaphorique *is*, *idem*, *ipse*, les indéfinis et les quantifieurs (*quidam*, *aliquis*, *omnis*, *nullus*, *alius*, *multus*, *totus*) s'emploient soit avec un nom, soit seuls. Pinkster (*Oxford Latin Syntax*, I, § 3.8) appelle « déterminant » le premier emploi et « pronom » le second, mais il s'agit pour lui des mêmes mots, aux mêmes formes. UD distingue `DET` et `PRON` et laisse chaque langue décider si la catégorie suit le mot ou l'emploi. Les treebanks latins ont fait les deux choix.
 
+## Règle
+
+!!! abstract "Norme"
+    **DET-1.** La catégorie dépend du lemme, non de l'emploi. Les lexèmes qui s'emploient aussi bien seuls qu'avec un nom sont `DET`, dans les deux emplois :
+
+    - démonstratifs : *hic*, *iste*, *ille* ;
+    - *is*, *idem*, *ipse* ;
+    - adjectifs pronominaux : *alius*, *alter*, *uterque*, *neuter*, *ullus*, *nullus*, *solus*, *totus*, *unusquisque* ;
+    - indéfinis employés comme adjectifs : *quidam*, *quisque*, *aliqui*, *quilibet*, *quiuis* ;
+    - quantifiants : *omnis*, *cunctus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerique* ;
+    - corrélatifs : *talis*, *tantus*, *qualis*, *quantus*, *tot*, *quot* ;
+    - possessifs : *meus*, *tuus*, *suus*, *noster*, *uester*.
+
+    **DET-2.** Les pronoms qui ne s'emploient que seuls sont `PRON` : *ego*, *tu*, *nos*, *uos*, *sui*, *quis* / *quid* (interrogatif et indéfini), *aliquis* / *aliquid*, *quisquam* / *quicquam*, *nemo*, *nihil*, *quispiam*.
+
+    **DET-3.** *qui* est `PRON` comme pronom relatif. Il est `DET` comme déterminant relatif ou interrogatif accordé à un nom (*quae res*, *quo die*, *qui uir?*, *quod facinus?*), sous le lemme *qui*.
+
+    **DET-4.** *unus* est `NUM` (`NumType=Card`), `nummod` avec un nom, quel que soit son sens (« un », « seul »).
+
+    **DET-5.** Relation. Un `DET` accordé à un nom en dépend en `det`. Un `DET` employé seul reçoit la relation de sa fonction : `nsubj`, `obj`, `obl`, `nmod`… Un `DET` attribut est la tête de la proposition ([COP-1](copula.md#regle)).
+
+**Tests.** Pour un lemme absent des listes : s'il peut s'accorder avec un nom et prendre la flexion pronominale (génitif en *-ius*, datif en *-i*), il est `DET`. Sinon, il est `ADJ` (*similis*, *magnus*).
+
+**Fondements.** Pinkster (I, § 3.8) oppose les pronoms personnels, qui ne s'emploient que seuls, aux autres pronoms. Ceux-ci ont « en commun le fait de pouvoir être employés seuls et comme déterminants », avec les mêmes formes à quelques exceptions près : *quis* / *qui*, *quid* / *quod*. Les possessifs se comportent comme des adjectifs (Pinkster, *ibid.*). UD les range parmi les `DET` quand ils déterminent un nom. La catégorie fixe par lemme est celle de CIRCSE (Sénèque), Perseus, ITTB et LLCT pour *hic* et *ille*. Elle est la seule à donner une étiquette constante sans interprétation. Les quantifiants (*omnis*, *multus*) sont `DET` dans tous les treebanks UD sauf PROIEL. Les formes distinctes *quis* / *qui* justifient DET-2 et DET-3.
+
+**Par rapport à adnotationes-latinae.** La norme est la même (décisions 16 et 17). Elle tranche deux points ouverts. *unus* est `NUM`. *qui* déterminant est `DET`, comme dans Perseus et LLCT, alors que la norme mettait *qui* en `PRON` dans tous les cas.
+
 ## En bref
 
 | Norme | *ille portus* (avec un nom) | *hoc impossibile est* (seul) | *is* seul (*nomen eius*) | *multus*, *totus* |

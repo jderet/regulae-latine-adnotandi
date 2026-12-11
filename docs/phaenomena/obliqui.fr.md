@@ -2,6 +2,30 @@
 
 *Abutere patientia nostra*, *obliuiscere caedis*, *parcere subiectis* : certains verbes régissent un autre cas que l'accusatif. Leur complément est un argument, au même titre qu'un objet direct, mais il n'en a pas la forme. UD réserve `obj` à l'objet direct (en latin, l'accusatif) et range les autres compléments parmi les obliques (`obl`), en les distinguant parfois par le sous-type `obl:arg`. Faut-il appeler ces compléments `obj`, `obl:arg` ou simplement `obl` ?
 
+## Règle
+
+!!! abstract "Norme"
+    **OBQ-1.** Seul l'objet à l'accusatif est `obj`. Un complément exigé par le verbe à un autre cas est `obl:arg`, qu'il soit à l'ablatif (*utor*, *fruor*, *potior*, *careo*, *egeo*, *abundo*), au génitif (*obliuiscor*, *memini*, *misereor*) ou au datif (*parco*, *noceo*, *impero*, *pareo*, *faueo*, *studeo*, *credo*, et les composés : *praesum*, *insto*).
+
+    **OBQ-2.** Le datif du destinataire des verbes à trois places (*do*, *dico*, *mitto*, *promitto*, *ostendo*) est `obl:arg`. `iobj` n'est pas employé en latin.
+
+    **OBQ-3.** Le datif libre (intérêt, éthique, jugement) est `obl`. Le datif de possession avec *sum* est le prédicat ([COP-1](copula.md#regle)).
+
+    **OBQ-4.** Le complément exigé par un adjectif à deux places est aussi `obl:arg` : *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*. Le génitif de quantité (*satis pecuniae*) est `nmod`.
+
+    **OBQ-5.** Le prix et la valeur (*magni aestimo*, *uendo decem denariis*) sont `obl:arg` des verbes d'estimation, de prix et d'achat.
+
+**Tests.** Un complément est exigé s'il remplit l'une de ces conditions :
+
+- le Lewis & Short ou Latin-VALLEX donne au verbe ou à l'adjectif cette construction, dans ce sens ;
+- ou, sans lui, le verbe change de sens ou devient incomplet (*utor* seul, *parco* seul).
+
+Sinon, le complément est `obl`. Un doute entre `obl:arg` et `obl` se règle par la liste de valence, et non par l'intuition.
+
+**Fondements.** Pinkster (I, § 4.23–4.36) traite ces compléments comme les objets de verbes à deux places qui régissent un autre cas que l'accusatif : datif (§ 4.24–4.25), ablatif (§ 4.28–4.32), génitif (§ 4.34–4.36). Il traite le destinataire comme le troisième argument des verbes à trois places (§ 4.52), et le complément de l'adjectif comme un argument (§ 4.92 : *dignus verberibus*). UD réserve `obj` à l'objet direct et range les autres arguments parmi les obliques. Le sous-type `obl:arg` est celui de CIRCSE, PROIEL, ITTB et UDante. Perseus met `obj` sur les ablatifs et les génitifs. C'est un reste de la relation `OBJ` du LDT, qui ne distinguait pas les cas, et la norme ne le suit pas.
+
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 21). Elle s'en écarte sur un point : les compléments des adjectifs, que la norme laissait en `obl` ou en `nmod`, sont ici `obl:arg` (OBQ-4).
+
 ## En bref
 
 | Norme | *utor*, *careo* + abl. | *obliuiscor* + gén. | *parco*, *impero* + dat. | Destinataire de *do*, *dico* |

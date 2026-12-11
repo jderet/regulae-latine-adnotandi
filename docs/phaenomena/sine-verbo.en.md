@@ -2,6 +2,31 @@
 
 *Omnia praeclara rara*, *hic Suebiae finis*, *paucis loricae*: Latin often leaves out *sum*, especially in historians' prose and in maxims. The clause then has neither a verb nor a copula. Should it be analysed as if *sum* were written, and which word is its head when the predicate is not a nominative adjective but a dative of possession, a genitive or an adverb of place?
 
+## Rule
+
+!!! abstract "Standard"
+    **SV-1.** A clause with no verb and no copula is analysed as if *sum* were written. The head is chosen by rule [COP-1](copula.md#rule). The predicate is the head, whatever its form: nominative, genitive, dative, ablative, prepositional phrase or adverb (*hic Suebiae finis*: *hic* head, *finis* `nsubj`). No empty node is added.
+
+    **SV-2.** If the missing verb is a full verb, the ellipsis rule applies (ELL-1). The verb may be written in a neighbouring member, or only suggested by the sense: *Petrus autem ad eam* ("went").
+
+    **SV-3.** A verbless clause made of a single phrase is the root of its sentence, with its dependents. This covers titles, addresses, dates and exclamations (*o tempora*).
+
+**Tests.**
+
+1. Missing *sum* or missing full verb: put *est* / *sunt* back. If the sentence keeps its meaning, apply SV-1. If it needs another verb (*ait*, *uenit*, *dedit*), apply SV-2.
+2. Which word is the predicate: put *est* back and apply [COP-1](copula.md#rule). The subject is the nominative that names what is being talked about.
+    - If an adjective and a noun agree (*rari excursus*), the adjective is the predicate.
+    - Between two nouns, the subject is the definite one: a proper noun, a pronoun, or a noun with a determiner.
+    - Failing that, the first noun is the predicate.
+
+**Grounds.**
+
+- Pinkster (I, § 4.96) describes nominal sentences as copular clauses in which the form of *sum* is not expressed.
+- UD adds no node for a missing copula, since the copula has no dependents.
+- CIRCSE applies this principle to every form of predicate, in Tacitus as in Seneca.
+
+**Compared with adnotationes-latinae.** The rule is the same (decision 68).
+
 ## At a glance
 
 | Standard | Head of *hic Suebiae finis* | Subject | What is missing |

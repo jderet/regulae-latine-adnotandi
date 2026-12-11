@@ -2,6 +2,30 @@
 
 *Possidens paelex domum*, *terribilem picea tectus caligine uultum*, *comminatus eiecit* : le participe s'accorde avec un nom, exprimé ou non, et décrit en même temps une circonstance de l'action. Est-il le dépendant du nom (épithète, `acl`) ou du verbe (apposé, prédicatif, `advcl`) ? Les treebanks latins répondent de façons très différentes, et ce point pèse lourd dans les scores : le participe est fréquent, et chaque désaccord est une erreur de tête.
 
+## Règle
+
+!!! abstract "Norme"
+    **PTC-1.** Un participe épithète restreint ou caractérise le nom indépendamment du temps de l'action principale (*possidens paelex*, *res gestae*, *tela fabricata*). Il dépend de son nom en `acl`, jamais en `amod`.
+
+    **PTC-2.** Un participe prédicatif (apposé) dit l'état ou l'action de son référent pendant l'action du verbe principal (*terribilem picea tectus caligine uultum*, *comminatus eiecit*, *quae hinc modo flens abiit*). Il dépend du verbe principal en `advcl:pred`, que le nom soit exprimé ou non.
+
+    **PTC-3.** Un participe dominant porte le sens principal du groupe, et ne peut pas être retiré sans changer ce qui est dit (*ab urbe condita*, *post Christum natum*, *occisus dictator*). Il est la tête du groupe, et le nom est son sujet (`nsubj:pass`). Le groupe prend la relation qu'aurait le nom : `obl` sous une préposition, `nsubj` en sujet.
+
+    **PTC-4.** Un participe substantivé prend la relation de sa fonction (`obj`, `nsubj`…). Pour sa catégorie et son lemme, voir [SUB-1](substantiuum.md#regle).
+
+    **PTC-5.** Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé qui a un article d'adjectif dans le Lewis & Short (*doctus*, *notus*, *tacitus*) et qui est employé dans ce sens. Il est alors `ADJ`, sous son propre lemme.
+
+**Tests**, à appliquer dans l'ordre :
+
+1. Peut-on remplacer le participe par une relative restrictive (« le … qui … ») sans changer qui est désigné, et le participe garde-t-il sa valeur hors du temps de l'action principale ? Si oui, on applique PTC-1.
+2. Peut-on le remplacer par une circonstancielle (« alors que / après que / parce que il … ») dont le sujet est le nom ? Si oui, on applique PTC-2.
+3. Si le participe s'accorde avec un nom qui n'est pas un argument de son verbe (génitif complément d'un nom, objet d'une préposition), on applique PTC-1.
+4. Si l'on reste dans le doute pour un participe accordé au sujet ou à l'objet, on applique PTC-2.
+
+**Fondements.** Pinkster (II, ch. 21) range le participe apposé parmi les prédicats secondaires (§ 21.1, ex. *flens abiit*). C'est un constituant facultatif, rapporté à un argument avec lequel il s'accorde, mais qui « n'est pas un attribut de ce constituant ». Il est valable au temps du verbe principal. Pinkster ajoute que l'analyse adverbiale ne convient pas toujours (§ 21.1). UD range le prédicatif facultatif (« depictive ») parmi les `advcl`. Le sous-type `advcl:pred` est celui de CIRCSE et d'UDante. Le rattachement au verbe est celui de PROIEL, qui distinguait déjà le prédicatif (`xadv`) de l'épithète (`atr`). Le participe dominant est décrit par Pinkster en II, § 15.132 et § 14.14.
+
+**Par rapport à adnotationes-latinae.** C'est le principal écart. CIRCSE et la norme adnotationes-latinae rattachent au nom, en `acl`, tout participe accordé à un nom exprimé, même en hyperbate. La norme proposée rattache au verbe le participe prédicatif (PTC-2), conformément à Pinkster et à UD. `advcl:pred` ne dépend donc plus de l'expression du nom. Le même participe reçoit la même analyse, que son nom soit écrit ou non.
+
 ## En bref
 
 | Norme | Participe accordé à un nom exprimé | Participe sans nom exprimé (*laetus uenit*) | Participe substantivé |

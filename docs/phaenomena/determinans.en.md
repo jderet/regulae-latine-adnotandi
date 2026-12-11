@@ -2,6 +2,43 @@
 
 *haec omnia comperi*, *ille portus*, *hoc impossibile est*, *curauit eos omnes*: the demonstratives (*hic*, *iste*, *ille*), the anaphoric *is*, *idem*, *ipse*, the indefinites and the quantifiers (*quidam*, *aliquis*, *omnis*, *nullus*, *alius*, *multus*, *totus*) are used either with a noun or alone. Pinkster (*Oxford Latin Syntax*, I, § 3.8) calls the first use "determiner" and the second "pronoun", but for him these are the same words, with the same forms. UD distinguishes `DET` and `PRON` and leaves each language to decide whether the category follows the word or the use. The Latin treebanks have made both choices.
 
+## Rule
+
+!!! abstract "Standard"
+    **DET-1.** The category depends on the lemma, not on the use. Lexemes that can stand alone or go with a noun are `DET` in both uses:
+
+    - demonstratives: *hic*, *iste*, *ille*;
+    - *is*, *idem*, *ipse*;
+    - pronominal adjectives: *alius*, *alter*, *uterque*, *neuter*, *ullus*, *nullus*, *solus*, *totus*, *unusquisque*;
+    - indefinites used as adjectives: *quidam*, *quisque*, *aliqui*, *quilibet*, *quiuis*;
+    - quantifiers: *omnis*, *cunctus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerique*;
+    - correlatives: *talis*, *tantus*, *qualis*, *quantus*, *tot*, *quot*;
+    - possessives: *meus*, *tuus*, *suus*, *noster*, *uester*.
+
+    **DET-2.** Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *quis* / *quid* (interrogative and indefinite), *aliquis* / *aliquid*, *quisquam* / *quicquam*, *nemo*, *nihil*, *quispiam*.
+
+    **DET-3.** *qui* is `PRON` as a relative pronoun. It is `DET` as a relative or interrogative determiner agreeing with a noun (*quae res*, *quo die*, *qui uir?*, *quod facinus?*), under the lemma *qui*.
+
+    **DET-4.** *unus* is `NUM` (`NumType=Card`), and `nummod` with a noun, whatever its sense ("one", "alone").
+
+    **DET-5.** Relations:
+
+    - a `DET` agreeing with a noun depends on it as `det`;
+    - a `DET` standing alone takes the relation of its function: `nsubj`, `obj`, `obl`, `nmod`…;
+    - a predicative `DET` heads the clause ([COP-1](copula.md#rule)).
+
+**Tests.** For a lemma missing from the lists, check two things: can it agree with a noun, and does it take pronominal inflection (genitive in *-ius*, dative in *-i*)? If so, it is `DET`. Otherwise it is `ADJ` (*similis*, *magnus*).
+
+**Grounds.**
+
+- Pinkster (I, § 3.8) contrasts personal pronouns, which can only stand alone, with the other pronouns. These "have in common the fact that they can be used both independently and as determiners", with the same forms apart from a few exceptions: *quis* / *qui*, *quid* / *quod*.
+- Possessives behave like adjectives (*ibid.*). UD classes them as `DET` when they determine a noun.
+- A fixed category per lemma is what CIRCSE (Seneca), Perseus, ITTB and LLCT do for *hic* and *ille*. It is the only option that gives a constant tag without interpretation.
+- Quantifiers (*omnis*, *multus*) are `DET` in every UD treebank except PROIEL.
+- The distinct forms *quis* / *qui* justify DET-2 and DET-3.
+
+**Compared with adnotationes-latinae.** The rule is the same (decisions 16 and 17). It settles two open points. *unus* is `NUM`. Determiner *qui* is `DET`, as in Perseus and LLCT, whereas the norm put *qui* in `PRON` in every case.
+
 ## At a glance
 
 | Standard | *ille portus* (with a noun) | *hoc impossibile est* (alone) | *is* alone (*nomen eius*) | *multus*, *totus* |

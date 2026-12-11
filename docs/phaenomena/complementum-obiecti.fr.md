@@ -2,6 +2,29 @@
 
 *consulem eum creant*, *te felicem puto*, *irritum facitis praeceptum*, *quod ipsi glesum uocant* : avec les verbes qui signifient faire, rendre, élire, estimer, appeler, un second accusatif dit ce que devient ou ce qu'est l'objet. Pinkster (*Oxford Latin Syntax*, I, § 4.87) en fait un troisième argument du verbe, l'« object complement », et non un prédicatif libre. Au passif, l'objet devient sujet et l'attribut passe au nominatif (*consul creatur*, *dicitur deus optimus*). UD donne ici une règle nette : l'attribut obligatoire est `xcomp` du verbe, l'objet `obj`. Les treebanks la suivent presque tous ; reste à savoir où passe la frontière avec le prédicatif libre et avec l'infinitive sans *esse*.
 
+## Règle
+
+!!! abstract "Norme"
+    **OC-1.** Avec les verbes qui signifient faire, rendre, élire, désigner, estimer, tenir pour, appeler, l'objet est `obj`. Le second accusatif, qui dit ce qu'est ou ce que devient l'objet, est `xcomp` du verbe. C'est le cas pour *facio*, *efficio*, *reddo*, *creo*, *declaro*, *eligo*, *puto*, *existimo*, *duco*, *iudico*, *habeo*, *appello*, *uoco*, *nomino*, *dico*, *praesto*, *praebeo*. Exemples : *consulem eum creant*, *te felicem puto*, *irritum facitis praeceptum*.
+
+    **OC-2.** L'attribut de l'objet n'est jamais `advcl:pred`, même avec *reddo*, *praesto* et *habeo*.
+
+    **OC-3.** Au passif, l'ancien objet est `nsubj:pass` et l'attribut est `xcomp` (*consul creatur*, *dicitur deus optimus*).
+
+    **OC-4.** Avec les verbes d'opinion :
+
+    - sans *esse* (*te felicem puto*), on a `obj` + `xcomp` ;
+    - avec *esse* (*te felicem esse puto*), c'est une infinitive : *felicem* est tête et `ccomp`, *te* `nsubj`, *esse* `cop` ;
+    - avec un participe parfait passif sans *esse* (*urbem captam puto*), on applique encore `obj` + `xcomp`.
+
+    **OC-5.** Un attribut introduit par *pro* ou *tamquam* (*pro hoste habere*) est encore `xcomp`. *pro* est son `case`.
+
+**Tests.** Attribut de l'objet ou prédicatif libre : si on supprime le second accusatif et que le verbe change de sens (*reddo* « rendre » → « restituer » ; *facio* « rendre » → « faire »), on applique OC-1. Si le sens reste le même, c'est un prédicatif libre ([PRD-1](praedicatiuum.md#regle)).
+
+**Fondements.** Pinkster (I, § 4.87–4.89) fait de l'attribut de l'objet un troisième argument du verbe (« object complement »). Il note l'ambiguïté avec l'infinitive sans *esse* après *puto* (§ 4.87). La catégorie qui peut être attribut de l'objet est donnée au tableau 9.7 (§ 9.20). UD rend l'attribut obligatoire par `xcomp` (page `xcomp` : *I consider her honest*). C'est l'analyse de tous les treebanks UD, CIRCSE compris dans 17 cas sur 21. La présence de *esse* est le critère formel qui sépare l'attribut de l'objet de l'infinitive (OC-4).
+
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 28). Elle exclut en plus `advcl:pred`, que CIRCSE emploie 4 fois avec *reddo*, *praesto* et *habeo*.
+
 ## En bref
 
 | Norme | *me desomnem facere* | Au passif (*Casa noua dicitur*) | *te felicem puto* |

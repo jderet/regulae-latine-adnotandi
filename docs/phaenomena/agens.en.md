@@ -2,6 +2,30 @@
 
 *a nemine iudicatur*, *uentis agitata*, *mihi faciendum est*: whoever or whatever performs the action of a passive verb is expressed by *a/ab* with the ablative, by the bare ablative for a force or a thing, and by the dative with the gerundive. UD offers the `obl:agent` subtype, which not every treebank uses. The question is which of these three constructions it covers.
 
+## Rule
+
+!!! abstract "Standard"
+    **AG-1.** An *a/ab* + ablative complement of a passive verb is `obl:agent` if it names the entity that would be the subject of the active verb (*a me factum*, *a Caesare uictus*). *a/ab* is `case`.
+
+    **AG-2.** The dative of agent is `obl:agent`, with the gerundive (*mihi faciendum est*) and with the perfect passive (*mihi consilium captum est*).
+
+    **AG-3.** The bare ablative of a thing that acts, whether cause or means, is `obl`, even under a passive: *uentis agitata*, *iugo premitur*, *fame interierunt*.
+
+    **AG-4.** Origin after *natus*, *ortus* or *genitus* (*Ioue natus*, *ab Hercule ortus*) is `obl`. Separation in *a/ab* under a passive (*a Sarmatis separatur*) is `obl` or `obl:lmod` ([LT-1](loca-tempora.md#rule)).
+
+**Tests.** Turn the sentence into the active. If the complement becomes the subject (*Caesar uicit*), apply AG-1 or AG-2. Otherwise, apply AG-3 or AG-4. A bare ablative is never `obl:agent`, even when it names a person.
+
+**Grounds.**
+
+- Pinkster (I, § 5.8) contrasts two markings:
+    - the agent, marked by *ab* + ablative and, with restrictions, by the dative;
+    - the cause, marked by the bare ablative: *ventisque fluctibusque iactatae*, *interierint fame*.
+- For him, origin (*natus*) belongs with verbs of descent (I, § 4.45).
+- UD offers the subtype `obl:agent` for the agent of a passive.
+- PROIEL and ITTB reserve it for *a/ab* (and the dative), and so follow Pinkster's distinction.
+
+**Compared with adnotationes-latinae.** The rule is the same for AG-1 and AG-2 (decision 34). It departs from the norm for AG-3 and AG-4. CIRCSE and decision 105 give `obl:agent` to the ablative of a force and to the parent after *natus*. The proposed standard follows Pinkster: the bare ablative is a cause (`obl`). This is also a formal criterion, whereas the line between force and instrument depended on meaning.
+
 ## At a glance
 
 | Standard | *a me factum* | *uentis agitata* (force) | *mihi faciendum est* |

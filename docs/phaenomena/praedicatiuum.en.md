@@ -2,6 +2,33 @@
 
 *Laetus uenit*, *nudus asto*, *satis uiuus peruenero*, *abeunt securi domum*: the adjective agrees with the subject (or object), but says what state it is in at the time of the action. It is neither an attribute nor the complement of a verb of being (*fio*, *uideor*). UD has no relation of its own for this free predicative: should it attach to the verb or to the noun, as `xcomp`, as `advcl`, or with the `advcl:pred` subtype?
 
+## Rule
+
+!!! abstract "Standard"
+    **PRD-1.** An adjective, noun or quantifier used as a (free) secondary predicate states the condition of its referent during the action of the main verb. It depends on that verb as `advcl:pred`: *laetus uenit*, *nudus asto*, *abeunt securi domum*, *quaestorem consul ornaram*, *quos omnes uicit*. It never depends on the noun.
+
+    **PRD-2.** The complement of a copular verb other than *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*) is obligatory. It depends on the verb as `xcomp`.
+
+    **PRD-3.** The object complement is `xcomp` ([OC-1](complementum-obiecti.md#rule)).
+
+**Tests**, applied in order:
+
+1. Secondary predicate or attribute? Set the adjective apart in a clause "and he was … at that moment". If the statement keeps its meaning, it is a secondary predicate (PRD-1). If the adjective identifies the referent, it is an attribute (`amod`).
+2. Secondary predicate or adverb? An agreeing adjective is a predicate (PRD-1), even when English renders it with an adverb (*laetus* "gladly").
+3. Secondary predicate or apposition? A noun limited to the time of the action (*consul*, "when I was consul") is a predicate (PRD-1). A noun that identifies the referent permanently is an apposition (`appos`).
+4. Optional or obligatory? If removing the word changes the meaning of the verb (*fit*, *uidetur*), apply PRD-2. Otherwise, apply PRD-1.
+
+**Grounds.**
+
+- Pinkster (II, ch. 21) defines the secondary predicate as an optional constituent that agrees with an argument without being its attribute. It holds at the time of the main verb (§ 21.1: *maesti… se receperunt*, *quos omnes vicit*, *quaestorem consul ornaram*).
+- He distinguishes it from the adverb (§ 21.20) and from apposition (§ 21.19).
+- For Pinkster, no relation of meaning links the secondary predicate to the verb. The standard still attaches it to the verb, for two reasons:
+    - UD has no double attachment in the basic tree;
+    - the verb is the only head that gives the same tree whether the noun is expressed or not.
+- Pinkster contrasts this optional constituent with the obligatory complements of copular verbs (I, § 4.97) and the object complement (I, § 4.87). This is UD's distinction between `advcl` and `xcomp`.
+
+**Compared with adnotationes-latinae.** The rule is the same (decisions 25 and 28). This page adds nominal and quantifier predicates, and the tests.
+
 ## At a glance
 
 | Standard | *nudus asto* | Attachment | Complement of a verb of being (*fit nudus*) |

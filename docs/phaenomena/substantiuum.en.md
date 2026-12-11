@@ -2,6 +2,25 @@
 
 *Omnia haec mala* "all these evils", *uidit ferum* "he saw the beast", *iussa perferre* "to carry out the orders", *coniugis, nati, patris* "of the son": an adjective or participle used on its own stands for a noun. The dictionary often gives it an entry of its own (*malum*, *fera*, *iussum*, *natus*), sometimes a mere cross-reference (*mălum, i, v. malus*). Should it be annotated as a noun, under that lemma, or as the adjective or verb it comes from?
 
+## Rule
+
+!!! abstract "Standard"
+    **SUB-1.** An adjective or participle used as a noun is `NOUN`, under the noun's lemma, if Lewis & Short has a noun entry for that sense. A bare cross-reference is enough (*mălum, i, v. malus*). Examples: *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* "son", *amicus*, *uicinus*, *superi*.
+
+    **SUB-2.** Otherwise it keeps the category (`ADJ`, `VERB` or `DET`) and the lemma of the adjective or verb. It takes the relation of its function (`nsubj`, `obj`, `obl`…): *fortes fortuna adiuuat*, *mortales*, *omnia*.
+
+    **SUB-3.** Pronominal plurals (*omnia*, *omnes*, *multa*, *pauca*, *cetera*) fall under SUB-2. They are `DET`, under *omnis*, *multus*, *paucus*, *ceterus* ([DET-1](determinans.md#rule)), and never `NOUN`.
+
+**Tests.** Open the Lewis & Short article. If a noun entry matches the sense of the passage, apply SUB-1. If there is only the adjective, or if the passage does not have the sense of the noun entry, apply SUB-2. For example, *mala* "bad things" does not match the entry *malum* "misfortune".
+
+**Grounds.**
+
+- Pinkster (I, § 3.5) describes the "substantively used" adjective. Its number and case no longer depend on agreement, and its gender refers to sex or to generic reference. It is a use of the adjective, which remains an adjective (although *vicinus* in his example (b) is a lexicalized noun).
+- The standard separates the two cases with an external, checkable criterion: the dictionary entry. A lexicalized noun is `NOUN`; an occasional use stays `ADJ`.
+- CIRCSE, ITTB and LLCT follow the dictionary (86 to 94 % `NOUN`). The rule departs from them only for occasional uses, which it leaves in the adjective's category, as Perseus and PROIEL do.
+
+**Compared with adnotationes-latinae.** The rule is the same (decision 11). It adds the sense condition (the passage must have the sense of the noun entry) and the case of pronominal plurals.
+
 ## At a glance
 
 | Standard | Part of speech | Lemma |

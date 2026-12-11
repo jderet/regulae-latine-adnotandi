@@ -2,6 +2,31 @@
 
 *maior quam frater*, *maior fratre*, *magis amat quam timet* : le second terme d'une comparaison d'inégalité s'introduit par *quam* ou se met à l'ablatif. Pinkster (*Oxford Latin Syntax*, II, § 14.1 et ch. 20) souligne que ce second terme n'est presque jamais une proposition complète : la comparaison porte sur deux constituants d'une même proposition, à la manière d'une coordination. UD laisse le latin choisir. Les sous-types latins `obl:cmp` et `advcl:cmp` existent, mais les treebanks ne s'accordent ni sur leur emploi, ni sur la catégorie de *quam*, ni sur le mot auquel le second terme se rattache.
 
+## Règle
+
+!!! abstract "Norme"
+    **CMP-1.** *quam* est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *idem*, *aeque*, *par*, *similis*, *contra*.
+
+    **CMP-2.** Un second terme sans verbe est `obl:cmp`, qu'il soit un nominal (nom, pronom, adjectif substantivé) ou un groupe prépositionnel : *melior quam reditus*, *plus quam semel*. Il garde le cas qu'il aurait dans la proposition. Les mots qui en dépendent lui restent rattachés. Pas d'`orphan`.
+
+    **CMP-3.** Un second terme qui contient un verbe (fini, infinitif ou participe) est `advcl:cmp` : *maior quam putabam*. Il en va de même d'un second terme sans verbe qui garde deux constituants qui seraient chacun dépendants du verbe : *plus Caesar quam Pompeius equitibus ualebat* donne `advcl:cmp`, avec le premier reste promu et les autres en `orphan` ([ELL-1](ellipsis.md#regle)).
+
+    **CMP-4.** L'ablatif de comparaison (*bove latior*, *luce clarius*) est `obl:cmp` du comparatif.
+
+    **CMP-5.** Le second terme se rattache au mot qui porte le degré :
+
+    - le comparatif synthétique (*melior*, *latius*) ;
+    - avec *magis*, *plus*, *minus*, *potius*, le mot que cet adverbe modifie (*magis idoneus quam…* : terme sous *idoneus*) ;
+    - avec *malo*, *praestat*, *prius*, *ante*, le verbe ou l'adverbe lui-même.
+
+    **CMP-6.** La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif. Elle n'est pas `obl:cmp`.
+
+**Tests.** Un second terme sans verbe qui pourrait être un sujet ou un objet (*quam Pompeius*) reste un seul terme, donc CMP-2. On ne recrée pas de proposition. CMP-3 ne s'applique que si au moins deux constituants subsistent.
+
+**Fondements.** Pinkster (II, ch. 20 ; § 14.1 (iii)) décrit la comparaison de degré comme une relation « entre deux constituants à l'intérieur de la même proposition ». Elle ressemble à la coordination, et le verbe est rarement exprimé après *quam* (§ 20.5). *atque* sert après les expressions d'identité et de différence (§ 20.6). L'ablatif de comparaison est réservé, pour l'essentiel, aux adjectifs et aux adverbes comparatifs (§ 20.7). Un terme seul n'est donc pas une proposition réduite : `obl:cmp`, et non `advcl:cmp`. UD rattache le second terme au mot qui porte le degré (en anglais, *than John* dépend de *taller*, et non de *more*). Le sous-type `obl:cmp` est celui de CIRCSE et d'UDante pour l'ablatif.
+
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 33). Elle précise le rattachement après *magis* (CMP-5), sur lequel CIRCSE (sur le verbe) et Perseus (sur le comparatif) divergent, et le seuil de la proposition elliptique (CMP-3).
+
 ## En bref
 
 | Norme | *bove latior* (ablatif) | *melior quam reditus* (nom) | *magis … quam* (adverbe) |

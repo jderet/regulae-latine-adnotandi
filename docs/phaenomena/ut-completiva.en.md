@@ -2,6 +2,33 @@
 
 *Rogabat eum ut daemonium eiceret*, *decreuit ne quid res publica detrimenti caperet*, *timui ne… descenderet*: after verbs of asking, ordering, striving and fearing, a clause with *ut* or *ne* and the subjunctive states what is asked, ordered or feared. It stands in place of an object, like the infinitive after *iubeo*; but it has the form of a purpose clause (*ut* + subjunctive), which UD classes among adverbial clauses. Is it `ccomp` or `advcl`?
 
+## Rule
+
+!!! abstract "Standard"
+    **UT-1.** A clause in *ut*, *ne*, *ut non* or *quominus* with the subjunctive is `ccomp` of the verb whose argument it is, or `csubj` if it is the subject. *ut* / *ne* is `SCONJ` `mark`. This applies to verbs of:
+
+    - asking, ordering, advising and striving (*rogo*, *oro*, *impero*, *hortor*, *curo*, *operam do*, *decerno*);
+    - fearing (*timeo ne*, *uereor ut*);
+    - hindering (*impedio*, *obsto quominus*);
+    - bringing about (*facio*, *efficio*, *committo ut*);
+    - and to impersonal verbs of happening (*accidit*, *fit*, *sequitur ut*: `csubj`).
+
+    **UT-2.** An adverbial purpose or result clause is `advcl`. No verb requires it (*uenit ut uideret*; *tanta uis fuit ut…*).
+
+    **UT-3.** An *ut* clause that complements a noun (*spes ut…*, *consilium ne…*) is `acl`.
+
+**Tests.** Replace the clause with *id* or *hoc*. If the verb can take that object (*id rogo*, *id timeo*, *id efficio*), apply UT-1. If the clause answers "in order to do what?" and the verb is complete without it, apply UT-2.
+
+**Grounds.**
+
+- Pinkster (II, § 15.64) calls these "finite imperative argument clauses". He says that the *ne* clause after *dico* "functions as the object of the verb".
+- He treats *ne* clauses after verbs of fearing as declarative argument clauses (II, § 15.4 ff.). So are *ut* clauses after *committo*, *efficio* and *accidit*.
+- Adverbial purpose and result clauses are satellites (ch. 16).
+- UD's distinction (`ccomp` for an argument, `advcl` for an adjunct) matches Pinkster's exactly.
+- PROIEL (83 %) and LLCT (76 %) follow it. CIRCSE annotates by form and makes these clauses `advcl`.
+
+**Compared with adnotationes-latinae.** The rule is the same. It settles, against CIRCSE, the question the norm left open.
+
 ## At a glance
 
 | Standard | *rogo ut*, *impero ut*, *timeo ne* | Purpose clause (*uenit ut uideret*) |

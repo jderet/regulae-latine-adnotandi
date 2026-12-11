@@ -2,6 +2,45 @@
 
 *in Italia*, *Romam uenit*, *domi manet*, *eo die*, *multos annos regnauit*, *ibi*, *tum*: place and time are expressed by a prepositional phrase, by a bare case (locative, accusative of direction, ablative of time, accusative of duration) or by an adverb. Pinkster (*Oxford Latin Syntax*, I, ch. 10) classes them as adjuncts, noting that after a verb of motion it is not always clear whether the direction is an adjunct or an argument (§ 10.7). For Latin, UD offers four subtypes: `obl:lmod` and `obl:tmod` for nouns, `advmod:lmod` and `advmod:tmod` for adverbs. The treebanks use them very unevenly, and do not agree on the relation of the accusative of direction.
 
+## Rule
+
+!!! abstract "Standard"
+    **LT-1.** A place expression in the literal sense is `obl:lmod`, with or without a preposition:
+
+    - position (*in Italia*);
+    - direction (*in urbem*, *Romam*, *domum*, *rus*);
+    - origin (*ex urbe*, *Roma*, *domo*);
+    - route (*per agros*, *ea uia*).
+
+    The locative (*Romae*, *domi*, *ruri*, *humi*) is also `obl:lmod`, with `Case=Loc`.
+
+    **LT-2.** A time expression is `obl:tmod`, with or without a preposition: point in time (*eo die*, *hieme*, *in tempore*), duration (*tres annos*, *per triennium*), time within which (*paucis diebus*).
+
+    **LT-3.** Place adverbs (*ibi*, *hic*, *illuc*, *inde*, *ubi*) are `advmod:lmod`. Time adverbs (*tum*, *nunc*, *iam*, *postea*, *semper*, *cotidie*) are `advmod:tmod`. Both lists are closed; see the adnotationes-latinae norm.
+
+    **LT-4.** A figurative place (*in eo errore*; *ex eo* meaning "as a result") is `obl`, with `LocFig=Yes` in MISC.
+
+    **LT-5.** These subtypes also apply when the verb requires the place (*eo Romam*, *habito Romae*, *uenio ex urbe*). Direction is never `obj`, even without a preposition.
+
+    **LT-6.** A place or time that is the predicate of *sum* heads the clause ([COP-1](copula.md#rule)). It therefore has no `obl` relation.
+
+**Tests.**
+
+1. Literal or figurative place? Replace the expression with *ibi* / *eo* / *inde*. If the spatial sense survives, apply LT-1. Otherwise, apply LT-4.
+2. Time or another ablative? The ablative of a time noun (*die*, *nocte*, *anno*, *hora*, *aetate*, *bello* "in wartime") answers "when?". It is `obl:tmod`, unless the verb governs it ([OBQ-1](obliqui.md#rule)).
+3. Accusative of duration or object? A time accusative with a numeral or quantifier (*tres annos*, *multos dies*) is `obl:tmod`. Without one, after a transitive verb, it is an object (*noctes exercet*).
+
+**Grounds.**
+
+- Pinkster (I, ch. 10) treats place and time expressions together, whether they are arguments or satellites.
+- Direction and origin can be arguments (§ 10.7; I, § 4.41–4.45).
+- The bare accusative of *domus*, *rus* and town names marks direction (§ 10.8, § 10.17). The locative marks position (§ 10.4).
+- The ablative marks time (§ 10.28), the accusative extent (§ 10.32).
+- Nothing in Pinkster makes *Romam* an object: direction without a preposition has the same function as *in urbem*.
+- The subtypes `obl:lmod`, `obl:tmod`, `advmod:lmod` and `advmod:tmod` are UD's for Latin. CIRCSE, UDante and ITTB use them.
+
+**Compared with adnotationes-latinae.** The rule is the same (decision 37). It extends `obl:lmod` to town names, origin and route, and `obl:tmod` to the accusative of duration. These points were open in the norm.
+
 ## At a glance
 
 | Standard | *in Italia*, *Romae* (place) | *eo die* (time) | *Romam*, *domum* (direction) | *ibi*, *tum* (adverbs) |

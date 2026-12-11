@@ -2,6 +2,23 @@
 
 *pater eius*, *in synagoga eorum*, *patrimonium illius* : le latin n'a pas de possessif non réfléchi de la troisième personne. Pour dire « son, leur », il emploie le génitif d'un démonstratif, qui ne s'accorde pas avec le nom. *suus*, *meus*, *noster* sont au contraire des adjectifs accordés, que tous les treebanks rattachent en `det`. Le génitif *eius* est-il un déterminant possessif (`det`) ou un complément du nom au génitif (`nmod`) ?
 
+## Règle
+
+!!! abstract "Norme"
+    **POS-1.** Un génitif non accordé de *is*, *ille*, *hic*, *ipse* ou *idem* complément d'un nom est `nmod` : *pater eius*, *in synagoga eorum*, *patrimonium illius*. La catégorie reste `DET`, selon [DET-1](determinans.md#regle).
+
+    **POS-2.** Un possessif accordé (*meus*, *tuus*, *suus*, *noster*, *uester*) est `DET` `det` de son nom.
+
+    **POS-3.** Un démonstratif accordé au génitif avec un nom au génitif (*huius rei*, *eius belli*) est `det`.
+
+    **POS-4.** Un possessif employé seul (*suos*, *meis* : « les siens », « les miens ») garde son lemme (*suus*, *meus*) et sa catégorie (`DET`). Il prend la relation de sa fonction.
+
+**Tests.** On regarde l'accord. Si le génitif s'accorde avec le nom en cas, genre et nombre, on applique POS-3. Sinon, on applique POS-1. Dans *eius modi*, les deux mots sont au génitif et s'accordent : POS-3.
+
+**Fondements.** Pinkster (I, § 3.8) sépare les adjectifs possessifs, qui s'accordent, des pronoms et déterminants. Le génitif *eius* n'est pas un possessif mais le génitif d'un pronom : il fonctionne comme un génitif complément du nom, sans accord. Pour UD, un nominal au génitif qui complète un nom est `nmod` ; `det` suppose une relation de détermination, que l'accord signale en latin. C'est l'analyse de CIRCSE (14 sur 17), Perseus (79 sur 79), ITTB (99 %) et UDante (91 %). PROIEL fait de *eius* un `det` : c'est un effet de la conversion de son `atr`.
+
+**Par rapport à adnotationes-latinae.** La norme fixait la catégorie (`DET`) mais pas la relation. POS-1 tranche pour `nmod`, comme CIRCSE. POS-4 suit la décision 101.
+
 ## En bref
 
 | Norme | *pater eius* | Catégorie de *is* | *pater suus* |

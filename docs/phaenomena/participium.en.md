@@ -2,6 +2,37 @@
 
 *Possidens paelex domum*, *terribilem picea tectus caligine uultum*, *comminatus eiecit*: a participle agrees with a noun, expressed or not, and at the same time describes a circumstance of the action. Does it depend on the noun (attributive, `acl`) or on the verb (appositive, predicative, `advcl`)? Latin treebanks answer in very different ways, and the point weighs heavily on scores: participles are frequent, and each disagreement is a head error.
 
+## Rule
+
+!!! abstract "Standard"
+    **PTC-1.** An attributive participle restricts or characterizes its noun independently of the time of the main action (*possidens paelex*, *res gestae*, *tela fabricata*). It depends on the noun as `acl`, never `amod`.
+
+    **PTC-2.** A predicative (appositive) participle states the condition or action of its referent during the action of the main verb (*terribilem picea tectus caligine uultum*, *comminatus eiecit*, *quae hinc modo flens abiit*). It depends on the main verb as `advcl:pred`, whether or not the noun is expressed.
+
+    **PTC-3.** A dominant participle carries the main content of the group and cannot be removed without changing what is said (*ab urbe condita*, *post Christum natum*, *occisus dictator*). It heads the group, and the noun is its subject (`nsubj:pass`). The group takes the relation the noun would have: `obl` under a preposition, `nsubj` as subject.
+
+    **PTC-4.** A substantivized participle takes the relation of its function (`obj`, `nsubj`…). For its category and lemma, see [SUB-1](substantiuum.md#rule).
+
+    **PTC-5.** Participles are `VERB`, with the verb's lemma. The exception is a lexicalized participle used in the sense of an adjective entry in Lewis & Short (*doctus*, *notus*, *tacitus*). It is then `ADJ`, under its own lemma.
+
+**Tests**, applied in order:
+
+1. Can the participle be replaced by a restrictive relative clause ("the … who …") without changing who is meant, and does it hold outside the time of the main action? If so, apply PTC-1.
+2. Can it be replaced by an adverbial clause ("while / after / because he …") whose subject is the noun? If so, apply PTC-2.
+3. If the participle agrees with a noun that is not an argument of its verb (a genitive dependent of a noun, the object of a preposition), apply PTC-1.
+4. If doubt remains for a participle agreeing with the subject or object, apply PTC-2.
+
+**Grounds.**
+
+- Pinkster (II, ch. 21) counts the appositive participle among secondary predicates (§ 21.1, ex. *flens abiit*). It is an optional constituent, related to an argument it agrees with, but "it is not an attribute of that constituent". It holds at the time of the main verb.
+- He also notes that an adverbial analysis does not always fit (§ 21.1).
+- UD classes optional depictives as `advcl`.
+- The subtype `advcl:pred` is the one used by CIRCSE and UDante.
+- Attachment to the verb follows PROIEL, whose native format already separated the predicative (`xadv`) from the attribute (`atr`).
+- The dominant participle is described by Pinkster in II, § 15.132 and § 14.14.
+
+**Compared with adnotationes-latinae.** This is the main departure. CIRCSE and the adnotationes-latinae norm attach to the noun, as `acl`, any participle agreeing with an expressed noun, even in hyperbaton. The proposed standard attaches the predicative participle to the verb (PTC-2), following Pinkster and UD. `advcl:pred` therefore no longer depends on whether the noun is expressed. The same participle gets the same analysis whether its noun is written or not.
+
 ## At a glance
 
 | Standard | Participle agreeing with an expressed noun | Participle with no expressed noun (*laetus uenit*) | Substantivised participle |

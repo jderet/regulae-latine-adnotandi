@@ -2,6 +2,36 @@
 
 *consulem eum creant*, *te felicem puto*, *irritum facitis praeceptum*, *quod ipsi glesum uocant*: with verbs meaning to make, render, elect, consider or call, a second accusative says what the object becomes or is. Pinkster (*Oxford Latin Syntax*, I, § 4.87) treats it as a third argument of the verb, the "object complement", not as a free predicative. In the passive, the object becomes the subject and the complement goes into the nominative (*consul creatur*, *dicitur deus optimus*). Here UD has a clear rule: the obligatory complement is `xcomp` of the verb, the object `obj`. Nearly all treebanks follow it; the question is where the line runs with the free predicative and with the accusative and infinitive without *esse*.
 
+## Rule
+
+!!! abstract "Standard"
+    **OC-1.** With verbs meaning make, render, elect, appoint, consider, regard as or call, the object is `obj`. The second accusative, which states what the object is or becomes, is `xcomp` of the verb. This covers *facio*, *efficio*, *reddo*, *creo*, *declaro*, *eligo*, *puto*, *existimo*, *duco*, *iudico*, *habeo*, *appello*, *uoco*, *nomino*, *dico*, *praesto* and *praebeo*. Examples: *consulem eum creant*, *te felicem puto*, *irritum facitis praeceptum*.
+
+    **OC-2.** The object complement is never `advcl:pred`, not even with *reddo*, *praesto* and *habeo*.
+
+    **OC-3.** In the passive, the former object is `nsubj:pass` and the complement is `xcomp` (*consul creatur*, *dicitur deus optimus*).
+
+    **OC-4.** With verbs of opinion:
+
+    - without *esse* (*te felicem puto*): `obj` + `xcomp`;
+    - with *esse* (*te felicem esse puto*), the clause is an AcI: *felicem* is the head and `ccomp`, *te* `nsubj`, *esse* `cop`;
+    - with a perfect passive participle and no *esse* (*urbem captam puto*): still `obj` + `xcomp`.
+
+    **OC-5.** A complement introduced by *pro* or *tamquam* (*pro hoste habere*) is still `xcomp`, with *pro* as its `case`.
+
+**Tests.** Object complement or free predicative? Remove the second accusative. If the meaning of the verb changes (*reddo* "render" → "give back"; *facio* "make (into)" → "do"), apply OC-1. If it does not, the word is a free predicative ([PRD-1](praedicatiuum.md#rule)).
+
+**Grounds.**
+
+- Pinkster (I, § 4.87–4.89) treats the object complement as a third argument of the verb.
+- He notes the ambiguity with an AcI without *esse* after *puto* (§ 4.87).
+- Table 9.7 (§ 9.20) lists the categories that can be object complements.
+- UD encodes the obligatory complement as `xcomp` (page `xcomp`: *I consider her honest*).
+- Every UD treebank follows this analysis, CIRCSE included in 17 cases out of 21.
+- The presence of *esse* is the formal criterion that separates the object complement from the AcI (OC-4).
+
+**Compared with adnotationes-latinae.** The rule is the same (decision 28). It also rules out `advcl:pred`, which CIRCSE uses 4 times with *reddo*, *praesto* and *habeo*.
+
 ## At a glance
 
 | Standard | *me desomnem facere* | In the passive (*Casa noua dicitur*) | *te felicem puto* |

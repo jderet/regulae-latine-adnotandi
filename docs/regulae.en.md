@@ -1,0 +1,205 @@
+# Annotation rules
+
+This page gathers the rules of the standard proposed by this site. Each rule is written out, with its tests and its grounds, in the "Rule" section of its page. Only the statement is repeated here, without the lists, tests and grounds, with a link to the page.
+
+## Principles
+
+The standard aims to give **a single analysis** to every construction, leaving the annotator no choice. Its rules are set in this order:
+
+1. **UD's general guidelines.** They set the frame: the content word is the head, the copula and function words are dependents, a clausal argument is `ccomp`/`xcomp` and an adjunct clause `advcl`. The standard never departs from them.
+2. **Pinkster's analysis** (*The Oxford Latin Syntax*, 2015 and 2021). Where UD leaves a choice, the rule follows Pinkster's description of the construction, in particular his distinctions between argument and satellite, between obligatory complement and secondary predicate, and between adnominal and autonomous relative clauses. Each page cites the section.
+3. **Majority treebank practice.** Where Pinkster does not settle the annotation, or where his distinction cannot be expressed in UD, the rule follows the majority of the six UD treebanks. The figures are given on each page.
+4. **A formal criterion.** Where a distinction could only be drawn on meaning, the rule replaces it with a formal test: case, voice, agreement, the edition's punctuation, the dictionary entry. The test is given under the rule.
+
+## Departures from the adnotationes-latinae norm
+
+Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on five points, each time to follow Pinkster:
+
+- **Appositive participle** ([PTC-2](phaenomena/participium.md#rule)): attached to the verb as `advcl:pred`, not to the noun as `acl`.
+- **Bare ablative of a force** and origin after *natus* ([AG-3, AG-4](phaenomena/agens.md#rule)): `obl`, not `obl:agent`.
+- **Complement of an adjective** (*dignus*, *plenus*, *cupidus*) ([OBQ-4](phaenomena/obliqui.md#rule)): `obl:arg`.
+- **Determiner *qui*** ([DET-3](phaenomena/determinans.md#rule)): `DET`, not `PRON`.
+- **Object complement** ([OC-2](phaenomena/complementum-obiecti.md#rule)): never `advcl:pred`.
+
+## Rules by page
+
+### [Copula: *sum*](phaenomena/copula.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [COP-1](phaenomena/copula.md#rule) | *sum* (UPOS `AUX`, lemma *sum*) is `cop` whenever it has a predicate. The predicate is the head of the clause. It carries the subject (`nsubj`), the negation, the adjuncts and the clause's own relation in the sentence. The predicate may be: |
+| [COP-2](phaenomena/copula.md#rule) | *sum* is the head (still `AUX`) only when it has no predicate at all. This is the existential use: *fuit olim senex*, *est deus*, *sunt qui dicant*. A time adjunct (*olim*) does not count as a predicate. |
+| [COP-3](phaenomena/copula.md#rule) | Auxiliary *sum*. It is `aux:pass` in the perfect passive (*laudatus est*) and in the obligative periphrasis (*delenda est*). It is `aux` in the perfect of deponents (*locutus est*) and in the periphrastic future (*facturus est*). The verb form is the head. |
+| [COP-4](phaenomena/copula.md#rule) | Only *sum* is a copula. *fio*, *uideor*, *maneo*, *euado*, *appellor* and *dicor* are full verbs: they are heads, and their complement is `xcomp`. |
+
+### [Ablative absolute](phaenomena/ablativus-absolutus.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [ABS-1](phaenomena/ablativus-absolutus.md#rule) | The predicate of the ablative absolute heads the group. It depends on the predicate of the main clause as `advcl:abs`. The predicate may be a participle (*urbe capta*), a noun (*Caesare duce*, *me consule*) or an adjective (*Hannibale uiuo*). |
+| [ABS-2](phaenomena/ablativus-absolutus.md#rule) | The ablative noun is the subject of that predicate: |
+| [ABS-3](phaenomena/ablativus-absolutus.md#rule) | An ablative participle without a noun (*audito*, *comperto*, *cognito quod…*) is still `advcl:abs`. The clause that depends on it is its subject (`csubj:pass`). |
+| [ABS-4](phaenomena/ablativus-absolutus.md#rule) | The nominative and accusative absolute (Pinkster II, § 16.95 and § 16.97) follow the same rules, with `advcl:abs`. So does the genitive absolute (§ 16.96). |
+| [ABS-5](phaenomena/ablativus-absolutus.md#rule) | A connective relative inside an ablative absolute (*quibus rebus cognitis*) keeps its subject function (`nsubj:pass` of *cognitis*). Its clause is the root of the sentence ([REL-4](phaenomena/relativa.md#rule)). |
+
+### [Accusative and infinitive](phaenomena/accusativus-cum-infinitivo.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [ACI-1](phaenomena/accusativus-cum-infinitivo.md#rule) | The infinitive clause (accusative + infinitive) is headed by the infinitive. The infinitive depends on the main verb as `ccomp` if the clause is the object, and as `csubj` if it is the subject (*necesse est*, *oportet*, *constat*, and any verb in the impersonal passive: *traditur*). The accusative is the subject of the infinitive: `nsubj`, or `nsubj:pass` if the infinitive is passive. |
+| [ACI-2](phaenomena/accusativus-cum-infinitivo.md#rule) | An infinitive with no subject of its own, whose subject is the subject of the main verb, is `xcomp`. This is the case after *possum*, *uolo* without an accusative, *incipio*, *debeo* and *statuo*. |
+| [ACI-3](phaenomena/accusativus-cum-infinitivo.md#rule) | Verbs of ordering and allowing. The accusative may be the addressee of the order or permission. It is then the object of the main verb, and the infinitive is `xcomp`. |
+| [ACI-4](phaenomena/accusativus-cum-infinitivo.md#rule) | Nominative + infinitive (*dicitur esse*, *uidetur fecisse*). The nominative is the subject of the main verb (`nsubj:pass` of *dicitur*, `nsubj` of *uidetur*), and the infinitive is `xcomp`. |
+| [ACI-5](phaenomena/accusativus-cum-infinitivo.md#rule) | A root infinitive stays the root. This covers continuous indirect speech and the historical infinitive. The accusative keeps the `nsubj` relation. |
+
+### [Gerund and gerundive](phaenomena/gerundium-gerundivum.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [GER-1](phaenomena/gerundium-gerundivum.md#rule) | The gerund and the gerundive are `VERB`, with the verb's lemma. The gerund has `VerbForm=Ger`, the gerundive `VerbForm=Gdv`. |
+| [GER-2](phaenomena/gerundium-gerundivum.md#rule) | A gerundive agreeing with a noun forms a "dominant" clause headed by the gerundive (*ad pacem petendam*: *petendam* is the head). The noun is its subject, `nsubj:pass`. The same holds in the genitive (*pacis petendae causa*) and in the dative. *ab urbe condita* is treated alike for the participle ([PTC-3](phaenomena/participium.md#rule)). |
+| [GER-3](phaenomena/gerundium-gerundivum.md#rule) | A preposition introducing a gerund or gerundive (*ad*, *in*, *de*, *ob*) is `mark` of the *-nd-* form. The gerund keeps its verbal dependents (*ad pugnandum*; *cupiditas agros uastandi*: *agros* `obj`). |
+| [GER-4](phaenomena/gerundium-gerundivum.md#rule) | The relation of the group in the sentence: |
+| [GER-5](phaenomena/gerundium-gerundivum.md#rule) | In the obligative periphrasis (*delenda est Carthago*), the gerundive is the head and *sum* is `aux:pass` ([COP-3](phaenomena/copula.md#rule)). The dative of agent is `obl:agent` ([AG-2](phaenomena/agens.md#rule)). |
+
+### [Coordination with *-que*](phaenomena/coordinatio.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [CO-1](phaenomena/coordinatio.md#rule) | The first conjunct heads the coordination. Each later conjunct depends on it as `conj`. |
+| [CO-2](phaenomena/coordinatio.md#rule) | A coordinating conjunction (`CCONJ`, `cc`) depends on the head of the conjunct it introduces, not on the word it is written on. This covers *et*, *atque*, *ac*, *-que*, *aut*, *uel*, *-ue*, *sed*, *nec* and *neque*. In *studiisque ardentibus ausum talia deposcunt*, *que* attaches to *deposcunt*. In paired coordination (*et… et*, *neque… neque*, *aut… aut*), each conjunction depends on the head of its own conjunct, the first one included. |
+| [CO-3](phaenomena/coordinatio.md#rule) | *-que*, *-ue* and *-ne* form a multiword token with their host (`4-5 uirumque` → `uirum` + `que`). *neque*, *nec* and *atque* stay single words. |
+| [CO-4](phaenomena/coordinatio.md#rule) | A dependent shared by all conjuncts depends on the first conjunct. A dependent of one conjunct only depends on that conjunct. |
+| [CO-5](phaenomena/coordinatio.md#rule) | Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*). Two juxtaposed independent clauses that do not form a series are `parataxis`: a parenthesis, an explanation, or direct speech without a verb of saying. |
+| [CO-6](phaenomena/coordinatio.md#rule) | *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* and *solum* stay `advmod`, *sed* is `cc`, *etiam* `advmod`, *cum* and *tum* `cc`. |
+
+### [Verbless clauses](phaenomena/sine-verbo.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [SV-1](phaenomena/sine-verbo.md#rule) | A clause with no verb and no copula is analysed as if *sum* were written. The head is chosen by rule [COP-1](phaenomena/copula.md#rule). The predicate is the head, whatever its form: nominative, genitive, dative, ablative, prepositional phrase or adverb (*hic Suebiae finis*: *hic* head, *finis* `nsubj`). No empty node is added. |
+| [SV-2](phaenomena/sine-verbo.md#rule) | If the missing verb is a full verb, the ellipsis rule applies (ELL-1). The verb may be written in a neighbouring member, or only suggested by the sense: *Petrus autem ad eam* ("went"). |
+| [SV-3](phaenomena/sine-verbo.md#rule) | A verbless clause made of a single phrase is the root of its sentence, with its dependents. This covers titles, addresses, dates and exclamations (*o tempora*). |
+
+### [Verb ellipsis](phaenomena/ellipsis.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [ELL-1](phaenomena/ellipsis.md#rule) | When a full verb is missing, one remnant is promoted to head. Take the first one available in this order: `nsubj` > `obj` > `obl:arg` > `obl` > `advmod` > `ccomp` / `xcomp` / `advcl` > others. At equal rank, take the leftmost. The other remnants depend on the promoted one as `orphan`. The promoted remnant takes the relation the verb would have had (`conj`, `advcl`, root…). |
+| [ELL-2](phaenomena/ellipsis.md#rule) | The order of the members decides the structure, not where the verb is. In *partem tributorum Sarmatae, partem Quadi… imponunt*, the verb is written only in the second member. The first, verbless member is then the head of the coordination. The member that contains the verb depends on it as `conj`. |
+| [ELL-3](phaenomena/ellipsis.md#rule) | ELL-1 also applies outside coordination: in answers, in isolated sentences, and in clauses of manner (*sicut…*, *ut…*). The one exception is degree comparison with a single second term (*melior quam reditus*): it is not an ellipsis, see [CMP-2](phaenomena/comparatio.md#rule). |
+| [ELL-4](phaenomena/ellipsis.md#rule) | If the missing verb is *sum*, the verbless-clause rule applies ([SV-1](phaenomena/sine-verbo.md#rule)), not ELL-1. |
+
+### [Governed ablative, genitive and dative](phaenomena/obliqui.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [OBQ-1](phaenomena/obliqui.md#rule) | Only the accusative object is `obj`. A complement that the verb requires in another case is `obl:arg`: |
+| [OBQ-2](phaenomena/obliqui.md#rule) | The dative recipient of three-place verbs (*do*, *dico*, *mitto*, *promitto*, *ostendo*) is `obl:arg`. `iobj` is not used for Latin. |
+| [OBQ-3](phaenomena/obliqui.md#rule) | A free dative (interest, ethical, judgement) is `obl`. The possessive dative with *sum* is the predicate ([COP-1](phaenomena/copula.md#rule)). |
+| [OBQ-4](phaenomena/obliqui.md#rule) | The complement that a two-place adjective requires is also `obl:arg`: *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*. The genitive of quantity (*satis pecuniae*) is `nmod`. |
+| [OBQ-5](phaenomena/obliqui.md#rule) | Price and value (*magni aestimo*, *uendo decem denariis*) are `obl:arg` of verbs of valuing, costing and buying. |
+
+### [Participles](phaenomena/participium.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [PTC-1](phaenomena/participium.md#rule) | An attributive participle restricts or characterizes its noun independently of the time of the main action (*possidens paelex*, *res gestae*, *tela fabricata*). It depends on the noun as `acl`, never `amod`. |
+| [PTC-2](phaenomena/participium.md#rule) | A predicative (appositive) participle states the condition or action of its referent during the action of the main verb (*terribilem picea tectus caligine uultum*, *comminatus eiecit*, *quae hinc modo flens abiit*). It depends on the main verb as `advcl:pred`, whether or not the noun is expressed. |
+| [PTC-3](phaenomena/participium.md#rule) | A dominant participle carries the main content of the group and cannot be removed without changing what is said (*ab urbe condita*, *post Christum natum*, *occisus dictator*). It heads the group, and the noun is its subject (`nsubj:pass`). The group takes the relation the noun would have: `obl` under a preposition, `nsubj` as subject. |
+| [PTC-4](phaenomena/participium.md#rule) | A substantivized participle takes the relation of its function (`obj`, `nsubj`…). For its category and lemma, see [SUB-1](phaenomena/substantiuum.md#rule). |
+| [PTC-5](phaenomena/participium.md#rule) | Participles are `VERB`, with the verb's lemma. The exception is a lexicalized participle used in the sense of an adjective entry in Lewis & Short (*doctus*, *notus*, *tacitus*). It is then `ADJ`, under its own lemma. |
+
+### [Relative clauses](phaenomena/relativa.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [REL-1](phaenomena/relativa.md#rule) | A relative clause with an antecedent depends on it as `acl:relcl`. A correlative demonstrative (*is qui*, *id quod*) counts as an antecedent. |
+| [REL-2](phaenomena/relativa.md#rule) | A relative clause without an antecedent (an "autonomous" relative) takes the relation of its function in the sentence, with the subtype `:relcl`: |
+| [REL-3](phaenomena/relativa.md#rule) | The relative pronoun, determiner or adverb keeps its function inside the relative clause (*quae* `obj` of *agitaui*). The relative pronoun is `PRON`. The relative determiner (*quae res*, *quo die*) is `DET` `det` ([DET-3](phaenomena/determinans.md#rule)). |
+| [REL-4](phaenomena/relativa.md#rule) | A connective relative starts a sentence of the edition (*Quae cum ita sint…*, *Quibus rebus cognitis…*). Its clause is the root of that sentence, and the relative keeps its function. |
+| [REL-5](phaenomena/relativa.md#rule) | An indirect question (*nescio quid dicas*) is `ccomp` (or `csubj`). It is not a relative clause. |
+
+### [Completive *ut* and *ne* clauses](phaenomena/ut-completiva.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [UT-1](phaenomena/ut-completiva.md#rule) | A clause in *ut*, *ne*, *ut non* or *quominus* with the subjunctive is `ccomp` of the verb whose argument it is, or `csubj` if it is the subject. *ut* / *ne* is `SCONJ` `mark`. This applies to verbs of: |
+| [UT-2](phaenomena/ut-completiva.md#rule) | An adverbial purpose or result clause is `advcl`. No verb requires it (*uenit ut uideret*; *tanta uis fuit ut…*). |
+| [UT-3](phaenomena/ut-completiva.md#rule) | An *ut* clause that complements a noun (*spes ut…*, *consilium ne…*) is `acl`. |
+
+### [Predicative adjectives](phaenomena/praedicatiuum.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [PRD-1](phaenomena/praedicatiuum.md#rule) | An adjective, noun or quantifier used as a (free) secondary predicate states the condition of its referent during the action of the main verb. It depends on that verb as `advcl:pred`: *laetus uenit*, *nudus asto*, *abeunt securi domum*, *quaestorem consul ornaram*, *quos omnes uicit*. It never depends on the noun. |
+| [PRD-2](phaenomena/praedicatiuum.md#rule) | The complement of a copular verb other than *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*) is obligatory. It depends on the verb as `xcomp`. |
+| [PRD-3](phaenomena/praedicatiuum.md#rule) | The object complement is `xcomp` ([OC-1](phaenomena/complementum-obiecti.md#rule)). |
+
+### [Adjectives and participles used as nouns](phaenomena/substantiuum.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [SUB-1](phaenomena/substantiuum.md#rule) | An adjective or participle used as a noun is `NOUN`, under the noun's lemma, if Lewis & Short has a noun entry for that sense. A bare cross-reference is enough (*mălum, i, v. malus*). Examples: *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* "son", *amicus*, *uicinus*, *superi*. |
+| [SUB-2](phaenomena/substantiuum.md#rule) | Otherwise it keeps the category (`ADJ`, `VERB` or `DET`) and the lemma of the adjective or verb. It takes the relation of its function (`nsubj`, `obj`, `obl`…): *fortes fortuna adiuuat*, *mortales*, *omnia*. |
+| [SUB-3](phaenomena/substantiuum.md#rule) | Pronominal plurals (*omnia*, *omnes*, *multa*, *pauca*, *cetera*) fall under SUB-2. They are `DET`, under *omnis*, *multus*, *paucus*, *ceterus* ([DET-1](phaenomena/determinans.md#rule)), and never `NOUN`. |
+
+### [Possessive genitive: *eius*, *illius*](phaenomena/possessiuus.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [POS-1](phaenomena/possessiuus.md#rule) | A non-agreeing genitive of *is*, *ille*, *hic*, *ipse* or *idem* that complements a noun is `nmod`: *pater eius*, *in synagoga eorum*, *patrimonium illius*. Its category stays `DET`, by [DET-1](phaenomena/determinans.md#rule). |
+| [POS-2](phaenomena/possessiuus.md#rule) | An agreeing possessive (*meus*, *tuus*, *suus*, *noster*, *uester*) is `DET` `det` of its noun. |
+| [POS-3](phaenomena/possessiuus.md#rule) | A demonstrative that agrees in the genitive with a genitive noun (*huius rei*, *eius belli*) is `det`. |
+| [POS-4](phaenomena/possessiuus.md#rule) | A possessive standing alone (*suos*, *meis*: "his people", "my people") keeps its lemma (*suus*, *meus*) and its category (`DET`). It takes the relation of its function. |
+
+### [Agent complement](phaenomena/agens.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [AG-1](phaenomena/agens.md#rule) | An *a/ab* + ablative complement of a passive verb is `obl:agent` if it names the entity that would be the subject of the active verb (*a me factum*, *a Caesare uictus*). *a/ab* is `case`. |
+| [AG-2](phaenomena/agens.md#rule) | The dative of agent is `obl:agent`, with the gerundive (*mihi faciendum est*) and with the perfect passive (*mihi consilium captum est*). |
+| [AG-3](phaenomena/agens.md#rule) | The bare ablative of a thing that acts, whether cause or means, is `obl`, even under a passive: *uentis agitata*, *iugo premitur*, *fame interierunt*. |
+| [AG-4](phaenomena/agens.md#rule) | Origin after *natus*, *ortus* or *genitus* (*Ioue natus*, *ab Hercule ortus*) is `obl`. Separation in *a/ab* under a passive (*a Sarmatis separatur*) is `obl` or `obl:lmod` ([LT-1](phaenomena/loca-tempora.md#rule)). |
+
+### [Comparison: *quam* and the ablative of comparison](phaenomena/comparatio.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [CMP-1](phaenomena/comparatio.md#rule) | *quam* is `SCONJ` `mark`. It depends on the second term of the comparison. So does *atque* / *ac* after *alius*, *idem*, *aeque*, *par*, *similis* and *contra*. |
+| [CMP-2](phaenomena/comparatio.md#rule) | A verbless second term is `obl:cmp`, whether it is a nominal (noun, pronoun, substantivized adjective) or a prepositional phrase: *melior quam reditus*, *plus quam semel*. It keeps the case it would have in the clause, and its own dependents stay attached to it. There is no `orphan`. |
+| [CMP-3](phaenomena/comparatio.md#rule) | A second term that contains a verb (finite, infinitive or participle) is `advcl:cmp`: *maior quam putabam*. So is a verbless second term that keeps two constituents, each of which would depend on the verb: *plus Caesar quam Pompeius equitibus ualebat*. It is `advcl:cmp`, with the first remnant promoted and the others as `orphan` ([ELL-1](phaenomena/ellipsis.md#rule)). |
+| [CMP-4](phaenomena/comparatio.md#rule) | The ablative of comparison (*bove latior*, *luce clarius*) is `obl:cmp` of the comparative. |
+| [CMP-5](phaenomena/comparatio.md#rule) | The second term attaches to the word that carries the degree: |
+| [CMP-6](phaenomena/comparatio.md#rule) | The measure of difference (*multo maior*, *paulo ante*, *eo magis*) is `obl` of the comparative, not `obl:cmp`. |
+
+### [Object complement](phaenomena/complementum-obiecti.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [OC-1](phaenomena/complementum-obiecti.md#rule) | With verbs meaning make, render, elect, appoint, consider, regard as or call, the object is `obj`. The second accusative, which states what the object is or becomes, is `xcomp` of the verb. This covers *facio*, *efficio*, *reddo*, *creo*, *declaro*, *eligo*, *puto*, *existimo*, *duco*, *iudico*, *habeo*, *appello*, *uoco*, *nomino*, *dico*, *praesto* and *praebeo*. Examples: *consulem eum creant*, *te felicem puto*, *irritum facitis praeceptum*. |
+| [OC-2](phaenomena/complementum-obiecti.md#rule) | The object complement is never `advcl:pred`, not even with *reddo*, *praesto* and *habeo*. |
+| [OC-3](phaenomena/complementum-obiecti.md#rule) | In the passive, the former object is `nsubj:pass` and the complement is `xcomp` (*consul creatur*, *dicitur deus optimus*). |
+| [OC-4](phaenomena/complementum-obiecti.md#rule) | With verbs of opinion: |
+| [OC-5](phaenomena/complementum-obiecti.md#rule) | A complement introduced by *pro* or *tamquam* (*pro hoste habere*) is still `xcomp`, with *pro* as its `case`. |
+
+### [Place and time](phaenomena/loca-tempora.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [LT-1](phaenomena/loca-tempora.md#rule) | A place expression in the literal sense is `obl:lmod`, with or without a preposition: |
+| [LT-2](phaenomena/loca-tempora.md#rule) | A time expression is `obl:tmod`, with or without a preposition: point in time (*eo die*, *hieme*, *in tempore*), duration (*tres annos*, *per triennium*), time within which (*paucis diebus*). |
+| [LT-3](phaenomena/loca-tempora.md#rule) | Place adverbs (*ibi*, *hic*, *illuc*, *inde*, *ubi*) are `advmod:lmod`. Time adverbs (*tum*, *nunc*, *iam*, *postea*, *semper*, *cotidie*) are `advmod:tmod`. Both lists are closed; see the adnotationes-latinae norm. |
+| [LT-4](phaenomena/loca-tempora.md#rule) | A figurative place (*in eo errore*; *ex eo* meaning "as a result") is `obl`, with `LocFig=Yes` in MISC. |
+| [LT-5](phaenomena/loca-tempora.md#rule) | These subtypes also apply when the verb requires the place (*eo Romam*, *habito Romae*, *uenio ex urbe*). Direction is never `obj`, even without a preposition. |
+| [LT-6](phaenomena/loca-tempora.md#rule) | A place or time that is the predicate of *sum* heads the clause ([COP-1](phaenomena/copula.md#rule)). It therefore has no `obl` relation. |
+
+### [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](phaenomena/determinans.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [DET-1](phaenomena/determinans.md#rule) | The category depends on the lemma, not on the use. Lexemes that can stand alone or go with a noun are `DET` in both uses: |
+| [DET-2](phaenomena/determinans.md#rule) | Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *quis* / *quid* (interrogative and indefinite), *aliquis* / *aliquid*, *quisquam* / *quicquam*, *nemo*, *nihil*, *quispiam*. |
+| [DET-3](phaenomena/determinans.md#rule) | *qui* is `PRON` as a relative pronoun. It is `DET` as a relative or interrogative determiner agreeing with a noun (*quae res*, *quo die*, *qui uir?*, *quod facinus?*), under the lemma *qui*. |
+| [DET-4](phaenomena/determinans.md#rule) | *unus* is `NUM` (`NumType=Card`), and `nummod` with a noun, whatever its sense ("one", "alone"). |
+| [DET-5](phaenomena/determinans.md#rule) | Relations: |

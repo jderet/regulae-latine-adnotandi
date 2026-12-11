@@ -2,6 +2,36 @@
 
 *Verbi quod dixerat ei Iesus*, *quae mente agitaui, audistis*, *qui bene amat, bene castigat* : la relative dépend d'ordinaire d'un antécédent, mais le latin l'emploie aussi sans antécédent, à la place d'un nom (sujet, objet, complément), et en tête de phrase pour relier deux phrases (*quae cum ita sint*, relatif de liaison). UD rattache la relative à son antécédent en `acl:relcl`. Sans antécédent, faut-il garder `acl:relcl`, prendre la relation du nom absent, ou les deux ?
 
+## Règle
+
+!!! abstract "Norme"
+    **REL-1.** Une relative qui a un antécédent dépend de lui en `acl:relcl`. Un démonstratif corrélatif (*is qui*, *id quod*) est un antécédent.
+
+    **REL-2.** Une relative sans antécédent (relative « autonome ») prend la relation de sa fonction dans la phrase, suivie du sous-type `:relcl` :
+
+    - sujet : `csubj:relcl` (*qui bene amat, bene castigat*) ;
+    - objet : `ccomp:relcl` (*quae mente agitaui, audistis*) ;
+    - complément circonstanciel : `advcl:relcl` ;
+    - complément d'un nom : `acl:relcl`.
+
+    **REL-3.** Le pronom, le déterminant ou l'adverbe relatif garde sa fonction dans la relative (*quae* `obj` de *agitaui*). Le relatif est `PRON`. Le relatif déterminant (*quae res*, *quo die*) est `DET` `det` ([DET-3](determinans.md#regle)).
+
+    **REL-4.** Un relatif de liaison commence une phrase de l'édition (*Quae cum ita sint…*, *Quibus rebus cognitis…*). Sa proposition est la racine de cette phrase, et le relatif garde sa fonction.
+
+    **REL-5.** Une interrogative indirecte (*nescio quid dicas*) est `ccomp` (ou `csubj`). Ce n'est pas une relative.
+
+**Tests.**
+
+1. Relatif de liaison ou relative finale : on suit le découpage en phrases de l'édition. Après un point, un point d'interrogation ou un point-virgule, on applique REL-4. Après une virgule, la proposition est une relative (REL-1).
+2. Relative autonome ou interrogative indirecte, avec les formes communes (*quae*, *quod*, *ubi*) :
+    - le subjonctif après un verbe de question, de savoir ou de dire indique une interrogative (REL-5) ;
+    - l'indicatif indique une relative (REL-2) ;
+    - les formes propres à l'interrogatif (*quis*, *quid*, *uter*) indiquent toujours une interrogative.
+
+**Fondements.** Pinkster (II, ch. 18) distingue la relative adnominale (§ 18.3–18.14), la relative autonome, qui remplit les mêmes fonctions qu'un groupe nominal, sujet, objet ou circonstant (§ 18.15–18.16), et la liaison relative, qui relie des phrases indépendantes (§ 18.28). Il reconnaît que la frontière entre liaison et relative finale n'est pas toujours sûre (§ 18.28). La norme s'en remet donc à la ponctuation de l'édition. Pour la relative et l'interrogative indirecte, Pinkster (II, § 15.61) donne le mode et la forme du pronom comme indices. UD permet le sous-type `:relcl` sur les relations de proposition. CIRCSE, ITTB, UDante et LLCT l'emploient pour la relative autonome.
+
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 30). Elle y ajoute les tests de la liaison et de l'interrogative.
+
 ## En bref
 
 | Norme | Relative à antécédent | Relative sans antécédent (*quae agitaui, audistis*) | Relatif de liaison |

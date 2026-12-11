@@ -2,6 +2,27 @@
 
 *pater eius*, *in synagoga eorum*, *patrimonium illius*: Latin has no non-reflexive possessive of the third person. To say "his, her, their", it uses the genitive of a demonstrative, which does not agree with the noun. *suus*, *meus*, *noster*, by contrast, are agreeing adjectives, which every treebank attaches as `det`. Is the genitive *eius* a possessive determiner (`det`) or a genitive noun modifier (`nmod`)?
 
+## Rule
+
+!!! abstract "Standard"
+    **POS-1.** A non-agreeing genitive of *is*, *ille*, *hic*, *ipse* or *idem* that complements a noun is `nmod`: *pater eius*, *in synagoga eorum*, *patrimonium illius*. Its category stays `DET`, by [DET-1](determinans.md#rule).
+
+    **POS-2.** An agreeing possessive (*meus*, *tuus*, *suus*, *noster*, *uester*) is `DET` `det` of its noun.
+
+    **POS-3.** A demonstrative that agrees in the genitive with a genitive noun (*huius rei*, *eius belli*) is `det`.
+
+    **POS-4.** A possessive standing alone (*suos*, *meis*: "his people", "my people") keeps its lemma (*suus*, *meus*) and its category (`DET`). It takes the relation of its function.
+
+**Tests.** Look at agreement. If the genitive agrees with the noun in case, gender and number, apply POS-3. Otherwise, apply POS-1. In *eius modi* both words are genitive and agree, so POS-3 applies.
+
+**Grounds.**
+
+- Pinkster (I, § 3.8) separates possessive adjectives, which agree, from pronouns and determiners. The genitive *eius* is not a possessive but the genitive of a pronoun. It works as a genitive complement of the noun, without agreement.
+- For UD, a genitive nominal that complements a noun is `nmod`. `det` implies a relation of determination, which Latin signals by agreement.
+- CIRCSE (14 of 17), Perseus (79 of 79), ITTB (99 %) and UDante (91 %) all use `nmod`. PROIEL makes *eius* `det`; this is an effect of converting its `atr`.
+
+**Compared with adnotationes-latinae.** The norm fixed the category (`DET`) but not the relation. POS-1 chooses `nmod`, as CIRCSE does. POS-4 follows decision 101.
+
 ## At a glance
 
 | Standard | *pater eius* | Category of *is* | *pater suus* |

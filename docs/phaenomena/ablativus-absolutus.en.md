@@ -2,6 +2,35 @@
 
 *Caesare duce*, *urbe capta*, *regnante Hludouuico*: a noun in the ablative and a predicate agreeing with it form an adverbial clause with no conjunction. The predicate is usually a participle, sometimes a noun or an adjective. All standards make the predicate the head of the group and the noun its subject. They differ in the name of the relation that attaches the group to the main verb.
 
+## Rule
+
+!!! abstract "Standard"
+    **ABS-1.** The predicate of the ablative absolute heads the group. It depends on the predicate of the main clause as `advcl:abs`. The predicate may be a participle (*urbe capta*), a noun (*Caesare duce*, *me consule*) or an adjective (*Hannibale uiuo*).
+
+    **ABS-2.** The ablative noun is the subject of that predicate:
+
+    - `nsubj:pass` if the predicate is a passive participle (*urbe capta*);
+    - `nsubj` in every other case: active or deponent participle (*regnante Hludouuico*, *duce profecto*), nominal or adjectival predicate.
+
+    **ABS-3.** An ablative participle without a noun (*audito*, *comperto*, *cognito quod…*) is still `advcl:abs`. The clause that depends on it is its subject (`csubj:pass`).
+
+    **ABS-4.** The nominative and accusative absolute (Pinkster II, § 16.95 and § 16.97) follow the same rules, with `advcl:abs`. So does the genitive absolute (§ 16.96).
+
+    **ABS-5.** A connective relative inside an ablative absolute (*quibus rebus cognitis*) keeps its subject function (`nsubj:pass` of *cognitis*). Its clause is the root of the sentence ([REL-4](relativa.md#rule)).
+
+**Tests.** Ablative absolute or ablative complement? Apply ABS-1 if two conditions hold: the group can be removed without making the sentence ungrammatical, and the noun is not an argument of the main verb. In *urbe potitus*, *urbe* is the ablative object of *potior* (`obl:arg`). It is not an ablative absolute.
+
+**Grounds.**
+
+- Pinkster (II, § 16.85–16.119) treats the ablative absolute as a non-finite satellite clause. He distinguishes:
+    - the participial type (§ 16.89–16.93);
+    - the nominal type (§ 16.115);
+    - absolutes in other cases (§ 16.95–16.97, § 16.118).
+- The noun is the subject of that clause, not a complement of the main verb (§ 16.90).
+- The subtype `advcl:abs` is used by CIRCSE, Perseus, ITTB, UDante and LLCT. PROIEL does not distinguish it. The standard follows the majority.
+
+**Compared with adnotationes-latinae.** The rule is the same. This page extends it to participles without a noun and to the other cases.
+
 ## Summary
 
 | Standard | Participle → main verb | Noun → participle |

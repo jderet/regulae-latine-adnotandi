@@ -2,6 +2,23 @@
 
 *Libera patriam metu, luctu parentes* ; *lamenta ac lacrimas cito, dolorem et tristitiam tarde ponunt* : dans une coordination, le verbe n'est souvent écrit qu'une fois. Le membre qui l'a perdu (le *gapping* de la grammaire anglaise) garde des restes, ici *luctu* et *parentes*, qui n'ont plus de tête. Le latin, qui place volontiers le verbe en fin de phrase, l'omet aussi **dans le premier membre**, et non seulement dans les suivants.
 
+## Règle
+
+!!! abstract "Norme"
+    **ELL-1.** Quand un verbe plein manque, on promeut l'un des restes au rang de tête. On choisit le premier disponible dans cet ordre : `nsubj` > `obj` > `obl:arg` > `obl` > `advmod` > `ccomp` / `xcomp` / `advcl` > autres. À rang égal, on prend le reste le plus à gauche. Les autres restes dépendent du reste promu en `orphan`. Le reste promu prend la relation qu'aurait eue le verbe (`conj`, `advcl`, racine…).
+
+    **ELL-2.** L'ordre des membres décide de la structure, non la présence du verbe. Si le verbe n'est écrit que dans le second membre (*partem tributorum Sarmatae, partem Quadi… imponunt*), le premier membre, sans verbe, est la tête de la coordination. Le membre qui contient le verbe en dépend en `conj`.
+
+    **ELL-3.** ELL-1 s'applique aussi hors de la coordination : réponse, phrase isolée, subordonnée de manière (*sicut…*, *ut…*). Seule exception : la comparaison de degré à un seul terme (*melior quam reditus*) n'est pas une ellipse, voir [CMP-2](comparatio.md#regle).
+
+    **ELL-4.** Si le verbe absent est *sum*, on applique la règle de la proposition sans verbe ([SV-1](sine-verbo.md#regle)), et non ELL-1.
+
+**Tests.** Un mot n'est un reste que s'il dépendrait du verbe absent. Un dépendant d'un reste garde sa tête : dans *partem tributorum*, *tributorum* reste `nmod` de *partem*. Une conjonction de coordination (`cc`) se rattache au reste promu de son membre.
+
+**Fondements.** Ce sont les règles d'UD pour l'ellipse : promotion selon l'ordre de la hiérarchie des fonctions, `orphan` pour les autres restes. Pinkster (II, ch. 19) décrit la coordination comme la jonction de constituants de même niveau, dont le second peut être réduit. La norme ne recrée pas le verbe, comme le fait PROIEL dans son format d'origine. Elle ne garde pas non plus sa trace dans une étiquette, comme le suffixe `ExD` du LDT. UD exige un arbre sans nœud vide.
+
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 50). Elle y ajoute l'ordre complet de promotion et l'exception de la comparaison.
+
 ## En bref
 
 | Norme | Membre elliptique | Restes | Verbe absent du premier membre |

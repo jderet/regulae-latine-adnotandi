@@ -2,6 +2,35 @@
 
 *Senatus populusque Romanus*, *Lauiniaque uenit litora*: the enclitic *-que* coordinates by attaching to the first word of the second conjunct. For *et*, the UD treebanks agree: the first conjunct is the head, the following ones are `conj`, and the conjunction is `cc` on the conjunct it introduces. *-que* raises two further questions. Should it be split from its host, and how? Should it attach to its host, or to the head of the conjunct, which is not always the same word?
 
+## Rule
+
+!!! abstract "Standard"
+    **CO-1.** The first conjunct heads the coordination. Each later conjunct depends on it as `conj`.
+
+    **CO-2.** A coordinating conjunction (`CCONJ`, `cc`) depends on the head of the conjunct it introduces, not on the word it is written on. This covers *et*, *atque*, *ac*, *-que*, *aut*, *uel*, *-ue*, *sed*, *nec* and *neque*. In *studiisque ardentibus ausum talia deposcunt*, *que* attaches to *deposcunt*. In paired coordination (*et… et*, *neque… neque*, *aut… aut*), each conjunction depends on the head of its own conjunct, the first one included.
+
+    **CO-3.** *-que*, *-ue* and *-ne* form a multiword token with their host (`4-5 uirumque` → `uirum` + `que`). *neque*, *nec* and *atque* stay single words.
+
+    **CO-4.** A dependent shared by all conjuncts depends on the first conjunct. A dependent of one conjunct only depends on that conjunct.
+
+    **CO-5.** Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*). Two juxtaposed independent clauses that do not form a series are `parataxis`: a parenthesis, an explanation, or direct speech without a verb of saying.
+
+    **CO-6.** *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* and *solum* stay `advmod`, *sed* is `cc`, *etiam* `advmod`, *cum* and *tum* `cc`.
+
+**Tests.** For juxtaposition without a conjunction, try inserting *et*. If the meaning is unchanged, apply CO-5 (`conj`). Otherwise use `parataxis`.
+
+**Grounds.**
+
+- Pinkster (II, ch. 19) distinguishes:
+    - syndetic coordination (§ 19.2) and asyndetic coordination (§ 19.14);
+    - conjunctive and disjunctive coordinators (§ 19.23, § 19.43);
+    - adversative coordination (§ 19.61);
+    - quasi-coordinators (§ 19.71).
+- UD's general rule puts the first conjunct at the head and attaches the conjunction to the conjunct that follows it.
+- CIRCSE, PROIEL, ITTB, LLCT and UDante apply this rule (0 to 7 % deviations). Perseus alone attaches the conjunction to its host, in 65 % of cases. This comes from the conversion of the LDT.
+
+**Compared with adnotationes-latinae.** The rule is the same.
+
 ## Summary
 
 | Standard | Splitting of *-que* | *-que* attached to | *neque*, *nec* |

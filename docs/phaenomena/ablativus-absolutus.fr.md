@@ -2,6 +2,25 @@
 
 *Caesare duce*, *urbe capta*, *regnante Hludouuico* : un nom à l'ablatif et un prédicat accordé avec lui forment une proposition circonstancielle sans conjonction. Ce prédicat est le plus souvent un participe, parfois un nom ou un adjectif. Toutes les normes font du prédicat la tête du groupe et du nom son sujet. Elles diffèrent par le nom de la relation qui rattache le groupe au verbe principal.
 
+## Règle
+
+!!! abstract "Norme"
+    **ABS-1.** Le prédicat de l'ablatif absolu est la tête du groupe. Il dépend du prédicat de la proposition principale en `advcl:abs`. Ce prédicat est un participe (*urbe capta*), un nom (*Caesare duce*, *me consule*) ou un adjectif (*Hannibale uiuo*).
+
+    **ABS-2.** Le nom à l'ablatif est le sujet de ce prédicat. Il est `nsubj:pass` si le prédicat est un participe passif (*urbe capta*). Il est `nsubj` dans tous les autres cas : participe actif ou déponent (*regnante Hludouuico*, *duce profecto*), nom ou adjectif prédicat.
+
+    **ABS-3.** Un participe à l'ablatif sans nom (*audito*, *comperto*, *cognito quod…*) est encore `advcl:abs`. La proposition qui en dépend est son sujet (`csubj:pass`).
+
+    **ABS-4.** Le nominatif absolu et l'accusatif absolu (Pinkster II, § 16.95 et § 16.97) suivent les mêmes règles, avec `advcl:abs`. Le génitif absolu (§ 16.96) aussi.
+
+    **ABS-5.** Le relatif de liaison dans un ablatif absolu (*quibus rebus cognitis*) garde sa fonction de sujet (`nsubj:pass` de *cognitis*). Sa proposition est la racine de la phrase ([REL-4](relativa.md#regle)).
+
+**Tests.** Ablatif absolu ou ablatif complément : si on peut supprimer le groupe sans rendre la phrase agrammaticale, et si le nom n'est pas un argument du verbe principal, on applique ABS-1. Dans *urbe potitus*, *urbe* est l'objet ablatif de *potior* (`obl:arg`). Ce n'est pas un ablatif absolu.
+
+**Fondements.** Pinkster (II, § 16.85–16.119) fait de l'ablatif absolu une proposition circonstancielle non finie. Il y distingue le participe (§ 16.89–16.93), le prédicat nominal (§ 16.115) et les autres cas (§ 16.95–16.97, § 16.118). Le nom est le sujet de cette proposition, non un complément du verbe principal (§ 16.90). Le sous-type `advcl:abs` est celui de CIRCSE, Perseus, ITTB, UDante et LLCT. PROIEL ne le distingue pas, et la norme retient la majorité.
+
+**Par rapport à adnotationes-latinae.** La norme est la même. Elle étend la règle au participe sans nom et aux autres cas.
+
 ## En bref
 
 | Norme | Participe → verbe principal | Nom → participe |

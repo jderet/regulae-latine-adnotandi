@@ -1,6 +1,6 @@
 # Phenomena
 
-Every page follows the same plan:
+Every page opens with a **Rule** section. It gives the single analysis this site proposes, with tests for doubtful cases and its grounds in Pinkster, UD and the treebanks. All the rules are gathered on the [Rules](../regulae.md) page. The page then follows the same plan:
 
 1. **Summary**: a table giving, standard by standard, the analysis of the phenomenon, from the UD treebanks to the original formats and the adnotationes-latinae standard;
 2. **Points of divergence**: what really separates the standards, with figures;

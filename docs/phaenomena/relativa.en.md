@@ -2,6 +2,44 @@
 
 *Verbi quod dixerat ei Iesus*, *quae mente agitaui, audistis*, *qui bene amat, bene castigat*: a relative clause usually depends on an antecedent, but Latin also uses it without one, in place of a noun (subject, object, complement), and at the head of a sentence to link it to the previous one (*quae cum ita sint*, the connecting relative). UD attaches the relative clause to its antecedent as `acl:relcl`. Without an antecedent, should it keep `acl:relcl`, take the relation of the missing noun, or both?
 
+## Rule
+
+!!! abstract "Standard"
+    **REL-1.** A relative clause with an antecedent depends on it as `acl:relcl`. A correlative demonstrative (*is qui*, *id quod*) counts as an antecedent.
+
+    **REL-2.** A relative clause without an antecedent (an "autonomous" relative) takes the relation of its function in the sentence, with the subtype `:relcl`:
+
+    - subject: `csubj:relcl` (*qui bene amat, bene castigat*);
+    - object: `ccomp:relcl` (*quae mente agitaui, audistis*);
+    - adjunct: `advcl:relcl`;
+    - complement of a noun: `acl:relcl`.
+
+    **REL-3.** The relative pronoun, determiner or adverb keeps its function inside the relative clause (*quae* `obj` of *agitaui*). The relative pronoun is `PRON`. The relative determiner (*quae res*, *quo die*) is `DET` `det` ([DET-3](determinans.md#rule)).
+
+    **REL-4.** A connective relative starts a sentence of the edition (*Quae cum ita sint…*, *Quibus rebus cognitis…*). Its clause is the root of that sentence, and the relative keeps its function.
+
+    **REL-5.** An indirect question (*nescio quid dicas*) is `ccomp` (or `csubj`). It is not a relative clause.
+
+**Tests.**
+
+1. Connective relative or sentence-final relative clause? Follow the edition's sentence division. After a full stop, a question mark or a semicolon, apply REL-4. After a comma, the clause is a relative clause (REL-1).
+2. Autonomous relative or indirect question, with the shared forms (*quae*, *quod*, *ubi*)?
+    - The subjunctive after a verb of asking, knowing or saying points to an indirect question (REL-5).
+    - The indicative points to a relative clause (REL-2).
+    - Forms that only the interrogative has (*quis*, *quid*, *uter*) always mark an indirect question.
+
+**Grounds.**
+
+- Pinkster (II, ch. 18) distinguishes three types:
+    - adnominal relative clauses (§ 18.3–18.14);
+    - autonomous relative clauses, which fill the same functions as noun phrases: subject, object, adjunct (§ 18.15–18.16);
+    - relative connexion, which links independent sentences (§ 18.28).
+- He admits that the line between connexion and an afterthought relative is not always certain (§ 18.28). The standard therefore relies on the edition's punctuation.
+- For relatives versus indirect questions, Pinkster (II, § 15.61) gives mood and the form of the pronoun as clues.
+- UD allows the `:relcl` subtype on clausal relations. CIRCSE, ITTB, UDante and LLCT use it for autonomous relatives.
+
+**Compared with adnotationes-latinae.** The rule is the same (decision 30). This page adds the tests for connexion and for indirect questions.
+
 ## At a glance
 
 | Standard | Relative with an antecedent | Free relative (*quae agitaui, audistis*) | Connecting relative |

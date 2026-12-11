@@ -2,6 +2,35 @@
 
 *ars amandi*, *ad pacem petendam*, *Carthago delenda est*: the gerund (a verbal noun: *amandi*) and the gerundive in *-ndus* (a verbal adjective: *petendam*, *delenda*) share the same form. They raise three questions for the standards. Should they be distinguished in the morphology? In *ad pacem petendam*, which word is the head, the noun or the gerundive? And is the preposition `case`, as before a noun, or `mark`, as before a clause?
 
+## Rule
+
+!!! abstract "Standard"
+    **GER-1.** The gerund and the gerundive are `VERB`, with the verb's lemma. The gerund has `VerbForm=Ger`, the gerundive `VerbForm=Gdv`.
+
+    **GER-2.** A gerundive agreeing with a noun forms a "dominant" clause headed by the gerundive (*ad pacem petendam*: *petendam* is the head). The noun is its subject, `nsubj:pass`. The same holds in the genitive (*pacis petendae causa*) and in the dative. *ab urbe condita* is treated alike for the participle ([PTC-3](participium.md#rule)).
+
+    **GER-3.** A preposition introducing a gerund or gerundive (*ad*, *in*, *de*, *ob*) is `mark` of the *-nd-* form. The gerund keeps its verbal dependents (*ad pugnandum*; *cupiditas agros uastandi*: *agros* `obj`).
+
+    **GER-4.** The relation of the group in the sentence:
+
+    - adjunct of a verb (purpose, means): `advcl`;
+    - complement of a noun (*ars dicendi*, *causa*): `acl`;
+    - complement of an adjective (*cupidus uidendi*): `xcomp`;
+    - argument of a verb (*curo pontem faciendum*): `xcomp`, with the verb's object as `obj`.
+
+    **GER-5.** In the obligative periphrasis (*delenda est Carthago*), the gerundive is the head and *sum* is `aux:pass` ([COP-3](copula.md#rule)). The dative of agent is `obl:agent` ([AG-2](agens.md#rule)).
+
+**Tests.** Gerund or gerundive? A neuter singular form with no agreeing noun is a gerund. A form agreeing with a noun is a gerundive.
+
+**Grounds.**
+
+- Pinkster (II, § 14.14; § 15.135–15.142) describes "dominant" gerundial and gerundival clauses. In these clauses the gerundive is the predicate and the noun its subject, like *ab urbe condita* for the participle (§ 15.132). He sets them apart from a noun phrase with an attribute.
+- He lists *laudandus sum* among the auxiliary uses of *sum* (I, § 4.93).
+- UD attaches a word that introduces a clause as `mark`, even when it is a preposition.
+- The `Ger` / `Gdv` distinction is that of both native formats, CIRCSE and PROIEL.
+
+**Compared with adnotationes-latinae.** The morphology and the periphrasis follow the norm. The written norm did not settle the prepositional group. GER-3 chooses `mark`, like CIRCSE, LLCT and UDante, against PROIEL and ITTB (`case`).
+
 ## Summary
 
 | Standard | Morphology | *ad (pacem) petendam* | *delenda est* |

@@ -79,6 +79,7 @@ plugins:
             Formats d'origine: Original formats
             Lexique et morphologie: Lexicon and morphology
             Méthode: Method
+            Règles: Rules
 
 nav:
   - Accueil: index.md
@@ -123,4 +124,5 @@ nav:
       - phaenomena/complementum-obiecti.md
       - phaenomena/loca-tempora.md
       - phaenomena/determinans.md
+  - Règles: regulae.md
   - Méthode: methode.md

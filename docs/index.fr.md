@@ -9,6 +9,7 @@ Le site est organisé selon deux axes.
 
 - **[Normes](normes/index.md)** : une page par norme, avec son origine, ses textes, son format, sa licence et ses choix caractéristiques.
 - **[Phénomènes](phaenomena/index.md)** : une fiche par fait de langue (copule, ablatif absolu, proposition infinitive…), avec un tableau comparatif, les fréquences observées dans chaque treebank et un exemple réel par norme.
+- **[Règles](regulae.md)** : la norme proposée par ce site, une analyse unique par construction, fondée sur les guides d'UD, la syntaxe de Pinkster et la pratique des treebanks.
 
 </div>
 

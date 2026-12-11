@@ -2,6 +2,24 @@
 
 *Omnia praeclara rara*, *hic Suebiae finis*, *paucis loricae* : le latin omet souvent *sum*, surtout dans la prose d'historien et dans les sentences. La proposition n'a alors ni verbe ni copule. Faut-il l'analyser comme si *sum* était écrit, et quel mot en est la tête quand l'attribut n'est pas un adjectif au nominatif, mais un datif de possession, un génitif ou un adverbe de lieu ?
 
+## Règle
+
+!!! abstract "Norme"
+    **SV-1.** Une proposition sans verbe ni copule s'analyse comme si *sum* était écrit, et la règle [COP-1](copula.md#regle) en désigne la tête. Le prédicat est tête, quelle que soit sa forme : nominatif, génitif, datif, ablatif, groupe prépositionnel ou adverbe (*hic Suebiae finis* : *hic* tête, *finis* `nsubj`). Aucun nœud vide n'est ajouté.
+
+    **SV-2.** Si le verbe absent est un verbe plein, la règle d'ellipse s'applique (ELL-1). Il peut avoir été écrit dans un membre voisin, ou n'être que suggéré par le sens : *Petrus autem ad eam* (« alla »).
+
+    **SV-3.** Une proposition sans verbe qui ne contient qu'un seul syntagme est la racine de sa phrase, avec ses dépendants. C'est le cas d'un titre, d'une adresse, d'une date ou d'une exclamation (*o tempora*).
+
+**Tests.**
+
+1. *sum* absent ou verbe plein absent : on remet *est* / *sunt* dans la phrase. Si la phrase garde son sens, on applique SV-1. Si elle demande un autre verbe (*ait*, *uenit*, *dedit*), on applique SV-2.
+2. Quel mot est le prédicat : on remet *est* et on applique [COP-1](copula.md#regle). Le sujet est le nominatif qui désigne ce dont on parle. Si un adjectif et un nom s'accordent (*rari excursus*), l'adjectif est le prédicat. Entre deux noms, le sujet est celui qui est défini (nom propre, pronom, nom accompagné d'un déterminant) ; à défaut, le premier des deux est le prédicat.
+
+**Fondements.** Pinkster (I, § 4.96) décrit les phrases nominales comme des propositions copulatives où la forme de *sum* n'est pas exprimée. UD n'ajoute pas de nœud pour une copule absente, puisque la copule n'a pas de dépendants. CIRCSE applique ce principe à toutes les formes de prédicat, chez Tacite comme chez Sénèque.
+
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 68).
+
 ## En bref
 
 | Norme | Tête de *hic Suebiae finis* | Sujet | Ce qui manque |

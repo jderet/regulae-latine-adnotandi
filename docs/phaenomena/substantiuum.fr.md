@@ -2,6 +2,21 @@
 
 *Omnia haec mala* « tous ces maux », *uidit ferum* « il vit la bête », *iussa perferre* « porter les ordres », *coniugis, nati, patris* « du fils » : un adjectif ou un participe employé seul tient lieu de nom. Le dictionnaire en donne souvent un article propre (*malum*, *fera*, *iussum*, *natus*), parfois un simple renvoi (*mălum, i, v. malus*). Faut-il l'annoter comme un nom, sous ce lemme, ou comme l'adjectif ou le verbe dont il vient ?
 
+## Règle
+
+!!! abstract "Norme"
+    **SUB-1.** Un adjectif ou un participe employé comme nom est `NOUN`, sous le lemme du nom, si le Lewis & Short a pour ce sens un article de nom. Un simple renvoi suffit (*mălum, i, v. malus*). C'est le cas de *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* « fils », *amicus*, *uicinus*, *superi*.
+
+    **SUB-2.** Sinon, il garde la catégorie (`ADJ`, `VERB` ou `DET`) et le lemme de l'adjectif ou du verbe. Il prend la relation de sa fonction (`nsubj`, `obj`, `obl`…) : *fortes fortuna adiuuat*, *mortales*, *omnia*.
+
+    **SUB-3.** Les pluriels pronominaux (*omnia*, *omnes*, *multa*, *pauca*, *cetera*) relèvent de SUB-2. Ils sont `DET`, sous *omnis*, *multus*, *paucus*, *ceterus* ([DET-1](determinans.md#regle)), et ne sont jamais `NOUN`.
+
+**Tests.** On ouvre l'article du Lewis & Short. Si une entrée de nom correspond au sens du passage, on applique SUB-1. S'il n'y a que l'adjectif, ou si le sens du passage n'est pas celui de l'entrée de nom (*mala* « les mauvaises (choses) » quand l'entrée *malum* signifie « le malheur »), on applique SUB-2.
+
+**Fondements.** Pinkster (I, § 3.5) décrit l'adjectif « employé substantivement », dont le nombre et le cas ne dépendent plus d'un accord, et dont le genre renvoie au sexe ou à la valeur générique. C'est un emploi de l'adjectif, qui reste adjectif (*vicinus* dans son exemple (b) est cependant un nom lexicalisé). La norme sépare ces deux cas par un critère extérieur et vérifiable : l'article du dictionnaire. Le nom lexicalisé est `NOUN`, l'emploi occasionnel reste `ADJ`. CIRCSE, ITTB et LLCT suivent le dictionnaire (86 à 94 % de `NOUN`). La règle ne s'en écarte que pour l'emploi occasionnel, qu'elle laisse à la catégorie de l'adjectif, comme Perseus et PROIEL.
+
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 11). Elle ajoute la condition de sens (le sens du passage doit être celui de l'entrée de nom) et le cas des pluriels pronominaux.
+
 ## En bref
 
 | Norme | Catégorie | Lemme |

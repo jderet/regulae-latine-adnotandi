@@ -9,6 +9,7 @@ The site is organised along two axes.
 
 - **[Standards](normes/index.md)**: one page per standard, covering its origin, texts, format, licence and characteristic choices.
 - **[Phenomena](phaenomena/index.md)**: one page per linguistic phenomenon (copula, ablative absolute, accusative and infinitive…), with a comparative table, the frequencies observed in each treebank, and one real example per standard.
+- **[Rules](regulae.md)**: the standard proposed by this site, one analysis per construction, grounded in the UD guidelines, Pinkster's syntax and treebank practice.
 
 </div>
 
