@@ -1,0 +1,112 @@
+# The noun phrase
+
+*urbs Roma*, *Chrysopolim, urbem in Arabia*, *piscatores hominum*, *uir summa uirtute*, *multi militum*, *nihil noui*, *amor in patriam*, *nos consules*: a noun can have several kinds of dependent:
+
+- another noun in the same case (apposition);
+- a genitive;
+- an ablative of quality;
+- a prepositional phrase.
+
+UD gives `nmod` to every nominal dependent of a noun, and `appos` to the second of two nouns that refer to the same entity. The treebanks agree on the genitive (`nmod`, over 95 % everywhere). They diverge on apposition (`appos`, `nmod`, `flat`), on the head of appositions, and on pronoun genitives.
+
+## Rule
+
+!!! abstract "Standard"
+    **NOM-1.** Every nominal dependent of a noun is `nmod`, with no subtype, whatever its meaning. This covers:
+
+    - the genitive of possession, subject, object, part, quality, definition and material (*piscatores hominum*, *amor patriae*, *uir magni ingenii*, *urbs Romae*);
+    - the ablative of quality (*uir summa uirtute*);
+    - the adnominal dative;
+    - the prepositional phrase (*amor in patriam*, *liber de amicitia*).
+
+    Genitives of *is*, *ille*, *hic* fall under [POS-1](possessiuus.md#rule) (`nmod`), possessives under [POS-2](possessiuus.md#rule) (`det`).
+
+    **NOM-2.** In a partitive phrase, the quantity word is the head: *multi militum*, *pars exercitus*, *nihil noui*, *quis nostrum*, *unus ex illis*, *duo milia passuum*, *satis pecuniae* ([OBQ-4](obliqui.md#rule)). The genitive, or the phrase with *ex* / *de*, is `nmod` of that word, and that word carries the relation of the phrase. After a superlative or an adjective (*fortissimi omnium*, *primus omnium*), the partitive genitive is `obl` of the adjective.
+
+    **NOM-3.** Two nouns in the same case that refer to the same entity, with no conjunction or copula, form an apposition: *urbs Roma*, *Tarquinius rex*, *flumen Rhenus*, *Petrus apostolus*, *dominus Iesus*. The first is the head, and the second depends on it as `appos`, whatever the order of common and proper noun.
+
+    A detached apposition (*Chrysopolim cepere, urbem in Arabia*) is also `appos` of the noun it takes up, even at a distance. A place name after *in loco*, *in uico*, *in fundo* (*in loco Padule*) is `appos`.
+
+    **NOM-4.** Exceptions to NOM-3:
+
+    - the parts of a multiword proper name (*Marcus Tullius Cicero*) are `flat:name` (see the proper names page);
+    - a noun limited to the time of the action (*consul*, *puer*, *dux*, "when he was consul") is a secondary predicate, `advcl:pred` of the verb ([PRD-1](praedicatiuum.md#rule), test 3);
+    - a noun in the same case that expresses a measure (*farinam libras quattuor*) is `nmod` (partitive apposition).
+
+    **NOM-5.** A noun agreeing with an expressed personal pronoun (*nos consules*, *ego Lemiso*, *uos philosophi*) follows the same choice:
+
+    - if it identifies the referent, it is `appos` of the pronoun;
+    - if it is limited to the time of the action (*nos consules perferemus*, "as consuls"), it is `advcl:pred`.
+
+    With an unexpressed subject (*philosophi sumus exorti*, *Themistocles ueni*), the nominative noun is `nsubj`.
+
+    **NOM-6.** An adverb that modifies a noun or noun phrase (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) depends on it as `advmod`. An adjective is `amod`, a participle `acl` ([PTC-1](participium.md#rule)).
+
+    **NOM-7.** A clausal apposition is a noun phrase that comments on the whole preceding clause (*rem non difficilem*, *id quod*). It depends on that clause's predicate as `appos`. An autonomous relative clause in this role falls under [REL-2](relativa.md#rule).
+
+**Tests.**
+
+1. Apposition or complement? Pinkster's criteria (§ 11.80) are: same function, same case, same referent, and either noun can be removed without changing the structure. If all are met, it is `appos`. If the nouns differ in case, it is `nmod`.
+2. Apposition or secondary predicate? If it can be paraphrased by "when he was…" or "as…", it is `advcl:pred`. Otherwise it is `appos`.
+3. Head of a partitive? The head is the word that agrees with the verb or carries the case the sentence requires. In *multi militum ceciderunt*, it is *multi*.
+
+**Grounds.**
+
+- Pinkster (I, § 11.79–11.90) defines nominal apposition by four criteria (§ 11.80): same function, either element can be omitted, same referent, and hence same case. This is test 1.
+- He distinguishes several kinds of apposition:
+    - restrictive apposition, i.e. proper name + noun of office or kinship (§ 11.81);
+    - non-restrictive apposition (§ 11.82);
+    - apposition with an unexpressed first or second person (§ 11.86), hence NOM-5;
+    - partitive apposition of measure nouns (§ 11.88);
+    - clausal apposition (§ 11.90), hence NOM-7.
+- The order *urbs Roma* is by far the more common (over 150 to 1, § 11.81), but the order is free. So that the rule does not depend on meaning, NOM-3 always takes the first noun as head, as UD requires.
+- Adnominal arguments of verbal nouns (*amor patriae*, *amor in patriam*) are described in § 11.70–11.74. The ambiguity between secondary predicate and apposition is discussed in § 21.19.
+- UD defines `appos` as a noun that immediately follows another noun and defines or modifies it. The relation always goes from left to right. `nmod` covers every other nominal dependent of a noun.
+- All six treebanks annotate the adnominal genitive as `nmod` (CIRCSE 1,044 out of 1,048, ITTB 15,895 out of 16,439).
+
+**Compared with adnotationes-latinae.** That standard leaves open the case of a noun agreeing with a pronoun (*nos consules perferemus*: `xcomp` or `appos`). NOM-5 settles it with the secondary-predicate test: `advcl:pred` or `appos`, never `xcomp`. This follows [PRD-1](praedicatiuum.md#rule) and [OC-2](complementum-obiecti.md#rule) and creates no new departure.
+
+## Summary
+
+| Standard | adnominal genitive | *urbs Roma* | *Petrus apostolus* | *in loco Padule* | *multi militum* |
+|---|---|---|---|---|---|
+| UD (general rule) | `nmod` | `appos`, head on the left | `appos` | `appos` | head = quantity |
+| [CIRCSE](../normes/circse.md) | `nmod` | `appos` or `flat` | `appos` | — | `nmod` |
+| [Perseus](../normes/perseus.md) | `nmod` | `appos`; often **`nmod`** or **`flat:name`** | `appos` | — | `nmod` |
+| [PROIEL (UD)](../normes/proiel-ud.md) | `nmod`; **`det`** for *eius*, *eorum* | `appos` (673); sometimes **`flat:name`** | `appos` | — | `nmod` |
+| [ITTB](../normes/ittb.md) | `nmod` | **`nmod`** (523) or `flat` | `nmod` | — | `nmod` |
+| [LLCT](../normes/llct.md) | `nmod` | `appos` (4,439) or **`nmod`** (4,192) | `appos` | **`flat`** | `nmod` |
+| [UDante](../normes/udante.md) | `nmod` | `nmod`, `flat` or `appos` | `appos` or `flat` | — | `nmod` |
+| [adnotationes-latinae](../normes/adnotationes.md) | `nmod` | not specified | not specified | not specified | not specified |
+
+### Points of divergence
+
+- **Apposition.** Two adjacent nouns in the same case are:
+    - `appos` in PROIEL, CIRCSE and half of LLCT;
+    - `nmod` in ITTB (523 cases) and in the other half of LLCT (4,192);
+    - often `flat` or `flat:name` in Perseus, UDante and LLCT, which then treat the common noun as part of the proper name.
+- **Head.** For a common noun and a proper noun adjacent in the same case, every treebank usually takes the first word as head (PROIEL 414 vs 17, UDante 47 vs 1). LLCT is the exception one time in ten (616 cases out of 6,567 headed on the right).
+- **Pronoun genitives.** PROIEL tags the genitives *eius*, *eorum* as `det` (950 cases). The other treebanks use `nmod`, which POS-1 follows.
+- **Adnominal ablative and dative.** These are rare. Most treebanks use `nmod`; ITTB and UDante use `obl`, as if they depended on the verb.
+
+## Frequencies
+
+Each nominal dependent (`NOUN`, `PROPN`, `PRON`) of a noun is counted, without a preposition. Three cases are distinguished:
+
+- same case as the head, at most two words away, with a relation other than `conj`, `nsubj` or `det` (a likely apposition);
+- genitive;
+- ablative or dative.
+
+Analysis: relation.
+
+--8<-- "nomen-frequences.en.md"
+
+## Examples
+
+Highlighted words are the dependent and the noun it depends on. The selection favours appositions. The last three examples show:
+
+- an apposition as `nmod` in ITTB;
+- a pronoun genitive as `det` in PROIEL;
+- *in loco Padule* as `flat` in LLCT.
+
+--8<-- "nomen-exemples.en.md"

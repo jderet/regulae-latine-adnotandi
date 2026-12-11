@@ -285,3 +285,15 @@ Proposed departure, awaiting validation:
 | [PRE-6](phaenomena/praepositiones.md#rule) | A preposition before an adverb (*ex inde*, *de repente*, *a foris*, *in perpetuum*, *de improuiso*) depends on that word as `case`. The word keeps its category, and the phrase takes the word's relation (`advmod`, `advmod:lmod`, or `obl` for a nominalised adjective). Adverbs written as one word (*abhinc*, *deinde*, *interea*, *postea*, *quamobrem*) are not split. |
 | [PRE-7](phaenomena/praepositiones.md#rule) | A preposition governing an infinitive or a clause (*inter ualere et aegrotare*, *praeter quod*, *pro eo quod*) depends on the infinitive or pronoun as `case`. The phrase is `obl`, or `advcl` if its head is a finite verb. |
 | [PRE-8](phaenomena/praepositiones.md#rule) | When two coordinated prepositions govern a single noun (*ante et post brumam*), the first is `case` of the noun, the second is `conj` of the first, and the conjunction is `cc` of the second. A preposition that is not repeated before coordinated nouns (*in urbe et agris*) depends only on the first conjunct ([CO-4](phaenomena/coordinatio.md#rule)). |
+
+### [The noun phrase](phaenomena/nomen.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [NOM-1](phaenomena/nomen.md#rule) | Every nominal dependent of a noun is `nmod`, with no subtype, whatever its meaning. This covers: |
+| [NOM-2](phaenomena/nomen.md#rule) | In a partitive phrase, the quantity word is the head: *multi militum*, *pars exercitus*, *nihil noui*, *quis nostrum*, *unus ex illis*, *duo milia passuum*, *satis pecuniae* ([OBQ-4](phaenomena/obliqui.md#rule)). The genitive, or the phrase with *ex* / *de*, is `nmod` of that word, and that word carries the relation of the phrase. After a superlative or an adjective (*fortissimi omnium*, *primus omnium*), the partitive genitive is `obl` of the adjective. |
+| [NOM-3](phaenomena/nomen.md#rule) | Two nouns in the same case that refer to the same entity, with no conjunction or copula, form an apposition: *urbs Roma*, *Tarquinius rex*, *flumen Rhenus*, *Petrus apostolus*, *dominus Iesus*. The first is the head, and the second depends on it as `appos`, whatever the order of common and proper noun. |
+| [NOM-4](phaenomena/nomen.md#rule) | Exceptions to NOM-3: |
+| [NOM-5](phaenomena/nomen.md#rule) | A noun agreeing with an expressed personal pronoun (*nos consules*, *ego Lemiso*, *uos philosophi*) follows the same choice: |
+| [NOM-6](phaenomena/nomen.md#rule) | An adverb that modifies a noun or noun phrase (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) depends on it as `advmod`. An adjective is `amod`, a participle `acl` ([PTC-1](phaenomena/participium.md#rule)). |
+| [NOM-7](phaenomena/nomen.md#rule) | A clausal apposition is a noun phrase that comments on the whole preceding clause (*rem non difficilem*, *id quod*). It depends on that clause's predicate as `appos`. An autonomous relative clause in this role falls under [REL-2](phaenomena/relativa.md#rule). |

@@ -42,7 +42,7 @@ TEXTES = {
            "@propre": "lemme propre", "@origine": "lemme d'origine",
            "@cmp": "comparatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
-           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif",
+           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas",
            "supplement": "autre analyse"},
     "en": {"dp": ":", "phrase": "sentence", "freq_tb": "Treebank", "freq_n": "Occurrences", "freq_an": "Most frequent analyses",
            "source": "Source", "licence": "licence", "conllu": "CoNLL-U lines",
@@ -56,7 +56,7 @@ TEXTES = {
            "@propre": "own lemma", "@origine": "source lemma",
            "@cmp": "comparative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
-           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive",
+           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case",
            "supplement": "another analysis"},
 }
 
@@ -773,6 +773,33 @@ def praepositiones(p):
             yield f"{f} : {m['upos']} {m['rel']}", [m["id"]], m["upos"] != "ADP"
 
 
+def nomen(p):
+    """Dépendant nominal (NOUN, PROPN, PRON) d'un nom, sans préposition : (1) au même cas que sa tête et à deux
+    mots au plus, sans conjonction (apposition : urbs Roma, Petrus apostolus) ; (2) au génitif ; (3) à
+    l'ablatif ou au datif. Analyse : relation."""
+    M = p["mots"]
+    pos = {m["id"]: i for i, m in enumerate(M)}
+    for m in M:
+        if not m["tete"] or m["upos"] not in ("NOUN", "PROPN", "PRON"):
+            continue
+        h = par_id(p, m["tete"])
+        if h["upos"] not in ("NOUN", "PROPN"):
+            continue
+        enfants = [x for x in M if x["tete"] == m["id"]]
+        if any(x["rel"] in ("case", "cc", "mark") for x in enfants):
+            continue
+        cas, cas_h = m["feats"].get("Case"), h["feats"].get("Case")
+        if cas and cas == cas_h and abs(pos[m["id"]] - pos[h["id"]]) <= 2 and m["rel"] in (
+                "appos", "flat", "flat:name", "nmod", "compound", "advcl:pred", "acl", "amod", "dep"):
+            yield f"@memecas : {m['rel']}", [m["id"], h["id"]], True
+        elif cas == cas_h and m["rel"] in ("nsubj", "nsubj:pass", "det", "conj", "orphan"):
+            continue
+        elif cas == "Gen":
+            yield f"@gen : {m['rel']}", [m["id"], h["id"]], False
+        elif cas in ("Abl", "Dat"):
+            yield f"{cas} : {m['rel']}", [m["id"], h["id"]], False
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -799,6 +826,7 @@ PHENOMENES = {
     "negatio": negatio,
     "particulae": particulae,
     "praepositiones": praepositiones,
+    "nomen": nomen,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -834,6 +862,9 @@ SUPPLEMENTS = {
     "praepositiones": [("ITTB", "mecum : @soude PRON obl", lambda p: True),
                        ("PROIEL", "causa, gratia + @gen : NOUN obl", lambda p: True),
                        ("LLCT", "post : ADP mark", lambda p: True)],
+    "nomen": [("ITTB", "@memecas : nmod", lambda p: True),
+              ("PROIEL", "@gen : det", lambda p: True),
+              ("LLCT", "@memecas : flat", lambda p: True)],
 }
 
 
@@ -950,7 +981,7 @@ def svg_proiel(phrase, cibles):
 # --- Écriture des fragments ----------------------------------------------------------------------
 
 def libelle(analyse, t):
-    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole", "@predicat", "@soude", "@decoupe", "@gen"):
+    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole", "@predicat", "@soude", "@decoupe", "@gen", "@memecas"):
         analyse = analyse.replace(cle, t[cle])
     return analyse.replace("|", "/")
 

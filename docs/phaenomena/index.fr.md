@@ -36,12 +36,12 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Négation](negatio.md) | `PART` `advmod:neg` ou `ADV` `advmod` ; négation locale ; *ne* prohibitif ; *nec* « pas même » |
 | [Particules et connecteurs](particulae.md) | *igitur*, *ergo* `discourse` ou `cc` ; *tamen*, *at* ; rattachement après un subordonnant |
 | [Prépositions](praepositiones.md) | *mecum* soudé ou découpé ; prépositions sans régime ; *usque ad* ; *causa* |
+| [Groupe nominal](nomen.md) | apposition `appos`, `nmod` ou `flat` ; génitif des pronoms ; partitif |
 
 ## À venir
 
 Chaque chapitre de Pinkster doit être couvert par au moins une fiche et sa règle. Fiches prévues :
 
-- Groupe nominal : apposition, génitifs, compléments de l'adjectif
 - Vocatif et interjections
 - Nombres et chiffres romains
 - Noms propres composés (`flat:name`) et abréviations (*M.*, *Kal.*)

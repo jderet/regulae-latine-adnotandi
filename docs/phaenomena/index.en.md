@@ -36,12 +36,12 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Negation](negatio.md) | `PART` `advmod:neg` or `ADV` `advmod`; local negation; prohibitive *ne*; *nec* "not even" |
 | [Particles and connectives](particulae.md) | *igitur*, *ergo* as `discourse` or `cc`; *tamen*, *at*; attachment after a subordinator |
 | [Prepositions](praepositiones.md) | *mecum* fused or split; prepositions with no complement; *usque ad*; *causa* |
+| [The noun phrase](nomen.md) | apposition as `appos`, `nmod` or `flat`; pronoun genitives; partitives |
 
 ## Coming next
 
 Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
 
-- The noun phrase: apposition, genitives, complements of adjectives
 - Vocatives and interjections
 - Numbers and Roman numerals
 - Multiword proper names (`flat:name`) and abbreviations (*M.*, *Kal.*)
