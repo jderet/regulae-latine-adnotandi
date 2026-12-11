@@ -19,7 +19,7 @@
 
     **COR-5.** *tam… quam* « aussi bien… que », sans mot gradué et entre deux termes de même fonction (*tam de casis quam de rebus*, *tam clerici quam laici*), est une coordination ([CO-6](coordinatio.md#regle)). Le second terme est `conj` du premier. *tam* et *quam* sont `CCONJ`, et chacun est `cc` du terme qu'il introduit.
 
-    **COR-6.** *tantus… quantus*, *talis… qualis*, *tot… quot*, *totiens… quotiens* : le corrélatif est l'antécédent ([REL-1](relativa.md#regle)). La proposition du relatif en dépend en `acl:relcl`, et le relatif garde sa fonction dans sa proposition ([REL-3](relativa.md#regle)). Le corrélatif garde la sienne : `amod` ou `det` d'un nom, attribut, `obj`… Sans corrélatif (*qualis erat*, *quantum potest*), c'est une relative autonome ([REL-2](relativa.md#regle)).
+    **COR-6.** *tantus… quantus*, *talis… qualis*, *tot… quot*, *totiens… quotiens* : la proposition de *quantus*, *qualis*, *quot* ou *quotiens* est comparative. Elle est `advcl:cmp` du corrélatif, qui porte le degré ou la qualité ([CMP-5](comparatio.md#regle)). Le relatif garde sa fonction dans sa proposition ([REL-3](relativa.md#regle)). Le corrélatif garde la sienne : `det` d'un nom, attribut, `obj`… *tantus*, *talis*, *quantus* et *qualis* sont `DET` ([DET-1](determinans.md#regle)). Sans corrélatif (*qualis erat*, *quantum potest*), la proposition est `advcl:cmp` du prédicat qu'elle modifie.
 
     **COR-7.** Comparaison proportionnelle (*quo… eo*, *quanto… tanto*) : *quo* et *quanto* sont la mesure de la différence dans leur proposition, en `obl` ([CMP-6](comparatio.md#regle)). Leur proposition est `advcl:cmp` du prédicat principal. *eo* et *tanto* sont `obl` du comparatif de la principale.
 
@@ -35,9 +35,9 @@
 
 **Fondements.** Pinkster (II, § 16.33) décrit les propositions de manière, souvent appelées « comparatives de manière », comme des satellites. Un corrélatif de la principale (*sic*, *ita*, *proinde*) peut les annoncer, et elles peuvent aussi servir d'attribut (*sic est ut narro*). D'où COR-1 et COR-3. Les comparatives de degré, elles, sont des constituants exigés par l'élément comparatif, *tam* compris (§ 20.2). Elles ressemblent à la coordination (§ 20.2), d'où COR-4 et le test 1. Les consécutives sont des satellites distincts (§ 16.54), d'où COR-8.
 
-UD Latin définit `advcl:cmp` pour les propositions comparatives. Quatre treebanks sur six (CIRCSE, Perseus, LLCT, UDante) emploient majoritairement `advcl:cmp` sous *sicut*, et UDante 113 fois. Les corrélatifs-relatifs suivent la règle déjà posée pour *is… qui* (REL-1).
+UD Latin définit `advcl:cmp` pour les propositions comparatives. Quatre treebanks sur six (CIRCSE, Perseus, LLCT, UDante) emploient majoritairement `advcl:cmp` sous *sicut*, et UDante 113 fois. La norme adnotationes-latinae range expressément les propositions en *qualis* parmi les `advcl:cmp`, d'où COR-6.
 
-**Par rapport à adnotationes-latinae.** La norme ne traite pas les comparatives de manière ni les corrélatives. La présente fiche ne s'en écarte pas.
+**Par rapport à adnotationes-latinae.** La norme donne `advcl:cmp` aux comparatives en *ut*, *sicut*, *quam*, *tamquam* et *qualis*, et `advcl` aux consécutives en *tam… ut*. La présente fiche reprend ces choix et ne s'en écarte pas. Elle précise le rattachement, les comparatives sans verbe et *tam… quam* coordinatif.
 
 ## En bref
 

@@ -28,7 +28,7 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
 
     The enclitic *-ne* falls under [INT-2](interrogatio.md#rule).
 
-    **NEG-4.** In *ne… quidem*, *ne* (`PART` `advmod:neg`) and *quidem* (`PART` `discourse`) both depend on the word they enclose, which is the word in focus (in *ne epistula quidem*, it is *epistula*). If that word is the predicate, they depend on the predicate. *ne quidem* written side by side is treated the same way.
+    **NEG-4.** In *ne… quidem*, *ne* (`PART` `advmod:neg`) and *quidem* (`PART` `discourse`) both depend on the word they enclose, which is the word in focus (in *ne epistula quidem*, it is *epistula*). If that word is the predicate, they depend on the predicate. *ne quidem* written side by side, with no word between, is a fixed expression: *quidem* depends on *ne* as `fixed`, and *ne* depends on the word in focus as `advmod:neg` (adnotationes-latinae standard).
 
     **NEG-5.** *nec*, *neque*, *neue* and *neu* are `CCONJ` with `Polarity=Neg`, and are never split ([CO-3](coordinatio.md#rule)). As coordinators they are `cc` of the conjunct they introduce ([CO-2](coordinatio.md#rule)). In *nec… nec*, each *nec* is `cc` of its conjunct, the first included. *nec* meaning "not even" (= *ne… quidem*), with no conjunct, is `advmod:neg` of the word it puts in focus.
 
@@ -77,7 +77,7 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
 - UD provides the feature `Polarity=Neg` for negation particles, and `PronType=Neg` for negative pronouns, determiners and adverbs.
 - Five Latin treebanks out of six use `PART` and `advmod:neg` for *non* (from 99 % in CIRCSE to 100 % in LLCT).
 
-**Compared with adnotationes-latinae.** That standard does not settle negation in detail. This page does not depart from it.
+**Compared with adnotationes-latinae.** That standard makes *non*, *haud* and adverbial *ne* `PART` `advmod:neg`, and *quidem* `PART` `discourse`. It treats *ne quidem* as a `fixed` expression, which NEG-4 adopts for *ne quidem* written side by side. This page does not depart from it and settles the rest.
 
 ## Summary
 

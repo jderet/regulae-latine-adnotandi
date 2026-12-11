@@ -76,7 +76,7 @@ UD gives question particles no relation of their own, and the Latin treebanks tr
 - UD reserves `mark` for words that introduce a subordinate clause, and `discourse` for particles that play no syntactic role in the clause. The general guidelines make question particles in an indirect question (such as English *whether* and *if*) `mark`.
 - Enclitics are split into multiword tokens in the [adnotationes-latinae](../normes/adnotationes.md) standard.
 
-**Compared with adnotationes-latinae.** That standard settles neither the category nor the relation of question particles. It splits enclitics, as INT-2 does. This page settles these points without contradicting it.
+**Compared with adnotationes-latinae.** That standard makes interrogative *-ne* and *num* `PART` `discourse` and splits enclitics, like INT-2 and INT-3. **Proposed departure, awaiting validation**: in an indirect question, INT-5 makes the particle (*-ne*, *num*, *utrum*, *an*) the `mark` of the clause, whereas that standard keeps `discourse` in every use. Pinkster treats these particles as the markers of indirect questions (§ 15.51–15.56), just like interrogative *si*, which is `SCONJ` `mark`.
 
 ## Summary
 

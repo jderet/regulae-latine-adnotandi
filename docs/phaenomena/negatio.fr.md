@@ -11,7 +11,7 @@
 
     **NEG-3.** *nē* adverbe et *nē* conjonction sont deux mots, avec le même lemme *ne*. Dans une proposition indépendante ou principale de volonté (*ne feceris*, *ne timete*, *tu ne cede malis*), *ne* est l'adverbe `PART` `advmod:neg` du prédicat (NEG-1). Dans une proposition subordonnée qu'il introduit (*timeo ne*, *ne uideretur*), *ne* est `SCONJ` `mark` ([UT-1](ut-completiva.md#regle), [CIR-2](circumstantiales.md#regle)). L'enclitique *-ne* relève de [INT-2](interrogatio.md#regle).
 
-    **NEG-4.** *ne… quidem* : *ne* (`PART` `advmod:neg`) et *quidem* (`PART` `discourse`) dépendent tous deux du mot qu'ils encadrent, qui est le mot mis en relief (*ne epistula quidem* : *epistula*). Si ce mot est le prédicat, ils dépendent du prédicat. *ne quidem* écrit en contact se traite de la même façon.
+    **NEG-4.** *ne… quidem* : *ne* (`PART` `advmod:neg`) et *quidem* (`PART` `discourse`) dépendent tous deux du mot qu'ils encadrent, qui est le mot mis en relief (*ne epistula quidem* : *epistula*). Si ce mot est le prédicat, ils dépendent du prédicat. *ne quidem* écrit en contact, sans mot entre les deux, est une expression figée : *quidem* dépend de *ne* en `fixed`, et *ne* dépend du mot mis en relief en `advmod:neg` (norme adnotationes-latinae).
 
     **NEG-5.** *nec*, *neque*, *neue* et *neu* sont `CCONJ` avec `Polarity=Neg`, et ne sont jamais découpés ([CO-3](coordinatio.md#regle)). Coordonnants, ils sont `cc` du conjoint qu'ils introduisent ([CO-2](coordinatio.md#regle)). *nec… nec* : chaque *nec* est `cc` de son conjoint, y compris le premier. *nec* au sens de « pas même » (= *ne… quidem*), sans conjoint, est `advmod:neg` du mot qu'il met en relief.
 
@@ -42,7 +42,7 @@
 
 UD prévoit le trait `Polarity=Neg` pour les particules de négation, et `PronType=Neg` pour les pronoms, déterminants et adverbes négatifs. Cinq treebanks latins sur six emploient `PART` et `advmod:neg` pour *non* (de 99 % dans CIRCSE à 100 % dans LLCT).
 
-**Par rapport à adnotationes-latinae.** La norme ne règle pas la négation de façon détaillée. La présente fiche ne s'en écarte pas.
+**Par rapport à adnotationes-latinae.** La norme met *non*, *haud* et *ne* adverbe en `PART` `advmod:neg`, et *quidem* en `PART` `discourse`. Elle fait de *ne quidem* une expression `fixed`, ce que NEG-4 reprend pour *ne quidem* écrit en contact. La présente fiche ne s'en écarte pas et règle le reste.
 
 ## En bref
 

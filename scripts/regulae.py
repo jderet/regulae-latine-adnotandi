@@ -41,6 +41,16 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 - **Discours direct avec *inquit* en incise** ([OR-1](phaenomena/oratio.md#regle)) : le discours dépend du verbe en `ccomp:reported`, quelle que soit la place du verbe.
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#regle)) : connecteurs `discourse`, et non `CCONJ` `cc` (décisions 15 et 38), pour suivre Pinkster et tous les treebanks hors CIRCSE.
 
+### Écarts proposés, en attente de validation
+
+Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructions de la chaîne d'annotation) a fait apparaître cinq autres écarts, que les fiches signalent :
+
+- **Nom accordé avec un pronom** ([NOM-5](phaenomena/nomen.md#regle)) : `advcl:pred` ou `appos`, et non `xcomp`.
+- **Apostrophe dans une subordonnée** ([VOC-1](phaenomena/uocatiuus.md#regle)) : rattachée au prédicat principal, et non à celui de la subordonnée.
+- ***o*** ([VOC-3](phaenomena/uocatiuus.md#regle)) : `INTJ` `discourse`, et non `PART` `advmod:emph`.
+- **Particule d'une question indirecte** ([INT-5](phaenomena/interrogatio.md#regle)) : `mark`, et non `discourse`.
+- **Proposition juxtaposée explicative** ([CO-5](phaenomena/coordinatio.md#regle)) : `parataxis`, et non `conj`.
+
 ## Règles par fiche
 """,
         "colonnes": "| Règle | Énoncé |\n|---|---|",
@@ -72,6 +82,16 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 - **Object complement** ([OC-2](phaenomena/complementum-obiecti.md#rule)): never `advcl:pred`.
 - **Direct speech with inserted *inquit*** ([OR-1](phaenomena/oratio.md#rule)): the speech depends on the verb as `ccomp:reported`, wherever the verb stands.
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#rule)): `discourse` connectives, not `CCONJ` `cc` (decisions 15 and 38), to follow Pinkster and every treebank but CIRCSE.
+
+### Proposed departures, awaiting validation
+
+A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out five more departures, which the pages flag:
+
+- **Noun agreeing with a pronoun** ([NOM-5](phaenomena/nomen.md#rule)): `advcl:pred` or `appos`, not `xcomp`.
+- **Address inside a subordinate clause** ([VOC-1](phaenomena/uocatiuus.md#rule)): attached to the main predicate, not to the subordinate one.
+- ***o*** ([VOC-3](phaenomena/uocatiuus.md#rule)): `INTJ` `discourse`, not `PART` `advmod:emph`.
+- **Particle of an indirect question** ([INT-5](phaenomena/interrogatio.md#rule)): `mark`, not `discourse`.
+- **Explanatory juxtaposed clause** ([CO-5](phaenomena/coordinatio.md#rule)): `parataxis`, not `conj`.
 
 ## Rules by page
 """,

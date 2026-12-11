@@ -45,7 +45,7 @@
 
 UD réserve `mark` aux mots qui introduisent une proposition subordonnée, et `discourse` aux particules qui ne jouent aucun rôle syntaxique dans la proposition. Les directives générales prévoient que les particules interrogatives d'une question indirecte (comme *whether* et *if* en anglais) sont `mark`. Les enclitiques sont découpés en mots multi-tokens dans la norme [adnotationes-latinae](../normes/adnotationes.md).
 
-**Par rapport à adnotationes-latinae.** Cette norme ne règle ni la catégorie ni la relation des particules interrogatives. Elle découpe les enclitiques, comme INT-2. La présente fiche tranche ces points sans contredire la norme.
+**Par rapport à adnotationes-latinae.** La norme met *-ne* et *num* interrogatifs en `PART` `discourse` et découpe les enclitiques, comme INT-2 et INT-3. **Écart proposé, à valider** : dans une question indirecte, INT-5 fait de la particule (*-ne*, *num*, *utrum*, *an*) le `mark` de la proposition, alors que la norme garde `discourse` dans tous les emplois. Pinkster traite ces particules comme les marqueurs des questions indirectes (§ 15.51–15.56), au même titre que *si* interrogatif, qui est `SCONJ` `mark`.
 
 ## En bref
 

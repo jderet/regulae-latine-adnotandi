@@ -56,7 +56,7 @@ The treebanks agree on the vocative. They diverge on:
 - UD defines `vocative` for the name of the person addressed, and `discourse` for interjections.
 - All six treebanks use `vocative` for address (CIRCSE 149 nouns out of 197, PROIEL 469 out of 516).
 
-**Compared with adnotationes-latinae.** That standard covers neither vocatives nor interjections, so this page does not depart from it. It does depart from the practice of CIRCSE and UDante, which make *o* `PART` `advmod:emph`.
+**Compared with adnotationes-latinae.** **Two proposed departures, awaiting validation.** (1) That standard attaches the address "to the predicate of the clause it interrupts". VOC-1 attaches it to the main predicate even when it is written inside a subordinate clause, because Pinkster treats it as a constituent outside the clause, addressed to the whole utterance (§ 22.43). (2) That standard makes *o* `PART` `advmod:emph` attached to the address, like CIRCSE (36 cases), Perseus (8), ITTB (4) and UDante (22). VOC-3 keeps the attachment to the address but makes it `INTJ` `discourse`, like PROIEL (29 cases), because Pinkster classes it among interjections (§ 22.50–22.52).
 
 ## Summary
 

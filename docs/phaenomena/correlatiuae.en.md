@@ -19,7 +19,7 @@
 
     **COR-5.** *tam… quam* "both… and", with no graded word and between two terms with the same function (*tam de casis quam de rebus*, *tam clerici quam laici*), is a coordination ([CO-6](coordinatio.md#rule)). The second term is `conj` of the first. *tam* and *quam* are `CCONJ`, each `cc` of the term it introduces.
 
-    **COR-6.** *tantus… quantus*, *talis… qualis*, *tot… quot*, *totiens… quotiens*: the correlative is the antecedent ([REL-1](relativa.md#rule)). The relative's clause depends on it as `acl:relcl`, and the relative keeps its function in its clause ([REL-3](relativa.md#rule)). The correlative keeps its own function: `amod` or `det` of a noun, subject complement, `obj`… Without a correlative (*qualis erat*, *quantum potest*), it is a free relative ([REL-2](relativa.md#rule)).
+    **COR-6.** *tantus… quantus*, *talis… qualis*, *tot… quot*, *totiens… quotiens*: the clause of *quantus*, *qualis*, *quot* or *quotiens* is comparative. It is `advcl:cmp` of the correlative, which carries the degree or quality ([CMP-5](comparatio.md#rule)). The relative keeps its function in its clause ([REL-3](relativa.md#rule)). The correlative keeps its own: `det` of a noun, subject complement, `obj`… *tantus*, *talis*, *quantus* and *qualis* are `DET` ([DET-1](determinans.md#rule)). Without a correlative (*qualis erat*, *quantum potest*), the clause is `advcl:cmp` of the predicate it modifies.
 
     **COR-7.** Proportional comparison (*quo… eo*, *quanto… tanto*): *quo* and *quanto* are the measure of difference in their clause, as `obl` ([CMP-6](comparatio.md#rule)). Their clause is `advcl:cmp` of the main predicate. *eo* and *tanto* are `obl` of the comparative in the main clause.
 
@@ -39,9 +39,9 @@
 - Comparative clauses of degree, by contrast, are constituents required by the comparative element, *tam* included (§ 20.2). They resemble coordination (§ 20.2). Hence COR-4 and test 1.
 - Consecutive clauses are distinct satellites (§ 16.54). Hence COR-8.
 - UD Latin defines `advcl:cmp` for comparative clauses. Four treebanks out of six (CIRCSE, Perseus, LLCT, UDante) mostly use `advcl:cmp` under *sicut*; UDante does so 113 times.
-- Correlative-relative pairs follow the rule already set for *is… qui* (REL-1).
+- The adnotationes-latinae standard explicitly lists *qualis* clauses as `advcl:cmp`. Hence COR-6.
 
-**Compared with adnotationes-latinae.** That standard does not cover comparatives of manner or correlatives, so this page does not depart from it.
+**Compared with adnotationes-latinae.** That standard gives `advcl:cmp` to comparatives with *ut*, *sicut*, *quam*, *tamquam* and *qualis*, and `advcl` to consecutives with *tam… ut*. This page keeps those choices and does not depart from it. It settles the attachment, verbless comparatives and coordinating *tam… quam*.
 
 ## Summary
 

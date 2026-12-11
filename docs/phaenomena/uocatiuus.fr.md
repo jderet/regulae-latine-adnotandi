@@ -30,7 +30,7 @@
 
 UD définit `vocative` pour le nom de la personne à qui l'on s'adresse, et `discourse` pour les interjections. Les six treebanks emploient `vocative` pour l'apostrophe (CIRCSE 149 noms sur 197, PROIEL 469 sur 516).
 
-**Par rapport à adnotationes-latinae.** La norme ne traite ni le vocatif ni les interjections. La présente fiche ne s'en écarte donc pas. Elle s'écarte en revanche de la pratique de CIRCSE et d'UDante, qui font de *o* un `PART` `advmod:emph`.
+**Par rapport à adnotationes-latinae.** **Deux écarts proposés, à valider.** (1) La norme rattache l'apostrophe « au prédicat de la proposition qu'elle interrompt ». VOC-1 la rattache au prédicat principal même quand elle est écrite dans une subordonnée, car Pinkster en fait un constituant extérieur à la proposition, adressé à tout l'énoncé (§ 22.43). (2) La norme fait de *o* un `PART` `advmod:emph` rattaché à l'apostrophe, comme CIRCSE (36 cas), Perseus (8), ITTB (4) et UDante (22). VOC-3 garde le rattachement à l'apostrophe, mais en fait un `INTJ` `discourse`, comme PROIEL (29 cas), parce que Pinkster le range parmi les interjections (§ 22.50–22.52).
 
 ## En bref
 

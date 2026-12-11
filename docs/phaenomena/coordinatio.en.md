@@ -29,7 +29,7 @@
 - UD's general rule puts the first conjunct at the head and attaches the conjunction to the conjunct that follows it.
 - CIRCSE, PROIEL, ITTB, LLCT and UDante apply this rule (0 to 7 % deviations). Perseus alone attaches the conjunction to its host, in 65 % of cases. This comes from the conversion of the LDT.
 
-**Compared with adnotationes-latinae.** The rule is the same.
+**Compared with adnotationes-latinae.** The rule is the same for conjuncts (CO-1 to CO-4) and for serial asyndeton (*ueni, uidi, uici*: `conj`). **Proposed departure, awaiting validation**: that standard keeps `parataxis` for parentheses and inserted clauses, and makes every juxtaposed main clause `conj`. CO-5 also uses `parataxis` for a juxtaposed clause that explains or justifies the previous one without being on the same level. Pinkster distinguishes asyndetic coordination (§ 19.14) from mere juxtaposition of sentences, and UD keeps `conj` for items of equal rank.
 
 ## Summary
 
