@@ -35,12 +35,12 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Interrogation](interrogatio.md) | *-ne* découpé ou soudé ; particules `PART` `discourse` ou `ADV` `advmod` ; *an* `cc`, `mark` ou `discourse` |
 | [Négation](negatio.md) | `PART` `advmod:neg` ou `ADV` `advmod` ; négation locale ; *ne* prohibitif ; *nec* « pas même » |
 | [Particules et connecteurs](particulae.md) | *igitur*, *ergo* `discourse` ou `cc` ; *tamen*, *at* ; rattachement après un subordonnant |
+| [Prépositions](praepositiones.md) | *mecum* soudé ou découpé ; prépositions sans régime ; *usque ad* ; *causa* |
 
 ## À venir
 
 Chaque chapitre de Pinkster doit être couvert par au moins une fiche et sa règle. Fiches prévues :
 
-- Prépositions : postposition, *mecum*, *tenus*, *causa*, prépositions employées comme adverbes
 - Groupe nominal : apposition, génitifs, compléments de l'adjectif
 - Vocatif et interjections
 - Nombres et chiffres romains

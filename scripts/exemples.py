@@ -42,7 +42,7 @@ TEXTES = {
            "@propre": "lemme propre", "@origine": "lemme d'origine",
            "@cmp": "comparatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
-           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat",
+           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif",
            "supplement": "autre analyse"},
     "en": {"dp": ":", "phrase": "sentence", "freq_tb": "Treebank", "freq_n": "Occurrences", "freq_an": "Most frequent analyses",
            "source": "Source", "licence": "licence", "conllu": "CoNLL-U lines",
@@ -56,7 +56,7 @@ TEXTES = {
            "@propre": "own lemma", "@origine": "source lemma",
            "@cmp": "comparative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
-           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate",
+           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive",
            "supplement": "another analysis"},
 }
 
@@ -744,6 +744,35 @@ def particulae(p):
         yield f"{f} : {m['upos']} {m['rel']}", [m["id"]], f in ("itaque", "uero", "tamen", "at", "ergo")
 
 
+# Prépositions (Pinkster, I, § 12.23–12.29).
+PREP_ADV = {"ante", "post", "contra", "circa", "circum", "prope", "supra", "infra", "intra", "extra", "iuxta",
+            "ultra", "citra", "coram", "pone", "subter", "usque", "tenus", "propter", "secundum"}
+PRON_CUM = {"me", "te", "se", "nobis", "uobis", "quo", "qua", "quibus"}
+SOUDES_CUM = {"mecum", "tecum", "secum", "nobiscum", "uobiscum", "quocum", "quacum", "quibuscum"}
+
+
+def praepositiones(p):
+    """Trois cas : (1) mecum, tecum, quibuscum… soudé ou découpé ; (2) causa, gratia avec un génitif dépendant ;
+    (3) mot d'une liste de prépositions qui sont aussi adverbes (ante, post, contra, circa, prope, usque…).
+    Analyse : catégorie et relation, et pour (3) la présence d'un régime (mot qu'il marque en case)."""
+    M = p["mots"]
+    for i, m in enumerate(M):
+        f = u_i(m["forme"].lower())
+        if not m["tete"]:
+            continue
+        if f in SOUDES_CUM:
+            yield f"mecum : @soude {m['upos']} {m['rel']}", [m["id"]], True
+        elif f == "cum" and i > 0 and u_i(M[i - 1]["forme"].lower()) in PRON_CUM and m["upos"] != "SCONJ" \
+                and m["rel"] != "mark":
+            yield f"mecum : @decoupe cum {m['upos']} {m['rel']}", [M[i - 1]["id"], m["id"]], False
+        elif u_i(m["lemme"]) in ("causa", "gratia") and m["feats"].get("Case") == "Abl" and any(
+                x["tete"] == m["id"] and x["feats"].get("Case") == "Gen" and x["rel"] in ("nmod", "obl", "case")
+                for x in M) and not any(x["tete"] == m["id"] and x["rel"] == "case" for x in M):
+            yield f"causa, gratia + @gen : {m['upos']} {m['rel']}", [m["id"]], u_i(m["lemme"]) == "gratia"
+        elif f in PREP_ADV:
+            yield f"{f} : {m['upos']} {m['rel']}", [m["id"]], m["upos"] != "ADP"
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -769,6 +798,7 @@ PHENOMENES = {
     "interrogatio": interrogatio,
     "negatio": negatio,
     "particulae": particulae,
+    "praepositiones": praepositiones,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -801,6 +831,9 @@ SUPPLEMENTS = {
     "particulae": [("PROIEL", "at : ADV discourse", lambda p: True),
                    ("CIRCSE", "ergo : CCONJ cc", lambda p: True),
                    ("ITTB", "uero : ADV advcl", lambda p: True)],
+    "praepositiones": [("ITTB", "mecum : @soude PRON obl", lambda p: True),
+                       ("PROIEL", "causa, gratia + @gen : NOUN obl", lambda p: True),
+                       ("LLCT", "post : ADP mark", lambda p: True)],
 }
 
 
@@ -917,7 +950,7 @@ def svg_proiel(phrase, cibles):
 # --- Écriture des fragments ----------------------------------------------------------------------
 
 def libelle(analyse, t):
-    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole", "@predicat"):
+    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole", "@predicat", "@soude", "@decoupe", "@gen"):
         analyse = analyse.replace(cle, t[cle])
     return analyse.replace("|", "/")
 

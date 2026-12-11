@@ -35,12 +35,12 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Questions](interrogatio.md) | *-ne* split or joined; particles as `PART` `discourse` or `ADV` `advmod`; *an* as `cc`, `mark` or `discourse` |
 | [Negation](negatio.md) | `PART` `advmod:neg` or `ADV` `advmod`; local negation; prohibitive *ne*; *nec* "not even" |
 | [Particles and connectives](particulae.md) | *igitur*, *ergo* as `discourse` or `cc`; *tamen*, *at*; attachment after a subordinator |
+| [Prepositions](praepositiones.md) | *mecum* fused or split; prepositions with no complement; *usque ad*; *causa* |
 
 ## Coming next
 
 Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
 
-- Prepositions: postposition, *mecum*, *tenus*, *causa*, prepositions used as adverbs
 - The noun phrase: apposition, genitives, complements of adjectives
 - Vocatives and interjections
 - Numbers and Roman numerals
