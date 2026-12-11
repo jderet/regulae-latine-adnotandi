@@ -882,6 +882,26 @@ def impersonalia(p):
             yield f"se : {m['upos']} {m['rel']}", [m["id"]], False
 
 
+DOUBLE_ACC = {"doceo", "edoceo", "dedoceo", "rogo", "interrogo", "oro", "posco", "reposco", "flagito", "postulo",
+              "celo", "moneo", "admoneo", "traduco", "traicio", "transporto", "circumduco"}
+
+
+def accusatiuus_duplex(p):
+    """Verbe à double accusatif (doceo, rogo, posco, celo, moneo, traduco…) qui a deux dépendants nominaux à
+    l'accusatif sans préposition. Analyse : relations des deux accusatifs, la personne (pronom personnel ou nom
+    animé difficile à reconnaître) n'étant pas distinguée."""
+    M = p["mots"]
+    for m in M:
+        if u_i(m["lemme"]).lower() not in DOUBLE_ACC or m["upos"] != "VERB":
+            continue
+        acc = [x for x in M if x["tete"] == m["id"] and x["feats"].get("Case") == "Acc"
+               and x["upos"] in ("NOUN", "PRON", "PROPN", "DET")
+               and not any(y["tete"] == x["id"] and y["rel"] == "case" for y in M)]
+        if len(acc) >= 2:
+            rels = " + ".join(sorted(x["rel"] for x in acc[:2]))
+            yield rels, [m["id"]] + [x["id"] for x in acc[:2]], "iobj" in rels
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -913,6 +933,7 @@ PHENOMENES = {
     "numeri": numeri,
     "nomina": nomina,
     "impersonalia": impersonalia,
+    "accusatiuus-duplex": accusatiuus_duplex,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -963,6 +984,7 @@ SUPPLEMENTS = {
     "impersonalia": [("PROIEL", "oportet : @prop ccomp", lambda p: True),
                      ("ITTB", "oportet : @prop -", lambda p: True),
                      ("UDante", "licet : @prop xcomp", lambda p: True)],
+    "accusatiuus-duplex": [("PROIEL", "obj + obj", lambda p: True)],
 }
 
 

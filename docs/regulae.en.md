@@ -340,3 +340,14 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 | [IMP-5](phaenomena/impersonalia.md#rule) | Impersonal passive (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*): the participle is the head, *est* is `aux:pass`, and there is no subject. A clause depending on the verb (*dictum est quod…*, *persuasum est ut…*) is `csubj:pass`. The dative is `obl:arg` ([OBQ-1](phaenomena/obliqui.md#rule)). |
 | [IMP-6](phaenomena/impersonalia.md#rule) | Weather verbs (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) have no subject. An expletive subject is never added, and the relation `expl` is not used in Latin. |
 | [IMP-7](phaenomena/impersonalia.md#rule) | The reflexive *sui* / *sibi* / *se* is `PRON`, with `Reflex=Yes`. It always takes the relation of its function: |
+
+### [The double accusative](phaenomena/accusatiuus-duplex.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [DA-1](phaenomena/accusatiuus-duplex.md#rule) | With verbs of teaching and asking (*doceo*, *edoceo*, *dedoceo*, *rogo*, *interrogo*, *oro*, *posco*, *reposco*, *flagito*, *postulo*, *celo*), the person is `obj`: it is the accusative that becomes subject in the passive (*doceor*, *rogatus sum*). The thing taught, asked for or concealed is `obl:arg`, whether it is a noun (*sapientiam*, *modium tritici*) or a neuter pronoun (*quicquam*, *hoc*, *id*). |
+| [DA-2](phaenomena/accusatiuus-duplex.md#rule) | With *moneo*, *admoneo*, *hortor*, *cogo* and a neuter pronoun or adjective (*hoc te moneo*, *id cogit*, *pauca te hortor*), the person is `obj` and the neuter is `obl:arg`, as in DA-1. |
+| [DA-3](phaenomena/accusatiuus-duplex.md#rule) | With compounds of *trans*, *circum*, *praeter* (*traduco*, *traicio*, *transporto*, *circumduco*, *transmitto*), the thing moved is `obj`, and the place crossed or gone round is `obl:lmod` ([LT-1](phaenomena/loca-tempora.md#rule), [LT-5](phaenomena/loca-tempora.md#rule)): *milites flumen traducit*. |
+| [DA-4](phaenomena/accusatiuus-duplex.md#rule) | In the passive, the former object is `nsubj:pass`, and the retained accusative keeps its relation (`obl:arg` or `obl:lmod`): *rogatus sententiam*, *Rhenum traducti*. |
+| [DA-5](phaenomena/accusatiuus-duplex.md#rule) | The thing can be a clause: an indirect question (*rogo te quid facias*) or an *ut* clause (*rogo te ut uenias*). It is then `ccomp` ([INT-5](phaenomena/interrogatio.md#rule), [UT-1](phaenomena/ut-completiva.md#rule)), and the person stays `obj`. |
+| [DA-6](phaenomena/accusatiuus-duplex.md#rule) | It is not a double accusative when the second accusative is the object complement (*eum consulem creant*, *me miserum facis*). That falls under [OC-1](phaenomena/complementum-obiecti.md#rule) (`xcomp`), and both accusatives become nominatives in the passive. |

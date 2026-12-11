@@ -41,12 +41,12 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Nombres](numeri.md) | nombres composés `flat`, `fixed` ou `compound` ; ordinaux `amod` ou `nmod` ; chiffres romains |
 | [Noms propres et abréviations](nomina.md) | `flat:name`, `flat` ou `nmod` ; filiation ; `Abbr=Yes` ; dates |
 | [Impersonnels et réfléchi](impersonalia.md) | *oportet* + infinitive `csubj`, `ccomp` ou `xcomp` ; passif impersonnel ; *se* |
+| [Double accusatif](accusatiuus-duplex.md) | personne `iobj` ou `obj` ; deux `obj` (PROIEL) |
 
 ## À venir
 
 Chaque chapitre de Pinkster doit être couvert par au moins une fiche et sa règle. Fiches prévues :
 
-- Double accusatif (*doceo*, *rogo*, *celo*)
 - Complétives en *quod* et *quin*
 - Corrélatives et comparatives de manière (*ut*, *sicut*, *tamquam*, *tantus… quantus*)
 - Dislocation, parenthèse, ponctuation et racine
