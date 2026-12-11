@@ -49,6 +49,7 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [The supine](supinum.md) | supine as `NOUN` (Perseus, ITTB); *-um* as `ccomp` (PROIEL); *iri* as `AUX` |
 | [Focus adverbs](focus.md) | `advmod:emph`, `advmod` or `discourse` (PROIEL); *et* "also" as `CCONJ` |
 | [Lemmas and features](lemmata.md) | *se*/*sui*, *ac*/*atque*, v/j, deponent `Voice`, participle `Tense` |
+| [Noun and adjective complements](complementa.md) | infinitive under a noun as `acl`, `ccomp` (PROIEL) or `xcomp` (LLCT) |
 
 ## Coming next
 

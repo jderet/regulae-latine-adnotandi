@@ -445,3 +445,13 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 | [LEM-7](phaenomena/lemmata.md#rule) | Features (FEATS). Only the following features are used, with these values: |
 | [LEM-8](phaenomena/lemmata.md#rule) | Tense and aspect: |
 | [LEM-9](phaenomena/lemmata.md#rule) | Deponents have `Voice=Pass` on every passive-form word, and `Voice=Act` on their present and future participles and their gerund. This follows the form, like the `p` code of the adnotationes-latinae standard. |
+
+### [Noun and adjective complement clauses](phaenomena/complementa.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [CN-1](phaenomena/complementa.md#rule) | A clause that complements a noun is `acl` of that noun, whatever its type. This covers: |
+| [CN-2](phaenomena/complementa.md#rule) | A clause that complements an adjective depends on it: |
+| [CN-3](phaenomena/complementa.md#rule) | A relative clause without an antecedent that complements an adjective (*dignus qui imperet*, *indignos quos habeas*, *idoneus qui*) is `ccomp:relcl` of the adjective, following [REL-2](phaenomena/relativa.md#rule). The relative keeps its function inside the relative clause ([REL-3](phaenomena/relativa.md#rule)). |
+| [CN-4](phaenomena/complementa.md#rule) | If the noun or adjective is the predicate of *sum* (expressed or not) and the clause is its subject, the clause is `csubj` of the predicate, not `acl` or `ccomp`. Examples: *tempus est abire*, *mos est*, *necesse est*, *opus est*, *facile est*, *utile est*, *aequum est*, *fas est*, and *mihi uiuere Christus est* ([IMP-1](phaenomena/impersonalia.md#rule), [COP-1](phaenomena/copula.md#rule)). If the predicate adjective has its own nominal subject (*paratus sum pugnare*), CN-2 applies again. |
+| [CN-5](phaenomena/complementa.md#rule) | A clause that complements an adverb (*apte ad dicendum*, *satis ad uiuendum*) depends on it as `advcl`. A comparative clause falls under [COR-1](phaenomena/correlatiuae.md#rule). |

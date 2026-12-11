@@ -445,3 +445,13 @@ Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructi
 | [LEM-7](phaenomena/lemmata.md#regle) | Traits (FEATS). On n'emploie que les traits suivants, avec ces valeurs : |
 | [LEM-8](phaenomena/lemmata.md#regle) | Temps et aspect : |
 | [LEM-9](phaenomena/lemmata.md#regle) | Les déponents ont `Voice=Pass` à toutes les formes de forme passive, et `Voice=Act` à leurs participes présent et futur et à leur gérondif. Cela suit la forme, comme le code `p` de la norme adnotationes-latinae. |
+
+### [Propositions compléments de nom et d'adjectif](phaenomena/complementa.md#regle)
+
+| Règle | Énoncé |
+|---|---|
+| [CN-1](phaenomena/complementa.md#regle) | Une proposition qui complète un nom est `acl` de ce nom, quel que soit son type. Cela vaut pour l'infinitive avec ou sans accusatif (*nuntium te quaestorem obtigisse*, *potestatem dare*, *tempus abeundi* relevant de [GER-4](phaenomena/gerundium-gerundivum.md#regle)), la proposition en *ut* ou *ne* (*spes ut*, *timor ne*), l'interrogative indirecte (*quaestio utrum*, *ratio pro quid*) et la proposition en *quod* ([QQ-3](phaenomena/quod-quin.md#regle)). Sa structure interne ne change pas : l'accusatif d'une infinitive reste son `nsubj` ([ACI-1](phaenomena/accusativus-cum-infinitivo.md#regle)). |
+| [CN-2](phaenomena/complementa.md#regle) | Une proposition qui complète un adjectif dépend de lui : |
+| [CN-3](phaenomena/complementa.md#regle) | Une relative sans antécédent qui complète un adjectif (*dignus qui imperet*, *indignos quos habeas*, *idoneus qui*) est `ccomp:relcl` de l'adjectif, selon [REL-2](phaenomena/relativa.md#regle). Le relatif garde sa fonction dans la relative ([REL-3](phaenomena/relativa.md#regle)). |
+| [CN-4](phaenomena/complementa.md#regle) | Si le nom ou l'adjectif est le prédicat de *sum* (exprimé ou non) et que la proposition en est le sujet, la proposition est `csubj` du prédicat, et non `acl` ou `ccomp`. C'est le cas de *tempus est abire*, *mos est*, *necesse est*, *opus est*, *facile est*, *utile est*, *aequum est*, *fas est*, et de *mihi uiuere Christus est* ([IMP-1](phaenomena/impersonalia.md#regle), [COP-1](phaenomena/copula.md#regle)). Si l'adjectif prédicat a son propre sujet nominal (*paratus sum pugnare*), on revient à CN-2. |
+| [CN-5](phaenomena/complementa.md#regle) | Une proposition qui complète un adverbe (*apte ad dicendum*, *satis ad uiuendum*) en dépend en `advcl`. Une comparative relève de [COR-1](phaenomena/correlatiuae.md#regle). |

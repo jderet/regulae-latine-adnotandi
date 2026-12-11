@@ -80,6 +80,7 @@ plugins:
             Lexique et morphologie: Lexicon and morphology
             Méthode: Method
             Règles: Rules
+            État de l'art: State of the art
 
 nav:
   - Accueil: index.md
@@ -143,5 +144,7 @@ nav:
       - phaenomena/supinum.md
       - phaenomena/focus.md
       - phaenomena/lemmata.md
+      - phaenomena/complementa.md
   - Règles: regulae.md
+  - État de l'art: status-quaestionis.md
   - Méthode: methode.md
