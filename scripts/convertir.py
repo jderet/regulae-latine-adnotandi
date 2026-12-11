@@ -60,6 +60,16 @@ def corriger(mots):
             fixer("rel", "discourse", "PAR-2")
         if m["rel"] == "case" and h and h["feats"].get("VerbForm") in ("Ger", "Gdv"):
             fixer("rel", "mark", "GER-3")
+        if m["upos"] == "PRON" and m["rel"] == "det" and lem in ("quis", "aliquis"):
+            fixer("lemme", {"quis": "qui", "aliquis": "aliqui"}[lem], "DET-3" if lem == "quis" else "DET-1")
+            fixer("upos", "DET", "DET-3" if lem == "quis" else "DET-1")
+        if m["rel"] == "det" and m["upos"] == "ADV" and lem == "iam":
+            fixer("rel", "advmod:tmod", "LT-3")
+        if m["rel"] == "case" and m["upos"] == "ADV":
+            if lem == "usque" and not any(e["rel"] == "case" and e is not m for e in enfants[m["tete"]]):
+                fixer("upos", "ADP", "PRE-5")
+            else:
+                fixer("rel", "advmod", "PRE-5" if lem == "usque" else "FIX-3")
         if m["rel"] == "iobj":
             fixer("rel", "obl:arg", "OBQ-2")
         if m["rel"] == "amod" and m["upos"] == "VERB":

@@ -44,10 +44,10 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 
 | Règle | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **18,3 (532)** | **23,2 (677)** | **87,4 (17968)** | **19,9 (8974)** | **43,8 (10609)** | **28,4 (1577)** |
+| **Total** | **18,3 (532)** | **23,2 (677)** | **87,4 (17968)** | **19,9 (8974)** | **42,3 (10266)** | **22,8 (1266)** |
 | AG-3 | 3,9 (112) | — | 0,2 (34) | 0,1 (35) | — | 1,9 (105) |
 | CIR-1 | 0,2 (7) | 0,8 (24) | 1,0 (207) | 0,1 (64) | 0,1 (19) | 0,2 (12) |
-| CO-2 | — | 0,1 (4) | 0,1 (15) | 2,6 (1164) | 2,4 (577) | 5,7 (314) |
+| CO-2 | — | 0,1 (4) | 0,1 (15) | 2,6 (1164) | 1,0 (234) | 0,1 (3) |
 | COP-1 | — | 0,0 (1) | — | — | — | — |
 | COP-3 | — | — | 0,1 (12) | — | 0,1 (14) | — |
 | COP-4 | — | — | 0,1 (12) | — | 0,1 (14) | — |
@@ -84,7 +84,7 @@ Toute modification de la norme ou du vérificateur doit laisser ce résultat à 
 
 ## Conversion automatique
 
-Le script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/convertir.py) applique les corrections qui ne demandent aucune interprétation : lemmes normalisés, catégories des listes fermées, *non*/*haud*, *et* « même », connecteurs, préposition d'un gérondif, `iobj`, participe `amod`, agent sans *a/ab*, sous-types hors norme ramenés à la relation de base, coordonnant en `mark`. Il fait aussi une seule correction de structure, sans ambiguïté : le pronom personnel rattaché en `det` à un nom (*ego Lupus*, 5 100 cas dans LLCT) devient la tête, et le nom son `appos` ([NOM-5](phaenomena/nomen.md#regle)). Chaque mot modifié reçoit dans MISC la liste des règles appliquées (`Regula=DET-1,LEM-5`).
+Le script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/convertir.py) applique les corrections qui ne demandent aucune interprétation : lemmes normalisés, catégories des listes fermées, *non*/*haud*, *et* « même », connecteurs, préposition d'un gérondif, `iobj`, participe `amod`, agent sans *a/ab*, sous-types hors norme ramenés à la relation de base, coordonnant en `mark`, *quis*/*aliquis* déterminants (`DET` *qui*/*aliqui*), *iam* en `det`, *una*/*simul cum* et *usque* ([FIX-3](phaenomena/fixed.md#regle), [PRE-5](phaenomena/praepositiones.md#regle)). Il fait aussi une seule correction de structure, sans ambiguïté : le pronom personnel rattaché en `det` à un nom (*ego Lupus*, 5 100 cas dans LLCT) devient la tête, et le nom son `appos` ([NOM-5](phaenomena/nomen.md#regle)). Chaque mot modifié reçoit dans MISC la liste des règles appliquées (`Regula=DET-1,LEM-5`).
 
 ```bash
 python3 scripts/convertir.py entree.conllu > sortie.conllu
@@ -92,16 +92,15 @@ python3 scripts/convertir.py entree.conllu > sortie.conllu
 
 | Treebank | mots corrigés | écarts avant | écarts après | réduction |
 |---|---|---|---|---|
-| [CIRCSE](normes/circse.md) | 427 | 532 | 111 | 79 % |
-| [Perseus](normes/perseus.md) | 568 | 677 | 109 | 84 % |
-| [PROIEL](normes/proiel-ud.md) | 16396 | 17968 | 576 | 97 % |
-| [ITTB](normes/ittb.md) | 8227 | 8974 | 364 | 96 % |
-| [LLCT](normes/llct.md) | 14140 | 10609 | 1261 | 88 % |
-| [UDante](normes/udante.md) | 1137 | 1577 | 428 | 73 % |
+| [CIRCSE](normes/circse.md) | 519 | 532 | 19 | 96 % |
+| [Perseus](normes/perseus.md) | 578 | 677 | 99 | 85 % |
+| [PROIEL](normes/proiel-ud.md) | 16426 | 17968 | 468 | 97 % |
+| [ITTB](normes/ittb.md) | 8338 | 8974 | 251 | 97 % |
+| [LLCT](normes/llct.md) | 14914 | 10266 | 144 | 99 % |
+| [UDante](normes/udante.md) | 1156 | 1266 | 98 | 92 % |
 
 Les écarts restants demandent une relecture, car leur correction change la structure de l'arbre. Il s'agit surtout :
 
-- d'adverbes rattachés en `det` (*iam*, 198 cas dans LLCT) ;
 - des subordonnants et des prépositions employés hors de `mark` et de `case` ;
 - des dépendants de mots-outils.
 

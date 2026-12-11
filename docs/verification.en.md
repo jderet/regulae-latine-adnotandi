@@ -44,10 +44,10 @@ Deviations per 1,000 words, with the raw count in brackets. These figures measur
 
 | Rule | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **18.3 (532)** | **23.2 (677)** | **87.4 (17968)** | **19.9 (8974)** | **43.8 (10609)** | **28.4 (1577)** |
+| **Total** | **18.3 (532)** | **23.2 (677)** | **87.4 (17968)** | **19.9 (8974)** | **42.3 (10266)** | **22.8 (1266)** |
 | AG-3 | 3.9 (112) | — | 0.2 (34) | 0.1 (35) | — | 1.9 (105) |
 | CIR-1 | 0.2 (7) | 0.8 (24) | 1.0 (207) | 0.1 (64) | 0.1 (19) | 0.2 (12) |
-| CO-2 | — | 0.1 (4) | 0.1 (15) | 2.6 (1164) | 2.4 (577) | 5.7 (314) |
+| CO-2 | — | 0.1 (4) | 0.1 (15) | 2.6 (1164) | 1.0 (234) | 0.1 (3) |
 | COP-1 | — | 0.0 (1) | — | — | — | — |
 | COP-3 | — | — | 0.1 (12) | — | 0.1 (14) | — |
 | COP-4 | — | — | 0.1 (12) | — | 0.1 (14) | — |
@@ -96,7 +96,10 @@ The script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adn
 - a participle as `amod`;
 - an agent without *a/ab*;
 - non-standard subtypes reduced to the base relation;
-- a coordinator as `mark`.
+- a coordinator as `mark`;
+- determiner *quis*/*aliquis* (`DET` *qui*/*aliqui*);
+- *iam* as `det`;
+- *una*/*simul cum* and *usque* ([FIX-3](phaenomena/fixed.md#rule), [PRE-5](phaenomena/praepositiones.md#rule)).
 
 It also makes one unambiguous structural correction: a personal pronoun attached as `det` to a noun (*ego Lupus*, 5,100 cases in LLCT) becomes the head, and the noun its `appos` ([NOM-5](phaenomena/nomen.md#rule)).
 
@@ -108,16 +111,15 @@ python3 scripts/convertir.py input.conllu > output.conllu
 
 | Treebank | words corrected | deviations before | deviations after | reduction |
 |---|---|---|---|---|
-| [CIRCSE](normes/circse.md) | 427 | 532 | 111 | 79 % |
-| [Perseus](normes/perseus.md) | 568 | 677 | 109 | 84 % |
-| [PROIEL](normes/proiel-ud.md) | 16396 | 17968 | 576 | 97 % |
-| [ITTB](normes/ittb.md) | 8227 | 8974 | 364 | 96 % |
-| [LLCT](normes/llct.md) | 14140 | 10609 | 1261 | 88 % |
-| [UDante](normes/udante.md) | 1137 | 1577 | 428 | 73 % |
+| [CIRCSE](normes/circse.md) | 519 | 532 | 19 | 96 % |
+| [Perseus](normes/perseus.md) | 578 | 677 | 99 | 85 % |
+| [PROIEL](normes/proiel-ud.md) | 16426 | 17968 | 468 | 97 % |
+| [ITTB](normes/ittb.md) | 8338 | 8974 | 251 | 97 % |
+| [LLCT](normes/llct.md) | 14914 | 10266 | 144 | 99 % |
+| [UDante](normes/udante.md) | 1156 | 1266 | 98 | 92 % |
 
 The remaining deviations need review, because fixing them changes the tree structure. They are mainly:
 
-- adverbs attached as `det` (*iam*, 198 cases in LLCT);
 - subordinators and prepositions used outside `mark` and `case`;
 - dependents of function words.
 

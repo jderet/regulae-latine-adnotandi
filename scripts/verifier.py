@@ -104,7 +104,7 @@ def verifier(mots):
             E.append(("NUM-1", m["id"], f"nummod {up}"))
         if r == "flat:name" and (up != "PROPN" or (h and h["upos"] != "PROPN")):
             E.append(("NP-1", m["id"], "flat:name hors PROPN"))
-        if forme in ("que", "ue") and m["id"] > 1 and r not in ("cc", "fixed"):
+        if forme in ("que", "ue") and lem in ("que", "ue") and r not in ("cc", "fixed"):
             E.append(("CO-2", m["id"], f"{forme} {r}"))
         if lem in CONNECTEURS and r == "cc":
             E.append(("PAR-2", m["id"], f"{lem} cc"))
