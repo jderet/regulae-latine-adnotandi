@@ -32,7 +32,7 @@
 
 UD définit `discourse` pour les mots qui ne jouent aucun rôle syntaxique dans la proposition, et `cc` pour les coordonnants. Les treebanks emploient `discourse` pour *nam*, *enim*, *autem* et *igitur* (de 95 % à 100 % des cas, CIRCSE mis à part) et rattachent le connecteur au prédicat principal quand il suit un subordonnant initial (PROIEL 188 contre 21, ITTB 1 238 contre 63, UDante 47 contre 19).
 
-**Par rapport à adnotationes-latinae.** *nam*, *enim* et *autem* sont `PART` `discourse`, comme dans la norme. **Écart, à valider** : la norme fait d'*igitur*, d'*ergo* (décision 15) et d'*itaque* (décision 38) des `CCONJ` `cc`, « comme CIRCSE ». La présente fiche en fait des connecteurs `discourse` (PAR-2). Pinkster les range parmi les connecteurs, non parmi les coordonnants (§ 24.43–24.45). Ils sont postposés (test 1). CIRCSE n'en a que dix, partagés à égalité. Tous les autres treebanks emploient `discourse` (ITTB : 3 304 *igitur* sur 3 384).
+**Par rapport à adnotationes-latinae.** *nam*, *enim* et *autem* sont `PART` `discourse`, comme dans la norme. **Écart validé** : la norme fait d'*igitur*, d'*ergo* (décision 15) et d'*itaque* (décision 38) des `CCONJ` `cc`, « comme CIRCSE ». La présente fiche en fait des connecteurs `discourse` (PAR-2). Pinkster les range parmi les connecteurs, non parmi les coordonnants (§ 24.43–24.45). Ils sont postposés (test 1). CIRCSE n'en a que dix, partagés à égalité. Tous les autres treebanks emploient `discourse` (ITTB : 3 304 *igitur* sur 3 384).
 
 ## En bref
 

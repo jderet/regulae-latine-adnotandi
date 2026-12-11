@@ -61,7 +61,7 @@ UD gives `cc` to coordinators, `discourse` to particles that play no role in the
 
 **Compared with adnotationes-latinae.** *nam*, *enim* and *autem* are `PART` `discourse`, as in that standard.
 
-**Departure, to be validated.** The standard makes *igitur*, *ergo* (decision 15) and *itaque* (decision 38) `CCONJ` `cc`, "as in CIRCSE". This page makes them `discourse` connectives (PAR-2), for four reasons:
+**Validated departure.** The standard makes *igitur*, *ergo* (decision 15) and *itaque* (decision 38) `CCONJ` `cc`, "as in CIRCSE". This page makes them `discourse` connectives (PAR-2), for four reasons:
 
 - Pinkster classes them as connectives, not coordinators (§ 24.43–24.45).
 - They come second in their clause (test 1).
