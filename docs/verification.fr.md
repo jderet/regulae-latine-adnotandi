@@ -84,7 +84,7 @@ Toute modification de la norme ou du vérificateur doit laisser ce résultat à 
 
 ## Conversion automatique
 
-Le script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/convertir.py) applique les corrections qui ne demandent aucune interprétation : lemmes normalisés, catégories des listes fermées, *non*/*haud*, *et* « même », connecteurs, préposition d'un gérondif, `iobj`, participe `amod`, agent sans *a/ab*, sous-types hors norme ramenés à la relation de base, coordonnant en `mark`. Chaque mot modifié reçoit dans MISC la liste des règles appliquées (`Regula=DET-1,LEM-5`).
+Le script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/convertir.py) applique les corrections qui ne demandent aucune interprétation : lemmes normalisés, catégories des listes fermées, *non*/*haud*, *et* « même », connecteurs, préposition d'un gérondif, `iobj`, participe `amod`, agent sans *a/ab*, sous-types hors norme ramenés à la relation de base, coordonnant en `mark`. Il fait aussi une seule correction de structure, sans ambiguïté : le pronom personnel rattaché en `det` à un nom (*ego Lupus*, 5 100 cas dans LLCT) devient la tête, et le nom son `appos` ([NOM-5](phaenomena/nomen.md#regle)). Chaque mot modifié reçoit dans MISC la liste des règles appliquées (`Regula=DET-1,LEM-5`).
 
 ```bash
 python3 scripts/convertir.py entree.conllu > sortie.conllu
@@ -92,16 +92,16 @@ python3 scripts/convertir.py entree.conllu > sortie.conllu
 
 | Treebank | mots corrigés | écarts avant | écarts après | réduction |
 |---|---|---|---|---|
-| [CIRCSE](normes/circse.md) | 397 | 532 | 126 | 76 % |
+| [CIRCSE](normes/circse.md) | 427 | 532 | 111 | 79 % |
 | [Perseus](normes/perseus.md) | 568 | 677 | 109 | 84 % |
-| [PROIEL](normes/proiel-ud.md) | 16262 | 17968 | 643 | 96 % |
-| [ITTB](normes/ittb.md) | 8225 | 8974 | 365 | 96 % |
-| [LLCT](normes/llct.md) | 3929 | 10609 | 6370 | 40 % |
-| [UDante](normes/udante.md) | 1133 | 1577 | 430 | 73 % |
+| [PROIEL](normes/proiel-ud.md) | 16396 | 17968 | 576 | 97 % |
+| [ITTB](normes/ittb.md) | 8227 | 8974 | 364 | 96 % |
+| [LLCT](normes/llct.md) | 14140 | 10609 | 1261 | 88 % |
+| [UDante](normes/udante.md) | 1137 | 1577 | 428 | 73 % |
 
 Les écarts restants demandent une relecture, car leur correction change la structure de l'arbre. Il s'agit surtout :
 
-- du pronom personnel rattaché en `det` au nom propre dans les chartes de LLCT (*ego Lupus*), à reprendre selon [NOM-5](phaenomena/nomen.md#regle) ;
+- d'adverbes rattachés en `det` (*iam*, 198 cas dans LLCT) ;
 - des subordonnants et des prépositions employés hors de `mark` et de `case` ;
 - des dépendants de mots-outils.
 

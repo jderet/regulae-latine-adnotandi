@@ -73,6 +73,18 @@ def corriger(mots):
             fixer("rel", m["rel"].split(":")[0], "inventaire")
         if regles:
             m["regles"] = regles
+    # NOM-5 : pronom personnel rattaché en det à un nom (ego Lupus) -> le nom est appos du pronom
+    for m in mots:
+        h = par.get(m["tete"])
+        if m["rel"] == "det" and m["upos"] == "PRON" and u_i(m["lemme"]) in ("ego", "tu", "nos", "uos") \
+                and h and h["upos"] in ("NOUN", "PROPN"):
+            m["tete"], m["rel"] = h["tete"], h["rel"]
+            h["tete"], h["rel"] = m["id"], "appos"
+            for e in enfants[h["id"]]:
+                if e is not m and e["rel"] in ("cc", "case", "mark"):
+                    e["tete"] = m["id"]
+            m.setdefault("regles", []).append("NOM-5")
+            h.setdefault("regles", []).append("NOM-5")
 
 
 def convertir(chemin, sortie):
@@ -96,7 +108,7 @@ def convertir(chemin, sortie):
                 sortie.write(l + "\n")
                 continue
             c = m["c"]
-            c[2], c[3], c[7] = m["lemme"], m["upos"], m["rel"]
+            c[2], c[3], c[6], c[7] = m["lemme"], m["upos"], str(m["tete"]), m["rel"]
             if m.get("regles"):
                 misc = [] if c[9] == "_" else c[9].split("|")
                 misc.append("Regula=" + ",".join(m["regles"]))

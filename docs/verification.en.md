@@ -98,6 +98,8 @@ The script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adn
 - non-standard subtypes reduced to the base relation;
 - a coordinator as `mark`.
 
+It also makes one unambiguous structural correction: a personal pronoun attached as `det` to a noun (*ego Lupus*, 5,100 cases in LLCT) becomes the head, and the noun its `appos` ([NOM-5](phaenomena/nomen.md#rule)).
+
 Each modified word receives in MISC the list of rules applied (`Regula=DET-1,LEM-5`).
 
 ```bash
@@ -106,16 +108,16 @@ python3 scripts/convertir.py input.conllu > output.conllu
 
 | Treebank | words corrected | deviations before | deviations after | reduction |
 |---|---|---|---|---|
-| [CIRCSE](normes/circse.md) | 397 | 532 | 126 | 76 % |
+| [CIRCSE](normes/circse.md) | 427 | 532 | 111 | 79 % |
 | [Perseus](normes/perseus.md) | 568 | 677 | 109 | 84 % |
-| [PROIEL](normes/proiel-ud.md) | 16262 | 17968 | 643 | 96 % |
-| [ITTB](normes/ittb.md) | 8225 | 8974 | 365 | 96 % |
-| [LLCT](normes/llct.md) | 3929 | 10609 | 6370 | 40 % |
-| [UDante](normes/udante.md) | 1133 | 1577 | 430 | 73 % |
+| [PROIEL](normes/proiel-ud.md) | 16396 | 17968 | 576 | 97 % |
+| [ITTB](normes/ittb.md) | 8227 | 8974 | 364 | 96 % |
+| [LLCT](normes/llct.md) | 14140 | 10609 | 1261 | 88 % |
+| [UDante](normes/udante.md) | 1137 | 1577 | 428 | 73 % |
 
 The remaining deviations need review, because fixing them changes the tree structure. They are mainly:
 
-- the personal pronoun attached as `det` to the proper name in LLCT's charters (*ego Lupus*), to be redone under [NOM-5](phaenomena/nomen.md#rule);
+- adverbs attached as `det` (*iam*, 198 cases in LLCT);
 - subordinators and prepositions used outside `mark` and `case`;
 - dependents of function words.
 
