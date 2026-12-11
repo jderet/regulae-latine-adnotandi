@@ -102,7 +102,7 @@
 | **maias** (LX-8, hors Vocabularium) | ADV | — | 17 |  |  | Maias 16, Maias. 1 |  |  |  |
 | **majestas** | NOUN | `L041992` | 24 | maiestas 1 | maiestas 2 | maiestas 12 | maiestas 5 |  | maiestas 4 |
 | **majores** | NOUN | `L041996` | 6 |  | maiores 5 | maiores 1 |  |  |  |
-| **maioritas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | maioritas 1 |  |  |
+| **maioritas** (LE-7, Du Cange : MAJORITAS) | NOUN | — | 1 |  |  |  | maioritas 1 |  |  |
 | **Maius** | NOUN | `L042004` | 20 |  |  |  |  | maius 20 |  |
 | **Maius** | PROPN | `L042004` | 1 |  |  | Maius 1 |  |  |  |
 | **Majus** | ADJ | `L042005` | 62 |  |  |  |  | maius 61 | maius 1 |
@@ -152,14 +152,14 @@
 | **mancipium** | NOUN | `L042226` | 9 |  | mancipium 2 | mancipium 6 |  | mancipium 1 |  |
 | **mancipo** | VERB | `L042227` | 1 |  |  |  | mancipo 1 |  |  |
 | **mancus** | ADJ | `L042229` | 1 |  |  |  | mancus 1 |  |  |
-| **mancusus** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | mancusus 2 |  |
+| **mancusus** (LE-7, Du Cange : MANCUSUS) | NOUN | — | 2 |  |  |  |  | mancusus 2 |  |
 | **mandatum** | NOUN | `L042241` | 245 | mandatum 1 | mandatum 3 | mandatum 58 | mandatum 6 | mandatum 174 | mandatum 3 |
 | **mando** | VERB | `L042248,L042249` | 67 | mando 3 | mando 4 | mando 37 | mando 13 | mando 5 | mando 5 |
 | **manduco** | VERB | `L042267` | 162 |  | manduco 2 | manduco 141 | manduco 19 |  |  |
 | **mane** | ADV | `L042272` | 22 |  | mane 1 | mane 21 |  |  |  |
 | **mane** | NOUN | `L042272` | 2 |  |  | mane 1 | mane 1 |  |  |
 | **maneo** | VERB | `L042275` | 324 | maneo 16 | maneo 12 | maneo 100 | maneo 188 | maneo 5 | maneo 3 |
-| **maneries** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | maneries 1 |
+| **maneries** (LE-7, Du Cange : MANERIES) | NOUN | — | 1 |  |  |  |  |  | maneries 1 |
 | **Manes** | NOUN | `L042276,L042277` | 1 |  |  |  | manes 1 |  |  |
 | **Manes** | PROPN | `L042276,L042277` | 14 | manes 13 | Manes 1 |  |  |  |  |
 | **Manfredus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | manfredus 1 |
@@ -205,16 +205,16 @@
 | **manus** | NOUN | `L042422` | 2094 | manus 146 | manus 52 | manus 218 | manus 73 | manus 1594 | manus 11 |
 | **mapalia** | NOUN | `L042429` | 1 |  | mapalia 1 |  |  |  |  |
 | **mappa** | NOUN | `L042430` | 2 |  | mappa 2 |  |  |  |  |
-| **maranatha** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | maranatha 1 |  |  |  |
+| **maranatha** (LE-7, Du Cange : MARAN-ATHA) | VERB | — | 1 |  |  | maranatha 1 |  |  |  |
 | **Marathon** | PROPN | `L042437` | 1 |  |  | Marathon 1 |  |  |  |
 | **Marcellinus** | PROPN | `L042450` | 4 |  |  | Marcellinus 4 |  |  |  |
 | **Marcellus** | PROPN | `L042451` | 7 |  | Marcellus 1 | Marcellus 6 |  |  |  |
 | **marceo** | VERB | `L042453` | 6 | marceo 6 |  |  |  |  |  |
-| **marchia** (LX-8, hors Vocabularium) | NOUN | — | 6 |  |  |  |  |  | marchia 6 |
+| **marchia** (LE-7, Du Cange : MARCHIA) | NOUN | — | 6 |  |  |  |  |  | marchia 6 |
 | **marchianista** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | marchianista 1 |  |  |
-| **marchianus** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  |  | marchianus 1 |  | marchianus 1 |
-| **marchio** (LX-8, hors Vocabularium) | NOUN | — | 13 |  |  |  |  | marchio 9 | marchio 4 |
-| **Marchius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  | marchius 1 |  |  |
+| **marchianus** (LE-7, Du Cange : MARCHIANUS) | ADJ | — | 2 |  |  |  | marchianus 1 |  | marchianus 1 |
+| **marchio** (LE-7, Du Cange : MARCHIO) | NOUN | — | 13 |  |  |  |  | marchio 9 | marchio 4 |
+| **Marchius** (LE-7, Du Cange : MARCHIUS) | PROPN | — | 1 |  |  |  | marchius 1 |  |  |
 | **Marcianula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Marcianula 1 |  |
 | **Marcion** | PROPN | `L042473` | 1 |  |  |  | marcion 1 |  |  |
 | **Marcius** | ADJ | `L042480` | 2 |  | Marcius 2 |  |  |  |  |
@@ -229,7 +229,7 @@
 | **Maria** | PROPN | `L042525,L042526` | 368 |  |  | Maria 55 | maria 13 | Maria 300 |  |
 | **Marianus** | ADJ | `L042533` | 1 |  |  | Marianus 1 |  |  |  |
 | **Marichisus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Marichisus 1 |  |
-| **Marila** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Marila 3 |  |
+| **Marila** (LE-7, Du Cange : MARILA) | PROPN | — | 3 |  |  |  |  | Marila 3 |  |
 | **Marilaum** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Marilaum 3 |  |
 | **Marinianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Marinianum 1 |  |
 | **marinianus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Marinianus 1 |  |
@@ -258,14 +258,14 @@
 | **Marsilia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | marsilia 1 |
 | **Marsus** | ADJ | `L042633` | 1 | marsus 1 |  |  |  |  |  |
 | **mart** (LX-8, hors Vocabularium) | ADP | — | 1 |  |  | Mart 1 |  |  |  |
-| **martellus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | martellus 1 |  |  |
+| **martellus** (LE-7, Du Cange : MARTELLUS) | NOUN | — | 1 |  |  |  | martellus 1 |  |  |
 | **Martha** | PROPN | `L042640` | 14 |  |  | Martha 13 |  | Martha 1 |  |
 | **Martialis** | ADJ | `L042642` | 1 |  | Martialis 1 |  |  |  |  |
 | **Martialis** | PROPN | `L042643` | 2 |  |  | Martialis 2 |  |  |  |
 | **martias** (LX-8, hors Vocabularium) | ADV | — | 3 |  |  | Martias 3 |  |  |  |
 | **Martinulus** (LX-8, hors Vocabularium) | PROPN | — | 8 |  |  |  |  | Martinulus 8 |  |
 | **Martinus** | PROPN | `L042653` | 638 |  |  |  |  | Martinus 638 |  |
-| **martiolus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | martiolus 1 |  |  |  |  |
+| **martiolus** (LE-7, Du Cange : MARTIOLUS) | NOUN | — | 1 |  | martiolus 1 |  |  |  |  |
 | **Martius** | ADJ | `L042656` | 61 |  | Martius 1 | Martius 10 |  | Martius 46, martius 4 |  |
 | **Martius** | PROPN | `L042657` | 11 |  |  |  |  | Martius 11 |  |
 | **martyr** | NOUN | `L042661` | 11 |  |  | martyr 1 | martyr 3 | martyr 7 |  |
@@ -281,7 +281,7 @@
 | **Massagetes** | PROPN | `L042703` | 1 | massagetes 1 |  |  |  |  |  |
 | **massaricius** (LX-8, hors Vocabularium) | ADJ | — | 118 |  |  |  |  | massaricius 118 |  |
 | **massaricius** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | massaricius 1 |  |
-| **massarius** (LX-8, hors Vocabularium) | NOUN | — | 61 |  |  |  |  | massarius 61 |  |
+| **massarius** (LE-7, Du Cange : MASSARIUS) | NOUN | — | 61 |  |  |  |  | massarius 61 |  |
 | **Massilia** | PROPN | `L042713` | 1 |  | Massilia 1 |  |  |  |  |
 | **Massilienses** | PROPN | `L042715` | 1 |  | Massilienses 1 |  |  |  |  |
 | **matara** | NOUN | `L042758` | 1 |  |  | matara 1 |  |  |  |
@@ -326,7 +326,7 @@
 | **maturus** | ADJ | `L042872` | 14 | maturus 2 |  | maturus 12 |  |  |  |
 | **matutinus** | ADJ | `L042878` | 10 | matutinus 1 | matutinus 1 | matutinus 4 | matutinus 2 |  | matutinus 2 |
 | **Mavors** | PROPN | `L042882` | 1 | mauors 1 |  |  |  |  |  |
-| **Maurellus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Maurellus 6 |  |
+| **Maurellus** (LE-7, Du Cange : MAURELLUS) | PROPN | — | 6 |  |  |  |  | Maurellus 6 |  |
 | **Mauretania** | NOUN | `L042889` | 1 |  |  |  | mauri 1 |  |  |
 | **Mauricius** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Mauricius 5 |  |
 | **Mauriscus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Mauriscus 2 |  |
@@ -351,7 +351,7 @@
 | **medicabilis** | ADJ | `L043008` | 1 |  |  | medicabilis 1 |  |  |  |
 | **medicamentum** | NOUN | `L043016` | 1 |  |  |  | medicamentum 1 |  |  |
 | **medicatio** | NOUN | `L043017` | 2 |  |  |  | medicatio 2 |  |  |
-| **medicativus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | medicatiuus 1 |  |  |
+| **medicativus** (LE-7, Du Cange : MEDICATIVUS) | ADJ | — | 1 |  |  |  | medicatiuus 1 |  |  |
 | **medicina** | NOUN | `L043022` | 15 | medicina 2 | medicina 3 | medicina 7 | medicina 3 |  |  |
 | **medicinalis** | ADJ | `L043023` | 3 |  |  |  | medicinalis 2 |  | medicinalis 1 |
 | **medicinus** | ADJ | `L043025` | 14 |  |  |  | medicinus 14 |  |  |
@@ -422,7 +422,7 @@
 | **memorabiliter** | ADV | `L043422` | 1 |  |  |  |  |  | memorabiliter 1 |
 | **memoralius** | ADJ | `L043427` | 9 |  |  |  | memoratiuus 9 |  |  |
 | **memorandus** | ADJ | `L043428` | 3 | memorandus 2 |  | memorandus 1 |  |  |  |
-| **memoratorium** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | memoratorium 1 |  |
+| **memoratorium** (LE-7, Du Cange : MEMORATORIUM) | NOUN | — | 1 |  |  |  |  | memoratorium 1 |  |
 | **memoria** | NOUN | `L043437` | 575 | memoria 10 | memoria 4 | memoria 33 | memoria 15 | memoria 502 | memoria 11 |
 | **memoro** | NOUN | `L043449` | 2 |  | memoro 2 |  |  |  |  |
 | **memoro** | VERB | `L043449` | 61 | memoro 9 | memoro 5 | memoro 2 | memoro 2 | memoro 39 | memoro 4 |
@@ -439,7 +439,7 @@
 | **Menecrates** | PROPN | `L043517` | 1 |  | Menecrates 1 |  |  |  |  |
 | **Menelaus** | NOUN | `L043525` | 1 |  |  | Menelaus 1 |  |  |  |
 | **Menelaus** | PROPN | `L043525` | 4 | menelaus 1 | Menelaus 1 | Menelaus 2 |  |  |  |
-| **Menna** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Menna 1 |  |  |  |
+| **Menna** (LE-7, Du Cange : MENNA) | PROPN | — | 1 |  |  | Menna 1 |  |  |  |
 | **mennianus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | Mennianus 1 |  |  |  |
 | **Menophilus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Menophilus 1 |  |  |  |
 | **mens** | NOUN | `L043565` | 325 | mens 28 | mens 10 | mens 49 | mens 207 | mens 2 | mens 29 |
@@ -552,13 +552,13 @@
 | **militia** | NOUN | `L044117` | 25 |  | militia 6 | militia 4 | militia 9 |  | militia 6 |
 | **milito** | VERB | `L044119` | 14 | milito 1 |  | milito 2 | milito 4 |  | milito 7 |
 | **milium** | NOUN | `L044121` | 5 |  |  | milium 2 |  | milium 3 |  |
-| **mille** | NUM | `L044122` | 173 | mille 6 | mille 18 | mille 132, milia 2 | mille 11 | mille 3 | mille 1 |
+| **mille** | NUM | `L044122` | 172 | mille 6 | mille 18 | mille 131, milia 2 | mille 11 | mille 3 | mille 1 |
 | **millenarius** | ADJ | `L044126` | 2 |  |  |  | millenarius 2 |  |  |
 | **millenarius** | NOUN | `L044126` | 1 |  |  |  | millenarius 1 |  |  |
 | **milleni** | ADJ | `L044127` | 1 |  |  |  |  |  | millenus 1 |
 | **millesimus** | ADJ | `L044131` | 3 | millesimus 1 |  | mille(n)simus 1 |  |  | millesimus 1 |
 | **millies** | ADV | `L044132` | 6 |  | millies 2 | miliens 3, milies 1 |  |  |  |
-| **millium** (LX-8, hors Vocabularium) | NUM | — | 1 |  |  | millium 1 |  |  |  |
+| **millium** (LE-7, Du Cange : MILLIUM) | NUM | — | 1 |  |  | millium 1 |  |  |  |
 | **Milo** | PROPN | `L044137,L044138` | 19 |  |  | Milo 19 |  |  |  |
 | **milua** | NOUN | `L044150` | 1 |  | milva 1 |  |  |  |  |
 | **Milundulus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Milundulus 2 |  |
@@ -574,7 +574,7 @@
 | **Minchius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Minchius 1 |  |
 | **Minculus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Minculus 1 |  |
 | **mine** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | mine 1 |
-| **minera** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | minera 1 |
+| **minera** (LE-7, Du Cange : MINERA) | NOUN | — | 1 |  |  |  |  |  | minera 1 |
 | **minerale** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | minerale 1 |
 | **mineralis** (LX-8, hors Vocabularium) | ADJ | — | 3 |  |  |  | mineralis 3 |  |  |
 | **Minerva** | NOUN | `L044210` | 1 |  |  | Minerva 1 |  |  |  |
@@ -643,7 +643,7 @@
 | **missa** | NOUN | `L044425` | 35 |  |  |  | missa 2 | missa 33 |  |
 | **missile** | NOUN | `L044430` | 1 | missile 1 |  |  |  |  |  |
 | **missio** | NOUN | `L044433` | 8 |  | missio 2 | missio 1 | missio 4 |  | missio 1 |
-| **misso** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | misso 1 |  |  |  |
+| **misso** (LE-7, Du Cange : MISSARE) | VERB | — | 1 |  |  | misso 1 |  |  |  |
 | **missum** | VERB | `L044438` | 1 |  |  | missum 1 |  |  |  |
 | **missus** | NOUN | `L044441` | 414 |  |  | missus 2 |  | missus 412 |  |
 | **mistio** | NOUN | `L044446` | 31 |  |  | mixtio 1 | mixtio 28 |  | mixtio 2 |
@@ -662,7 +662,7 @@
 | **mobiliter** | ADV | `L044528` | 1 |  |  | mobiliter 1 |  |  |  |
 | **Mocatus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | mocatus 1 |
 | **moderamen** | NOUN | `L044536` | 49 |  |  |  |  | moderamen 48 | moderamen 1 |
-| **moderantia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | moderantia 1 |  |  |
+| **moderantia** (LE-7, Du Cange : MODERANTIA) | NOUN | — | 1 |  |  |  | moderantia 1 |  |  |
 | **moderatio** | NOUN | `L044541` | 8 |  |  | moderatio 6 | moderatio 1 | moderatio 1 |  |
 | **moderatus** | ADJ | `L044545` | 2 |  |  | moderatus 2 |  |  |  |
 | **moderatus** | ADV | `L044545` | 2 |  | moderatus 2 |  |  |  |  |
@@ -698,7 +698,7 @@
 | **molaris** | ADJ | `L044638` | 2 |  |  | molaris 2 |  |  |  |
 | **molaris** | NOUN | `L044639` | 1 |  | molaris 1 |  |  |  |  |
 | **moles** | NOUN | `L044650` | 12 | moles 8 | moles 1 | moles 2 | moles 1 |  |  |
-| **molestatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | molestatio 1 |  |
+| **molestatio** (LE-7, Du Cange : MOLESTATIO) | NOUN | — | 1 |  |  |  |  | molestatio 1 |  |
 | **moleste** | ADV | `L044651` | 13 |  |  | moleste 13 |  |  |  |
 | **molestia** | NOUN | `L044652` | 17 |  |  | molestia 15 |  | molestia 2 |  |
 | **molesto** | VERB | `L044653` | 7 |  | molesto 1 |  | molesto 2 | molesto 4 |  |
@@ -710,7 +710,7 @@
 | **molior** | VERB | `L044667` | 15 | molior 5 | molior 2 | molior 1 | molior 3 |  | molior 4 |
 | **molitus** | ADJ | `L044676` | 1 |  |  | molitus 1 |  |  |  |
 | **mollesco** | VERB | `L044679` | 1 |  |  |  |  |  | mollesco 1 |
-| **mollificatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | mollificatio 1 |  |  |
+| **mollificatio** (LE-7, Du Cange : MOLLIFICATIO) | NOUN | — | 1 |  |  |  | mollificatio 1 |  |  |
 | **mollifico** | VERB | `L044687` | 1 |  |  |  | mollifico 1 |  |  |
 | **mollio** | VERB | `L044691` | 3 | mollio 3 |  |  |  |  |  |
 | **mollis** | ADJ | `L044693` | 43 | mollis 15 | mollis 9 | mollis 13 | mollis 3 |  | mollis 3 |
@@ -763,11 +763,11 @@
 | **monticulus** | PROPN | `L044893` | 2 |  |  |  |  | Monticulus 2 |  |
 | **Montinianum** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Montinianum 5 |  |
 | **Montio** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Montio 2 |  |
-| **monto** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  |  | monto 4 |  |
-| **monto** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | monto 1 |
+| **monto** (LE-7, Du Cange : MONTO) | NOUN | — | 4 |  |  |  |  | monto 4 |  |
+| **monto** (LE-7, Du Cange : MONTO) | X | — | 1 |  |  |  |  |  | monto 1 |
 | **Montro** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Montro 1 |  |
 | **Montulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Montulus 1 |  |
-| **montuositas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | montuositas 1 |
+| **montuositas** (LE-7, Du Cange : MONTUOSITAS) | NOUN | — | 1 |  |  |  |  |  | montuositas 1 |
 | **monumentum** | NOUN | `L044905` | 62 | monumentum 2 | monumentum 6 | monumentum 51 | monumentum 2 |  | monumentum 1 |
 | **mopsuestenus** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | mopsuestenus 2 |  |  |
 | **Mopsus** | PROPN | `L044916` | 19 |  |  |  |  |  | mopsus 19 |
@@ -873,9 +873,9 @@
 | **mundanus** | ADJ | `L045307` | 9 |  |  |  | mundanus 8 |  | mundanus 1 |
 | **mundanus** | NOUN | `L045308` | 2 |  |  |  | mundanus 2 |  |  |
 | **munditia** | NOUN | `L045325` | 3 |  |  |  | munditia 3 |  |  |
-| **mundium** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | mundium 1 |  |
+| **mundium** (LE-7, Du Cange : MUNDIUM) | NOUN | — | 1 |  |  |  |  | mundium 1 |  |
 | **mundo** | VERB | `L045328` | 33 |  |  | mundo 24 | mundo 8 |  | mundo 1 |
-| **mundualdus** (LX-8, hors Vocabularium) | NOUN | — | 12 |  |  |  |  | mundualdus 12 |  |
+| **mundualdus** (LE-7, Du Cange : MUNDUALDUS) | NOUN | — | 12 |  |  |  |  | mundualdus 12 |  |
 | **mundum** | NOUN | `L045331` | 1 |  | mundum 1 |  |  |  |  |
 | **mundus** | ADJ | `L045332` | 61 |  | mundus 2 | mundus 28 | mundus 7 | mundus 24 |  |
 | **mundus** | NOUN | `L045334` | 452 | mundus 30 | mundus 1 | mundus 144 | mundus 203 | mundus 1 | mundus 73 |

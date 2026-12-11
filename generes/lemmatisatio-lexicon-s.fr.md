@@ -26,7 +26,7 @@
 | **sacerdotium** | NOUN | `L061996` | 14 |  | sacerdotium 2 | sacerdotium 4 |  | sacerdotium 4 | sacerdotium 4 |
 | **sacramentalis** | ADJ | `L062010` | 21 |  |  |  | sacramentalis 21 |  |  |
 | **sacramentalis** | NOUN | `L062010` | 3 |  |  |  |  | sacramentalis 3 |  |
-| **sacramentaliter** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  |  | sacramentaliter 2 |  |  |
+| **sacramentaliter** (LE-7, Du Cange : SACRAMENTALITER) | ADV | — | 2 |  |  |  | sacramentaliter 2 |  |  |
 | **sacramentum** | NOUN | `L062012` | 503 | sacramentum 1 | sacramentum 2 | sacramentum 7 | sacramentum 478 | sacramentum 14 | sacramentum 1 |
 | **sacrarium** | NOUN | `L062016` | 2 |  |  | sacrarium 2 |  |  |  |
 | **sacratus** | ADJ | `L062024` | 13 | sacratus 5 |  |  |  |  | sacratus 8 |
@@ -38,7 +38,7 @@
 | **sacrilegus** | ADJ | `L062045` | 2 |  |  | sacrilegus 1 | sacrilegus 1 |  |  |
 | **sacro** | VERB | `L062050` | 1 |  |  |  |  |  | sacro 1 |
 | **sacrosanctus** | ADJ | `L062051` | 5 |  |  |  |  |  | sacrosanctus 5 |
-| **sacrum** (LX-8, hors Vocabularium) | NOUN | — | 24 | sacrum 20 | sacrum 1 | sacrum 3 |  |  |  |
+| **sacrum** (LE-7, Du Cange : SACRUM2) | NOUN | — | 24 | sacrum 20 | sacrum 1 | sacrum 3 |  |  |  |
 | **Saddoc** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Saddoc 2 |  |  |  |
 | **Sadducaeus** | NOUN | `L062058` | 15 |  |  | Sadducaei 14 | sadducaeus 1 |  |  |
 | **saecularis** | ADJ | `L062065` | 11 |  | saecularis 2 | saecularis 3 | saecularis 5 | saecularis 1 |  |
@@ -75,7 +75,7 @@
 | **Salamis** | PROPN | `L062198` | 3 |  |  | Salamis 3 |  |  |  |
 | **Salathihel** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  | Salathihel 3 |  |  |  |
 | **salax** | ADJ | `L062221` | 1 |  | salax 1 |  |  |  |  |
-| **Saldus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Saldus 2 |  |
+| **Saldus** (LE-7, Du Cange : Saldus) | PROPN | — | 2 |  |  |  |  | Saldus 2 |  |
 | **Sale** | PROPN | `L062224` | 1 |  |  | Sale 1 |  |  |  |
 | **Saliaris** | ADJ | `L062248,L062249` | 1 |  |  | Saliaris 1 |  |  |  |
 | **saliciola** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | saliciola 1 |  |
@@ -152,9 +152,9 @@
 | **sanguen** | NOUN | `L062583` | 1 |  | sanguen 1 |  |  |  |  |
 | **sanguinarius** | ADJ | `L062587` | 1 |  |  | sanguinarius 1 |  |  |  |
 | **sanguineus** | ADJ | `L062589` | 4 | sanguineus 4 |  |  |  |  |  |
-| **sanguinitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | sanguinitas 1 |  |
+| **sanguinitas** (LE-7, Du Cange : SANGUINITAS) | NOUN | — | 1 |  |  |  |  | sanguinitas 1 |  |
 | **sanguinolentus** | ADJ | `L062592` | 1 | sanguinolentus 1 |  |  |  |  |  |
-| **sanguinus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | sanguinus 1 |  |  |
+| **sanguinus** (LE-7, Du Cange : SANGUINUS) | ADJ | — | 1 |  |  |  | sanguinus 1 |  |  |
 | **sanguis** | NOUN | `L062594` | 211 | sanguis 41 | sanguis 8 | sanguis 77 | sanguis 71 |  | sanguis 14 |
 | **sanguisuga** | NOUN | `L062595` | 2 |  |  | sanguisuga 1 |  |  | sanguisuga 1 |
 | **sanies** | NOUN | `L062598` | 2 | sanies 1 |  |  |  |  | sanies 1 |
@@ -226,7 +226,7 @@
 | **Saturnia** | PROPN | `L062951` | 1 |  | Saturnia 1 |  |  |  |  |
 | **Saturninus** | PROPN | `L062958` | 2 |  |  | Saturninus 1 |  | Saturninus 1 |  |
 | **Saturnius** | ADJ | `L062960` | 5 |  | Saturnius 2 |  |  |  | saturnius 3 |
-| **Saturnum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Saturnum 1 |  |
+| **Saturnum** (LE-7, Du Cange : SATURNUM) | PROPN | — | 1 |  |  |  |  | Saturnum 1 |  |
 | **Saturnus** | PROPN | `L062962` | 5 | saturnus 1 |  |  | saturnus 1 | Saturnus 3 |  |
 | **saturo** | VERB | `L062963` | 21 | saturo 1 |  | saturo 19 |  |  | saturo 1 |
 | **Satyrus** | NOUN | `L062974,L062975` | 1 |  | satyrus 1 |  |  |  |  |
@@ -254,7 +254,7 @@
 | **Scaevola** | PROPN | `L063082` | 8 |  |  | Scaevola 8 |  |  |  |
 | **Scaffianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Scaffianum 1 |  |
 | **scafilium** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | scafilium 2 |  |
-| **scafilus** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  |  | scafilus 4 |  |
+| **scafilus** (LE-7, Du Cange : SCAFILUS) | NOUN | — | 4 |  |  |  |  | scafilus 4 |  |
 | **scala** | NOUN | `L063084` | 3 |  |  |  |  | scala 2 | scala 1 |
 | **scala** | X | `L063084` | 1 |  |  |  |  |  | scala 1 |
 | **Scaldis** | PROPN | `L063093` | 1 |  |  | Scaldis 1 |  |  |  |
@@ -268,7 +268,7 @@
 | **Scaptiensis** | ADJ | `L063169` | 1 |  | Scaptiensis 1 |  |  |  |  |
 | **Scaptius** | PROPN | `L063171` | 22 |  |  | Scaptius 22 |  |  |  |
 | **Scarioth** (LX-8, hors Vocabularium) | PROPN | — | 12 |  |  | Scarioth 12 |  |  |  |
-| **Scarpellum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Scarpellum 1 |  |
+| **Scarpellum** (LE-7, Du Cange : SCARPELLUM) | PROPN | — | 1 |  |  |  |  | Scarpellum 1 |  |
 | **scatescentia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | scatescentia 1 |
 | **scaturio** | VERB | `L063205` | 1 |  |  | scaturio 1 |  |  |  |
 | **Scaurus** | PROPN | `L063210` | 10 | scaurus 1 |  | Scaurus 9 |  |  |  |
@@ -276,7 +276,7 @@
 | **sceleratus** | ADJ | `L063216` | 2 | sceleratus 2 |  |  |  |  |  |
 | **scelero** | VERB | `L063219` | 5 |  | scelero 2 |  | scelero 3 |  |  |
 | **sceleste** | ADV | `L063224` | 1 |  |  | sceleste 1 |  |  |  |
-| **scelestis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | scelestis 1 |
+| **scelestis** (LE-7, Du Cange : SCELESTIS) | ADJ | — | 1 |  |  |  |  |  | scelestis 1 |
 | **scelestus** | ADJ | `L063225` | 8 | scelestus 4 | scelestus 3 |  |  |  | scelestus 1 |
 | **scelus** | NOUN | `L063229` | 104 | scelus 84 | scelus 10 | scelus 9 | scelus 1 |  |  |
 | **scelus** | PROPN | `L063229` | 1 | scelus 1 |  |  |  |  |  |
@@ -329,7 +329,7 @@
 | **scriba** | NOUN | `L063508` | 75 |  |  | scriba 66 | scriba 2 |  | scriba 7 |
 | **scriblita** | NOUN | `L063510` | 1 |  | scriblita 1 |  |  |  |  |
 | **scribo** | VERB | `L063512` | 1134 | scribo 1 | scribo 15 | scribo 542 | scribo 20 | scribo 537 | scribo 19 |
-| **Scrineum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Scrineum 1 |  |
+| **Scrineum** (LE-7, Du Cange : SCRINEUM) | PROPN | — | 1 |  |  |  |  | Scrineum 1 |  |
 | **scrinium** | NOUN | `L063521` | 1 |  | scrinium 1 |  |  |  |  |
 | **scriplum** | NOUN | `L063522` | 3 |  |  | scripulum 3 |  |  |  |
 | **scriptio** | NOUN | `L063526` | 4 |  |  |  |  | scriptio 4 |  |
@@ -484,12 +484,12 @@
 | **sempre** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | sempre 1 |
 | **Sempronia** | PROPN | `L064279` | 1 |  | Sempronia 1 |  |  |  |  |
 | **semustus** | ADJ | `L064292` | 1 | semiustus 1 |  |  |  |  |  |
-| **sen** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | sen 2 |
 | **Sena** | PROPN | `L064293` | 1 |  |  |  |  | Sena 1 |  |
 | **senarius** | ADJ | `L064298` | 3 |  | senarius 1 |  | senarius 2 |  |  |
 | **senator** | NOUN | `L064300` | 10 |  | senator 4 | senator 5 |  |  | senator 1 |
 | **senatorius** | ADJ | `L064301` | 1 |  |  | senatorius 1 |  |  |  |
 | **senatus** | NOUN | `L064305` | 187 |  | senatus 37 | senatus 146 |  |  | senatus 4 |
+| **sen** (LE-7, Du Cange : SEN) | X | — | 2 |  |  |  |  |  | sen 2 |
 | **Seneca** | PROPN | `L064308` | 4 |  |  |  |  |  | seneca 4 |
 | **senecta** | NOUN | `L064312` | 5 | senecta 2 | senecta 2 | senecta 1 |  |  |  |
 | **senectus** | NOUN | `L064314` | 12 | senectus 5 |  | senectus 4 | senectus 1 | senectus 1 | senectus 1 |
@@ -525,9 +525,9 @@
 | **sentis** | NOUN | `L064394` | 3 |  |  | sentis 2 |  |  | sentis 1 |
 | **sentis** | X | `L064394` | 1 |  |  |  |  |  | sentis 1 |
 | **sentosus** | ADJ | `L064398` | 1 |  |  |  |  |  | sentosus 1 |
-| **seo** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  | seo 1 |  |
+| **seo** (LE-7, Du Cange : SEO) | ADV | — | 1 |  |  |  |  | seo 1 |  |
 | **seorsum** | ADV | `L064403` | 20 |  |  | s(e)orsum 9 | seorsum 10 |  | seorsum 1 |
-| **sepalis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | sepalis 1 |  |
+| **sepalis** (LE-7, Du Cange : SEPALIS) | ADJ | — | 1 |  |  |  |  | sepalis 1 |  |
 | **separabilis** | ADJ | `L064406` | 3 |  |  |  | separabilis 3 |  |  |
 | **separabilis** | NOUN | `L064406` | 1 |  |  |  | separabilis 1 |  |  |
 | **separatim** | ADV | `L064409` | 14 |  | separatim 1 | separatim 5 | separatim 7 | separatim 1 |  |
@@ -572,7 +572,7 @@
 | **sequax** | ADJ | `L064561` | 3 |  |  |  | sequax 3 |  |  |
 | **sequela** | NOUN | `L064563` | 2 |  |  |  | sequela 2 |  |  |
 | **sequens** | ADJ | `L064564` | 14 |  |  | sequens 14 |  |  |  |
-| **sequenter** (LX-8, hors Vocabularium) | ADP | — | 1 |  |  |  |  | sequenter 1 |  |
+| **sequenter** (LE-7, Du Cange : SEQUENTER) | ADP | — | 1 |  |  |  |  | sequenter 1 |  |
 | **sequestro** | VERB | `L064573` | 1 |  |  |  | sequestro 1 |  |  |
 | **sequor** | VERB | `L064578` | 914 | sequor 37 | sequor 18 | sequor 151 | sequor 624 |  | sequor 84 |
 | **sera** | NOUN | `L064581,L064582` | 1 |  |  |  | sera 1 |  |  |
@@ -585,7 +585,7 @@
 | **serenus** | ADJ | `L064612` | 136 | serenus 3 |  | serenus 4 |  | serenus 127 | serenus 2 |
 | **Sergestus** | PROPN | `L064617` | 1 |  |  |  |  |  | sergestus 1 |
 | **Sergius** | PROPN | `L064621` | 1 |  |  | Sergius 1 |  |  |  |
-| **seriatim** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  | seriatim 1 |  |  |
+| **seriatim** (LE-7, Du Cange : SERIATIM) | ADV | — | 1 |  |  |  | seriatim 1 |  |  |
 | **sericum** | NOUN | `L064637` | 3 |  | sericum 1 | sericum 1 |  | sericum 1 |  |
 | **Sericus** | ADJ | `L064638` | 1 |  |  |  |  |  | sericus 1 |
 | **series** | NOUN | `L064640` | 4 | series 1 | series 1 |  |  |  | series 2 |
@@ -728,7 +728,7 @@
 | **Sigambrus** | NOUN | — | 5 |  |  | Sugambri 5 |  |  |  |
 | **Sigeum** | PROPN | `L065134` | 1 | sigeum 1 |  |  |  |  |  |
 | **sigilla** | NOUN | `L065136` | 16 |  | sigillum 4 | sigillum 7 | sigillum 3 |  | sigillum 2 |
-| **sigillatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | sigillatio 1 |  |  |
+| **sigillatio** (LE-7, Du Cange : SIGILLATIO) | NOUN | — | 1 |  |  |  | sigillatio 1 |  |  |
 | **sigillatus** | ADJ | `L065144` | 1 |  |  | sigillatus 1 |  |  |  |
 | **sigillo** | VERB | `L065147` | 3 |  |  |  |  | sigillo 3 |  |
 | **signaculum** | NOUN | `L065152` | 11 |  | signaculum 1 | signaculum 7 | signaculum 2 |  | signaculum 1 |
@@ -807,7 +807,7 @@
 | **sinceritas** | NOUN | `L065394` | 7 |  |  | sinceritas 4 | sinceritas 1 |  | sinceritas 2 |
 | **sincerus** | ADJ | `L065397` | 11 | sincerus 1 | sincerus 4 | sincerus 2 |  |  | sincerus 4 |
 | **Sinchus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Sinchus 1 |  |
-| **sincopo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | sincopo 1 |
+| **sincopo** (LE-7, Du Cange : SINCOPARE) | VERB | — | 1 |  |  |  |  |  | sincopo 1 |
 | **Sinderadus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Sinderadus 4 |  |
 | **Sindes** | PROPN | `L065402` | 2 |  |  |  |  | Sindus 2 |  |
 | **Sindipertus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Sindipertus 1 |  |
@@ -934,7 +934,7 @@
 | **solstitialis** | ADJ | `L065872` | 1 |  |  | solstitialis 1 |  |  |  |
 | **solstitium** | NOUN | `L065873` | 1 |  |  | solstitium 1 |  |  |  |
 | **solubilis** | ADJ | `L065875` | 1 |  |  |  | solubilis 1 |  |  |
-| **solueo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | solveo 1 |  |  |  |
+| **solueo** (LE-7, Du Cange : SOLVERE) | VERB | — | 1 |  |  | solveo 1 |  |  |  |
 | **solum** | ADV | `L065878` | 680 | solum 2 | solum 2 | solum 59 | solum 567 | solum 1 | solum 49 |
 | **solum** | NOUN | `L065877` | 53 | solum 28 |  | solum 23 |  |  | solum 2 |
 | **solummodo** | ADV | `L065879` | 7 |  |  |  | solummodo 7 |  |  |
@@ -1003,7 +1003,7 @@
 | **specialis** | NOUN | `L066181` | 2 |  |  |  | specialis 2 |  |  |
 | **specialiter** | ADV | `L066183` | 13 |  |  |  | specialiter 11 | specialiter 1 | specialiter 1 |
 | **species** | NOUN | `L066188` | 1238 | species 6 | species 4 | species 18 | species 1191 |  | species 19 |
-| **specifico** (LX-8, hors Vocabularium) | VERB | — | 12 |  |  |  | specifico 11 |  | specifico 1 |
+| **specifico** (LE-7, Du Cange : SPECIFICARE) | VERB | — | 12 |  |  |  | specifico 11 |  | specifico 1 |
 | **specificus** | ADJ | `L066192` | 27 |  |  |  | specificus 27 |  |  |
 | **specimen** | NOUN | `L066196` | 2 | specimen 1 |  |  |  |  | specimen 1 |
 | **speciosus** | ADJ | `L066201` | 4 |  |  | speciosus 4 |  |  |  |
@@ -1027,7 +1027,7 @@
 | **speranza** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | speranza 1 |
 | **speratus** | ADJ | `L066259` | 1 |  |  | speratus 1 |  |  |  |
 | **Spercheos** | PROPN | `L066262` | 1 |  | Spercheos 1 |  |  |  |  |
-| **spericus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | spericus 1 |
+| **spericus** (LE-7, Du Cange : SPERICUS) | ADJ | — | 1 |  |  |  |  |  | spericus 1 |
 | **sperno** | NOUN | `L066269` | 1 |  |  |  |  |  | sperno 1 |
 | **sperno** | VERB | `L066269` | 25 | sperno 4 | sperno 2 | sperno 16 | sperno 1 |  | sperno 2 |
 | **spero** | VERB | `L066271` | 121 | spero 3 | spero 11 | spero 84 | spero 15 |  | spero 8 |
@@ -1050,7 +1050,7 @@
 | **spiratio** | NOUN | `L066356` | 6 |  |  |  | spiratio 6 |  |  |
 | **spiritalis** | ADJ | `L066360` | 265 |  |  | spiritalis 21 | spiritualis 231 |  | spiritualis 13 |
 | **spiritaliter** | ADV | `L066363` | 11 |  |  | spiritaliter 2 | spiritualiter 9 |  |  |
-| **spiritualis** (LX-8, hors Vocabularium) | NOUN | — | 6 |  |  |  | spiritualis 6 |  |  |
+| **spiritualis** (LE-7, Du Cange : SPIRITUALIS) | NOUN | — | 6 |  |  |  | spiritualis 6 |  |  |
 | **spirituo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | spirituo 1 |
 | **spiritus** | NOUN | `L066364` | 1119 | spiritus 9 | spiritus 11 | spiritus 331 | spiritus 625 | spiritus 123 | spiritus 20 |
 | **spiro** | VERB | `L066365` | 10 | spiro 2 | spiro 1 | spiro 1 | spiro 3 |  | spiro 3 |
@@ -1105,9 +1105,9 @@
 | **stagnum** | NOUN | `L066602,L066603` | 15 |  | stagnum 2 | stagnum 11 | stagnum 2 |  |  |
 | **stagnum** | PROPN | `L066602,L066603` | 3 |  |  |  |  | Stagnum 3 |  |
 | **stamen** | NOUN | `L066613` | 1 | stamen 1 |  |  |  |  |  |
-| **staminata** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | staminata 1 |  |  |  |  |
+| **staminata** (LE-7, Du Cange : STAMINATA) | NOUN | — | 1 |  | staminata 1 |  |  |  |  |
 | **Stanipugium** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Stanipugium 1 |  |
-| **stantia** (LX-8, hors Vocabularium) | NOUN | — | 30 |  |  |  |  |  | stantia 30 |
+| **stantia** (LE-7, Du Cange : STANTIA) | NOUN | — | 30 |  |  |  |  |  | stantia 30 |
 | **Stantius** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Stantius 6 |  |
 | **staphis** | NOUN | `L066624` | 2 |  |  | staphis 2 |  |  |  |
 | **state** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | state 1 |
@@ -1231,7 +1231,7 @@
 | **Suavulus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Suauulus 3 |  |
 | **sub** | ADP | `L067282` | 656 | sub 18 | sub 18 | sub 85 | sub 320 | sub 145 | sub 70 |
 | **subaestimatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | subaestimatio 1 |  |
-| **subalterno** (LX-8, hors Vocabularium) | VERB | — | 3 |  |  |  | subalterno 1 |  | subalterno 2 |
+| **subalterno** (LE-7, Du Cange : SUBALTERNARE) | VERB | — | 3 |  |  |  | subalterno 1 |  | subalterno 2 |
 | **subassummo** (LX-8, hors Vocabularium) | VERB | — | 5 |  |  |  |  |  | subassummo 5 |
 | **subassumo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | subassumo 1 |
 | **subdiaconus** | NOUN | `L067378` | 138 |  |  |  | subdiaconus 3 | subdiaconus 135 |  |
@@ -1341,9 +1341,9 @@
 | **succedo** | VERB | `L067941` | 29 |  |  | succedo 13 | succedo 15 |  | succedo 1 |
 | **succendo** | VERB | `L067942` | 3 | succendo 1 |  | succendo 2 |  |  |  |
 | **succenseo** | VERB | `L067944` | 5 |  |  | suscenseo 4, succenseo 1 |  |  |  |
-| **successatrix** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  |  | successatrix 4 |  |
+| **successatrix** (LE-7, Du Cange : SUCCESSATRIX) | NOUN | — | 4 |  |  |  |  | successatrix 4 |  |
 | **successio** | NOUN | `L067955` | 46 | successio 1 |  |  | successio 42 | successio 2 | successio 1 |
-| **successive** (LX-8, hors Vocabularium) | ADV | — | 21 |  |  |  | successiue 20 |  | successiue 1 |
+| **successive** (LE-7, Du Cange : SUCCESSIVE) | ADV | — | 21 |  |  |  | successiue 20 |  | successiue 1 |
 | **successivus** (LX-8, hors Vocabularium) | ADJ | — | 8 |  |  |  | successiuus 6 |  | successiuus 2 |
 | **successor** | ADJ | `L067957` | 1 |  |  |  | successor 1 |  |  |
 | **successor** | NOUN | `L067957` | 705 | successor 1 |  | successor 1 |  | successor 692 | successor 11 |
@@ -1353,7 +1353,7 @@
 | **succlamo** | VERB | `L067981` | 1 |  |  | succlamo 1 |  |  |  |
 | **succumbo** | VERB | `L068006` | 10 | succumbo 3 | succumbo 2 | succumbo 2 |  |  | succumbo 3 |
 | **succurro** | VERB | `L068011` | 10 | succurro 4 | succurro 3 | succurro 3 |  |  |  |
-| **succursus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | succursus 1 |
+| **succursus** (LE-7, Du Cange : SUCCURSUS) | NOUN | — | 1 |  |  |  |  |  | succursus 1 |
 | **succutio** | VERB | `L068027` | 1 | succutio 1 |  |  |  |  |  |
 | **sucinum** | NOUN | `L068036` | 2 | sucinum 2 |  |  |  |  |  |
 | **sucossus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  | sucossus 1 |  |  |  |  |
@@ -1435,9 +1435,9 @@
 | **Sunderadus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Sunderadus 6 |  |
 | **Sunderamus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Sunderamus 1 |  |
 | **Sundipertus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Sundipertus 5 |  |
-| **sundrialis** (LX-8, hors Vocabularium) | ADJ | — | 16 |  |  |  |  | sundrialis 16 |  |
+| **sundrialis** (LE-7, Du Cange : SUNDRIALIS) | ADJ | — | 16 |  |  |  |  | sundrialis 16 |  |
 | **Sundrilascium** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Sundrilascium 5 |  |
-| **sundrium** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | sundrium 2 |  |
+| **sundrium** (LE-7, Du Cange : SUNDRIUM) | NOUN | — | 2 |  |  |  |  | sundrium 2 |  |
 | **Sundruda** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Sundruda 1 |  |
 | **Sundus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Sundus 1 |  |
 | **Sunipertus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Sunipertus 1 |  |
@@ -1488,7 +1488,7 @@
 | **superjacio** | VERB | `L068563` | 1 |  |  | superiacio 1 |  |  |  |
 | **superimpendo** | VERB | `L068573` | 1 |  |  | superimpendo 1 |  |  |  |
 | **superimpono** | VERB | `L068574` | 30 |  |  |  |  | superimpono 30 |  |
-| **superimpositio** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | superimpositio 2 |  |
+| **superimpositio** (LE-7, Du Cange : SUPERIMPOSITIO) | NOUN | — | 2 |  |  |  |  | superimpositio 2 |  |
 | **superinduco** | VERB | `L068587` | 3 |  |  | superinduco 1 | superinduco 2 |  |  |
 | **superinduo** | VERB | `L068591` | 1 |  |  | superinduo 1 |  |  |  |
 | **superinuenio** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | superinuenio 1 |  |  |
@@ -1497,7 +1497,7 @@
 | **superlucror** | VERB | `L068637` | 1 |  |  | superlucror 1 |  |  |  |
 | **supernato** | VERB | `L068654` | 2 |  |  | supernato 2 |  |  |  |
 | **supernaturalis** (LX-8, hors Vocabularium) | ADJ | — | 15 |  |  |  | supernaturalis 14 |  | supernaturalis 1 |
-| **supernaturaliter** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  | supernaturaliter 1 |  |  |
+| **supernaturaliter** (LE-7, Du Cange : SUPERNATURALITER) | ADV | — | 1 |  |  |  | supernaturaliter 1 |  |  |
 | **supernus** | ADJ | `L068664` | 4 | supernus 1 |  | supernus 2 |  |  | supernus 1 |
 | **supero** | VERB | `L068665` | 68 | supero 8 | supero 2 | supero 31 | supero 8 |  | supero 19 |
 | **superordino** | VERB | `L068674` | 1 |  |  | superordino 1 |  |  |  |
@@ -1539,7 +1539,7 @@
 | **suppono** | VERB | `L068848` | 85 | suppono 1 | suppono 1 | suppono 14 | suppono 62 | suppono 1 | suppono 6 |
 | **supporto** | VERB | `L068851` | 6 |  |  | supporto 6 |  |  |  |
 | **suppositio** | NOUN | `L068853` | 29 |  |  |  | suppositio 28 |  | suppositio 1 |
-| **suppositum** (LX-8, hors Vocabularium) | NOUN | — | 98 |  |  |  | suppositum 98 |  |  |
+| **suppositum** (LE-7, Du Cange : SUPPOSITUM) | NOUN | — | 98 |  |  |  | suppositum 98 |  |  |
 | **supprimo** | VERB | `L068868` | 2 |  | supprimo 2 |  |  |  |  |
 | **supputo** | VERB | `L068884` | 1 |  |  |  |  |  | supputo 1 |
 | **supra** | ADP | `L068885` | 221 | supra 5 | supra 7 | supra 83 | supra 119 |  | supra 7 |
@@ -1599,7 +1599,7 @@
 | **Sychem** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Sychem 2 |  |  |  |
 | **sycomorus** | NOUN | `L069130` | 1 |  |  | sycomorus 1 |  |  |  |
 | **syllaba** | NOUN | `L069150` | 18 |  |  |  |  |  | syllaba 18 |
-| **syllabico** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | syllabico 1 |
+| **syllabico** (LE-7, Du Cange : SYLLABICARE) | VERB | — | 1 |  |  |  |  |  | syllabico 1 |
 | **syllogismus** | NOUN | `L069159` | 16 |  |  |  | syllogismus 8 |  | syllogismus 8 |
 | **syllogisticus** | ADJ | `L069161` | 2 |  |  |  |  |  | syllogisticus 2 |
 | **syllogizo** | VERB | `L069162` | 11 |  |  |  | syllogizo 4 |  | syllogizo 7 |

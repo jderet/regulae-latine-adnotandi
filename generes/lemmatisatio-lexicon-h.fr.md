@@ -2,7 +2,6 @@
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
-| **h** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  |  | h 3 |
 | **habena** | NOUN | `L031304` | 2 |  |  |  | habena 1 |  | habena 1 |
 | **habeo** | AUX | `L031307` | 14 |  |  |  |  | habeo 14 |  |
 | **habeo** | VERB | `L031307` | 4842 | habeo 28 | habeo 148 | habeo 1011 | habeo 2425 | habeo 994 | habeo 236 |
@@ -69,6 +68,7 @@
 | **haudquaquam** | ADV | `L031632` | 1 |  | haudquaquam 1 |  |  |  |  |
 | **haurio** | VERB | `L031634` | 21 | haurio 10 | haurio 2 | haurio 6 | haurio 1 |  | haurio 2 |
 | **haustus** | NOUN | `L031642` | 5 | haustus 4 | haustus 1 |  |  |  |  |
+| **h** (LE-7, Du Cange : H) | NOUN | — | 3 |  |  |  |  |  | h 3 |
 | **hebdomada** | NOUN | `L031647` | 34 |  |  |  |  | hebdomada 34 |  |
 | **Hebe** | PROPN | `L031653` | 1 |  | Hebe 1 |  |  |  |  |
 | **hebeo** | VERB | `L031658` | 1 | hebeo 1 |  |  |  |  |  |
@@ -156,7 +156,7 @@
 | **Hesperius** | ADJ | `L032127` | 5 | hesperius 4 | Hesperius 1 |  |  |  |  |
 | **Hesperus** | PROPN | `L032130` | 4 | hesperus 3 |  |  |  |  | hesperus 1 |
 | **hesternus** | ADJ | `L032133` | 2 |  | hesternus 2 |  |  |  |  |
-| **heterogeneus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | heterogeneus 1 |  |  |
+| **heterogeneus** (LE-7, Du Cange : HETEROGENEUS) | ADJ | — | 1 |  |  |  | heterogeneus 1 |  |  |
 | **heu** | INTJ | `L032151` | 5 | heu 1 | heu! 2, heu 1 | heu 1 |  |  |  |
 | **heu** | PART | `L032151` | 6 |  |  |  |  |  | heu 6 |
 | **heus** | INTJ | `L032154` | 5 |  | heus! 1 | heus 4 |  |  |  |
@@ -319,20 +319,20 @@
 | **hospitalis** | ADJ | `L032793` | 3 | hospitalis 2 |  | hospitalis 1 |  |  |  |
 | **hospitalitas** | NOUN | `L032795` | 2 |  |  | hospitalitas 1 |  |  | hospitalitas 1 |
 | **hospitium** | NOUN | `L032800` | 17 | hospitium 5 | hospitium 3 | hospitium 9 |  |  |  |
-| **hospito** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | hospito 1 |
+| **hospito** (LE-7, Du Cange : HOSPITARE) | VERB | — | 1 |  |  |  |  |  | hospito 1 |
 | **hospitor** | VERB | `L032802` | 3 |  |  | hospitor 3 |  |  |  |
 | **hospitus** | ADJ | `L032803` | 1 | hospitus 1 |  |  |  |  |  |
 | **hostia** | NOUN | `L032804` | 19 | hostia 3 | hostia 1 | hostia 8 | hostia 7 |  |  |
-| **hostiarius** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | hostiarius 1 |
+| **hostiarius** (LE-7, Du Cange : HOSTIARIUS) | NOUN | — | 1 |  |  |  |  |  | hostiarius 1 |
 | **hosticus** | ADJ | `L032809` | 2 | hosticus 2 |  |  |  |  |  |
 | **hostilis** | ADJ | `L032817` | 7 | hostilis 5 | hostilis 1 |  |  |  | hostilis 1 |
 | **Hostilius** | PROPN | `L032820` | 1 |  |  |  |  |  | hostilius 1 |
 | **hostis** | NOUN | `L032825` | 236 | hostis 24 | hostis 31 | hostis 176 |  |  | hostis 5 |
-| **hostium** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | hostium 1 |
+| **hostium** (LE-7, Du Cange : HOSTIUM) | NOUN | — | 1 |  |  |  |  |  | hostium 1 |
 | **Hotticherus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hotticherus 1 |  |
 | **huc** | ADV | `L032831` | 69 | huc 23 | huc 5 | huc 38 |  |  | huc 3 |
 | **hucusque** | ADV | `L032833` | 3 |  |  |  |  |  | hucusque 3 |
-| **Hugo** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  | hugo 2 |  |  |
+| **Hugo** (LE-7, Du Cange : HUGO) | PROPN | — | 2 |  |  |  | hugo 2 |  |  |
 | **hui** | INTJ | `L032834` | 2 |  |  | hui 2 |  |  |  |
 | **hujuscemodi** | ADV | `L032835` | 3 |  |  |  | modus 2, huiuscemodi 1 |  |  |
 | **hujuscemodi** | DET | `L032835` | 652 |  |  |  | huiusmodi 629 |  | huiusmodi 23 |

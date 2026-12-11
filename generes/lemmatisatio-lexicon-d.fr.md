@@ -6,12 +6,12 @@
 | **D** | NOUN | `L019746` | 7 |  |  |  |  |  | d 7 |
 | **D** | PROPN | `L019746` | 1 |  | D 1 |  |  |  |  |
 | **D** | X | `L019746,L019747` | 6 |  |  |  |  |  | d 6 |
-| **da** (LX-8, hors Vocabularium) | ADP | — | 238 |  |  |  |  | da 238 |  |
-| **da** (LX-8, hors Vocabularium) | X | — | 3 |  |  |  |  |  | da 3 |
 | **dacores** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | Dacores 1 |  |  |  |
 | **Dacus** | ADJ | `L019770` | 1 | dacius 1 |  |  |  |  |  |
 | **Dacus** | PROPN | `L019768,L019769` | 2 |  | Daci 2 |  |  |  |  |
-| **Dadus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Dadus 1 |  |
+| **da** (LE-7, Du Cange : DA) | ADP | — | 238 |  |  |  |  | da 238 |  |
+| **da** (LE-7, Du Cange : DA) | X | — | 3 |  |  |  |  |  | da 3 |
+| **Dadus** (LE-7, Du Cange : DADUS) | PROPN | — | 1 |  |  |  |  | Dadus 1 |  |
 | **Daedalus** | PROPN | `L019783` | 2 | daedalus 1 | Daedalus 1 |  |  |  |  |
 | **daedalus** | ADJ | `L019784` | 1 |  | Daedalus 1 |  |  |  |  |
 | **daemon** | NOUN | `L019786` | 41 |  |  | daemon 8 | daemon 32 |  | daemon 1 |
@@ -31,7 +31,7 @@
 | **Damio** | PROPN | `L019839` | 1 |  |  | Damio 1 |  |  |  |
 | **damma** | NOUN | `L019842` | 2 |  | damma 1 |  |  |  | damma 1 |
 | **damnatio** | NOUN | `L019848` | 10 |  |  | damnatio 9 | damnatio 1 |  |  |
-| **damnietas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | damnietas 1 |  |
+| **damnietas** (LE-7, Du Cange : DAMNIETAS) | NOUN | — | 1 |  |  |  |  | damnietas 1 |  |
 | **damnificus** | ADJ | `L019855` | 1 |  |  | damnificus 1 |  |  |  |
 | **damno** | VERB | `L019857` | 42 | damno 3 | damno 3 | damno 10 | damno 24 | damno 1 | damno 1 |
 | **damnosus** | ADJ | `L019859` | 3 |  |  |  | damnosus 2 |  | damnosus 1 |
@@ -96,7 +96,7 @@
 | **December** | PROPN | `L020117` | 2 |  | December 2 |  |  |  |  |
 | **decembr** (LX-8, hors Vocabularium) | ADV | — | 6 |  |  | Decembr 4, Decembr. 2 |  |  |  |
 | **decembr** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | Decembr 1 |  |  |  |
-| **decembris** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  | decembris 2 |  |  |  |
+| **decembris** (LE-7, Du Cange : DECEMBRIS) | ADJ | — | 2 |  |  | decembris 2 |  |  |  |
 | **decembrius** (LX-8, hors Vocabularium) | ADJ | — | 18 |  |  |  |  | decembrius 18 |  |
 | **decemviri** | NOUN | `L020136` | 2 |  |  | decemviri 2 |  |  |  |
 | **decennis** | ADJ | `L020142` | 1 | decennis 1 |  |  |  |  |  |
@@ -158,7 +158,7 @@
 | **decuria** | NOUN | `L020337` | 1 |  | decuria 1 |  |  |  |  |
 | **decurio** | NOUN | `L020343` | 3 |  |  | decurio 3 |  |  |  |
 | **decurro** | VERB | `L020348` | 16 | decurro 1 | decurro 3 | decurro 10 | decurro 1 | decurro 1 |  |
-| **decurso** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | decurso 1 |
+| **decurso** (LE-7, Du Cange : DECURSARE) | VERB | — | 1 |  |  |  |  |  | decurso 1 |
 | **decursus** | NOUN | `L020352` | 5 |  |  |  | decursus 4 |  | decursus 1 |
 | **decus** | NOUN | `L020356` | 22 | decus 18 | decus 2 | decus 1 |  |  | decus 1 |
 | **decusso** | VERB | `L020362` | 2 |  |  |  |  |  | decuso 2 |
@@ -194,7 +194,7 @@
 | **defensor** | PROPN | `L020462` | 3 |  |  |  |  | defensor 3 |  |
 | **Defensus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Defensus 2 |  |
 | **defero** | VERB | `L020465` | 66 | defero 1 | defero 7 | defero 35 | defero 13 | defero 7 | defero 3 |
-| **defesa** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | defesa 1 |
+| **defesa** (LE-7, Du Cange : DEFESA) | X | — | 1 |  |  |  |  |  | defesa 1 |
 | **defessus** (LX-8, hors Vocabularium) | ADJ | — | 1 | defessus 1 |  |  |  |  |  |
 | **defetiscor** | VERB | `L020473` | 3 |  |  | defetiscor 3 |  |  |  |
 | **deficienter** | ADV | `L020479` | 2 |  |  |  | deficienter 2 |  |  |
@@ -232,7 +232,7 @@
 | **dejectio** | NOUN | `L020643` | 1 |  |  |  | deiectio 1 |  |  |
 | **dejectus** | NOUN | `L020649` | 3 |  | deiectus 1 | deiectus 2 |  |  |  |
 | **deiferus** | ADJ | `L020653` | 1 |  |  |  | deiferus 1 |  |  |
-| **deiformis** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  |  | deiformis 2 |  |  |
+| **deiformis** (LE-7, Du Cange : DEIFORMIS) | ADJ | — | 2 |  |  |  | deiformis 2 |  |  |
 | **deinceps** | ADV | `L020659` | 14 |  | deinceps 1 | deinceps 8 | deinceps 4 |  | deinceps 1 |
 | **deinde** | ADV | `L020660` | 168 | deinde 4 | deinde 20 | deinde 83 | deinde 35 | deinde 3 | deinde 23 |
 | **Deiotarus** | PROPN | `L020669` | 9 |  |  | Deiotarus 9 |  |  |  |
@@ -282,7 +282,7 @@
 | **demandatio** | NOUN | `L020865` | 3 |  |  |  |  | demandatio 3 |  |
 | **demando** | VERB | `L020866` | 1 |  |  |  |  | demando 1 |  |
 | **demano** | VERB | `L020868` | 1 |  |  |  |  |  | demano 1 |
-| **Demas** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Demas 2 |  |  |  |
+| **Demas** (LE-7, Du Cange : DEMAS) | PROPN | — | 2 |  |  | Demas 2 |  |  |  |
 | **demens** | ADJ | `L020880` | 11 | demens 6 | demens 2 | demens 2 |  |  | demens 1 |
 | **dementia** | NOUN | `L020885` | 3 |  | dementia 2 | dementia 1 |  |  |  |
 | **dementia** | NUM | `L020885` | 1 |  |  | dementia 1 |  |  |  |
@@ -334,13 +334,13 @@
 | **denuo** | ADV | `L021093` | 6 |  |  | denuo 5 |  |  | denuo 1 |
 | **Deodatus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Deodatus 3 |  |
 | **deoleo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | deoleo 1 |  |  |  |
-| **deordinatio** (LX-8, hors Vocabularium) | NOUN | — | 5 |  |  |  | deordinatio 5 |  |  |
+| **deordinatio** (LE-7, Du Cange : DEORDINATIO) | NOUN | — | 5 |  |  |  | deordinatio 5 |  |  |
 | **deordino** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | deordino 1 |  |  |
 | **deorsum** | ADV | `L021107` | 32 |  |  | deorsum 9 | deorsum 13 |  | deorsum 10 |
 | **depauperatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | depauperatio 1 |
-| **depaupero** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | depaupero 1 |
+| **depaupero** (LE-7, Du Cange : DEPAUPERARE) | VERB | — | 1 |  |  |  |  |  | depaupero 1 |
 | **depello** | VERB | `L021138,L021139` | 4 |  | depello 1 | depello 3 |  |  |  |
-| **dependentia** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  | dependentia 3 |  | dependentia 1 |
+| **dependentia** (LE-7, Du Cange : DEPENDENTIA) | NOUN | — | 4 |  |  |  | dependentia 3 |  | dependentia 1 |
 | **dependeo** | VERB | `L021140` | 180 | dependeo 3 | dependeo 1 |  | dependeo 154 |  | dependeo 22 |
 | **dependo** | VERB | `L021141` | 2 |  |  | dependo 1 | dependo 1 |  |  |
 | **deperdo** | VERB | `L021148` | 5 |  | deperdo 2 | deperdo 2 |  |  | deperdo 1 |
@@ -393,7 +393,7 @@
 | **descriptivus** | ADJ | `L021390` | 1 |  |  |  |  |  | descriptiuus 1 |
 | **desero** | VERB | `L021402,L021403` | 57 | desero 9 | desero 8 | desero 24 | desero 9 |  | desero 7 |
 | **deserta** | NOUN | `L021405,L021406` | 1 |  |  | deserta 1 |  |  |  |
-| **deserto** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | deserto 1 |
+| **deserto** (LE-7, Du Cange : DESERTARE) | VERB | — | 1 |  |  |  |  |  | deserto 1 |
 | **desertor** | NOUN | `L021409` | 2 | desertor 1 |  | desertor 1 |  |  |  |
 | **Desertula** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Desertula 3 |  |
 | **desertum** | NOUN | `L021411` | 38 |  | desertum 1 | desertum 32 | desertum 1 | desertum 2 | desertum 2 |
@@ -633,7 +633,7 @@
 | **dinosco** | VERB | `L022386` | 15 | dignosco 1 |  |  | dignosco 1 | dinosco 13 |  |
 | **dinumero** | VERB | `L022390` | 2 |  |  | dinumero 2 |  |  |  |
 | **Dio** | X | `L022393` | 2 |  |  |  |  |  | dio 2 |
-| **diocesis** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | diocesis 1 |  |  |  |
+| **diocesis** (LE-7, Du Cange : DIOCESIS) | NOUN | — | 1 |  |  | diocesis 1 |  |  |  |
 | **Diodotus** | PROPN | `L022408` | 1 |  |  | Diodotus 1 |  |  |  |
 | **dioecesis** | NOUN | `L022410` | 2 |  |  | dioecesis 1 | dioecesis 1 |  |  |
 | **Diomedes** | PROPN | `L022415` | 1 |  | Diomedes 1 |  |  |  |  |
@@ -678,7 +678,7 @@
 | **discipulus** | NOUN | `L022610` | 336 |  | discipulus 1 | discipulus 260 | discipulus 61 |  | discipulus 14 |
 | **discludo** | VERB | `L022615` | 1 |  |  | discludo 1 |  |  |  |
 | **disco** | VERB | `L022617` | 60 | disco 5 | disco 5 | disco 38 | disco 9 |  | disco 3 |
-| **discolus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | discolus 1 |
+| **discolus** (LE-7, Du Cange : DISCOLUS) | ADJ | — | 1 |  |  |  |  |  | discolus 1 |
 | **discontinuo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | discontinuo 1 |  |  |
 | **discooperio** | VERB | `L022630` | 1 |  |  |  | discooperio 1 |  |  |
 | **discoquo** | VERB | `L022632` | 1 |  |  | discoquo 1 |  |  |  |
@@ -730,9 +730,9 @@
 | **displiceo** | VERB | `L022799` | 12 | displiceo 1 |  | displiceo 7 | displiceo 2 |  | displiceo 2 |
 | **dispono** | VERB | `L022806` | 263 | dispono 4 | dispono 5 | dispono 24 | dispono 186 | dispono 28 | dispono 16 |
 | **dispositio** | NOUN | `L022809` | 271 |  |  | dispositio 1 | dispositio 218 | dispositio 41 | dispositio 11 |
-| **dispositive** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  | dispositiue 1 |  |  |
+| **dispositive** (LE-7, Du Cange : DISPOSITIVE) | ADV | — | 1 |  |  |  | dispositiue 1 |  |  |
 | **dispositor** | NOUN | `L022810` | 1 |  |  |  | dispositor 1 |  |  |
-| **dispositum** (LX-8, hors Vocabularium) | NOUN | — | 13 |  |  |  |  | dispositum 13 |  |
+| **dispositum** (LE-7, Du Cange : DISPOSITUM) | NOUN | — | 13 |  |  |  |  | dispositum 13 |  |
 | **dispudet** | VERB | `L022818` | 1 |  |  |  |  |  | dispudet 1 |
 | **disputatio** | NOUN | `L022825` | 6 |  |  | disputatio 4 |  |  | disputatio 2 |
 | **disputator** | NOUN | `L022829` | 1 |  |  | disputator 1 |  |  |  |
@@ -774,7 +774,7 @@
 | **distineo** | VERB | `L022971` | 5 |  |  | distineo 5 |  |  |  |
 | **distinguo** | VERB | `L022972` | 223 | distinguo 2 | distinguo 1 | distinguo 3 | distinguo 207 |  | distinguo 10 |
 | **disto** | VERB | `L022975` | 53 |  |  | disto 5 | disto 28 |  | disto 20 |
-| **distollo** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  | distollo 2 |  |
+| **distollo** (LE-7, Du Cange : DISTOLLERE) | VERB | — | 2 |  |  |  |  | distollo 2 |  |
 | **distraho** | VERB | `L022987` | 6 |  |  | distraho 4 |  |  | distraho 2 |
 | **distribuo** | VERB | `L022989` | 35 |  | distribuo 2 | distribuo 10 | distribuo 12 | distribuo 4 | distribuo 7 |
 | **distributio** | NOUN | `L022992` | 9 |  |  |  | distributio 4 |  | distributio 5 |
@@ -783,7 +783,7 @@
 | **districte** | ADV | `L022998` | 1 |  |  |  |  |  | districte 1 |
 | **distringo** | VERB | `L023007` | 1 |  | distringo 1 |  |  |  |  |
 | **disturbo** | VERB | `L023010` | 1 |  |  | disturbo 1 |  |  |  |
-| **disuestio** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  | disuestio 1 |  |
+| **disuestio** (LE-7, Du Cange : DISVESTIRE) | VERB | — | 1 |  |  |  |  | disuestio 1 |  |
 | **dito** | VERB | `L023032` | 3 |  |  |  | dito 1 |  | dito 2 |
 | **diu** | ADV | `L023035` | 93 | diu 16 | diu 18 | diu 48 | diu 7 |  | diu 4 |
 | **diu** | SCONJ | `L023035` | 1 |  |  | diu 1 |  |  |  |
@@ -792,7 +792,7 @@
 | **diudico** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | diudico 1 |
 | **divello** | VERB | `L023041` | 6 | diuello 1 | divello 2 | divello 3 |  |  |  |
 | **diversificatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | diuersificatio 1 |  |  |
-| **diversifico** (LX-8, hors Vocabularium) | VERB | — | 20 |  |  |  | diuersifico 15 |  | diuersifico 5 |
+| **diversifico** (LE-7, Du Cange : DIVERSIFICARE) | VERB | — | 20 |  |  |  | diuersifico 15 |  | diuersifico 5 |
 | **diversimode** | ADV | `L023053` | 29 |  |  |  | diuersimode 27 |  | diuersimode 2 |
 | **diversitas** | NOUN | `L023056` | 198 | diuersitas 2 |  | diversitas 2 | diuersitas 189 |  | diuersitas 5 |
 | **diversorium** | NOUN | `L023061` | 2 |  |  | diversorium 2 |  |  |  |
@@ -842,12 +842,12 @@
 | **doctor** | NOUN | `L023187` | 28 |  |  | doctor 8 | doctor 11 |  | doctor 9 |
 | **doctrina** | NOUN | `L023188` | 104 |  | doctrina 1 | doctrina 40 | doctrina 55 |  | doctrina 8 |
 | **doctrinalis** | ADJ | `L023189` | 1 |  |  |  |  |  | doctrinalis 1 |
-| **doctrino** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | doctrino 2 |
+| **doctrino** (LE-7, Du Cange : DOCTRINARE) | VERB | — | 2 |  |  |  |  |  | doctrino 2 |
 | **doctus** | ADJ | `L023192` | 9 | doctus 5 | doctus 1 | doctus 3 |  |  |  |
 | **documentum** | NOUN | `L023196` | 22 |  | documentum 1 |  | documentum 14 |  | documentum 7 |
 | **Dodonaeus** | ADJ | `L023202` | 1 |  |  | Dodonaeus 1 |  |  |  |
 | **dodrans** | NOUN | `L023210` | 1 |  |  | dodrans 1 |  |  |  |
-| **Dodus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Dodus 1 |  |
+| **Dodus** (LE-7, Du Cange : DODUS) | PROPN | — | 1 |  |  |  |  | Dodus 1 |  |
 | **doglia** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | doglia 2 |
 | **dogma** | NOUN | `L023216` | 7 |  |  | dogma 1 | dogma 5 |  | dogma 1 |
 | **dogmatizo** | VERB | `L023219` | 2 |  |  |  | dogmatizo 1 |  | dogmatizo 1 |
@@ -870,7 +870,7 @@
 | **domicilium** | NOUN | `L023305` | 7 | domicilium 1 |  | domicilium 6 |  |  |  |
 | **domina** | NOUN | `L023308` | 29 | domina 2 | domina 6 |  |  | domina 11 | domina 10 |
 | **dominatio** | NOUN | `L023313` | 17 |  | dominatio 2 | dominatio 5 | dominatio 9 |  | dominatio 1 |
-| **dominativus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | dominatiuus 1 |  |  |
+| **dominativus** (LE-7, Du Cange : DOMINATIVUS) | NOUN | — | 1 |  |  |  | dominatiuus 1 |  |  |
 | **dominator** | NOUN | `L023315` | 3 | dominator 1 |  | dominator 1 | dominator 1 |  |  |
 | **dominicalis** | ADJ | `L023319` | 1 |  |  | dominicalis 1 |  |  |  |
 | **Dominicus** | PROPN | `L023323` | 15 |  |  |  |  | Dominicus 15 |  |
@@ -885,7 +885,7 @@
 | **Domitius** | ADJ | `L023340,L023341` | 2 |  |  | Domitius 2 |  |  |  |
 | **domitor** | NOUN | `L023343` | 6 | domitor 4 |  | domitor 1 |  |  | domitor 1 |
 | **Domnellus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Domnellus 1 |  |
-| **domnicatus** (LX-8, hors Vocabularium) | ADJ | — | 69 |  |  |  |  | domnicatus 69 |  |
+| **domnicatus** (LE-7, Du Cange : DOMNICATUS) | ADJ | — | 69 |  |  |  |  | domnicatus 69 |  |
 | **Domniperta** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Domniperta 1 |  |
 | **Domnipertus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Domnipertus 5 |  |
 | **Domniprandus** (LX-8, hors Vocabularium) | PROPN | — | 8 |  |  |  |  | Domniprandus 8 |  |
@@ -898,20 +898,20 @@
 | **domus** | NOUN | `L023358` | 623 | domus 77 | domus 32 | domus 256 | domus 124 | domus 122 | domus 12 |
 | **domusio** | NOUN | `L023359` | 2 |  | domusio 2 |  |  |  |  |
 | **donar** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | donar 1 |
-| **donare** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | donare 1 |
+| **donare** (LE-7, Du Cange : DONARE) | X | — | 1 |  |  |  |  |  | donare 1 |
 | **Donatiana** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Donatiana 1 |  |
 | **donatio** | NOUN | `L023369` | 10 |  | donatio 2 | donatio 4 | donatio 3 |  | donatio 1 |
 | **Donatista** | NOUN | `L023370` | 1 |  |  |  | donatista 1 |  |  |
 | **Donatus** | PROPN | `L023375` | 46 |  |  |  |  | Donatus 46 |  |
 | **Dondulus** (LX-8, hors Vocabularium) | PROPN | — | 14 |  |  |  |  | Dondulus 14 |  |
 | **donec** | SCONJ | `L023378` | 92 | donec 12 | donec 6 | donec 63 | donec 6 |  | donec 5 |
-| **donna** (LX-8, hors Vocabularium) | X | — | 7 |  |  |  |  |  | donna 7 |
+| **donna** (LE-7, Du Cange : DONNA) | X | — | 7 |  |  |  |  |  | donna 7 |
 | **donne** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | donne 2 |
 | **Donnis** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Donnis 2 |  |
 | **dono** | VERB | `L023384` | 55 | dono 4 | dono 3 | dono 25 | dono 8 | dono 14 | dono 1 |
 | **donum** | NOUN | `L023387` | 66 | donum 12 | donum 4 | donum 17 | donum 28 |  | donum 5 |
-| **Donus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Donus 1 |  |
 | **Donusdei** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Donusdei 5 |  |
+| **Donus** (LE-7, Du Cange : DONUS) | PROPN | — | 1 |  |  |  |  | Donus 1 |  |
 | **dorcas** | PROPN | `L023392` | 2 |  |  | Dorcas 2 |  |  |  |
 | **Doricus** | ADJ | `L023401` | 5 | doricus 4 | Doricus 1 |  |  |  |  |
 | **Doris** | ADJ | `L023405` | 1 | doris 1 |  |  |  |  |  |
@@ -920,8 +920,8 @@
 | **dormito** | VERB | `L023420` | 4 |  |  | dormito 2 | dormito 1 |  | dormito 1 |
 | **dorsum** | NOUN | `L023433` | 7 | dorsum 2 | dorsum 1 | dorsum 2 |  |  | dorsum 2 |
 | **dos** | NOUN | `L023451` | 46 | dos 1 |  | dos 2 | dos 5 | dos 37 | dos 1 |
-| **dossus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Dossus 1 |  |
-| **dotale** (LX-8, hors Vocabularium) | NOUN | — | 36 |  |  |  |  | dotale 36 |  |
+| **dossus** (LE-7, Du Cange : DOSSUS) | ADJ | — | 1 |  |  |  |  | Dossus 1 |  |
+| **dotale** (LE-7, Du Cange : DOTALE) | NOUN | — | 36 |  |  |  |  | dotale 36 |  |
 | **dotalis** | ADJ | `L023458` | 1 | dotalis 1 |  |  |  |  |  |
 | **dotatus** | ADJ | `L023459` | 2 |  |  |  |  |  | dotatus 2 |
 | **doto** | VERB | `L023462` | 3 |  |  |  | doto 1 | doto 1 | doto 1 |
@@ -944,7 +944,7 @@
 | **dubius** | ADJ | `L023597` | 58 | dubius 26 | dubius 3 | dubius 14 | dubius 14 |  | dubius 1 |
 | **dubius** | NOUN | `L023597` | 1 |  |  |  | dubius 1 |  |  |
 | **ducalis** | ADJ | `L023599` | 5 |  |  |  |  | ducalis 5 |  |
-| **Ducaria** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ducaria 1 |  |
+| **Ducaria** (LE-7, Du Cange : DUCARIA) | PROPN | — | 1 |  |  |  |  | Ducaria 1 |  |
 | **ducatus** | NOUN | `L023604` | 3 |  |  | ducatus 1 | ducatus 1 |  | ducatus 1 |
 | **Ducciune** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ducciune 1 |  |
 | **Ducenta** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Ducenta 3 |  |
@@ -952,7 +952,7 @@
 | **ducenti** | NUM | `L023616` | 48 | ducenti 1 |  | ducenti 22 |  | ducenti 25 |  |
 | **Ducentula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ducentula 1 |  |
 | **duco** | VERB | `L023622` | 221 | duco 25 | duco 20 | duco 122 | duco 41 |  | duco 13 |
-| **ductivus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | ductiuus 1 |  |  |
+| **ductivus** (LE-7, Du Cange : DUCTIVUS) | ADJ | — | 1 |  |  |  | ductiuus 1 |  |  |
 | **ducto** | VERB | `L023629` | 2 |  | ducto 2 |  |  |  |  |
 | **ductor** | NOUN | `L023630` | 5 | ductor 4 |  |  |  |  | ductor 1 |
 | **dudum** | ADV | `L023634` | 5 |  | dudum 3 | dudum 2 |  |  |  |
@@ -997,7 +997,7 @@
 | **durabilis** | ADJ | `L023782` | 1 |  |  |  |  |  | durabilis 1 |
 | **durabilitas** | NOUN | `L023783` | 1 |  |  | durabilitas 1 |  |  |  |
 | **duramentum** | NOUN | `L023787` | 1 |  |  | duramentum 1 |  |  |  |
-| **duratio** (LX-8, hors Vocabularium) | NOUN | — | 22 |  |  |  | duratio 22 |  |  |
+| **duratio** (LE-7, Du Cange : DURATIO) | NOUN | — | 22 |  |  |  | duratio 22 |  |  |
 | **dure** | ADV | `L023792` | 3 |  |  | dure 3 |  |  |  |
 | **duresco** | VERB | `L023794` | 3 | duresco 1 |  | duresco 2 |  |  |  |
 | **Duris** | PROPN | `L023803` | 1 |  |  | Duris 1 |  |  |  |

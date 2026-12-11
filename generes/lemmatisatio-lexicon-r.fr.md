@@ -11,8 +11,8 @@
 | **Rabirius** | PROPN | `L059464` | 1 |  |  | Rabirius 1 |  |  |  |
 | **raca** | INTJ | `L059477` | 2 |  |  |  |  |  | raca 2 |
 | **Racchulus** (LX-8, hors Vocabularium) | PROPN | — | 8 |  |  |  |  | Racchulus 8 |  |
-| **racha** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | racha 1 |  |  |  |
 | **Rachab** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Rachab 1 |  |  |  |
+| **racha** (LE-7, Du Cange : RACHA) | NOUN | — | 1 |  |  | racha 1 |  |  |  |
 | **Rachel** | PROPN | `L059488` | 1 |  |  | Rachel 1 |  |  |  |
 | **Rachifonsulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Rachifonsulus 1 |  |
 | **Rachifonsus** (LX-8, hors Vocabularium) | PROPN | — | 78 |  |  |  |  | Rachifonsus 78 |  |
@@ -55,9 +55,9 @@
 | **Raimundus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Raimundus 1 |  |
 | **Rainerus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Rainerus 1 |  |
 | **Raiprandus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Raiprandus 1 |  |
-| **Rama** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Rama 1 |  |  |  |
+| **Rama** (LE-7, Du Cange : RAMA) | PROPN | — | 1 |  |  | Rama 1 |  |  |  |
 | **ramenteus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | ramenteus 1 |  |
-| **ramifico** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | ramifico 1 |
+| **ramifico** (LE-7, Du Cange : RAMIFICARE) | VERB | — | 1 |  |  |  |  |  | ramifico 1 |
 | **Ramingus** (LX-8, hors Vocabularium) | PROPN | — | 23 |  |  |  |  | Ramingus 23 |  |
 | **Ramnolfus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Ramnolfus 5 |  |
 | **Ramolfus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Ramolfus 3 |  |
@@ -105,7 +105,7 @@
 | **rationabiliter** | ADV | `L059659` | 22 |  |  |  | rationabiliter 15 | rationabiliter 2 | rationabiliter 5 |
 | **rationalis** | ADJ | `L059661` | 229 |  |  |  | rationalis 219 |  | rationalis 10 |
 | **rationalis** | NOUN | `L059662` | 4 |  |  |  | rationalis 4 |  |  |
-| **rationo** (LX-8, hors Vocabularium) | VERB | — | 7 |  |  |  |  | rationo 7 |  |
+| **rationo** (LE-7, Du Cange : RATIONARE) | VERB | — | 7 |  |  |  |  | rationo 7 |  |
 | **ratis** | NOUN | `L059668,L059669` | 35 | ratis 29 | ratis 3 | ratis 3 |  |  |  |
 | **Ratperga** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Ratperga 7 |  |
 | **Ratpertus** (LX-8, hors Vocabularium) | PROPN | — | 9 |  |  |  |  | Ratpertus 9 |  |
@@ -123,9 +123,9 @@
 | **reacquiro** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | reacquiro 1 |  |  |
 | **reaedifico** | VERB | `L059727` | 2 |  |  | redaedifico 2 |  |  |  |
 | **realis** (LX-8, hors Vocabularium) | ADJ | — | 3 |  |  |  | realis 2 |  | realis 1 |
-| **realiter** (LX-8, hors Vocabularium) | ADV | — | 29 |  |  |  | realiter 29 |  |  |
+| **realiter** (LE-7, Du Cange : REALITER) | ADV | — | 29 |  |  |  | realiter 29 |  |  |
 | **reaspero** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | reaspero 1 |
-| **reassumo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | reassumo 1 |  |  |
+| **reassumo** (LE-7, Du Cange : REASSUMERE) | VERB | — | 1 |  |  |  | reassumo 1 |  |  |
 | **reatus** | NOUN | `L059737` | 10 |  |  |  | reatus 8 |  | reatus 2 |
 | **rebaptizo** | VERB | `L059743` | 2 |  |  |  | rebaptizo 2 |  |  |
 | **Rebecca** | PROPN | `L059744` | 1 |  |  | Rebecca 1 |  |  |  |
@@ -133,7 +133,7 @@
 | **rebellis** | ADJ | `L059750` | 1 |  |  |  | rebellis 1 |  |  |
 | **rebello** | VERB | `L059752` | 4 | rebello 2 |  |  |  |  | rebello 2 |
 | **reburrus** | ADJ | `L059760` | 3 |  |  |  |  |  | reburrus 3 |
-| **reca** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | reca 1 |
+| **reca** (LE-7, Du Cange : RECA) | X | — | 1 |  |  |  |  |  | reca 1 |
 | **recalcitro** | VERB | `L059762` | 1 |  |  |  |  |  | recalcitro 1 |
 | **recalesco** | VERB | `L059765` | 1 |  |  |  |  |  | recalesco 1 |
 | **recedo** | VERB | `L059783` | 83 | recedo 11 | recedo 1 | recedo 15 | recedo 53 | recedo 2 | recedo 1 |
@@ -154,7 +154,7 @@
 | **recipero** | VERB | `L059836` | 12 |  |  | recipero 6, recupero 2 | recipero 4 |  |  |
 | **recipio** | VERB | `L059838` | 818 | recipio 7 | recipio 7 | recipio 114 | recipio 388 | recipio 250 | recipio 52 |
 | **reciprocus** | ADJ | `L059846` | 2 | reciprocus 2 |  |  |  |  |  |
-| **recitative** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  |  | recitatiue 2 |  |  |
+| **recitative** (LE-7, Du Cange : RECITATIVE) | ADV | — | 2 |  |  |  | recitatiue 2 |  |  |
 | **recito** | VERB | `L059853` | 16 |  | recito 5 | recito 6 | recito 1 |  | recito 4 |
 | **reclamo** | VERB | `L059856` | 6 |  | reclamo 1 | reclamo 1 |  | reclamo 3 | reclamo 1 |
 | **reclinis** | ADJ | `L059861` | 2 | reclinis 1 |  | reclinis 1 |  |  |  |
@@ -165,8 +165,8 @@
 | **recognosco** | VERB | `L059872` | 9 |  | recognosco 4 |  | recognosco 3 | recognosco 1 | recognosco 1 |
 | **recolligo** | VERB | `L059874` | 4 | recolligo 1 |  | recolligo 1 |  | recolligo 1 | recolligo 1 |
 | **recolo** | VERB | `L059876,L059877` | 10 |  | recolo 1 |  |  | recolo 1 | recolo 8 |
-| **recommendatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | recommendatio 1 |
-| **recommendo** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | recommendo 2 |
+| **recommendatio** (LE-7, Du Cange : RECOMMENDATIO) | NOUN | — | 1 |  |  |  |  |  | recommendatio 1 |
+| **recommendo** (LE-7, Du Cange : RECOMMENDARE) | VERB | — | 2 |  |  |  |  |  | recommendo 2 |
 | **recompensatio** | NOUN | `L059881` | 3 |  |  |  | recompensatio 3 |  |  |
 | **recompenso** | VERB | `L059882` | 3 |  |  |  | recompenso 3 |  |  |
 | **reconciliatio** | NOUN | `L059886` | 4 |  |  | reconciliatio 4 |  |  |  |
@@ -222,7 +222,7 @@
 | **redundantia** | NOUN | `L060072` | 1 |  |  |  | redundantia 1 |  |  |
 | **redundo** | VERB | `L060074` | 9 | redundo 1 |  |  | redundo 8 |  |  |
 | **redux** | ADJ | `L060081` | 6 | redux 4 | Redux 1 |  |  |  | redux 1 |
-| **reemo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | reemo 1 |  |  |  |
+| **reemo** (LE-7, Du Cange : REEMERE) | VERB | — | 1 |  |  | reemo 1 |  |  |  |
 | **refectio** | NOUN | `L060088` | 3 |  |  | refectio 1 |  | refectio 2 |  |
 | **refello** | VERB | `L060093` | 5 | refello 1 | refello 1 |  | refello 1 |  | refello 2 |
 | **refercio** | VERB | `L060094` | 1 |  |  | refercio 1 |  |  |  |
@@ -253,7 +253,7 @@
 | **refundo** | VERB | `L060178` | 2 |  |  | refundo 1 |  |  | refundo 1 |
 | **refuto** | VERB | `L060190` | 2 |  |  |  | refuto 1 |  | refuto 1 |
 | **regalis** | ADJ | `L060195` | 10 | regalis 3 | regalis 1 | regalis 1 | regalis 1 | regalis 1 | regalis 3 |
-| **regardo** (LX-8, hors Vocabularium) | VERB | — | 4 |  |  |  |  | regardo 4 |  |
+| **regardo** (LE-7, Du Cange : REGARDARE) | VERB | — | 4 |  |  |  |  | regardo 4 |  |
 | **regeneratio** | NOUN | `L060202` | 8 |  |  | regeneratio 2 | regeneratio 6 |  |  |
 | **regenero** | VERB | `L060204` | 6 |  |  |  | regenero 6 |  |  |
 | **regero** | VERB | `L060208` | 4 | regero 3 |  | regero 1 |  |  |  |
@@ -293,7 +293,7 @@
 | **relanguesco** | VERB | `L060302` | 1 |  |  | relanguesco 1 |  |  |  |
 | **relatio** | NOUN | `L060305` | 155 |  |  |  | relatio 143 |  | relatio 12 |
 | **relative** | ADV | `L060306` | 21 |  |  |  | relatiue 21 |  |  |
-| **relativum** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  |  | relatiuum 2 |
+| **relativum** (LE-7, Du Cange : RELATIVUM) | NOUN | — | 2 |  |  |  |  |  | relatiuum 2 |
 | **relativus** | ADJ | `L060307` | 15 |  |  |  | relatiuus 12 |  | relatiuus 3 |
 | **relativus** | NOUN | `L060307` | 1 |  |  |  | relatiuus 1 |  |  |
 | **relatus** | ADJ | `L060312` | 1 |  |  |  | relatus 1 |  |  |
@@ -360,7 +360,7 @@
 | **renovo** | VERB | `L060511` | 15 |  |  | renovo 5 | renouo 8 |  | renouo 2 |
 | **renuntio** | VERB | `L060522` | 51 |  |  | renuntio 13 |  | renuntio 38 |  |
 | **reor** | VERB | `L060528` | 19 | reor 8 | reor 2 | reor 2 | reor 1 |  | reor 6 |
-| **reordinatio** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | reordinatio 2 |  |  |
+| **reordinatio** (LE-7, Du Cange : REORDINATIO) | NOUN | — | 2 |  |  |  | reordinatio 2 |  |  |
 | **reostendo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | reostendo 1 |
 | **repaire** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | repaire 1 |
 | **repara** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | repara 1 |
@@ -394,7 +394,7 @@
 | **repperio** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | repperio 1 |  |  |  |
 | **repraesentabilis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | repraesentabilis 1 |  |  |
 | **repraesentatio** | NOUN | `L060639` | 17 |  |  |  | repraesentatio 17 |  |  |
-| **repraesentativus** (LX-8, hors Vocabularium) | ADJ | — | 4 |  |  |  | repraesentatiuus 4 |  |  |
+| **repraesentativus** (LE-7, Du Cange : REPRAESENTATIVUS) | ADJ | — | 4 |  |  |  | repraesentatiuus 4 |  |  |
 | **repraesento** | VERB | `L060641` | 53 |  | repraesento 1 | repraesento 1 | repraesento 51 |  |  |
 | **reprehendo** | VERB | `L060643` | 28 |  |  | repr(eh)endo 24, reprehendo 1 | reprehendo 2 |  | reprehendo 1 |
 | **reprehensibilis** | ADJ | `L060644` | 2 |  |  | reprehensibilis 1 | reprehensibilis 1 |  |  |
@@ -425,7 +425,7 @@
 | **requietio** | NOUN | `L060716` | 1 |  |  | requietio 1 |  |  |  |
 | **requiro** | VERB | `L060720` | 219 | requiro 1 | requiro 4 | requiro 14, requaero 1 | requiro 184 | requiro 6 | requiro 9 |
 | **res** | NOUN | `L060723` | 5066 | res 26 | res 124 | res 798 | res 2229 | res 1770 | res 119 |
-| **Resa** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Resa 1 |  |  |  |
+| **Resa** (LE-7, Du Cange : RESA) | PROPN | — | 1 |  |  | Resa 1 |  |  |  |
 | **resaluto** | VERB | `L060727` | 1 |  |  | resaluto 1 |  |  |  |
 | **rescindo** | VERB | `L060732` | 10 | rescindo 2 |  | rescindo 8 |  |  |  |
 | **rescio** | VERB | `L060733` | 1 |  |  | rescio 1 |  |  |  |
@@ -447,7 +447,7 @@
 | **resolvo** | VERB | `L060796` | 29 | resoluo 3 | resolvo 1 | resolvo 5 | resoluo 19 |  | resoluo 1 |
 | **resolutio** | NOUN | `L060798` | 17 |  |  | resolutio 1 | resolutio 16 |  |  |
 | **resono** | VERB | `L060804` | 11 | resono 6 | resono 1 |  |  |  | resono 4 |
-| **respective** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | respectiue 1 |
+| **respective** (LE-7, Du Cange : RESPECTIVE) | ADV | — | 1 |  |  |  |  |  | respectiue 1 |
 | **respectus** | NOUN | `L060812` | 135 |  |  |  | respectus 119 |  | respectus 16 |
 | **respergo** | VERB | `L060813` | 5 | respergo 1 | respergo 1 | respergo 3 |  |  |  |
 | **respicio** | VERB | `L060818` | 72 | respicio 11 | respicio 4 | respicio 26 | respicio 24 |  | respicio 7 |
@@ -455,7 +455,7 @@
 | **respiro** | VERB | `L060825` | 2 |  |  | respiro 1 |  |  | respiro 1 |
 | **resplendeo** | VERB | `L060827` | 12 | resplendeo 1 |  | resplendeo 1 | resplendeo 5 |  | resplendeo 5 |
 | **respondeo** | VERB | `L060829` | 467 | respondeo 1 | respondeo 14 | respondeo 294 | respondeo 116 | respondeo 14 | respondeo 28 |
-| **respondo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | respondo 1 |
+| **respondo** (LE-7, Du Cange : RESPONDERE) | VERB | — | 1 |  |  |  |  |  | respondo 1 |
 | **responsio** | NOUN | `L060832` | 32 |  |  |  | responsio 24 |  | responsio 8 |
 | **responsivus** | ADJ | `L060835` | 1 |  |  |  |  |  | responsiuus 1 |
 | **responsorium** | NOUN | `L060839` | 1 |  |  |  |  |  | responsorium 1 |
@@ -605,7 +605,7 @@
 | **Robbiola** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Robbiola 1 |  |
 | **robigo** | NOUN | `L061429` | 2 |  |  | rubigo 2 |  |  |  |
 | **Roboam** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Roboam 2 |  |  |  |
-| **roboratio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | roboratio 1 |  |
+| **roboratio** (LE-7, Du Cange : ROBORATIO) | NOUN | — | 1 |  |  |  |  | roboratio 1 |  |
 | **roboreus** | ADJ | `L061437` | 1 |  |  | roboreus 1 |  |  |  |
 | **roboro** | VERB | `L061438` | 26 |  |  |  | roboro 4 | roboro 20 | roboro 2 |
 | **robur** | NOUN | `L061441` | 32 | robur 13 | robur 1 | robor 2, robur 1 | robur 10 | robur 3 | robur 2 |
@@ -638,7 +638,7 @@
 | **Romanus** | ADJ | `L061481` | 346 | romanus 10 | Romanus 13 | Romanus 91 | romanus 80 | romanus 52 | romanus 100 |
 | **Romanus** | NOUN | `L061482` | 72 |  |  | Romanus 41 | romanus 3 | romanus 28 |  |
 | **Romanus** | PROPN | `L061482` | 7 |  |  |  |  | romanus 7 |  |
-| **romphea** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | romphea 1 |  |  |  |
+| **romphea** (LE-7, Du Cange : ROMPHEA) | NOUN | — | 1 |  |  | romphea 1 |  |  |  |
 | **Romualdus** (LX-8, hors Vocabularium) | PROPN | — | 63 |  |  |  |  | Romualdus 63 |  |
 | **Romuleus** | ADJ | `L061493` | 1 |  |  |  |  |  | romuleus 1 |
 | **Rontanum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Rontanum 1 |  |
@@ -650,7 +650,7 @@
 | **roscidus** | ADJ | `L061533` | 3 | roscidus 1 |  | roscidus 1 |  |  | roscidus 1 |
 | **Roscius** | ADJ | `L061534` | 1 |  |  | Roscius 1 |  |  |  |
 | **Rosea** | PROPN | `L061535` | 1 |  |  | Rosia 1 |  |  |  |
-| **Rosella** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Rosella 1 |  |
+| **Rosella** (LE-7, Du Cange : ROSELLA) | PROPN | — | 1 |  |  |  |  | Rosella 1 |  |
 | **Rosellensis** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Rosellensis 1 |  |
 | **rosmarinum** | NOUN | `L061545` | 2 |  |  | rosmarinus 2 |  |  |  |
 | **Rospaldus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Rospaldus 1 |  |
@@ -688,7 +688,7 @@
 | **Rubricatus** | ADJ | `L061628` | 1 |  | rubricatus 1 |  |  |  |  |
 | **rubus** | NOUN | `L061635` | 11 | rubus 1 |  | rubus 10 |  |  |  |
 | **Ruchi** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ruchi 1 |  |
-| **rude** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  |  |  |  | rude 2 |
+| **rude** (LE-7, Du Cange : RUDE) | ADV | — | 2 |  |  |  |  |  | rude 2 |
 | **rudens** | NOUN | `L061652` | 1 | rudens 1 |  |  |  |  |  |
 | **rudimentum** | NOUN | `L061664` | 1 |  |  |  | rudimentum 1 |  |  |
 | **rudis** | ADJ | `L061666` | 14 | rudis 3 | rudis 2 | rudis 5 | rudis 1 |  | rudis 3 |
@@ -714,7 +714,7 @@
 | **ruo** | VERB | `L061764` | 29 | ruo 17 | ruo 3 | ruo 5 |  |  | ruo 4 |
 | **rupes** | NOUN | `L061765` | 18 | rupes 13 | rupes 3 |  |  |  | rupes 2 |
 | **rupis** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | rupis 1 |  |  |  |
-| **Rupta** (LX-8, hors Vocabularium) | PROPN | — | 10 |  |  |  |  | Rupta 10 |  |
+| **Rupta** (LE-7, Du Cange : RUPTA) | PROPN | — | 10 |  |  |  |  | Rupta 10 |  |
 | **rursus** | ADV | `L061789` | 110 | rursus 12 | rursus 8 | rursus 36 | rursus 50 | rursus 1 | rursus 3 |
 | **rus** | NOUN | `L061790` | 11 | rus 3 | rus 3 | rus 2 |  |  | rus 3 |
 | **russeus** | ADJ | `L061823` | 1 |  |  | russeus 1 |  |  |  |

@@ -29,6 +29,8 @@ GENERES = os.path.join(RACINE, "generes")
 UD = os.path.join(RACINE, ".cache", "ud")
 VOC = (sys.argv[1] if len(sys.argv) > 1 else os.environ.get("VOCABULARIUM")
        or os.path.join(os.path.dirname(RACINE), "adnotationes-latinae", "scripts", "annotation"))
+DUCANGE = os.environ.get("DUCANGE") or os.path.expanduser(
+    "~/Documents/dictionnaires/DuCange_-_Glossarium_mediae_et_infimae_latinitatis_2.fdb")
 ORDRE_TB = ["CIRCSE", "Perseus", "PROIEL", "ITTB", "LLCT", "UDante"]
 csv.field_size_limit(10**8)
 
@@ -185,6 +187,48 @@ class Vocabularium:
         return self.publie(meilleur)
 
 
+class DuCange:
+    """Vedettes du Glossarium de Du Cange (base SQLite, table words) : clé u/i → vedettes (LE-7)."""
+    EXPOSANTS = str.maketrans("¹²³⁴⁵⁶⁷⁸⁹", "123456789")
+
+    def __init__(self, chemin):
+        import sqlite3
+        self.par_cle = collections.defaultdict(list)
+        self.n = 0
+        if not os.path.exists(chemin):
+            return
+        con = sqlite3.connect(f"file:{chemin}?mode=ro", uri=True)
+        for (w,) in con.execute("select word from words order by word_id"):
+            v = w.translate(self.EXPOSANTS).strip()
+            m = re.match(r"^(.*?),?\s*(\d*)$", v)
+            tete, num = m.group(1).strip().rstrip(","), m.group(2)
+            if " " in tete or not tete:
+                continue
+            self.par_cle[cle(tete)].append(tete + (f" {num}" if num else ""))
+            self.n += 1
+        con.close()
+
+    def chercher(self, lemme, upos):
+        k = cle(lemme)
+        cles = [k]
+        if groupe(upos) == "V":   # Du Cange donne les verbes à l'infinitif
+            if k.endswith("eo"):
+                cles += [k[:-2] + "ere", k[:-2] + "eri"]
+            elif k.endswith("io"):
+                cles += [k[:-2] + "ire", k[:-2] + "ere", k[:-2] + "iri"]
+            elif k.endswith("or"):
+                cles += [k[:-2] + "ari", k[:-2] + "i", k[:-2] + "eri"]
+            elif k.endswith("o"):
+                cles += [k[:-1] + "are", k[:-1] + "ere", k[:-1] + "ari"]
+        for c in cles:
+            if self.par_cle.get(c):
+                return self.par_cle[c][0]
+        return None
+
+
+DC = None
+
+
 def normatif(V, lemme, forme, upos):
     """Lemme normatif et identifiant pour un mot de treebank. Rend (lemme, id ou '', règle)."""
     k, kf, g = cle(lemme), cle(forme), groupe(upos)
@@ -196,7 +240,7 @@ def normatif(V, lemme, forme, upos):
         return forme, "", "LN-5"
     if k in ("esse", "fore"):
         return "sum", V.chercher("sum", "AUX") or "", "LV-2"
-    if upos == "NUM" and re.fullmatch(r"[ivxlcdm]+", kf) and forme.isupper():
+    if upos == "NUM" and re.fullmatch(r"[ivxlcdm]+", kf):
         return forme, "", "LN-5"
     if (k, upos) in PRONOMS_DET or (kf, upos) in PRONOMS_DET:
         lem = PRONOMS_DET.get((kf, upos)) or PRONOMS_DET[(k, upos)]
@@ -223,7 +267,12 @@ def normatif(V, lemme, forme, upos):
         if lem in V.peuples:
             return V.peuples[lem], i, "LS-4"
         return lem, i, "LX-4"
-    return construire(lemme, upos), "", "LX-8"
+    construit = construire(lemme, upos)
+    if DC is not None:
+        dc = DC.chercher(construit, upos)
+        if dc:
+            return construit, "DuCange=" + dc.replace(" ", ""), "LE-7"
+    return construit, "", "LX-8"
 
 
 VOYELLES = "aeiouy"
@@ -291,6 +340,8 @@ def main():
     if not os.path.exists(os.path.join(VOC, "lemmes.tsv")):
         sys.exit(f"Vocabularium introuvable dans {VOC}")
     V = Vocabularium(VOC)
+    global DC
+    DC = DuCange(DUCANGE)
     data = lire_treebanks()
     tbs = [t for t in ORDRE_TB if t in data]
 
@@ -310,7 +361,7 @@ def main():
             m = mesures[tb]
             m["mots"] += n
             m["lemmes"] += 0
-            if regle == "LX-8":
+            if regle in ("LX-8", "LE-7"):
                 m["hors"] += n
                 lem_aff = None
             else:
@@ -322,7 +373,7 @@ def main():
                 else:
                     m["autre"] += n
             regles[regle] += n
-            par_lemme[(lem_aff or "∅ " + lem, upos)][tb][lemme] += n
+            par_lemme[(lem_aff or ("∅ " + lem + ("\t" + i if i else "")), upos)][tb][lemme] += n
             par_forme[(cle(forme), upos)][tb][cle(lemme)] += n
             exemple.setdefault((tb, cle(forme), upos, cle(lemme)), cle_c)
     for tb in tbs:
@@ -394,8 +445,13 @@ def main():
             cand = V.par_lemme.get(lem, [])
             cand = [c for c in cand if groupe(V.L[c]["upos"]) == groupe(upos)] or cand
             i = cand[0] if len(cand) == 1 else (",".join(cand[:3]) if cand else "")
-        nom = f"**{echapper(lem[2:])}** (LX-8, hors Vocabularium)" if hors else f"**{echapper(lem)}**"
-        pages[lettre(lem[2:] if hors else lem)].append(
+        if hors:
+            l, _, dc = lem[2:].partition("\t")
+            nom = (f"**{echapper(l)}** (LE-7, Du Cange : {dc[8:]})" if dc
+                   else f"**{echapper(l)}** (LX-8, hors Vocabularium)")
+        else:
+            nom = f"**{echapper(lem)}**"
+        pages[lettre(lem[2:].split("\t")[0] if hors else lem)].append(
             (cle(lem), lem, f"| {nom} | {upos} | {('`'+i+'`') if i else '—'} | {tot} | " + " | ".join(cells) + " |"))
     for L in LETTRES:
         rows = sorted(pages.get(L, []))
@@ -443,6 +499,7 @@ def main():
         out = ["| Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |", "|---|---:|---|---|---|---|---|"]
         ecrire(f"lemmatisatio-homonyma-{L}.fr.md", f"{len(rows)} lemmes.\n\n" + "\n".join(out + [r[3] for r in rows]))
 
+    print(f"Du Cange : {DC.n} vedettes")
     print(f"Vocabularium : {len(V.L)} lemmes, {len(V.renvois)} renvois, {n_groupes} groupes d'homonymes")
     print("Règles appliquées :", dict(regles.most_common()))
     for tb in tbs:

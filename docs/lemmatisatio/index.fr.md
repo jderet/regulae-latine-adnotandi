@@ -39,4 +39,15 @@ La fiche [Lemmes et traits](../phaenomena/lemmata.md) résume les règles LEM-1 
 .venv/bin/python scripts/lemmatisatio.py ../adnotationes-latinae/scripts/annotation
 ```
 
-Le script lit `lemmes.tsv`, `vedettes.tsv` et `renvois.tsv` d'adnotationes-latinae, et les treebanks de `.cache/ud`.
+Le script lit `lemmes.tsv`, `vedettes.tsv` et `renvois.tsv` d'adnotationes-latinae, la base du Du Cange (`~/Documents/dictionnaires/`, ou la variable `DUCANGE`), et les treebanks de `.cache/ud`.
+
+## Décisions du 11/12/2026
+
+Points que les décisions d'adnotationes-latinae ne tranchaient pas, arrêtés pour cette norme :
+
+1. **Degrés des adverbes** : liste fermée étendue (LA-4), validée par Jules Deret.
+2. **Pronom ou déterminant** : *aliqui* et *qui* avec un nom, *aliquis* et *quis* seuls (LP-5), selon l'usage majoritaire des treebanks.
+3. **Du Cange** : consulté pour les mots absents du Vocabularium (LE-7), à la demande de Jules Deret ; il atteste le mot (`DuCange=`) sans changer la forme de citation.
+4. **Homonymes indécidables** : plus bas numéro du Vocabularium, avec `Doute=homonyme` (LH-6).
+5. ***nos*, *vos*** : lemmes distincts de *ego* et *tu* (LP-2), comme cinq treebanks sur six et le Lewis & Short.
+6. **Peuples** : singulier de la liste `renvois.tsv` (LS-4), application de la décision 67 d'adnotationes-latinae.

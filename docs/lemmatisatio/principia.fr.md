@@ -19,7 +19,8 @@ La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md
 
     1. les listes fermées de la présente norme (pronoms LP, degrés LJ-3 et LA-4, doublets LI-2, nombres LN, formes hors lexique LE) ;
     2. le Vocabularium (LX-4 à LX-6) ;
-    3. la règle des mots hors lexique (LX-8).
+    3. le Du Cange, pour attester un mot hors Vocabularium (LE-7) ;
+    4. la règle des mots hors lexique (LX-8).
 
     Une liste fermée l'emporte sur le Vocabularium, même quand celui-ci a une entrée pour la forme. Ainsi *maxime* a une entrée (degré de *magnus*), mais la norme le publie sous *magnopere* (LA-4).
 
@@ -47,7 +48,7 @@ La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md
     2. la recherche la plus directe (lemme, puis vedette principale, puis renvoi) ;
     3. le nom propre pour `PROPN`, le nom commun pour le reste ;
     4. la même UPOS exacte ;
-    5. si rien ne départage encore, les tests de [Homonymes](homonyma.md) (LH-2 à LH-6). Le numéro d'homonyme le plus bas ne sert qu'en dernier recours.
+    5. si rien ne départage encore, les tests de [Homonymes](homonyma.md) (LH-2 à LH-6), qui finissent par le plus bas numéro.
 
     Une entrée d'un autre groupe reste acceptable si la forme de citation est son lemme ou sa vedette principale : la nature notée par le Vocabularium peut être fausse (LX-7). Un simple renvoi d'un autre groupe ne l'est pas : *quid* « pourquoi » n'est pas *quidni*.
 
@@ -77,7 +78,7 @@ La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md
 
     `scripts/lemmatisatio.py` applique cette construction (fonction `construire`) : chaque mot des treebanks reçoit donc un lemme déterminé, et il n'y a plus de cas « à trancher ».
 
-    Un mot médiéval absent du Vocabularium mais présent dans le Du Cange prend la vedette du Du Cange, dans la graphie de LX-3, avec `DuCange=` en MISC (LE-7).
+    Avant d'écrire `Doute=`, on cherche le mot dans le Du Cange (LE-7). S'il y est, il garde le lemme construit ci-dessus, et reçoit `DuCange=` au lieu de `Doute=`. Aucun autre dictionnaire n'est consulté.
 
     **LX-9. Unicité.** Une même forme, dans un même emploi, reçoit toujours le même lemme dans tout le corpus. Deux annotateurs qui appliquent LX-1 à LX-8 au même mot, avec la même catégorie et le même sens, obtiennent le même LEMMA et le même `Lemme=`. Si ce n'est pas le cas, c'est un défaut de la norme, qu'il faut corriger par une règle, et non par un choix local.
 
@@ -91,8 +92,8 @@ Pour chaque mot syntaxique, après la tokenisation ([Segmentation](segmentatio.m
 4. **Forme de citation.** On construit la forme de citation selon la catégorie (LV-1, LS-1, LJ-1, LP-1, LA-1).
 5. **Vocabularium.** On cherche les candidats (LX-4) et on choisit (LX-5). On remplace un degré par son positif.
 6. **Homographes.** Si plusieurs candidats restent, on applique les tests LH-2 à LH-6.
-7. **Hors lexique.** Si aucun candidat ne reste, on applique LX-8.
-8. **MISC.** On écrit `Lemme=`, puis `LS=` (vedette principale de l'entrée au Lewis & Short, article ou sous-lemme), puis `Gaffiot=` et `LiLa=` s'il y a lieu, puis `Doute=` si besoin.
+7. **Hors lexique.** Si aucun candidat ne reste, on construit le lemme par LX-8 et on cherche le mot dans le Du Cange (LE-7).
+8. **MISC.** On écrit `Lemme=`, puis `LS=` (vedette principale de l'entrée au Lewis & Short, article ou sous-lemme), puis `Gaffiot=` et `LiLa=` s'il y a lieu ; pour un mot hors Vocabularium, `DuCange=` ou, à défaut, `Doute=`.
 
 `scripts/lemmatisatio.py` applique les étapes 1, 3 et 5 aux six treebanks UD. Ses résultats forment les tables du [lexique](lexicon/index.md) et des [désaccords](dissensus.md).
 

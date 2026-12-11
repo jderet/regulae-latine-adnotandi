@@ -2,7 +2,6 @@
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
-| **b** (LX-8, hors Vocabularium) | NOUN | — | 22 |  |  |  |  |  | b 22 |
 | **Baal** | PROPN | `L008093` | 1 |  |  | Baal 1 |  |  |  |
 | **babaeculus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | babaeculus 1 |  |  |  |  |
 | **babbo** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | babbo 1 |
@@ -40,17 +39,17 @@
 | **balineae** | NOUN | `L008301` | 1 |  |  | balineum 1 |  |  |  |
 | **baliscus** | NOUN | `L008306` | 1 |  | baliscus 1 |  |  |  |  |
 | **ballata** (LX-8, hors Vocabularium) | NOUN | — | 7 |  |  |  |  |  | ballata 7 |
-| **ballivus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | balliuus 1 |  |  |
+| **ballivus** (LE-7, Du Cange : BALLIVUS) | NOUN | — | 1 |  |  |  | balliuus 1 |  |  |
 | **balneator** | NOUN | `L008335` | 1 |  | balneator 1 |  |  |  |  |
 | **balneum** | NOUN | `L008341` | 18 |  | balneum 7 | balneum 10 |  | balneum 1 |  |
 | **balneus** | NOUN | `L008342` | 1 |  | balneus 1 |  |  |  |  |
-| **balsamo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | balsamo 1 |
+| **balsamo** (LE-7, Du Cange : BALSAMARE) | VERB | — | 1 |  |  |  |  |  | balsamo 1 |
 | **balsamum** | NOUN | `L008352` | 4 | balsamum 1 |  | balsamum 1 | balsamum 2 |  |  |
 | **balteatus** | VERB | `L008356` | 1 |  |  |  |  |  | balteo 1 |
 | **balteus** | NOUN | `L008358` | 2 | balteus 1 |  |  |  |  | balteus 1 |
 | **Baniolum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Baniolum 1 |  |
-| **bannio** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  | bannio 1 | bannio 1 |
-| **bannus** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | bannus 2 |  |
+| **bannio** (LE-7, Du Cange : BANNIRE) | VERB | — | 2 |  |  |  |  | bannio 1 | bannio 1 |
+| **bannus** (LE-7, Du Cange : BANNUS) | NOUN | — | 2 |  |  |  |  | bannus 2 |  |
 | **baptisma** | NOUN | `L008386` | 109 |  |  | baptisma 8 | baptisma 101 |  |  |
 | **baptismalis** (LX-8, hors Vocabularium) | ADJ | — | 83 |  |  |  | baptismalis 4 | baptismalis 79 |  |
 | **baptismum** | NOUN | `L008387` | 32 |  |  | baptismum 12 | baptismus 20 |  |  |
@@ -62,7 +61,7 @@
 | **Barachias** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Barachias 1 |  |  |  |
 | **Baranulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Baranulus 1 |  |
 | **barba** | NOUN | `L008403` | 5 | barba 2 | barba 1 |  | barba 2 |  |  |
-| **barbanus** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  |  | barbanus 4 |  |
+| **barbanus** (LE-7, Du Cange : BARBANUS) | NOUN | — | 4 |  |  |  |  | barbanus 4 |  |
 | **barbare** | ADV | `L008406` | 1 |  |  |  |  |  | barbare 1 |
 | **barbaria** | NOUN | `L008407` | 2 |  |  |  |  |  | barbaries 2 |
 | **Barbariana** | PROPN | `L008408` | 1 |  |  |  |  | Barbariana 1 |  |
@@ -78,7 +77,7 @@
 | **Barbutus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Barbutus 1 |  |
 | **barcala** | NOUN | `L008444` | 1 |  | barcala 1 |  |  |  |  |
 | **barditus** | NOUN | `L008460` | 1 | barditus 1 |  |  |  |  |  |
-| **Barga** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Barga 1 |  |
+| **Barga** (LE-7, Du Cange : BARGA) | PROPN | — | 1 |  |  |  |  | Barga 1 |  |
 | **Bargum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Bargum 1 |  |
 | **Bariesus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Bariesus 1 |  |  |  |
 | **Barius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Barius 1 |  |
@@ -108,13 +107,14 @@
 | **Bastarna** | NOUN | `L008567` | 1 | bastarnae 1 |  |  |  |  |  |
 | **Batavus** | ADJ | `L008588` | 2 | batauus 2 |  |  |  |  |  |
 | **Batifolle** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  |  | batifolle 3 |
+| **b** (LE-7, Du Cange : B) | NOUN | — | 22 |  |  |  |  |  | b 22 |
 | **beate** | ADV | `L008654` | 2 |  |  | beate 2 |  |  |  |
 | **beatifico** | VERB | `L008659` | 3 |  |  |  | beatifico 3 |  |  |
 | **beatitudo** | NOUN | `L008662` | 178 |  | beatitudo 1 | beatitudo 2 | beatitudo 169 |  | beatitudo 6 |
 | **beatum** | NOUN | `L008665` | 11 |  |  |  | beatus 11 |  |  |
 | **beatus** | ADJ | `L008666` | 362 | beatus 4 | beatus 1 | beatus 45 | beatus 72 | beatus 237 | beatus 3 |
 | **beatus** | VERB | `L008666` | 1 |  |  |  |  | beatus 1 |  |
-| **Beda** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | beda 1 |
+| **Beda** (LE-7, Du Cange : BEDA) | PROPN | — | 1 |  |  |  |  |  | beda 1 |
 | **Beelzebub** | PROPN | `L008694` | 7 |  |  | Beelzebub 7 |  |  |  |
 | **Belduinus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Belduinus 1 |  |
 | **Belga** | NOUN | `L008709` | 23 |  |  | Belgae 23 |  |  |  |
@@ -185,7 +185,7 @@
 | **Bernicharus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Bernicharus 4 |  |
 | **Beroea** | PROPN | `L008895` | 2 |  |  | Beroea 2 |  |  |  |
 | **beroensis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | Beroensis 1 |  |  |  |
-| **Berta** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Berta 3 | berta 1 |
+| **Berta** (LE-7, Du Cange : BERTA) | PROPN | — | 4 |  |  |  |  | Berta 3 | berta 1 |
 | **Bertaldus** (LX-8, hors Vocabularium) | PROPN | — | 20 |  |  |  |  | Bertaldus 20 |  |
 | **Bertilda** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Bertilda 3 |  |
 | **Bertramus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  |  | bertramus 2 |
@@ -196,7 +196,7 @@
 | **Bestia** | PROPN | `L008927` | 1 |  | Bestia 1 |  |  |  |  |
 | **bestia** | NOUN | `L008928` | 56 |  | bestia 12 | bestia 44 |  |  |  |
 | **bestialis** | ADJ | `L008929` | 3 |  |  |  | bestialis 3 |  |  |
-| **bestialitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | bestialitas 1 |
+| **bestialitas** (LE-7, Du Cange : BESTIALITAS) | NOUN | — | 1 |  |  |  |  |  | bestialitas 1 |
 | **bestiarius** | NOUN | `L008932` | 1 |  | bestiarius 1 |  |  |  |  |
 | **bestius** | ADJ | `L008938` | 3 |  |  |  | bestius 3 |  |  |
 | **beta** | NOUN | `L008941,L008942` | 1 |  | beta 1 |  |  |  |  |
@@ -242,7 +242,7 @@
 | **bipedaneus** | ADJ | `L009164` | 1 |  |  | bipedaneus 1 |  |  |  |
 | **bipennis** | NOUN | `L009171` | 2 | bipennis 2 |  |  |  |  |  |
 | **bis** | ADV | `L009190` | 32 | bis 10 | bis 9 | bis 11 | bis 1 |  | bis 1 |
-| **bisavus** (LX-8, hors Vocabularium) | NOUN | — | 7 |  |  |  |  | bisauus 7 |  |
+| **bisavus** (LE-7, Du Cange : BISAVUS) | NOUN | — | 7 |  |  |  |  | bisauus 7 |  |
 | **Bistonis** | ADJ | `L009225` | 1 | bistonis 1 |  |  |  |  |  |
 | **Bistonius** | ADJ | `L009226` | 1 | bistonius 1 |  |  |  |  |  |
 | **bithalassus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | bithalassus 1 |  |  |  |
@@ -260,7 +260,7 @@
 | **Blarensis** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Blarensis 1 |  |
 | **blasphemia** | NOUN | `L009321` | 19 |  | blasphemia 3 | blasphemia 16 |  |  |  |
 | **blasphemo** | VERB | `L009323` | 32 |  | blasphemo 2 | blasphemo 28 | blasphemo 2 |  |  |
-| **Blastus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Blastus 1 |  |  |  |
+| **Blastus** (LE-7, Du Cange : BLASTUS) | PROPN | — | 1 |  |  | Blastus 1 |  |  |  |
 | **blatta** | NOUN | `L009335,L009336,L009337` | 1 |  |  | blatta 1 |  |  |  |
 | **Boanerges** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Boanerges 1 |  |  |  |
 | **Boduognatus** | PROPN | `L009392` | 1 |  |  | Boduognatus 1 |  |  |  |
@@ -371,13 +371,13 @@
 | **Bucciola** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | bucciola 1 |
 | **bucolicus** | ADJ | `L009946` | 2 |  |  |  |  |  | bucolicus 2 |
 | **bucula** | NOUN | `L009951` | 1 |  |  |  |  |  | bucula 1 |
-| **Bucus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Bucus 1 |  |
+| **Bucus** (LE-7, Du Cange : BUCUS) | PROPN | — | 1 |  |  |  |  | Bucus 1 |  |
 | **Bulficianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Bulficianum 1 |  |
 | **Buliniana** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Buliniana 2 |  |
 | **bullio** | VERB | `L010000` | 2 |  |  | bullio 2 |  |  |  |
 | **bullitanus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | bullitanus 1 |  |
 | **Bullulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Bullulus 1 |  |
-| **Burca** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Burca 1 |  |
+| **Burca** (LE-7, Du Cange : BURCA) | PROPN | — | 1 |  |  |  |  | Burca 1 |  |
 | **Burdulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Burdulus 1 |  |
 | **burgus** | NOUN | `L010046` | 1 |  |  |  |  |  | burgus 1 |
 | **Burrus** | PROPN | `L010061` | 1 |  |  |  |  | Burrus 1 |  |

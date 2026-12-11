@@ -85,7 +85,7 @@
 | *facile* | ADV | 78 | *facile* | *facilis* | *facile* | *facile* |  | *facile* | **facile** `L027573` (LX-4) |
 | *plus* | ADV | 78 | *multum* | *multus* | *multum* | *plus* | *plus* | *multum* | **plurimum** `L054792` (LA-4) |
 | *summa* | ADJ | 76 | *superus* | *superus* | *summus* | *summus* |  | *summus* | **superus** `L068781` (LJ-3) |
-| *iii* | NUM | 75 |  |  | *tres* | *iii* |  |  | **iii** — (LX-8) |
+| *iii* | NUM | 75 |  |  | *tres* | *iii* |  |  | **iii** — (LN-5) |
 | *loca* | NOUN | 71 | *locus* | *locum* | *locus* | *locus* | *locum* |  | **locus** `L040878` (LX-4) |
 | *hierusalem* | PROPN | 70 |  | *hierusalem* | *hierosolyma* |  |  |  | **Hierosolyma** `L032267` (LX-4) |
 | *uoluit* | VERB | 70 | *uoluo* | *uolo* | *uolo* | *uolo* | *uolo* | *uolo* | **volo** `L075795` (LX-4) |
@@ -224,7 +224,7 @@
 | *comis* | NOUN | 19 | *coma* |  |  |  | *comes* |  | **comes** `L015490` (LX-4) |
 | *consulto* | NOUN | 19 |  |  | *consultum* |  |  | *consultus* | **consultum** `L017421` (LX-4) |
 | *generum* | NOUN | 19 | *gener* |  | *genus* | *genus* |  | *gener* | **genus** `L030323` (LX-4) |
-| *causari* | VERB | 18 |  |  |  | *causo* |  | *causor* | **causo** — (LX-8) |
+| *causari* | VERB | 18 |  |  |  | *causo* |  | *causor* | **causo** `DuCange=CAUSARE` (LE-7) |
 | *germanorum* | NOUN | 18 |  |  | *germani* |  | *germanus* |  | **Germanus** `L030388` (LX-4) |
 | *libris* | NOUN | 18 |  | *libra* | *liber* | *liber* |  | *liber* | **liber** `L040239` (LX-4) |
 | *nouissimo* | ADJ | 18 | *nouus* |  | *nouissimus* | *nouus* |  | *nouus* | **novus** `L047237` (LX-4) |
@@ -245,7 +245,7 @@
 | *superiore* | ADJ | 17 |  | *superus* | *superus* | *superior* |  |  | **superus** `L068781` (LX-4) |
 | *supremum* | ADJ | 17 | *superus* | *superus* |  | *superior* |  | *superior* | **superus** `L068781` (LJ-3) |
 | *uiscera* | NOUN | 17 | *uiscus* |  | *uiscera* | *uiscera* |  | *uiscus* | **viscus** `L075175` (LX-4) |
-| *x* | NUM | 17 |  | *decem* |  | *x* |  |  | **X** `L076336` (LX-4) |
+| *x* | NUM | 17 |  | *decem* |  | *x* |  |  | **x** — (LN-5) |
 | *deseruit* | VERB | 16 | *desero* | *desero* |  | *deseruio* |  | *desero* | **desero** `L021402` (LX-4) |
 | *dimidium* | NOUN | 16 |  | *dimidium* | *dimidium* | *dimidius* | *dimidium* | *dimidium* | **dimidium** `L022352` (LX-4) |
 | *existentem* | VERB | 16 |  |  |  | *exsisto* |  | *existo* | **exsisto** `L027201` (LX-4) |
@@ -382,7 +382,7 @@
 | *frigore* | NOUN | 9 | *frigus* | *frigor* | *frigus* | *frigus* |  |  | **frigus** `L029310` (LX-4) |
 | *impune* | ADV | 9 | *impune* | *impunis* | *impune* |  |  |  | **impune** `L034477` (LX-4) |
 | *intellexi* | VERB | 9 |  | *intellego* | *intellego* | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
-| *karoli* | PROPN | 9 |  |  |  |  | *carolus* | *karolus* | **Carolus** — (LX-8) |
+| *karoli* | PROPN | 9 |  |  |  |  | *carolus* | *karolus* | **Carolus** `DuCange=CAROLUS` (LE-7) |
 | *late* | ADV | 9 | *late* | *latus* | *late* |  |  |  | **late** `L039442` (LX-4) |
 | *minimo* | ADJ | 9 |  | *minimus* | *paruus* |  |  | *paruus* | **parvus** `L051008` (LX-4) |
 | *natus* | NOUN | 9 | *natus* | *nascor* |  |  |  |  | **natus** `L046037` (LX-4) |
@@ -500,7 +500,7 @@
 | *temptat* | VERB | 6 | *tento* | *tento* | *tempto* |  |  |  | **tento** `L070210` (LX-4) |
 | *uallis* | NOUN | 6 | *uallis* |  | *ualles* |  |  | *uallis* | **valles** `L073524` (LX-4) |
 | *uarie* | ADV | 6 |  | *uarius* | *uarie* |  |  | *uarie* | **varie** `L073633` (LX-4) |
-| *xiiii* | NUM | 6 |  |  | *xiiii* |  | ** | *xiiii* | **xiiii** — (LX-8) |
+| *xiiii* | NUM | 6 |  |  | *xiiii* |  | ** | *xiiii* | **xiiii** — (LN-5) |
 | *abiectis* | VERB | 5 |  |  | *abicio* | *abiicio* |  |  | **abicio** `L000134` (LX-4) |
 | *aderit* | VERB | 5 | *assum* | *adsum* | *adsum* |  |  |  | **adsum** `L001591` (LX-4) |
 | *audacius* | ADV | 5 |  | *audax* | *audacter* |  |  |  | **audacter** `L007551` (LX-4) |
@@ -638,7 +638,7 @@
 | *beatior* | ADJ | 3 |  | *beo* | *beatus* |  |  |  | **beo** `L008852` (LX-4) |
 | *brachio* | NOUN | 3 |  |  | *bracchium* |  |  | *brachium* | **bracchium** `L009631` (LX-4) |
 | *bruta* | NOUN | 3 |  |  |  | *brutus* |  | *brutum* | **Brutus** `L009851` (LX-4) |
-| *causati* | VERB | 3 |  |  | *causor* | *causo* |  |  | **causo** — (LX-8) |
+| *causati* | VERB | 3 |  |  | *causor* | *causo* |  |  | **causo** `DuCange=CAUSARE` (LE-7) |
 | *certissime* | ADV | 3 |  |  | *certe* | *certus* |  |  | **certe** `L012982` (LX-4) |
 | *certum* | NOUN | 3 | *certum* |  |  | *certus* |  |  | **certus** `L012997` (LX-4) |
 | *cibaria* | NOUN | 3 |  | *cibaria* | *cibarium* |  |  |  | **cibarium** `L013616` (LX-4) |
@@ -706,7 +706,7 @@
 | *radicantur* | VERB | 3 |  |  |  | *radico* |  | *radicor* | **radico** `L059505` (LX-4) |
 | *redemi* | VERB | 3 | *redimo* | *redemo* |  |  |  |  | **redemo** — (LX-8) |
 | *redemisti* | VERB | 3 |  |  | *reemo* | *redimo* |  |  | **redimo** `L060029` (LX-4) |
-| *relatiuum* | NOUN | 3 |  |  |  | *relatiuus* |  | *relatiuum* | **relativum** — (LX-8) |
+| *relatiuum* | NOUN | 3 |  |  |  | *relatiuus* |  | *relatiuum* | **relativum** `DuCange=RELATIVUM` (LE-7) |
 | *restiterunt* | VERB | 3 |  | *resto* | *resisto* | *resisto* |  |  | **resisto** `L060792` (LX-4) |
 | *salubris* | ADJ | 3 |  |  | *salubris* | *saluber* |  |  | **salubris** `L062404` (LX-4) |
 | *satis* | NOUN | 3 | *sata* |  | *satum* |  |  |  | **sata** `L062849` (LX-4) |

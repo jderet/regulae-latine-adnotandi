@@ -33,7 +33,7 @@
 | **echinus** | NOUN | `L023997` | 1 |  |  | echinus 1 |  |  |  |
 | **echo** | NOUN | `L024008` | 2 |  |  |  |  |  | echo 2 |
 | **eclipsis** | NOUN | `L024013` | 7 |  |  |  | eclipsis 3 |  | eclipsis 4 |
-| **eclipso** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | eclipso 1 |  |  |
+| **eclipso** (LE-7, Du Cange : ECLIPSARE) | VERB | — | 1 |  |  |  | eclipso 1 |  |  |
 | **ecloga** | NOUN | `L024015` | 3 |  |  |  |  |  | egloga 3 |
 | **ecqui** | PRON | `L024029` | 1 |  |  | ecqui 1 |  |  |  |
 | **ecquid** | ADV | `L024032` | 6 |  | ecquis 3 | ecquid 3 |  |  |  |
@@ -138,10 +138,10 @@
 | **elegia** | NOUN | `L024498` | 3 |  |  |  |  |  | elegia 3 |
 | **elegiace** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  |  |  |  | elegiace 2 |
 | **elego** | VERB | `L024507` | 1 |  | elego 1 |  |  |  |  |
-| **elementaris** (LX-8, hors Vocabularium) | ADJ | — | 19 |  |  |  | elementaris 19 |  |  |
-| **elementatus** (LX-8, hors Vocabularium) | ADJ | — | 3 |  |  |  | elementatus 3 |  |  |
+| **elementaris** (LE-7, Du Cange : ELEMENTARIS) | ADJ | — | 19 |  |  |  | elementaris 19 |  |  |
+| **elementatus** (LE-7, Du Cange : ELEMENTATUS) | ADJ | — | 3 |  |  |  | elementatus 3 |  |  |
 | **elementum** | NOUN | `L024518` | 136 |  |  | elementum 4 | elementum 120 |  | elementum 12 |
-| **elemosyna** (LX-8, hors Vocabularium) | NOUN | — | 13 |  |  | elemosyna 13 |  |  |  |
+| **elemosyna** (LE-7, Du Cange : ELEMOSYNA) | NOUN | — | 13 |  |  | elemosyna 13 |  |  |  |
 | **elenchus** | NOUN | `L024519` | 1 |  |  |  |  |  | elenchus 1 |
 | **elephantus** | NOUN | `L024534` | 1 |  |  | elephantus 1 |  |  |  |
 | **elevatio** | NOUN | `L024537` | 11 |  |  |  | eleuatio 3 |  | eleuatio 8 |
@@ -158,10 +158,10 @@
 | **eligibilis** | ADJ | `L024578` | 3 |  |  |  | eligibilis 3 |  |  |
 | **eligo** | VERB | `L024579` | 143 | eligo 10 | eligo 2 | eligo 55 | eligo 61 | eligo 11 | eligo 4 |
 | **elimino** | VERB | `L024588` | 1 |  |  |  | elimino 1 |  |  |
-| **elimosina** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  |  | elimosina 3 |
+| **elimosina** (LE-7, Du Cange : ELIMOSINA) | NOUN | — | 3 |  |  |  |  |  | elimosina 3 |
 | **Elina** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Elina 1 |  |
 | **Elingum** (LX-8, hors Vocabularium) | PROPN | — | 10 |  |  |  |  | Elingum 10 |  |
-| **eliotropium** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | eliotropium 1 |
+| **eliotropium** (LE-7, Du Cange : ELIOTROPIUM) | NOUN | — | 1 |  |  |  |  |  | eliotropium 1 |
 | **Elis** | PROPN | `L024603` | 1 | elis 1 |  |  |  |  |  |
 | **Elisabeth** | PROPN | `L024604` | 9 |  |  | Elisabeth 9 |  |  |  |
 | **Eliseus** | NOUN | `L024605` | 3 |  |  |  | eliseus 3 |  |  |
@@ -184,7 +184,7 @@
 | **eluo** | VERB | `L024675` | 4 |  |  | eluo 3 |  |  | eluo 1 |
 | **Elusas** | NOUN | `L024678` | 1 |  |  | Elusates 1 |  |  |  |
 | **eluvies** | NOUN | `L024686` | 1 |  |  | eluvies 1 |  |  |  |
-| **Elymas** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Elymas 1 |  |  |  |
+| **Elymas** (LE-7, Du Cange : ELYMAS) | PROPN | — | 1 |  |  | Elymas 1 |  |  |  |
 | **Elysius** | ADJ | `L024696` | 1 | elysius 1 |  |  |  |  |  |
 | **emanatio** | NOUN | `L024710` | 16 |  |  |  | emanatio 16 |  |  |
 | **emano** | VERB | `L024719` | 6 |  |  | emano 1 | emano 2 |  | emano 3 |
@@ -222,7 +222,7 @@
 | **emptio** | NOUN | `L024899` | 3 |  |  | emptio 3 |  |  |  |
 | **emptor** | NOUN | `L024903` | 1 |  |  | emptor 1 |  |  |  |
 | **empyreum** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  |  | empyreum 2 |
-| **emulor** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | emulor 1 |
+| **emulor** (LE-7, Du Cange : EMULARI) | VERB | — | 1 |  |  |  |  |  | emulor 1 |
 | **emundatio** | NOUN | `L024918` | 2 |  |  | emundatio 2 |  |  |  |
 | **emundo** | VERB | `L024920` | 2 |  |  |  | emundo 2 |  |  |
 | **en** | INTJ | `L024930` | 22 | en 20 |  | en 1 |  |  | en 1 |
@@ -231,7 +231,7 @@
 | **enato** | VERB | `L024948` | 2 |  | enato 1 | enato 1 |  |  |  |
 | **enavigo** | VERB | `L024950` | 2 |  |  | enavigo 2 |  |  |  |
 | **encabalitz** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | encabalitz 1 |
-| **encenium** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | encenium 1 |  |  |  |
+| **encenium** (LE-7, Du Cange : ENCENIUM) | NOUN | — | 1 |  |  | encenium 1 |  |  |  |
 | **encusera** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | encusera 1 |
 | **endecadis** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | endecadis 1 |
 | **endecasyllabus** (LX-8, hors Vocabularium) | ADJ | — | 18 |  |  |  |  |  | endecasyllabus 18 |
@@ -320,7 +320,7 @@
 | **equitatus** | NOUN | `L025491,L025492` | 65 | equitatus 1 | equitatus 1 | equitatus 63 |  |  |  |
 | **equito** | VERB | `L025497` | 2 | equito 1 |  |  |  |  | equito 1 |
 | **equivalentia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | equiualentia 1 |
-| **equivaleo** (LX-8, hors Vocabularium) | VERB | — | 4 |  |  |  |  |  | equiualeo 4 |
+| **equivaleo** (LE-7, Du Cange : EQUIVALERE) | VERB | — | 4 |  |  |  |  |  | equiualeo 4 |
 | **equivocatio** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  |  | equiuocatio 2 |
 | **equivoce** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  |  |  |  | equiuoce 2 |
 | **Equotuticus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Equotuticus 1 |  |  |  |
@@ -365,8 +365,8 @@
 | **Ermiteulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ermiteulus 1 |  |
 | **Ermiteus** (LX-8, hors Vocabularium) | PROPN | — | 33 |  |  |  |  | Ermiteus 33 |  |
 | **Ermualdus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Ermualdus 2 |  |
-| **Ermulus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Ermulus 6 |  |
-| **Ermus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ermus 1 |  |
+| **Ermulus** (LE-7, Du Cange : ERMULUS) | PROPN | — | 6 |  |  |  |  | Ermulus 6 |  |
+| **Ermus** (LE-7, Du Cange : ERMUS) | PROPN | — | 1 |  |  |  |  | Ermus 1 |  |
 | **erogo** | VERB | `L025660` | 6 |  |  | erogo 5 |  |  | erogo 1 |
 | **erratum** | NOUN | `L025682` | 2 |  |  | erratum 2 |  |  |  |
 | **erro** | VERB | `L025684` | 80 | erro 20 | erro 5 | erro 17 | erro 34 |  | erro 4 |
@@ -471,7 +471,7 @@
 | **Eufrates** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Eufrates 2 |  |  |  |
 | **euge** | INTJ | `L026043` | 3 |  |  | euge 3 |  |  |  |
 | **Eugenia** | PROPN | `L026045` | 5 |  |  |  |  | Eugenia 5 |  |
-| **Euhodia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Euhodia 1 |  |  |  |
+| **Euhodia** (LE-7, Du Cange : EUHODIA) | PROPN | — | 1 |  |  | Euhodia 1 |  |  |  |
 | **evidens** | ADJ | `L026066` | 8 |  |  | evidens 2 | euidens 5 |  | euidens 1 |
 | **evidenter** | ADV | `L026067` | 28 |  |  |  | euidenter 24 |  | euidenter 4 |
 | **evidentia** | NOUN | `L026068` | 19 |  |  |  | euidentia 7 |  | euidentia 12 |
@@ -511,7 +511,7 @@
 | **ex** | SCONJ | `L026295` | 6 |  |  | ex 3 | ex 3 |  |  |
 | **ex** | X | `L026295` | 3 |  |  |  |  |  | e 3 |
 | **exacerbo** | VERB | `L026315` | 1 |  |  |  |  |  | exacerbo 1 |
-| **exacero** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | exacero 2 |
+| **exacero** (LE-7, Du Cange : EXACERARE) | VERB | — | 2 |  |  |  |  |  | exacero 2 |
 | **exactio** | NOUN | `L026322` | 1 |  |  | exactio 1 |  |  |  |
 | **exactor** | NOUN | `L026323` | 2 |  |  | exactor 2 |  |  |  |
 | **exacuo** | VERB | `L026329` | 2 |  |  |  | exacuo 1 |  | exacuo 1 |
@@ -552,7 +552,7 @@
 | **excepto** | CCONJ | `L026498` | 2 |  |  |  |  | excepto 2 |  |
 | **excepto** | SCONJ | `L026498` | 5 |  |  |  |  | excepto 5 |  |
 | **excepto** | VERB | `L026498` | 21 |  |  |  |  | excepto 21 |  |
-| **excessivus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | excessiuus 1 |
+| **excessivus** (LE-7, Du Cange : EXCESSIVUS) | ADJ | — | 1 |  |  |  |  |  | excessiuus 1 |
 | **excessus** | NOUN | `L026514` | 12 |  |  | excessus 3 | excessus 7 |  | excessus 2 |
 | **excido** | VERB | `L026522,L026523` | 30 | excido 5 | excido 3 | excido 16 | excido 6 |  |  |
 | **excio** | VERB | `L026525` | 4 | excio 2 | excio 2 |  |  |  |  |
@@ -562,7 +562,7 @@
 | **excludo** | VERB | `L026553` | 232 |  | excludo 2 | excludo 10 | excludo 214 |  | excludo 6 |
 | **exclusio** | NOUN | `L026555` | 7 |  |  |  | exclusio 7 |  |  |
 | **exclusivus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | exclusiuus 1 |  |  |
-| **excodicare** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | excodicare 1 |  |  |  |
+| **excodicare** (LE-7, Du Cange : EXCODICARE) | VERB | — | 1 |  |  | excodicare 1 |  |  |  |
 | **excogitatio** | NOUN | `L026563` | 1 |  |  |  | excogitatio 1 |  |  |
 | **excogito** | VERB | `L026568` | 20 |  |  | excogito 1 | excogito 19 |  |  |
 | **excolo** | VERB | `L026570,L026571` | 6 |  |  | excolo 1 |  | excolo 5 |  |
@@ -583,7 +583,7 @@
 | **exemplar** | NOUN | `L026676` | 39 |  | exemplar 1 | exemplar 1 | exemplar 12 | exemplar 20 | exemplar 5 |
 | **exemplaris** | ADJ | `L026679` | 43 |  |  |  | exemplaris 43 |  |  |
 | **exemplaris** | NOUN | `L026679` | 3 |  |  |  | exemplaris 3 |  |  |
-| **exemplariter** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  |  | exemplariter 2 |  |  |
+| **exemplariter** (LE-7, Du Cange : EXEMPLARITER) | ADV | — | 2 |  |  |  | exemplariter 2 |  |  |
 | **exemplo** | VERB | `L026682` | 13 |  |  |  | exemplo 7 | exemplo 6 |  |
 | **exemplum** | NOUN | `L026683` | 88 | exemplum 8 | exemplum 9 | exemplum 13 | exemplum 43 | exemplum 6 | exemplum 9 |
 | **exeo** | VERB | `L026689` | 287 | exeo 3 | exeo 11 | exeo 181 | exeo 34 | exeo 56 | exeo 2 |
@@ -647,7 +647,7 @@
 | **expeditus** | ADJ | `L026931` | 11 |  |  | expeditus 11 |  |  |  |
 | **expeditus** | NOUN | `L026930,L026932` | 1 |  | expeditus 1 |  |  |  |  |
 | **expello** | VERB | `L026934` | 51 | expello 10 | expello 4, expello, 1 | expello 12 | expello 13 | expello 9 | expello 2 |
-| **expendibilis** (LX-8, hors Vocabularium) | ADJ | — | 191 |  |  |  |  | expendibilis 191 |  |
+| **expendibilis** (LE-7, Du Cange : EXPENDIBILIS) | ADJ | — | 191 |  |  |  |  | expendibilis 191 |  |
 | **expendo** | VERB | `L026935` | 6 |  |  | expendo 2 | expendo 4 |  |  |
 | **expensum** | NOUN | `L026941` | 1 |  |  | expensum 1 |  |  |  |
 | **expergefacio** | VERB | `L026942` | 2 |  |  | expergefacio 1 | expergefacio 1 |  |  |
@@ -754,7 +754,7 @@
 | **exterminator** | NOUN | `L027355` | 1 |  |  | exterminator 1 |  |  |  |
 | **exterminium** | NOUN | `L027356` | 1 |  |  |  |  |  | exterminium 1 |
 | **extermino** | VERB | `L027357` | 2 |  |  | extermino 2 |  |  |  |
-| **externi** (LX-8, hors Vocabularium) | NOUN | — | 1 | externi 1 |  |  |  |  |  |
+| **externi** (LE-7, Du Cange : EXTERNI) | NOUN | — | 1 | externi 1 |  |  |  |  |  |
 | **externus** | ADJ | `L027363` | 8 | externus 4 | externus 3 | externus 1 |  |  |  |
 | **exterreo** | VERB | `L027367` | 3 | exterreo 1 |  | exterreo 2 |  |  |  |
 | **extimesco** | VERB | `L027375` | 4 | extimesco 2 |  | extimesco 2 |  |  |  |

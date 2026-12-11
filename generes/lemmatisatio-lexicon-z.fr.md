@@ -2,7 +2,6 @@
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
-| **z** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  |  |  | z 4 |
 | **zabius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | zabius 1 |  |  |
 | **Zabulon** | PROPN | `L076424` | 3 |  |  | Zabulon 3 |  |  |  |
 | **Zaccharias** (LX-8, hors Vocabularium) | PROPN | — | 11 |  |  | Zaccharias 11 |  |  |  |
@@ -14,6 +13,7 @@
 | **Zaleucus** | PROPN | `L076440` | 1 |  |  | Zaleucus 1 |  |  |  |
 | **Zana** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Zana 1 |  |
 | **Zara** | PROPN | `L076458` | 1 |  |  | Zara 1 |  |  |  |
+| **z** (LE-7, Du Cange : Z) | NOUN | — | 4 |  |  |  |  |  | z 4 |
 | **Zebedaeus** | NOUN | `L076474` | 1 |  |  |  | zebedaeus 1 |  |  |
 | **Zebedaeus** | PROPN | `L076474` | 13 |  |  | Zebedaeus 12 |  |  | zebedeus 1 |
 | **zelator** | NOUN | `L076478` | 2 |  |  |  |  |  | zelator 2 |

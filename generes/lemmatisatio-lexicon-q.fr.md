@@ -38,7 +38,7 @@
 | **quaestiuncula** | NOUN | `L058954` | 5 |  |  |  | quaestiuncula 5 |  |  |
 | **quaestor** | NOUN | `L058955` | 10 |  |  | quaestor 10 |  |  |  |
 | **quaestus** | NOUN | `L058967` | 12 | quaestus 1 | quaestus 1 | quaestus 9 | quaestus 1 |  |  |
-| **qualifico** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | qualifico 2 |
+| **qualifico** (LE-7, Du Cange : QUALIFICARE) | VERB | — | 2 |  |  |  |  |  | qualifico 2 |
 | **qualis** | ADV | `L058972` | 1 |  |  |  | qualis 1 |  |  |
 | **qualis** | DET | `L058972` | 259 | qualis 19 | qualis 6 |  | qualis 59 | qualis 161 | qualis 14 |
 | **qualis** | PRON | `L058972` | 38 |  |  | qualis 38 |  |  |  |
@@ -132,11 +132,11 @@
 | **querela** | NOUN | `L059133` | 14 |  | querela 8 | querela 6 |  |  |  |
 | **querimonia** | NOUN | `L059137` | 5 |  |  | querimonia 1 |  | querimonia 4 |  |
 | **querneus** | ADJ | `L059141` | 1 |  |  | quernus 1 |  |  |  |
-| **quero** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | quero 1 |
+| **quero** (LE-7, Du Cange : QUERERE) | VERB | — | 1 |  |  |  |  |  | quero 1 |
 | **queror** | VERB | `L059143` | 36 | queror 3 | queror 13 | queror 20 |  |  |  |
 | **querulus** | ADJ | `L059154` | 1 | querulus 1 |  |  |  |  |  |
 | **Quesina** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Quesina 3 |  |
-| **questa** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | questa 1 |
+| **questa** (LE-7, Du Cange : QUESTA) | X | — | 1 |  |  |  |  |  | questa 1 |
 | **questus** | NOUN | `L059158` | 6 | questus 5 | questus 1 |  |  |  |  |
 | **qui** | ADJ | `L059160` | 1 |  | qui 1 |  |  |  |  |
 | **qui** | ADV | `L059161` | 8 |  | qui 3 | qui 2 | qui 3 |  |  |
@@ -151,7 +151,7 @@
 | **quicumque** | PRON | `L059168` | 134 |  |  | quicumque 131 |  |  | quicumque 3 |
 | **quidam** | DET | `L059171` | 1503 | quidam 19 | quidam 24 | quidam 161 | quidam 1148 | quidam 2 | quidam 149 |
 | **quidam** | PRON | `L059171` | 124 |  |  | quidam 124 |  |  |  |
-| **quidditas** (LX-8, hors Vocabularium) | NOUN | — | 117 |  |  |  | quidditas 117 |  |  |
+| **quidditas** (LE-7, Du Cange : QUIDDITAS) | NOUN | — | 117 |  |  |  | quidditas 117 |  |  |
 | **quidem** | ADV | `L059173` | 320 |  | quidem 6 | quidem 314 |  |  |  |
 | **quidem** | PART | `L059173` | 732 | quidem 23 | quidem 21 |  | quidem 577 | quidem 24 | quidem 87 |
 | **quies** | ADJ | `L059184` | 1 |  |  |  | quies 1 |  |  |

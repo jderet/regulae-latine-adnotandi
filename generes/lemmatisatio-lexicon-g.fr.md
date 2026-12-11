@@ -2,13 +2,12 @@
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
-| **g** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | g 1 |
 | **Gabbatha** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Gabbatha 1 |  |  |  |
 | **Gabinius** | ADJ | `L029808` | 5 |  | Gabinius 3 | Gabinius 2 |  |  |  |
 | **Gabinius** | PROPN | `L029807` | 9 |  | Gabinius 2 | Gabinius 7 |  |  |  |
 | **Gabinus** | PROPN | `L029809` | 1 |  |  | Gabinus 1 |  |  |  |
 | **Gabriel** | PROPN | `L029812` | 1 |  |  |  | gabriel 1 |  |  |
-| **Gabrihel** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Gabrihel 2 |  |  |  |
+| **Gabrihel** (LE-7, Du Cange : GABRIHEL) | PROPN | — | 2 |  |  | Gabrihel 2 |  |  |  |
 | **Gacui** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Gacui 3 |  |
 | **Gad** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Gad 1 |  |  |  |
 | **Gades** | NOUN | `L029818` | 1 |  |  |  |  |  | gadis 1 |
@@ -32,7 +31,7 @@
 | **Gaius** | PROPN | `L029840` | 48 |  | Gaius 4 | Gaius 44 |  |  |  |
 | **Galata** | NOUN | `L029851,L029852` | 11 |  |  | Galatae 1 | galata 10 |  |  |
 | **Galatea** | PROPN | `L029853` | 1 |  | Galatea 1 |  |  |  |  |
-| **Galathea** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | galathea 1 |
+| **Galathea** (LE-7, Du Cange : GALATHEA) | PROPN | — | 1 |  |  |  |  |  | galathea 1 |
 | **Galatia** | PROPN | `L029854` | 3 |  |  | Galatia 3 |  |  |  |
 | **Galaticus** | ADJ | `L029856` | 3 |  |  | galaticus 3 |  |  |  |
 | **Galba** | PROPN | `L029859` | 14 |  | Galba 5 | Galba 9 |  |  |  |
@@ -46,7 +45,7 @@
 | **Galilaei** | NOUN | `L029904` | 11 |  |  | Galilaei 11 |  |  |  |
 | **Galilaeus** | ADJ | `L029905` | 1 |  |  | Galilaeus 1 |  |  |  |
 | **Gallerina** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Gallerina 1 |  |
-| **galleta** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | galleta 2 |  |
+| **galleta** (LE-7, Du Cange : GALLETA) | NOUN | — | 2 |  |  |  |  | galleta 2 |  |
 | **Gallia** | NOUN | `L029916` | 1 |  |  | Gallia 1 |  |  |  |
 | **Gallia** | PROPN | `L029916` | 124 | gallia 5 | Gallia 6 | Gallia 113 |  |  |  |
 | **gallica** | NOUN | `L029919` | 1 |  |  | gallica 1 |  |  |  |
@@ -84,7 +83,7 @@
 | **Garumna** | PROPN | `L030054` | 1 |  |  | Garumna 1 |  |  |  |
 | **Garumnus** | NOUN | `L030055` | 1 |  |  | Garumni 1 |  |  |  |
 | **Gastaldulus** (LX-8, hors Vocabularium) | PROPN | — | 10 |  |  |  |  | Gastaldulus 10 |  |
-| **gastaldus** (LX-8, hors Vocabularium) | NOUN | — | 28 |  |  |  |  | gastaldus 28 |  |
+| **gastaldus** (LE-7, Du Cange : GASTALDUS) | NOUN | — | 28 |  |  |  |  | gastaldus 28 |  |
 | **Gaudentius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Gaudentius 1 |  |
 | **gaudeo** | VERB | `L030071` | 118 | gaudeo 9 | gaudeo 11 | gaudeo 73 | gaudeo 21 |  | gaudeo 4 |
 | **Gaudimarus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Gaudimarus 4 |  |
@@ -100,6 +99,7 @@
 | **Gaza** | PROPN | `L030107` | 1 |  |  | Gaza 1 |  |  |  |
 | **gaza** | NOUN | `L030108` | 5 | gaza 3 | gaza 1 | gaza 1 |  |  |  |
 | **gazophylacium** | NOUN | `L030118` | 5 |  |  | gazophylacium 5 |  |  |  |
+| **g** (LE-7, Du Cange : G) | NOUN | — | 1 |  |  |  |  |  | g 1 |
 | **Gegiolus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Gegiolus 2 |  |
 | **gehenna** | NOUN | `L030134` | 11 |  |  | gehenna 11 |  |  |  |
 | **Gelboe** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | gelboe 1 |
@@ -236,7 +236,7 @@
 | **giamai** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | giamai 1 |
 | **gibbosus** | ADJ | `L030495` | 3 |  |  |  |  |  | gibbosus 3 |
 | **gibbus** | NOUN | `L030498` | 13 |  |  |  |  |  | gibbus 13 |
-| **gigans** (LX-8, hors Vocabularium) | NOUN | — | 1 | gigans 1 |  |  |  |  |  |
+| **gigans** (LE-7, Du Cange : GIGANS) | NOUN | — | 1 | gigans 1 |  |  |  |  |  |
 | **Gigas** | NOUN | `L030506` | 1 |  |  |  |  |  | gigas 1 |
 | **Gigas** | PROPN | `L030506` | 2 | gigas 2 |  |  |  |  |  |
 | **gignasium** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  |  | gignasium 3 |
@@ -319,7 +319,7 @@
 | **Graius** | ADJ | `L030942` | 5 | graius 4 |  |  |  |  | graius 1 |
 | **Graius** | PROPN | `L030941` | 4 | grai 1 | Graii 1 |  |  |  | graius 2 |
 | **gramatica** (LX-8, hors Vocabularium) | NOUN | — | 6 |  |  |  |  |  | gramatica 6 |
-| **gramaticus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | gramaticus 1 |
+| **gramaticus** (LE-7, Du Cange : GRAMATICUS) | ADJ | — | 1 |  |  |  |  |  | gramaticus 1 |
 | **gramen** | NOUN | `L030946` | 6 | gramen 2 | gramen 2 | gramen 1 |  |  | gramen 1 |
 | **grammaticus** | ADJ | `L030962` | 3 |  |  |  | grammaticus 3 |  |  |
 | **grammaticus** | NOUN | `L030963` | 4 |  |  |  | grammaticus 3 |  | grammaticus 1 |
@@ -350,7 +350,7 @@
 | **gratitudo** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | gratitudo 1 |
 | **Gratolfus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Gratolfus 1 |  |
 | **grator** | VERB | `L031056` | 3 | grator 2 | grator 1 |  |  |  |  |
-| **gratuitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | gratuitas 1 |
+| **gratuitas** (LE-7, Du Cange : GRATUITAS) | NOUN | — | 1 |  |  |  |  |  | gratuitas 1 |
 | **gratuitus** | ADJ | `L031059` | 10 |  | gratuitus 2 | gratuitus 1 | gratuitus 6 |  | gratuitus 1 |
 | **gratulanter** | ADV | `L031062` | 1 |  |  |  |  |  | gratulanter 1 |
 | **gratulatio** | NOUN | `L031063` | 8 |  |  | gratulatio 8 |  |  |  |
@@ -380,16 +380,16 @@
 | **Gricianum** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Gricianum 4 |  |
 | **Grimolfus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Grimolfus 2 |  |
 | **Grimualdus** (LX-8, hors Vocabularium) | PROPN | — | 37 |  |  |  |  | Grimualdus 37 |  |
-| **Grippus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Grippus 1 |  |
+| **Grippus** (LE-7, Du Cange : GRIPPUS) | PROPN | — | 1 |  |  |  |  | Grippus 1 |  |
 | **Grisius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Grisius 1 |  |
-| **Grossetum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Grossetum 1 |  |
+| **Grossetum** (LE-7, Du Cange : GROSSETUM) | PROPN | — | 1 |  |  |  |  | Grossetum 1 |  |
 | **grossities** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | grossities 1 |
 | **grossus** | ADJ | `L031149` | 5 |  |  |  | grossus 1 | grossus 4 |  |
 | **grossus** | NOUN | `L031148` | 2 |  | grossus 1 | grossus 1 |  |  |  |
 | **Gruminium** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Gruminium 2 |  |
 | **Grumulum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Grumulum 2 |  |
-| **grundatorium** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | grundatorium 1 |
-| **grundo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | grundo 1 |
+| **grundatorium** (LE-7, Du Cange : GRUNDATORIUM) | NOUN | — | 1 |  |  |  |  |  | grundatorium 1 |
+| **grundo** (LE-7, Du Cange : GRUNDARE) | VERB | — | 1 |  |  |  |  |  | grundo 1 |
 | **Guabus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Guabus 1 |  |
 | **Guarinus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Guarinus 4 |  |
 | **gubernaculum** | NOUN | `L031182` | 5 |  |  | gubernaculum 2 | gubernaculum 1 |  | gubernaculum 2 |
@@ -402,9 +402,9 @@
 | **Gudimundus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Gudimundus 1 |  |
 | **Gudipertus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Gudipertus 5 |  |
 | **Gudiscalcus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Gudiscalcus 2 |  |
-| **guerra** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | guerra 1 |
+| **guerra** (LE-7, Du Cange : GUERRA) | NOUN | — | 1 |  |  |  |  |  | guerra 1 |
 | **Guidimarus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Guidimarus 2 |  |
-| **Guido** (LX-8, hors Vocabularium) | PROPN | — | 16 |  |  |  |  | Guido 3 | guido 13 |
+| **Guido** (LE-7, Du Cange : GUIDO) | PROPN | — | 16 |  |  |  |  | Guido 3 | guido 13 |
 | **Guillus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Guillus 2 |  |
 | **Guinizelli** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  |  | guinizelli 5 |
 | **Guippertus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Guippertus 1 |  |
@@ -438,8 +438,8 @@
 | **Gurges** | PROPN | `L031224` | 10 |  |  |  |  | Gurges 10 |  |
 | **gurges** | NOUN | `L031225` | 3 | gurges 1 | gurges 2 |  |  |  |  |
 | **Gurgum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Gurgum 1 |  |
-| **gustare** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | gustare 2 |  |
-| **gustare** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  | gustare 1 |  |
+| **gustare** (LE-7, Du Cange : GUSTARE) | NOUN | — | 2 |  |  |  |  | gustare 2 |  |
+| **gustare** (LE-7, Du Cange : GUSTARE) | VERB | — | 1 |  |  |  |  | gustare 1 |  |
 | **gustatorium** | NOUN | `L031238` | 1 |  | gustatorium 1 |  |  |  |  |
 | **gusto** | VERB | `L031240` | 21 |  | gusto 6 | gusto 11 | gusto 3 | gusto 1 |  |
 | **gustus** | NOUN | `L031242` | 3 |  |  |  | gustus 3 |  |  |

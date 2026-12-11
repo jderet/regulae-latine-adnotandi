@@ -2,7 +2,6 @@
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
-| **f** (LX-8, hors Vocabularium) | NOUN | — | 7 |  |  |  |  |  | f 7 |
 | **fa** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | fa 1 |
 | **faba** | NOUN | `L027479` | 8 |  | faba 1 | faba 5 |  | faba 2 |  |
 | **fabatus** | PROPN | `L027493` | 1 |  |  | Fabatus 1 |  |  |  |
@@ -24,7 +23,7 @@
 | **fabulor** | VERB | `L027547` | 2 |  |  | fabulor 1 | fabulor 1 |  |  |
 | **fabulosus** | ADJ | `L027550` | 3 | fabulosus 2 |  |  | fabulosus 1 |  |  |
 | **facciamo** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | facciamo 1 |
-| **facere** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | facere 1 |  |  |  |
+| **facere** (LE-7, Du Cange : FACERE) | VERB | — | 1 |  |  | facere 1 |  |  |  |
 | **facerem** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | facerem 1 |  |  |  |
 | **facerent** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | facerent 1 |  |  |  |
 | **facesso** | VERB | `L027561` | 1 | facesso 1 |  |  |  |  |  |
@@ -88,7 +87,7 @@
 | **fames** | NOUN | `L027758` | 28 | fames 4 | fames 6 | fames 15 | fames 2 |  | fames 1 |
 | **fames** | PROPN | `L027758` | 1 | fames 1 |  |  |  |  |  |
 | **familia** | NOUN | `L027774` | 48 | familia 5 | familia 13 | familia 20 | familia 3 | familia 2 | familia 5 |
-| **familiares** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | familiares 1 |  |  |  |
+| **familiares** (LE-7, Du Cange : FAMILIARES) | NOUN | — | 1 |  |  | familiares 1 |  |  |  |
 | **familiaris** | ADJ | `L027777` | 22 |  | familiaris 2 | familiaris 14 | familiaris 4 |  | familiaris 2 |
 | **familiaris** | ADV | `L027777,L027778` | 1 |  | familiaris 1 |  |  |  |  |
 | **familiaris** | NOUN | `L027778` | 26 |  | familiaris 1 | familiaris 23 |  |  | familiaris 2 |
@@ -110,7 +109,7 @@
 | **Farnitum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Farnitum 1 |  |
 | **farnus** | NOUN | `L027846` | 1 |  |  | farnus 1 |  |  |  |
 | **Farolfus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Farolfus 1 |  |
-| **farrum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | farrum 1 |
+| **farrum** (LE-7, Du Cange : FARRUM) | NOUN | — | 1 |  |  |  |  |  | farrum 1 |
 | **fas** | NOUN | `L027875` | 16 | fas 6 | fas 1 | fas 5 | fas 3 |  | fas 1 |
 | **fas** | X | `L027875` | 1 |  |  |  |  |  | fas 1 |
 | **fascia** | NOUN | `L027878` | 3 |  | fascia 2 | fascia 1 |  |  |  |
@@ -157,6 +156,7 @@
 | **fautor** | NOUN | `L028013` | 3 |  |  | fautor 2 |  |  | fautor 1 |
 | **favus** | NOUN | `L028015` | 6 |  | favus 3 | favus 3 |  |  |  |
 | **fax** | NOUN | `L028016` | 25 | fax 20 | fax 3 | fax 2 |  |  |  |
+| **f** (LE-7, Du Cange : F) | NOUN | — | 7 |  |  |  |  |  | f 7 |
 | **fe** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | fe 1 |
 | **febr** (LX-8, hors Vocabularium) | ADV | — | 6 |  |  | Febr 5, Febr. 1 |  |  |  |
 | **febricito** | VERB | `L028022` | 2 |  |  | febricito 2 |  |  |  |
@@ -306,7 +306,7 @@
 | **filia** | NOUN | `L028445` | 63 | filia 1 | filia 2 | filia 35 | filia 3 | filia 19 | filia 3 |
 | **filialis** | ADJ | `L028446` | 1 |  |  |  |  |  | filialis 1 |
 | **filiatio** | NOUN | `L028450` | 34 |  |  |  | filiatio 34 |  |  |
-| **Filicarium** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Filicarium 1 |  |
+| **Filicarium** (LE-7, Du Cange : FILICARIUM) | PROPN | — | 1 |  |  |  |  | Filicarium 1 |  |
 | **filicatus** | ADJ | `L028451` | 1 |  |  | felicatus 1 |  |  |  |
 | **Filicausus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Filicausus 4 |  |
 | **Filichis** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Filichis 2 |  |
@@ -426,12 +426,12 @@
 | **fluvialis** | ADJ | `L028820` | 7 |  |  | fluvialis 6 |  |  | fluuialis 1 |
 | **Fluvianum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Fluuianum 2 |  |
 | **fluvius** | NOUN | `L028826` | 57 | fluuius 1 | fluvius 2 | fluvius 5 |  | fluuius 48 | fluuius 1 |
-| **fluxibilis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | fluxibilis 1 |  |  |
+| **fluxibilis** (LE-7, Du Cange : FLUXIBILIS) | ADJ | — | 1 |  |  |  | fluxibilis 1 |  |  |
 | **fluxus** | ADJ | `L028833` | 2 |  |  | fluxus 2 |  |  |  |
 | **fluxus** | NOUN | `L028834` | 4 |  |  | fluxus 3 | fluxus 1 |  |  |
 | **fo** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | fo 1 |
 | **focaneus** | ADJ | `L028837` | 1 |  |  | focaneus 1 |  |  |  |
-| **foco** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | foco 2 |
+| **foco** (LE-7, Du Cange : FOCO) | X | — | 2 |  |  |  |  |  | foco 2 |
 | **focora** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | focora 1 |
 | **focus** | NOUN | `L028852` | 10 | focus 6 | focus 3 | focus 1 |  |  |  |
 | **fodio** | VERB | `L028855` | 29 | fodio 3 | fodio 1 | fodio 17 | fodio 7 | fodio 1 |  |
@@ -454,7 +454,7 @@
 | **fontanus** | ADJ | `L028915` | 2 |  |  | fontanus 1 | fontanus 1 |  |  |
 | **Fontebuci** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Fontebuci 1 |  |
 | **Fonteius** | PROPN | `L028918` | 3 |  | Fonteius 2 | Fonteius 1 |  |  |  |
-| **Fontius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Fontius 1 |  |  |  |
+| **Fontius** (LE-7, Du Cange : FONTIUS) | PROPN | — | 1 |  |  | Fontius 1 |  |  |  |
 | **for** | VERB | `L028926` | 27 | for 14 | for 1 |  |  | for 9 | for 3 |
 | **foramen** | NOUN | `L028930` | 7 |  |  | foramen 7 |  |  |  |
 | **foras** | ADP | `L028935` | 51 |  |  | foras 2 |  | foras 49 |  |
@@ -527,8 +527,8 @@
 | **Forum** | PROPN | `L029100` | 3 |  |  |  |  | Forum 3 |  |
 | **forum** | NOUN | `L029101` | 45 | forum 2 | forum 8 | forum 28 | forum 5 |  | forum 2 |
 | **forus** | NOUN | `L029102` | 1 |  | forus 1 |  |  |  |  |
-| **fos** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | fos 2 |
 | **Fosciana** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Fosciana 1 |  |
+| **fos** (LE-7, Du Cange : FOS) | X | — | 2 |  |  |  |  |  | fos 2 |
 | **fossa** | NOUN | `L029104` | 66 |  |  | fossa 13 |  | fossa 53 |  |
 | **fossicius** | ADJ | `L029110` | 1 |  |  | fossicius 1 |  |  |  |
 | **fossilis** | ADJ | `L029111` | 2 |  |  | fossilis 2 |  |  |  |
@@ -676,7 +676,7 @@
 | **fulvus** | ADJ | `L029559` | 3 | fuluus 3 |  |  |  |  |  |
 | **fumigo** | VERB | `L029575` | 1 |  |  | fumigo 1 |  |  |  |
 | **fumo** | VERB | `L029576` | 2 | fumo 1 |  |  |  |  | fumo 1 |
-| **fumositas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | fumositas 1 |  |  |
+| **fumositas** (LE-7, Du Cange : FUMOSITAS) | NOUN | — | 1 |  |  |  | fumositas 1 |  |  |
 | **fumus** | NOUN | `L029578` | 28 | fumus 4 | fumus 3 | fumus 17 | fumus 2 |  | fumus 2 |
 | **functus** (LX-8, hors Vocabularium) | NOUN | — | 1 | functus 1 |  |  |  |  |  |
 | **funda** | NOUN | `L029586` | 2 |  |  | funda 1 |  |  | funda 1 |
@@ -721,7 +721,7 @@
 | **Fuscianus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Fuscianus 2 |  |
 | **Fuscipertus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Fuscipertus 2 |  |
 | **Fuscium** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Fuscium 1 |  |
-| **Fusculus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Fusculus 1 |  |
+| **Fusculus** (LE-7, Du Cange : FUSCULUS) | PROPN | — | 1 |  |  |  |  | Fusculus 1 |  |
 | **Fuscus** | PROPN | `L029737` | 5 |  |  |  |  | Fuscus 5 |  |
 | **fuscus** | ADJ | `L029738` | 1 |  |  | fuscus 1 |  |  |  |
 | **Fuselprandus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Fuselprandus 1 |  |

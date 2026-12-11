@@ -114,7 +114,7 @@
 | **obverto** | VERB | `L048115` | 1 |  | obverto 1 |  |  |  |  |
 | **obviam** | ADP | `L048116` | 9 |  |  | obviam 8 | obuiam 1 |  |  |
 | **obviam** | ADV | `L048116` | 7 |  |  | obviam 7 |  |  |  |
-| **obuiatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | obuiatio 1 |  |  |
+| **obuiatio** (LE-7, Du Cange : OBVIATIO) | NOUN | — | 1 |  |  |  | obuiatio 1 |  |  |
 | **obvio** | VERB | `L048119` | 24 |  |  | obvio 3 | obuio 20 |  | obuio 1 |
 | **obvius** | ADJ | `L048121` | 10 | obuius 8 |  | obvius 1 |  |  | obuius 1 |
 | **obumbratio** | NOUN | `L048128` | 1 |  |  |  | obumbratio 1 |  |  |
@@ -126,7 +126,7 @@
 | **occasio** | NOUN | `L048161` | 52 | occasio 1 | occasio 5 | occasio 10 | occasio 34 | occasio 1 | occasio 1 |
 | **occasio** | PROPN | `L048161` | 1 | occasio 1 |  |  |  |  |  |
 | **occasionaliter** | ADV | `L048162` | 1 |  |  |  | occasionaliter 1 |  |  |
-| **occasiono** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | occasiono 1 |  |  |
+| **occasiono** (LE-7, Du Cange : OCCASIONARE) | VERB | — | 1 |  |  |  | occasiono 1 |  |  |
 | **occasus** | NOUN | `L048166` | 13 | occasus 5 |  | occasus 6 |  |  | occasus 2 |
 | **occidens** | NOUN | `L048185` | 14 | occidens 4 |  | occidens 7 |  | occidens 1 | occidens 2 |
 | **occidentalis** | ADJ | `L048187` | 7 |  |  |  |  |  | occidentalis 7 |
@@ -211,10 +211,10 @@
 | **offensio** | NOUN | `L048585` | 12 |  |  | offensio 11 |  | offensio 1 |  |
 | **offensus** | ADJ | `L048592` | 2 |  |  | offensus 2 |  |  |  |
 | **offero** | VERB | `L048595` | 324 | offero 4 | offero 1 | offero 46 | offero 18 | offero 245 | offero 9, obfero 1 |
-| **offersio** (LX-8, hors Vocabularium) | NOUN | — | 42 |  |  |  |  | offersio 42 |  |
+| **offersio** (LE-7, Du Cange : OFFERSIO) | NOUN | — | 42 |  |  |  |  | offersio 42 |  |
 | **offertor** | NOUN | `L048596` | 2 |  |  |  |  | offertor 2 |  |
 | **offertor** | VERB | `L048596` | 1 |  | offertor 1 |  |  |  |  |
-| **offertum** (LX-8, hors Vocabularium) | NOUN | — | 18 |  |  |  |  | offertum 18 |  |
+| **offertum** (LE-7, Du Cange : OFFERTUM) | NOUN | — | 18 |  |  |  |  | offertum 18 |  |
 | **officio** | VERB | `L048609` | 3 |  | officio 3 |  |  |  |  |
 | **officiose** | ADV | `L048611` | 2 |  |  | officiose 2 |  |  |  |
 | **officiosus** | ADJ | `L048613` | 1 |  | officiosus 1 |  |  |  |  |
@@ -224,7 +224,7 @@
 | **offula** | NOUN | `L048633` | 4 |  | offula 2 | offula 2 |  |  |  |
 | **Offulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Offulus 1 |  |
 | **offundo** | VERB | `L048637` | 1 |  | offundo 1 |  |  |  |  |
-| **Offus** (LX-8, hors Vocabularium) | PROPN | — | 24 |  |  |  |  | Offus 24 |  |
+| **Offus** (LE-7, Du Cange : OFFUS) | PROPN | — | 24 |  |  |  |  | Offus 24 |  |
 | **Ogygius** | ADJ | `L048650` | 2 | ogygius 2 |  |  |  |  |  |
 | **oh** | INTJ | `L048652` | 1 |  |  |  |  |  | oh 1 |
 | **oil** (LX-8, hors Vocabularium) | X | — | 4 |  |  |  |  |  | oil 4 |
@@ -235,7 +235,7 @@
 | **olens** | ADJ | `L048709` | 1 | olens 1 |  |  |  |  |  |
 | **oleo** | VERB | `L048713,L048714` | 3 |  | oleo 1 | oleo 2 |  |  |  |
 | **oleum** | NOUN | `L048726` | 69 |  | oleum 1 | oleum 29 | oleum 7 | oleum 31 | oleum 1 |
-| **oligarchia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | oligarchia 1 |
+| **oligarchia** (LE-7, Du Cange : OLIGARCHIA) | NOUN | — | 1 |  |  |  |  |  | oligarchia 1 |
 | **olim** | ADV | `L048743` | 38 | olim 12 | olim 13 | olim 9 | olim 1 | olim 2 | olim 1 |
 | **oliorum** (LX-8, hors Vocabularium) | ADV | — | 1 |  | oliorum 1 |  |  |  |  |
 | **oliva** | NOUN | `L048754` | 86 |  | oliva 2 | oliva 11 | oliua 2 | oliua 71 |  |
@@ -362,7 +362,7 @@
 | **Orcynia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Orcynia 1 |  |  |  |
 | **Ordimannus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ordimannus 1 |  |
 | **ordinabilis** | ADJ | `L049366` | 3 |  |  |  | ordinabilis 3 |  |  |
-| **ordinamentum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | ordinamentum 1 |
+| **ordinamentum** (LE-7, Du Cange : ORDINAMENTUM) | NOUN | — | 1 |  |  |  |  |  | ordinamentum 1 |
 | **ordinarius** | ADJ | `L049369` | 3 |  |  |  |  |  | ordinarius 3 |
 | **ordinate** | ADV | `L049371` | 4 |  |  |  | ordinate 4 |  |  |
 | **ordinatio** | NOUN | `L049373` | 116 |  |  | ordinatio 1 | ordinatio 49 | ordinatio 63 | ordinatio 3 |
@@ -374,13 +374,13 @@
 | **ordo** | NOUN | `L049381` | 1258 | ordo 6 | ordo 9 | ordo 49 | ordo 799 | ordo 363 | ordo 32 |
 | **Orestes** | PROPN | `L049395` | 4 | orestes 4 |  |  |  |  |  |
 | **Orestilla** | PROPN | `L049398` | 2 |  | Orestilla 2 |  |  |  |  |
-| **oretenus** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | oretenus 1 |
+| **oretenus** (LE-7, Du Cange : ORETENUS) | ADV | — | 1 |  |  |  |  |  | oretenus 1 |
 | **organice** (LX-8, hors Vocabularium) | ADV | — | 4 |  |  |  | organice 4 |  |  |
 | **organicus** | ADJ | `L049415` | 7 |  |  |  | organicus 7 |  |  |
 | **organista** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | organista 1 |
 | **organizabilis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | organizabilis 1 |  |  |
-| **organizatio** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | organizatio 2 |  |  |
-| **organizo** (LX-8, hors Vocabularium) | VERB | — | 7 |  |  |  | organizo 7 |  |  |
+| **organizatio** (LE-7, Du Cange : ORGANIZATIO.) | NOUN | — | 2 |  |  |  | organizatio 2 |  |  |
+| **organizo** (LE-7, Du Cange : ORGANIZARE) | VERB | — | 7 |  |  |  | organizo 7 |  |  |
 | **organum** | NOUN | `L049418` | 131 |  |  |  | organum 123 |  | organum 8 |
 | **Orgetorix** | PROPN | `L049422` | 8 |  |  | Orgetorix 8 |  |  |  |
 | **Orgia** | NOUN | `L049423` | 1 | orgia 1 |  |  |  |  |  |
@@ -421,7 +421,7 @@
 | **ortygia** | ADJ | `L049614` | 1 |  | Ortygia 1 |  |  |  |  |
 | **os** | NOUN | `L049624,L049625` | 222 | os 49 | os 29 | os 80 | os 52 |  | os 12 |
 | **Osaces** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Osaces 1 |  |  |  |
-| **osanna** (LX-8, hors Vocabularium) | INTJ | — | 6 |  |  | osanna 6 |  |  |  |
+| **osanna** (LE-7, Du Cange : OSANNA) | INTJ | — | 6 |  |  | osanna 6 |  |  |  |
 | **osculor** | VERB | `L049653` | 10 |  | osculor 1 | osculor 9 |  |  |  |
 | **osculum** | NOUN | `L049654` | 13 | osculum 1 | osculum 5 | osculum 6 |  |  | osculum 1 |
 | **Osee** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  | Osee 1 | osee 5 |  |  |

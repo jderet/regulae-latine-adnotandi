@@ -9,7 +9,7 @@
 | **Paccianus** | ADJ | `L049930` | 1 |  |  | Paccianus 1 |  |  |  |
 | **Paccius** | PROPN | `L049931` | 2 |  |  | Paccius 2 |  |  |  |
 | **Pachynum** | PROPN | `L049935` | 1 |  |  |  |  |  | pachynus 1 |
-| **paciarius** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | paciarius 1 |
+| **paciarius** (LE-7, Du Cange : PACIARIUS) | NOUN | — | 1 |  |  |  |  |  | paciarius 1 |
 | **pacificator** | NOUN | `L049942` | 1 |  |  | pacificator 1 |  |  |  |
 | **pacifico** | VERB | `L049945` | 2 | pacifico 1 | pacifico 1 |  |  |  |  |
 | **pacificor** | VERB | `L049946` | 1 |  |  | pacificor 1 |  |  |  |
@@ -55,10 +55,10 @@
 | **palatium** | NOUN | `L050152` | 7 |  |  |  |  | palatium 7 |  |
 | **palatum** | NOUN | `L050157` | 1 |  |  |  |  |  | palatum 1 |
 | **Paldulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Paldulus 1 |  |
-| **Paldus** (LX-8, hors Vocabularium) | PROPN | — | 18 |  |  |  |  | Paldus 18 |  |
+| **Paldus** (LE-7, Du Cange : PALDUS) | PROPN | — | 18 |  |  |  |  | Paldus 18 |  |
 | **palea** | NOUN | `L050161` | 12 |  | palea 1 | palea 11 |  |  |  |
 | **Paleretulum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Paleretulum 1 |  |
-| **palestra** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  |  |  | palestra 4 |
+| **palestra** (LE-7, Du Cange : PALESTRA) | NOUN | — | 4 |  |  |  |  |  | palestra 4 |
 | **Palicanus** | PROPN | `L050176` | 2 |  |  | Palicanus 2 |  |  |  |
 | **Palilia** | NOUN | `L050178` | 2 |  |  | Parilia 2 |  |  |  |
 | **palla** | NOUN | `L050197` | 2 | palla 1 |  |  | palla 1 |  |  |
@@ -69,9 +69,9 @@
 | **pallidus** | ADJ | `L050226` | 3 | pallidus 2 |  | pallidus 1 |  |  |  |
 | **pallium** | NOUN | `L050231` | 3 |  | pallium 2 | pallium 1 |  |  |  |
 | **pallor** | NOUN | `L050234` | 4 | pallor 2 | pallor 1 |  |  |  | pallor 1 |
-| **Pallus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Pallus 5 |  |
+| **Pallus** (LE-7, Du Cange : PALLUS) | PROPN | — | 5 |  |  |  |  | Pallus 5 |  |
 | **palma** | NOUN | `L050236` | 18 | palma 6 | palma 2 | palma 5 |  |  | palma 5 |
-| **palmentum** (LX-8, hors Vocabularium) | NOUN | — | 32 |  |  |  |  | palmentum 32 |  |
+| **palmentum** (LE-7, Du Cange : PALMENTUM) | NOUN | — | 32 |  |  |  |  | palmentum 32 |  |
 | **palmes** | NOUN | `L050249` | 8 |  |  | palmes 6 | palmes 1 |  | palmes 1 |
 | **palmus** | NOUN | `L050265` | 1 |  |  | palmus 1 |  |  |  |
 | **palor** | VERB | `L050272` | 1 |  |  |  |  |  | palor 1 |
@@ -112,7 +112,7 @@
 | **panthera** | NOUN | `L050507,L050508` | 4 |  | panthera 1 | panthera 2 |  |  | panthera 1 |
 | **Panuculus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Panuculus 1 |  |
 | **papa** | NOUN | `L050538,L050539` | 15 |  |  |  | papa 1 | papa 1 | papa 13 |
-| **papatus** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  |  | papatus 2 |
+| **papatus** (LE-7, Du Cange : PAPATUS) | NOUN | — | 2 |  |  |  |  |  | papatus 2 |
 | **papaver** | NOUN | `L050543` | 2 |  | papaver 1 |  |  |  | papauer 1 |
 | **Paperianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Paperianum 1 |  |
 | **Paphius** | ADJ | `L050550` | 1 | paphius 1 |  |  |  |  |  |
@@ -522,7 +522,7 @@
 | **perluceo** | VERB | `L052532` | 2 | pelluceo 2 |  |  |  |  |  |
 | **perluo** | VERB | `L052536` | 1 |  |  | perluo 1 |  |  |  |
 | **permagnus** | ADJ | `L052548` | 1 |  |  | permagnus 1 |  |  |  |
-| **permanentia** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | permanentia 2 |  |  |
+| **permanentia** (LE-7, Du Cange : PERMANENTIA) | NOUN | — | 2 |  |  |  | permanentia 2 |  |  |
 | **permaneo** | VERB | `L052553` | 235 |  | permaneo 1 | permaneo 33 | permaneo 22 | permaneo 175 | permaneo 4 |
 | **permetior** | VERB | `L052578` | 3 | permetior 3 |  |  |  |  |  |
 | **permisceo** | VERB | `L052587` | 18 | permisceo 2 |  | permisceo 4 | permisceo 11 |  | permisceo 1 |
@@ -563,7 +563,7 @@
 | **perpetior** | VERB | `L052750` | 11 | perpetior 2 | perpetior 2 | perpetior 3 | perpetior 1 |  | perpetior 3 |
 | **perpetro** | VERB | `L052754` | 1 |  |  |  | perpetro 1 |  |  |
 | **perpetualiter** | ADV | `L052756` | 1 |  |  |  |  | perpetualiter 1 |  |
-| **perpetuatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | perpetuatio 1 |  |  |
+| **perpetuatio** (LE-7, Du Cange : PERPETUATIO) | NOUN | — | 1 |  |  |  | perpetuatio 1 |  |  |
 | **perpetuitas** | NOUN | `L052761` | 32 |  |  |  | perpetuitas 32 |  |  |
 | **perpetuo** | ADV | `L052762` | 20 |  |  |  | perpetuo 19 |  | perpetuo 1 |
 | **perpetuo** | VERB | `L052762` | 8 |  |  |  | perpetuo 7 |  | perpetuo 1 |
@@ -584,7 +584,7 @@
 | **persecutio** | NOUN | `L052881` | 14 |  |  | persecutio 13 | persecutio 1 |  |  |
 | **persecutor** | NOUN | `L052882` | 1 |  |  |  | persecutor 1 |  |  |
 | **persecutrix** | NOUN | `L052883` | 1 |  |  |  |  |  | persecutrix 1 |
-| **perseitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | perseitas 1 |
+| **perseitas** (LE-7, Du Cange : PERSEITAS) | NOUN | — | 1 |  |  |  |  |  | perseitas 1 |
 | **persequor** | VERB | `L052901` | 45 | persequor 1 | persequor 2 | persequor 38 | persequor 3 |  | persequor 1 |
 | **Perses** | PROPN | `L052907` | 1 |  | Perses 1 |  |  |  |  |
 | **perseverantia** | NOUN | `L052911` | 7 |  |  |  | perseuerantia 7 |  |  |
@@ -617,7 +617,7 @@
 | **persuasor** | NOUN | `L053013` | 4 |  |  |  | persuasor 2 |  | persuasor 2 |
 | **persuasorie** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | persuasorie 1 |
 | **persuasus** | NOUN | `L053017` | 1 |  |  |  |  |  | persuasus 1 |
-| **Persus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Persus 2 |  |
+| **Persus** (LE-7, Du Cange : PERSUS) | PROPN | — | 2 |  |  |  |  | Persus 2 |  |
 | **Perteradus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Perteradus 1 |  |
 | **Pertericus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Pertericus 2 |  |
 | **perterreo** | VERB | `L053046` | 23 |  | perterreo 1 | perterreo 22 |  |  |  |
@@ -632,7 +632,7 @@
 | **Pertinandus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Pertinandus 2 |  |
 | **pertinax** | ADJ | `L053063` | 4 | pertinax 2 |  | pertinax 1 |  |  | pertinax 1 |
 | **pertinax** | ADV | `L053063` | 1 |  | pertinax 1 |  |  |  |  |
-| **pertinentia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | pertinentia 1 |  |
+| **pertinentia** (LE-7, Du Cange : PERTINENTIA) | NOUN | — | 1 |  |  |  |  | pertinentia 1 |  |
 | **pertineo** | VERB | `L053065` | 1214 |  | pertineo 4 | pertineo 44 | pertineo 346 | pertineo 820 |  |
 | **pertingo** | VERB | `L053066` | 79 |  |  | pertingo 2 | pertingo 68 |  | pertingo 9 |
 | **Pertipertus** (LX-8, hors Vocabularium) | PROPN | — | 10 |  |  |  |  | Pertipertus 10 |  |
@@ -668,7 +668,7 @@
 | **pervoluto** | VERB | `L053192` | 1 |  |  | pervoluto 1 |  |  |  |
 | **perurbanus** | ADJ | `L053195` | 1 |  |  | perurbanus 1 |  |  |  |
 | **Perusia** | PROPN | `L053198` | 1 |  | Perusia 1 |  |  |  |  |
-| **Perusium** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | perusium 1 |
+| **Perusium** (LE-7, Du Cange : PERUSIUM) | PROPN | — | 1 |  |  |  |  |  | perusium 1 |
 | **pes** | NOUN | `L053208` | 251 | pes 15 | pes 20 | pes 148 | pes 20 | pes 3 | pes 45 |
 | **pessime** | ADV | `L053217` | 13 |  | malus 13 |  |  |  |  |
 | **pessum** | ADV | `L053226` | 1 |  | pessum 1 |  |  |  |  |
@@ -681,14 +681,14 @@
 | **pestis** | PROPN | `L053243` | 2 | pestis 2 |  |  |  |  |  |
 | **petauristarius** | NOUN | `L053256` | 2 |  | petauristarius 2 |  |  |  |  |
 | **petauristarius** | PROPN | `L053256` | 1 |  | Petauristarius 1 |  |  |  |  |
-| **petia** (LX-8, hors Vocabularium) | NOUN | — | 599 |  |  |  |  | petia 599 |  |
-| **petiola** (LX-8, hors Vocabularium) | NOUN | — | 47 |  |  |  |  | petiola 47 |  |
+| **petia** (LE-7, Du Cange : PETIA) | NOUN | — | 599 |  |  |  |  | petia 599 |  |
+| **petiola** (LE-7, Du Cange : PETIOLA) | NOUN | — | 47 |  |  |  |  | petiola 47 |  |
 | **petiolum** (LX-8, hors Vocabularium) | NOUN | — | 7 |  |  |  |  | petiolum 7 |  |
 | **petitio** | NOUN | `L053285` | 17 |  | petitio 3 | petitio 5 | petitio 2 | petitio 5 | petitio 2 |
 | **petitor** | NOUN | `L053287` | 1 |  |  | petitor 1 |  |  |  |
 | **petiturio** | VERB | `L053293` | 1 |  |  | petiturio 1 |  |  |  |
-| **petium** (LX-8, hors Vocabularium) | NOUN | — | 9 |  |  |  |  | petium 9 |  |
-| **petius** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | petius 1 |  |
+| **petium** (LE-7, Du Cange : PETIUM) | NOUN | — | 9 |  |  |  |  | petium 9 |  |
+| **petius** (LE-7, Du Cange : PETIUS) | NOUN | — | 1 |  |  |  |  | petius 1 |  |
 | **peto** | VERB | `L053295` | 316 | peto 83 | peto 23 | peto 138 | peto 32 | peto 16 | peto 24 |
 | **Petra** | PROPN | `L053299,L053300` | 1 |  |  |  |  | petra 1 |  |
 | **petra** | NOUN | `L053301` | 26 | petra 1 | petra 1 | petra 15 | petra 2 | petra 5 | petra 2 |
@@ -707,13 +707,13 @@
 | **Petrus** | PROPN | `L053338` | 965 |  |  | Petrus 154 | petrus 34 | Petrus 733 | petrus 44 |
 | **Pettula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Pettula 1 |  |
 | **Pettulus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Pettulus 5 |  |
-| **Pettus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Pettus 2 |  |
+| **Pettus** (LE-7, Du Cange : PETTUS) | PROPN | — | 2 |  |  |  |  | Pettus 2 |  |
 | **petulans** | ADJ | `L053340` | 5 | petulans 1 | petulans 2 | petulans 2 |  |  |  |
 | **petulanter** | ADV | `L053341` | 1 |  |  | petulanter 1 |  |  |  |
 | **petulantia** | NOUN | `L053343` | 1 |  | petulantia 1 |  |  |  |  |
 | **petulcus** | ADJ | `L053344` | 1 |  |  |  |  |  | petulcus 1 |
 | **Peuceni** | NOUN | `L053349` | 3 | peucini 3 |  |  |  |  |  |
-| **pexo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | pexo 1 |
+| **pexo** (LE-7, Du Cange : PEXERE) | VERB | — | 1 |  |  |  |  |  | pexo 1 |
 | **pexus** | ADJ | `L053364` | 4 |  |  |  |  |  | pexus 4 |
 | **phaecasium** | NOUN | `L053379` | 1 |  | phaecasia 1 |  |  |  |  |
 | **Phaedrus** | PROPN | `L053387` | 1 |  | Phaedrus 1 |  |  |  |  |
@@ -827,7 +827,7 @@
 | **Pilius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Pilius 1 |  |  |  |
 | **pilleatus** | ADJ | `L054144` | 1 |  | pilleatus 1 |  |  |  |  |
 | **pilleus** | NOUN | `L054147` | 1 |  | pilleum 1 |  |  |  |  |
-| **Pillus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Pillus 1 |  |
+| **Pillus** (LE-7, Du Cange : PILLUS) | PROPN | — | 1 |  |  |  |  | Pillus 1 |  |
 | **pilosus** | ADJ | `L054150` | 1 |  |  | pilosus 1 |  |  |  |
 | **pilum** | NOUN | `L054154` | 9 |  | pilum 1 | pilum 8 |  |  |  |
 | **pilus** | NOUN | `L054159,L054160` | 8 |  |  | pilus 6 | pilus 1 |  | pilus 1 |
@@ -856,12 +856,12 @@
 | **piperinus** | ADJ | `L054253` | 1 |  |  |  |  |  | piperinus 1 |
 | **Pipinus** (LX-8, hors Vocabularium) | PROPN | — | 101 |  |  |  |  | Pipinus 101 |  |
 | **pipulum** | PROPN | `L054263` | 1 |  |  |  |  | Pipulus 1 |  |
-| **Pira** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Pira 1 |  |
+| **Pira** (LE-7, Du Cange : PIRA) | PROPN | — | 1 |  |  |  |  | Pira 1 |  |
 | **Piraeeus** | PROPN | `L054265` | 2 |  |  | Piraeus 2 |  |  |  |
 | **pirata** | NOUN | `L054270` | 1 | pirata 1 |  |  |  |  |  |
 | **Pirene** | PROPN | `L054276` | 1 |  |  |  |  |  | pirene 1 |
 | **Pirrus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  |  | pirrus 4 |
-| **Pirulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Pirulus 1 |  |
+| **Pirulus** (LE-7, Du Cange : PIRULUS) | PROPN | — | 1 |  |  |  |  | Pirulus 1 |  |
 | **pirum** | NOUN | `L054282` | 1 |  |  | pirum 1 |  |  |  |
 | **pirus** | NOUN | `L054283` | 2 |  |  | pirus 1 |  |  | pirus 1 |
 | **pirus** | PROPN | `L054283` | 1 |  |  |  |  | Pirus 1 |  |
@@ -891,7 +891,7 @@
 | **Piso** | PROPN | `L054343` | 25 |  | Piso 5 | Piso 20 |  |  |  |
 | **pisticus** | ADJ | `L054355` | 1 |  |  | pisticus 1 |  |  |  |
 | **pistor** | NOUN | `L054359` | 2 |  | pistor 2 |  |  |  |  |
-| **Pistoria** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Pistoria 1 |  |
+| **Pistoria** (LE-7, Du Cange : PISTORIA) | PROPN | — | 1 |  |  |  |  | Pistoria 1 |  |
 | **Pistoriensis** | ADJ | `L054361` | 18 |  | Pistoriensis 1 |  |  | pistoriensis 11 | pistoriensis 6 |
 | **Pistorium** | PROPN | `L054362` | 2 |  |  |  |  | Pistorium 1 | pistorium 1 |
 | **pistrinarius** | NOUN | `L054368` | 1 |  |  |  |  | pistrinarius 1 |  |
@@ -956,11 +956,11 @@
 | **plebecula** | NOUN | `L054626` | 1 |  |  | plebecula 1 |  |  |  |
 | **plebeius** | ADJ | `L054627` | 7 | plebeius 1 |  | plebeius 4 |  |  | plebeius 2 |
 | **plebes** | NOUN | `L054629` | 1 |  |  | plebes 1 |  |  |  |
-| **plebesco** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | plebesco 1 |
+| **plebesco** (LE-7, Du Cange : PLEBESCERE) | VERB | — | 1 |  |  |  |  |  | plebesco 1 |
 | **plebs** | NOUN | `L054634` | 200 | plebs 3 | plebs 8 | plebs 86 | plebs 4 | plebs 97 | plebs 2 |
 | **plecto** | VERB | `L054640,L054641` | 6 |  | plecto 1 | plecto 4 |  |  | plecto 1 |
 | **plectrum** | NOUN | `L054646` | 1 |  |  |  |  |  | plectrum 1 |
-| **plenarie** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  | plenarie 1 |  |  |
+| **plenarie** (LE-7, Du Cange : PLENARIE) | ADV | — | 1 |  |  |  | plenarie 1 |  |  |
 | **plene** | ADV | `L054657` | 21 |  |  | plene 2 | plene 16 | plene 2 | plene 1 |
 | **plenitudo** | NOUN | `L054662` | 38 |  |  | plenitudo 14 | plenitudo 23 |  | plenitudo 1 |
 | **plenus** | ADJ | `L054665` | 120 | plenus 9 | plenus 7 | plenus 69 | plenus 24 | plenus 3 | plenus 8 |
@@ -990,15 +990,15 @@
 | **pluvia** | NOUN | `L054810` | 5 |  |  | pluvia 5 |  |  |  |
 | **pluviosus** | ADJ | `L054816` | 1 |  |  | pluviosus 1 |  |  |  |
 | **pluvius** | ADJ | `L054818` | 5 | pluuius 2 |  | pluvius 1 | pluuius 2 |  |  |
-| **poco** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | poco 2 |
+| **poco** (LE-7, Du Cange : POÇO) | X | — | 2 |  |  |  |  |  | poco 2 |
 | **poculum** | NOUN | `L054834` | 7 | poculum 1 |  | poculum 4 |  |  | poculum 2 |
 | **poderes** | NOUN | `L054846` | 1 |  |  | poderes 1 |  |  |  |
-| **podio** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | podio 1 |
+| **podio** (LE-7, Du Cange : PODERE) | VERB | — | 1 |  |  |  |  |  | podio 1 |
 | **podium** | NOUN | `L054856` | 5 |  |  | podium 4 |  |  | podium 1 |
 | **poema** | NOUN | `L054863` | 8 |  |  | poema 4 | poema 1 |  | poema 3 |
 | **poena** | NOUN | `L054867` | 541 | poena 37 | poena 18 | poena 16 | poena 187 | poena 276 | poena 7 |
 | **poenalis** | ADJ | `L054869` | 8 |  |  |  | poenalis 8 |  |  |
-| **poenalitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | poenalitas 1 |  |  |
+| **poenalitas** (LE-7, Du Cange : POENALITAS) | NOUN | — | 1 |  |  |  | poenalitas 1 |  |  |
 | **poenaliter** | ADV | `L054870` | 1 |  |  |  | poenaliter 1 |  |  |
 | **Poenus** | ADJ | `L054884` | 3 | poenus 1 |  |  |  |  | poenus 2 |
 | **Poenus** | NOUN | `L054882,L054883` | 3 |  |  | Poeni 3 |  |  |  |
@@ -1012,7 +1012,7 @@
 | **poetor** | VERB | `L054900` | 16 |  |  |  |  |  | poetor 16 |
 | **poetria** | NOUN | `L054901` | 4 |  |  |  |  |  | poetria 4 |
 | **poi** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | poi 1 |
-| **poio** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | poio 2 |
+| **poio** (LE-7, Du Cange : POIRE) | VERB | — | 2 |  |  |  |  |  | poio 2 |
 | **poitius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Poitius 1 |  |
 | **polenta** | NOUN | `L054915` | 3 |  |  | polenta 3 |  |  |  |
 | **polio** | VERB | `L054928` | 3 |  | polio 1 | polio 2 |  |  |  |
@@ -1086,7 +1086,7 @@
 | **populus** | NOUN | `L055271,L055272` | 390 | populus 42 | populus 30 | populus 216 | populus 44 | populus 1 | populus 57 |
 | **populus** | PROPN | `L055271,L055272` | 2 |  |  |  |  | populus 2 |  |
 | **Popus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Popus 5 |  |
-| **porcile** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | porcile 1 |  |
+| **porcile** (LE-7, Du Cange : PORCILE) | NOUN | — | 1 |  |  |  |  | porcile 1 |  |
 | **porcinus** | ADJ | `L055296` | 2 |  |  | porcinus 2 |  |  |  |
 | **Porcius** | PROPN | `L055297` | 2 |  | Porcius 1 | Porcius 1 |  |  |  |
 | **porcus** | NOUN | `L055305` | 22 |  | porcus 4 | porcus 12 |  | porcus 6 |  |
@@ -1101,9 +1101,9 @@
 | **porta** | PROPN | `L055336` | 3 |  |  |  |  | porta 3 |  |
 | **portendo** | VERB | `L055347` | 3 |  | portendo 1 |  |  |  | portendo 2 |
 | **portentum** | NOUN | `L055353` | 4 | portentum 1 |  | portentum 2 | portentum 1 |  |  |
-| **porti** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | porti 1 |
-| **porticale** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | porticale 1 |  |
+| **porticale** (LE-7, Du Cange : PORTICALE) | NOUN | — | 1 |  |  |  |  | porticale 1 |  |
 | **porticus** | NOUN | `L055361` | 16 |  | porticus 4 | porticus 11 |  |  | porticus 1 |
+| **porti** (LE-7, Du Cange : PORTI) | X | — | 1 |  |  |  |  |  | porti 1 |
 | **portio** | NOUN | `L055362` | 150 |  |  | portio 1 | portio 1 | portio 148 |  |
 | **portitor** | NOUN | `L055367,L055368` | 2 | portitor 1 | portitor 1 |  |  |  |  |
 | **porto** | VERB | `L055372` | 57 | porto 2 | porto 3 | porto 33 | porto 15 |  | porto 4 |
@@ -1119,8 +1119,8 @@
 | **positio** | NOUN | `L055405` | 188 |  |  | positio 4 | positio 179 |  | positio 5 |
 | **positivus** | ADJ | `L055407` | 2 |  |  |  | positiuus 1 |  | positiuus 1 |
 | **positor** | NOUN | `L055408` | 1 |  |  |  |  |  | positor 1 |
-| **posse** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | posse 1 |  |  |
 | **possedo** (LX-8, hors Vocabularium) | VERB | — | 1 |  | possedo 1 |  |  |  |  |
+| **posse** (LE-7, Du Cange : POSSE) | VERB | — | 1 |  |  |  | posse 1 |  |  |
 | **possessio** | NOUN | `L055414` | 50 | possessio 3 |  | possessio 19 | possessio 24 | possessio 2 | possessio 2 |
 | **possessor** | NOUN | `L055417` | 5 |  | possessor 2 | possessor 1 | possessor 1 |  | possessor 1 |
 | **possibilis** | ADJ | `L055424` | 633 |  |  | possibilis 7 | possibilis 618 |  | possibilis 8 |
@@ -1138,7 +1138,7 @@
 | **postea** | ADV | `L055436` | 107 |  | postea 11 | postea 41 | postea 36 | postea 13 | postea 6 |
 | **posteaquam** | SCONJ | `L055438` | 17 |  |  | posteaquam 17 |  |  |  |
 | **posterga** (LX-8, hors Vocabularium) | ADV | — | 1 | posterga 1 |  |  |  |  |  |
-| **postergo** (LX-8, hors Vocabularium) | VERB | — | 3 |  |  |  |  |  | postergo 3 |
+| **postergo** (LE-7, Du Cange : POSTERGARE) | VERB | — | 3 |  |  |  |  |  | postergo 3 |
 | **postergum** (LX-8, hors Vocabularium) | ADV | — | 1 | postergum 1 |  |  |  |  |  |
 | **posteri** | NOUN | `L055443` | 1 | posteri 1 |  |  |  |  |  |
 | **posteritas** | NOUN | `L055449` | 4 |  | posteritas 2 |  |  |  | posteritas 2 |
@@ -1249,7 +1249,7 @@
 | **praedico** | VERB | `L055850,L055851` | 688 | praedico 3 | praedico 4 | praedico 98 | praedico 570 |  | praedico 13 |
 | **praedictum** | NOUN | `L055854` | 1 |  |  |  |  |  | praedictum 1 |
 | **praedictus** | DET | `L055855` | 406 |  |  |  |  | praedictus 406 |  |
-| **praediligo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | praediligo 1 |  |  |
+| **praediligo** (LE-7, Du Cange : PRAEDILIGERE) | VERB | — | 1 |  |  |  | praediligo 1 |  |  |
 | **praedispono** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | praedispono 1 |  |  |
 | **praeditus** | ADJ | `L055862` | 3 |  | praeditus 1 | praeditus 2 |  |  |  |
 | **praedium** | NOUN | `L055869` | 5 |  |  | praedium 5 |  |  |  |
@@ -1349,7 +1349,7 @@
 | **praescriptum** | NOUN | `L056348` | 2 |  |  | praescriptum 2 |  |  |  |
 | **Praesens** | NOUN | `L056355` | 2 |  |  |  | praesens 2 |  |  |
 | **praesens** | ADJ | `L056356` | 180 | praesens 1 | praesens 2 | praesens 43 | praesens 41 | praesens 76 | praesens 17 |
-| **praesentaliter** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  | praesentaliter 1 |  |
+| **praesentaliter** (LE-7, Du Cange : PRAESENTALITER) | ADV | — | 1 |  |  |  |  | praesentaliter 1 |  |
 | **praesentia** | NOUN | `L056366,L056367` | 54 |  | praesentia 1 | praesentia 7 | praesentia 21 | praesentia 23 | praesentia 2 |
 | **praesentialiter** | ADV | `L056368` | 6 |  |  |  | praesentialiter 5 |  | praesentialiter 1 |
 | **praesentio** | VERB | `L056370` | 1 |  | praesentio 1 |  |  |  |  |
@@ -1420,9 +1420,9 @@
 | **pratum** | PROPN | `L056687` | 4 |  |  |  |  | Pratum 4 |  |
 | **pravus** | ADJ | `L056694` | 12 | prauus 1 | pravus 2 | pravus 4 | prauus 2 | prauus 3 |  |
 | **pravus** | ADV | `L056694` | 1 |  | pravus 1 |  |  |  |  |
-| **praxim** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | praxim 1 |  |  |  |  |
+| **praxim** (LE-7, Du Cange : PRAXIM) | NOUN | — | 1 |  | praxim 1 |  |  |  |  |
 | **preallego** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | preallego 2 |
-| **precaria** (LX-8, hors Vocabularium) | NOUN | — | 12 |  |  |  |  | precaria 12 |  |
+| **precaria** (LE-7, Du Cange : PRECARIA) | NOUN | — | 12 |  |  |  |  | precaria 12 |  |
 | **precarius** | ADJ | `L056713` | 3 | precarius 1 |  |  |  | precarius 2 |  |
 | **preconicio** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | preconicio 1 |
 | **preconsilio** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | preconsilio 2 |
@@ -1430,7 +1430,7 @@
 | **predicatum** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  |  | predicatum 2 |
 | **predico** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | predico 1 |
 | **predilectus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | predilectus 1 |
-| **prega** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | prega 2 |
+| **prega** (LE-7, Du Cange : PREGA) | X | — | 2 |  |  |  |  |  | prega 2 |
 | **prehendo** | VERB | `L056731` | 6 |  | prendo 1 | pr(eh)endo 5 |  |  |  |
 | **prehenso** | VERB | `L056733` | 2 |  |  | prenso 2 |  |  |  |
 | **preimmediatus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | preimmediatus 1 |

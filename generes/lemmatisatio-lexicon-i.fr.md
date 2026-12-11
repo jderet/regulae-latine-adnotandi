@@ -3,8 +3,7 @@
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
 | **I** | NUM | `L033179` | 1 |  |  |  |  |  | i 1 |
-| **i** (LX-8, hors Vocabularium) | NUM | — | 155 |  |  |  | i 155 |  |  |
-| **i** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | i 1 |
+| **i** | NUM | — | 155 |  |  |  | i 155 |  |  |
 | **Iacchus** | PROPN | `L033184` | 1 | iacchus 1 |  |  |  |  |  |
 | **jaceo** | VERB | `L033186` | 83 | iaceo 38 | iaceo 16 | iaceo 24 | iaceo 1 |  | iaceo 4 |
 | **jacio** | VERB | `L033188` | 19 | iacio 4 | iacio 5 | iacio 9 |  |  | iacio 1 |
@@ -45,7 +44,7 @@
 | **Icarius** | ADJ | `L033354,L033355` | 1 | icarius 1 |  |  |  |  |  |
 | **Icarus** | PROPN | `L033358` | 1 |  | Icarus 1 |  |  |  |  |
 | **Iccius** | PROPN | `L033362` | 6 |  | Iccius 1 | Iccius 3, Itius 2 |  |  |  |
-| **icio** (LX-8, hors Vocabularium) | VERB | — | 1 |  | icio 1 |  |  |  |  |
+| **icio** (LE-7, Du Cange : ICERE) | VERB | — | 1 |  | icio 1 |  |  |  |  |
 | **Iconium** | PROPN | `L033383` | 8 |  |  | Iconium 8 |  |  |  |
 | **ictus** | NOUN | `L033399` | 13 | ictus 9 | ictus 1 | ictus 2 | ictus 1 |  |  |
 | **ictus** | VERB | `L033399,L076685` | 1 | ico 1 |  |  |  |  |  |
@@ -65,7 +64,7 @@
 | **id est** | CCONJ | `L033403` | 76 |  |  |  | idest 73 |  | idest 3 |
 | **idioma** | NOUN | `L033429` | 17 |  |  |  |  |  | idioma 17 |
 | **idiota** | NOUN | `L033430` | 10 |  |  | idiota 4 | idiota 5 |  | idiota 1 |
-| **idiotus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | idiotus 1 |
+| **idiotus** (LE-7, Du Cange : IDIOTUS) | ADJ | — | 1 |  |  |  |  |  | idiotus 1 |
 | **idolatra** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | idolatra 1 |  |  |  |
 | **idoleum** | PROPN | `L033440` | 1 |  |  | idolium 1 |  |  |  |
 | **idololatres** | NOUN | `L033442` | 3 |  |  |  | idololatra 3 |  |  |
@@ -75,6 +74,7 @@
 | **idolum** | NOUN | `L033448` | 30 |  |  | idolum 18 | idolon 11 |  | idolum 1 |
 | **idoneus** | ADJ | `L033454` | 32 |  | idoneus 1 | idoneus 19 | idoneus 10 | idoneus 2 |  |
 | **idoneus** | NOUN | `L033454` | 1 |  |  |  | idoneus 1 |  |  |
+| **i** (LE-7, Du Cange : I) | X | — | 1 |  |  |  |  |  | i 1 |
 | **Idumea** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Idumea 1 |  |  |  |
 | **Idus** | ADV | `L033463` | 14 |  |  | Idus 14 |  |  |  |
 | **Idus** | NOUN | `L033463` | 124 |  |  | Idus 5 |  | idus 118 | idus 1 |
@@ -117,9 +117,9 @@
 | **ignotus** | ADJ | `L033588` | 44 | ignotus 14 | ignotus 2 | ignotus 9 | ignotus 16 |  | ignotus 3 |
 | **ignotus** | NOUN | `L033588` | 1 |  |  |  | ignotus 1 |  |  |
 | **II** | NUM | — | 2 |  | II 1 |  |  |  | ii 1 |
-| **ii** (LX-8, hors Vocabularium) | NUM | — | 90 |  |  |  | ii 90 |  |  |
+| **ii** | NUM | — | 90 |  |  |  | ii 90 |  |  |
+| **iii** | NUM | — | 75 |  |  | tres 1 | iii 74 |  |  |
 | **iii** (LX-8, hors Vocabularium) | ADV | — | 8 |  |  | iii 6, III 2 |  |  |  |
-| **iii** (LX-8, hors Vocabularium) | NUM | — | 74 |  |  |  | iii 74 |  |  |
 | **IIII** | NUM | — | 1 |  |  | IIII 1 |  |  |  |
 | **iiii** (LX-8, hors Vocabularium) | ADV | — | 8 |  |  | iiii 5, IIII 3 |  |  |  |
 | **il** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | il 1 |
@@ -317,7 +317,7 @@
 | **imperfectus** | ADJ | `L034187` | 96 |  | imperfectus 2 |  | imperfectus 93 |  | imperfectus 1 |
 | **imperfectus** | NOUN | `L034187` | 8 |  |  |  | imperfectus 8 |  |  |
 | **imperialis** | ADJ | `L034191` | 5 |  |  |  |  | imperialis 3 | imperialis 2 |
-| **imperiatus** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  |  | imperiatus 2 |
+| **imperiatus** (LE-7, Du Cange : IMPERIATUS) | NOUN | — | 2 |  |  |  |  |  | imperiatus 2 |
 | **imperiosus** | ADJ | `L034195` | 2 |  | imperiosus 1 |  |  |  | imperiosus 1 |
 | **imperitia** | NOUN | `L034197` | 1 |  |  |  |  |  | imperitia 1 |
 | **imperito** | VERB | `L034198` | 1 | imperito 1 |  |  |  |  |  |
@@ -605,20 +605,20 @@
 | **indispositus** | ADJ | `L035460` | 4 |  |  |  | indispositus 3 |  | indispositus 1 |
 | **indissolubilis** | ADJ | `L035470` | 1 |  |  |  | indissolubilis 1 |  |  |
 | **indissolubilis** | NOUN | `L035470` | 1 |  |  |  | indissolubilis 1 |  |  |
-| **indistantia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | indistantia 1 |  |  |
+| **indistantia** (LE-7, Du Cange : INDISTANTIA) | NOUN | — | 1 |  |  |  | indistantia 1 |  |  |
 | **indistincte** | ADV | `L035475` | 2 |  |  |  | indistincte 2 |  |  |
 | **indistinctus** | ADJ | `L035476` | 3 |  |  |  | indistinctus 3 |  |  |
 | **individualis** (LX-8, hors Vocabularium) | ADJ | — | 25 |  |  |  | indiuidualis 25 |  |  |
 | **individualiter** (LX-8, hors Vocabularium) | ADV | — | 4 |  |  |  | indiuidualiter 4 |  |  |
 | **individuatio** (LX-8, hors Vocabularium) | NOUN | — | 30 |  |  |  | indiuiduatio 30 |  |  |
-| **individuo** (LX-8, hors Vocabularium) | VERB | — | 71 |  |  |  | indiuiduo 71 |  |  |
+| **individuo** (LE-7, Du Cange : INDIVIDUARE) | VERB | — | 71 |  |  |  | indiuiduo 71 |  |  |
 | **individuus** | ADJ | `L035482` | 22 |  |  |  | indiuiduus 19 |  | indiuiduus 3 |
 | **individuus** | NOUN | `L035482` | 117 |  |  |  | indiuiduus 117 |  |  |
 | **indivisibilis** | ADJ | `L035484` | 26 |  |  |  | indiuisibilis 26 |  |  |
 | **indivisibilis** | NOUN | `L035484` | 3 |  |  |  | indiuisibilis 3 |  |  |
 | **indivisibilitas** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | indiuisibilitas 2 |  |  |
 | **indivisibiliter** | ADV | `L035485` | 3 |  |  |  | indiuisibiliter 3 |  |  |
-| **indivisio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | indiuisio 1 |  |  |
+| **indivisio** (LE-7, Du Cange : INDIVISIO) | NOUN | — | 1 |  |  |  | indiuisio 1 |  |  |
 | **indivisus** | ADJ | `L035488` | 3 |  |  |  | indiuisus 2 | indiuisus 1 |  |
 | **indo** | VERB | `L035490` | 30 |  |  |  | indo 27 | indo 2 | indo 1 |
 | **indoceo** (LX-8, hors Vocabularium) | VERB | — | 1 |  | indoceo 1 |  |  |  |  |
@@ -778,7 +778,7 @@
 | **inhabitator** | NOUN | `L036162` | 1 |  |  |  | inhabitator 1 |  |  |
 | **inhabito** | VERB | `L036164` | 35 |  | inhabito 2 | inhabito 14 | inhabito 19 |  |  |
 | **inhaerens** (LX-8, hors Vocabularium) | ADJ | — | 16 |  |  |  | inhaerens 16 |  |  |
-| **inhaerentia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | inhaerentia 1 |  |  |
+| **inhaerentia** (LE-7, Du Cange : INHAERENTIA) | NOUN | — | 1 |  |  |  | inhaerentia 1 |  |  |
 | **inhaereo** | VERB | `L036165` | 50 | inhaereo 2 |  |  | inhaereo 46 |  | inhaereo 2 |
 | **inhaesio** | NOUN | `L036167` | 2 |  |  |  | inhaesio 2 |  |  |
 | **inhibeo** | VERB | `L036177` | 4 | inhibeo 1 | inhibeo 2 |  | inhibeo 1 |  |  |
@@ -825,7 +825,7 @@
 | **Innocentius** | PROPN | `L036328` | 2 |  |  |  | innocentius 1 |  | innocentius 1 |
 | **innocuus** | ADJ | `L036331` | 4 | innocuus 4 |  |  |  |  |  |
 | **innotesco** | VERB | `L036337` | 24 |  | innotesco 1 | innotesco 2 | innotesco 11 | innotesco 1 | innotesco 9 |
-| **innotus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | innotus 1 |
+| **innotus** (LE-7, Du Cange : INNOTUS) | ADJ | — | 1 |  |  |  |  |  | innotus 1 |
 | **innovatio** | NOUN | `L036340` | 4 |  |  |  | innouatio 4 |  |  |
 | **innovator** | NOUN | `L036341` | 1 |  |  |  | innouator 1 |  |  |
 | **innovo** | VERB | `L036343` | 3 |  |  |  | innouo 1 |  | innouo 2 |
@@ -953,7 +953,7 @@
 | **instructio** | NOUN | `L036853` | 14 |  |  |  | instructio 14 |  |  |
 | **instrumentalis** (LX-8, hors Vocabularium) | ADJ | — | 14 |  |  |  | instrumentalis 14 |  |  |
 | **instrumentalis** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  | instrumentalis 3 |  |  |
-| **instrumentaliter** (LX-8, hors Vocabularium) | ADV | — | 11 |  |  |  | instrumentaliter 11 |  |  |
+| **instrumentaliter** (LE-7, Du Cange : INSTRUMENTALITER) | ADV | — | 11 |  |  |  | instrumentaliter 11 |  |  |
 | **instrumentum** | NOUN | `L036858` | 159 |  |  | instrumentum 2 | instrumentum 154 |  | instrumentum 3 |
 | **instruo** | VERB | `L036859` | 56 | instruo 2 | instruo 2 | instruo 20 | instruo 27 |  | instruo 5 |
 | **Insuardulus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Insuardulus 2 |  |
@@ -995,8 +995,8 @@
 | **intellegentia** | NOUN | `L036988` | 73 |  |  | intellegentia 1 | intellegentia 67 |  | intelligentia 5 |
 | **intellego** | VERB | `L036992` | 1869 | intelligo 3 | intellego 10 | intellego 135 | intellego 1692 |  | intelligo 28, intellego 1 |
 | **intelletto** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | intelletto 2 |
-| **intelligibilis** (LX-8, hors Vocabularium) | ADJ | — | 511 |  |  |  | intelligibilis 511 |  |  |
-| **intelligibilis** (LX-8, hors Vocabularium) | NOUN | — | 21 |  |  |  | intelligibilis 21 |  |  |
+| **intelligibilis** (LE-7, Du Cange : INTELLIGIBILIS) | ADJ | — | 511 |  |  |  | intelligibilis 511 |  |  |
+| **intelligibilis** (LE-7, Du Cange : INTELLIGIBILIS) | NOUN | — | 21 |  |  |  | intelligibilis 21 |  |  |
 | **intelligibilitas** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  | intelligibilitas 3 |  |  |
 | **intelligibiliter** (LX-8, hors Vocabularium) | ADV | — | 11 |  |  |  | intelligibiliter 11 |  |  |
 | **intemperantia** | NOUN | `L037005` | 1 |  |  | intemperantia 1 |  |  |  |
@@ -1012,8 +1012,8 @@
 | **intentatus** | ADJ | `L037032` | 3 |  |  |  |  |  | intentatus 3 |
 | **intentio** | NOUN | `L037034` | 293 |  |  |  | intentio 250 | intentio 12 | intentio 31 |
 | **intentionalis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | intentionalis 1 |  |  |
-| **intentiono** (LX-8, hors Vocabularium) | VERB | — | 131 |  |  |  |  | intentiono 131 |  |
-| **intentum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | intentum 1 |
+| **intentiono** (LE-7, Du Cange : INTENTIONARE) | VERB | — | 131 |  |  |  |  | intentiono 131 |  |
+| **intentum** (LE-7, Du Cange : INTENTUM) | NOUN | — | 1 |  |  |  |  |  | intentum 1 |
 | **intentus** | ADJ | `L037038` | 1 | intentus 1 |  |  |  |  |  |
 | **intentus** | NOUN | `L037040` | 1 |  |  |  |  |  | intentus 1 |
 | **inter** | ADP | `L037043` | 1307 | inter 44 | inter 32 | inter 179 | inter 258 | inter 752 | inter 42 |
@@ -1394,11 +1394,11 @@
 | **juramentum** | NOUN | `L038532` | 17 |  |  | iuramentum 4 | iuramentum 13 |  |  |
 | **juratio** | NOUN | `L038537` | 1 |  |  |  | iuratio 1 |  |  |
 | **juratus** | ADJ | `L038542` | 1 | iuratus 1 |  |  |  |  |  |
-| **jurepatronatus** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | iurepatronatus 2 |  |
+| **jurepatronatus** (LE-7, Du Cange : JUREPATRONATUS) | NOUN | — | 2 |  |  |  |  | iurepatronatus 2 |  |
 | **jurgium** | NOUN | `L038554` | 5 | iurgium 1 | iurgium 1 |  | iurgium 2 |  | iurgium 1 |
 | **juridicus** | NOUN | `L038561` | 1 | iuridicus 1 |  |  |  |  |  |
 | **jurisdictio** | NOUN | `L038565` | 19 |  |  |  |  |  | iurisdictio 19 |
-| **jurista** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | iurista 1 |
+| **jurista** (LE-7, Du Cange : JURISTA) | NOUN | — | 1 |  |  |  |  |  | iurista 1 |
 | **juro** | VERB | `L038571` | 71 | iuro 2 | iuro 7 | iuro 40 | iuro 8 | iuro 14 |  |
 | **jus** | NOUN | `L038577,L038578` | 238 | ius 24 | ius 13 | ius 61 | ius 2 | ius 50 | ius 88 |
 | **jusjurandum** | NOUN | `L038596` | 1 |  |  |  |  | iusiurandum 1 |  |
@@ -1430,5 +1430,5 @@
 | **juvo** | VERB | `L038675` | 64 | iuuo 19 | iuvo 2 | iuvo 19, juvo 1 | iuuo 17 |  | iuuo 6 |
 | **juxta** | ADP | `L038676` | 82 | iuxta 6 |  | iuxta 21 | iuxta 2 | iuxta 38 | iuxta 15 |
 | **juxta** | ADV | `L038676` | 7 |  | iuxta 2 | iuxta 4 |  |  | iuxta 1 |
-| **ix** (LX-8, hors Vocabularium) | NUM | — | 9 |  |  |  | ix 9 |  |  |
+| **ix** | NUM | — | 9 |  |  |  | ix 9 |  |  |
 | **Ixion** | PROPN | `L038679` | 1 | ixion 1 |  |  |  |  |  |

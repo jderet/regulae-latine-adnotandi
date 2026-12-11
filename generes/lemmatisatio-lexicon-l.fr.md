@@ -117,7 +117,7 @@
 | **Lapithae** | PROPN | `L039296` | 1 | lapithae 1 |  |  |  |  |  |
 | **Lappatum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lappatum 1 |  |
 | **lapsus** | NOUN | `L039311` | 3 | lapsus 1 |  |  | lapsus 1 |  | lapsus 1 |
-| **Lapus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | lapus 1 |
+| **Lapus** (LE-7, Du Cange : LAPUS) | PROPN | — | 1 |  |  |  |  |  | lapus 1 |
 | **laqueus** | NOUN | `L039321` | 9 | laqueus 2 |  | laqueus 4 | laqueus 1 |  | laqueus 2 |
 | **Lar** | PROPN | `L039322` | 13 | lar 13 |  |  |  |  |  |
 | **Lares** | PROPN | `L039337,L039338` | 2 |  | Lares 2 |  |  |  |  |
@@ -139,7 +139,7 @@
 | **Lascius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lascius 1 |  |
 | **lascivus** | ADJ | `L039419` | 2 | lasciuus 1 |  | lascivus 1 |  |  |  |
 | **laserpiciarius** | ADJ | `L039425` | 1 |  | laserpiciarius 1 |  |  |  |  |
-| **lassi** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | lassi 2 |
+| **lassi** (LE-7, Du Cange : LASSI) | X | — | 2 |  |  |  |  |  | lassi 2 |
 | **lassitudo** | NOUN | `L039433` | 4 |  | lassitudo 1 | lassitudo 2 | lassitudo 1 |  |  |
 | **lasso** | VERB | `L039434` | 4 | lasso 1 | lasso 3 |  |  |  |  |
 | **lassus** | ADJ | `L039437` | 7 | lassus 7 |  |  |  |  |  |
@@ -280,7 +280,7 @@
 | **Lernaeus** | ADJ | `L040014` | 3 | lernaeus 3 |  |  |  |  |  |
 | **Lesbius** | ADJ | `L040024` | 2 | lesbius 1 | Lesbius 1 |  |  |  |  |
 | **letalis** | ADJ | `L040034` | 1 | letalis 1 |  |  |  |  |  |
-| **letamen** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | letamen 1 |  |  |  |
+| **letamen** (LE-7, Du Cange : LETAMEN) | NOUN | — | 1 |  |  | letamen 1 |  |  |  |
 | **letamente** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | letamente 2 |
 | **Lethaeus** | ADJ | `L040039` | 1 | lethaeus 1 |  |  |  |  |  |
 | **lethargicus** | NOUN | `L040042` | 2 |  |  |  | lethargicus 2 |  |  |
@@ -297,7 +297,7 @@
 | **Leuctra** | PROPN | `L040138` | 1 |  |  | Leuctra 1 |  |  |  |
 | **Leuctricus** | ADJ | `L040139` | 1 |  |  | Leuctricus 1 |  |  |  |
 | **Leucus** | NOUN | `L040140` | 1 |  |  | Leuci 1 |  |  |  |
-| **leve** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | leue 1 |
+| **leve** (LE-7, Du Cange : LEVE) | ADV | — | 1 |  |  |  |  |  | leue 1 |
 | **Levi** | PROPN | `L040145` | 11 |  |  | Levi 6 |  |  | leui 5 |
 | **levigo** | VERB | `L040160,L040161` | 6 |  |  | levigo 6 |  |  |  |
 | **levis** | ADJ | `L040165,L040166` | 99 | leuis 41 | levis 6 | levis 17 | leuis 29 |  | leuis 6 |
@@ -334,7 +334,7 @@
 | **libertas** | NOUN | `L040258` | 99 | libertas 11 | libertas 10 | libertas 19 | libertas 29 |  | libertas 30 |
 | **libertinus** | ADJ | `L040262` | 1 |  |  | libertinus 1 |  |  |  |
 | **libertinus** | NOUN | `L040263` | 4 | libertinus 2 | libertinus 1 | libertinus 1 |  |  |  |
-| **liberto** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  | liberto 1 |  |
+| **liberto** (LE-7, Du Cange : LIBERTARE) | VERB | — | 1 |  |  |  |  | liberto 1 |  |
 | **libertus** | ADJ | `L040264` | 2 |  | libertus 1 | libertus 1 |  |  |  |
 | **libertus** | NOUN | `L040265` | 16 | libertus 1 | libertus 3 | libertus 12 |  |  |  |
 | **libet** | ADV | `L040266` | 6 |  | libet 6 |  |  |  |  |
@@ -351,7 +351,7 @@
 | **librariolus** | NOUN | `L040296` | 1 |  |  | librariolus 1 |  |  |  |
 | **librarius** | ADJ | `L040298,L040300` | 2 |  |  | librarius 2 |  |  |  |
 | **librarius** | NOUN | `L040299,L040301` | 2 |  |  | librarius 2 |  |  |  |
-| **libratim** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | libratim 1 |
+| **libratim** (LE-7, Du Cange : LIBRATIM) | ADV | — | 1 |  |  |  |  |  | libratim 1 |
 | **libratio** | NOUN | `L040303` | 1 |  |  |  |  |  | libratio 1 |
 | **libro** | VERB | `L040314` | 13 | libro 7 | libro 1 |  |  |  | libro 5 |
 | **Liburna** | NOUN | `L040321` | 1 | liburna 1 |  |  |  |  |  |
@@ -360,7 +360,7 @@
 | **Libys** | ADJ | `L040339` | 1 | libys 1 |  |  |  |  |  |
 | **liccetum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | liccetum 1 |  |
 | **licentia** | NOUN | `L040352` | 66 | licentia 2 | licentia 4 | licentia 3 |  | licentia 53 | licentia 4 |
-| **licentio** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | licentio 2 |
+| **licentio** (LE-7, Du Cange : LICENTIRE) | VERB | — | 2 |  |  |  |  |  | licentio 2 |
 | **liceo** | VERB | `L040357` | 5 |  |  | liceo 5 |  |  |  |
 | **liceor** | VERB | `L040358` | 3 |  |  | liceor 2 |  |  | liceor 1 |
 | **licet** | VERB | `L040363` | 185 | licet 28 | licet 14 | licet 87 | licet 14 | licet 24 | licet 18 |
@@ -459,13 +459,12 @@
 | **Liutpertus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Liutpertus 6 |  |
 | **Liutprandus** (LX-8, hors Vocabularium) | PROPN | — | 20 |  |  |  |  | Liutprandus 20 |  |
 | **lixa** | NOUN | `L040826,L040827` | 1 | lixa 1 |  |  |  |  |  |
-| **lo** (LX-8, hors Vocabularium) | X | — | 11 |  |  |  |  |  | lo 11 |
 | **localis** | ADJ | `L040842` | 40 |  |  |  | localis 38 |  | localis 2 |
 | **localiter** | ADV | `L040844` | 8 |  |  |  | localiter 8 |  |  |
 | **locatio** | NOUN | `L040852` | 2 |  |  | locatio 2 |  |  |  |
-| **lociseruator** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  |  | lociseruator 4 |  |
+| **lociseruator** (LE-7, Du Cange : LOCISERVATOR) | NOUN | — | 4 |  |  |  |  | lociseruator 4 |  |
 | **loco** | VERB | `L040860` | 20 | loco 4 |  | loco 13 | loco 1 |  | loco 2 |
-| **locopositus** (LX-8, hors Vocabularium) | NOUN | — | 16 |  |  |  |  | locopositus 16 |  |
+| **locopositus** (LE-7, Du Cange : LOCOPOSITUS) | NOUN | — | 16 |  |  |  |  | locopositus 16 |  |
 | **Locrus** | NOUN | `L040864` | 1 |  |  | Locri 1 |  |  |  |
 | **loculus** | NOUN | `L040869` | 2 |  |  | loculus 2 |  |  |  |
 | **locum** (LX-8, hors Vocabularium) | NOUN | — | 175 |  | locum 6 | locum 4 |  | locum 165 |  |
@@ -475,6 +474,7 @@
 | **locus** | NOUN | `L040878` | 1911 | locus 61 | locus 39 | locus 428 | locus 210 | locus 1136 | locus 37 |
 | **locusta** | NOUN | `L040881` | 8 |  |  | locusta 8 |  |  |  |
 | **locutio** | NOUN | `L040883` | 47 |  |  | locutio 1 | locutio 15 |  | locutio 31 |
+| **lo** (LE-7, Du Cange : LO) | X | — | 11 |  |  |  |  |  | lo 11 |
 | **logicalis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | logicalis 1 |
 | **logicus** | ADJ | `L040906` | 2 |  |  |  | logicus 2 |  |  |
 | **logicus** | NOUN | `L040906` | 1 |  |  |  |  |  | logicus 1 |
@@ -511,14 +511,14 @@
 | **lucanus** | ADJ | `L041061` | 270 |  |  |  |  | lucanus 270 |  |
 | **Lucas** | ADJ | `L041067` | 14 |  |  |  | lucas 14 |  |  |
 | **Lucas** | PROPN | `L041067` | 22 |  |  | Lucas 2 | lucas 11 |  | lucas 9 |
-| **lucca** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | lucca 1 |
+| **lucca** (LE-7, Du Cange : LUCCA) | X | — | 1 |  |  |  |  |  | lucca 1 |
 | **Lucceius** | NOUN | `L041069` | 1 |  |  | Lucceius 1 |  |  |  |
 | **Lucceius** | PROPN | `L041069` | 9 |  |  | Lucceius 9 |  |  |  |
 | **Lucensis** | ADJ | `L041076` | 101 |  |  |  |  | lucensis 99 | lucensis 2 |
 | **Lucensis** | PROPN | `L041076` | 3 |  |  |  |  | lucensis 3 |  |
 | **luceo** | VERB | `L041080` | 32 | luceo 1 | luceo 2 | luceo 16 | luceo 13 |  |  |
 | **Luceria** | PROPN | `L041082` | 5 |  |  | Luceria 5 |  |  |  |
-| **Lucerius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lucerius 1 |  |
+| **Lucerius** (LE-7, Du Cange : LUCERIUS) | PROPN | — | 1 |  |  |  |  | Lucerius 1 |  |
 | **lucerna** | NOUN | `L041085` | 19 |  | lucerna 5 | lucerna 14 |  |  |  |
 | **lucesco** | VERB | `L041094` | 2 |  |  | lucesco 2 |  |  |  |
 | **Lucia** | PROPN | `L041097` | 4 |  |  |  |  | Lucia 4 |  |
@@ -593,7 +593,7 @@
 | **Lupercalis** | PROPN | `L041313` | 1 |  | Lupercalis 1 |  |  |  |  |
 | **Lupicinus** | PROPN | `L041318` | 1 |  |  |  |  | Lupicinus 1 |  |
 | **lupinus** | NOUN | `L041325` | 7 |  |  | lupinus 5, lupinum 2 |  |  |  |
-| **Lupulus** (LX-8, hors Vocabularium) | PROPN | — | 11 |  |  |  |  | Lupulus 11 |  |
+| **Lupulus** (LE-7, Du Cange : LUPULUS) | PROPN | — | 11 |  |  |  |  | Lupulus 11 |  |
 | **Lupus** | PROPN | `L041330` | 117 |  |  |  |  | lupus 117 |  |
 | **lupus** | NOUN | `L041331` | 22 | lupus 1 | lupus 8 | lupus 7 | lupus 6 |  |  |
 | **Lurco** | PROPN | `L041334` | 1 |  |  | Lurco 1 |  |  |  |

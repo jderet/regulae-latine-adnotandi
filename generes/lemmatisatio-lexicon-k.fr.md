@@ -12,4 +12,4 @@
 | **kaliunias** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  | Kal.Iunias 1 |  |  |  |
 | **kalmaias** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  | Kal.Maias 1, KalMaias 1 |  |  |  |
 | **Karolus** | PROPN | `L038698` | 1 |  |  |  |  |  | karolus 1 |
-| **ke** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | ke 1 |
+| **ke** (LE-7, Du Cange : KE) | X | — | 1 |  |  |  |  |  | ke 1 |

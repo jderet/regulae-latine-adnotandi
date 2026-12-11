@@ -15,6 +15,11 @@
 
     **LE-6. Mots nouveaux.** Un mot médiéval ou scolastique absent du Vocabularium (*petia*, *scabinus*, *curtis*, *intelligibilis*, *causo*, *sensitivus*, *quidditas*, *haecceitas*) : forme de citation reconstruite selon LX-8, graphie normalisée par LG-2 (v/j), sans `Lemme=`, `Doute=lemme_hors_vocabularium`.
 
-    **LE-7. Du Cange.** Pour un mot de LE-6 qui a une vedette dans le *Glossarium mediae et infimae latinitatis* de Du Cange, le lemme est cette vedette, dans la graphie de LX-3, avec `DuCange=` en MISC. Le Du Cange ne sert jamais pour un mot que le Vocabularium connaît.
+    **LE-7. Du Cange.** Pour un mot que le Vocabularium n'a pas, on cherche sa forme de citation dans le *Glossarium mediae et infimae latinitatis* de Du Cange (base `DuCange_-_Glossarium_mediae_et_infimae_latinitatis_2.fdb`, 86 613 vedettes d'un seul mot). La recherche se fait sur la clé (u/i, sans casse ni ponctuation). Les verbes sont cherchés à l'infinitif, puisque le Du Cange les donne ainsi : *-o* ⇒ *-are*, *-ere*, *-ari* ; *-eo* ⇒ *-ere*, *-eri* ; *-io* ⇒ *-ire*, *-ere*, *-iri* ; *-or* ⇒ *-ari*, *-i*, *-eri*, dans cet ordre.
+
+    - Si le mot y est, le lemme reste la forme de citation construite par LX-8 (*causo*, et non *causare*) : les vedettes du Du Cange sont en capitales, elles ne disent rien de u/v ni de i/j, et elles donnent les verbes à l'infinitif. On écrit en MISC `DuCange=` suivi de la vedette, sans virgule et avec le numéro d'exposant (`DuCange=PETIA`, `DuCange=CAUSARE`, `DuCange=LIBELLARIUS2`), et pas de `Doute=`. Si plusieurs vedettes ont la même clé, on prend la première dans l'ordre du dictionnaire.
+    - Si le mot n'y est pas, il garde `Doute=lemme_hors_vocabularium` (LX-8).
+
+    Le Du Cange ne sert jamais pour un mot que le Vocabularium connaît (LX-2). Sur les six treebanks, il rattache 4 906 occurrences ; il en reste 20 443 hors des deux lexiques (*suprascriptus*, *scabinus*, noms germaniques).
 
     **LE-8. Mot illisible ou lacune.** Un mot coupé par une lacune ou illisible (*[...]us*) : lemme `_`, `X`, `Doute=lacune`.

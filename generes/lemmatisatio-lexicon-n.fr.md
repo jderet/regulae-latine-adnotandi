@@ -2,7 +2,6 @@
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
-| **n** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | n 2 |
 | **Naasson** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  | Naasson 3 |  |  |  |
 | **Nabathaeus** | ADJ | `L045804` | 1 | nabathaeus 1 |  |  |  |  |  |
 | **Nabuchodonosor** | NOUN | `L045814` | 1 |  |  |  | nabuchodonosor 1 |  |  |
@@ -44,7 +43,7 @@
 | **nasus** | PROPN | `L045979` | 1 |  |  |  |  | Nasus 1 |  |
 | **nata** | NOUN | `L045982` | 14 | nata 12 | nata 2 |  |  |  |  |
 | **natales** | NOUN | `L045989` | 1 | natales 1 |  |  |  |  |  |
-| **Natalia** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Natalia 2 |  |
+| **Natalia** (LE-7, Du Cange : NATALIA) | PROPN | — | 2 |  |  |  |  | Natalia 2 |  |
 | **Natalis** | PROPN | `L045993` | 40 |  |  |  |  | Natalis 40 |  |
 | **natalis** | ADJ | `L045994` | 5 | natalis 1 | natalis 1 | natalis 3 |  |  |  |
 | **natalis** | NOUN | `L045995` | 16 | natalis 1 | natalis 1 | natalis 3 |  | natalis 11 |  |
@@ -67,7 +66,7 @@
 | **naturaliter** | ADV | `L046033` | 259 |  |  | naturaliter 2 | naturaliter 245 |  | naturaliter 12 |
 | **naturans** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | naturans 1 |
 | **naturatus** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  |  | naturatus 2 |  |  |
-| **naturo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | naturo 1 |
+| **naturo** (LE-7, Du Cange : NATURARE) | VERB | — | 1 |  |  |  |  |  | naturo 1 |
 | **natus** | ADJ | `L046036` | 2 |  | natus 2 |  |  |  |  |
 | **natus** | ADV | `L046036,L046037,L046039` | 5 |  |  | natu 5 |  |  |  |
 | **natus** | NOUN | `L046037,L046039` | 70 | natus 62, natu 1 | natus 3 | natus 3 |  |  | natus 1 |
@@ -99,6 +98,7 @@
 | **Nazareth** | PROPN | `L046164` | 12 |  |  | Nazareth 12 |  |  |  |
 | **Nazareus** | NOUN | `L046165` | 1 |  |  | Nazareus 1 |  |  |  |
 | **Nazarius** | PROPN | `L046166` | 7 |  |  |  |  | Nazarius 7 |  |
+| **n** (LE-7, Du Cange : N) | X | — | 2 |  |  |  |  |  | n 2 |
 | **ne** | ADV | `L046169,L046171` | 1030 |  | ne 99 | ne 931 |  |  |  |
 | **ne** | INTJ | `L046169,L046171` | 1 |  | ne 1 |  |  |  |  |
 | **ne** | PART | `L046169,L046171` | 118 | ne 56 | ne 3 |  | ne 1 | ne 28 | ne 30 |
@@ -121,7 +121,7 @@
 | **necesse** | ADV | `L046227` | 31 |  |  | necesse 31 |  |  |  |
 | **necesseesse** (LX-8, hors Vocabularium) | NOUN | — | 35 |  |  |  | necesse-esse 35 |  |  |
 | **necessitas** | NOUN | `L046228` | 477 | necessitas 1 | necessitas 1 | necessitas 25 | necessitas 434 | necessitas 2 | necessitas 14 |
-| **necessito** (LX-8, hors Vocabularium) | VERB | — | 7 |  |  |  | necessito 4 |  | necessito 3 |
+| **necessito** (LE-7, Du Cange : NECESSITARE) | VERB | — | 7 |  |  |  | necessito 4 |  | necessito 3 |
 | **necessitudo** | NOUN | `L046229` | 5 |  | necessitudo 3 | necessitudo 2 |  |  |  |
 | **necnon** | ADV | `L046236` | 2 |  |  |  | necnon 2 |  |  |
 | **necnon** | CCONJ | `L046236` | 15 |  |  |  | necnon 1 | necnon 11 | necnon 3 |
@@ -184,8 +184,8 @@
 | **nequitia** | NOUN | `L046478` | 13 | nequitia 2 | nequitia 3 | nequitia 8 |  |  |  |
 | **Nereis** | PROPN | `L046486,L046487,L046488` | 1 | nereis 1 |  |  |  |  |  |
 | **Nereus** | PROPN | `L046493` | 6 | nereus 2 | Nereus 1 | Nereus 1 |  |  | nereus 2 |
-| **Neri** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Neri 1 |  |  |  |
 | **Nerianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Nerianum 1 |  |
+| **Neri** (LE-7, Du Cange : NERI) | PROPN | — | 1 |  |  | Neri 1 |  |  |  |
 | **Nero** | PROPN | `L046509` | 9 | nero 1 | Nero 8 |  |  |  |  |
 | **Nerthus** | PROPN | `L046517` | 1 | nerthus 1 |  |  |  |  |  |
 | **nervicus** | ADJ | `L046530` | 1 |  |  | Nervicus 1 |  |  |  |
@@ -288,7 +288,7 @@
 | **nocte** | ADV | `L046897` | 9 |  |  | noctu 9 |  |  |  |
 | **noctivagus** | ADJ | `L046908` | 1 | noctiuagus 1 |  |  |  |  |  |
 | **noctua** | NOUN | `L046912` | 8 |  | noctua 1 | noctua 2 | noctua 5 |  |  |
-| **nocturna** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | nocturna 1 |  |  |  |  |
+| **nocturna** (LE-7, Du Cange : NOCTURNA) | NOUN | — | 1 |  | nocturna 1 |  |  |  |  |
 | **nocturnus** | ADJ | `L046920` | 6 | nocturnus 1 | nocturnus 2 | nocturnus 3 |  |  |  |
 | **nocumentum** | NOUN | `L046923` | 12 |  |  |  | nocumentum 12 |  |  |
 | **nodosus** | ADJ | `L046937` | 3 | nodosus 1 |  | nodosus 1 |  |  | nodosus 1 |
@@ -303,7 +303,7 @@
 | **nomenclator** | NOUN | `L046976` | 1 |  |  | nomenclator 1 |  |  |  |
 | **nominatim** | ADV | `L046989` | 11 |  | nominatim 1 | nominatim 10 |  |  |  |
 | **nominatio** | NOUN | `L046990` | 2 |  |  |  | nominatio 2 |  |  |
-| **nominative** (LX-8, hors Vocabularium) | ADV | — | 4 |  |  |  |  | nominatiue 4 |  |
+| **nominative** (LE-7, Du Cange : NOMINATIVE) | ADV | — | 4 |  |  |  |  | nominatiue 4 |  |
 | **nomino** | VERB | `L046998` | 133 | nomino 2 | nomino 5 | nomino 17 | nomino 79 | nomino 23 | nomino 7 |
 | **nomisma** | NOUN | `L047001` | 1 |  |  | nomisma 1 |  |  |  |
 | **non** | ADV | `L047006` | 2733 |  |  | non 2729, Non. 4 |  |  |  |
@@ -361,7 +361,7 @@
 | **Notus** | PROPN | `L047141` | 5 | notus 2 | Notus 2 |  |  |  | notus 1 |
 | **notus** | ADJ | `L047142` | 121 | notus 18 | notus 3 | notus 38 | notus 52 | notus 2 | notus 8 |
 | **nou** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  | Nov. 1 |  |  |  |
-| **Nova** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Noua 2 |  |
+| **Nova** (LE-7, Du Cange : NOVA) | PROPN | — | 2 |  |  |  |  | Noua 2 |  |
 | **novalis** | NOUN | `L047152` | 2 |  |  | novalis 2 |  |  |  |
 | **novatianus** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | nouatianus 2 |  |  |
 | **novella** | X | `L047168` | 1 |  |  |  |  |  | nouella 1 |

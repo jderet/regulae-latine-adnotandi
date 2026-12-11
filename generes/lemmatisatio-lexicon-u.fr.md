@@ -2,7 +2,6 @@
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
-| **va** (LX-8, hors Vocabularium) | INTJ | — | 1 |  |  | va 1 |  |  |  |
 | **vacatio** | NOUN | `L073380` | 5 |  |  | vacatio 2 | uacatio 3 |  |  |
 | **vacca** | NOUN | `L073383` | 3 | uacca 1 | vacca 1 |  |  | uacca 1 |  |
 | **Vaccula** | PROPN | `L073390` | 20 |  |  |  |  | Vaccula 20 |  |
@@ -15,6 +14,7 @@
 | **vadianus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | uadianus 1 |  |  |
 | **vadisianus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | uadisianus 1 |  |
 | **vado** | VERB | `L073425,L073426` | 120 | uado 7 | vado 2 | vado 97 | uado 11 |  | uado 3 |
+| **va** (LE-7, Du Cange : VA) | INTJ | — | 1 |  |  | va 1 |  |  |  |
 | **vadum** | NOUN | `L073430` | 23 | uadum 13 | vadum 2 | vadum 8 |  |  |  |
 | **vae** | ADV | `L073432` | 1 |  |  |  | uae 1 |  |  |
 | **vae** | INTJ | `L073432` | 49 |  | vae 3 | vae 46 |  |  |  |
@@ -58,7 +58,7 @@
 | **vaniloquium** | NOUN | `L073559` | 1 |  |  |  | uaniloquium 1 |  |  |
 | **vaniloquus** | ADJ | `L073560` | 1 |  |  | vaniloquus 1 |  |  |  |
 | **vanitas** | NOUN | `L073561` | 8 |  |  | vanitas 4 | uanitas 3 |  | uanitas 1 |
-| **vanito** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | uanito 1 |
+| **vanito** (LE-7, Du Cange : VANITARE) | VERB | — | 1 |  |  |  |  |  | uanito 1 |
 | **vanum** | NOUN | `L073571` | 2 | uanum 1 | vanum 1 |  |  |  |  |
 | **vanus** | ADJ | `L073572` | 38 | uanus 3 | vanus 3 | vanus 5 | uanus 24 |  | uanus 3 |
 | **Vaparus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Vaparus 1 |  |
@@ -82,8 +82,8 @@
 | **vas** | NOUN | `L073665,L073666` | 30 | uas 1 |  | vas 23 | uas 6 |  |  |
 | **Vasco** | NOUN | `L073677` | 1 |  |  |  |  |  | uasco 1 |
 | **vasculum** | NOUN | `L073682` | 6 |  |  | vasculum 4 |  |  | uasculum 2 |
-| **vassallus** (LX-8, hors Vocabularium) | NOUN | — | 6 |  |  |  |  | uassallus 6 |  |
-| **vassus** (LX-8, hors Vocabularium) | NOUN | — | 20 |  |  |  |  | uassus 20 |  |
+| **vassallus** (LE-7, Du Cange : VASSALLUS) | NOUN | — | 6 |  |  |  |  | uassallus 6 |  |
+| **vassus** (LE-7, Du Cange : VASSUS) | NOUN | — | 20 |  |  |  |  | uassus 20 |  |
 | **vastitas** | NOUN | `L073700` | 2 | uastitas 1 | vastitas 1 |  |  |  |  |
 | **vasto** | VERB | `L073705` | 16 | uasto 1 | vasto 6 | vasto 9 |  |  |  |
 | **vastus** | ADJ | `L073708` | 24 | uastus 19 | vastus 2 | vastus 2 |  |  | uastus 1 |
@@ -177,7 +177,7 @@
 | **Veneriusulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Veneriusulus 1 |  |
 | **venero** | VERB | `L074035` | 1 |  |  |  |  |  | uenero 1 |
 | **veneror** | VERB | `L074036` | 14 | ueneror 6 |  |  | ueneror 2 |  | ueneror 6 |
-| **Venerus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Venerus 2 |  |
+| **Venerus** (LE-7, Du Cange : VENERUS) | PROPN | — | 2 |  |  |  |  | Venerus 2 |  |
 | **venethi** (LX-8, hors Vocabularium) | NOUN | — | 2 | uenethi 2 |  |  |  |  |  |
 | **Venetia** | PROPN | `L074043` | 1 |  |  | Venetia 1 |  |  |  |
 | **Venetiae** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | uenetiae 1 |
@@ -189,7 +189,7 @@
 | **venialis** | NOUN | `L074057` | 1 |  |  |  | uenialis 1 |  |  |
 | **venialiter** | ADV | `L074058` | 3 |  |  |  | uenialiter 3 |  |  |
 | **venio** | VERB | `L074063` | 1471 | uenio 45 | venio 59 | venio 974 | uenio 86 | uenio 273 | uenio 34 |
-| **venire** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | uenire 1 |
+| **venire** (LE-7, Du Cange : VENIRE) | X | — | 1 |  |  |  |  |  | uenire 1 |
 | **venirent** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | venirent 1 |  |  |  |
 | **Vennonius** | PROPN | `L074069` | 1 |  |  | Vennonius 1 |  |  |  |
 | **venor** | VERB | `L074070` | 16 |  | venor 1 | venor 2 |  |  | uenor 13 |
@@ -338,7 +338,7 @@
 | **vicarius** | ADJ | `L074715` | 1 |  |  |  |  |  | uicarius 1 |
 | **vicarius** | NOUN | `L074716` | 24 |  |  |  |  |  | uicarius 24 |
 | **vicatim** | ADV | `L074717,L074718` | 2 |  | vicatim 1 | vicatim 1 |  |  |  |
-| **vicecomes** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | uicecomes 2 |  |
+| **vicecomes** (LE-7, Du Cange : VICECOMES) | NOUN | — | 2 |  |  |  |  | uicecomes 2 |  |
 | **vicedominus** | NOUN | `L074719` | 46 |  |  |  |  | uicedominus 46 |  |
 | **vicedomus** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | uicedomus 2 |  |
 | **vicem** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  | vicem 1 |  |  |  |
@@ -383,7 +383,7 @@
 | **vieo** | VERB | `L074828` | 1 |  |  |  |  |  | uieo 1 |
 | **vif** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | uif 1 |
 | **viganatio** (LX-8, hors Vocabularium) | NOUN | — | 6 |  |  |  |  | uiganatio 6 |  |
-| **viganeum** (LX-8, hors Vocabularium) | NOUN | — | 52 |  |  |  |  | uiganeum 52 |  |
+| **viganeum** (LE-7, Du Cange : VIGANEUM) | NOUN | — | 52 |  |  |  |  | uiganeum 52 |  |
 | **vigentinus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | uigentinus 1 |
 | **vigeo** | VERB | `L074834` | 9 | uigeo 1 |  | vigeo 2 | uigeo 3 |  | uigeo 3 |
 | **vigesimusquartus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | uigesimusquartus 1 |  |  |
@@ -466,8 +466,8 @@
 | **virens** | ADJ | `L075054` | 4 | uirens 4 |  |  |  |  |  |
 | **vireo** | VERB | `L075056` | 5 | uireo 3 | vireo 1 |  | uireo 1 |  |  |
 | **virga** | NOUN | `L075060` | 20 | uirga 1 | virga 2 | virga 15 | uirga 2 |  |  |
-| **Virgareum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | uirgareum 1 |  |
-| **virgareum** (LX-8, hors Vocabularium) | NOUN | — | 211 |  |  |  |  | uirgareum 211 |  |
+| **Virgareum** (LE-7, Du Cange : VIRGAREUM) | PROPN | — | 1 |  |  |  |  | uirgareum 1 |  |
+| **virgareum** (LE-7, Du Cange : VIRGAREUM) | NOUN | — | 211 |  |  |  |  | uirgareum 211 |  |
 | **virgifer** | NOUN | `L075069` | 1 |  |  |  |  |  | uirgifer 1 |
 | **virginalis** | ADJ | `L075075` | 1 |  |  |  | uirginalis 1 |  |  |
 | **virgineus** | ADJ | `L075079` | 3 | uirgineus 3 |  |  |  |  |  |
@@ -492,7 +492,7 @@
 | **virtualis** (LX-8, hors Vocabularium) | ADJ | — | 5 |  |  |  | uirtualis 4 |  | uirtualis 1 |
 | **virtualiter** (LX-8, hors Vocabularium) | ADV | — | 3 |  |  |  | uirtualiter 3 |  |  |
 | **virtuo** (LX-8, hors Vocabularium) | VERB | — | 5 |  |  |  |  |  | uirtuo 5 |
-| **virtuose** (LX-8, hors Vocabularium) | ADV | — | 8 |  |  |  | uirtuose 3 |  | uirtuose 5 |
+| **virtuose** (LE-7, Du Cange : VIRTUOSE) | ADV | — | 8 |  |  |  | uirtuose 3 |  | uirtuose 5 |
 | **virtuosus** | ADJ | `L075145` | 35 |  |  |  | uirtuosus 35 |  |  |
 | **virtuosus** | NOUN | `L075145` | 2 |  |  |  | uirtuosus 2 |  |  |
 | **virtus** | NOUN | `L075146` | 1766 | uirtus 34 | virtus 20 | virtus 174 | uirtus 1453 | uirtus 5 | uirtus 80 |
@@ -511,7 +511,7 @@
 | **visio** | NOUN | `L075187` | 162 |  |  | visio 13 | uisio 148 |  | uisio 1 |
 | **visitatio** | NOUN | `L075189` | 1 |  |  | visitatio 1 |  |  |  |
 | **visito** | VERB | `L075191` | 11 |  |  | visito 8 | uisito 1 |  | uisito 2 |
-| **visivus** (LX-8, hors Vocabularium) | ADJ | — | 11 |  |  |  | uisiuus 11 |  |  |
+| **visivus** (LE-7, Du Cange : VISIVUS) | ADJ | — | 11 |  |  |  | uisiuus 11 |  |  |
 | **viso** | VERB | `L075193` | 12 | uiso 2 | viso 1 | viso 6 |  |  | uiso 3 |
 | **visum** | NOUN | `L075209` | 2 |  |  | visum 2 |  |  |  |
 | **visus** | NOUN | `L075211` | 87 | uisus 8 |  | visus 8 | uisus 70 |  | uisus 1 |
@@ -535,7 +535,7 @@
 | **Vitulus** | PROPN | `L075300` | 1 |  |  |  |  | Vitulus 1 |  |
 | **vitulus** | NOUN | `L075301` | 9 |  | vitulus 1 | vitulus 8 |  |  |  |
 | **vituperabilis** | ADJ | `L075303` | 2 |  |  |  | uituperabilis 2 |  |  |
-| **vituperium** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | uituperium 1 |  |  |
+| **vituperium** (LE-7, Du Cange : VITUPERIUM) | NOUN | — | 1 |  |  |  | uituperium 1 |  |  |
 | **vitupero** | VERB | `L075308` | 10 |  |  | vitupero 6 | uitupero 4 |  |  |
 | **Viturium** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Viturium 3 |  |
 | **vitus** | PROPN | `L075310` | 17 |  |  |  |  | Vitus 17 |  |
@@ -711,7 +711,7 @@
 | **vorax** | ADJ | `L075912` | 1 |  |  | vorax 1 |  |  |  |
 | **voro** | VERB | `L075914` | 1 |  |  | voro 1 |  |  |  |
 | **vos** | PRON | `L075918` | 2502 | uos 13 |  | vos 1364, vester 6 | uos 94 | uos 1021 | uos 4 |
-| **votivum** (LX-8, hors Vocabularium) | NOUN | — | 1 | uotiuum 1 |  |  |  |  |  |
+| **votivum** (LE-7, Du Cange : VOTIVUM) | NOUN | — | 1 | uotiuum 1 |  |  |  |  |  |
 | **votivus** | ADJ | `L075930` | 7 | uotiuus 4 |  | votivus 1 |  |  | uotiuus 2 |
 | **voto** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | uoto 1 |
 | **votum** | NOUN | `L075932` | 38 | uotum 20 | votum 8 | votum 6 |  |  | uotum 4 |
@@ -754,7 +754,7 @@
 | **usipi** (LX-8, hors Vocabularium) | NOUN | — | 1 | usipi 1 |  |  |  |  |  |
 | **usitatus** | ADJ | `L076100` | 1 | usitatus 1 |  |  |  |  |  |
 | **usitile** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | usitile 2 |  |
-| **usito** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | usito 1 |
+| **usito** (LE-7, Du Cange : USITARE) | VERB | — | 1 |  |  |  |  |  | usito 1 |
 | **uspiam** | ADV | `L076104` | 1 |  |  | uspiam 1 |  |  |  |
 | **usquam** | ADV | `L076105` | 6 | usquam 3 | usquam 2 | usquam 1 |  |  |  |
 | **usque** | ADP | `L076106` | 140 | usque 5 |  |  | usque 88 | usque 29 | usque 18 |
@@ -762,7 +762,7 @@
 | **usquequaque** | ADV | `L076108` | 2 |  |  |  | usquequaque 2 |  |  |
 | **usquequo** (LX-8, hors Vocabularium) | ADV | — | 4 |  |  | usquequo 3 |  |  | usquequo 1 |
 | **ustio** | NOUN | `L076115` | 1 |  |  |  | ustio 1 |  |  |
-| **usufructuo** (LX-8, hors Vocabularium) | VERB | — | 166 |  |  |  |  | usufructuo 166 |  |
+| **usufructuo** (LE-7, Du Cange : USUFRUCTUARE) | VERB | — | 166 |  |  |  |  | usufructuo 166 |  |
 | **usura** | NOUN | `L076136` | 6 | usura 1 |  | usura 5 |  |  |  |
 | **usurpatio** | NOUN | `L076142` | 1 |  |  |  |  |  | usurpatio 1 |
 | **usurpo** | VERB | `L076149` | 9 | usurpo 1 |  |  | usurpo 2 |  | usurpo 6 |

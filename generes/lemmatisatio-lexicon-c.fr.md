@@ -1,4 +1,4 @@
-1946 entrées.
+1947 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -88,7 +88,7 @@
 | **calefacio** | VERB | `L010665` | 70 |  | calefactus 1, calfacio 1 | calefacio 4, calefio 2 | calefacio 62 |  |  |
 | **calefactabilis** | ADJ | `L010666` | 1 |  |  |  | calefactibilis 1 |  |  |
 | **calefactio** | NOUN | `L010667` | 17 |  |  |  | calefactio 17 |  |  |
-| **calenda** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | calenda 1 |  |  |  |
+| **calenda** (LE-7, Du Cange : CALENDA) | NOUN | — | 1 |  |  | calenda 1 |  |  |  |
 | **calendar** (LX-8, hors Vocabularium) | ADV | — | 121 |  |  | calendar 121 |  |  |  |
 | **calendar** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | calendar 1 |  |  |  |
 | **calendarexpression** (LX-8, hors Vocabularium) | ADV | — | 10 |  |  | calendar.expression 10 |  |  |  |
@@ -126,12 +126,12 @@
 | **calx** | PROPN | `L010880,L010881` | 1 |  |  |  |  | Calx 1 |  |
 | **Calypso** | PROPN | `L010897` | 2 |  | Calypso 1 | Calypso 1 |  |  |  |
 | **cambiatio** (LX-8, hors Vocabularium) | NOUN | — | 5 |  |  |  |  | cambiatio 5 |  |
-| **cambium** (LX-8, hors Vocabularium) | NOUN | — | 31 |  |  |  |  | cambium 31 |  |
+| **cambium** (LE-7, Du Cange : CAMBIUM) | NOUN | — | 31 |  |  |  |  | cambium 31 |  |
 | **camella** | NOUN | `L010937` | 1 |  | camella 1 |  |  |  |  |
 | **camelus** | NOUN | `L010940` | 6 |  |  | camelus 6 |  |  |  |
 | **camera** | NOUN | `L010944` | 10 |  | camera 3 | camera 6 |  | camera 1 |  |
 | **Camillus** | PROPN | `L010969` | 4 |  |  | Camillus 2 |  |  | camillus 2 |
-| **caminata** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  | caminata 3 |  |
+| **caminata** (LE-7, Du Cange : CAMINATA) | NOUN | — | 3 |  |  |  |  | caminata 3 |  |
 | **caminus** | NOUN | `L010973` | 4 | caminus 1 |  | caminus 3 |  |  |  |
 | **Cammiana** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Cammiana 4 |  |
 | **Campanus** | ADJ | `L010998` | 5 |  |  | Campanus 5 |  |  |  |
@@ -139,7 +139,7 @@
 | **campester** | ADJ | `L011003` | 3 |  |  | campester 2, campestris 1 |  |  |  |
 | **campestria** | NOUN | `L011008` | 1 | campestria 1 |  |  |  |  |  |
 | **Campinula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Campinula 1 |  |
-| **Campora** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Campora 2 |  |
+| **Campora** (LE-7, Du Cange : CAMPORA) | PROPN | — | 2 |  |  |  |  | Campora 2 |  |
 | **campso** | VERB | `L011022` | 1 |  |  |  |  |  | campso 1 |
 | **campulus** | PROPN | `L011025` | 20 |  |  |  |  | Campulus 20 |  |
 | **Campus** | PROPN | `L011026` | 18 |  |  |  |  | campus 18 |  |
@@ -183,7 +183,7 @@
 | **canonicus** | ADJ | `L011219` | 17 |  |  |  | canonicus 4 | canonicus 13 |  |
 | **canorus** | ADJ | `L011235` | 5 | canorus 1 | canorus 2 |  |  |  | canorus 2 |
 | **Cantabri** | NOUN | `L011243` | 1 |  |  | Cantabri 1 |  |  |  |
-| **cantar** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | cantar 1 |
+| **cantar** (LE-7, Du Cange : CANTAR) | X | — | 1 |  |  |  |  |  | cantar 1 |
 | **cantarz** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | cantarz 1 |
 | **cantharis** | NOUN | `L011266` | 2 |  |  | cantharis 2 |  |  |  |
 | **canthus** | NOUN | `L011275` | 1 |  |  |  |  |  | canthus 1 |
@@ -229,7 +229,7 @@
 | **capitum** | NOUN | `L011407` | 1 |  |  | capitum 1 |  |  |  |
 | **Cappadocia** | PROPN | `L011422` | 8 |  |  | Cappadocia 8 |  |  |  |
 | **Cappella** (LX-8, hors Vocabularium) | PROPN | — | 8 |  |  |  |  | cappella 6, Cappella 2 |  |
-| **cappellanus** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  | cappellanus 3 |  |
+| **cappellanus** (LE-7, Du Cange : CAPPELLANUS) | NOUN | — | 3 |  |  |  |  | cappellanus 3 |  |
 | **Cappianum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cappianum 2 |  |
 | **capra** | NOUN | `L011431` | 6 |  |  | capra 2 |  | capra 2 | capra 2 |
 | **caprea** | NOUN | `L011443` | 2 |  | caprea 1 |  |  |  | caprea 1 |
@@ -268,7 +268,7 @@
 | **Caricinum** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Caricinum 5 |  |
 | **caries** | NOUN | `L011667` | 1 |  |  | caries 1 |  |  |  |
 | **carina** | NOUN | `L011671` | 3 |  | carina 1 | carina 2 |  |  |  |
-| **Cario** (LX-8, hors Vocabularium) | PROPN | — | 1 |  | Cario 1 |  |  |  |  |
+| **Cario** (LE-7, Du Cange : CARIO) | PROPN | — | 1 |  | Cario 1 |  |  |  |  |
 | **caritas** | NOUN | `L011690` | 181 |  | caritas 1 | caritas 60 | caritas 106 | caritas 1 | caritas 13 |
 | **Carlomannus** (LX-8, hors Vocabularium) | PROPN | — | 15 |  |  |  |  | Carlomannus 15 |  |
 | **Carmandus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Carmandus 1 |  |
@@ -282,7 +282,7 @@
 | **Carnutes** | NOUN | `L011762` | 6 |  |  | Carnutes 6 |  |  |  |
 | **caro** | NOUN | `L011764` | 352 |  | caro 2 | caro 116 | caro 233 |  | caro 1 |
 | **Carofine** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Carofine 3 |  |
-| **Carolus** (LX-8, hors Vocabularium) | PROPN | — | 223 |  |  |  |  | Carolus 221 | carolus 2 |
+| **Carolus** (LE-7, Du Cange : CAROLUS) | PROPN | — | 223 |  |  |  |  | Carolus 221 | carolus 2 |
 | **carpentarius** | NOUN | `L011781` | 1 |  |  |  | carpentarius 1 |  |  |
 | **carpo** | VERB | `L011800` | 13 | carpo 5 | carpo 4 | carpo 2 |  |  | carpo 2 |
 | **Carpus** | PROPN | `L011808,L011809` | 3 |  | Carpus 2 | Carpus 1 |  |  |  |
@@ -299,8 +299,8 @@
 | **casa** | PROPN | `L011890` | 2 |  |  |  |  | casa 2 |  |
 | **Casalactium** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Casalactium 2 |  |
 | **casalina** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | casalina 1 |  |
-| **Casalinus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | casalinus 1 |  |
-| **casalinus** (LX-8, hors Vocabularium) | NOUN | — | 40 |  |  |  |  | casalinus 40 |  |
+| **Casalinus** (LE-7, Du Cange : CASALINUS) | PROPN | — | 1 |  |  |  |  | casalinus 1 |  |
+| **casalinus** (LE-7, Du Cange : CASALINUS) | NOUN | — | 40 |  |  |  |  | casalinus 40 |  |
 | **casalis** | ADJ | `L011894` | 1 |  |  |  |  | casalis 1 |  |
 | **casalis** | PROPN | `L011894` | 10 |  |  |  |  | Casalis 10 |  |
 | **casarius** | ADJ | `L011902` | 2 |  |  |  |  | casarius 2 |  |
@@ -334,12 +334,12 @@
 | **Castanetulum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Castanetulum 1 |  |
 | **castanetum** | NOUN | `L012003` | 10 |  |  |  |  | castanetum 10 |  |
 | **caste** | ADV | `L012005` | 5 |  |  |  |  | caste 5 |  |
-| **Castella** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | castella 1 |
+| **Castella** (LE-7, Du Cange : CASTELLA) | PROPN | — | 1 |  |  |  |  |  | castella 1 |
 | **castellanus** | ADJ | `L012008` | 1 |  |  |  |  |  | castellanus 1 |
 | **Castellio** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Castellio 3 |  |
 | **castellum** | NOUN | `L012011` | 33 |  |  | castellum 33 |  |  |  |
 | **castellum** | PROPN | `L012011` | 5 |  |  |  |  | Castellum 3, castellum 2 |  |
-| **Casticus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Casticus 1 |  |  |  |
+| **Casticus** (LE-7, Du Cange : CASTICUS) | PROPN | — | 1 |  |  | Casticus 1 |  |  |  |
 | **castigatio** | NOUN | `L012021` | 3 |  |  | castigatio 3 |  |  |  |
 | **castigo** | VERB | `L012025` | 10 |  | castigo 1 | castigo 5 | castigo 3 |  | castigo 1 |
 | **castitas** | NOUN | `L012029` | 8 |  |  | castitas 3 | castitas 5 |  |  |
@@ -364,7 +364,7 @@
 | **Catamantaloedes** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Catamantaloedes 1 |  |  |  |
 | **cataphaga** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | cataphaga 1 |  |  |  |  |
 | **catechumenus** | NOUN | `L012180` | 1 |  |  |  | catechumenus 1 |  |  |
-| **catecizo** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  | catecizo 2 |  |  |  |
+| **catecizo** (LE-7, Du Cange : CATECIZARE) | VERB | — | 2 |  |  | catecizo 2 |  |  |  |
 | **categoricus** | ADJ | `L012182` | 1 |  |  |  | categoricus 1 |  |  |
 | **catellus** | NOUN | `L012185,L012186` | 4 |  | catella 2 | catellus 2 |  |  |  |
 | **catena** | NOUN | `L012187` | 23 | catena 7 | catena 2 | catena 14 |  |  |  |
@@ -384,7 +384,7 @@
 | **Caturix** | NOUN | `L012278` | 1 |  |  | Caturiges 1 |  |  |  |
 | **Catuvolcus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Catuvolcus 1 |  |  |  |
 | **Cavalcantis** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | caualcantis 1 |
-| **cavallarius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Cauallarius 1 |  |
+| **cavallarius** (LE-7, Du Cange : CAVALLARIUS) | ADJ | — | 1 |  |  |  |  | Cauallarius 1 |  |
 | **Cavarinus** | PROPN | `L012286` | 1 |  |  | Cavarinus 1 |  |  |  |
 | **Caucasus** | PROPN | `L012296` | 3 | caucasus 1 |  |  |  |  | caucasus 2 |
 | **cauda** | NOUN | `L012302` | 19 | cauda 4 | cauda 3 | cauda 6 |  |  | cauda 6 |
@@ -415,7 +415,7 @@
 | **causidicus** | NOUN | `L012412` | 2 |  | causidicus 2 |  |  |  |  |
 | **Causipertulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Causipertulus 1 |  |
 | **Causipertus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Causipertus 5 |  |
-| **causo** (LX-8, hors Vocabularium) | VERB | — | 315 |  |  |  | causo 305 |  | causo 10 |
+| **causo** (LE-7, Du Cange : CAUSARE) | VERB | — | 315 |  |  |  | causo 305 |  | causo 10 |
 | **causor** | VERB | `L012415` | 19 |  |  | causor 1 |  | causor 16 | causor 2 |
 | **Causualdus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Causualdus 7 |  |
 | **Causulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Causulus 1 |  |
@@ -433,7 +433,7 @@
 | **cedo** | VERB | `L012469,L012470` | 75 | cedo 20 | cedo 12 | cedo 17 | cedo 18 | cedo 1 | cedo 7 |
 | **Cedron** | PROPN | `L012477` | 1 |  |  | Cedron 1 |  |  |  |
 | **cedrus** | NOUN | `L012481` | 2 |  |  | cedrus 2 |  |  |  |
-| **cedula** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | cedula 1 |
+| **cedula** (LE-7, Du Cange : CEDULA2) | NOUN | — | 1 |  |  |  |  |  | cedula 1 |
 | **celator** | NOUN | `L012496` | 1 |  |  |  |  |  | celator 1 |
 | **celeber** | ADJ | `L012499` | 6 |  | celeber 4 |  | celeber 1 |  | celeber 1 |
 | **celebratio** | NOUN | `L012502` | 2 |  |  | celebratio 1 | celebratio 1 |  |  |
@@ -460,7 +460,7 @@
 | **cenam** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | cenam 1 |
 | **cenatio** | NOUN | `L012614` | 2 |  | cenatio 2 |  |  |  |  |
 | **Cenchreae** | PROPN | `L012622` | 1 |  |  | Cenchreae 1 |  |  |  |
-| **cenith** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  |  | cenith 2 |
+| **cenith** (LE-7, Du Cange : CENITH) | NOUN | — | 2 |  |  |  |  |  | cenith 2 |
 | **ceno** | VERB | `L012637` | 16 |  | ceno 5 | ceno 11 |  |  |  |
 | **censeo** | VERB | `L012647,L012648` | 32 |  | censeo 4 | censeo 20 | censeo 3 |  | censeo 5 |
 | **censor** | NOUN | `L012652` | 10 |  | censor 1 | censor 8 |  |  | censor 1 |
@@ -488,7 +488,7 @@
 | **cenula** | NOUN | `L012756` | 1 |  |  |  |  |  | cenula 1 |
 | **Ceos** | PROPN | `L012758` | 1 |  |  | Ceos 1 |  |  |  |
 | **Cephalus** | PROPN | `L012782` | 1 |  |  | Cephalus 1 |  |  |  |
-| **Cephas** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  | Cephas 7 |  |  |  |
+| **Cephas** (LE-7, Du Cange : CEPHAS) | PROPN | — | 7 |  |  | Cephas 7 |  |  |  |
 | **cephisidas** (LX-8, hors Vocabularium) | ADJ | — | 1 |  | Cephisidas 1 |  |  |  |  |
 | **cera** | NOUN | `L012817` | 13 |  | cera 1 | cera 2 | cera 6 | cera 3 | cera 1 |
 | **Ceramicus** | PROPN | `L012821` | 1 |  |  | Ceramicus 1 |  |  |  |
@@ -537,7 +537,7 @@
 | **Cerulianum** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Cerulianum 3 |  |
 | **cervus** | NOUN | `L013022` | 9 | ceruus 3 | cervus 4 | cervus 2 |  |  |  |
 | **ces** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | ces 1 |
-| **cespito** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | cespito 1 |
+| **cespito** (LE-7, Du Cange : CESPITARE) | VERB | — | 1 |  |  |  |  |  | cespito 1 |
 | **cessatio** | NOUN | `L013028` | 1 |  |  |  | cessatio 1 |  |  |
 | **cesso** | VERB | `L013037` | 71 | cesso 12 | cesso 5 | cesso 18 | cesso 33 |  | cesso 3 |
 | **Cestius** | PROPN | `L013042` | 1 |  |  | Cestius 1 |  |  |  |
@@ -621,6 +621,7 @@
 | **Chunula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Chunula 1 |  |
 | **Chunulus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Chunulus 5 |  |
 | **Chuza** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Chuza 1 |  |  |  |
+| **†cIↃ†** | NUM | — | 1 |  |  | mille 1 |  |  |  |
 | **cibaria** | NOUN | `L013615` | 1 |  | cibaria 1 |  |  |  |  |
 | **cibarium** | NOUN | `L013616` | 4 |  |  | cibarium 4 |  |  |  |
 | **cibo** | VERB | `L013623` | 2 |  |  | cibo 1 | cibo 1 |  |  |
@@ -683,7 +684,7 @@
 | **circitor** | NOUN | `L013881` | 1 |  | circumitor 1 |  |  |  |  |
 | **circuitus** | NOUN | `L013889` | 14 |  |  | circuitus 14 |  |  |  |
 | **circularis** | ADJ | `L013891` | 11 |  |  |  | circularis 6 |  | circularis 5 |
-| **circulariter** (LX-8, hors Vocabularium) | ADV | — | 4 |  |  |  | circulariter 3 |  | circulariter 1 |
+| **circulariter** (LE-7, Du Cange : CIRCULARITER) | ADV | — | 4 |  |  |  | circulariter 3 |  | circulariter 1 |
 | **circulatio** | NOUN | `L013893` | 12 |  |  |  | circulatio 10 |  | circulatio 2 |
 | **circulator** | NOUN | `L013894` | 1 |  | circulator 1 |  |  |  |  |
 | **Circuletum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Circuletum 1 |  |
@@ -731,7 +732,7 @@
 | **circus** | NOUN | `L014226` | 1 |  |  | circus 1 |  |  |  |
 | **Ciriciulum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ciriciulum 1 |  |
 | **Cirrhaeus** | ADJ | `L014233` | 1 | cirrhaeus 1 |  |  |  |  |  |
-| **Cirus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | cirus 1 |
+| **Cirus** (LE-7, Du Cange : CIRUS) | PROPN | — | 1 |  |  |  |  |  | cirus 1 |
 | **cis** | ADP | `L014241` | 2 |  |  | cis 2 |  |  |  |
 | **cis** | PROPN | `L014241` | 1 |  |  | Cis 1 |  |  |  |
 | **Cisalpinus** | ADJ | `L014242` | 1 |  |  | Cisalpinus 1 |  |  |  |
@@ -787,9 +788,9 @@
 | **clarzir** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | clarzir 1 |
 | **classicum** | NOUN | `L014434` | 1 | classicum 1 |  |  |  |  |  |
 | **classis** | NOUN | `L014437` | 27 | classis 14 | classis 2 | classis 10 |  |  | classis 1 |
-| **classus** (LX-8, hors Vocabularium) | NOUN | — | 7 |  |  |  |  | classus 7 |  |
+| **classus** (LE-7, Du Cange : CLASSUS) | NOUN | — | 7 |  |  |  |  | classus 7 |  |
 | **clava** | NOUN | `L014444` | 3 | claua 3 |  |  |  |  |  |
-| **clavaca** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | clauaca 2 |  |
+| **clavaca** (LE-7, Du Cange : CLAVACA) | NOUN | — | 2 |  |  |  |  | clauaca 2 |  |
 | **Claudia** | PROPN | `L014452` | 1 |  |  | Claudia 1 |  |  |  |
 | **claudicatio** | NOUN | `L014458` | 7 |  |  |  | claudicatio 7 |  |  |
 | **claudico** | VERB | `L014459` | 2 |  |  |  | claudico 2 |  |  |
@@ -831,7 +832,7 @@
 | **Clodianus** | ADJ | `L014644` | 5 |  |  | Clodianus 5 |  |  |  |
 | **Clodianus** | PROPN | `L014645` | 1 |  |  | Clodianus 1 |  |  |  |
 | **Cluvius** | ADJ | `L014713` | 1 |  |  | Cluvius 1 |  |  |  |
-| **clxxx** (LX-8, hors Vocabularium) | NUM | — | 1 |  |  |  |  |  | clxxx 1 |
+| **clxxx** | NUM | — | 1 |  |  |  |  |  | clxxx 1 |
 | **Clycops** (LX-8, hors Vocabularium) | PROPN | — | 1 |  | Clycops 1 |  |  |  |  |
 | **Clymene** | PROPN | `L014715` | 1 |  | Clymene 1 |  |  |  |  |
 | **Cn** (LX-8, hors Vocabularium) | PROPN | — | 1 |  | Cn 1 |  |  |  |  |
@@ -886,9 +887,9 @@
 | **coessentialis** | ADJ | `L014993` | 1 |  |  |  | coessentialis 1 |  |  |
 | **coexisto** (LX-8, hors Vocabularium) | VERB | — | 6 |  |  |  | coexisto 6 |  |  |
 | **Coffulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Coffulus 1 |  |
-| **cofinus** (LX-8, hors Vocabularium) | NOUN | — | 6 |  |  | cofinus 6 |  |  |  |
+| **cofinus** (LE-7, Du Cange : COFINUS) | NOUN | — | 6 |  |  | cofinus 6 |  |  |  |
 | **cogitatio** | NOUN | `L015014` | 58 | cogitatio 3 |  | cogitatio 34 | cogitatio 20 |  | cogitatio 1 |
-| **cogitativus** (LX-8, hors Vocabularium) | ADJ | — | 21 |  |  |  | cogitatiuus 21 |  |  |
+| **cogitativus** (LE-7, Du Cange : COGITATIVUS) | ADJ | — | 21 |  |  |  | cogitatiuus 21 |  |  |
 | **cogitatus** | ADJ | `L015018` | 1 |  |  | cogitatus 1 |  |  |  |
 | **cogito** | VERB | `L015019,L015020` | 141 | cogito 1 | cogito 8 | cogito 90 | cogito 39 | cogito 1 | cogito 2 |
 | **cognata** | NOUN | `L015021` | 2 |  |  |  |  | cognata 2 |  |
@@ -988,7 +989,7 @@
 | **comburo** | VERB | `L015478` | 21 |  | comburo 1 | comburo 12 | comburo 8 |  |  |
 | **combustibilis** (LX-8, hors Vocabularium) | ADJ | — | 3 |  |  |  | combustibilis 3 |  |  |
 | **combustio** | NOUN | `L015479` | 4 |  |  |  | combustio 4 |  |  |
-| **comedia** (LX-8, hors Vocabularium) | NOUN | — | 15 |  |  |  |  |  | comedia 15 |
+| **comedia** (LE-7, Du Cange : COMEDIA) | NOUN | — | 15 |  |  |  |  |  | comedia 15 |
 | **comedo** | VERB | `L015485` | 58 |  | comedo 8 | comedo 15 | comedo 32 |  | comedo 3 |
 | **Comensis** | ADJ | `L015489` | 1 |  |  | Comensis 1 |  |  |  |
 | **comes** | NOUN | `L015490` | 100 | comes 22 | comes 8 | comes 9 |  | comes 56 | comes 5 |
@@ -1004,13 +1005,13 @@
 | **comitatus** | NOUN | `L015523` | 14 | comitatus 5 | comitatus 1 | comitatus 3 |  | comitatus 5 |  |
 | **comiter** | ADV | `L015525` | 1 |  |  | comiter 1 |  |  |  |
 | **comitialis** | ADJ | `L015528` | 1 |  |  | comitialis 1 |  |  |  |
-| **comitissa** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  |  | comitissa 1 | comitissa 3 |
+| **comitissa** (LE-7, Du Cange : COMITISSA) | NOUN | — | 4 |  |  |  |  | comitissa 1 | comitissa 3 |
 | **comitium** | NOUN | `L015538` | 45 |  | comitium 6 | comitium 39 |  |  |  |
 | **comito** | VERB | `L015540` | 3 |  |  |  |  |  | comito 3 |
 | **comitor** | VERB | `L015541` | 20 | comitor 11 | comitor 1 | comitor 5 | comitor 2 |  | comitor 1 |
 | **commaculo** | VERB | `L015549` | 2 |  |  |  | commaculo 1 |  | commaculo 1 |
 | **commanduco** | VERB | `L015562` | 1 |  |  | commanduco 1 |  |  |  |
-| **commanentia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | commanentia 1 |  |  |
+| **commanentia** (LE-7, Du Cange : COMMANENTIA) | NOUN | — | 1 |  |  |  | commanentia 1 |  |  |
 | **commaneo** | VERB | `L015563` | 9 |  |  |  | commaneo 7 | commaneo 2 |  |
 | **commeatus** | NOUN | `L015590` | 14 |  |  | commeatus 14 |  |  |  |
 | **commemoratio** | NOUN | `L015600` | 8 |  |  | commemoratio 5 | commemoratio 2 | commemoratio 1 |  |
@@ -1075,7 +1076,7 @@
 | **compactus** | ADJ | `L015836,L015837` | 1 |  |  |  |  |  | compactus 1 |
 | **compages** | NOUN | `L015841` | 7 | compages 1 | compago 1 |  | compago 1 |  | compago 2, compages 2 |
 | **compagino** | VERB | `L015845` | 2 |  |  |  | compagino 2 |  |  |
-| **compago** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | compago 1 |  |  |  |
+| **compago** (LE-7, Du Cange : COMPAGO) | VERB | — | 1 |  |  | compago 1 |  |  |  |
 | **compar** | ADJ | `L015849` | 2 |  |  | compar 1 | compar 1 |  |  |
 | **comparabilis** | ADJ | `L015850` | 1 |  |  |  | comparabilis 1 |  |  |
 | **comparatio** | NOUN | `L015855,L015856` | 122 |  |  | comparatio 1 | comparatio 53 | comparatio 62 | comparatio 6 |
@@ -1143,14 +1144,14 @@
 | **conatus** | NOUN | `L016142` | 8 |  | conatus 2 | conatus 2 | conatus 4 |  |  |
 | **concaco** | VERB | `L016144` | 1 |  | concaco 1 |  |  |  |  |
 | **concallesco** | VERB | `L016153` | 1 |  |  | concallesco 1 |  |  |  |
-| **concambium** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  | concambium 3 |  |
+| **concambium** (LE-7, Du Cange : CONCAMBIUM) | NOUN | — | 3 |  |  |  |  | concambium 3 |  |
 | **concaptivus** | NOUN | `L016164` | 2 |  |  | concaptivus 2 |  |  |  |
 | **concatenatio** | NOUN | `L016169` | 2 |  |  |  |  |  | concatenatio 2 |
-| **concausa** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | concausa 1 |  |  |
+| **concausa** (LE-7, Du Cange : CONCAUSA) | NOUN | — | 1 |  |  |  | concausa 1 |  |  |
 | **concavus** | ADJ | `L016179` | 1 | concauus 1 |  |  |  |  |  |
 | **concedo** | VERB | `L016181` | 82 | concedo 7 | concedo 2 | concedo 27 | concedo 25 | concedo 6 | concedo 15 |
 | **concentricitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | concentricitas 1 |
-| **concentricus** (LX-8, hors Vocabularium) | ADJ | — | 6 |  |  |  |  |  | concentricus 6 |
+| **concentricus** (LE-7, Du Cange : CONCENTRICUS) | ADJ | — | 6 |  |  |  |  |  | concentricus 6 |
 | **concentus** | NOUN | `L016192` | 1 | concentus 1 |  |  |  |  |  |
 | **conceptio** | NOUN | `L016197` | 83 |  |  |  | conceptio 78 |  | conceptio 5 |
 | **conceptus** | NOUN | `L016205` | 6 | conceptus 1 |  |  | conceptus 3 |  | conceptus 2 |
@@ -1172,10 +1173,10 @@
 | **concito** | VERB | `L016297` | 16 | concito 3 | concito 3 | concito 9 |  |  | concito 1 |
 | **concivis** | NOUN | `L016302` | 1 |  |  |  |  |  | conciuis 1 |
 | **conclamo** | VERB | `L016308` | 5 | conclamo 1 | conclamo 1 | conclamo 2 |  |  | conclamo 1 |
-| **conclavis** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | conclauis 1 |
+| **conclavis** (LE-7, Du Cange : CONCLAVIS) | NOUN | — | 1 |  |  |  |  |  | conclauis 1 |
 | **concludo** | VERB | `L016317` | 108 |  |  | concludo 9 | concludo 91 |  | concludo 8 |
 | **conclusio** | NOUN | `L016319` | 63 |  |  |  | conclusio 48 |  | conclusio 15 |
-| **concomitantia** (LX-8, hors Vocabularium) | NOUN | — | 7 |  |  |  | concomitantia 7 |  |  |
+| **concomitantia** (LE-7, Du Cange : CONCOMITANTIA) | NOUN | — | 7 |  |  |  | concomitantia 7 |  |  |
 | **concomitor** | VERB | `L016336` | 9 |  |  |  | concomitor 8 |  | concomitor 1 |
 | **concoquo** | VERB | `L016338` | 1 |  | concoquo 1 |  |  |  |  |
 | **Concordia** | PROPN | `L016343` | 1 |  | Concordia 1 |  |  |  |  |
@@ -1224,7 +1225,7 @@
 | **condisco** | VERB | `L016513` | 1 | condisco 1 |  |  |  |  |  |
 | **conditio** | NOUN | `L016520,L016521` | 95 |  |  | conditio 1 | conditio 90 | conditio 1 | conditio 3 |
 | **conditionalis** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | conditionalis 1 |  |  |
-| **conditiono** (LX-8, hors Vocabularium) | VERB | — | 4 |  |  |  | conditiono 4 |  |  |
+| **conditiono** (LE-7, Du Cange : CONDITIONARE) | VERB | — | 4 |  |  |  | conditiono 4 |  |  |
 | **conditor** | NOUN | `L016527,L016528` | 9 | conditor 4 |  | conditor 1 | conditor 2 |  | conditor 2 |
 | **condivido** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | condiuido 1 |  |  |
 | **condo** | VERB | `L016539` | 44 | condo 10 | condo 5 | condo 8 | condo 18 | condo 1 | condo 2 |
@@ -1299,8 +1300,8 @@
 | **congruitas** | NOUN | `L016901` | 1 |  |  |  |  |  | congruitas 1 |
 | **congruo** | VERB | `L016902` | 35 | congruo 1 | congruo 1 | congruo 2 | congruo 31 |  |  |
 | **congruus** | ADJ | `L016904` | 21 |  |  |  | congruus 15 | congruus 3 | congruus 3 |
-| **coni** (LX-8, hors Vocabularium) | SCONJ | — | 2 |  | coni 2 |  |  |  |  |
 | **conicio** | VERB | `L016908` | 36 |  | conicio 5 | conicio 17, coicio 12 |  |  | conicio 2 |
+| **coni** (LE-7, Du Cange : CONI) | SCONJ | — | 2 |  | coni 2 |  |  |  |  |
 | **conjecto** | VERB | `L016914` | 1 |  |  |  | coniecto 1 |  |  |
 | **conjectura** | NOUN | `L016918` | 4 |  |  | coniectura 4 |  |  |  |
 | **conjecturalis** | ADJ | `L016920` | 1 |  |  |  | coniecturalis 1 |  |  |
@@ -1363,7 +1364,7 @@
 | **consequor** | VERB | `L017132` | 637 | consequor 1 | consequor 2 | consequor 45 | consequor 525 | consequor 1 | consequor 63 |
 | **consero** | VERB | `L017135,L017136` | 12 | consero 3 | consero 1 | consero 7 |  |  | consero 1 |
 | **conservatio** | NOUN | `L017143` | 49 |  |  | conservatio 2 | conseruatio 47 |  |  |
-| **conseruativus** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  |  | conseruatiuus 2 |  |  |
+| **conseruativus** (LE-7, Du Cange : CONSERVATIVUS) | ADJ | — | 2 |  |  |  | conseruatiuus 2 |  |  |
 | **conservator** | NOUN | `L017145` | 3 |  |  |  | conseruator 1 | conseruator 2 |  |
 | **conservatrix** | ADJ | `L017146` | 1 |  |  |  | conseruatrix 1 |  |  |
 | **conservo** | VERB | `L017148` | 347 |  | conservo 3 | conservo 34 | conseruo 109 | conseruo 198 | conseruo 3 |
@@ -1493,7 +1494,7 @@
 | **conticesco** | VERB | `L017568` | 2 |  | conticesco 1 | conticesco 1 |  |  |  |
 | **contignatio** | NOUN | `L017574` | 2 |  |  | contignatio 2 |  |  |  |
 | **contiguatio** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | contiguatio 2 |  |  |
-| **contiguitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | contiguitas 1 |
+| **contiguitas** (LE-7, Du Cange : CONTIGUITAS) | NOUN | — | 1 |  |  |  |  |  | contiguitas 1 |
 | **continens** | ADJ | `L017581` | 2 |  |  | continens 2 |  |  |  |
 | **continens** | NOUN | `L017582,L017583` | 7 |  |  | continens 7 |  |  |  |
 | **continenter** | ADV | `L017584` | 3 |  |  | continenter 3 |  |  |  |
@@ -1536,7 +1537,7 @@
 | **contristor** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | contristor 1 |  |  |  |
 | **contritio** | NOUN | `L017707` | 8 |  |  | contritio 1 | contritio 7 |  |  |
 | **Contro** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Contro 2 |  |
-| **contro** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  | contro 1 |  |
+| **contro** (LE-7, Du Cange : CONTRARE) | VERB | — | 1 |  |  |  |  | contro 1 |  |
 | **Contronensis** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Contronensis 3 |  |
 | **controversia** | NOUN | `L017711` | 10 |  | controversia 1 | controversia 9 |  |  |  |
 | **contubernalis** | NOUN | `L017721` | 3 |  | contubernalis 3 |  |  |  |  |
@@ -1591,7 +1592,7 @@
 | **cooperator** | NOUN | `L017892` | 3 |  |  | cooperator 2 | cooperator 1 |  |  |
 | **cooperio** | VERB | `L017895` | 18 |  |  | cooperio 9 |  | cooperio 9 |  |
 | **cooperor** | VERB | `L017896` | 15 |  |  | cooperor 3 | cooperor 12 |  |  |
-| **coordino** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | coordino 1 |  |  |
+| **coordino** (LE-7, Du Cange : COORDINARE) | VERB | — | 1 |  |  |  | coordino 1 |  |  |
 | **coorior** | VERB | `L017905` | 3 |  | coorior 1 | coorior 2 |  |  |  |
 | **copia** | NOUN | `L017919` | 130 | copia 1 | copia 20 | copia 108 | copia 1 |  |  |
 | **copiose** | ADV | `L017924` | 4 |  |  | copiose 3 | copiose 1 |  |  |
@@ -1610,7 +1611,7 @@
 | **coram** | ADP | `L018006` | 88 | coram 2 | coram 5 | coram 64 | coram 11 | coram 2 | coram 4 |
 | **coram** | ADV | `L018006` | 15 |  | coram 2 | coram 13 |  |  |  |
 | **Corazain** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Corazain 2 |  |  |  |
-| **corban** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | corban 1 |  |  |  |
+| **corban** (LE-7, Du Cange : CORBAN) | VERB | — | 1 |  |  | corban 1 |  |  |  |
 | **corbicula** | NOUN | `L018020` | 3 |  |  | corbicula 3 |  |  |  |
 | **corbis** | NOUN | `L018022` | 2 |  |  | corbis 2 |  |  |  |
 | **corbona** | NOUN | `L018026` | 1 |  |  | corbanas 1 |  |  |  |
@@ -1649,7 +1650,7 @@
 | **corporalis** | ADJ | `L018203` | 338 |  |  | corporalis 2 | corporalis 335 |  | corporalis 1 |
 | **corporalis** | NOUN | `L018203` | 9 |  |  |  | corporalis 9 |  |  |
 | **corporaliter** | ADV | `L018205` | 17 |  |  | corporaliter 1 | corporaliter 15 |  | corporaliter 1 |
-| **corporeitas** (LX-8, hors Vocabularium) | NOUN | — | 22 |  |  |  | corporeitas 22 |  |  |
+| **corporeitas** (LE-7, Du Cange : CORPOREITAS) | NOUN | — | 22 |  |  |  | corporeitas 22 |  |  |
 | **corporeus** | ADJ | `L018214` | 103 |  |  |  | corporeus 103 |  |  |
 | **corporeus** | NOUN | `L018214` | 1 |  |  |  | corporeus 1 |  |  |
 | **corpulentia** | NOUN | `L018219` | 1 |  |  |  | corpulentia 1 |  |  |
@@ -1732,7 +1733,7 @@
 | **credibilis** | ADJ | `L018627` | 4 | credibilis 1 |  | credibilis 2 |  |  | credibilis 1 |
 | **creditor** | NOUN | `L018633` | 7 |  | creditor 1 | creditor 5 | creditor 1 |  |  |
 | **credo** | VERB | `L018636` | 498 | credo 27 | credo 21 | credo 298 | credo 105 | credo 19 | credo 28 |
-| **credra** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | credra 1 |  |  |  |  |
+| **credra** (LE-7, Du Cange : CREDRA) | NOUN | — | 1 |  | credra 1 |  |  |  |  |
 | **credulitas** | NOUN | `L018639` | 6 |  | credulitas 2 |  | credulitas 3 |  | credulitas 1 |
 | **credulus** | ADJ | `L018640` | 2 | credulus 1 | credulus 1 |  |  |  |  |
 | **crementum** | NOUN | `L018647` | 1 |  |  |  | crementum 1 |  |  |
@@ -1762,7 +1763,7 @@
 | **cretosus** | ADJ | `L018738` | 1 |  |  | cretosus 1 |  |  |  |
 | **cretura** | NOUN | `L018741` | 1 |  |  | cretura 1 |  |  |  |
 | **Creusa** | PROPN | `L018744` | 2 |  |  |  |  |  | creusa 2 |
-| **cribellatus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | cribellatus 1 |  |  |  |
+| **cribellatus** (LE-7, Du Cange : CRIBELLATUS) | ADJ | — | 1 |  |  | cribellatus 1 |  |  |  |
 | **cribellum** | NOUN | `L018750` | 1 |  |  |  |  |  | cribellum 1 |
 | **cribro** | VERB | `L018754` | 3 |  |  | cribro 1 |  |  | cribro 2 |
 | **cribrum** | NOUN | `L018755` | 2 |  |  |  |  |  | cribrum 2 |
@@ -1783,10 +1784,10 @@
 | **Croesus** | PROPN | `L018873` | 1 |  | Croesus 1 |  |  |  |  |
 | **crotalistria** | NOUN | `L018886` | 1 |  | crotalistria 1 |  |  |  |  |
 | **cruciatus** | NOUN | `L018914` | 8 |  |  | cruciatus 8 |  |  |  |
-| **Crucicula** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Crucicula 3 |  |
+| **Crucicula** (LE-7, Du Cange : CRUCICULA) | PROPN | — | 3 |  |  |  |  | Crucicula 3 |  |
 | **crucifigo** | VERB | `L018918` | 63 |  |  | crucifigo 50 | crucifigo 12 |  | crucifigo 1 |
 | **crucio** | VERB | `L018921` | 16 | crucio 1 | crucio 3 | crucio 9 | crucio 1 |  | crucio 2 |
-| **crude** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | crude 1 |
+| **crude** (LE-7, Du Cange : CRUDE) | ADV | — | 1 |  |  |  |  |  | crude 1 |
 | **crudelis** | ADJ | `L018930` | 14 | crudelis 1 | crudelis 5 | crudelis 4 | crudelis 3 |  | crudelis 1 |
 | **crudelitas** | NOUN | `L018931` | 5 |  | crudelitas 1 | crudelitas 2 | crudelitas 2 |  |  |
 | **crudeliter** | ADV | `L018932` | 5 |  | crudeliter 1 | crudeliter 2 |  |  | crudeliter 2 |
@@ -1857,7 +1858,7 @@
 | **Cunipertulus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cunipertulus 2 |  |
 | **Cunipertus** (LX-8, hors Vocabularium) | PROPN | — | 38 |  |  |  |  | Cunipertus 38 |  |
 | **Cuniradus** (LX-8, hors Vocabularium) | PROPN | — | 40 |  |  |  |  | Cuniradus 40 |  |
-| **Cunius** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cunius 2 |  |
+| **Cunius** (LE-7, Du Cange : CUNIUS) | PROPN | — | 2 |  |  |  |  | Cunius 2 |  |
 | **Cunulus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Cunulus 3 |  |
 | **cupa** | NOUN | `L019273,L019274,L019275` | 6 |  | cupa 1 | cupa 5 |  |  |  |
 | **cupide** | ADV | `L019281` | 5 |  |  | cupide 5 |  |  |  |
@@ -1899,10 +1900,10 @@
 | **cursor** | NOUN | `L019415` | 1 |  | cursor 1 |  |  |  |  |
 | **cursus** | NOUN | `L019421` | 62 | cursus 13 | cursus 4 | cursus 25 | cursus 12 |  | cursus 8 |
 | **Curtianum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Curtianum 2 |  |
-| **curticella** (LX-8, hors Vocabularium) | NOUN | — | 21 |  |  |  |  | curticella 21 |  |
+| **curticella** (LE-7, Du Cange : CURTICELLA) | NOUN | — | 21 |  |  |  |  | curticella 21 |  |
 | **curtificium** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | curtificium 1 |  |
-| **Curtis** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | curtis 1 |  |
-| **curtis** (LX-8, hors Vocabularium) | NOUN | — | 273 |  |  |  |  | curtis 273 |  |
+| **Curtis** (LE-7, Du Cange : CURTIS) | PROPN | — | 1 |  |  |  |  | curtis 1 |  |
+| **curtis** (LE-7, Du Cange : CURTIS) | NOUN | — | 273 |  |  |  |  | curtis 273 |  |
 | **Curtius** | PROPN | `L019423` | 1 |  |  | Curtius 1 |  |  |  |
 | **curto** | VERB | `L019425` | 1 |  |  | curto 1 |  |  |  |
 | **curvatura** | NOUN | `L019431` | 1 |  |  | curvatura 1 |  |  |  |

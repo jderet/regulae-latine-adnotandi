@@ -23,7 +23,7 @@ Le lemme des pronoms et des déterminants est fixé par des listes fermées (LX-
 
     **LP-4. Démonstratifs, anaphoriques, identité.** *hic* (*hice*, *haec*, *hoc*, *huiusce*), *iste*, *ille* (*olle*), *is*, *idem*, *ipse* (*ipsus*, *ipsissimus*), *talis*, *tantus*, *tot* (indéclinable : lemme *tot*), *totidem*. Les formes à particule *-ce*, *-c*, *-met* gardent le lemme du démonstratif : *huiusce* ⇒ *hic*, *eccum*, *eccam*, *eccillum* ⇒ *ecce* (un mot ; le Vocabularium en fait des formes d'*ecce*). Les composés scolastiques écrits en un mot (*egoipse*, *seipsum*, *nosmetipsi*) sont découpés (LT-5) : *se* + *ipse*.
 
-    **LP-5. Relatifs, interrogatifs, indéfinis : pronom ou déterminant.** Le lemme dépend de l'emploi pronominal (`PRON`) ou adjectival (`DET`), selon les entrées distinctes du Vocabularium :
+    **LP-5. Relatifs, interrogatifs, indéfinis : pronom ou déterminant.** Le lemme dépend de l'emploi pronominal (`PRON`) ou adjectival (`DET`), selon les entrées distinctes du Vocabularium. C'est l'usage majoritaire des treebanks (*aliqua* `DET` : *aliqui* dans Perseus, ITTB, LLCT et UDante, *aliquis* dans PROIEL seul) :
 
     | Emploi | `PRON` (seul) | `DET` (avec un nom) |
     |---|---|---|

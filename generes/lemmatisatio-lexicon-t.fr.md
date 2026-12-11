@@ -2,8 +2,6 @@
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
-| **t** (LX-8, hors Vocabularium) | SCONJ | — | 1 |  |  |  | t 1 |  |  |
-| **t** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | t 1 |
 | **tabella** | NOUN | `L069367` | 2 |  | tabella 1 | tabella 1 |  |  |  |
 | **tabellarius** | NOUN | `L069370` | 11 |  |  | tabellarius 11 |  |  |  |
 | **taberna** | NOUN | `L069373` | 3 |  | taberna 1 | taberna 2 |  |  |  |
@@ -120,6 +118,8 @@
 | **taxatio** | NOUN | `L069870` | 1 |  |  |  | taxatio 1 |  |  |
 | **taxo** | VERB | `L069886` | 2 | taxo 1 |  |  |  | taxo 1 |  |
 | **taxus** | NOUN | `L069889` | 4 | taxus 2 |  | taxus 2 |  |  |  |
+| **t** (LE-7, Du Cange : T) | SCONJ | — | 1 |  |  |  | t 1 |  |  |
+| **t** (LE-7, Du Cange : T) | X | — | 1 |  |  |  |  |  | t 1 |
 | **te** | ADV | `L069893` | 3 |  |  | te 3 |  |  |  |
 | **te** | X | `L069893` | 1 |  |  |  |  |  | te 1 |
 | **Tebaltus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Tebaltus 1 |  |
@@ -180,7 +180,7 @@
 | **teneresco** | VERB | `L070174` | 1 |  |  | teneresco 1 |  |  |  |
 | **teneritudo** | NOUN | `L070179` | 3 |  |  | teneritudo 2 | teneritudo 1 |  |  |
 | **tenerus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | tenerus 1 |
-| **tengomena** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | tengomena 1 |  |  |  |  |
+| **tengomena** (LE-7, Du Cange : TENGOMENA) | NOUN | — | 1 |  | tengomena 1 |  |  |  |  |
 | **Tenida** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Tenida 1 |  |
 | **tenor** | NOUN | `L070191` | 84 |  |  |  |  | tenor 84 |  |
 | **tentatio** | NOUN | `L070204` | 19 |  |  | temptatio 13 | tentatio 6 |  |  |
@@ -224,7 +224,7 @@
 | **terra** | PROPN | `L070364` | 3 | terra 1 |  |  |  | terra 2 |  |
 | **terra** | X | `L070364` | 1 |  |  |  |  |  | terra 1 |
 | **terracinensis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  | Terracinensis 1 |  |  |  |  |
-| **terraemotus** (LX-8, hors Vocabularium) | NOUN | — | 13 |  |  | terraemotus 13 |  |  |  |
+| **terraemotus** (LE-7, Du Cange : TERRAE-MOTUS) | NOUN | — | 13 |  |  | terraemotus 13 |  |  |  |
 | **Terrasidius** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Terrasidius 2 |  |  |  |
 | **terrena** | NOUN | `L070371` | 1 | terrena 1 |  |  |  |  |  |
 | **terrenus** | ADJ | `L070374` | 38 | terrenus 1 |  | terrenus 8 | terrenus 29 |  |  |
@@ -256,7 +256,7 @@
 | **testamentum** | NOUN | `L070470` | 38 | testamentum 1 | testamentum 4 | testamentum 16 | testamentum 14 | testamentum 1 | testamentum 2 |
 | **testatus** | ADJ | `L070478` | 1 |  |  | testatus 1 |  |  |  |
 | **testificor** | VERB | `L070492` | 26 |  |  | testificor 22 |  | testificor 2 | testificor 2 |
-| **Testilis** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | testilis 1 |
+| **Testilis** (LE-7, Du Cange : TESTILIS) | PROPN | — | 1 |  |  |  |  |  | testilis 1 |
 | **testimentum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | testimentum 1 |  |  |  |
 | **testimonium** | NOUN | `L070497` | 193 |  | testimonium 4 | testimonium 111 | testimonium 39 | testimonium 27 | testimonium 12 |
 | **testis** | NOUN | `L070498,L070499` | 2404 | testis 8 | testis 2 | testis 36 | testis 6 | testis 2350 | testis 2 |
@@ -464,7 +464,7 @@
 | **tono** | VERB | `L071650` | 2 | tono 2 |  |  |  |  |  |
 | **tonsa** | NOUN | `L071653` | 2 | tonsa 2 |  |  |  |  |  |
 | **tonsorius** | ADJ | `L071661` | 1 |  |  | tonsorius 1 |  |  |  |
-| **tonstreinus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | tonstreinus 1 |  |  |  |  |
+| **tonstreinus** (LE-7, Du Cange : TONSTREINUS) | NOUN | — | 1 |  | tonstreinus 1 |  |  |  |  |
 | **tonus** | NOUN | `L071670` | 1 |  |  |  |  |  | tonus 1 |
 | **Topazion** | NOUN | `L071674` | 1 |  |  | topazius 1 |  |  |  |
 | **topicus** | ADJ | `L071687` | 2 |  |  |  | topicus 2 |  |  |
@@ -487,8 +487,8 @@
 | **tot** | ADV | `L071803` | 5 |  |  | tot 5 |  |  |  |
 | **tot** | DET | `L071803` | 40 | tot 16 | tot 4 |  | tot 8 |  | tot 12 |
 | **Totalfridus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Totalfridus 1 |  |
-| **totalis** (LX-8, hors Vocabularium) | ADJ | — | 6 |  |  |  | totalis 1 |  | totalis 5 |
-| **totalitas** (LX-8, hors Vocabularium) | NOUN | — | 13 |  |  |  | totalitas 10 |  | totalitas 3 |
+| **totalis** (LE-7, Du Cange : TOTALIS) | ADJ | — | 6 |  |  |  | totalis 1 |  | totalis 5 |
+| **totalitas** (LE-7, Du Cange : TOTALITAS) | NOUN | — | 13 |  |  |  | totalitas 10 |  | totalitas 3 |
 | **totaliter** | ADV | `L071805` | 96 |  |  |  | totaliter 86 |  | totaliter 10 |
 | **totidem** | ADV | `L071807` | 7 | totidem 2 |  | totidem 5 |  |  |  |
 | **totidem** | DET | `L071807` | 4 | totidem 1 | totidem 2 |  |  |  | totidem 1 |
@@ -547,7 +547,7 @@
 | **trans** | ADP | `L071977` | 48 | trans 3 | trans 1 | trans 41 |  | trans 3 |  |
 | **Transalpinus** | ADJ | `L071988` | 1 |  | transalpinus 1 |  |  |  |  |
 | **transcendo** | VERB | `L071994` | 29 |  | transcendo 1 | transcendo 2 | transcendo 21 |  | transcendo 5 |
-| **transcorporatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | transcorporatio 1 |  |  |
+| **transcorporatio** (LE-7, Du Cange : TRANSCORPORATIO) | NOUN | — | 1 |  |  |  | transcorporatio 1 |  |  |
 | **transcurro** | VERB | `L072004` | 1 |  |  | transcurro 1 |  |  |  |
 | **transeo** | VERB | `L072014` | 197 | transeo 5 | transeo 8 | transeo 119 | transeo 61 |  | transeo 4 |
 | **transfero** | VERB | `L072017` | 62 |  | transfero 4 | transfero 32 | transfero 20 | transfero 1 | transfero 5 |
@@ -627,10 +627,10 @@
 | **trepidus** | ADJ | `L072267` | 7 | trepidus 7 |  |  |  |  |  |
 | **tres** | ADJ | `L072271` | 1 |  |  | tres 1 |  |  |  |
 | **tres** | NOUN | `L072271` | 1 |  |  |  | tres 1 |  |  |
-| **tres** | NUM | `L072271` | 346 | tres 5 | tres 10 | tres 113 | tres 96 | tres 84 | tres 38 |
+| **tres** | NUM | `L072271` | 345 | tres 5 | tres 10 | tres 112 | tres 96 | tres 84 | tres 38 |
 | **tres** | PROPN | `L072271` | 2 |  |  | Tres 2 |  |  |  |
 | **Treverus** | NOUN | `L072277` | 25 | treueri 1 |  | Treveri 24 |  |  |  |
-| **tria** (LX-8, hors Vocabularium) | NUM | — | 1 |  |  | tria 1 |  |  |  |
+| **tria** (LE-7, Du Cange : TRIA) | NUM | — | 1 |  |  | tria 1 |  |  |  |
 | **triangularis** | ADJ | `L072285` | 2 |  |  |  | triangularis 2 |  |  |
 | **triangulus** | ADJ | `L072289` | 7 |  |  |  | triangulus 6 |  | triangulus 1 |
 | **triangulus** | NOUN | `L072290` | 1 |  |  |  | triangulus 1 |  |  |
@@ -725,7 +725,7 @@
 | **Trojanus** | ADJ | `L072789` | 6 |  | Troianus 1 |  |  |  | troianus 5 |
 | **Troicus** | ADJ | `L072791` | 3 | troicus 3 |  |  |  |  |  |
 | **Troilus** | PROPN | `L072793` | 1 | troilus 1 |  |  |  |  |  |
-| **tronus** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  |  | tronus 2 |
+| **tronus** (LE-7, Du Cange : TRONUS) | NOUN | — | 2 |  |  |  |  |  | tronus 2 |
 | **trop** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | trop 1 |
 | **tropaeum** | NOUN | `L072802` | 2 | tropaeum 1 |  |  |  |  | tropaeum 1 |
 | **Trophimus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  | Trophimus 3 |  |  |  |
@@ -784,7 +784,7 @@
 | **tundo** | VERB | `L073025` | 7 |  |  | tundo 7 |  |  |  |
 | **Tunger** | NOUN | `L073029` | 1 | tungri 1 |  |  |  |  |  |
 | **tunica** | NOUN | `L073032` | 22 |  | tunica 3 | tunica 15 |  |  | tunica 4 |
-| **tuo** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | tuo 1 |
+| **tuo** (LE-7, Du Cange : TUO) | X | — | 1 |  |  |  |  |  | tuo 1 |
 | **turba** | NOUN | `L073053` | 202 | turba 31 | turba 9 | turba 161 | turba 1 |  |  |
 | **turbatio** | NOUN | `L073060` | 2 |  |  | turbatio 2 |  |  |  |
 | **turbidus** | ADJ | `L073071` | 4 | turbidus 4 |  |  |  |  |  |

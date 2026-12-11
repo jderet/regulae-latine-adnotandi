@@ -941,7 +941,7 @@
 | **ὢ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
 | **** (LX-8, hors Vocabularium) | NOUN | — | 7 |  | 1 1 |  | εἶδος 2, θεός 1, ἐγχειρίδιον 1 |  |  |
 | **** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | θεάομαι 1 |  |  |
-| **wadia** (LX-8, hors Vocabularium) | NOUN | — | 45 |  |  |  |  | wadia 45 |  |
+| **wadia** (LE-7, Du Cange : WADIA) | NOUN | — | 45 |  |  |  |  | wadia 45 |  |
 | **wadio** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  | wadio 1 |  |
 | **Walamundus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Walamundus 1 |  |
 | **Walcarius** (LX-8, hors Vocabularium) | PROPN | — | 9 |  |  |  |  | Walcarius 9 |  |
