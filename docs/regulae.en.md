@@ -297,3 +297,14 @@ Proposed departure, awaiting validation:
 | [NOM-5](phaenomena/nomen.md#rule) | A noun agreeing with an expressed personal pronoun (*nos consules*, *ego Lemiso*, *uos philosophi*) follows the same choice: |
 | [NOM-6](phaenomena/nomen.md#rule) | An adverb that modifies a noun or noun phrase (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) depends on it as `advmod`. An adjective is `amod`, a participle `acl` ([PTC-1](phaenomena/participium.md#rule)). |
 | [NOM-7](phaenomena/nomen.md#rule) | A clausal apposition is a noun phrase that comments on the whole preceding clause (*rem non difficilem*, *id quod*). It depends on that clause's predicate as `appos`. An autonomous relative clause in this role falls under [REL-2](phaenomena/relativa.md#rule). |
+
+### [Vocatives and interjections](phaenomena/uocatiuus.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [VOC-1](phaenomena/uocatiuus.md#rule) | A noun (or pronoun, or nominalised adjective) used in address depends as `vocative` on the predicate of the clause it is addressed in. This holds wherever it stands: at the start, inserted, or at the end. |
+| [VOC-2](phaenomena/uocatiuus.md#rule) | A noun used in address has `Case=Voc`, even when its form is the same as the nominative (*patres conscripti*, *stulti*). Its dependents have their usual relations: *mea*, *bone* as `amod` or `det`, *adulescentum* as `nmod`. |
+| [VOC-3](phaenomena/uocatiuus.md#rule) | Interjections are `INTJ`: *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *ehem*, *euge*, *eia*, *ei*, and the oaths *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*. |
+| [VOC-4](phaenomena/uocatiuus.md#rule) | *ecce* and *en* + nominative or accusative (*ecce homo*, *en Priamus*, *ecce tibi*) form a verbless sentence ([SV-1](phaenomena/sine-verbo.md#rule)). The noun is the root, and *ecce* depends on it as `discourse`. The accusative of exclamation (*me miserum!*) is likewise the root. |
+| [VOC-5](phaenomena/uocatiuus.md#rule) | *uae*, *ei*, *heu* + dative (*uae uictis*, *ei mihi*): the interjection is the root, and the dative depends on it as `obl`. If the sentence has a verb, the interjection stays `discourse` of the verb and the dative is `obl` of the verb. |
+| [VOC-6](phaenomena/uocatiuus.md#rule) | Verbs used as interjections or formulas: |

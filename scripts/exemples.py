@@ -42,7 +42,7 @@ TEXTES = {
            "@propre": "lemme propre", "@origine": "lemme d'origine",
            "@cmp": "comparatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
-           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas",
+           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas", "@voc": "vocatif",
            "supplement": "autre analyse"},
     "en": {"dp": ":", "phrase": "sentence", "freq_tb": "Treebank", "freq_n": "Occurrences", "freq_an": "Most frequent analyses",
            "source": "Source", "licence": "licence", "conllu": "CoNLL-U lines",
@@ -56,7 +56,7 @@ TEXTES = {
            "@propre": "own lemma", "@origine": "source lemma",
            "@cmp": "comparative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
-           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case",
+           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case", "@voc": "vocative",
            "supplement": "another analysis"},
 }
 
@@ -800,6 +800,25 @@ def nomen(p):
             yield f"{cas} : {m['rel']}", [m["id"], h["id"]], False
 
 
+INTERJECTIONS = {"o", "heu", "eheu", "heus", "eho", "ecce", "en", "em", "uae", "pro", "ehem", "euge", "eia", "hercle",
+                 "pol", "edepol", "mehercule", "mehercle", "ecastor", "age", "agite", "agedum"}
+
+
+def uocatiuus(p):
+    """(1) Nom, nom propre ou adjectif au vocatif, ou mot en relation vocative ; (2) interjection d'une liste
+    fermée (o, heu, eheu, heus, ecce, en, uae, pro, hercle, pol, age…). Analyse : catégorie et relation."""
+    for m in p["mots"]:
+        if not m["tete"]:
+            continue
+        f = u_i(m["forme"].lower())
+        if f in INTERJECTIONS and m["upos"] in ("INTJ", "PART", "ADV", "VERB"):
+            if f == "pro" and m["upos"] != "INTJ":
+                continue
+            yield f"{f} : {m['upos']} {m['rel']}", [m["id"]], f in ("o", "ecce", "age")
+        elif m["rel"] == "vocative" or (m["feats"].get("Case") == "Voc" and m["upos"] in ("NOUN", "PROPN")):
+            yield f"@voc : {m['upos']} {m['rel']}", [m["id"]], m["rel"] != "vocative"
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -827,6 +846,7 @@ PHENOMENES = {
     "particulae": particulae,
     "praepositiones": praepositiones,
     "nomen": nomen,
+    "uocatiuus": uocatiuus,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -865,6 +885,9 @@ SUPPLEMENTS = {
     "nomen": [("ITTB", "@memecas : nmod", lambda p: True),
               ("PROIEL", "@gen : det", lambda p: True),
               ("LLCT", "@memecas : flat", lambda p: True)],
+    "uocatiuus": [("CIRCSE", "o : PART advmod:emph", lambda p: True),
+                  ("PROIEL", "uae : INTJ root", lambda p: True),
+                  ("LLCT", "@voc : PROPN obl:arg", lambda p: True)],
 }
 
 
@@ -981,7 +1004,7 @@ def svg_proiel(phrase, cibles):
 # --- Écriture des fragments ----------------------------------------------------------------------
 
 def libelle(analyse, t):
-    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole", "@predicat", "@soude", "@decoupe", "@gen", "@memecas"):
+    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole", "@predicat", "@soude", "@decoupe", "@gen", "@memecas", "@voc"):
         analyse = analyse.replace(cle, t[cle])
     return analyse.replace("|", "/")
 

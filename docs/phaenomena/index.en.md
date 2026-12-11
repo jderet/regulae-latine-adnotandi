@@ -37,12 +37,12 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Particles and connectives](particulae.md) | *igitur*, *ergo* as `discourse` or `cc`; *tamen*, *at*; attachment after a subordinator |
 | [Prepositions](praepositiones.md) | *mecum* fused or split; prepositions with no complement; *usque ad*; *causa* |
 | [The noun phrase](nomen.md) | apposition as `appos`, `nmod` or `flat`; pronoun genitives; partitives |
+| [Vocatives and interjections](uocatiuus.md) | *o* as `PART` `advmod:emph` or `INTJ` `discourse`; *ecce*; *uae* + dative |
 
 ## Coming next
 
 Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
 
-- Vocatives and interjections
 - Numbers and Roman numerals
 - Multiword proper names (`flat:name`) and abbreviations (*M.*, *Kal.*)
 - Impersonal verbs, the impersonal passive and the reflexive pronoun

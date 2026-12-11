@@ -1,0 +1,71 @@
+# Vocatif et interjections
+
+*magister, adtuli filium meum*, *uos, patres conscripti*, *o nouercales manus*, *heu*, *ecce homo*, *uae uictis*, *age, dic*, *pro di immortales* : l'apostrophe et l'interjection sont hors de la proposition. Pinkster les range parmi les expressions extra-propositionnelles. UD les rattache pourtant au prédicat, en `vocative` et en `discourse`. Les treebanks s'accordent sur le vocatif. Ils divergent sur *o* (`PART` `advmod:emph` ou `INTJ` `discourse`), sur *ecce*, sur *uae* + datif et sur les verbes figés comme *age*.
+
+## Règle
+
+!!! abstract "Norme"
+    **VOC-1.** Un nom (ou un pronom, un adjectif substantivé) en apostrophe dépend en `vocative` du prédicat de la proposition à laquelle il est adressé. Cela vaut quelle que soit sa place : en tête, en incise ou à la fin. Si l'apostrophe est écrite à l'intérieur d'une subordonnée, elle dépend quand même du prédicat principal, car elle s'adresse à toute la phrase. Seule, sans proposition (*o Romani !*), elle est la racine.
+
+    **VOC-2.** Le nom en apostrophe porte `Case=Voc`, même quand sa forme se confond avec le nominatif (*patres conscripti*, *stulti*). Ses dépendants ont leur relation habituelle : *mea*, *bone* `amod` ou `det`, *adulescentum* `nmod`. Une seconde apostrophe adressée à la même personne (*mea dulcis Ipsitilla, meae deliciae*) est `appos` de la première ([NOM-3](nomen.md#regle)). Une apostrophe à une autre personne est un second `vocative`.
+
+    **VOC-3.** Les interjections sont `INTJ` : *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *ehem*, *euge*, *eia*, *ei*, ainsi que les jurons *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*. Une interjection dépend en `discourse` du prédicat de la phrase qu'elle précède ou qu'elle interrompt. *o* et *pro* devant une apostrophe ou une exclamation (*o nouercales manus*, *pro di immortales*, *o fortunatos*) dépendent du nom qui suit. Seule, une interjection est la racine.
+
+    **VOC-4.** *ecce* et *en* + nominatif ou accusatif (*ecce homo*, *en Priamus*, *ecce tibi*) : la phrase est une phrase sans verbe ([SV-1](sine-verbo.md#regle)). Le nom est la racine, et *ecce* en dépend en `discourse`. L'accusatif d'exclamation (*me miserum !*) est la racine, de même.
+
+    **VOC-5.** *uae*, *ei*, *heu* + datif (*uae uictis*, *ei mihi*) : l'interjection est la racine, et le datif en dépend en `obl`. S'il y a un verbe dans la phrase, l'interjection reste `discourse` du verbe et le datif `obl` du verbe.
+
+    **VOC-6.** Verbes employés comme interjections ou formules :
+
+    - *age*, *agite* et *agedum* devant un impératif ou un subjonctif (*age, dic*) gardent `VERB` et dépendent du verbe suivant en `discourse` ;
+    - *quaeso*, *amabo*, *oro*, *precor*, *sis*, *sodes* en incise sont `parataxis:reporting` ([OR-4](oratio.md#regle)) ;
+    - *salue*, *uale*, *aue* sont des impératifs : racine de leur phrase, avec l'apostrophe en `vocative`.
+
+**Tests.**
+
+1. Apostrophe ou sujet ? Un nom est une apostrophe s'il désigne la personne à qui l'on parle et que le verbe n'est pas à la troisième personne avec lui pour sujet. Dans *uos, patres conscripti, considerate*, *patres* est une apostrophe et *uos* le sujet. Dans *philosophi sumus exorti*, *philosophi* est le sujet ([NOM-5](nomen.md#regle)).
+2. Interjection ou adverbe ? *o* et *ecce* ne modifient aucun mot : on peut les supprimer sans rien changer à la structure, et ils ne peuvent pas être niés. Ils sont donc `discourse`, jamais `advmod`.
+
+**Fondements.** Pinkster (I, § 12.22) montre que les mots au vocatif ne sont pas des constituants de la proposition, même quand ils y sont insérés. Leur fonction est l'apostrophe (II, § 22.53–22.56). Leur statut extra-propositionnel était marqué par l'intonation. C'est ce que rend `vocative` : une relation propre, qui ne compte pas parmi les arguments. L'apostrophe peut contenir un adjectif, un génitif ou un possessif (§ 22.56). Plusieurs apostrophes peuvent se suivre (*mea dulcis Ipsitilla, meae deliciae*), d'où VOC-2. Les interjections (§ 22.48–22.52) sont des unités indépendantes qui ne jouent aucun rôle dans la structure d'une autre unité et qui peuvent former à elles seules une phrase. Ce sont les deux cas de VOC-3 : `discourse` ou racine. Pinkster distingue les interjections d'appel (*o*, *heus*, *eho*, § 22.50), de présentation (*ecce*, *en*, *em*, § 22.51) et d'expression (*heu*, *eheu*, § 22.52). *o* en fait partie, ce n'est pas un adverbe d'insistance. *age* et *fac* employés comme appels sont décrits au § 6.29, et les jurons au § 22.47.
+
+UD définit `vocative` pour le nom de la personne à qui l'on s'adresse, et `discourse` pour les interjections. Les six treebanks emploient `vocative` pour l'apostrophe (CIRCSE 149 noms sur 197, PROIEL 469 sur 516).
+
+**Par rapport à adnotationes-latinae.** La norme ne traite ni le vocatif ni les interjections. La présente fiche ne s'en écarte donc pas. Elle s'écarte en revanche de la pratique de CIRCSE et d'UDante, qui font de *o* un `PART` `advmod:emph`.
+
+## En bref
+
+| Norme | apostrophe | *o* | *ecce* | *uae uictis* | *age, dic* |
+|---|---|---|---|---|---|
+| UD (règle générale) | `vocative` | `discourse` | `discourse` | — | — |
+| [CIRCSE](../normes/circse.md) | `vocative` | **`PART` `advmod:emph`** | `INTJ` `discourse` | — | `INTJ` `discourse` |
+| [Perseus](../normes/perseus.md) | `vocative` | `PART` `advmod:emph` ou `INTJ` `discourse` | **`PART`** `discourse` | `INTJ` `discourse` | `VERB` racine |
+| [PROIEL (UD)](../normes/proiel-ud.md) | `vocative` ; parfois `appos` | `INTJ` `discourse` | `INTJ` `discourse` | **`INTJ` racine** | `VERB` `parataxis` ou `conj` |
+| [ITTB](../normes/ittb.md) | `vocative` | `PART` `advmod:emph` | `PART` `discourse` ; **`ADV` racine** | — | — |
+| [LLCT](../normes/llct.md) | **rarement `vocative`** (`flat`, `obl:arg`) | — | `PART` `discourse` ou `advmod:emph` | — | `VERB` racine |
+| [UDante](../normes/udante.md) | `vocative` | **`PART` `advmod:emph`** | `PART` `advmod:emph` | — | `VERB` `discourse` |
+| [adnotationes-latinae](../normes/adnotationes.md) | non précisé | non précisé | non précisé | non précisé | non précisé |
+
+### Points de divergence
+
+- ***o*.** CIRCSE, ITTB et UDante en font une particule d'insistance (`PART` `advmod:emph`, 36 cas sur 36 dans CIRCSE). PROIEL en fait une interjection (`INTJ` `discourse`), et Perseus hésite entre les deux.
+- ***ecce*.** C'est une `INTJ` dans CIRCSE et PROIEL, une `PART` dans Perseus, ITTB, LLCT et UDante, parfois en `advmod:emph`. ITTB en fait dix fois la racine.
+- ***uae* + datif.** PROIEL fait de *uae* la racine (27 cas), comme VOC-5.
+- **Vocatifs de LLCT.** Dans les chartes, le trait `Case=Voc` apparaît sur des noms qui ne sont pas des apostrophes (*testi*, *Alperte clerico*), et la relation `vocative` n'est presque jamais employée.
+- **Verbes figés.** *age* est un `VERB` partout, avec une relation variable : racine, `conj`, `parataxis` ou `discourse`. *quaeso* et *amabo* sont `parataxis` dans Perseus et PROIEL.
+
+## Fréquences
+
+Deux cas sont comptés :
+
+- chaque nom ou nom propre au vocatif (`Case=Voc`), ou chaque mot en relation `vocative` ;
+- chaque interjection d'une liste fermée : *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro* (interjection), *ehem*, *euge*, *eia*, *hercle*, *pol*, *edepol*, *mehercule*, *ecastor*, *age*, *agite*, *agedum*.
+
+Analyse : catégorie et relation.
+
+--8<-- "uocatiuus-frequences.fr.md"
+
+## Exemples
+
+Les mots en couleur sont l'apostrophe ou l'interjection. Les deux derniers exemples montrent *o* `PART` `advmod:emph` dans CIRCSE, et un nom au vocatif sans apostrophe dans LLCT.
+
+--8<-- "uocatiuus-exemples.fr.md"

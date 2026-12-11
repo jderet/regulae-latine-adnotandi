@@ -37,12 +37,12 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Particules et connecteurs](particulae.md) | *igitur*, *ergo* `discourse` ou `cc` ; *tamen*, *at* ; rattachement après un subordonnant |
 | [Prépositions](praepositiones.md) | *mecum* soudé ou découpé ; prépositions sans régime ; *usque ad* ; *causa* |
 | [Groupe nominal](nomen.md) | apposition `appos`, `nmod` ou `flat` ; génitif des pronoms ; partitif |
+| [Vocatif et interjections](uocatiuus.md) | *o* `PART` `advmod:emph` ou `INTJ` `discourse` ; *ecce* ; *uae* + datif |
 
 ## À venir
 
 Chaque chapitre de Pinkster doit être couvert par au moins une fiche et sa règle. Fiches prévues :
 
-- Vocatif et interjections
 - Nombres et chiffres romains
 - Noms propres composés (`flat:name`) et abréviations (*M.*, *Kal.*)
 - Verbes impersonnels, passif impersonnel et pronom réfléchi
