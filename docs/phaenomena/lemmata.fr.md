@@ -9,7 +9,7 @@ Deux treebanks peuvent avoir le même arbre et des colonnes LEMMA et FEATS diff�
 - déponents en `Voice=Act` ou `Pass` ;
 - `Tense` présent ou absent aux participes.
 
-La présente fiche fixe le lemme et le jeu de traits. Elle reprend les conventions de la norme adnotationes-latinae, qui renvoie au Lewis & Short, et le jeu de traits harmonisé que partagent CIRCSE, ITTB, LLCT et UDante.
+La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont détaillées, mot par mot et avec le lexique de référence, dans la [norme de lemmatisation](../lemmatisatio/index.md). Elle reprend les conventions de la norme adnotationes-latinae, qui renvoie au Lewis & Short, et le jeu de traits harmonisé que partagent CIRCSE, ITTB, LLCT et UDante.
 
 ## Règle
 

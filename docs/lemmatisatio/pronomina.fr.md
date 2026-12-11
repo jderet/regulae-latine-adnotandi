@@ -1,0 +1,58 @@
+# Pronoms et déterminants
+
+Le lemme des pronoms et des déterminants est fixé par des listes fermées (LX-2). Ce sont eux qui ont le plus de désaccords dans UD.
+
+## Règles
+
+!!! abstract "Norme"
+    **LP-1. Forme de citation.** Un pronom ou un déterminant fléchi a pour lemme le masculin nominatif singulier, sauf dans les listes qui suivent.
+
+    **LP-2. Pronoms personnels et réfléchi.**
+
+    | Formes | Lemme |
+    |---|---|
+    | *ego*, *mei*, *mihi*, *mi*, *me*, *med*, *egomet*, *memet* | *ego* |
+    | *nos*, *nostri*, *nostrum*, *nobis*, *nosmet* | *nos* |
+    | *tu*, *tui*, *tibi*, *te*, *ted*, *tute*, *tutemet*, *temet* | *tu* |
+    | *vos*, *vestri*, *vestrum*, *vobis*, *voster* (archaïque, possessif : *vester*) | *vos* |
+    | *sui*, *sibi*, *se*, *sese*, *semet*, *sed* (archaïque) | *sui* |
+
+    *nos* et *vos* sont des lemmes distincts de *ego* et *tu* : le Vocabularium et le Lewis & Short leur donnent une entrée, et [DET-2](../phaenomena/determinans.md#regle) les cite comme pronoms. Les particules *-met*, *-te*, *-pte* ne sont pas découpées ; elles ne changent pas le lemme. *mecum*, *tecum*, *secum*, *nobiscum*, *vobiscum*, *quocum*, *quibuscum* sont découpés en deux mots ([LT-2](segmentatio.md)) : *me* + *cum*.
+
+    **LP-3. Possessifs.** *meus* (aussi *mi* vocatif), *tuus*, *suus*, *noster*, *vester* (*voster*), *cuius, a, um* adjectif possessif archaïque (*cuium pecus*) ⇒ *cujus* 1 ; *cuius* génitif de *qui* ou *quis* ⇒ *qui* ou *quis* (LP-5). *nostri* génitif du pronom (« de nous ») ⇒ *nos* ; *nostri* nominatif pluriel de l'adjectif ⇒ *noster*. Un possessif seul (*sui* « les siens ») garde *suus* ([POS-4](../phaenomena/possessiuus.md#regle)).
+
+    **LP-4. Démonstratifs, anaphoriques, identité.** *hic* (*hice*, *haec*, *hoc*, *huiusce*), *iste*, *ille* (*olle*), *is*, *idem*, *ipse* (*ipsus*, *ipsissimus*), *talis*, *tantus*, *tot* (indéclinable : lemme *tot*), *totidem*. Les formes à particule *-ce*, *-c*, *-met* gardent le lemme du démonstratif : *huiusce* ⇒ *hic*, *eccum*, *eccam*, *eccillum* ⇒ *ecce* (un mot ; le Vocabularium en fait des formes d'*ecce*). Les composés scolastiques écrits en un mot (*egoipse*, *seipsum*, *nosmetipsi*) sont découpés (LT-5) : *se* + *ipse*.
+
+    **LP-5. Relatifs, interrogatifs, indéfinis : pronom ou déterminant.** Le lemme dépend de l'emploi pronominal (`PRON`) ou adjectival (`DET`), selon les entrées distinctes du Vocabularium :
+
+    | Emploi | `PRON` (seul) | `DET` (avec un nom) |
+    |---|---|---|
+    | relatif | *qui* | *qui* |
+    | interrogatif | *quis* (*quid*) | *qui* (*qui vir?*, *quod facinus?*) |
+    | indéfini après *si*, *nisi*, *ne*, *num* | *quis* (*si quis*, *ne quid*) | *qui* (*si qua res*) |
+    | indéfini | *aliquis* (*aliquid*) | *aliqui* (*aliqua res*, *aliquod tempus*) |
+    | « quelqu'un » | *quisquam*, *quispiam* | *ullus*, *quispiam* |
+    | « chacun » | *quisque* | *quisque* (*unusquisque* ⇒ *unusquisque*) |
+    | « un certain » | *quidam* | *quidam* |
+    | « quiconque » | *quicumque*, *quisquis* | *quicumque* |
+    | « n'importe lequel » | *quivis*, *quilibet* | *quivis*, *quilibet* |
+    | « lequel des deux » | *uter* | *uter* |
+
+    Les formes communes (*quae*, *quod*, *quo*, *cui*, *quem*…) suivent l'emploi. *quid* adverbe « pourquoi » (`ADV`) ⇒ *quis*. *quod* conjonction (`SCONJ`) et *quod* connecteur (`PART`, *quod si*, [FIX-4](../phaenomena/fixed.md#regle)) ⇒ *quod* 1 (entrée de conjonction). *quo*, *qua*, *quam* adverbes ou conjonctions ont leur propre entrée (LI-3).
+
+    **LP-6. Formes archaïques et tardives.** *quoi*, *quoius* ⇒ *qui* ; *queis*, *quis* (dat./abl. pl.) ⇒ *qui* ; *quoiquoi* ⇒ *quisquis* ; *quicquid*, *quidquid* ⇒ *quisquis* ; *quicquam*, *quidquam* ⇒ *quisquam* ; *hisce*, *hice* ⇒ *hic* ; *eapse* ⇒ *ipse* (*ea* + *pse*) ; *ollus* ⇒ *ille*.
+
+    **LP-7. Quantifieurs.** *omnis*, *cunctus*, *totus*, *universus*, *multus*, *paucus*, *nullus*, *ceterus* (*ceteri* ⇒ *ceterus*), *reliquus*, *alius*, *alter*, *uterque*, *ambo* ⇒ lemme du Vocabularium au masculin singulier, ou au pluriel s'il est publié au pluriel (*ambo* 1, numéral, est un lemme).
+
+    **LP-8. Négatifs.** *nemo*, *neminis*, *nemini*, *neminem* ⇒ *nemo* ; *nullius*, *nullo*, qui servent de génitif et d'ablatif à *nemo*, ⇒ *nullus*. *nihil* et *nil* (indéclinables) ⇒ *nihil* ; *nihilum*, *nihili*, *nihilo* (*nihilo minus*, *nihili facere*) ⇒ *nihilum*, entrée distincte. *nullus*, *neuter* : leur propre lemme.
+
+## Par rapport aux treebanks
+
+| Forme | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante | Norme |
+|---|---|---|---|---|---|---|---|
+| *se* | *sui* | *sui* | *se* | *sui* | *sui* | *sui* | *sui* |
+| *nos* | *nos* | *nos* | *nos* | *nos* | *nos* | *ego* | *nos* |
+| *vobis* | *uos* | *tu* | *vos* | *uos* | *uos* | *tu* | *vos* |
+| *aliqua* (DET) | — | *aliqui* | *aliquis* | *aliqui* | *aliqui* | *aliqui* | *aliqui* |
+| *qui* (DET) | — | — | *quis* | — | *qui* | — | *qui* |
+| *cui* (PRON) | *quis* | *qui* | *qui* | *qui* | *qui* | *qui* | *qui* (relatif), *quis* (interrogatif) |

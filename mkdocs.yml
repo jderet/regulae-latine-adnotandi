@@ -83,6 +83,7 @@ plugins:
             Couverture: Coverage
             Vérification: Verification
             État de l'art: State of the art
+            Lemmatisation: Lemmatisation
 
 nav:
   - Accueil: index.md
@@ -150,6 +151,24 @@ nav:
       - phaenomena/complementa.md
       - phaenomena/modus.md
       - phaenomena/ordo.md
+  - Lemmatisation:
+      - lemmatisatio/index.md
+      - lemmatisatio/status-quaestionis.md
+      - lemmatisatio/principia.md
+      - lemmatisatio/verba.md
+      - lemmatisatio/substantiua.md
+      - lemmatisatio/adiectiua.md
+      - lemmatisatio/pronomina.md
+      - lemmatisatio/aduerbia.md
+      - lemmatisatio/inuariabilia.md
+      - lemmatisatio/numeralia.md
+      - lemmatisatio/propria.md
+      - lemmatisatio/graphia.md
+      - lemmatisatio/segmentatio.md
+      - lemmatisatio/homonyma.md
+      - lemmatisatio/extra.md
+      - lemmatisatio/dissensus.md
+      - lemmatisatio/lexicon/index.md
   - Règles: regulae.md
   - Couverture: couverture.md
   - Vérification: verification.md

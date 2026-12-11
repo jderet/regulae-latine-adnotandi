@@ -1,0 +1,58 @@
+# Adjectifs et participes
+
+## Règles
+
+!!! abstract "Norme"
+    **LJ-1. Forme de citation.** Le lemme d'un adjectif est le masculin nominatif singulier du positif : *bona*, *bonis* ⇒ *bonus* ; *acris*, *acre* ⇒ *acer* ; *felicia* ⇒ *felix* ; *veteris* ⇒ *vetus*. Un adjectif sans masculin singulier attesté garde la forme que publie le Vocabularium (*singuli*, *bini*, *complures* ⇒ eux-mêmes ; mais *ceteri* ⇒ *ceterus*, *plerique* ⇒ *plerusque*, *pauci* ⇒ *paucus*, car le Vocabularium publie ces trois-là au singulier).
+
+    **LJ-2. Adjectifs pluriels.** Les distributifs et les adjectifs à sens pluriel ont le lemme publié par le Vocabularium, au pluriel s'il est publié au pluriel : *singulos* ⇒ *singuli*, *binos* ⇒ *bini*, *paucis* ⇒ *paucus* (`ADJ`) ; *pauci* `NOUN` ⇒ *pauci* (LS-3). La table du [lexique](lexicon/index.md) tranche chaque mot.
+
+    **LJ-3. Degrés.** Le comparatif et le superlatif ont le lemme du positif ([LEM-4](../phaenomena/lemmata.md#regle)), régulier ou supplétif. Liste fermée des supplétifs et des degrés à positif rare :
+
+    | Formes | Lemme |
+    |---|---|
+    | *maior*, *maximus* (*maxumus*) | *magnus* |
+    | *melior*, *optimus* (*optumus*) | *bonus* |
+    | *peior*, *pessimus* | *malus* |
+    | *minor*, *minimus* | *parvus* |
+    | *plus*, *plures*, *plurimus* | *multus* |
+    | *superior*, *summus*, *supremus* | *superus* |
+    | *inferior*, *infimus*, *imus* | *inferus* |
+    | *exterior*, *extremus*, *extimus* | *exter* |
+    | *posterior*, *postremus*, *postumus* | *posterus* |
+    | *propior*, *proximus* | *propinquus* |
+    | *senior* | *senex* |
+    | *iunior* | *juvenis* |
+
+    Gardent leur propre lemme, faute de positif adjectif usuel : *prior*, *primus*, *ulterior*, *ultimus*, *interior*, *intimus*, *citerior* (*citimus*), *deterior* (*deterrimus*), *ocior*, *potior* (*potissimus*). *complures* est un lemme. Un degré que le Vocabularium donne en entrée propre (`entree = degré`, *acrior*) est publié sous son positif (`rattache_a`).
+
+    **LJ-4. Adjectifs dérivés.** Un adjectif dérivé a son propre lemme, même proche du nom ou du verbe (*humanus* ≠ *homo*, *amabilis* ≠ *amo*, *aureus* ≠ *aurum*). Un adjectif féminin ou neutre substantivé n'est pas un lemme féminin : *humana* ⇒ *humanus* (CIRCSE donne *humana*).
+
+    **LJ-5. Participes lexicalisés.** Un participe est `ADJ` sous son propre lemme **si et seulement si** les deux conditions sont remplies ([PTC-5](../phaenomena/participium.md#regle), décision 10) :
+
+    1. le Vocabularium a une entrée d'adjectif ou de participe-adjectif pour cette graphie (*doctus*, *notus*, *tacitus*, *sapiens*, *apertus*, *praestans*, *patiens*, *elegans*, *iratus*, *quietus*) ;
+    2. le passage emploie le mot dans le sens de cette entrée, sans valeur verbale : pas d'objet ni d'agent, pas de complément propre au verbe, pas de valeur de temps ou d'aspect.
+
+    Sinon il est `VERB` sous le lemme du verbe. *natus* « âgé de » (*annos natus*) est un participe de *nascor*. *aperta porta* « la porte (qui a été) ouverte » ⇒ *aperio* ; *homo apertus* « homme franc » ⇒ *apertus*.
+
+    **LJ-6. Adjectifs substantivés.** Voir [LS-6](substantiua.md) : `NOUN` sous un lemme de nom seulement avec une entrée de nom au Vocabularium. *maiores* « ancêtres » ⇒ *majores* (`NOUN`, entrée propre) ; *maiores* « plus grands » ⇒ *magnus*.
+
+    **LJ-7. Adjectifs de nom propre.** Ils prennent une majuscule et leur propre lemme (*Romanus*, *Graecus*, *Tullianus*), qu'ils soient employés comme adjectifs ou comme noms (LR-3).
+
+    **LJ-8. Adjectifs pronominaux.** *alius*, *alter*, *ullus*, *nullus*, *solus*, *totus*, *unus*, *uter*, *neuter*, *uterque* ont leur lemme au masculin singulier. Leur catégorie relève de [DET-1](../phaenomena/determinans.md#regle).
+
+## Tests
+
+1. **Positif ou propre lemme ?** On cherche le degré dans LJ-3, puis dans le Vocabularium (`entree = degré`). S'il n'y est pas, il garde son lemme.
+2. **Participe ou adjectif ?** On remplace le mot par un adjectif sans valeur verbale (*doctus* ⇒ *eruditus*). Si le sens tient et que le mot n'a pas de complément verbal, c'est `ADJ`.
+
+## Par rapport aux treebanks
+
+| Forme | CIRCSE | Perseus | PROIEL | ITTB | UDante | Norme |
+|---|---|---|---|---|---|---|
+| *summum* | *superus* | *superus* | *summus* | *summus* | *summus* | *superus* |
+| *superior* | — | *superus* | *superus* | *superior* | *superus* | *superus* |
+| *ultimus* | *ultimus* | *ulter* | — | *ultimus* | *ultimus* | *ultimus* |
+| *inferiora* | — | *inferus* | — | *inferus* | *infra* | *inferus* |
+| *humana* | *humana* | *humanus* | *humanus* | *humanus* | *humanus* | *humanus* |
+| *singulos* | *singulus* | *singuli* | *singulus* | *singulus* | — | *singuli* |
