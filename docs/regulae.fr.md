@@ -431,3 +431,17 @@ Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructi
 | [FOC-3](phaenomena/focus.md#regle) | Portée et place. *quoque*, *solum*, *modo*, *demum* et *dumtaxat* suivent leur portée : ils dépendent de la tête du constituant qui les précède immédiatement. *etiam*, *et*, *uel*, *tantum*, *saltem*, *praesertim* et *imprimis* la précèdent : ils dépendent de la tête du constituant qui les suit immédiatement. Si ce constituant est une proposition subordonnée (*etiam si*, *praesertim cum*), la particule dépend du prédicat de cette subordonnée. |
 | [FOC-4](phaenomena/focus.md#regle) | Ne sont pas des particules d'emphase et gardent leur analyse ordinaire : |
 | [FOC-5](phaenomena/focus.md#regle) | *non solum… sed etiam* et *non modo… sed etiam* : *solum*, *modo* et *etiam* sont `advmod:emph`, *non* est `advmod:neg`, et *sed* est `cc` ([CO-6](phaenomena/coordinatio.md#regle)). |
+
+### [Lemmes et traits morphologiques](phaenomena/lemmata.md#regle)
+
+| Règle | Énoncé |
+|---|---|
+| [LEM-1](phaenomena/lemmata.md#regle) | Référence. Le lemme est la vedette du Lewis & Short, sans quantités, en minuscules sauf pour les noms propres. Il porte *v* et *j* consonantiques comme ce dictionnaire (*venio*, *jam*). La colonne MISC donne l'article (`LS=`) et le lemme de la *Lemma Bank* LiLa (`LiLa=`). Un mot absent du Lewis & Short prend la vedette du Gaffiot (`Gaffiot=`). |
+| [LEM-2](phaenomena/lemmata.md#regle) | Verbes : |
+| [LEM-3](phaenomena/lemmata.md#regle) | Noms : |
+| [LEM-4](phaenomena/lemmata.md#regle) | Adjectifs, pronoms et déterminants : |
+| [LEM-5](phaenomena/lemmata.md#regle) | Lemmes normalisés : |
+| [LEM-6](phaenomena/lemmata.md#regle) | Découpage et formes spéciales : |
+| [LEM-7](phaenomena/lemmata.md#regle) | Traits (FEATS). On n'emploie que les traits suivants, avec ces valeurs : |
+| [LEM-8](phaenomena/lemmata.md#regle) | Temps et aspect : |
+| [LEM-9](phaenomena/lemmata.md#regle) | Les déponents ont `Voice=Pass` à toutes les formes de forme passive, et `Voice=Act` à leurs participes présent et futur et à leur gérondif. Cela suit la forme, comme le code `p` de la norme adnotationes-latinae. |

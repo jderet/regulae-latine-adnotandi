@@ -48,9 +48,9 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Expressions figées](fixed.md) | `fixed` absent (Perseus, UDante) ou très étendu (LLCT) |
 | [Supin](supinum.md) | supin `NOUN` (Perseus, ITTB) ; *-um* `ccomp` (PROIEL) ; *iri* `AUX` |
 | [Adverbes focalisants](focus.md) | `advmod:emph`, `advmod` ou `discourse` (PROIEL) ; *et* « aussi » `CCONJ` |
+| [Lemmes et traits](lemmata.md) | *se*/*sui*, *ac*/*atque*, v/j, `Voice` des déponents, `Tense` des participes |
 
 ## À venir
 
 Chaque chapitre de Pinkster doit être couvert par au moins une fiche et sa règle. Fiches prévues :
 
-- Lemmes et traits morphologiques

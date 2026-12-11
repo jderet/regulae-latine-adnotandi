@@ -48,9 +48,9 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Fixed expressions](fixed.md) | `fixed` absent (Perseus, UDante) or very broad (LLCT) |
 | [The supine](supinum.md) | supine as `NOUN` (Perseus, ITTB); *-um* as `ccomp` (PROIEL); *iri* as `AUX` |
 | [Focus adverbs](focus.md) | `advmod:emph`, `advmod` or `discourse` (PROIEL); *et* "also" as `CCONJ` |
+| [Lemmas and features](lemmata.md) | *se*/*sui*, *ac*/*atque*, v/j, deponent `Voice`, participle `Tense` |
 
 ## Coming next
 
 Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
 
-- Lemmas and morphological features

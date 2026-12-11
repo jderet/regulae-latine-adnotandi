@@ -431,3 +431,17 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 | [FOC-3](phaenomena/focus.md#rule) | Scope and position. *quoque*, *solum*, *modo*, *demum* and *dumtaxat* follow their scope: they depend on the head of the constituent immediately before them. *etiam*, *et*, *uel*, *tantum*, *saltem*, *praesertim* and *imprimis* precede it: they depend on the head of the constituent immediately after them. If that constituent is a subordinate clause (*etiam si*, *praesertim cum*), the particle depends on the predicate of that clause. |
 | [FOC-4](phaenomena/focus.md#rule) | The following are not emphasizing particles and keep their ordinary analysis: |
 | [FOC-5](phaenomena/focus.md#rule) | *non solum… sed etiam* and *non modo… sed etiam*: *solum*, *modo* and *etiam* are `advmod:emph`, *non* is `advmod:neg`, and *sed* is `cc` ([CO-6](phaenomena/coordinatio.md#rule)). |
+
+### [Lemmas and morphological features](phaenomena/lemmata.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [LEM-1](phaenomena/lemmata.md#rule) | Reference. The lemma is the Lewis & Short headword, without quantities, in lower case except for proper names. It is written with consonantal *v* and *j*, as in that dictionary (*venio*, *jam*). The MISC column gives the entry (`LS=`) and the LiLa *Lemma Bank* lemma (`LiLa=`). A word missing from Lewis & Short takes the Gaffiot headword (`Gaffiot=`). |
+| [LEM-2](phaenomena/lemmata.md#rule) | Verbs: |
+| [LEM-3](phaenomena/lemmata.md#rule) | Nouns: |
+| [LEM-4](phaenomena/lemmata.md#rule) | Adjectives, pronouns and determiners: |
+| [LEM-5](phaenomena/lemmata.md#rule) | Normalised lemmas: |
+| [LEM-6](phaenomena/lemmata.md#rule) | Splitting and special forms: |
+| [LEM-7](phaenomena/lemmata.md#rule) | Features (FEATS). Only the following features are used, with these values: |
+| [LEM-8](phaenomena/lemmata.md#rule) | Tense and aspect: |
+| [LEM-9](phaenomena/lemmata.md#rule) | Deponents have `Voice=Pass` on every passive-form word, and `Voice=Act` on their present and future participles and their gerund. This follows the form, like the `p` code of the adnotationes-latinae standard. |

@@ -40,7 +40,7 @@ TEXTES = {
            "@premier": "premier membre", "@suivant": "membre suivant", "@seule": "proposition seule",
            "@surnom": "nom", "@surverbe": "verbe", "@liaison": "relatif de liaison",
            "@propre": "lemme propre", "@origine": "lemme d'origine",
-           "@cmp": "comparatif", "@gradue": "mot que modifie tam", "@avant": "avant sa tête", "@figee": "figée", "@sup1": "supin en -um", "@sup2": "supin en -u", "@libre": "analysée", "@apres": "après sa tête", "@racine": "sur la racine", "@ailleurs2": "sur un autre mot", "@correl": "corrélatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
+           "@cmp": "comparatif", "@gradue": "mot que modifie tam", "@avant": "avant sa tête", "@figee": "figée", "@deponent": "déponent", "@vj": "lemme avec v ou j", "@sup1": "supin en -um", "@sup2": "supin en -u", "@libre": "analysée", "@apres": "après sa tête", "@racine": "sur la racine", "@ailleurs2": "sur un autre mot", "@correl": "corrélatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
            "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas", "@voc": "vocatif", "@compose": "nombre composé", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "chiffre romain", "@autrecas": "autre cas", "@abrege": "abrégé",
            "supplement": "autre analyse"},
@@ -54,7 +54,7 @@ TEXTES = {
            "@premier": "first conjunct", "@suivant": "later conjunct", "@seule": "standalone clause",
            "@surnom": "noun", "@surverbe": "verb", "@liaison": "connecting relative",
            "@propre": "own lemma", "@origine": "source lemma",
-           "@cmp": "comparative", "@gradue": "word tam modifies", "@avant": "before its head", "@figee": "fixed", "@sup1": "supine in -um", "@sup2": "supine in -u", "@libre": "analysed", "@apres": "after its head", "@racine": "on the root", "@ailleurs2": "on another word", "@correl": "correlative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
+           "@cmp": "comparative", "@gradue": "word tam modifies", "@avant": "before its head", "@figee": "fixed", "@deponent": "deponent", "@vj": "lemma with v or j", "@sup1": "supine in -um", "@sup2": "supine in -u", "@libre": "analysed", "@apres": "after its head", "@racine": "on the root", "@ailleurs2": "on another word", "@correl": "correlative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
            "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case", "@voc": "vocative", "@compose": "compound number", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "Roman numeral", "@autrecas": "different case", "@abrege": "abbreviation",
            "supplement": "another analysis"},
@@ -1033,6 +1033,27 @@ def focus(p):
             yield f"{f} « même » : {m['upos']} {m['rel']}", [m["id"]], m["rel"] != "advmod:emph"
 
 
+FORMES_LEMME = {"se", "sibi", "sese", "ac", "nec", "maior", "maiorem", "melior", "optimus", "maxime", "magis",
+                "proximus", "proxime", "e", "nil", "summus", "plurimi", "minus", "melius"}
+DEPONENTS = {"sequor", "loquor", "utor", "fruor", "hortor", "conor", "arbitror", "proficiscor", "nascor", "morior",
+             "patior", "orior", "uereor", "polliceor", "mereor", "uideor"}
+
+
+def lemmata(p):
+    """Conventions de lemme et de traits : lemme donné à quelques formes (se, ac, nec, maior, maxime…), Voice
+    des verbes déponents à un mode personnel, et présence de v ou j consonantiques dans les lemmes."""
+    for m in p["mots"]:
+        f = u_i(m["forme"].lower())
+        l = m["lemme"]
+        if f in FORMES_LEMME and m["upos"] not in ("PUNCT", "X"):
+            yield f"{f} → {l}", [m["id"]], False
+        if u_i(l).lower() in DEPONENTS and m["feats"].get("VerbForm") == "Fin":
+            v = m["feats"].get("Voice", "-")
+            yield f"@deponent : Voice={v}", [m["id"]], v != "Pass"
+        if m["upos"] in ("VERB", "NOUN", "ADJ") and ("v" in l or "j" in l):
+            yield "@vj", [m["id"]], False
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -1071,6 +1092,7 @@ PHENOMENES = {
     "fixed": fixed,
     "supinum": supinum,
     "focus": focus,
+    "lemmata": lemmata,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -1131,6 +1153,8 @@ SUPPLEMENTS = {
               ("PROIEL", "dislocated · @avant", lambda p: True),
               ("LLCT", "dep · @apres", lambda p: True),
               ("LLCT", "reparandum · @avant", lambda p: True)],
+    "lemmata": [("PROIEL", "se → se", lambda p: True),
+                ("Perseus", "@deponent : Voice=Act", lambda p: True)],
     "focus": [("PROIEL", "etiam : ADV discourse", lambda p: True),
               ("ITTB", "et « même » : CCONJ advmod:emph", lambda p: True)],
     "fixed": [("LLCT", "una cum : @figee", lambda p: True),
