@@ -41,7 +41,7 @@ TEXTES = {
            "@surnom": "nom", "@surverbe": "verbe", "@liaison": "relatif de liaison",
            "@propre": "lemme propre", "@origine": "lemme d'origine",
            "@cmp": "comparatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
-           "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine",
+           "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
            "supplement": "autre analyse"},
     "en": {"dp": ":", "phrase": "sentence", "freq_tb": "Treebank", "freq_n": "Occurrences", "freq_an": "Most frequent analyses",
            "source": "Source", "licence": "licence", "conllu": "CoNLL-U lines",
@@ -54,7 +54,7 @@ TEXTES = {
            "@surnom": "noun", "@surverbe": "verb", "@liaison": "connecting relative",
            "@propre": "own lemma", "@origine": "source lemma",
            "@cmp": "comparative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
-           "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin",
+           "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
            "supplement": "another analysis"},
 }
 
@@ -589,6 +589,28 @@ def loca_tempora(p):
                        m["upos"] == "PROPN" or l == "domus")
 
 
+# Pronoms-déterminants (Pinkster, § 3.8) : démonstratifs, anaphorique, identifiants, intensif, indéfinis et
+# quantifieurs, employés comme déterminant ou seuls. Possessifs, relatifs, interrogatifs et unus à part.
+PRONOMINAUX = {"hic", "ille", "iste", "is", "ipse", "idem", "omnis", "nullus", "ullus", "alius", "alter",
+               "ceterus", "reliquus", "quisque", "quidam", "aliquis", "quisquam", "totus", "solus", "cunctus",
+               "multus", "paucus", "uterque", "talis", "tantus"}
+
+
+def determinans(p):
+    """Pronom-déterminant de PRONOMINAUX (hic, ille, is, omnis, alius, multus…) : employé comme déterminant
+    (det, amod ou nummod d'un nom de même cas) ou seul (tout autre emploi). Un hic adverbe (« ici ») est
+    laissé de côté. Analyse : emploi et catégorie."""
+    for m in p["mots"]:
+        l = u_i(m["lemme"])
+        if l not in PRONOMINAUX or m["upos"] == "ADV" or not m["tete"]:
+            continue
+        h = par_id(p, m["tete"])
+        adn = (h["upos"] in ("NOUN", "PROPN") and m["rel"] in ("det", "amod", "nummod")
+               and m["feats"].get("Case") == h["feats"].get("Case"))
+        cibles = [m["id"], h["id"]] if adn else [m["id"]]
+        yield f"{'@adn' if adn else '@seul2'} : {m['upos']}", cibles, l in ("hic", "ille", "is")
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -608,6 +630,7 @@ PHENOMENES = {
     "comparatio": comparatio,
     "complementum-obiecti": complementum_obiecti,
     "loca-tempora": loca_tempora,
+    "determinans": determinans,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -624,6 +647,8 @@ SUPPLEMENTS = {
     "complementum-obiecti": [("CIRCSE", "@act : advcl:pred + obj", lambda p: True)],
     "loca-tempora": [("CIRCSE", "@direction : obj", lambda p: True),
                      ("PROIEL", "@direction : obl:arg", lambda p: True)],
+    "determinans": [("PROIEL", "@seul2 : ADJ", lambda p: True),
+                    ("ITTB", "@seul2 : PRON", lambda p: True)],
 }
 
 
@@ -740,7 +765,7 @@ def svg_proiel(phrase, cibles):
 # --- Écriture des fragments ----------------------------------------------------------------------
 
 def libelle(analyse, t):
-    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2"):
+    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2"):
         analyse = analyse.replace(cle, t[cle])
     return analyse.replace("|", "/")
 

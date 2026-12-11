@@ -28,12 +28,12 @@ Chaque fiche suit le même plan :
 | [Complément d'agent](agens.md) | `obl:agent`, `obl` ou `obl:arg` ; ablatif d'une force ; datif d'agent |
 | [Comparaison](comparatio.md) | second terme nominal `advcl:cmp` ou `obl:cmp` ; ablatif `obl:cmp` ou `obl` ; rattachement au verbe ou à l'adverbe ; *quam* tête dans PROIEL |
 | [Attribut de l'objet](complementum-obiecti.md) | `xcomp` ou `advcl:pred` ; attribut ou infinitive sans *esse* |
+| [Déterminants et pronoms](determinans.md) | `DET` fixe ou `PRON` selon l'emploi ; *is* `PRON` ; *multus*, *totus* `ADJ` dans PROIEL |
 | [Lieu et temps](loca-tempora.md) | `obl:lmod`, `obl:tmod` employés ou non ; accusatif de direction `obj`, `obl:arg` ou `obl:lmod` |
 
 ## À venir
 
 - Discours rapporté : *inquit*, discours direct (`parataxis:reporting`, `ccomp:reported`)
-- Déterminants et pronoms (`DET` ou `PRON` pour *hic*, *ille*, *is*)
 - Particules de discours (*nam*, *enim*, *autem*, *quidem*)
 - Enclitique *-ne* et interrogation
 - Noms propres composés (`flat:name`) et abréviations (*M.*, *Kal.*)
