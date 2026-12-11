@@ -1,0 +1,96 @@
+# *quod* and *quin* complement clauses
+
+*accedit quod*, *praetereo quod*, *gaudeo quod*, *dixit quod per testes adprobare non poterat*, *apparet quod*, *hoc leue est quod sum nocens*, *ex hoc quod est appetibile*, *non dubito quin*, *nemo est quin sciat*: besides its causal use, *quod* (and in Late Latin *quia*, *quoniam*) introduces argument clauses. *quin* introduces argument clauses after a negated verb of doubting or hindering.
+
+UD attaches an argument clause as `ccomp` or `csubj`, and a clause that explains a noun or pronoun as `acl`. The treebanks diverge mainly on two points:
+
+- the boundary between `advcl` and an argument;
+- the clause that develops a preparatory pronoun (*hoc… quod*).
+
+## Rule
+
+!!! abstract "Standard"
+    **QQ-1.** A clause with *quod*, *quia* or *quoniam* that is the object of the verb is `ccomp`, and its subordinator is `SCONJ` `mark`. This covers:
+
+    - verbs of saying, knowing and seeing (Late Latin: *dico quod*, *scio quia*);
+    - *praetereo*, *mitto*, *omitto* ("I pass over the fact that");
+    - verbs of feeling and of praising or blaming (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*, *laudo*, *accuso*, *gratulor*).
+
+    **QQ-2.** A *quod* clause that is the subject is `csubj`: *accedit quod*, *fit quod*, *bene accidit quod*, *apparet quod*, *constat quod*. After a passive verb (*dicitur quod*, *non dicitur quod*), it is `csubj:pass`.
+
+    **QQ-3.** A *quod* clause that develops a preparatory pronoun or a noun of fact (*hoc… quod*, *illud… quod*, *ex eo quod*, *in hoc quod*, *ea res quod*) depends on that pronoun or noun as `acl`. The pronoun keeps its function: `nsubj`, `obj`, `obl`…
+
+    So in *hoc leue est quod sum nocens*, *hoc* is `nsubj` of *leue*, and the clause is `acl` of *hoc*. This also applies to the compound subordinators of [CIR-5](circumstantiales.md#rule).
+
+    **QQ-4.** Causal *quod* ("because") is `advcl` ([CIR-1](circumstantiales.md#rule)). *quod* of respect at the start of a sentence ("as to the fact that": *quod scribis…*) is also `advcl` of the main predicate. *quod* at the start of a sentence with no main clause (*quod nihil… praedicatur*, a heading or thesis) makes its clause the root.
+
+    **QQ-5.** *quin*:
+
+    - after a negated verb of doubting (*non dubito*, *quis dubitat*, *non est dubium*), its clause is `ccomp` (or `csubj` if the verb is impersonal);
+    - after a negated verb of hindering or refraining (*non possum quin*, *non me teneo quin*, *nihil praetermisi quin*), it is also `ccomp`;
+    - after a negated main clause meaning "without" (*numquam… quin*), it is `advcl`;
+    - after a negated pronoun (*nemo est quin sciat*, *nihil est quin*), it is `acl` of the pronoun.
+
+    *quin* "why not" and *quin etiam* "what is more" are adverbs (`ADV` `advmod`), not subordinators. *quominus* falls under [UT-1](ut-completiva.md#rule).
+
+    **QQ-6.** Relative or conjunction *quod*? If *quod* has a function in its clause (subject, object), it is the relative pronoun ([REL-3](relativa.md#rule)). Otherwise it is the conjunction `SCONJ`.
+
+**Tests.**
+
+1. Argument or adjunct? Replace the clause with *hoc*. If *gaudeo hoc*, *accedit hoc*, *praetereo hoc* work, it is an argument (QQ-1, QQ-2). If only *ideo* ("for that reason") works, it is causal (QQ-4).
+2. `acl` or argument? If a pronoun or noun in the main clause announces the clause (*hoc*, *illud*, *eo*, *res*), the clause depends on it (QQ-3). Otherwise it depends on the verb.
+3. Conjunction or relative? Look for a missing subject or object in the clause. If one is missing and *quod* can fill it, it is a relative.
+
+**Grounds.**
+
+- Pinkster (II, § 15.4–15.44) studies finite declarative argument clauses. His Table 15.1 gives *quod* as an argument subordinator with:
+    - *accedit*;
+    - verbs meaning "to pass over";
+    - verbs of feeling, praising and blaming;
+    - verbs of perception and communication (Late Latin);
+    - preparatory pronouns (*hoc*, *illud*).
+
+    Hence QQ-1 to QQ-3.
+- The same table gives *quin* after a negated main clause (*non dubito*). Hence QQ-5.
+- *quod* of respect ("as to", § 16.38) and causal *quod* (§ 16.41) are satellites, and compound subordinators with *eo quod* are described in § 16.84. Hence QQ-4.
+- The preparatory pronoun announces the clause (§ 14.16): it is the pronoun that has the function in the main clause. Hence `acl`.
+- UD gives `ccomp` and `csubj` to argument clauses, and `acl` to a clause that modifies a noun or pronoun.
+- ITTB, the treebank with the most *quod* complement clauses, uses `csubj` (2,499), `acl` (1,214), `csubj:pass` (1,057) and `ccomp` (840).
+
+**Compared with adnotationes-latinae.** That standard does not cover *quod* and *quin* complement clauses. This page does not depart from it.
+
+## Summary
+
+| Standard | *dixit quod* | *accedit quod* | *hoc… quod* | *non dubito quin* |
+|---|---|---|---|---|
+| UD (general rule) | `ccomp` | `csubj` | `acl` | `ccomp` |
+| [CIRCSE](../normes/circse.md) | — | — | **`advcl`** | — |
+| [Perseus](../normes/perseus.md) | `ccomp` | `csubj` | **`advcl`** | `ccomp`; sometimes **root** |
+| [PROIEL (UD)](../normes/proiel-ud.md) | `ccomp` | `csubj` | `acl`; often **`advcl`** | `ccomp` |
+| [ITTB](../normes/ittb.md) | `ccomp` | `csubj` | `acl` | `ccomp` or `advcl` |
+| [LLCT](../normes/llct.md) | `ccomp` | — | — | — |
+| [UDante](../normes/udante.md) | `ccomp` | `csubj` | `acl` or `conj:expl` | **`advcl:cmp`** |
+| [adnotationes-latinae](../normes/adnotationes.md) | not specified | not specified | not specified | not specified |
+
+### Points of divergence
+
+- ***advcl* or argument.** CIRCSE and Perseus attach almost every *quod* clause as `advcl` (17 out of 24, and 33 out of 46), even after a preparatory pronoun (*hoc leue est quod sum nocens*). PROIEL does the same in half the cases.
+- **Preparatory pronoun.** ITTB attaches the clause to the pronoun as `acl` (1,214 cases). CIRCSE and UDante sometimes make it an explanatory conjunct (`conj:expl`).
+- **Root.** ITTB makes the *quod* clause the root when it opens a thesis or a heading (373 cases).
+- ***quin*.** UDante makes it the subordinator of a comparative clause (`advcl:cmp`, 15 cases). Perseus makes its clause a root (3 cases).
+
+## Frequencies
+
+Each *quod*, *quin* or *quominus* used as `mark` is counted (the relative pronoun *quod* is left out). Analysis: the category of the subordinator and the relation of the clause it introduces.
+
+--8<-- "quod-quin-frequences.en.md"
+
+## Examples
+
+Highlighted words are the subordinator and the predicate of its clause. The last three examples show:
+
+- a clause as `acl` of a pronoun (*ex hoc quod*) in ITTB;
+- *quin* as `advcl:cmp` in UDante;
+- a *quod* clause as root in ITTB.
+
+--8<-- "quod-quin-exemples.en.md"

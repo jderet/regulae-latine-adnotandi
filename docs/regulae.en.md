@@ -351,3 +351,14 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 | [DA-4](phaenomena/accusatiuus-duplex.md#rule) | In the passive, the former object is `nsubj:pass`, and the retained accusative keeps its relation (`obl:arg` or `obl:lmod`): *rogatus sententiam*, *Rhenum traducti*. |
 | [DA-5](phaenomena/accusatiuus-duplex.md#rule) | The thing can be a clause: an indirect question (*rogo te quid facias*) or an *ut* clause (*rogo te ut uenias*). It is then `ccomp` ([INT-5](phaenomena/interrogatio.md#rule), [UT-1](phaenomena/ut-completiva.md#rule)), and the person stays `obj`. |
 | [DA-6](phaenomena/accusatiuus-duplex.md#rule) | It is not a double accusative when the second accusative is the object complement (*eum consulem creant*, *me miserum facis*). That falls under [OC-1](phaenomena/complementum-obiecti.md#rule) (`xcomp`), and both accusatives become nominatives in the passive. |
+
+### [*quod* and *quin* complement clauses](phaenomena/quod-quin.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [QQ-1](phaenomena/quod-quin.md#rule) | A clause with *quod*, *quia* or *quoniam* that is the object of the verb is `ccomp`, and its subordinator is `SCONJ` `mark`. This covers: |
+| [QQ-2](phaenomena/quod-quin.md#rule) | A *quod* clause that is the subject is `csubj`: *accedit quod*, *fit quod*, *bene accidit quod*, *apparet quod*, *constat quod*. After a passive verb (*dicitur quod*, *non dicitur quod*), it is `csubj:pass`. |
+| [QQ-3](phaenomena/quod-quin.md#rule) | A *quod* clause that develops a preparatory pronoun or a noun of fact (*hoc… quod*, *illud… quod*, *ex eo quod*, *in hoc quod*, *ea res quod*) depends on that pronoun or noun as `acl`. The pronoun keeps its function: `nsubj`, `obj`, `obl`… |
+| [QQ-4](phaenomena/quod-quin.md#rule) | Causal *quod* ("because") is `advcl` ([CIR-1](phaenomena/circumstantiales.md#rule)). *quod* of respect at the start of a sentence ("as to the fact that": *quod scribis…*) is also `advcl` of the main predicate. *quod* at the start of a sentence with no main clause (*quod nihil… praedicatur*, a heading or thesis) makes its clause the root. |
+| [QQ-5](phaenomena/quod-quin.md#rule) | *quin*: |
+| [QQ-6](phaenomena/quod-quin.md#rule) | Relative or conjunction *quod*? If *quod* has a function in its clause (subject, object), it is the relative pronoun ([REL-3](phaenomena/relativa.md#rule)). Otherwise it is the conjunction `SCONJ`. |

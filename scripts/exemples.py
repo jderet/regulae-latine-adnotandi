@@ -902,6 +902,16 @@ def accusatiuus_duplex(p):
             yield rels, [m["id"]] + [x["id"] for x in acc[:2]], "iobj" in rels
 
 
+def quod_quin(p):
+    """Subordonnant quod, quin ou quominus employé comme mark (quod relatif, pronom, est écarté). Analyse :
+    catégorie du subordonnant et relation de la proposition qu'il introduit."""
+    for m in p["mots"]:
+        f = u_i(m["forme"].lower())
+        if f in ("quod", "quin", "quominus") and m["rel"] == "mark" and m["tete"]:
+            h = par_id(p, m["tete"])
+            yield f"{f} : {m['upos']} · {h['rel']}", [m["id"], h["id"]], h["rel"] not in ("advcl", "ccomp", "csubj")
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -934,6 +944,7 @@ PHENOMENES = {
     "nomina": nomina,
     "impersonalia": impersonalia,
     "accusatiuus-duplex": accusatiuus_duplex,
+    "quod-quin": quod_quin,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -985,6 +996,9 @@ SUPPLEMENTS = {
                      ("ITTB", "oportet : @prop -", lambda p: True),
                      ("UDante", "licet : @prop xcomp", lambda p: True)],
     "accusatiuus-duplex": [("PROIEL", "obj + obj", lambda p: True)],
+    "quod-quin": [("ITTB", "quod : SCONJ · acl", lambda p: True),
+                  ("UDante", "quin : SCONJ · advcl:cmp", lambda p: True),
+                  ("ITTB", "quod : SCONJ · root", lambda p: True)],
 }
 
 

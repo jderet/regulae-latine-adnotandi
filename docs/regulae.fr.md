@@ -351,3 +351,14 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 | [DA-4](phaenomena/accusatiuus-duplex.md#regle) | Au passif, l'ancien objet est `nsubj:pass`, et l'accusatif conservé garde sa relation (`obl:arg` ou `obl:lmod`) : *rogatus sententiam*, *Rhenum traducti*. |
 | [DA-5](phaenomena/accusatiuus-duplex.md#regle) | La chose peut être une proposition : une interrogative indirecte (*rogo te quid facias*) ou une proposition en *ut* (*rogo te ut uenias*). Elle est alors `ccomp` ([INT-5](phaenomena/interrogatio.md#regle), [UT-1](phaenomena/ut-completiva.md#regle)), et la personne reste `obj`. |
 | [DA-6](phaenomena/accusatiuus-duplex.md#regle) | Ce n'est pas un double accusatif quand le second accusatif est l'attribut de l'objet (*eum consulem creant*, *me miserum facis*). Il relève de [OC-1](phaenomena/complementum-obiecti.md#regle) (`xcomp`), et les deux accusatifs deviennent nominatifs au passif. |
+
+### [Complétives en *quod* et *quin*](phaenomena/quod-quin.md#regle)
+
+| Règle | Énoncé |
+|---|---|
+| [QQ-1](phaenomena/quod-quin.md#regle) | Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que ») et après les verbes de sentiment et d'éloge ou de blâme (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*, *laudo*, *accuso*, *gratulor*). |
+| [QQ-2](phaenomena/quod-quin.md#regle) | Une proposition en *quod* qui est le sujet est `csubj` : *accedit quod*, *fit quod*, *bene accidit quod*, *apparet quod*, *constat quod*. Elle est `csubj:pass` après un verbe passif (*dicitur quod*, *non dicitur quod*). |
+| [QQ-3](phaenomena/quod-quin.md#regle) | Une proposition en *quod* qui développe un pronom préparatoire ou un nom de fait (*hoc… quod*, *illud… quod*, *ex eo quod*, *in hoc quod*, *ea res quod*) dépend de ce pronom ou de ce nom en `acl`. Le pronom garde sa fonction : `nsubj`, `obj`, `obl`… Ainsi, dans *hoc leue est quod sum nocens*, *hoc* est `nsubj` de *leue*, et la proposition est `acl` de *hoc*. Cela vaut aussi pour les subordonnants composés de [CIR-5](phaenomena/circumstantiales.md#regle). |
+| [QQ-4](phaenomena/quod-quin.md#regle) | *quod* causal (« parce que ») est `advcl` ([CIR-1](phaenomena/circumstantiales.md#regle)). *quod* de relation en tête de phrase (« quant au fait que » : *quod scribis…*) est aussi `advcl` du prédicat principal. *quod* en tête d'une phrase sans principale (*quod nihil… praedicatur*, titre ou thèse) a sa proposition pour racine. |
+| [QQ-5](phaenomena/quod-quin.md#regle) | *quin* : |
+| [QQ-6](phaenomena/quod-quin.md#regle) | *quod* relatif ou conjonction ? Si *quod* a une fonction dans sa proposition (sujet, objet), c'est le pronom relatif ([REL-3](phaenomena/relativa.md#regle)). Sinon c'est la conjonction `SCONJ`. |
