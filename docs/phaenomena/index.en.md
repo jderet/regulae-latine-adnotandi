@@ -31,11 +31,26 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Determiners and pronouns](determinans.md) | fixed `DET` or `PRON` by use; *is* as `PRON`; *multus*, *totus* as `ADJ` in PROIEL |
 | [Reported speech](oratio.md) | speech `ccomp:reported` of the verb in any position, or inserted verb as `parataxis`; speech outside the sentence in PROIEL |
 | [Place and time](loca-tempora.md) | `obl:lmod`, `obl:tmod` used or not; accusative of direction `obj`, `obl:arg` or `obl:lmod` |
+| [Adverbial clauses](circumstantiales.md) | *ubi* and *quando* as `SCONJ` or adverbs; *nisi* "except" as `advcl:cmp` (PROIEL) or `CCONJ` (LLCT) |
 
 ## Coming next
 
-- Discourse particles (*nam*, *enim*, *autem*, *quidem*)
-- The enclitic *-ne* and questions
-- Multiword proper names (`flat:name`) and abbreviations (*M.*, *Kal.*)
+Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
+
+- Questions: *-ne*, *num*, *nonne*, *an*, interrogatives, indirect questions
+- Negation: *non*, *haud*, *ne*, *nec*, *ne… quidem*, compound negatives
+- Particles and connectives (*nam*, *enim*, *autem*, *igitur*, *quidem*, *uero*, *tamen*)
+- Prepositions: postposition, *mecum*, *tenus*, *causa*, prepositions used as adverbs
+- The noun phrase: apposition, genitives, complements of adjectives
+- Vocatives and interjections
 - Numbers and Roman numerals
-- Lemmas: comparatives and superlatives, u/v and i/j spelling, lexicalised participles, deponents
+- Multiword proper names (`flat:name`) and abbreviations (*M.*, *Kal.*)
+- Impersonal verbs, the impersonal passive and the reflexive pronoun
+- Double accusative (*doceo*, *rogo*, *celo*)
+- *quod* and *quin* complement clauses
+- Correlatives and clauses of manner (*ut*, *sicut*, *tamquam*, *tantus… quantus*)
+- Dislocation, parentheses, punctuation and the root
+- Fixed expressions (`fixed`) and compound subordinators
+- The supine
+- Focus adverbs (*etiam*, *quoque*, *et* "even")
+- Lemmas and morphological features

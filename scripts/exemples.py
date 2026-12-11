@@ -649,6 +649,29 @@ def oratio(p):
                                      and k["rel"] in ("conj", "advcl") for k in ks):
             yield "@isole", [m["id"]], True
 
+# Subordonnants des propositions circonstancielles (Pinkster, II, ch. 16).
+SUBORDINANTS = {"cum", "ubi", "quando", "postquam", "posteaquam", "antequam", "priusquam", "dum", "donec", "quoad",
+                "quia", "quoniam", "si", "nisi", "ni", "sin", "etsi", "etiamsi", "tametsi", "quamquam",
+                "quamuis", "quotiens"}
+
+
+def circumstantiales(p):
+    """Subordonnant d'une liste fermée (cum, ubi, quando, postquam, dum, quia, quoniam, quod, si, nisi,
+    quamquam…). cum préposition (ADP ou case) est laissé de côté ; quod est traité avec les complétives. Analyse :
+    catégorie et relation du subordonnant ; s'il est mark, relation de la proposition qu'il introduit."""
+    for m in p["mots"]:
+        f = u_i(m["forme"].lower())
+        if f not in SUBORDINANTS or not m["tete"]:
+            continue
+        if f == "cum" and (m["upos"] == "ADP" or m["rel"] == "case"):
+            continue
+        h = par_id(p, m["tete"])
+        if m["rel"] == "mark":
+            yield f"{m['upos']} mark · {h['rel']}", [m["id"], h["id"]], f in ("ubi", "quando")
+        else:
+            yield f"{m['upos']} {m['rel']}", [m["id"]], f in ("ubi", "quando")
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -670,6 +693,7 @@ PHENOMENES = {
     "loca-tempora": loca_tempora,
     "determinans": determinans,
     "oratio": oratio,
+    "circumstantiales": circumstantiales,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -690,6 +714,9 @@ SUPPLEMENTS = {
                     ("ITTB", "@seul2 : PRON", lambda p: True)],
     "oratio": [("Perseus", "@discours : ccomp → @parole", lambda p: True),
                ("PROIEL", "@parole : parataxis → @discours", lambda p: True)],
+    "circumstantiales": [("CIRCSE", "ADV advmod:lmod", lambda p: True),
+                         ("PROIEL", "ADV mark · advcl:cmp", lambda p: True),
+                         ("LLCT", "CCONJ mark · root", lambda p: True)],
 }
 
 

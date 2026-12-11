@@ -216,3 +216,16 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 | [OR-5](phaenomena/oratio.md#regle) | Un mot qui prépare le discours (*hoc*, *haec*, *sic*, *ita*) garde sa relation : `obj` pour *hoc*, `advmod` pour *sic*. Le discours reste `ccomp:reported` du verbe (*sic hoc respondit : « … »*). |
 | [OR-6](phaenomena/oratio.md#regle) | Discours indirect : |
 | [OR-7](phaenomena/oratio.md#regle) | Une citation employée comme un nom (*hoc ipsum « honeste, sapienter, iuste »*) reçoit la relation de sa fonction (`nsubj`, `obj`, `nmod`). *hoc* en est le `det`. Sa structure interne est gardée. |
+
+### [Subordonnées circonstancielles](phaenomena/circumstantiales.md#regle)
+
+| Règle | Énoncé |
+|---|---|
+| [CIR-1](phaenomena/circumstantiales.md#regle) | Une proposition circonstancielle dépend du prédicat qu'elle modifie en `advcl`, sans sous-type de sens. Ce prédicat peut être celui de la principale ou celui d'une autre subordonnée. Le subordonnant est `SCONJ` et dépend du prédicat de sa proposition en `mark`. Les seuls sous-types sont ceux des autres fiches : `advcl:cmp` ([CMP-3](phaenomena/comparatio.md#regle)), `advcl:abs` ([ABS-1](phaenomena/ablativus-absolutus.md#regle)), `advcl:pred` ([PRD-1](phaenomena/praedicatiuum.md#regle)), `advcl:relcl` ([REL-2](phaenomena/relativa.md#regle)). |
+| [CIR-2](phaenomena/circumstantiales.md#regle) | Sont `SCONJ` : |
+| [CIR-3](phaenomena/circumstantiales.md#regle) | Au sens de lieu, *ubi*, *unde*, *quo* et *qua* sont des adverbes relatifs, non des subordonnants. Ils sont `ADV`, avec la relation `advmod:lmod` dans leur propre proposition. Leur proposition est `acl:relcl` de l'antécédent (*locus ubi…*), ou `advcl:relcl` s'il n'y en a pas (*ubi me recondam* interrogatif : voir REL-5). Au sens de temps (« quand », « dès que »), *ubi* relève de CIR-2. |
+| [CIR-4](phaenomena/circumstantiales.md#regle) | La place de la proposition n'y change rien : avant, après ou à l'intérieur de la principale, elle dépend du même prédicat. Un corrélatif de la principale dépend du prédicat principal, et la subordonnée ne se rattache pas à lui. Ces corrélatifs sont *tum*, *ita*, *sic*, *eo*, *ideo*, *idcirco*, *propterea*, *tamen*, *tum demum*. Ils sont `advmod`, ou `advmod:tmod` pour *tum*. |
+| [CIR-5](phaenomena/circumstantiales.md#regle) | Subordonnants composés : |
+| [CIR-6](phaenomena/circumstantiales.md#regle) | Une subordonnée sans verbe (*si quis*, *si forte*, *quamquam fessus*, *etsi iratus*, *nemo nisi Petrus*) prend pour tête le reste promu selon [ELL-1](phaenomena/ellipsis.md#regle). Ce reste est `advcl`, et le subordonnant est son `mark`. *nisi* « sauf », après une négation ou une interrogation (*non… nisi*, *nemo nisi*, *nihil nisi*), relève de cette règle : `advcl`, et non `advcl:cmp`, car ce n'est pas une comparaison de degré. |
+| [CIR-7](phaenomena/circumstantiales.md#regle) | *quamquam*, *etsi* ou *tametsi* en tête d'une phrase indépendante, au sens de « et pourtant » (*quamquam quid loquor ?*), restent `SCONJ` `mark`. Leur proposition est la racine. |
+| [CIR-8](phaenomena/circumstantiales.md#regle) | Deux subordonnées coordonnées : la seconde dépend de la première en `conj` ([CO-1](phaenomena/coordinatio.md#regle)). Chacune garde son propre subordonnant (*siue… siue*, *si… sin*). Un subordonnant qui n'est pas répété ne se rattache qu'au premier conjoint. |

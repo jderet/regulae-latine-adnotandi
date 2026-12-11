@@ -31,11 +31,26 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Déterminants et pronoms](determinans.md) | `DET` fixe ou `PRON` selon l'emploi ; *is* `PRON` ; *multus*, *totus* `ADJ` dans PROIEL |
 | [Discours rapporté](oratio.md) | discours `ccomp:reported` du verbe en toute position, ou verbe en incise `parataxis` ; discours hors de la phrase dans PROIEL |
 | [Lieu et temps](loca-tempora.md) | `obl:lmod`, `obl:tmod` employés ou non ; accusatif de direction `obj`, `obl:arg` ou `obl:lmod` |
+| [Subordonnées circonstancielles](circumstantiales.md) | *ubi* et *quando* `SCONJ` ou adverbes ; *nisi* « sauf » en `advcl:cmp` (PROIEL) ou `CCONJ` (LLCT) |
 
 ## À venir
 
-- Particules de discours (*nam*, *enim*, *autem*, *quidem*)
-- Enclitique *-ne* et interrogation
-- Noms propres composés (`flat:name`) et abréviations (*M.*, *Kal.*)
+Chaque chapitre de Pinkster doit être couvert par au moins une fiche et sa règle. Fiches prévues :
+
+- Interrogation : *-ne*, *num*, *nonne*, *an*, interrogatifs, interrogative indirecte
+- Négation : *non*, *haud*, *ne*, *nec*, *ne… quidem*, négations composées
+- Particules et connecteurs (*nam*, *enim*, *autem*, *igitur*, *quidem*, *uero*, *tamen*)
+- Prépositions : postposition, *mecum*, *tenus*, *causa*, prépositions employées comme adverbes
+- Groupe nominal : apposition, génitifs, compléments de l'adjectif
+- Vocatif et interjections
 - Nombres et chiffres romains
-- Lemmes : comparatifs et superlatifs, graphies u/v et i/j, participes lexicalisés, déponents
+- Noms propres composés (`flat:name`) et abréviations (*M.*, *Kal.*)
+- Verbes impersonnels, passif impersonnel et pronom réfléchi
+- Double accusatif (*doceo*, *rogo*, *celo*)
+- Complétives en *quod* et *quin*
+- Corrélatives et comparatives de manière (*ut*, *sicut*, *tamquam*, *tantus… quantus*)
+- Dislocation, parenthèse, ponctuation et racine
+- Expressions figées (`fixed`) et subordonnants composés
+- Supin
+- Adverbes focalisants (*etiam*, *quoque*, *et* « même »)
+- Lemmes et traits morphologiques

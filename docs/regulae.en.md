@@ -216,3 +216,16 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 | [OR-5](phaenomena/oratio.md#rule) | A word that announces the speech (*hoc*, *haec*, *sic*, *ita*) keeps its own relation: `obj` for *hoc*, `advmod` for *sic*. The speech remains `ccomp:reported` of the verb (*sic hoc respondit: «…»*). |
 | [OR-6](phaenomena/oratio.md#rule) | Indirect speech: |
 | [OR-7](phaenomena/oratio.md#rule) | A quotation used as a noun (*hoc ipsum «honeste, sapienter, iuste»*) takes the relation of its function (`nsubj`, `obj`, `nmod`). *hoc* is its `det`. Its internal structure is kept. |
+
+### [Adverbial clauses](phaenomena/circumstantiales.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [CIR-1](phaenomena/circumstantiales.md#rule) | An adverbial clause depends on the predicate it modifies as `advcl`, with no semantic subtype. That predicate may belong to the main clause or to another subordinate clause. The subordinator is `SCONJ` and depends on its own clause's predicate as `mark`. The only subtypes are those of other pages: `advcl:cmp` ([CMP-3](phaenomena/comparatio.md#rule)), `advcl:abs` ([ABS-1](phaenomena/ablativus-absolutus.md#rule)), `advcl:pred` ([PRD-1](phaenomena/praedicatiuum.md#rule)) and `advcl:relcl` ([REL-2](phaenomena/relativa.md#rule)). |
+| [CIR-2](phaenomena/circumstantiales.md#rule) | The following are `SCONJ`: |
+| [CIR-3](phaenomena/circumstantiales.md#rule) | In the sense of place, *ubi*, *unde*, *quo* and *qua* are relative adverbs, not subordinators. They are `ADV`, with the relation `advmod:lmod` inside their own clause. Their clause is `acl:relcl` of the antecedent (*locus ubi…*), or `advcl:relcl` if there is none. Interrogative *ubi* (*ubi me recondam*) falls under REL-5. In the sense of time ("when", "as soon as"), *ubi* falls under CIR-2. |
+| [CIR-4](phaenomena/circumstantiales.md#rule) | The position of the clause changes nothing. Before, after or inside the main clause, it depends on the same predicate. A correlative in the main clause depends on the main predicate, and the subordinate clause does not attach to it. These correlatives are *tum*, *ita*, *sic*, *eo*, *ideo*, *idcirco*, *propterea*, *tamen* and *tum demum*. They are `advmod`, or `advmod:tmod` for *tum*. |
+| [CIR-5](phaenomena/circumstantiales.md#rule) | Compound subordinators: |
+| [CIR-6](phaenomena/circumstantiales.md#rule) | A verbless subordinate clause (*si quis*, *si forte*, *quamquam fessus*, *etsi iratus*, *nemo nisi Petrus*) is headed by the remnant promoted by [ELL-1](phaenomena/ellipsis.md#rule). That remnant is `advcl`, and the subordinator is its `mark`. *nisi* "except" after a negation or a question (*non… nisi*, *nemo nisi*, *nihil nisi*) falls under this rule. It is `advcl`, not `advcl:cmp`, because it is not a comparison of degree. |
+| [CIR-7](phaenomena/circumstantiales.md#rule) | *quamquam*, *etsi* or *tametsi* at the start of an independent sentence, meaning "and yet" (*quamquam quid loquor?*), stays `SCONJ` `mark`. Its clause is the root. |
+| [CIR-8](phaenomena/circumstantiales.md#rule) | Two coordinated subordinate clauses: the second depends on the first as `conj` ([CO-1](phaenomena/coordinatio.md#rule)). Each keeps its own subordinator (*siue… siue*, *si… sin*). A subordinator that is not repeated attaches only to the first conjunct. |
