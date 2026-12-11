@@ -40,7 +40,7 @@ TEXTES = {
            "@premier": "premier membre", "@suivant": "membre suivant", "@seule": "proposition seule",
            "@surnom": "nom", "@surverbe": "verbe", "@liaison": "relatif de liaison",
            "@propre": "lemme propre", "@origine": "lemme d'origine",
-           "@cmp": "comparatif", "@gradue": "mot que modifie tam", "@avant": "avant sa tête", "@figee": "figée", "@surnomc": "complément de nom", "@suradj": "complément d'adjectif", "@inf": "infinitif", "@fin": "proposition finie", "@deponent": "déponent", "@vj": "lemme avec v ou j", "@sup1": "supin en -um", "@sup2": "supin en -u", "@libre": "analysée", "@apres": "après sa tête", "@racine": "sur la racine", "@ailleurs2": "sur un autre mot", "@correl": "corrélatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
+           "@cmp": "comparatif", "@gradue": "mot que modifie tam", "@avant": "avant sa tête", "@figee": "figée", "@disj": "groupe nominal disjoint", "@cont": "groupe nominal contigu", "@surnomc": "complément de nom", "@suradj": "complément d'adjectif", "@inf": "infinitif", "@fin": "proposition finie", "@deponent": "déponent", "@vj": "lemme avec v ou j", "@sup1": "supin en -um", "@sup2": "supin en -u", "@libre": "analysée", "@apres": "après sa tête", "@racine": "sur la racine", "@ailleurs2": "sur un autre mot", "@correl": "corrélatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
            "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas", "@voc": "vocatif", "@compose": "nombre composé", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "chiffre romain", "@autrecas": "autre cas", "@abrege": "abrégé",
            "supplement": "autre analyse"},
@@ -54,7 +54,7 @@ TEXTES = {
            "@premier": "first conjunct", "@suivant": "later conjunct", "@seule": "standalone clause",
            "@surnom": "noun", "@surverbe": "verb", "@liaison": "connecting relative",
            "@propre": "own lemma", "@origine": "source lemma",
-           "@cmp": "comparative", "@gradue": "word tam modifies", "@avant": "before its head", "@figee": "fixed", "@surnomc": "noun complement", "@suradj": "adjective complement", "@inf": "infinitive", "@fin": "finite clause", "@deponent": "deponent", "@vj": "lemma with v or j", "@sup1": "supine in -um", "@sup2": "supine in -u", "@libre": "analysed", "@apres": "after its head", "@racine": "on the root", "@ailleurs2": "on another word", "@correl": "correlative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
+           "@cmp": "comparative", "@gradue": "word tam modifies", "@avant": "before its head", "@figee": "fixed", "@disj": "discontinuous noun phrase", "@cont": "contiguous noun phrase", "@surnomc": "noun complement", "@suradj": "adjective complement", "@inf": "infinitive", "@fin": "finite clause", "@deponent": "deponent", "@vj": "lemma with v or j", "@sup1": "supine in -um", "@sup2": "supine in -u", "@libre": "analysed", "@apres": "after its head", "@racine": "on the root", "@ailleurs2": "on another word", "@correl": "correlative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
            "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case", "@voc": "vocative", "@compose": "compound number", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "Roman numeral", "@autrecas": "different case", "@abrege": "abbreviation",
            "supplement": "another analysis"},
@@ -1097,6 +1097,24 @@ def modus(p):
                     yield f"{l} + subj. : {x['rel']}", [m["id"], x["id"]], x["rel"] != "ccomp"
 
 
+def ordo(p):
+    """Hyperbate : un adjectif ou déterminant (amod, det, nummod) séparé de son nom par au moins un mot qui ne
+    dépend pas du groupe. Analyse : disjoint ou contigu, et relation."""
+    M = p["mots"]
+    tete = {m["id"]: m["tete"] for m in M}
+
+    def sous(x, h):
+        while x and x != h:
+            x = tete.get(x)
+        return x == h
+    for m in M:
+        if m["rel"] not in ("amod", "det", "nummod") or not m["tete"]:
+            continue
+        a, b = sorted((m["id"], m["tete"]))
+        disj = any(not sous(x, m["tete"]) for x in range(a + 1, b) if x in tete and par_id(p, x)["upos"] != "PUNCT")
+        yield f"{'@disj' if disj else '@cont'} : {m['rel']}", [m["id"], m["tete"]], False
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -1138,6 +1156,7 @@ PHENOMENES = {
     "lemmata": lemmata,
     "complementa": complementa,
     "modus": modus,
+    "ordo": ordo,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -1199,6 +1218,7 @@ SUPPLEMENTS = {
               ("LLCT", "dep · @apres", lambda p: True),
               ("LLCT", "reparandum · @avant", lambda p: True)],
     "modus": [("PROIEL", "uideo + subj. : conj", lambda p: True)],
+    "ordo": [("CIRCSE", "@disj : amod", lambda p: True)],
     "complementa": [("PROIEL", "@surnomc · @inf : ccomp", lambda p: True),
                     ("LLCT", "@surnomc · @inf : xcomp", lambda p: True),
                     ("PROIEL", "@suradj · @inf : ccomp", lambda p: True)],
