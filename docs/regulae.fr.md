@@ -13,13 +13,14 @@ La norme cherche à donner **une seule analyse** à chaque construction, sans la
 
 ## Écarts avec la norme adnotationes-latinae
 
-La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur cinq points, chaque fois pour suivre Pinkster :
+La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur six points, les cinq premiers pour suivre Pinkster, le dernier pour suivre la page latine d'UD et CIRCSE :
 
 - **Participe apposé** ([PTC-2](phaenomena/participium.md#regle)) : rattaché au verbe en `advcl:pred`, et non au nom en `acl`.
 - **Ablatif sans préposition d'une force** et origine après *natus* ([AG-3, AG-4](phaenomena/agens.md#regle)) : `obl`, et non `obl:agent`.
 - **Complément d'un adjectif** (*dignus*, *plenus*, *cupidus*) ([OBQ-4](phaenomena/obliqui.md#regle)) : `obl:arg`.
 - ***qui* déterminant** ([DET-3](phaenomena/determinans.md#regle)) : `DET`, et non `PRON`.
 - **Attribut de l'objet** ([OC-2](phaenomena/complementum-obiecti.md#regle)) : jamais `advcl:pred`.
+- **Discours direct avec *inquit* en incise** ([OR-1](phaenomena/oratio.md#regle)) : le discours dépend du verbe en `ccomp:reported`, quelle que soit la place du verbe.
 
 ## Règles par fiche
 
@@ -203,3 +204,15 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 | [DET-3](phaenomena/determinans.md#regle) | *qui* est `PRON` comme pronom relatif. Il est `DET` comme déterminant relatif ou interrogatif accordé à un nom (*quae res*, *quo die*, *qui uir?*, *quod facinus?*), sous le lemme *qui*. |
 | [DET-4](phaenomena/determinans.md#regle) | *unus* est `NUM` (`NumType=Card`), `nummod` avec un nom, quel que soit son sens (« un », « seul »). |
 | [DET-5](phaenomena/determinans.md#regle) | Relation. Un `DET` accordé à un nom en dépend en `det`. Un `DET` employé seul reçoit la relation de sa fonction : `nsubj`, `obj`, `obl`, `nmod`… Un `DET` attribut est la tête de la proposition ([COP-1](phaenomena/copula.md#regle)). |
+
+### [Discours rapporté](phaenomena/oratio.md#regle)
+
+| Règle | Énoncé |
+|---|---|
+| [OR-1](phaenomena/oratio.md#regle) | Le discours direct dépend du verbe de parole en `ccomp:reported`, quelle que soit la place du verbe : avant le discours, après lui ou en incise. Ce verbe peut être *inquam*, *aio*, *dico*, *respondeo*, *clamo*, *exclamo*, *for*, *interrogo*, etc. La tête du discours est le prédicat de sa première proposition. Si le discours n'a pas de verbe, c'est le reste promu selon [ELL-1](phaenomena/ellipsis.md#regle). Exemples : *Ante hos sex menses male, ait, dixisti mihi* (*dixisti* `ccomp:reported` de *ait*), *Melibeus ait : « Tu… habebis ? »*. |
+| [OR-2](phaenomena/oratio.md#regle) | Avec un verbe de parole passif ou impersonnel (*dictum est*, *scriptum est*, *legitur*, *dicitur*), le discours direct est `csubj:reported`. |
+| [OR-3](phaenomena/oratio.md#regle) | Le verbe de parole et la première phrase du discours forment un seul arbre, même si un deux-points les sépare. Les phrases suivantes du discours sont des arbres distincts, chacune avec sa racine. Une nouvelle incise (*inquit*) dans l'une d'elles la gouverne à son tour selon OR-1. Dans la première phrase, les propositions qui suivent la première se rattachent à elle selon [CO-1 et CO-5](phaenomena/coordinatio.md#regle). |
+| [OR-4](phaenomena/oratio.md#regle) | Un verbe d'opinion, de demande ou de perception employé en parenthèse dépend du prédicat de la proposition en `parataxis:reporting`. C'est le cas de *credo*, *opinor*, *puto*, *quaeso*, *precor*, *obsecro*, *oro*, *spero*, *scio*, *uideo* quand ils ne régissent pas de proposition : *parce, precor*, *Perlege, deprecor, Fortuitorum Remedia*. |
+| [OR-5](phaenomena/oratio.md#regle) | Un mot qui prépare le discours (*hoc*, *haec*, *sic*, *ita*) garde sa relation : `obj` pour *hoc*, `advmod` pour *sic*. Le discours reste `ccomp:reported` du verbe (*sic hoc respondit : « … »*). |
+| [OR-6](phaenomena/oratio.md#regle) | Discours indirect : |
+| [OR-7](phaenomena/oratio.md#regle) | Une citation employée comme un nom (*hoc ipsum « honeste, sapienter, iuste »*) reçoit la relation de sa fonction (`nsubj`, `obj`, `nmod`). *hoc* en est le `det`. Sa structure interne est gardée. |

@@ -13,13 +13,14 @@ The standard aims to give **a single analysis** to every construction, leaving t
 
 ## Departures from the adnotationes-latinae norm
 
-Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on five points, each time to follow Pinkster:
+Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on six points, the first five to follow Pinkster, the last to follow UD's Latin page and CIRCSE:
 
 - **Appositive participle** ([PTC-2](phaenomena/participium.md#rule)): attached to the verb as `advcl:pred`, not to the noun as `acl`.
 - **Bare ablative of a force** and origin after *natus* ([AG-3, AG-4](phaenomena/agens.md#rule)): `obl`, not `obl:agent`.
 - **Complement of an adjective** (*dignus*, *plenus*, *cupidus*) ([OBQ-4](phaenomena/obliqui.md#rule)): `obl:arg`.
 - **Determiner *qui*** ([DET-3](phaenomena/determinans.md#rule)): `DET`, not `PRON`.
 - **Object complement** ([OC-2](phaenomena/complementum-obiecti.md#rule)): never `advcl:pred`.
+- **Direct speech with inserted *inquit*** ([OR-1](phaenomena/oratio.md#rule)): the speech depends on the verb as `ccomp:reported`, wherever the verb stands.
 
 ## Rules by page
 
@@ -203,3 +204,15 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 | [DET-3](phaenomena/determinans.md#rule) | *qui* is `PRON` as a relative pronoun. It is `DET` as a relative or interrogative determiner agreeing with a noun (*quae res*, *quo die*, *qui uir?*, *quod facinus?*), under the lemma *qui*. |
 | [DET-4](phaenomena/determinans.md#rule) | *unus* is `NUM` (`NumType=Card`), and `nummod` with a noun, whatever its sense ("one", "alone"). |
 | [DET-5](phaenomena/determinans.md#rule) | Relations: |
+
+### [Reported speech](phaenomena/oratio.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [OR-1](phaenomena/oratio.md#rule) | Direct speech depends on the verb of saying as `ccomp:reported`, wherever the verb stands: before the speech, after it, or inserted in it. The verb may be *inquam*, *aio*, *dico*, *respondeo*, *clamo*, *exclamo*, *for*, *interrogo*, and so on. The head of the speech is the predicate of its first clause. If the speech has no verb, the head is the remnant promoted by [ELL-1](phaenomena/ellipsis.md#rule). Examples: *Ante hos sex menses male, ait, dixisti mihi* (*dixisti* is `ccomp:reported` of *ait*); *Melibeus ait: «Tu… habebis?»*. |
+| [OR-2](phaenomena/oratio.md#rule) | With a passive or impersonal verb of saying (*dictum est*, *scriptum est*, *legitur*, *dicitur*), direct speech is `csubj:reported`. |
+| [OR-3](phaenomena/oratio.md#rule) | The verb of saying and the first sentence of the speech form a single tree, even when a colon separates them. Later sentences of the speech are separate trees, each with its own root. A new inserted verb (*inquit*) in one of them governs that sentence in turn, by OR-1. In the first sentence, clauses after the first attach to it by [CO-1 and CO-5](phaenomena/coordinatio.md#rule). |
+| [OR-4](phaenomena/oratio.md#rule) | A verb of opinion, request or perception used as a parenthesis depends on the predicate of the clause as `parataxis:reporting`. This covers *credo*, *opinor*, *puto*, *quaeso*, *precor*, *obsecro*, *oro*, *spero*, *scio* and *uideo* when they govern no clause: *parce, precor*; *Perlege, deprecor, Fortuitorum Remedia*. |
+| [OR-5](phaenomena/oratio.md#rule) | A word that announces the speech (*hoc*, *haec*, *sic*, *ita*) keeps its own relation: `obj` for *hoc*, `advmod` for *sic*. The speech remains `ccomp:reported` of the verb (*sic hoc respondit: «…»*). |
+| [OR-6](phaenomena/oratio.md#rule) | Indirect speech: |
+| [OR-7](phaenomena/oratio.md#rule) | A quotation used as a noun (*hoc ipsum «honeste, sapienter, iuste»*) takes the relation of its function (`nsubj`, `obj`, `nmod`). *hoc* is its `det`. Its internal structure is kept. |

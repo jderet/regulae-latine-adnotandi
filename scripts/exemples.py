@@ -42,6 +42,7 @@ TEXTES = {
            "@propre": "lemme propre", "@origine": "lemme d'origine",
            "@cmp": "comparatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
+           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase",
            "supplement": "autre analyse"},
     "en": {"dp": ":", "phrase": "sentence", "freq_tb": "Treebank", "freq_n": "Occurrences", "freq_an": "Most frequent analyses",
            "source": "Source", "licence": "licence", "conllu": "CoNLL-U lines",
@@ -55,6 +56,7 @@ TEXTES = {
            "@propre": "own lemma", "@origine": "source lemma",
            "@cmp": "comparative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
+           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence",
            "supplement": "another analysis"},
 }
 
@@ -611,6 +613,42 @@ def determinans(p):
         yield f"{'@adn' if adn else '@seul2'} : {m['upos']}", cibles, l in ("hic", "ille", "is")
 
 
+# Discours direct (Pinkster, II, § 14.25) : verbes qui ne servent qu'à l'introduire, et verbes de parole qui
+# l'introduisent aussi (dico, respondeo…), comptés seulement devant une proposition finie sans conjonction.
+PAROLE = {"inquam", "aio"}
+PAROLE2 = {"dico", "respondeo", "clamo", "exclamo", "conclamo", "intono", "for", "loquor", "interrogo", "inclamo"}
+DISCOURS = ("ccomp", "parataxis", "obj", "dep", "xcomp", "csubj")
+
+
+def oratio(p):
+    """Discours direct introduit par inquam, aio ou un verbe de parole. Le verbe est laissé de côté s'il
+    régit une infinitive ou une conjonction (aiunt nos dicere, ait quod… : discours indirect). Pour dico,
+    respondeo, clamo…, le discours doit être une proposition à l'indicatif ou à l'impératif, sans conjonction.
+    Analyse : le discours dépend du verbe (relation du discours), le verbe dépend du discours (relation du
+    verbe), ou le discours n'est pas dans la phrase (PROIEL découpe souvent ait illi et la réplique en deux
+    phrases ; ne vaut que pour inquam et aio)."""
+    for m in p["mots"]:
+        l = u_i(m["lemme"])
+        if l not in PAROLE and l not in PAROLE2:
+            continue
+        ks = enfants(p, m)
+        if any(k["rel"] == "mark" or k["feats"].get("VerbForm") == "Inf" for k in ks):
+            continue
+        d = [k for k in ks if k["rel"].startswith(DISCOURS) and "relcl" not in k["rel"]
+             and k["upos"] not in ("PUNCT", "ADP", "CCONJ") and k["feats"].get("VerbForm") != "Inf"
+             and not any(g["rel"] == "mark" for g in enfants(p, k))]
+        if l in PAROLE2:
+            d = [k for k in d if k["feats"].get("Mood") in ("Ind", "Imp")
+                 and u_i(k["lemme"]) not in ("capio", "incipio", "coepi")]
+        h = par_id(p, m["tete"]) if m["tete"] else None
+        if d:
+            yield f"@discours : {d[0]['rel']} → @parole", [m["id"], d[0]["id"]], l in PAROLE
+        elif m["rel"].startswith("parataxis") and (l in PAROLE or h["feats"].get("Mood") in ("Ind", "Imp")):
+            yield f"@parole : {m['rel']} → @discours", [m["id"], m["tete"]], l in PAROLE
+        elif l in PAROLE and not any(k["upos"] in ("VERB", "AUX", "NOUN", "ADJ", "PRON")
+                                     and k["rel"] in ("conj", "advcl") for k in ks):
+            yield "@isole", [m["id"]], True
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -631,6 +669,7 @@ PHENOMENES = {
     "complementum-obiecti": complementum_obiecti,
     "loca-tempora": loca_tempora,
     "determinans": determinans,
+    "oratio": oratio,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -649,6 +688,8 @@ SUPPLEMENTS = {
                      ("PROIEL", "@direction : obl:arg", lambda p: True)],
     "determinans": [("PROIEL", "@seul2 : ADJ", lambda p: True),
                     ("ITTB", "@seul2 : PRON", lambda p: True)],
+    "oratio": [("Perseus", "@discours : ccomp → @parole", lambda p: True),
+               ("PROIEL", "@parole : parataxis → @discours", lambda p: True)],
 }
 
 
@@ -765,7 +806,7 @@ def svg_proiel(phrase, cibles):
 # --- Écriture des fragments ----------------------------------------------------------------------
 
 def libelle(analyse, t):
-    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2"):
+    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole"):
         analyse = analyse.replace(cle, t[cle])
     return analyse.replace("|", "/")
 

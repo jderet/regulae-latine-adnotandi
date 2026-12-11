@@ -29,11 +29,11 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Comparaison](comparatio.md) | second terme nominal `advcl:cmp` ou `obl:cmp` ; ablatif `obl:cmp` ou `obl` ; rattachement au verbe ou à l'adverbe ; *quam* tête dans PROIEL |
 | [Attribut de l'objet](complementum-obiecti.md) | `xcomp` ou `advcl:pred` ; attribut ou infinitive sans *esse* |
 | [Déterminants et pronoms](determinans.md) | `DET` fixe ou `PRON` selon l'emploi ; *is* `PRON` ; *multus*, *totus* `ADJ` dans PROIEL |
+| [Discours rapporté](oratio.md) | discours `ccomp:reported` du verbe en toute position, ou verbe en incise `parataxis` ; discours hors de la phrase dans PROIEL |
 | [Lieu et temps](loca-tempora.md) | `obl:lmod`, `obl:tmod` employés ou non ; accusatif de direction `obj`, `obl:arg` ou `obl:lmod` |
 
 ## À venir
 
-- Discours rapporté : *inquit*, discours direct (`parataxis:reporting`, `ccomp:reported`)
 - Particules de discours (*nam*, *enim*, *autem*, *quidem*)
 - Enclitique *-ne* et interrogation
 - Noms propres composés (`flat:name`) et abréviations (*M.*, *Kal.*)

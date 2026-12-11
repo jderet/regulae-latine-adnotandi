@@ -29,11 +29,11 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Comparison](comparatio.md) | nominal second term `advcl:cmp` or `obl:cmp`; ablative `obl:cmp` or `obl`; attachment to the verb or the adverb; *quam* as head in PROIEL |
 | [Object complement](complementum-obiecti.md) | `xcomp` or `advcl:pred`; complement or accusative and infinitive without *esse* |
 | [Determiners and pronouns](determinans.md) | fixed `DET` or `PRON` by use; *is* as `PRON`; *multus*, *totus* as `ADJ` in PROIEL |
+| [Reported speech](oratio.md) | speech `ccomp:reported` of the verb in any position, or inserted verb as `parataxis`; speech outside the sentence in PROIEL |
 | [Place and time](loca-tempora.md) | `obl:lmod`, `obl:tmod` used or not; accusative of direction `obj`, `obl:arg` or `obl:lmod` |
 
 ## Coming next
 
-- Reported speech: *inquit*, direct speech (`parataxis:reporting`, `ccomp:reported`)
 - Discourse particles (*nam*, *enim*, *autem*, *quidem*)
 - The enclitic *-ne* and questions
 - Multiword proper names (`flat:name`) and abbreviations (*M.*, *Kal.*)
