@@ -243,3 +243,17 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 | [INT-7](phaenomena/interrogatio.md#rule) | Some expressions are used as indefinites: *nescio quis*, *nescio quid*, *nescio qui* + noun, *nescio quomodo*, *nescio an*. When such an expression is a constituent of another clause and has no verb of its own (*grande nescio quid parat*, *nescio qua dulcedine*), it is fixed. |
 | [INT-8](phaenomena/interrogatio.md#rule) | A verbless question (*quid?*, *quid tum?*, *cur?*, *quo mihi fortunam?*) follows [SV-1](phaenomena/sine-verbo.md#rule) and [ELL-1](phaenomena/ellipsis.md#rule): the promoted remnant is the root. *quid?* on its own is a `PRON` root. |
 | [INT-9](phaenomena/interrogatio.md#rule) | An exclamation (*quam magnus!*, *ut…!*, *qualis artifex pereo!*) is treated like a direct question. Exclamatory *quam* and *ut* are `ADV` `advmod` of the word they modify, and *qualis* keeps its function. |
+
+### [Negation](phaenomena/negatio.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [NEG-1](phaenomena/negatio.md#rule) | *non*, *haud* and the adverb *nē* (prohibitive, and the first part of *ne… quidem*) are `PART`, with the feature `Polarity=Neg`. They depend on the word they negate as `advmod:neg`. |
+| [NEG-2](phaenomena/negatio.md#rule) | Two kinds of negation are distinguished: |
+| [NEG-3](phaenomena/negatio.md#rule) | Adverb *nē* and conjunction *nē* are two words with the same lemma *ne*: |
+| [NEG-4](phaenomena/negatio.md#rule) | In *ne… quidem*, *ne* (`PART` `advmod:neg`) and *quidem* (`PART` `discourse`) both depend on the word they enclose, which is the word in focus (in *ne epistula quidem*, it is *epistula*). If that word is the predicate, they depend on the predicate. *ne quidem* written side by side is treated the same way. |
+| [NEG-5](phaenomena/negatio.md#rule) | *nec*, *neque*, *neue* and *neu* are `CCONJ` with `Polarity=Neg`, and are never split ([CO-3](phaenomena/coordinatio.md#rule)). As coordinators they are `cc` of the conjunct they introduce ([CO-2](phaenomena/coordinatio.md#rule)). In *nec… nec*, each *nec* is `cc` of its conjunct, the first included. *nec* meaning "not even" (= *ne… quidem*), with no conjunct, is `advmod:neg` of the word it puts in focus. |
+| [NEG-6](phaenomena/negatio.md#rule) | Negative words keep their category and function, with the feature `PronType=Neg`: |
+| [NEG-7](phaenomena/negatio.md#rule) | A negation can stand alone when the rest of the clause is understood: *an non?*, *si non*, *uel non*, *non ego*. The negator is then the remnant promoted by [ELL-1](phaenomena/ellipsis.md#rule). It takes the relation of the missing clause (`conj`, `advcl`…), and any other remnants depend on it as `orphan`. *necne* falls under [INT-4](phaenomena/interrogatio.md#rule). |
+| [NEG-8](phaenomena/negatio.md#rule) | When a clause has several negators (*non nihil*, *nemo non*, *non nescio*, *neque… non*), each one gets its own analysis under NEG-1 to NEG-6. None are merged, even when the meaning is positive. |
+| [NEG-9](phaenomena/negatio.md#rule) | Three further cases: |

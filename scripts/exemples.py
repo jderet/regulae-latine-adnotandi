@@ -42,7 +42,7 @@ TEXTES = {
            "@propre": "lemme propre", "@origine": "lemme d'origine",
            "@cmp": "comparatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
-           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase",
+           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat",
            "supplement": "autre analyse"},
     "en": {"dp": ":", "phrase": "sentence", "freq_tb": "Treebank", "freq_n": "Occurrences", "freq_an": "Most frequent analyses",
            "source": "Source", "licence": "licence", "conllu": "CoNLL-U lines",
@@ -56,7 +56,7 @@ TEXTES = {
            "@propre": "own lemma", "@origine": "source lemma",
            "@cmp": "comparative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
-           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence",
+           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate",
            "supplement": "another analysis"},
 }
 
@@ -705,6 +705,30 @@ def interrogatio(p):
         yield f"{mot} : {m['upos']} {m['rel']} · {h['rel']}", [m["id"], h["id"]], f in ("ne", "num", "utrum")
 
 
+def tete_categorie(p, h):
+    """« prédicat » si la tête est un verbe ou porte une copule ou un sujet ; sinon sa catégorie."""
+    if h["upos"] in ("VERB", "AUX") or any(x["tete"] == h["id"] and x["rel"] in ("cop", "nsubj", "nsubj:pass", "csubj")
+                                          for x in p["mots"]):
+        return "@predicat"
+    return h["upos"]
+
+
+def negatio(p):
+    """Négateur : non, haud, et ne qui n'introduit pas de proposition (ne prohibitif, ne… quidem) : ne qui
+    est mark, -ne enclitique, ne de neque découpé (ne + que) sont écartés. Analyse : catégorie et relation du
+    négateur, puis nature de sa tête (prédicat de la proposition, ou mot qu'il nie localement)."""
+    for i, m in enumerate(p["mots"]):
+        f = u_i(m["forme"].lower())
+        if f not in ("non", "haud", "ne") or not m["tete"]:
+            continue
+        if f == "ne":
+            suivant = p["mots"][i + 1]["forme"].lower() if i + 1 < len(p["mots"]) else ""
+            if m["rel"] == "mark" or suivant in ("que", "c") or enclitique_ne(p, i):
+                continue
+        h = par_id(p, m["tete"])
+        yield f"{f} : {m['upos']} {m['rel']} → {tete_categorie(p, h)}", [m["id"], h["id"]], f != "non"
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -728,6 +752,7 @@ PHENOMENES = {
     "oratio": oratio,
     "circumstantiales": circumstantiales,
     "interrogatio": interrogatio,
+    "negatio": negatio,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -754,6 +779,9 @@ SUPPLEMENTS = {
     "interrogatio": [("CIRCSE", "an : PART cc · conj", lambda p: True),
                      ("PROIEL", "numquid : ADV advmod · root", lambda p: True),
                      ("UDante", "utrum : SCONJ mark · ccomp", lambda p: True)],
+    "negatio": [("CIRCSE", "non : PART advmod:neg → NOUN", lambda p: True),
+                ("Perseus", "ne : ADV advmod → @predicat", lambda p: True),
+                ("ITTB", "non : PART conj → @predicat", lambda p: True)],
 }
 
 
@@ -870,7 +898,7 @@ def svg_proiel(phrase, cibles):
 # --- Écriture des fragments ----------------------------------------------------------------------
 
 def libelle(analyse, t):
-    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole"):
+    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole", "@predicat"):
         analyse = analyse.replace(cle, t[cle])
     return analyse.replace("|", "/")
 
