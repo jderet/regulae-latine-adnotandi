@@ -53,7 +53,6 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Wishes, injunctions, middle voice](modus.md) | *age* as `INTJ`, `conj` or `discourse`; *uide* + subjunctive as `conj` |
 | [Word order, hyperbaton, tmesis](ordo.md) | separated *-cumque* as `mark` or `case` |
 
-## Coming next
+## Coverage
 
-Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
-
+Every chapter of Pinkster is covered by at least one page and its rule. The chapter-by-chapter mapping is on the [Coverage](../couverture.md) page.

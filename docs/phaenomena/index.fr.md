@@ -53,7 +53,6 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Souhaits, injonctions, voix moyenne](modus.md) | *age* `INTJ`, `conj` ou `discourse` ; *uide* + subjonctif `conj` |
 | [Ordre des mots, hyperbate, tmèse](ordo.md) | *-cumque* séparé `mark` ou `case` |
 
-## À venir
+## Couverture
 
-Chaque chapitre de Pinkster doit être couvert par au moins une fiche et sa règle. Fiches prévues :
-
+Chaque chapitre de Pinkster est couvert par au moins une fiche et sa règle. La correspondance chapitre par chapitre se trouve sur la page [Couverture](../couverture.md).
