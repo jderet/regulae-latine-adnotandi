@@ -20,7 +20,7 @@
 
 **Fondements.** Pinkster (II, ch. 21) définit le prédicat secondaire comme un constituant facultatif, accordé avec un argument, qui n'en est pas l'attribut. Il est valable au temps du verbe principal (§ 21.1 : *maesti… se receperunt*, *quos omnes vicit*, *quaestorem consul ornaram*). Il le distingue de l'adverbe (§ 21.20) et de l'apposition (§ 21.19). Pour Pinkster, le prédicat secondaire n'est relié au verbe par aucune relation de sens. La norme le rattache pourtant au verbe : UD ne connaît pas de double rattachement dans l'arbre de base, et le verbe est la seule tête qui donne le même arbre que le nom soit exprimé ou non. Pinkster oppose ce constituant facultatif aux attributs obligatoires des verbes copulatifs (I, § 4.97) et de l'objet (I, § 4.87). C'est la distinction d'UD entre `advcl` et `xcomp`.
 
-**Par rapport à adnotationes-latinae.** La norme est la même (décisions 25 et 28). Elle ajoute les noms et les quantificateurs prédicats, et les tests.
+**Par rapport à adnotationes-latinae.** La norme est la même pour les adjectifs (décisions 25 et 28). Elle ajoute les quantificateurs prédicats et les tests. **Écart proposé, à valider** (le même que [NOM-5](nomen.md#regle)) : la norme fait d'un nom prédiqué d'un pronom ou d'un sujet non exprimé un `xcomp` (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). PRD-1 en fait un `advcl:pred` (*quaestorem consul ornaram*), comme l'adjectif, car Pinkster traite ces noms comme des prédicats seconds (ch. 21) et non comme des compléments exigés par le verbe.
 
 ## En bref
 

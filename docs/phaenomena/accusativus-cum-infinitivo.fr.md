@@ -5,7 +5,7 @@
 ## Règle
 
 !!! abstract "Norme"
-    **ACI-1.** La proposition infinitive (accusatif + infinitif) a pour tête l'infinitif. Celui-ci dépend du verbe principal en `ccomp` si la proposition est objet, en `csubj` si elle est sujet (*necesse est*, *oportet*, *constat*, et tout verbe au passif impersonnel : *traditur*). L'accusatif est le sujet de l'infinitif : `nsubj`, ou `nsubj:pass` si l'infinitif est passif.
+    **ACI-1.** La proposition infinitive (accusatif + infinitif) a pour tête l'infinitif. Celui-ci dépend du verbe principal en `ccomp` si la proposition est objet, en `csubj` si elle est sujet (*necesse est*, *oportet*, *constat*), et en `csubj:pass` si elle est sujet d'un verbe passif (*traditur*, *dicitur*, *creditur*), comme en [IMP-5](impersonalia.md#regle). L'accusatif est le sujet de l'infinitif : `nsubj`, ou `nsubj:pass` si l'infinitif est passif.
 
     **ACI-2.** Un infinitif sans sujet propre, dont le sujet est celui du verbe principal (*possum*, *uolo* sans accusatif, *incipio*, *debeo*, *statuo*), est `xcomp`.
 

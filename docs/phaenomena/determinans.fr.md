@@ -27,7 +27,7 @@
 
 **Fondements.** Pinkster (I, § 3.8) oppose les pronoms personnels, qui ne s'emploient que seuls, aux autres pronoms. Ceux-ci ont « en commun le fait de pouvoir être employés seuls et comme déterminants », avec les mêmes formes à quelques exceptions près : *quis* / *qui*, *quid* / *quod*. Les possessifs se comportent comme des adjectifs (Pinkster, *ibid.*). UD les range parmi les `DET` quand ils déterminent un nom. La catégorie fixe par lemme est celle de CIRCSE (Sénèque), Perseus, ITTB et LLCT pour *hic* et *ille*. Elle est la seule à donner une étiquette constante sans interprétation. Les quantifiants (*omnis*, *multus*) sont `DET` dans tous les treebanks UD sauf PROIEL. Les formes distinctes *quis* / *qui* justifient DET-2 et DET-3.
 
-**Par rapport à adnotationes-latinae.** La norme est la même (décisions 16 et 17). Elle tranche deux points ouverts. *unus* est `NUM`. *qui* déterminant est `DET`, comme dans Perseus et LLCT, alors que la norme mettait *qui* en `PRON` dans tous les cas.
+**Par rapport à adnotationes-latinae.** La norme est la même (décisions 16 et 17). *unus* est `NUM`, comme dans la norme, qui le range parmi les cardinaux. *qui* déterminant est `DET`, comme dans Perseus et LLCT, alors que la norme mettait *qui* en `PRON` dans tous les cas.
 
 ## En bref
 

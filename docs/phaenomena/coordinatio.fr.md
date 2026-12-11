@@ -17,11 +17,17 @@
 
     **CO-6.** Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations. *non* est `advmod:neg`, *solum* et *etiam* sont `advmod:emph` ([FOC-1](focus.md#regle)), *sed* est `cc`, *cum* et *tum* `cc`.
 
+    **CO-7.** Coordination épitactique, c'est-à-dire une précision ajoutée par un coordonnant sans conjoint correspondant dans ce qui précède (*multa euenient, et merito meo* ; *prohibiti estis, et prohibiti summa cum iniuria* ; *ueteranos tueri debeo, sed eos quibus sanitas est* ; *idque*, *et quidem*). La précision dépend de la tête de ce qu'elle précise en `conj:expl`, et le coordonnant est son `cc` (norme adnotationes-latinae). Si la précision n'a pas de verbe, son premier reste est la tête selon [ELL-1](ellipsis.md#regle). La reformulation par *id est*, *scilicet*, *uidelicet* relève de [PAR-5](particulae.md#regle).
+
+    **CO-8.** Un mot répété à la suite sans coordonnant pour l'insistance (*iam iam*, *ego ego*, *i i*) : la répétition dépend du premier mot en `flat:redup`. Avec un coordonnant (*iam iamque*, *magis magisque*, *etiam atque etiam*), c'est une coordination ordinaire (CO-1, CO-2).
+
 **Tests.** Juxtaposition sans conjonction : si on peut ajouter *et* entre les deux sans changer le sens, on applique CO-5 (`conj`). Sinon, c'est une `parataxis`.
 
 **Fondements.** Pinkster (II, ch. 19) distingue la coordination avec conjonction (§ 19.2) et sans conjonction (§ 19.14), les conjonctions copulatives et disjonctives (§ 19.23, § 19.43), l'adversative (§ 19.61) et les quasi-coordinations (§ 19.71). UD analyse la coordination en mettant le premier conjoint en tête et en rattachant la conjonction au conjoint qui la suit. C'est sa règle générale. Elle est appliquée par CIRCSE, PROIEL, ITTB, LLCT et UDante (de 0 à 7 % d'écarts). Perseus est le seul à rattacher la conjonction à son hôte, dans 65 % des cas. Cela vient de la conversion du LDT.
 
-**Par rapport à adnotationes-latinae.** La norme est la même pour les conjoints (CO-1 à CO-4) et pour l'asyndète en série (*ueni, uidi, uici* : `conj`). **Écart proposé, à valider** : la norme réserve `parataxis` à la parenthèse et à la proposition insérée, et fait `conj` de toutes les propositions principales juxtaposées. CO-5 met aussi en `parataxis` la proposition juxtaposée qui explique ou justifie la précédente sans être sur le même plan. Pinkster distingue la coordination asyndétique (§ 19.14) de la simple juxtaposition de phrases, et UD réserve `conj` aux éléments de même rang.
+La coordination épitactique (§ 19.67), qui ajoute une précision sans conjoint correspondant, justifie le sous-type `conj:expl` (CO-7).
+
+**Par rapport à adnotationes-latinae.** La norme est la même pour les conjoints (CO-1 à CO-4), pour `conj:expl` (CO-7) et pour `flat:redup` (CO-8) et pour l'asyndète en série (*ueni, uidi, uici* : `conj`). **Écart proposé, à valider** : la norme réserve `parataxis` à la parenthèse et à la proposition insérée, et fait `conj` de toutes les propositions principales juxtaposées. CO-5 met aussi en `parataxis` la proposition juxtaposée qui explique ou justifie la précédente sans être sur le même plan. Pinkster distingue la coordination asyndétique (§ 19.14) de la simple juxtaposition de phrases, et UD réserve `conj` aux éléments de même rang.
 
 ## En bref
 

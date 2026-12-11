@@ -27,7 +27,8 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 
 A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out six more departures, which the pages flag:
 
-- **Noun agreeing with a pronoun** ([NOM-5](phaenomena/nomen.md#rule)): `advcl:pred` or `appos`, not `xcomp`.
+- **Noun agreeing with a pronoun or an unexpressed subject** ([NOM-5](phaenomena/nomen.md#rule), [PRD-1](phaenomena/praedicatiuum.md#rule)): `advcl:pred` or `appos`, not `xcomp`.
+- **Dominant participle** ([PTC-3](phaenomena/participium.md#rule), [GER-2](phaenomena/gerundium-gerundivum.md#rule)): the participle is the head and the noun its `nsubj:pass`, instead of the participle as `acl` of the noun.
 - **Address inside a subordinate clause** ([VOC-1](phaenomena/uocatiuus.md#rule)): attached to the main predicate, not to the subordinate one.
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#rule)): `INTJ` `discourse`, not `PART` `advmod:emph`.
 - **Particle of an indirect question** ([INT-5](phaenomena/interrogatio.md#rule)): `mark`, not `discourse`.
@@ -59,7 +60,7 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 
 | Rule | Statement |
 |---|---|
-| [ACI-1](phaenomena/accusativus-cum-infinitivo.md#rule) | The infinitive clause (accusative + infinitive) is headed by the infinitive. The infinitive depends on the main verb as `ccomp` if the clause is the object, and as `csubj` if it is the subject (*necesse est*, *oportet*, *constat*, and any verb in the impersonal passive: *traditur*). The accusative is the subject of the infinitive: `nsubj`, or `nsubj:pass` if the infinitive is passive. |
+| [ACI-1](phaenomena/accusativus-cum-infinitivo.md#rule) | The infinitive clause (accusative + infinitive) is headed by the infinitive. The infinitive depends on the main verb as `ccomp` if the clause is the object, as `csubj` if it is the subject (*necesse est*, *oportet*, *constat*), and as `csubj:pass` if it is the subject of a passive verb (*traditur*, *dicitur*, *creditur*), as in [IMP-5](phaenomena/impersonalia.md#rule). The accusative is the subject of the infinitive: `nsubj`, or `nsubj:pass` if the infinitive is passive. |
 | [ACI-2](phaenomena/accusativus-cum-infinitivo.md#rule) | An infinitive with no subject of its own, whose subject is the subject of the main verb, is `xcomp`. This is the case after *possum*, *uolo* without an accusative, *incipio*, *debeo* and *statuo*. |
 | [ACI-3](phaenomena/accusativus-cum-infinitivo.md#rule) | Verbs of ordering and allowing. The accusative may be the addressee of the order or permission. It is then the object of the main verb, and the infinitive is `xcomp`. |
 | [ACI-4](phaenomena/accusativus-cum-infinitivo.md#rule) | Nominative + infinitive (*dicitur esse*, *uidetur fecisse*). The nominative is the subject of the main verb (`nsubj:pass` of *dicitur*, `nsubj` of *uidetur*), and the infinitive is `xcomp`. |
@@ -85,6 +86,8 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 | [CO-4](phaenomena/coordinatio.md#rule) | A dependent shared by all conjuncts depends on the first conjunct. A dependent of one conjunct only depends on that conjunct. |
 | [CO-5](phaenomena/coordinatio.md#rule) | Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*). Two juxtaposed independent clauses that do not form a series are `parataxis`: a parenthesis, an explanation, or direct speech without a verb of saying. |
 | [CO-6](phaenomena/coordinatio.md#rule) | *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* is `advmod:neg`, *solum* and *etiam* are `advmod:emph` ([FOC-1](phaenomena/focus.md#rule)), *sed* is `cc`, *cum* and *tum* `cc`. |
+| [CO-7](phaenomena/coordinatio.md#rule) | Epitactic coordination, i.e. a specification added by a coordinator with no corresponding conjunct in what precedes (*multa euenient, et merito meo*; *prohibiti estis, et prohibiti summa cum iniuria*; *ueteranos tueri debeo, sed eos quibus sanitas est*; *idque*, *et quidem*). The specification depends on the head of what it specifies as `conj:expl`, and the coordinator is its `cc` (adnotationes-latinae standard). If the specification has no verb, its first remnant heads it, following [ELL-1](phaenomena/ellipsis.md#rule). Reformulation with *id est*, *scilicet*, *uidelicet* falls under [PAR-5](phaenomena/particulae.md#rule). |
+| [CO-8](phaenomena/coordinatio.md#rule) | A word repeated in sequence without a coordinator for emphasis (*iam iam*, *ego ego*, *i i*): the repetition depends on the first word as `flat:redup`. With a coordinator (*iam iamque*, *magis magisque*, *etiam atque etiam*), it is ordinary coordination (CO-1, CO-2). |
 
 ### [Verbless clauses](phaenomena/sine-verbo.md#rule)
 
@@ -137,7 +140,7 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 
 | Rule | Statement |
 |---|---|
-| [UT-1](phaenomena/ut-completiva.md#rule) | A clause in *ut*, *ne*, *ut non* or *quominus* with the subjunctive is `ccomp` of the verb whose argument it is, or `csubj` if it is the subject. *ut* / *ne* is `SCONJ` `mark`. This applies to verbs of: |
+| [UT-1](phaenomena/ut-completiva.md#rule) | A clause in *ut*, *ne*, *ut non* or *quominus* with the subjunctive is `ccomp` of the verb whose argument it is, or `csubj` if it is the subject, and `csubj:pass` if it is the subject of a passive verb (*imperatum est ut*, *persuasum est ut*). *ut* / *ne* is `SCONJ` `mark`. This applies to verbs of: |
 | [UT-2](phaenomena/ut-completiva.md#rule) | An adverbial purpose or result clause is `advcl`. No verb requires it (*uenit ut uideret*; *tanta uis fuit ut…*). |
 | [UT-3](phaenomena/ut-completiva.md#rule) | An *ut* clause that complements a noun (*spes ut…*, *consilium ne…*) is `acl`. |
 

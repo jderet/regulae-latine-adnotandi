@@ -27,7 +27,7 @@
     - the verb is the only head that gives the same tree whether the noun is expressed or not.
 - Pinkster contrasts this optional constituent with the obligatory complements of copular verbs (I, § 4.97) and the object complement (I, § 4.87). This is UD's distinction between `advcl` and `xcomp`.
 
-**Compared with adnotationes-latinae.** The rule is the same (decisions 25 and 28). This page adds nominal and quantifier predicates, and the tests.
+**Compared with adnotationes-latinae.** The rule is the same for adjectives (decisions 25 and 28). This page adds quantifier predicates and the tests. **Proposed departure, awaiting validation** (the same as [NOM-5](nomen.md#rule)): that standard makes a noun predicated of a pronoun or of an unexpressed subject `xcomp` (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). PRD-1 makes it `advcl:pred` (*quaestorem consul ornaram*), like the adjective, because Pinkster treats these nouns as secondary predicates (ch. 21), not as complements required by the verb.
 
 ## At a glance
 

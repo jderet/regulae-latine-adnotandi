@@ -27,7 +27,8 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 
 Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructions de la chaîne d'annotation) a fait apparaître six autres écarts, que les fiches signalent :
 
-- **Nom accordé avec un pronom** ([NOM-5](phaenomena/nomen.md#regle)) : `advcl:pred` ou `appos`, et non `xcomp`.
+- **Nom accordé avec un pronom ou un sujet non exprimé** ([NOM-5](phaenomena/nomen.md#regle), [PRD-1](phaenomena/praedicatiuum.md#regle)) : `advcl:pred` ou `appos`, et non `xcomp`.
+- **Participe dominant** ([PTC-3](phaenomena/participium.md#regle), [GER-2](phaenomena/gerundium-gerundivum.md#regle)) : le participe est la tête, et le nom son `nsubj:pass`, au lieu du participe `acl` du nom.
 - **Apostrophe dans une subordonnée** ([VOC-1](phaenomena/uocatiuus.md#regle)) : rattachée au prédicat principal, et non à celui de la subordonnée.
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#regle)) : `INTJ` `discourse`, et non `PART` `advmod:emph`.
 - **Particule d'une question indirecte** ([INT-5](phaenomena/interrogatio.md#regle)) : `mark`, et non `discourse`.
@@ -59,7 +60,7 @@ Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructi
 
 | Règle | Énoncé |
 |---|---|
-| [ACI-1](phaenomena/accusativus-cum-infinitivo.md#regle) | La proposition infinitive (accusatif + infinitif) a pour tête l'infinitif. Celui-ci dépend du verbe principal en `ccomp` si la proposition est objet, en `csubj` si elle est sujet (*necesse est*, *oportet*, *constat*, et tout verbe au passif impersonnel : *traditur*). L'accusatif est le sujet de l'infinitif : `nsubj`, ou `nsubj:pass` si l'infinitif est passif. |
+| [ACI-1](phaenomena/accusativus-cum-infinitivo.md#regle) | La proposition infinitive (accusatif + infinitif) a pour tête l'infinitif. Celui-ci dépend du verbe principal en `ccomp` si la proposition est objet, en `csubj` si elle est sujet (*necesse est*, *oportet*, *constat*), et en `csubj:pass` si elle est sujet d'un verbe passif (*traditur*, *dicitur*, *creditur*), comme en [IMP-5](phaenomena/impersonalia.md#regle). L'accusatif est le sujet de l'infinitif : `nsubj`, ou `nsubj:pass` si l'infinitif est passif. |
 | [ACI-2](phaenomena/accusativus-cum-infinitivo.md#regle) | Un infinitif sans sujet propre, dont le sujet est celui du verbe principal (*possum*, *uolo* sans accusatif, *incipio*, *debeo*, *statuo*), est `xcomp`. |
 | [ACI-3](phaenomena/accusativus-cum-infinitivo.md#regle) | Verbes d'ordre et de permission. L'accusatif peut être le destinataire de l'ordre ou de la permission : il est alors l'objet du verbe principal, et l'infinitif est `xcomp`. |
 | [ACI-4](phaenomena/accusativus-cum-infinitivo.md#regle) | Nominatif + infinitif (*dicitur esse*, *uidetur fecisse*) : le nominatif est le sujet du verbe principal (`nsubj:pass` de *dicitur*, `nsubj` de *uidetur*), et l'infinitif est `xcomp`. |
@@ -85,6 +86,8 @@ Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructi
 | [CO-4](phaenomena/coordinatio.md#regle) | Un dépendant commun à tous les conjoints dépend du premier conjoint. Un dépendant propre à un conjoint dépend de ce conjoint. |
 | [CO-5](phaenomena/coordinatio.md#regle) | Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction et d'être sur le même plan (*ueni, uidi, uici*). Deux propositions indépendantes juxtaposées sans rapport de série sont `parataxis` : incise, explication, discours direct introduit sans verbe. |
 | [CO-6](phaenomena/coordinatio.md#regle) | Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations. *non* est `advmod:neg`, *solum* et *etiam* sont `advmod:emph` ([FOC-1](phaenomena/focus.md#regle)), *sed* est `cc`, *cum* et *tum* `cc`. |
+| [CO-7](phaenomena/coordinatio.md#regle) | Coordination épitactique, c'est-à-dire une précision ajoutée par un coordonnant sans conjoint correspondant dans ce qui précède (*multa euenient, et merito meo* ; *prohibiti estis, et prohibiti summa cum iniuria* ; *ueteranos tueri debeo, sed eos quibus sanitas est* ; *idque*, *et quidem*). La précision dépend de la tête de ce qu'elle précise en `conj:expl`, et le coordonnant est son `cc` (norme adnotationes-latinae). Si la précision n'a pas de verbe, son premier reste est la tête selon [ELL-1](phaenomena/ellipsis.md#regle). La reformulation par *id est*, *scilicet*, *uidelicet* relève de [PAR-5](phaenomena/particulae.md#regle). |
+| [CO-8](phaenomena/coordinatio.md#regle) | Un mot répété à la suite sans coordonnant pour l'insistance (*iam iam*, *ego ego*, *i i*) : la répétition dépend du premier mot en `flat:redup`. Avec un coordonnant (*iam iamque*, *magis magisque*, *etiam atque etiam*), c'est une coordination ordinaire (CO-1, CO-2). |
 
 ### [Proposition sans verbe](phaenomena/sine-verbo.md#regle)
 
@@ -137,7 +140,7 @@ Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructi
 
 | Règle | Énoncé |
 |---|---|
-| [UT-1](phaenomena/ut-completiva.md#regle) | Une proposition en *ut*, *ne*, *ut non* ou *quominus* au subjonctif est `ccomp` du verbe dont elle est l'argument, ou `csubj` si elle est sujet. *ut* / *ne* est `SCONJ` `mark`. Cela vaut pour les verbes de : |
+| [UT-1](phaenomena/ut-completiva.md#regle) | Une proposition en *ut*, *ne*, *ut non* ou *quominus* au subjonctif est `ccomp` du verbe dont elle est l'argument, ou `csubj` si elle est sujet, et `csubj:pass` si elle est sujet d'un verbe passif (*imperatum est ut*, *persuasum est ut*). *ut* / *ne* est `SCONJ` `mark`. Cela vaut pour les verbes de : |
 | [UT-2](phaenomena/ut-completiva.md#regle) | Une proposition finale ou consécutive circonstancielle est `advcl`. Elle n'est requise par aucun verbe (*uenit ut uideret* ; *tanta uis fuit ut…*). |
 | [UT-3](phaenomena/ut-completiva.md#regle) | Une proposition en *ut* qui complète un nom (*spes ut…*, *consilium ne…*) est `acl`. |
 

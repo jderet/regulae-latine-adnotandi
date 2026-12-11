@@ -5,7 +5,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **ACI-1.** The infinitive clause (accusative + infinitive) is headed by the infinitive. The infinitive depends on the main verb as `ccomp` if the clause is the object, and as `csubj` if it is the subject (*necesse est*, *oportet*, *constat*, and any verb in the impersonal passive: *traditur*). The accusative is the subject of the infinitive: `nsubj`, or `nsubj:pass` if the infinitive is passive.
+    **ACI-1.** The infinitive clause (accusative + infinitive) is headed by the infinitive. The infinitive depends on the main verb as `ccomp` if the clause is the object, as `csubj` if it is the subject (*necesse est*, *oportet*, *constat*), and as `csubj:pass` if it is the subject of a passive verb (*traditur*, *dicitur*, *creditur*), as in [IMP-5](impersonalia.md#rule). The accusative is the subject of the infinitive: `nsubj`, or `nsubj:pass` if the infinitive is passive.
 
     **ACI-2.** An infinitive with no subject of its own, whose subject is the subject of the main verb, is `xcomp`. This is the case after *possum*, *uolo* without an accusative, *incipio*, *debeo* and *statuo*.
 

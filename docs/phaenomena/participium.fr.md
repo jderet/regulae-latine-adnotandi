@@ -24,7 +24,9 @@
 
 **Fondements.** Pinkster (II, ch. 21) range le participe apposé parmi les prédicats secondaires (§ 21.1, ex. *flens abiit*). C'est un constituant facultatif, rapporté à un argument avec lequel il s'accorde, mais qui « n'est pas un attribut de ce constituant ». Il est valable au temps du verbe principal. Pinkster ajoute que l'analyse adverbiale ne convient pas toujours (§ 21.1). UD range le prédicatif facultatif (« depictive ») parmi les `advcl`. Le sous-type `advcl:pred` est celui de CIRCSE et d'UDante. Le rattachement au verbe est celui de PROIEL, qui distinguait déjà le prédicatif (`xadv`) de l'épithète (`atr`). Le participe dominant est décrit par Pinkster en II, § 15.132 et § 14.14.
 
-**Par rapport à adnotationes-latinae.** C'est le principal écart. CIRCSE et la norme adnotationes-latinae rattachent au nom, en `acl`, tout participe accordé à un nom exprimé, même en hyperbate. La norme proposée rattache au verbe le participe prédicatif (PTC-2), conformément à Pinkster et à UD. `advcl:pred` ne dépend donc plus de l'expression du nom. Le même participe reçoit la même analyse, que son nom soit écrit ou non.
+**Par rapport à adnotationes-latinae.** C'est le principal écart. CIRCSE et la norme adnotationes-latinae rattachent au nom, en `acl`, tout participe accordé à un nom exprimé, même en hyperbate. La norme proposée rattache au verbe le participe prédicatif (PTC-2), conformément à Pinkster et à UD. `advcl:pred` ne dépend donc plus de l'expression du nom. Le même participe reçoit la même analyse, que son nom soit écrit ou non. Cet écart a été validé.
+
+**Écart proposé, à valider** : PTC-3 fait aussi du participe dominant (*ab urbe condita*, *post Christum natum*) la tête du groupe, avec le nom en `nsubj:pass`. La norme rattache tout participe accordé au nom en `acl`. Pinkster (II, § 15) montre que dans ce tour le participe porte le sens principal : *ab urbe condita* signifie « depuis la fondation de la ville », et non « depuis la ville fondée ». [GER-2](gerundium-gerundivum.md#regle) applique la même analyse à l'adjectif verbal accordé (*ad pacem petendam*), que la norme ne règle pas.
 
 ## En bref
 

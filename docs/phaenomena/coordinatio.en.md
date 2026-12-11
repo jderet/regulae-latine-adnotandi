@@ -17,6 +17,10 @@
 
     **CO-6.** *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* is `advmod:neg`, *solum* and *etiam* are `advmod:emph` ([FOC-1](focus.md#rule)), *sed* is `cc`, *cum* and *tum* `cc`.
 
+    **CO-7.** Epitactic coordination, i.e. a specification added by a coordinator with no corresponding conjunct in what precedes (*multa euenient, et merito meo*; *prohibiti estis, et prohibiti summa cum iniuria*; *ueteranos tueri debeo, sed eos quibus sanitas est*; *idque*, *et quidem*). The specification depends on the head of what it specifies as `conj:expl`, and the coordinator is its `cc` (adnotationes-latinae standard). If the specification has no verb, its first remnant heads it, following [ELL-1](ellipsis.md#rule). Reformulation with *id est*, *scilicet*, *uidelicet* falls under [PAR-5](particulae.md#rule).
+
+    **CO-8.** A word repeated in sequence without a coordinator for emphasis (*iam iam*, *ego ego*, *i i*): the repetition depends on the first word as `flat:redup`. With a coordinator (*iam iamque*, *magis magisque*, *etiam atque etiam*), it is ordinary coordination (CO-1, CO-2).
+
 **Tests.** For juxtaposition without a conjunction, try inserting *et*. If the meaning is unchanged, apply CO-5 (`conj`). Otherwise use `parataxis`.
 
 **Grounds.**
@@ -26,10 +30,11 @@
     - conjunctive and disjunctive coordinators (§ 19.23, § 19.43);
     - adversative coordination (§ 19.61);
     - quasi-coordinators (§ 19.71).
+- Epitactic coordination (§ 19.67), which adds a specification with no corresponding conjunct, justifies the `conj:expl` subtype (CO-7).
 - UD's general rule puts the first conjunct at the head and attaches the conjunction to the conjunct that follows it.
 - CIRCSE, PROIEL, ITTB, LLCT and UDante apply this rule (0 to 7 % deviations). Perseus alone attaches the conjunction to its host, in 65 % of cases. This comes from the conversion of the LDT.
 
-**Compared with adnotationes-latinae.** The rule is the same for conjuncts (CO-1 to CO-4) and for serial asyndeton (*ueni, uidi, uici*: `conj`). **Proposed departure, awaiting validation**: that standard keeps `parataxis` for parentheses and inserted clauses, and makes every juxtaposed main clause `conj`. CO-5 also uses `parataxis` for a juxtaposed clause that explains or justifies the previous one without being on the same level. Pinkster distinguishes asyndetic coordination (§ 19.14) from mere juxtaposition of sentences, and UD keeps `conj` for items of equal rank.
+**Compared with adnotationes-latinae.** The rule is the same for conjuncts (CO-1 to CO-4), for `conj:expl` (CO-7) and for `flat:redup` (CO-8) and for serial asyndeton (*ueni, uidi, uici*: `conj`). **Proposed departure, awaiting validation**: that standard keeps `parataxis` for parentheses and inserted clauses, and makes every juxtaposed main clause `conj`. CO-5 also uses `parataxis` for a juxtaposed clause that explains or justifies the previous one without being on the same level. Pinkster distinguishes asyndetic coordination (§ 19.14) from mere juxtaposition of sentences, and UD keeps `conj` for items of equal rank.
 
 ## Summary
 

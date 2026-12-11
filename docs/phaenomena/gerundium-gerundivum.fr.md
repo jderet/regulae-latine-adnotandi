@@ -24,7 +24,7 @@
 
 **Fondements.** Pinkster (II, § 14.14 ; § 15.135–15.142) décrit les propositions gérondives et les propositions à adjectif verbal « dominantes ». Ce sont des propositions dont l'adjectif verbal est le prédicat et le nom le sujet, comme *ab urbe condita* pour le participe (§ 15.132). Pinkster les oppose ainsi à un groupe nominal épithète. Il range la périphrase *laudandus sum* parmi les emplois auxiliaires de *sum* (I, § 4.93). UD rattache en `mark` un mot qui introduit une proposition, même s'il s'agit d'une préposition. La distinction morphologique `Ger` / `Gdv` est celle des deux formats d'origine, de CIRCSE et de PROIEL.
 
-**Par rapport à adnotationes-latinae.** La morphologie et la périphrase sont celles de la norme. La norme écrite ne réglait pas le groupe prépositionnel. GER-3 tranche pour `mark`, comme CIRCSE, LLCT et UDante, et contre PROIEL et ITTB (`case`).
+**Par rapport à adnotationes-latinae.** La morphologie et la périphrase sont celles de la norme. La norme ne règle pas l'adjectif verbal accordé hors de la périphrase. GER-2 en fait la tête, comme le participe dominant de [PTC-3](participium.md#regle), qui est un écart proposé, à valider. La norme écrite ne réglait pas le groupe prépositionnel. GER-3 tranche pour `mark`, comme CIRCSE, LLCT et UDante, et contre PROIEL et ITTB (`case`).
 
 ## En bref
 

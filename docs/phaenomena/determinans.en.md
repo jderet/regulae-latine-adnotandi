@@ -37,7 +37,7 @@
 - Quantifiers (*omnis*, *multus*) are `DET` in every UD treebank except PROIEL.
 - The distinct forms *quis* / *qui* justify DET-2 and DET-3.
 
-**Compared with adnotationes-latinae.** The rule is the same (decisions 16 and 17). It settles two open points. *unus* is `NUM`. Determiner *qui* is `DET`, as in Perseus and LLCT, whereas the norm put *qui* in `PRON` in every case.
+**Compared with adnotationes-latinae.** The rule is the same (decisions 16 and 17). *unus* is `NUM`, as in that standard, which lists it among the cardinals. Determiner *qui* is `DET`, as in Perseus and LLCT, whereas the norm put *qui* in `PRON` in every case.
 
 ## At a glance
 
