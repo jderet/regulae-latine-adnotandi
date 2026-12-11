@@ -43,12 +43,12 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Impersonal verbs and the reflexive](impersonalia.md) | *oportet* + infinitive as `csubj`, `ccomp` or `xcomp`; impersonal passive; *se* |
 | [The double accusative](accusatiuus-duplex.md) | person as `iobj` or `obj`; two `obj` (PROIEL) |
 | [quod and quin complement clauses](quod-quin.md) | `advcl` or argument; *hoc… quod* as `acl`; *quin* as `advcl:cmp` (UDante) |
+| [Correlatives and comparatives of manner](correlatiuae.md) | *sicut* as `advcl` or `advcl:cmp`; *sicut* as `ADV` (PROIEL); *tam… quam* |
 
 ## Coming next
 
 Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
 
-- Correlatives and clauses of manner (*ut*, *sicut*, *tamquam*, *tantus… quantus*)
 - Dislocation, parentheses, punctuation and the root
 - Fixed expressions (`fixed`) and compound subordinators
 - The supine

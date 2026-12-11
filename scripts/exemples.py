@@ -40,7 +40,7 @@ TEXTES = {
            "@premier": "premier membre", "@suivant": "membre suivant", "@seule": "proposition seule",
            "@surnom": "nom", "@surverbe": "verbe", "@liaison": "relatif de liaison",
            "@propre": "lemme propre", "@origine": "lemme d'origine",
-           "@cmp": "comparatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
+           "@cmp": "comparatif", "@gradue": "mot que modifie tam", "@correl": "corrélatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
            "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas", "@voc": "vocatif", "@compose": "nombre composé", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "chiffre romain", "@autrecas": "autre cas", "@abrege": "abrégé",
            "supplement": "autre analyse"},
@@ -54,7 +54,7 @@ TEXTES = {
            "@premier": "first conjunct", "@suivant": "later conjunct", "@seule": "standalone clause",
            "@surnom": "noun", "@surverbe": "verb", "@liaison": "connecting relative",
            "@propre": "own lemma", "@origine": "source lemma",
-           "@cmp": "comparative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
+           "@cmp": "comparative", "@gradue": "word tam modifies", "@correl": "correlative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
            "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case", "@voc": "vocative", "@compose": "compound number", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "Roman numeral", "@autrecas": "different case", "@abrege": "abbreviation",
            "supplement": "another analysis"},
@@ -912,6 +912,41 @@ def quod_quin(p):
             yield f"{f} : {m['upos']} · {h['rel']}", [m["id"], h["id"]], h["rel"] not in ("advcl", "ccomp", "csubj")
 
 
+MANIERE = {"sicut", "sicuti", "uelut", "ueluti", "tamquam", "quasi", "quemadmodum", "ceu", "prout"}
+CORREL = {"tantus": "quantus", "talis": "qualis", "tot": "quot", "totiens": "quotiens"}
+PROPOSITIONNELLES = ("advcl", "acl", "ccomp", "csubj", "xcomp", "obl:cmp", "root", "conj", "parataxis")
+
+
+def correlatiuae(p):
+    """(1) Subordonnant de manière (sicut, uelut, tamquam, quasi, quemadmodum…) : relation de sa proposition,
+    selon que sa tête est verbale ou non ; (2) tam… quam : la proposition de quam se rattache-t-elle au mot que
+    modifie tam ? (3) tantus… quantus, talis… qualis, tot… quot : la proposition du relatif se rattache-t-elle au
+    corrélatif ?"""
+    M = p["mots"]
+    for m in M:
+        f = u_i(m["forme"].lower())
+        if f in MANIERE and m["tete"] and m["rel"] in ("mark", "advmod", "advcl", "cc"):
+            h = par_id(p, m["tete"])
+            verbe = h["upos"] in ("VERB", "AUX") or any(x["tete"] == h["id"] and x["rel"] in ("cop", "aux") for x in M)
+            yield (f"{f} : {m['upos']} {m['rel']} · {h['rel']} ({'@surverbe' if verbe else '@surnom'})",
+                   [m["id"], h["id"]], h["rel"] not in ("advcl:cmp",))
+        elif f == "tam" and m["tete"]:
+            q = [x for x in M if x["id"] > m["id"] and u_i(x["forme"].lower()) == "quam" and x["tete"]]
+            if q:
+                h = par_id(p, q[0]["tete"])
+                ou = "@gradue" if h["tete"] == m["tete"] else ("@correl" if h["tete"] == m["id"] else "@ailleurs")
+                yield f"tam… quam : {h['rel']} · {ou}", [m["id"], q[0]["id"], h["id"]], ou != "@gradue"
+        elif u_i(m["lemme"]).lower() in CORREL and m["tete"]:
+            rel = CORREL[u_i(m["lemme"]).lower()]
+            q = [x for x in M if x["id"] > m["id"] and u_i(x["lemme"]).lower() == rel]
+            if q:
+                x = q[0]
+                while x["tete"] and not x["rel"].startswith(PROPOSITIONNELLES):
+                    x = par_id(p, x["tete"])
+                ou = "@correl" if x["tete"] == m["id"] else ("@tete" if x["tete"] == m["tete"] else "@ailleurs")
+                yield f"{u_i(m['lemme']).lower()}… {rel} : {x['rel']} · {ou}", [m["id"], q[0]["id"], x["id"]], ou != "@correl"
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -945,6 +980,7 @@ PHENOMENES = {
     "impersonalia": impersonalia,
     "accusatiuus-duplex": accusatiuus_duplex,
     "quod-quin": quod_quin,
+    "correlatiuae": correlatiuae,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -999,6 +1035,8 @@ SUPPLEMENTS = {
     "quod-quin": [("ITTB", "quod : SCONJ · acl", lambda p: True),
                   ("UDante", "quin : SCONJ · advcl:cmp", lambda p: True),
                   ("ITTB", "quod : SCONJ · root", lambda p: True)],
+    "correlatiuae": [("ITTB", "sicut : SCONJ mark · advcl (@surverbe)", lambda p: True),
+                     ("PROIEL", "sicut : ADV mark · advcl:cmp (@surnom)", lambda p: True)],
 }
 
 
