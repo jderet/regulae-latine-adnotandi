@@ -1012,6 +1012,27 @@ def supinum(p):
             yield f"{k} : {m['upos']} {m['rel']}", [m["id"], h["id"]], m["rel"] not in ("advcl",)
 
 
+FOCALISANTS = ["etiam", "quoque", "solum", "tantum", "tantummodo", "solummodo", "modo", "dumtaxat", "saltem",
+               "demum", "praesertim", "imprimis"]
+
+
+def focus(p):
+    """Particules d'emphase (Pinkster § 22.20-22.24) : etiam, quoque, solum, tantum, modo, saltem, demum,
+    praesertim… et et / uel quand ils ne sont pas coordonnants. Analyse : catégorie et relation. Sont écartés
+    modo et solum noms, tantum et solum déterminants, quoque forme de quisque."""
+    M = p["mots"]
+    for m in M:
+        f = u_i(m["forme"].lower())
+        if not m["tete"]:
+            continue
+        if f in FOCALISANTS:
+            if m["upos"] in ("NOUN", "DET", "ADJ", "PRON") or (f == "modo" and m["upos"] == "SCONJ"):
+                continue
+            yield f"{f} : {m['upos']} {m['rel']}", [m["id"]], m["rel"] != "advmod:emph"
+        elif f in ("et", "uel") and m["rel"] not in ("cc", "conj", "fixed", "reparandum", "mark", "case"):
+            yield f"{f} « même » : {m['upos']} {m['rel']}", [m["id"]], m["rel"] != "advmod:emph"
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -1049,6 +1070,7 @@ PHENOMENES = {
     "extra": extra,
     "fixed": fixed,
     "supinum": supinum,
+    "focus": focus,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -1109,6 +1131,8 @@ SUPPLEMENTS = {
               ("PROIEL", "dislocated · @avant", lambda p: True),
               ("LLCT", "dep · @apres", lambda p: True),
               ("LLCT", "reparandum · @avant", lambda p: True)],
+    "focus": [("PROIEL", "etiam : ADV discourse", lambda p: True),
+              ("ITTB", "et « même » : CCONJ advmod:emph", lambda p: True)],
     "fixed": [("LLCT", "una cum : @figee", lambda p: True),
               ("PROIEL", "quo modo : @figee", lambda p: True),
               ("ITTB", "ita quod : @figee", lambda p: True)],

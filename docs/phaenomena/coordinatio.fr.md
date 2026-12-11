@@ -15,7 +15,7 @@
 
     **CO-5.** Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction et d'être sur le même plan (*ueni, uidi, uici*). Deux propositions indépendantes juxtaposées sans rapport de série sont `parataxis` : incise, explication, discours direct introduit sans verbe.
 
-    **CO-6.** Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations. *non* et *solum* restent `advmod`, *sed* est `cc`, *etiam* `advmod`, *cum* et *tum* `cc`.
+    **CO-6.** Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations. *non* est `advmod:neg`, *solum* et *etiam* sont `advmod:emph` ([FOC-1](focus.md#regle)), *sed* est `cc`, *cum* et *tum* `cc`.
 
 **Tests.** Juxtaposition sans conjonction : si on peut ajouter *et* entre les deux sans changer le sens, on applique CO-5 (`conj`). Sinon, c'est une `parataxis`.
 

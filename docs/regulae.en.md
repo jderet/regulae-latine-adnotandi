@@ -25,13 +25,14 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 
 ### Proposed departures, awaiting validation
 
-A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out five more departures, which the pages flag:
+A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out six more departures, which the pages flag:
 
 - **Noun agreeing with a pronoun** ([NOM-5](phaenomena/nomen.md#rule)): `advcl:pred` or `appos`, not `xcomp`.
 - **Address inside a subordinate clause** ([VOC-1](phaenomena/uocatiuus.md#rule)): attached to the main predicate, not to the subordinate one.
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#rule)): `INTJ` `discourse`, not `PART` `advmod:emph`.
 - **Particle of an indirect question** ([INT-5](phaenomena/interrogatio.md#rule)): `mark`, not `discourse`.
 - **Explanatory juxtaposed clause** ([CO-5](phaenomena/coordinatio.md#rule)): `parataxis`, not `conj`.
+- **Exclusive and particularizing particles** (*solum*, *tantum*, *saltem*) ([FOC-1](phaenomena/focus.md#rule)): `advmod:emph`, not `advmod`.
 
 ## Rules by page
 
@@ -83,7 +84,7 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 | [CO-3](phaenomena/coordinatio.md#rule) | *-que*, *-ue* and *-ne* form a multiword token with their host (`4-5 uirumque` → `uirum` + `que`). *neque*, *nec* and *atque* stay single words. |
 | [CO-4](phaenomena/coordinatio.md#rule) | A dependent shared by all conjuncts depends on the first conjunct. A dependent of one conjunct only depends on that conjunct. |
 | [CO-5](phaenomena/coordinatio.md#rule) | Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*). Two juxtaposed independent clauses that do not form a series are `parataxis`: a parenthesis, an explanation, or direct speech without a verb of saying. |
-| [CO-6](phaenomena/coordinatio.md#rule) | *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* and *solum* stay `advmod`, *sed* is `cc`, *etiam* `advmod`, *cum* and *tum* `cc`. |
+| [CO-6](phaenomena/coordinatio.md#rule) | *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* is `advmod:neg`, *solum* and *etiam* are `advmod:emph` ([FOC-1](phaenomena/focus.md#rule)), *sed* is `cc`, *cum* and *tum* `cc`. |
 
 ### [Verbless clauses](phaenomena/sine-verbo.md#rule)
 
@@ -420,3 +421,13 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 | [SUP-3](phaenomena/supinum.md#rule) | The supine in *-u* that specifies an adjective or an evaluative expression (*facilis*, *difficilis*, *mirabilis*, *incredibilis*, *dignus*, *horribilis*, *optimus*, *fas*, *nefas*, *opus est*) is `advcl` of that adjective or predicate noun. It is neither `obl` nor `nmod`. |
 | [SUP-4](phaenomena/supinum.md#rule) | Future passive infinitive (*urbem captum iri*, *se occisum iri*): *iri* is a `VERB` in the infinitive and heads the clause, taking the clause's relation (`ccomp` in an infinitive clause, [ACI-1](phaenomena/accusativus-cum-infinitivo.md#rule)). The supine depends on it as `advcl`, under SUP-2. The accusative noun (*urbem*) is the `obj` of the supine, not the subject of *iri*, which is impersonal. `aux` is not used: only *sum* is an auxiliary ([COP-3](phaenomena/copula.md#rule)). |
 | [SUP-5](phaenomena/supinum.md#rule) | A form in *-u* or *-um* that has a determiner, an adjective or a preposition, or a noun function (subject, object of a verb that is not a verb of motion, complement of a noun), is the fourth-declension verbal noun: `NOUN` under its own lemma. Examples: *auditu* in *auditu percipere*, *maior natu*, *in conspectum*, *intellectu* "by the intellect". |
+
+### [Focus adverbs](phaenomena/focus.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [FOC-1](phaenomena/focus.md#rule) | Emphasizing particles are `advmod:emph` and depend on the word that is their scope. This covers additive and scalar particles (*etiam*, *quoque*, and *et* and *uel* "also, even"), exclusive particles (*solum*, *tantum*, *modo*, *tantummodo*, *solummodo*, *dumtaxat*) and particularizing particles (*saltem*, *demum*, *praesertim*, *imprimis*, *adeo* "precisely"). If the scope is the whole clause, or the predicate itself, they depend on the predicate. |
+| [FOC-2](phaenomena/focus.md#rule) | Categories: |
+| [FOC-3](phaenomena/focus.md#rule) | Scope and position. *quoque*, *solum*, *modo*, *demum* and *dumtaxat* follow their scope: they depend on the head of the constituent immediately before them. *etiam*, *et*, *uel*, *tantum*, *saltem*, *praesertim* and *imprimis* precede it: they depend on the head of the constituent immediately after them. If that constituent is a subordinate clause (*etiam si*, *praesertim cum*), the particle depends on the predicate of that clause. |
+| [FOC-4](phaenomena/focus.md#rule) | The following are not emphasizing particles and keep their ordinary analysis: |
+| [FOC-5](phaenomena/focus.md#rule) | *non solum… sed etiam* and *non modo… sed etiam*: *solum*, *modo* and *etiam* are `advmod:emph`, *non* is `advmod:neg`, and *sed* is `cc` ([CO-6](phaenomena/coordinatio.md#rule)). |

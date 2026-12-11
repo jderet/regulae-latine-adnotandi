@@ -15,7 +15,7 @@
 
     **CO-5.** Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*). Two juxtaposed independent clauses that do not form a series are `parataxis`: a parenthesis, an explanation, or direct speech without a verb of saying.
 
-    **CO-6.** *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* and *solum* stay `advmod`, *sed* is `cc`, *etiam* `advmod`, *cum* and *tum* `cc`.
+    **CO-6.** *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* is `advmod:neg`, *solum* and *etiam* are `advmod:emph` ([FOC-1](focus.md#rule)), *sed* is `cc`, *cum* and *tum* `cc`.
 
 **Tests.** For juxtaposition without a conjunction, try inserting *et*. If the meaning is unchanged, apply CO-5 (`conj`). Otherwise use `parataxis`.
 

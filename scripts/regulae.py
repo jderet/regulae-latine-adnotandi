@@ -43,13 +43,14 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 
 ### Écarts proposés, en attente de validation
 
-Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructions de la chaîne d'annotation) a fait apparaître cinq autres écarts, que les fiches signalent :
+Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructions de la chaîne d'annotation) a fait apparaître six autres écarts, que les fiches signalent :
 
 - **Nom accordé avec un pronom** ([NOM-5](phaenomena/nomen.md#regle)) : `advcl:pred` ou `appos`, et non `xcomp`.
 - **Apostrophe dans une subordonnée** ([VOC-1](phaenomena/uocatiuus.md#regle)) : rattachée au prédicat principal, et non à celui de la subordonnée.
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#regle)) : `INTJ` `discourse`, et non `PART` `advmod:emph`.
 - **Particule d'une question indirecte** ([INT-5](phaenomena/interrogatio.md#regle)) : `mark`, et non `discourse`.
 - **Proposition juxtaposée explicative** ([CO-5](phaenomena/coordinatio.md#regle)) : `parataxis`, et non `conj`.
+- **Particules exclusives et particularisantes** (*solum*, *tantum*, *saltem*) ([FOC-1](phaenomena/focus.md#regle)) : `advmod:emph`, et non `advmod`.
 
 ## Règles par fiche
 """,
@@ -85,13 +86,14 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 
 ### Proposed departures, awaiting validation
 
-A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out five more departures, which the pages flag:
+A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out six more departures, which the pages flag:
 
 - **Noun agreeing with a pronoun** ([NOM-5](phaenomena/nomen.md#rule)): `advcl:pred` or `appos`, not `xcomp`.
 - **Address inside a subordinate clause** ([VOC-1](phaenomena/uocatiuus.md#rule)): attached to the main predicate, not to the subordinate one.
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#rule)): `INTJ` `discourse`, not `PART` `advmod:emph`.
 - **Particle of an indirect question** ([INT-5](phaenomena/interrogatio.md#rule)): `mark`, not `discourse`.
 - **Explanatory juxtaposed clause** ([CO-5](phaenomena/coordinatio.md#rule)): `parataxis`, not `conj`.
+- **Exclusive and particularizing particles** (*solum*, *tantum*, *saltem*) ([FOC-1](phaenomena/focus.md#rule)): `advmod:emph`, not `advmod`.
 
 ## Rules by page
 """,

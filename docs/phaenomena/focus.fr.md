@@ -1,0 +1,74 @@
+# Adverbes focalisants
+
+*opus Placentinis quoque*, *etiam cum uxore*, *est et alia obseruatio*, *uel Priamo miseranda*, *paucis modo diebus*, *hoc solum*, *tantum ad rem*, *tum demum*, *saltem*, *praesertim cum*. Ces particules d'emphase portent sur un mot ou un groupe, qui est leur portée : elles l'ajoutent à d'autres, en font le cas extrême, l'isolent ou le mettent en avant. La norme adnotationes-latinae leur donne `advmod:emph`. Les treebanks divergent sur deux points :
+
+- la relation : `advmod:emph`, `advmod` ou `discourse` (PROIEL) ;
+- la catégorie de *et* « aussi, même » (`CCONJ` dans ITTB, LLCT et UDante).
+
+## Règle
+
+!!! abstract "Norme"
+    **FOC-1.** Les particules d'emphase sont `advmod:emph` et dépendent du mot qui est leur portée. Cela vaut pour les additives et les scalaires (*etiam*, *quoque*, *et* et *uel* « aussi, même »), les exclusives (*solum*, *tantum*, *modo*, *tantummodo*, *solummodo*, *dumtaxat*) et les particularisantes (*saltem*, *demum*, *praesertim*, *imprimis*, *adeo* « justement »). Si la portée est toute la proposition, ou le prédicat lui-même, elles dépendent du prédicat.
+
+    **FOC-2.** Catégories :
+
+    - *quoque* est `PART` (norme adnotationes-latinae) ;
+    - *et* et *uel* « aussi, même » sont `ADV` ([CO-2](coordinatio.md#regle) ne vaut que pour leur emploi coordonnant) ;
+    - les autres particules sont `ADV`.
+
+    **FOC-3.** Portée et place. *quoque*, *solum*, *modo*, *demum* et *dumtaxat* suivent leur portée : ils dépendent de la tête du constituant qui les précède immédiatement. *etiam*, *et*, *uel*, *tantum*, *saltem*, *praesertim* et *imprimis* la précèdent : ils dépendent de la tête du constituant qui les suit immédiatement. Si ce constituant est une proposition subordonnée (*etiam si*, *praesertim cum*), la particule dépend du prédicat de cette subordonnée.
+
+    **FOC-4.** Ne sont pas des particules d'emphase et gardent leur analyse ordinaire :
+
+    - *quidem* et *equidem* : `PART` `discourse` (norme adnotationes-latinae, [NEG-4](negatio.md#regle)) ;
+    - *modo* « tout à l'heure » : `advmod:tmod` ([LT-3](loca-tempora.md#regle)) ;
+    - *modo* nom (*hoc modo*) : `NOUN` `obl` ;
+    - *modo* « pourvu que » : `SCONJ` `mark` ;
+    - *modo… modo* « tantôt… tantôt » : chaque *modo* est `advmod:tmod` de son prédicat ;
+    - *tantum* « tant » (*tantum ualet*) : `advmod` ;
+    - *tantum* déterminant (*tantum pecuniae*) : `DET` ([DET-1](determinans.md#regle)) ;
+    - *solum* « sol » : `NOUN` ;
+    - *quoque* forme de *quisque* (*ut quoque*) : `DET` ;
+    - *maxime* et *imprimis* adverbes de degré qui modifient un adjectif ou un verbe : `advmod`.
+
+    **FOC-5.** *non solum… sed etiam* et *non modo… sed etiam* : *solum*, *modo* et *etiam* sont `advmod:emph`, *non* est `advmod:neg`, et *sed* est `cc` ([CO-6](coordinatio.md#regle)).
+
+**Tests.**
+
+1. Emphase ou degré ? Si la particule peut être supprimée sans changer ce qui est affirmé, et qu'elle indique seulement l'ajout, l'exclusion ou le relief d'un constituant, c'est FOC-1. Si elle répond à « combien ? » ou « à quel point ? », c'est un adverbe de degré (`advmod`).
+2. *et* coordonnant ou focalisant ? Si l'on ne trouve pas, avant *et*, de conjoint de même fonction, *et* est focalisant (« aussi », « même ») : FOC-1.
+
+**Fondements.** Pinkster (II, § 22.20–22.24) distingue les particules d'emphase des adverbes de proposition. Elles ont un mot ou un groupe dans leur portée, et elles ne se coordonnent pas entre elles (§ 22.20), d'où FOC-1 et le test 1. Il les classe en additives (*quoque*, *et*, *etiam*, § 22.21), additives scalaires (« même », § 22.22), exclusives (*modo*, *solum*, *tantum*, *tantummodo*, § 22.23) et particularisantes (§ 22.24). La place fonde FOC-3. *quoque* suit le mot de sa portée (§ 22.20). *et* et *etiam* le précèdent (§ 22.21). *modo* et *solum* le suivent d'ordinaire, et *tantum* est plus libre (§ 22.23). Pinkster traite *quidem* et *equidem* à part, parmi les particularisantes au rôle interactionnel (§ 22.25). La norme les met en `discourse`, d'où FOC-4.
+
+**Par rapport à adnotationes-latinae.** La norme met *etiam*, *quoque* et *et* « même » en `advmod:emph`. Elle fait de *quoque* et *quidem* des `PART`, d'*etiam*, *et* et *uel* « même » des `ADV`, et de *quidem* un `discourse`. La présente fiche reprend ces choix. **Écart proposé, à valider** : elle étend `advmod:emph` aux autres particules d'emphase de Pinkster, exclusives (*solum*, *tantum*, *modo*) et particularisantes (*saltem*, *demum*, *praesertim*). La norme ne les nomme pas, et sa règle générale les mettrait en `advmod`. Pinkster en fait une seule classe avec *etiam* et *quoque* (§ 22.20).
+
+## En bref
+
+| Norme | *etiam* | *quoque* | *et* « aussi » | *solum*, *tantum* « seulement » |
+|---|---|---|---|---|
+| UD (règle générale) | `advmod` | `advmod` | `advmod` | `advmod` |
+| [CIRCSE](../normes/circse.md) | `advmod:emph` | `PART` `advmod:emph` ; parfois `discourse` | `ADV` ou **`CCONJ`** `advmod:emph` | `advmod` |
+| [Perseus](../normes/perseus.md) | `advmod:emph` | `PART` `advmod:emph` | **`CCONJ`** `advmod:emph` | `advmod` |
+| [PROIEL (UD)](../normes/proiel-ud.md) | **`discourse`** | **`ADV` `discourse`** | **`discourse`** | `advmod` |
+| [ITTB](../normes/ittb.md) | `advmod:emph` | `PART` `discourse` | **`CCONJ`** `advmod:emph` | `advmod` |
+| [LLCT](../normes/llct.md) | `advmod` | — | **`CCONJ`** `advmod:emph` | `advmod` |
+| [UDante](../normes/udante.md) | `advmod:emph` | `PART` **`discourse`** | **`CCONJ`** `advmod:emph` | *solum* `advmod:emph`, *tantum* `advmod` |
+| [adnotationes-latinae](../normes/adnotationes.md) | `ADV` `advmod:emph` | `PART` `advmod:emph` | `ADV` `advmod:emph` | `advmod` (cas général) |
+
+### Points de divergence
+
+- ***discourse*.** PROIEL rattache *etiam* (403 cas), *et* « aussi » (545) et *quoque* (59) en `discourse`, comme des connecteurs.
+- ***et* « aussi ».** ITTB (870 cas), LLCT (486), Perseus (45) et UDante (72) le gardent en `CCONJ`, avec la relation `advmod:emph`. CIRCSE partage à égalité entre `CCONJ` et `ADV`.
+- **Exclusives.** Seul UDante met *solum* en `advmod:emph` (48 cas). Les autres treebanks emploient `advmod` pour *solum* et *tantum*.
+
+## Fréquences
+
+Chaque *etiam*, *quoque*, *solum*, *tantum*, *tantummodo*, *solummodo*, *modo*, *dumtaxat*, *saltem*, *demum*, *praesertim* et *imprimis* est compté avec sa catégorie et sa relation. Sont écartés les noms, les déterminants et *modo* conjonction. Chaque *et* ou *uel* qui n'est ni coordonnant ni figé est aussi compté.
+
+--8<-- "focus-frequences.fr.md"
+
+## Exemples
+
+Le mot en couleur est la particule. Les deux derniers exemples montrent *etiam* en `discourse` dans PROIEL et *et* « aussi » en `CCONJ` dans ITTB.
+
+--8<-- "focus-exemples.fr.md"

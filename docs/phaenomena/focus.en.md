@@ -1,0 +1,86 @@
+# Focus adverbs
+
+*opus Placentinis quoque*, *etiam cum uxore*, *est et alia obseruatio*, *uel Priamo miseranda*, *paucis modo diebus*, *hoc solum*, *tantum ad rem*, *tum demum*, *saltem*, *praesertim cum*. These emphasizing particles bear on a word or phrase, their scope. They add it to others, mark it as the extreme case, single it out, or put it forward. The adnotationes-latinae standard gives them `advmod:emph`. The treebanks diverge on two points:
+
+- the relation: `advmod:emph`, `advmod` or `discourse` (PROIEL);
+- the category of *et* "also, even" (`CCONJ` in ITTB, LLCT and UDante).
+
+## Rule
+
+!!! abstract "Standard"
+    **FOC-1.** Emphasizing particles are `advmod:emph` and depend on the word that is their scope. This covers additive and scalar particles (*etiam*, *quoque*, and *et* and *uel* "also, even"), exclusive particles (*solum*, *tantum*, *modo*, *tantummodo*, *solummodo*, *dumtaxat*) and particularizing particles (*saltem*, *demum*, *praesertim*, *imprimis*, *adeo* "precisely"). If the scope is the whole clause, or the predicate itself, they depend on the predicate.
+
+    **FOC-2.** Categories:
+
+    - *quoque* is `PART` (adnotationes-latinae standard);
+    - *et* and *uel* "also, even" are `ADV` ([CO-2](coordinatio.md#rule) applies only to their coordinating use);
+    - the other particles are `ADV`.
+
+    **FOC-3.** Scope and position. *quoque*, *solum*, *modo*, *demum* and *dumtaxat* follow their scope: they depend on the head of the constituent immediately before them. *etiam*, *et*, *uel*, *tantum*, *saltem*, *praesertim* and *imprimis* precede it: they depend on the head of the constituent immediately after them. If that constituent is a subordinate clause (*etiam si*, *praesertim cum*), the particle depends on the predicate of that clause.
+
+    **FOC-4.** The following are not emphasizing particles and keep their ordinary analysis:
+
+    - *quidem* and *equidem*: `PART` `discourse` (adnotationes-latinae standard, [NEG-4](negatio.md#rule));
+    - *modo* "just now": `advmod:tmod` ([LT-3](loca-tempora.md#rule));
+    - *modo* as a noun (*hoc modo*): `NOUN` `obl`;
+    - *modo* "provided that": `SCONJ` `mark`;
+    - *modo… modo* "now… now": each *modo* is `advmod:tmod` of its predicate;
+    - *tantum* "so much" (*tantum ualet*): `advmod`;
+    - *tantum* as a determiner (*tantum pecuniae*): `DET` ([DET-1](determinans.md#rule));
+    - *solum* "ground": `NOUN`;
+    - *quoque* as a form of *quisque* (*ut quoque*): `DET`;
+    - *maxime* and *imprimis* as degree adverbs modifying an adjective or a verb: `advmod`.
+
+    **FOC-5.** *non solum… sed etiam* and *non modo… sed etiam*: *solum*, *modo* and *etiam* are `advmod:emph`, *non* is `advmod:neg`, and *sed* is `cc` ([CO-6](coordinatio.md#rule)).
+
+**Tests.**
+
+1. Emphasis or degree? If the particle can be removed without changing what is asserted, and it only marks a constituent as added, excluded or highlighted, it is FOC-1. If it answers "how much?" or "to what extent?", it is a degree adverb (`advmod`).
+2. Coordinating or focusing *et*? If there is no conjunct with the same function before *et*, *et* is focusing ("also", "even"): FOC-1.
+
+**Grounds.**
+
+- Pinkster (II, § 22.20–22.24) distinguishes emphasizing particles from clause adverbs. They have a word or phrase in their scope, and they cannot be coordinated with one another (§ 22.20). Hence FOC-1 and test 1.
+- He classifies them as:
+    - additive (*quoque*, *et*, *etiam*, § 22.21);
+    - scalar additive ("even", § 22.22);
+    - exclusive (*modo*, *solum*, *tantum*, *tantummodo*, § 22.23);
+    - particularizing (§ 22.24).
+- Position is the basis of FOC-3:
+    - *quoque* follows the word in its scope (§ 22.20);
+    - *et* and *etiam* precede it (§ 22.21);
+    - *modo* and *solum* usually follow it, and *tantum* is freer (§ 22.23).
+- Pinkster treats *quidem* and *equidem* separately, among particularizing particles with an interactional role (§ 22.25). The adnotationes-latinae standard makes them `discourse`. Hence FOC-4.
+
+**Compared with adnotationes-latinae.** That standard makes *etiam*, *quoque* and *et* "even" `advmod:emph`. It makes *quoque* and *quidem* `PART`, *etiam*, *et* and *uel* "even" `ADV`, and *quidem* `discourse`. This page keeps those choices. **Proposed departure, awaiting validation**: it extends `advmod:emph` to Pinkster's other emphasizing particles, exclusive (*solum*, *tantum*, *modo*) and particularizing (*saltem*, *demum*, *praesertim*). That standard does not name them, and its general rule would make them `advmod`. Pinkster puts them in a single class with *etiam* and *quoque* (§ 22.20).
+
+## Summary
+
+| Standard | *etiam* | *quoque* | *et* "also" | *solum*, *tantum* "only" |
+|---|---|---|---|---|
+| UD (general rule) | `advmod` | `advmod` | `advmod` | `advmod` |
+| [CIRCSE](../normes/circse.md) | `advmod:emph` | `PART` `advmod:emph`; sometimes `discourse` | `ADV` or **`CCONJ`** `advmod:emph` | `advmod` |
+| [Perseus](../normes/perseus.md) | `advmod:emph` | `PART` `advmod:emph` | **`CCONJ`** `advmod:emph` | `advmod` |
+| [PROIEL (UD)](../normes/proiel-ud.md) | **`discourse`** | **`ADV` `discourse`** | **`discourse`** | `advmod` |
+| [ITTB](../normes/ittb.md) | `advmod:emph` | `PART` `discourse` | **`CCONJ`** `advmod:emph` | `advmod` |
+| [LLCT](../normes/llct.md) | `advmod` | — | **`CCONJ`** `advmod:emph` | `advmod` |
+| [UDante](../normes/udante.md) | `advmod:emph` | `PART` **`discourse`** | **`CCONJ`** `advmod:emph` | *solum* `advmod:emph`, *tantum* `advmod` |
+| [adnotationes-latinae](../normes/adnotationes.md) | `ADV` `advmod:emph` | `PART` `advmod:emph` | `ADV` `advmod:emph` | `advmod` (general case) |
+
+### Points of divergence
+
+- ***discourse*.** PROIEL attaches *etiam* (403 cases), *et* "also" (545) and *quoque* (59) as `discourse`, like connectives.
+- ***et* "also".** ITTB (870 cases), LLCT (486), Perseus (45) and UDante (72) keep it as `CCONJ` with the relation `advmod:emph`. CIRCSE splits evenly between `CCONJ` and `ADV`.
+- **Exclusive particles.** Only UDante makes *solum* `advmod:emph` (48 cases). The other treebanks use `advmod` for *solum* and *tantum*.
+
+## Frequencies
+
+Each *etiam*, *quoque*, *solum*, *tantum*, *tantummodo*, *solummodo*, *modo*, *dumtaxat*, *saltem*, *demum*, *praesertim* and *imprimis* is counted with its category and relation. Nouns, determiners and *modo* as a conjunction are left out. Each *et* or *uel* that is neither coordinating nor fixed is also counted.
+
+--8<-- "focus-frequences.en.md"
+
+## Examples
+
+The highlighted word is the particle. The last two examples show *etiam* as `discourse` in PROIEL and *et* "also" as `CCONJ` in ITTB.
+
+--8<-- "focus-exemples.en.md"

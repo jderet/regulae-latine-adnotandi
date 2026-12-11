@@ -47,10 +47,10 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Dislocation, parenthesis, punctuation and root](extra.md) | `dislocated` for resumed relatives (PROIEL) or details (LLCT); punctuation |
 | [Fixed expressions](fixed.md) | `fixed` absent (Perseus, UDante) or very broad (LLCT) |
 | [The supine](supinum.md) | supine as `NOUN` (Perseus, ITTB); *-um* as `ccomp` (PROIEL); *iri* as `AUX` |
+| [Focus adverbs](focus.md) | `advmod:emph`, `advmod` or `discourse` (PROIEL); *et* "also" as `CCONJ` |
 
 ## Coming next
 
 Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
 
-- Focus adverbs (*etiam*, *quoque*, *et* "even")
 - Lemmas and morphological features

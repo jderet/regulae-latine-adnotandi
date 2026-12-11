@@ -25,13 +25,14 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 
 ### Écarts proposés, en attente de validation
 
-Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructions de la chaîne d'annotation) a fait apparaître cinq autres écarts, que les fiches signalent :
+Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructions de la chaîne d'annotation) a fait apparaître six autres écarts, que les fiches signalent :
 
 - **Nom accordé avec un pronom** ([NOM-5](phaenomena/nomen.md#regle)) : `advcl:pred` ou `appos`, et non `xcomp`.
 - **Apostrophe dans une subordonnée** ([VOC-1](phaenomena/uocatiuus.md#regle)) : rattachée au prédicat principal, et non à celui de la subordonnée.
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#regle)) : `INTJ` `discourse`, et non `PART` `advmod:emph`.
 - **Particule d'une question indirecte** ([INT-5](phaenomena/interrogatio.md#regle)) : `mark`, et non `discourse`.
 - **Proposition juxtaposée explicative** ([CO-5](phaenomena/coordinatio.md#regle)) : `parataxis`, et non `conj`.
+- **Particules exclusives et particularisantes** (*solum*, *tantum*, *saltem*) ([FOC-1](phaenomena/focus.md#regle)) : `advmod:emph`, et non `advmod`.
 
 ## Règles par fiche
 
@@ -83,7 +84,7 @@ Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructi
 | [CO-3](phaenomena/coordinatio.md#regle) | *-que*, *-ue* et *-ne* forment avec leur hôte un mot multi-token (`4-5 uirumque` → `uirum` + `que`). *neque*, *nec* et *atque* restent un seul mot. |
 | [CO-4](phaenomena/coordinatio.md#regle) | Un dépendant commun à tous les conjoints dépend du premier conjoint. Un dépendant propre à un conjoint dépend de ce conjoint. |
 | [CO-5](phaenomena/coordinatio.md#regle) | Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction et d'être sur le même plan (*ueni, uidi, uici*). Deux propositions indépendantes juxtaposées sans rapport de série sont `parataxis` : incise, explication, discours direct introduit sans verbe. |
-| [CO-6](phaenomena/coordinatio.md#regle) | Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations. *non* et *solum* restent `advmod`, *sed* est `cc`, *etiam* `advmod`, *cum* et *tum* `cc`. |
+| [CO-6](phaenomena/coordinatio.md#regle) | Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations. *non* est `advmod:neg`, *solum* et *etiam* sont `advmod:emph` ([FOC-1](phaenomena/focus.md#regle)), *sed* est `cc`, *cum* et *tum* `cc`. |
 
 ### [Proposition sans verbe](phaenomena/sine-verbo.md#regle)
 
@@ -420,3 +421,13 @@ Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructi
 | [SUP-3](phaenomena/supinum.md#regle) | Le supin en *-u* qui précise un adjectif ou une expression d'évaluation (*facilis*, *difficilis*, *mirabilis*, *incredibilis*, *dignus*, *horribilis*, *optimus*, *fas*, *nefas*, *opus est*) est `advcl` de cet adjectif ou de ce nom prédicat. Ce n'est ni `obl` ni `nmod`. |
 | [SUP-4](phaenomena/supinum.md#regle) | Infinitif futur passif (*urbem captum iri*, *se occisum iri*) : *iri* est un `VERB` à l'infinitif, tête de la proposition, avec la relation de celle-ci (`ccomp` dans une infinitive, [ACI-1](phaenomena/accusativus-cum-infinitivo.md#regle)). Le supin en dépend en `advcl`, selon SUP-2. Le nom à l'accusatif (*urbem*) est l'`obj` du supin. Ce n'est pas le sujet de *iri*, qui est impersonnel. On n'emploie pas `aux` : seul *sum* est auxiliaire ([COP-3](phaenomena/copula.md#regle)). |
 | [SUP-5](phaenomena/supinum.md#regle) | Une forme en *-u* ou *-um* qui a un déterminant, un adjectif, une préposition, ou une fonction de nom (sujet, objet d'un verbe qui n'est pas de mouvement, complément du nom) est le nom verbal de la quatrième déclinaison, `NOUN` sous son propre lemme : *auditu* dans *auditu percipere*, *maior natu*, *in conspectum*, *intellectu* « par l'intelligence ». |
+
+### [Adverbes focalisants](phaenomena/focus.md#regle)
+
+| Règle | Énoncé |
+|---|---|
+| [FOC-1](phaenomena/focus.md#regle) | Les particules d'emphase sont `advmod:emph` et dépendent du mot qui est leur portée. Cela vaut pour les additives et les scalaires (*etiam*, *quoque*, *et* et *uel* « aussi, même »), les exclusives (*solum*, *tantum*, *modo*, *tantummodo*, *solummodo*, *dumtaxat*) et les particularisantes (*saltem*, *demum*, *praesertim*, *imprimis*, *adeo* « justement »). Si la portée est toute la proposition, ou le prédicat lui-même, elles dépendent du prédicat. |
+| [FOC-2](phaenomena/focus.md#regle) | Catégories : |
+| [FOC-3](phaenomena/focus.md#regle) | Portée et place. *quoque*, *solum*, *modo*, *demum* et *dumtaxat* suivent leur portée : ils dépendent de la tête du constituant qui les précède immédiatement. *etiam*, *et*, *uel*, *tantum*, *saltem*, *praesertim* et *imprimis* la précèdent : ils dépendent de la tête du constituant qui les suit immédiatement. Si ce constituant est une proposition subordonnée (*etiam si*, *praesertim cum*), la particule dépend du prédicat de cette subordonnée. |
+| [FOC-4](phaenomena/focus.md#regle) | Ne sont pas des particules d'emphase et gardent leur analyse ordinaire : |
+| [FOC-5](phaenomena/focus.md#regle) | *non solum… sed etiam* et *non modo… sed etiam* : *solum*, *modo* et *etiam* sont `advmod:emph`, *non* est `advmod:neg`, et *sed* est `cc` ([CO-6](phaenomena/coordinatio.md#regle)). |
