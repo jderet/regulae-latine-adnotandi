@@ -44,12 +44,12 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [The double accusative](accusatiuus-duplex.md) | person as `iobj` or `obj`; two `obj` (PROIEL) |
 | [quod and quin complement clauses](quod-quin.md) | `advcl` or argument; *hoc… quod* as `acl`; *quin* as `advcl:cmp` (UDante) |
 | [Correlatives and comparatives of manner](correlatiuae.md) | *sicut* as `advcl` or `advcl:cmp`; *sicut* as `ADV` (PROIEL); *tam… quam* |
+| [Dislocation, parenthesis, punctuation and root](extra.md) | `dislocated` for resumed relatives (PROIEL) or details (LLCT); punctuation |
 
 ## Coming next
 
 Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
 
-- Dislocation, parentheses, punctuation and the root
 - Fixed expressions (`fixed`) and compound subordinators
 - The supine
 - Focus adverbs (*etiam*, *quoque*, *et* "even")

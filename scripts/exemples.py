@@ -40,7 +40,7 @@ TEXTES = {
            "@premier": "premier membre", "@suivant": "membre suivant", "@seule": "proposition seule",
            "@surnom": "nom", "@surverbe": "verbe", "@liaison": "relatif de liaison",
            "@propre": "lemme propre", "@origine": "lemme d'origine",
-           "@cmp": "comparatif", "@gradue": "mot que modifie tam", "@correl": "corrélatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
+           "@cmp": "comparatif", "@gradue": "mot que modifie tam", "@avant": "avant sa tête", "@apres": "après sa tête", "@racine": "sur la racine", "@ailleurs2": "sur un autre mot", "@correl": "corrélatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
            "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas", "@voc": "vocatif", "@compose": "nombre composé", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "chiffre romain", "@autrecas": "autre cas", "@abrege": "abrégé",
            "supplement": "autre analyse"},
@@ -54,7 +54,7 @@ TEXTES = {
            "@premier": "first conjunct", "@suivant": "later conjunct", "@seule": "standalone clause",
            "@surnom": "noun", "@surverbe": "verb", "@liaison": "connecting relative",
            "@propre": "own lemma", "@origine": "source lemma",
-           "@cmp": "comparative", "@gradue": "word tam modifies", "@correl": "correlative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
+           "@cmp": "comparative", "@gradue": "word tam modifies", "@avant": "before its head", "@apres": "after its head", "@racine": "on the root", "@ailleurs2": "on another word", "@correl": "correlative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
            "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case", "@voc": "vocative", "@compose": "compound number", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "Roman numeral", "@autrecas": "different case", "@abrege": "abbreviation",
            "supplement": "another analysis"},
@@ -947,6 +947,20 @@ def correlatiuae(p):
                 yield f"{u_i(m['lemme']).lower()}… {rel} : {x['rel']} · {ou}", [m["id"], q[0]["id"], x["id"]], ou != "@correl"
 
 
+def extra(p):
+    """Éléments extérieurs à la proposition et signes : relations dislocated, parataxis, reparandum, dep (avec
+    leur position par rapport à la tête), et ponctuation finale (rattachée à la racine ou non)."""
+    M = p["mots"]
+    for m in M:
+        r = m["rel"]
+        if r.startswith(("dislocated", "parataxis", "reparandum")) or r == "dep":
+            yield f"{r} · {'@avant' if m['id'] < m['tete'] else '@apres'}", [m["id"], m["tete"]], r not in ("dislocated", "parataxis")
+    ponct = [m for m in M if m["upos"] == "PUNCT"]
+    if ponct and ponct[-1]["id"] == M[-1]["id"] and ponct[-1]["tete"]:
+        h = par_id(p, ponct[-1]["tete"])
+        yield f"punct final · {'@racine' if h['rel'] == 'root' else '@ailleurs2'}", [ponct[-1]["id"], h["id"]], h["rel"] != "root"
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -981,6 +995,7 @@ PHENOMENES = {
     "accusatiuus-duplex": accusatiuus_duplex,
     "quod-quin": quod_quin,
     "correlatiuae": correlatiuae,
+    "extra": extra,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -1037,6 +1052,10 @@ SUPPLEMENTS = {
                   ("ITTB", "quod : SCONJ · root", lambda p: True)],
     "correlatiuae": [("ITTB", "sicut : SCONJ mark · advcl (@surverbe)", lambda p: True),
                      ("PROIEL", "sicut : ADV mark · advcl:cmp (@surnom)", lambda p: True)],
+    "extra": [("LLCT", "dislocated:obj · @apres", lambda p: True),
+              ("PROIEL", "dislocated · @avant", lambda p: True),
+              ("LLCT", "dep · @apres", lambda p: True),
+              ("LLCT", "reparandum · @avant", lambda p: True)],
 }
 
 
