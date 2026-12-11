@@ -13,7 +13,7 @@ The standard aims to give **a single analysis** to every construction, leaving t
 
 ## Departures from the adnotationes-latinae norm
 
-Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on seven points, the first five to follow Pinkster, the sixth to follow UD's Latin page and CIRCSE, the last to follow Pinkster and most treebanks:
+Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on nine validated points: five to follow Pinkster, one to follow UD's Latin page and CIRCSE, one to follow Pinkster and most treebanks, and the last two (validated on 11 December 2026) to follow Pinkster:
 
 - **Appositive participle** ([PTC-2](phaenomena/participium.md#rule)): attached to the verb as `advcl:pred`, not to the noun as `acl`.
 - **Bare ablative of a force** and origin after *natus* ([AG-3, AG-4](phaenomena/agens.md#rule)): `obl`, not `obl:agent`.
@@ -22,13 +22,13 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 - **Object complement** ([OC-2](phaenomena/complementum-obiecti.md#rule)): never `advcl:pred`.
 - **Direct speech with inserted *inquit*** ([OR-1](phaenomena/oratio.md#rule)): the speech depends on the verb as `ccomp:reported`, wherever the verb stands.
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#rule)): `discourse` connectives, not `CCONJ` `cc` (decisions 15 and 38), to follow Pinkster and every treebank but CIRCSE.
+- **Noun agreeing with a pronoun or an unexpressed subject** ([NOM-5](phaenomena/nomen.md#rule), [PRD-1](phaenomena/praedicatiuum.md#rule)): `advcl:pred` or `appos`, not `xcomp`.
+- **Dominant participle** ([PTC-3](phaenomena/participium.md#rule), [GER-2](phaenomena/gerundium-gerundivum.md#rule)): the participle is the head and the noun its `nsubj:pass`, instead of the participle as `acl` of the noun.
 
 ### Proposed departures, awaiting validation
 
-A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out six more departures, which the pages flag:
+A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out further departures. Two have been validated (above). The next five are still pending, and the pages flag them:
 
-- **Noun agreeing with a pronoun or an unexpressed subject** ([NOM-5](phaenomena/nomen.md#rule), [PRD-1](phaenomena/praedicatiuum.md#rule)): `advcl:pred` or `appos`, not `xcomp`.
-- **Dominant participle** ([PTC-3](phaenomena/participium.md#rule), [GER-2](phaenomena/gerundium-gerundivum.md#rule)): the participle is the head and the noun its `nsubj:pass`, instead of the participle as `acl` of the noun.
 - **Address inside a subordinate clause** ([VOC-1](phaenomena/uocatiuus.md#rule)): attached to the main predicate, not to the subordinate one.
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#rule)): `INTJ` `discourse`, not `PART` `advmod:emph`.
 - **Particle of an indirect question** ([INT-5](phaenomena/interrogatio.md#rule)): `mark`, not `discourse`.

@@ -26,7 +26,7 @@
 
 **Par rapport à adnotationes-latinae.** C'est le principal écart. CIRCSE et la norme adnotationes-latinae rattachent au nom, en `acl`, tout participe accordé à un nom exprimé, même en hyperbate. La norme proposée rattache au verbe le participe prédicatif (PTC-2), conformément à Pinkster et à UD. `advcl:pred` ne dépend donc plus de l'expression du nom. Le même participe reçoit la même analyse, que son nom soit écrit ou non. Cet écart a été validé.
 
-**Écart proposé, à valider** : PTC-3 fait aussi du participe dominant (*ab urbe condita*, *post Christum natum*) la tête du groupe, avec le nom en `nsubj:pass`. La norme rattache tout participe accordé au nom en `acl`. Pinkster (II, § 15) montre que dans ce tour le participe porte le sens principal : *ab urbe condita* signifie « depuis la fondation de la ville », et non « depuis la ville fondée ». [GER-2](gerundium-gerundivum.md#regle) applique la même analyse à l'adjectif verbal accordé (*ad pacem petendam*), que la norme ne règle pas.
+**Écart validé** (11 décembre 2026) : PTC-3 fait aussi du participe dominant (*ab urbe condita*, *post Christum natum*) la tête du groupe, avec le nom en `nsubj:pass`. La norme rattache tout participe accordé au nom en `acl`. Pinkster (II, § 15) montre que dans ce tour le participe porte le sens principal : *ab urbe condita* signifie « depuis la fondation de la ville », et non « depuis la ville fondée ». [GER-2](gerundium-gerundivum.md#regle) applique la même analyse à l'adjectif verbal accordé (*ad pacem petendam*), que la norme ne règle pas.
 
 ## En bref
 

@@ -29,7 +29,7 @@
 - UD attaches a word that introduces a clause as `mark`, even when it is a preposition.
 - The `Ger` / `Gdv` distinction is that of both native formats, CIRCSE and PROIEL.
 
-**Compared with adnotationes-latinae.** The morphology and the periphrasis follow the norm. That standard does not settle the agreeing gerundive outside the periphrasis. GER-2 makes it the head, like the dominant participle of [PTC-3](participium.md#rule), which is a proposed departure awaiting validation. The written norm did not settle the prepositional group. GER-3 chooses `mark`, like CIRCSE, LLCT and UDante, against PROIEL and ITTB (`case`).
+**Compared with adnotationes-latinae.** The morphology and the periphrasis follow the norm. That standard does not settle the agreeing gerundive outside the periphrasis. GER-2 makes it the head, like the dominant participle of [PTC-3](participium.md#rule), a validated departure. The written norm did not settle the prepositional group. GER-3 chooses `mark`, like CIRCSE, LLCT and UDante, against PROIEL and ITTB (`case`).
 
 ## Summary
 

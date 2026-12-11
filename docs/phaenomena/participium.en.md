@@ -33,7 +33,7 @@
 
 **Compared with adnotationes-latinae.** This is the main departure. CIRCSE and the adnotationes-latinae norm attach to the noun, as `acl`, any participle agreeing with an expressed noun, even in hyperbaton. The proposed standard attaches the predicative participle to the verb (PTC-2), following Pinkster and UD. `advcl:pred` therefore no longer depends on whether the noun is expressed. The same participle gets the same analysis whether its noun is written or not. This departure has been validated.
 
-**Proposed departure, awaiting validation**: PTC-3 also makes the dominant participle (*ab urbe condita*, *post Christum natum*) the head of the group, with the noun as `nsubj:pass`. That standard attaches every agreeing participle to the noun as `acl`. Pinkster (II, § 15) shows that in this construction the participle carries the main meaning: *ab urbe condita* means "since the founding of the city", not "since the founded city". [GER-2](gerundium-gerundivum.md#rule) applies the same analysis to the agreeing gerundive (*ad pacem petendam*), which that standard does not settle.
+**Validated departure** (11 December 2026): PTC-3 also makes the dominant participle (*ab urbe condita*, *post Christum natum*) the head of the group, with the noun as `nsubj:pass`. That standard attaches every agreeing participle to the noun as `acl`. Pinkster (II, § 15) shows that in this construction the participle carries the main meaning: *ab urbe condita* means "since the founding of the city", not "since the founded city". [GER-2](gerundium-gerundivum.md#rule) applies the same analysis to the agreeing gerundive (*ad pacem petendam*), which that standard does not settle.
 
 ## At a glance
 

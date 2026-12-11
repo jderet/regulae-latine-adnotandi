@@ -64,7 +64,7 @@ UD gives `nmod` to every nominal dependent of a noun, and `appos` to the second 
 - UD defines `appos` as a noun that immediately follows another noun and defines or modifies it. The relation always goes from left to right. `nmod` covers every other nominal dependent of a noun.
 - All six treebanks annotate the adnominal genitive as `nmod` (CIRCSE 1,044 out of 1,048, ITTB 15,895 out of 16,439).
 
-**Compared with adnotationes-latinae.** **Proposed departure, awaiting validation.** That standard makes a noun agreeing with a pronoun or with an unexpressed subject `xcomp`, "never `appos`" (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). NOM-5 applies the secondary-predicate test instead, like [PRD-1](praedicatiuum.md#rule) and [OC-2](complementum-obiecti.md#rule): `advcl:pred` if the noun is limited to the time of the action, `appos` if it identifies the referent, never `xcomp`. Pinkster treats these nouns as appositions (§ 11.86) or secondary predicates, not as complements required by the verb.
+**Compared with adnotationes-latinae.** **Validated departure** (11 December 2026). That standard makes a noun agreeing with a pronoun or with an unexpressed subject `xcomp`, "never `appos`" (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). NOM-5 applies the secondary-predicate test instead, like [PRD-1](praedicatiuum.md#rule) and [OC-2](complementum-obiecti.md#rule): `advcl:pred` if the noun is limited to the time of the action, `appos` if it identifies the referent, never `xcomp`. Pinkster treats these nouns as appositions (§ 11.86) or secondary predicates, not as complements required by the verb.
 
 ## Summary
 

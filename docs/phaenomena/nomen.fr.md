@@ -33,7 +33,7 @@
 
 UD définit `appos` comme un nom qui suit immédiatement un autre nom et le définit ou le modifie. La relation va toujours de gauche à droite. `nmod` couvre tout autre dépendant nominal d'un nom. Les six treebanks annotent le génitif adnominal en `nmod` (CIRCSE 1 044 cas sur 1 048, ITTB 15 895 sur 16 439).
 
-**Par rapport à adnotationes-latinae.** **Écart proposé, à valider.** La norme fait du nom accordé avec un pronom ou avec un sujet non exprimé un `xcomp`, « jamais `appos` » (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). NOM-5 applique à la place le test du prédicat secondaire, comme [PRD-1](praedicatiuum.md#regle) et [OC-2](complementum-obiecti.md#regle) : `advcl:pred` si le nom est borné au temps de l'action, `appos` s'il identifie le référent, jamais `xcomp`. Pinkster traite ces noms comme des appositions (§ 11.86) ou des prédicats secondaires, non comme des compléments exigés par le verbe.
+**Par rapport à adnotationes-latinae.** **Écart validé** (11 décembre 2026). La norme fait du nom accordé avec un pronom ou avec un sujet non exprimé un `xcomp`, « jamais `appos` » (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). NOM-5 applique à la place le test du prédicat secondaire, comme [PRD-1](praedicatiuum.md#regle) et [OC-2](complementum-obiecti.md#regle) : `advcl:pred` si le nom est borné au temps de l'action, `appos` s'il identifie le référent, jamais `xcomp`. Pinkster traite ces noms comme des appositions (§ 11.86) ou des prédicats secondaires, non comme des compléments exigés par le verbe.
 
 ## En bref
 
