@@ -32,12 +32,12 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Reported speech](oratio.md) | speech `ccomp:reported` of the verb in any position, or inserted verb as `parataxis`; speech outside the sentence in PROIEL |
 | [Place and time](loca-tempora.md) | `obl:lmod`, `obl:tmod` used or not; accusative of direction `obj`, `obl:arg` or `obl:lmod` |
 | [Adverbial clauses](circumstantiales.md) | *ubi* and *quando* as `SCONJ` or adverbs; *nisi* "except" as `advcl:cmp` (PROIEL) or `CCONJ` (LLCT) |
+| [Questions](interrogatio.md) | *-ne* split or joined; particles as `PART` `discourse` or `ADV` `advmod`; *an* as `cc`, `mark` or `discourse` |
 
 ## Coming next
 
 Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
 
-- Questions: *-ne*, *num*, *nonne*, *an*, interrogatives, indirect questions
 - Negation: *non*, *haud*, *ne*, *nec*, *ne… quidem*, compound negatives
 - Particles and connectives (*nam*, *enim*, *autem*, *igitur*, *quidem*, *uero*, *tamen*)
 - Prepositions: postposition, *mecum*, *tenus*, *causa*, prepositions used as adverbs

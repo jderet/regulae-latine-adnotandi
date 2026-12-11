@@ -672,6 +672,39 @@ def circumstantiales(p):
             yield f"{m['upos']} {m['rel']}", [m["id"]], f in ("ubi", "quando")
 
 
+# Particules interrogatives (Pinkster, I, § 6.x ; II, § 15.50–15.55).
+INTERROGATIVES = {"num", "nonne", "an", "utrum", "numquid", "ecquid", "necne"}
+
+
+def enclitique_ne(p, i):
+    """-ne découpé de son hôte (estne → est + ne) : le texte porte l'hôte suivi de ne, sans espace ; ne pas
+    confondre avec ne + que / ne + c (neque, nec découpés)."""
+    m = p["mots"][i]
+    if m["forme"].lower() != "ne" or i == 0:
+        return False
+    suivant = p["mots"][i + 1]["forme"].lower() if i + 1 < len(p["mots"]) else ""
+    if suivant in ("que", "c", "u", "ue"):
+        return False
+    hote = p["mots"][i - 1]["forme"]
+    return re.search(r"(?<![\w])" + re.escape(hote) + r"ne(?![\w])", p["texte"], re.I) is not None
+
+
+def interrogatio(p):
+    """Particule interrogative : -ne enclitique découpé, num, nonne, an, utrum, numquid, ecquid, necne (an
+    déterminant ou préposition, abréviation des chartes, est laissé de côté). Analyse : catégorie et relation
+    de la particule, puis relation de la proposition dont elle dépend (root : question directe ; ccomp :
+    question indirecte)."""
+    for i, m in enumerate(p["mots"]):
+        f = u_i(m["forme"].lower())
+        if not m["tete"] or not (f in INTERROGATIVES or enclitique_ne(p, i)):
+            continue
+        if m["upos"] in ("DET", "ADP", "NOUN"):
+            continue
+        h = par_id(p, m["tete"])
+        mot = "-ne" if f == "ne" else f
+        yield f"{mot} : {m['upos']} {m['rel']} · {h['rel']}", [m["id"], h["id"]], f in ("ne", "num", "utrum")
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -694,6 +727,7 @@ PHENOMENES = {
     "determinans": determinans,
     "oratio": oratio,
     "circumstantiales": circumstantiales,
+    "interrogatio": interrogatio,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -717,6 +751,9 @@ SUPPLEMENTS = {
     "circumstantiales": [("CIRCSE", "ADV advmod:lmod", lambda p: True),
                          ("PROIEL", "ADV mark · advcl:cmp", lambda p: True),
                          ("LLCT", "CCONJ mark · root", lambda p: True)],
+    "interrogatio": [("CIRCSE", "an : PART cc · conj", lambda p: True),
+                     ("PROIEL", "numquid : ADV advmod · root", lambda p: True),
+                     ("UDante", "utrum : SCONJ mark · ccomp", lambda p: True)],
 }
 
 

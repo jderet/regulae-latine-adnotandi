@@ -32,12 +32,12 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Discours rapporté](oratio.md) | discours `ccomp:reported` du verbe en toute position, ou verbe en incise `parataxis` ; discours hors de la phrase dans PROIEL |
 | [Lieu et temps](loca-tempora.md) | `obl:lmod`, `obl:tmod` employés ou non ; accusatif de direction `obj`, `obl:arg` ou `obl:lmod` |
 | [Subordonnées circonstancielles](circumstantiales.md) | *ubi* et *quando* `SCONJ` ou adverbes ; *nisi* « sauf » en `advcl:cmp` (PROIEL) ou `CCONJ` (LLCT) |
+| [Interrogation](interrogatio.md) | *-ne* découpé ou soudé ; particules `PART` `discourse` ou `ADV` `advmod` ; *an* `cc`, `mark` ou `discourse` |
 
 ## À venir
 
 Chaque chapitre de Pinkster doit être couvert par au moins une fiche et sa règle. Fiches prévues :
 
-- Interrogation : *-ne*, *num*, *nonne*, *an*, interrogatifs, interrogative indirecte
 - Négation : *non*, *haud*, *ne*, *nec*, *ne… quidem*, négations composées
 - Particules et connecteurs (*nam*, *enim*, *autem*, *igitur*, *quidem*, *uero*, *tamen*)
 - Prépositions : postposition, *mecum*, *tenus*, *causa*, prépositions employées comme adverbes
