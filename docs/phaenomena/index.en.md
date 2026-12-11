@@ -40,12 +40,12 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Vocatives and interjections](uocatiuus.md) | *o* as `PART` `advmod:emph` or `INTJ` `discourse`; *ecce*; *uae* + dative |
 | [Numbers](numeri.md) | compound numbers as `flat`, `fixed` or `compound`; ordinals as `amod` or `nmod`; Roman numerals |
 | [Proper names and abbreviations](nomina.md) | `flat:name`, `flat` or `nmod`; descent; `Abbr=Yes`; dates |
+| [Impersonal verbs and the reflexive](impersonalia.md) | *oportet* + infinitive as `csubj`, `ccomp` or `xcomp`; impersonal passive; *se* |
 
 ## Coming next
 
 Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
 
-- Impersonal verbs, the impersonal passive and the reflexive pronoun
 - Double accusative (*doceo*, *rogo*, *celo*)
 - *quod* and *quin* complement clauses
 - Correlatives and clauses of manner (*ut*, *sicut*, *tamquam*, *tantus… quantus*)

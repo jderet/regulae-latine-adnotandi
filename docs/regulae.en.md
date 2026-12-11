@@ -328,3 +328,15 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 | [NP-4](phaenomena/nomina.md#rule) | A common noun joined to a proper name (*Pontio Pilato praesidi*, *Andrea clerico*, *rex Ptolemaeus*) falls under apposition ([NOM-3](phaenomena/nomen.md#rule)). Two people named in a row, with or without a conjunction (*Castorem Pollucemque*), are coordinated: `conj` ([CO-1](phaenomena/coordinatio.md#rule)). |
 | [NP-5](phaenomena/nomina.md#rule) | An abbreviated word (*M.*, *C.*, *Cn.*, *Kal.*, *Id.*, *Non.*, *a. d.*, *cos.*, *cap.*, *S.P.Q.R.*) keeps its written form in FORM, full stop included. It receives the lemma, category and features of the full word, plus `Abbr=Yes`, and the relation that word would receive. A multiword initialism written as one token (*S.P.Q.R.*) is a single `PROPN` token, not split. |
 | [NP-6](phaenomena/nomina.md#rule) | Dates: |
+
+### [Impersonal verbs and the reflexive](phaenomena/impersonalia.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [IMP-1](phaenomena/impersonalia.md#rule) | The clause that goes with an impersonal verb is its subject: `csubj`. This covers an infinitive clause (with or without an accusative), a clause with *ut*, *quod* or *ne*, and a subjunctive without a subordinator. |
+| [IMP-2](phaenomena/impersonalia.md#rule) | The accusative with *oportet* + infinitive (*te oportet ire*) is the subject of the infinitive (`nsubj` of *ire*), which is `csubj` of *oportet*. The dative with *licet*, *libet*, *placet*, *expedit* (*licet mihi*) is `obl:arg` of the impersonal verb ([OBQ-1](phaenomena/obliqui.md#rule)). When the infinitive has its own subject complement (*licet mihi esse beato*), that complement follows [PRD-2](phaenomena/praedicatiuum.md#rule). |
+| [IMP-3](phaenomena/impersonalia.md#rule) | Verbs of feeling (*pudet*, *piget*, *paenitet*, *taedet*, *miseret*): |
+| [IMP-4](phaenomena/impersonalia.md#rule) | *interest* and *refert*: the person concerned, in the genitive (*aratoris interest*), or the possessive in the feminine ablative (*mea*, *tua*, *sua*), is `obl:arg`; the possessive stays `DET`. The thing that matters is `csubj` (a clause) or `nsubj` (a neuter pronoun). |
+| [IMP-5](phaenomena/impersonalia.md#rule) | Impersonal passive (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*): the participle is the head, *est* is `aux:pass`, and there is no subject. A clause depending on the verb (*dictum est quod…*, *persuasum est ut…*) is `csubj:pass`. The dative is `obl:arg` ([OBQ-1](phaenomena/obliqui.md#rule)). |
+| [IMP-6](phaenomena/impersonalia.md#rule) | Weather verbs (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) have no subject. An expletive subject is never added, and the relation `expl` is not used in Latin. |
+| [IMP-7](phaenomena/impersonalia.md#rule) | The reflexive *sui* / *sibi* / *se* is `PRON`, with `Reflex=Yes`. It always takes the relation of its function: |

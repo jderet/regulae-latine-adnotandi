@@ -863,6 +863,25 @@ def nomina(p):
             yield f"@abrege : {m['upos']} {m['rel']}", [m["id"]], False
 
 
+IMPERSONNELS = {"oportet", "licet", "libet", "decet", "dedecet", "placet", "constat", "apparet", "accidit",
+                "contingit", "interest", "refert", "pudet", "piget", "paenitet", "taedet", "miseret"}
+
+
+def impersonalia(p):
+    """(1) Verbe impersonnel d'une liste fermée : relation de son infinitif ou de sa proposition (« - » s'il
+    n'en a pas) ; (2) pronom réfléchi sui / se : catégorie et relation."""
+    M = p["mots"]
+    for m in M:
+        l = u_i(m["lemme"]).lower()
+        if l in IMPERSONNELS and m["upos"] in ("VERB", "AUX") and m["feats"].get("Person", "3") == "3":
+            prop = [x for x in M if x["tete"] == m["id"] and (x["feats"].get("VerbForm") == "Inf"
+                    or any(y["tete"] == x["id"] and y["rel"] == "mark" for y in M))]
+            rel = prop[0]["rel"] if prop else "-"
+            yield f"{l} : @prop {rel}", [m["id"]] + ([prop[0]["id"]] if prop else []), rel != "csubj"
+        elif l in ("sui", "se") and m["tete"]:
+            yield f"se : {m['upos']} {m['rel']}", [m["id"]], False
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -893,6 +912,7 @@ PHENOMENES = {
     "uocatiuus": uocatiuus,
     "numeri": numeri,
     "nomina": nomina,
+    "impersonalia": impersonalia,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -940,6 +960,9 @@ SUPPLEMENTS = {
     "nomina": [("ITTB", "@memecas : nmod", lambda p: True),
                ("CIRCSE", "@memecas : conj", lambda p: True),
                ("UDante", "@autrecas : nmod", lambda p: True)],
+    "impersonalia": [("PROIEL", "oportet : @prop ccomp", lambda p: True),
+                     ("ITTB", "oportet : @prop -", lambda p: True),
+                     ("UDante", "licet : @prop xcomp", lambda p: True)],
 }
 
 

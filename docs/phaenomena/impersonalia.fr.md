@@ -1,0 +1,68 @@
+# Verbes impersonnels et réfléchi
+
+*oportet Heliam uenire*, *licet mihi dicere*, *salvos sis licet*, *me pudet facti*, *mea interest*, *pugnatum est*, *pluit*, *ipsa se classis premit* : un verbe impersonnel n'a pas de sujet personnel. Son sujet est une proposition (infinitive, *ut*, *quod*, subjonctif seul), ou il n'en a pas. Le latin n'a pas de sujet explétif, et le réfléchi *se* est toujours un argument. UD rattache la proposition sujet en `csubj`. Les treebanks divergent : PROIEL emploie `ccomp` et `xcomp`, ITTB laisse souvent la proposition sans lien direct ou en `advcl`, les autres suivent `csubj`.
+
+## Règle
+
+!!! abstract "Norme"
+    **IMP-1.** La proposition qui accompagne un verbe impersonnel est son sujet : `csubj`. C'est le cas d'une infinitive, avec ou sans accusatif, d'une proposition en *ut*, *quod* ou *ne*, ou d'un subjonctif sans subordonnant. Les verbes concernés sont *oportet*, *licet*, *libet*, *decet*, *placet*, *constat*, *apparet*, *accidit*, *contingit*, *fit*, *sequitur*, *interest*, *refert*, et *necesse est* ou *opus est* ([ACI-1](accusativus-cum-infinitivo.md#regle), [UT-1](ut-completiva.md#regle)). Ainsi, dans *salvos sis licet*, *sis* est `csubj` de *licet*.
+
+    **IMP-2.** L'accusatif qui accompagne *oportet* + infinitif (*te oportet ire*) est le sujet de l'infinitif (`nsubj` de *ire*), qui est `csubj` d'*oportet*. Le datif de *licet*, *libet*, *placet*, *expedit* (*licet mihi*) est `obl:arg` du verbe impersonnel ([OBQ-1](obliqui.md#regle)). Quand l'infinitif a son propre sujet attribut (*licet mihi esse beato*), celui-ci suit [PRD-2](praedicatiuum.md#regle).
+
+    **IMP-3.** Verbes de sentiment (*pudet*, *piget*, *paenitet*, *taedet*, *miseret*) :
+
+    - la personne qui éprouve, à l'accusatif, est `obj` ;
+    - la cause, au génitif, est `obl:arg` ;
+    - si la cause est une proposition ou un pronom neutre (*facti nec facti piget*, *hoc me pudet*), elle est `csubj` ou `nsubj`.
+
+    **IMP-4.** *interest* et *refert* : la personne intéressée, au génitif (*aratoris interest*), ou le possessif à l'ablatif féminin (*mea*, *tua*, *sua*), est `obl:arg`, le possessif restant `DET`. La chose qui importe est `csubj` (proposition) ou `nsubj` (pronom neutre).
+
+    **IMP-5.** Passif impersonnel (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*) : le participe est la tête, *est* est `aux:pass`, et il n'y a pas de sujet. Une proposition qui dépend du verbe (*dictum est quod…*, *persuasum est ut…*) est `csubj:pass`. Le datif est `obl:arg` ([OBQ-1](obliqui.md#regle)).
+
+    **IMP-6.** Les verbes météorologiques (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) n'ont pas de sujet. On n'ajoute jamais de sujet explétif, et la relation `expl` n'est pas employée en latin.
+
+    **IMP-7.** Le réfléchi *sui* / *sibi* / *se* est `PRON`, avec `Reflex=Yes`. Il prend toujours la relation de sa fonction : `obj` (*se torquet*), `obl:arg` (*sibi*, datif exigé), `obl` (*secum*, *inter se*), et `nsubj` dans une infinitive (*dixit se uenturum*, [ACI-1](accusativus-cum-infinitivo.md#regle)). Il n'est jamais `expl`, même quand le sens est moyen (*se mouere*, *se recipere*). *inter se* « mutuellement » est `obl`. Le possessif *suus* est `DET` avec `Reflex=Yes` ([POS-2](possessiuus.md#regle)).
+
+**Tests.**
+
+1. Sujet ou complément ? On remplace la proposition par *hoc*. Si *hoc oportet*, *hoc licet*, *hoc accidit* sont possibles, la proposition est le sujet (`csubj`). Si l'on doit dire *hoc dico*, elle est l'objet (`ccomp`).
+2. Passif impersonnel ? Le participe est au neutre singulier, aucun nom ou pronom au nominatif ne s'accorde avec lui, et il n'y a pas de proposition sujet. C'est alors IMP-5 sans `csubj`.
+
+**Fondements.** Pinkster (I, § 4.13–4.14) appelle impersonnels les verbes réduits à la troisième personne du singulier, sans sujet personnel. Leur sujet est souvent une proposition : infinitive, ou subjonctif seul comme dans *salvos sis licet*. D'où IMP-1, et le test 1. *licet* à deux places a un datif d'expérient, coréférent au sujet de l'infinitif (§ 4.14), d'où IMP-2. Les verbes de sentiment ont l'expérient à l'accusatif et la cause au génitif ou en proposition sujet (§ 4.48), d'où IMP-3. *interest* et *refert* ont la personne au génitif ou le possessif à l'ablatif féminin (§ 4.49), d'où IMP-4. Les verbes sans argument, comme *pluit*, sont décrits au § 4.90, et le passif impersonnel au § 5.21.
+
+UD définit `csubj` pour une proposition sujet, et réserve `expl` aux langues qui ont un sujet vide. Le latin n'en a pas. Quatre treebanks sur six emploient `csubj` sous *licet* et *oportet* (CIRCSE, Perseus, LLCT, UDante).
+
+**Par rapport à adnotationes-latinae.** La norme ne détaille pas les verbes impersonnels. La présente fiche étend la règle [ACI-1](accusativus-cum-infinitivo.md#regle) (`csubj`) et ne s'en écarte pas.
+
+## En bref
+
+| Norme | *oportet* + infinitive | *licet mihi* | passif impersonnel | *se* |
+|---|---|---|---|---|
+| UD (règle générale) | `csubj` | `obl` | sans sujet | relation de la fonction |
+| [CIRCSE](../normes/circse.md) | `csubj` | `obl:arg` | sans sujet | `obj`, `obl` |
+| [Perseus](../normes/perseus.md) | `csubj` | `obl` | — | `obj`, `obl`, `nsubj` |
+| [PROIEL (UD)](../normes/proiel-ud.md) | **`ccomp`** ou **`xcomp`** | `obl:arg` | sans sujet | `obj`, `obl`, `nsubj` ; parfois **`obl:agent`** |
+| [ITTB](../normes/ittb.md) | `csubj` ; souvent **sans lien** ou **`advcl`** | `obl:arg` | `csubj:pass` | `obl`, `obj`, **`nmod`** |
+| [LLCT](../normes/llct.md) | `csubj` | `obl:arg` | `csubj:pass` | `obl`, `nmod` |
+| [UDante](../normes/udante.md) | `csubj` ; parfois `advcl` | `obl:arg` | `csubj:pass` | `obl`, `obj` |
+| [adnotationes-latinae](../normes/adnotationes.md) | non précisé | non précisé | non précisé | non précisé |
+
+### Points de divergence
+
+- ***oportet*, *licet*.** PROIEL rattache l'infinitive en `ccomp` (108 cas) ou en `xcomp` (40 sous *licet*), comme l'objet d'un verbe personnel. ITTB laisse souvent *oportet* sans proposition directe (205 cas) ou y rattache une proposition en *ut* en `advcl` (474 cas). UDante fait de même 19 fois.
+- **Réfléchi.** PROIEL met parfois *se* en `obl:agent` (34 cas), après un passif. ITTB et LLCT emploient `nmod` quand *sui* est un génitif complément de nom (288 et 12 cas).
+
+## Fréquences
+
+Deux cas sont comptés :
+
+- chaque verbe d'une liste d'impersonnels (*oportet*, *licet*, *libet*, *decet*, *dedecet*, *placet*, *constat*, *apparet*, *accidit*, *contingit*, *interest*, *refert*, *pudet*, *piget*, *paenitet*, *taedet*, *miseret*), avec la relation de l'infinitif ou de la proposition qui en dépend (« - » s'il n'y en a pas) ;
+- chaque réfléchi *sui* / *se*, avec sa catégorie et sa relation.
+
+--8<-- "impersonalia-frequences.fr.md"
+
+## Exemples
+
+Les mots en couleur sont le verbe impersonnel et sa proposition, ou le réfléchi. Les trois derniers exemples montrent une proposition en `ccomp` sous *oportet* dans PROIEL, *oportet* sans proposition rattachée dans ITTB, et une infinitive en `xcomp` sous *licet* dans UDante.
+
+--8<-- "impersonalia-exemples.fr.md"
