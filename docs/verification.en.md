@@ -81,3 +81,42 @@ python3 scripts/verifier.py tests/reference.conllu
 ```
 
 Any change to the standard or the checker must keep this result at zero. While the corpus was being written, the checker in fact caught an error in it: *quidem* attached as `fixed` in *ne Caesar quidem*, instead of `discourse` ([NEG-4](phaenomena/negatio.md#rule)).
+
+## Automatic conversion
+
+The script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/convertir.py) applies the corrections that need no interpretation:
+
+- normalised lemmas;
+- closed-list categories;
+- *non*/*haud*;
+- *et* "even";
+- connectors;
+- a preposition before a gerund;
+- `iobj`;
+- a participle as `amod`;
+- an agent without *a/ab*;
+- non-standard subtypes reduced to the base relation;
+- a coordinator as `mark`.
+
+Each modified word receives in MISC the list of rules applied (`Regula=DET-1,LEM-5`).
+
+```bash
+python3 scripts/convertir.py input.conllu > output.conllu
+```
+
+| Treebank | words corrected | deviations before | deviations after | reduction |
+|---|---|---|---|---|
+| [CIRCSE](normes/circse.md) | 397 | 532 | 126 | 76 % |
+| [Perseus](normes/perseus.md) | 568 | 677 | 109 | 84 % |
+| [PROIEL](normes/proiel-ud.md) | 16262 | 17968 | 643 | 96 % |
+| [ITTB](normes/ittb.md) | 8225 | 8974 | 365 | 96 % |
+| [LLCT](normes/llct.md) | 3929 | 10609 | 6370 | 40 % |
+| [UDante](normes/udante.md) | 1133 | 1577 | 430 | 73 % |
+
+The remaining deviations need review, because fixing them changes the tree structure. They are mainly:
+
+- the personal pronoun attached as `det` to the proper name in LLCT's charters (*ego Lupus*), to be redone under [NOM-5](phaenomena/nomen.md#rule);
+- subordinators and prepositions used outside `mark` and `case`;
+- dependents of function words.
+
+The reference corpus passes through the converter unchanged, and the checker still finds no deviation in it.

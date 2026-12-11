@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Applique à un fichier CoNLL-U les corrections mécaniques qu'exige la norme.
+
+Usage : python3 scripts/convertir.py entree.conllu > sortie.conllu
+
+Seules les corrections sûres sont faites : celles qui ne dépendent que du lemme, de la catégorie, de la
+relation et de la tête, sans interprétation. Chaque mot modifié reçoit dans MISC la liste des règles appliquées
+(`Regula=DET-1,LEM-5`). Les écarts qui demandent une relecture (copule autre que *sum*, `dep`, `nummod` sur un
+mot non numéral…) restent en place, et le vérificateur continue de les signaler.
+"""
+import sys
+from collections import defaultdict
+
+sys.path.insert(0, __file__.rsplit("/", 1)[0])
+from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, u_i  # noqa: E402
+
+SOUS_TYPES = {"expl": None}
+
+
+def corriger(mots):
+    par = {m["id"]: m for m in mots}
+    enfants = defaultdict(list)
+    for m in mots:
+        enfants[m["tete"]].append(m)
+    for m in mots:
+        regles = []
+        lem, forme, r = u_i(m["lemme"]), u_i(m["forme"]), m["rel"]
+        h = par.get(m["tete"])
+
+        def fixer(champ, val, regle):
+            if m[champ] != val:
+                m[champ] = val
+                regles.append(regle)
+
+        if forme in LEMMES and not (forme == "e" and m["upos"] != "ADP") and lem != LEMMES[forme]:
+            fixer("lemme", LEMMES[forme], "LEM-5")
+            lem = LEMMES[forme]
+        if lem == "sum":
+            fixer("upos", "AUX", "COP-1")
+        elif m["upos"] == "AUX":
+            fixer("upos", "VERB", "COP-4")
+        if r != "fixed":
+            if lem in DET and not (lem == "hic" and m["upos"] == "ADV"):
+                fixer("upos", "DET", "DET-1")
+            elif lem in PRON:
+                fixer("upos", "PRON", "DET-2")
+            elif lem == "qui" and r == "det":
+                fixer("upos", "DET", "DET-3")
+        if lem in ("non", "haud"):
+            fixer("upos", "PART", "NEG-1")
+            if r.startswith("advmod") or r == "discourse":
+                fixer("rel", "advmod:neg", "NEG-1")
+        if m["upos"] == "CCONJ" and r.startswith("advmod"):
+            fixer("upos", "ADV", "FOC-2")
+            fixer("rel", "advmod:emph", "FOC-2")
+        if m["upos"] == "CCONJ" and r == "mark" and lem not in CONNECTEURS:
+            fixer("rel", "cc", "CO-2")
+        if lem in CONNECTEURS and r == "cc":
+            fixer("upos", "ADV" if lem == "ergo" else "PART", "PAR-2")
+            fixer("rel", "discourse", "PAR-2")
+        if m["rel"] == "case" and h and h["feats"].get("VerbForm") in ("Ger", "Gdv"):
+            fixer("rel", "mark", "GER-3")
+        if m["rel"] == "iobj":
+            fixer("rel", "obl:arg", "OBQ-2")
+        if m["rel"] == "amod" and m["upos"] == "VERB":
+            fixer("rel", "acl", "PTC-1")
+        if m["rel"] == "obl:agent" and m["feats"].get("Case") != "Dat" \
+                and not any(e["rel"] == "case" for e in enfants[m["id"]]):
+            fixer("rel", "obl", "AG-3")
+        if m["upos"] == "PUNCT" and m["rel"] != "punct" and not enfants[m["id"]]:
+            fixer("rel", "punct", "EX-6")
+        if m["rel"] not in RELATIONS and m["rel"].split(":")[0] in RELATIONS:
+            fixer("rel", m["rel"].split(":")[0], "inventaire")
+        if regles:
+            m["regles"] = regles
+
+
+def convertir(chemin, sortie):
+    bloc = []
+
+    def vider():
+        mots, lignes = [], []
+        for l in bloc:
+            c = l.split("\t")
+            if l.startswith("#") or "-" in c[0] or "." in c[0]:
+                lignes.append((l, None))
+                continue
+            m = {"c": c, "id": int(c[0]), "forme": c[1], "lemme": c[2], "upos": c[3],
+                 "feats": dict(x.split("=", 1) for x in c[5].split("|")) if c[5] != "_" else {},
+                 "tete": int(c[6]), "rel": c[7]}
+            mots.append(m)
+            lignes.append((None, m))
+        corriger(mots)
+        for l, m in lignes:
+            if m is None:
+                sortie.write(l + "\n")
+                continue
+            c = m["c"]
+            c[2], c[3], c[7] = m["lemme"], m["upos"], m["rel"]
+            if m.get("regles"):
+                misc = [] if c[9] == "_" else c[9].split("|")
+                misc.append("Regula=" + ",".join(m["regles"]))
+                c[9] = "|".join(misc)
+            sortie.write("\t".join(c) + "\n")
+        sortie.write("\n")
+        bloc.clear()
+
+    for l in open(chemin, encoding="utf-8"):
+        l = l.rstrip("\n")
+        if l:
+            bloc.append(l)
+        elif bloc:
+            vider()
+    if bloc:
+        vider()
+
+
+if __name__ == "__main__":
+    for chemin in sys.argv[1:]:
+        convertir(chemin, sys.stdout)
