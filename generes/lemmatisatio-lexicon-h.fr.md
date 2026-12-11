@@ -1,21 +1,22 @@
-332 entrées.
+380 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
-| *h* — à trancher | NOUN | — | 3 |  |  |  |  |  | h 3 |
+| **h** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  |  | h 3 |
 | **habena** | NOUN | `L031304` | 2 |  |  |  | habena 1 |  | habena 1 |
 | **habeo** | AUX | `L031307` | 14 |  |  |  |  | habeo 14 |  |
 | **habeo** | VERB | `L031307` | 4842 | habeo 28 | habeo 148 | habeo 1011 | habeo 2425 | habeo 994 | habeo 236 |
 | **habilis** | ADJ | `L031311` | 10 | habilis 1 |  |  | habilis 9 |  |  |
 | **habilitas** | NOUN | `L031312` | 8 |  |  |  | habilitas 8 |  |  |
-| *habinnas* — à trancher | PROPN | — | 4 |  | Habinnas 4 |  |  |  |  |
+| **habilitatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | habilitatio 1 |  |  |
+| **Habinnas** (LX-8, hors Vocabularium) | PROPN | — | 4 |  | Habinnas 4 |  |  |  |  |
 | **habitabilis** | ADJ | `L031315` | 4 |  |  |  |  |  | habitabilis 4 |
 | **habitaculum** | NOUN | `L031316` | 4 |  |  | habitaculum 3 |  |  | habitaculum 1 |
 | **habitatio** | NOUN | `L031318` | 36 |  |  | habitatio 4 | habitatio 6 | habitatio 26 |  |
 | **habitator** | NOUN | `L031320` | 76 |  |  | habitator 2 | habitator 1 | habitator 73 |  |
 | **habito** | VERB | `L031324` | 381 | habito 3 | habito 5 | habito 49 | habito 27 | habito 291 | habito 6 |
-| *habitualis* — à trancher | ADJ | — | 16 |  |  |  | habitualis 15 |  | habitualis 1 |
-| *habitualiter* — à trancher | ADV | — | 4 |  |  |  | habitualiter 4 |  |  |
+| **habitualis** (LX-8, hors Vocabularium) | ADJ | — | 16 |  |  |  | habitualis 15 |  | habitualis 1 |
+| **habitualiter** (LX-8, hors Vocabularium) | ADV | — | 4 |  |  |  | habitualiter 4 |  |  |
 | **habitudo** | NOUN | `L031325` | 81 |  |  |  | habitudo 64 |  | habitudo 17 |
 | **habituo** | VERB | `L031326` | 4 |  |  |  |  |  | habituo 4 |
 | **habitus** | NOUN | `L031330` | 193 | habitus 8 | habitus 1 | habitus 1 | habitus 171 |  | habitus 12 |
@@ -27,7 +28,9 @@
 | **Hadrianus** | PROPN | `L031350` | 1 |  |  |  |  |  | adrianus 1 |
 | **Hadriaticus** | ADJ | `L031353` | 2 |  |  |  |  |  | hadriaticus 2 |
 | **haedus** | NOUN | `L031373` | 6 | haedus 1 |  | haedus 4 | haedus 1 |  |  |
+| **haeduus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | Haeduus 1 |  |  |  |
 | **Haemonius** | ADJ | `L031389` | 3 | haemonius 1 | Haemonius 2 |  |  |  |  |
+| **haereditor** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | haereditor 1 |
 | **haereo** | VERB | `L031403` | 22 | haereo 14 | haereo 4 | haereo 4 |  |  |  |
 | **haeresis** | NOUN | `L031406` | 14 |  |  | haeresis 4 | haeresis 9 |  | haeresis 1 |
 | **haereticus** | ADJ | `L031408` | 7 |  |  | haereticus 1 | haereticus 6 |  |  |
@@ -35,12 +38,15 @@
 | **haesitatio** | NOUN | `L031413` | 2 |  |  | haesitatio 1 |  |  | haesitatio 1 |
 | **haesito** | VERB | `L031415` | 10 | haesito 1 |  | haesito 8 | haesito 1 |  |  |
 | **ha ha hae** | X | `L031302` | 1 |  |  |  |  |  | ha 1 |
-| *hai* — à trancher | X | — | 2 |  |  |  |  |  | hai 2 |
+| **hai** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | hai 2 |
+| **halidus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | halidus 1 |
+| **Halimetus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Halimetus 1 |  |  |  |
 | **halitus** | NOUN | `L031462` | 2 | halitus 1 | halitus 1 |  |  |  |  |
 | **Hamadryas** | PROPN | `L031493` | 1 |  | Hamadryas 1 |  |  |  |  |
 | **hamus** | NOUN | `L031525` | 3 | hamus 1 | hamus 1 | hamus 1 |  |  |  |
 | **Hannibal** | PROPN | `L031526` | 5 |  |  | Hannibal 2 |  |  | hannibal 3 |
 | **hara** | NOUN | `L031535` | 1 |  |  | hara 1 |  |  |  |
+| **Harbertus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Harbertus 1 |  |
 | **harena** | NOUN | `L031537` | 26 | arena 2 | harena 2 | (h)arena 17 |  |  | arena 5 |
 | **harena** | PROPN | `L031537` | 6 |  |  |  |  | Arena 6 |  |
 | **harenarium** | PROPN | `L031540` | 1 |  |  |  |  | Arenarium 1 |  |
@@ -51,10 +57,12 @@
 | **harmonia** | NOUN | `L031566` | 20 |  |  |  | harmonia 18 |  | armonia 2 |
 | **Harpyiae** | PROPN | `L031590` | 1 | harpyia 1 |  |  |  |  |  |
 | **Harudes** | NOUN | `L031591` | 2 |  |  | Harudes 2 |  |  |  |
+| **harudi** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | Harudi 1 |  |  |  |
 | **harundinetum** | NOUN | `L031598` | 1 |  |  |  | arundinetum 1 |  |  |
 | **harundineus** | ADJ | `L031599` | 1 |  |  |  |  |  | arundineus 1 |
 | **harundo** | NOUN | `L031601` | 17 | arundo 4 | harundo 3 | harundo 9 |  |  | arundo 1 |
 | **haruspex** | NOUN | `L031603` | 2 |  | haruspex 2 |  |  |  |  |
+| **Hascunda** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hascunda 1 |  |
 | **hasta** | NOUN | `L031613` | 7 | hasta 5 | hasta 2 |  |  |  |  |
 | **haud** | ADV | `L031630` | 6 |  |  | haud 6 |  |  |  |
 | **haud** | PART | `L031630` | 39 | haud 27 | haud 12 |  |  |  |  |
@@ -64,11 +72,13 @@
 | **hebdomada** | NOUN | `L031647` | 34 |  |  |  |  | hebdomada 34 |  |
 | **Hebe** | PROPN | `L031653` | 1 |  | Hebe 1 |  |  |  |  |
 | **hebeo** | VERB | `L031658` | 1 | hebeo 1 |  |  |  |  |  |
+| **Heber** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | heber 1 |
 | **hebes** | ADJ | `L031659` | 1 | hebes 1 |  |  |  |  |  |
 | **hebesco** | VERB | `L031660` | 1 |  | hebesco 1 |  |  |  |  |
 | **hebeto** | VERB | `L031665` | 3 | hebeto 2 |  |  |  |  | hebeto 1 |
 | **Hebraeus** | ADJ | `L031669` | 40 |  |  | Hebraeus 2 | hebraeus 35 | hebraeus 1 | hebraeus 2 |
 | **Hebraeus** | NOUN | `L031668` | 5 |  |  | Hebraei 4 | hebraeus 1 |  |  |
+| **hebraica** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | hebraica 1 |  |  |  |  |
 | **Hebraice** | ADV | `L031670` | 6 |  |  | Hebraice 6 |  |  |  |
 | **Hebraicus** | ADJ | `L031671` | 3 |  |  | Hebraicus 2 |  |  | hebraicus 1 |
 | **Hebrus** | PROPN | `L031678` | 1 | hebrus 1 |  |  |  |  |  |
@@ -78,22 +88,28 @@
 | **Hecuba** | PROPN | `L031696` | 2 | hecuba 2 |  |  |  |  |  |
 | **hedera** | NOUN | `L031699` | 8 | hedera 2 | hedera 1 | hedera 3 |  |  | hedera 2 |
 | **hei** | INTJ | `L031724` | 1 |  | hei 1 |  |  |  |  |
+| **Helbingus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Helbingus 1 |  |
+| **Helbulfus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Helbulfus 1 |  |
 | **Helena** | PROPN | `L031734` | 5 | helena 3 | Helena 1 |  |  |  | helena 1 |
 | **Heli** | NOUN | `L031744` | 1 |  |  | Heli 1 |  |  |  |
 | **Heli** | PROPN | `L031744` | 1 |  |  | Heli 1 |  |  |  |
 | **Heli** | VERB | `L031744` | 1 |  |  | Heli 1 |  |  |  |
 | **Heliades** | PROPN | `L031746,L031747` | 30 |  |  | Helias 28 |  |  | helias 2 |
 | **Helicon** | PROPN | `L031755` | 2 |  |  |  |  |  | helicon 2 |
+| **Heliseus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Heliseus 1 |  |  |  |
+| **helisii** (LX-8, hors Vocabularium) | NOUN | — | 1 | helisii 1 |  |  |  |  |  |
 | **Hellusius** | NOUN | `L031799` | 1 | hellusii 1 |  |  |  |  |  |
-| *heloi* — à trancher | NOUN | — | 2 |  |  | Heloi 2 |  |  |  |
+| **Helmadam** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Helmadam 1 |  |  |  |
+| **heloi** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  | Heloi 2 |  |  |  |
+| **Helonius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Helonius 1 |  |  |  |
 | **Helveco** | NOUN | `L031808` | 1 | helueconae 1 |  |  |  |  |  |
 | **Helvetius** | ADJ | `L031816` | 5 | heluetius 1 |  | Helvetius 4 |  |  |  |
 | **Helvetius** | NOUN | `L031815` | 62 |  |  | Helvetii 62 |  |  |  |
 | **hemina** | NOUN | `L031849` | 1 |  |  | hemina 1 |  |  |  |
 | **hemisphaerium** | NOUN | `L031853` | 5 |  |  |  | hemisphaerium 1 |  | hemisphaerium 4 |
-| *hemmulus* — à trancher | PROPN | — | 2 |  |  |  |  | Hemmulus 2 |  |
+| **Hemmulus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Hemmulus 2 |  |
 | **Henna** | PROPN | `L031879` | 1 | enna 1 |  |  |  |  |  |
-| *henricus* — à trancher | PROPN | — | 7 |  |  |  |  |  | henricus 7 |
+| **Henricus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  |  | henricus 7 |
 | **hepar** | NOUN | `L031886` | 1 |  |  |  | hepar 1 |  |  |
 | **hepatia** | NOUN | `L031888` | 1 |  | hepatia 1 |  |  |  |  |
 | **Hera** | PROPN | `L031927,L031928` | 2 |  |  |  |  |  | hera 2 |
@@ -102,7 +118,7 @@
 | **herbosus** | ADJ | `L031980` | 1 |  |  | herbosus 1 |  |  |  |
 | **Herceus** | ADJ | `L031985` | 2 | herceus 2 |  |  |  |  |  |
 | **hercle** | INTJ | `L031987` | 14 |  |  | hercle 14 |  |  |  |
-| *hercule* — à trancher | INTJ | — | 29 |  |  | hercule 29 |  |  |  |
+| **hercule** (LX-8, hors Vocabularium) | INTJ | — | 29 |  |  | hercule 29 |  |  |  |
 | **Hercules** | PROPN | `L031998` | 30 | hercules 22 | Hercules 2 | Hercules 1 | hercules 2 |  | hercules 3 |
 | **hercules** | INTJ | `L031999` | 13 |  | Hercules 13 |  |  |  |  |
 | **Herculeus** | ADJ | `L032000` | 17 | herculeus 16 | Herculeus 1 |  |  |  |  |
@@ -115,12 +131,15 @@
 | **Herennius** | PROPN | `L032027` | 1 |  |  | Herennius 1 |  |  |  |
 | **heres** | NOUN | `L032028` | 753 | heres 2 | heres 1 | heres 13 | heres 1 | heres 733 | heres 3 |
 | **heri** | ADV | `L032029` | 2 |  |  | heri 2 |  |  |  |
-| *heriprandus* — à trancher | PROPN | — | 38 |  |  |  |  | Heriprandus 38 |  |
-| *hermagedon* — à trancher | PROPN | — | 2 |  | Hermagedon 1 | Hermagedon 1 |  |  |  |
+| **Heriprandus** (LX-8, hors Vocabularium) | PROPN | — | 38 |  |  |  |  | Heriprandus 38 |  |
+| **Hermagedon** (LX-8, hors Vocabularium) | PROPN | — | 2 |  | Hermagedon 1 | Hermagedon 1 |  |  |  |
 | **Hermathena** | NOUN | `L032045` | 1 |  |  | Hermathena 1 |  |  |  |
 | **Hermathena** | PROPN | `L032045` | 1 |  |  | Hermathena 1 |  |  |  |
+| **hermeracla** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | Hermeracla 1 |  |  |  |
 | **Hermes** | NOUN | `L032049` | 2 |  |  | Herma 2 |  |  |  |
 | **Hermes** | PROPN | `L032049` | 4 |  |  | Hermes 3 | hermes 1 |  |  |
+| **herminones** (LX-8, hors Vocabularium) | NOUN | — | 1 | herminones 1 |  |  |  |  |  |
+| **Hermo** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Hermo 1 |  |  |  |
 | **Hermogenes** | PROPN | `L032063` | 1 |  | Hermogenes 1 |  |  |  |  |
 | **Hermundurus** | NOUN | `L032074` | 3 | hermunduri 3 |  |  |  |  |  |
 | **Hermus** | PROPN | `L032076` | 1 | hermus 1 |  |  |  |  |  |
@@ -137,6 +156,7 @@
 | **Hesperius** | ADJ | `L032127` | 5 | hesperius 4 | Hesperius 1 |  |  |  |  |
 | **Hesperus** | PROPN | `L032130` | 4 | hesperus 3 |  |  |  |  | hesperus 1 |
 | **hesternus** | ADJ | `L032133` | 2 |  | hesternus 2 |  |  |  |  |
+| **heterogeneus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | heterogeneus 1 |  |  |
 | **heu** | INTJ | `L032151` | 5 | heu 1 | heu! 2, heu 1 | heu 1 |  |  |  |
 | **heu** | PART | `L032151` | 6 |  |  |  |  |  | heu 6 |
 | **heus** | INTJ | `L032154` | 5 |  | heus! 1 | heus 4 |  |  |  |
@@ -151,14 +171,15 @@
 | **hiemalis** | ADJ | `L032219` | 3 |  |  | hiemalis 3 |  |  |  |
 | **hiemo** | VERB | `L032222` | 19 |  |  | hiemo 18 |  |  | hiemo 1 |
 | **hiems** | NOUN | `L032226` | 32 | hiems 5 | hiems 2 | hiem(p)s 25 |  |  |  |
-| *hierarchia* — à trancher | NOUN | — | 23 |  |  |  | hierarchia 22 |  | hierarchia 1 |
-| *hieremia* — à trancher | PROPN | — | 2 |  |  |  |  |  | hieremia 2 |
-| *hiericho* — à trancher | PROPN | — | 6 |  |  | Hiericho 6 |  |  |  |
+| **hierarchia** (LX-8, hors Vocabularium) | NOUN | — | 23 |  |  |  | hierarchia 22 |  | hierarchia 1 |
+| **Hieremia** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  |  | hieremia 2 |
+| **Hiericho** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  | Hiericho 6 |  |  |  |
 | **Hieronymus** | PROPN | `L032262` | 1 |  |  |  |  | Hieronymus 1 |  |
 | **Hierosolyma** | PROPN | `L032267` | 138 |  |  | Hierosolyma 138 |  |  |  |
 | **Hierosolymarius** | ADJ | `L032269` | 1 |  |  | Hierosolymarius 1 |  |  |  |
 | **Hierosolymitae** | NOUN | `L032271` | 1 |  |  | Hierosolymitae 1 |  |  |  |
 | **Hierusalem** | PROPN | `L032275` | 16 |  | Hierusalem 1 |  | ierusalem 10 |  | ierusalem 5 |
+| **Hiezabel** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Hiezabel 1 |  |  |  |
 | **hilaria** | NOUN | `L032281,L032282` | 1 |  | hilaria 1 |  |  |  |  |
 | **hilaris** | ADJ | `L032285` | 2 |  |  | hilaris 1, hilarus 1 |  |  |  |
 | **hilaritas** | NOUN | `L032287` | 6 |  | hilaritas 1 | hilaritas 4 |  |  | hilaritas 1 |
@@ -166,17 +187,24 @@
 | **Hilarius** | PROPN | `L032290` | 13 |  |  |  | hilarius 8 | Hilarius 5 |  |
 | **hilaro** | VERB | `L032291` | 1 |  |  | hilaro 1 |  |  |  |
 | **Hilarus** | PROPN | `L032294` | 1 |  |  | Hilarus 1 |  |  |  |
-| *hilderada* — à trancher | PROPN | — | 2 |  |  |  |  | Hilderada 2 |  |
-| *hildicunda* — à trancher | PROPN | — | 5 |  |  |  |  | Hildicunda 5 |  |
-| *hildipertulus* — à trancher | PROPN | — | 6 |  |  |  |  | Hildipertulus 6 |  |
-| *hildipertus* — à trancher | PROPN | — | 45 |  |  |  |  | Hildipertus 45 |  |
-| *hildus* — à trancher | PROPN | — | 16 |  |  |  |  | Hildus 16 |  |
-| *hilpolfus* — à trancher | PROPN | — | 7 |  |  |  |  | Hilpolfus 7 |  |
-| *hilprandus* — à trancher | PROPN | — | 53 |  |  |  |  | Hilprandus 53 |  |
-| *himalfridus* — à trancher | PROPN | — | 17 |  |  |  |  | Himalfridus 17 |  |
+| **Hilderada** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Hilderada 2 |  |
+| **Hildicunda** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Hildicunda 5 |  |
+| **Hildipertulus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Hildipertulus 6 |  |
+| **Hildipertus** (LX-8, hors Vocabularium) | PROPN | — | 45 |  |  |  |  | Hildipertus 45 |  |
+| **Hildisinda** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hildisinda 1 |  |
+| **Hildus** (LX-8, hors Vocabularium) | PROPN | — | 16 |  |  |  |  | Hildus 16 |  |
+| **Hilmerandus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hilmerandus 1 |  |
+| **Hilpolfus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Hilpolfus 7 |  |
+| **Hilprandus** (LX-8, hors Vocabularium) | PROPN | — | 53 |  |  |  |  | Hilprandus 53 |  |
+| **Hilpulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hilpulus 1 |  |
+| **Himalfridus** (LX-8, hors Vocabularium) | PROPN | — | 17 |  |  |  |  | Himalfridus 17 |  |
+| **Himulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Himulus 1 |  |
 | **hinc** | ADV | `L032318` | 250 | hinc 39 | hinc 8 | hinc 24 | hinc 145 |  | hinc 34 |
-| *hinghifridus* — à trancher | PROPN | — | 2 |  |  |  |  | Hinghifridus 2 |  |
-| *hinghilarus* — à trancher | PROPN | — | 2 |  |  |  |  | Hinghilarus 2 |  |
+| **hincinde** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  | hincinde 1 |  |  |  |
+| **Hingheradus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hingheradus 1 |  |
+| **Hinghifridus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Hinghifridus 2 |  |
+| **Hinghilarus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Hinghilarus 2 |  |
+| **Hinghipertus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hinghipertus 1 |  |
 | **hinnitus** | NOUN | `L032328` | 1 | hinnitus 1 |  |  |  |  |  |
 | **hio** | VERB | `L032334` | 5 | hio 3 | hio 1 |  |  |  | hio 1 |
 | **Hipparchus** | PROPN | `L032342` | 1 |  |  | Hipparchus 1 |  |  |  |
@@ -192,7 +220,7 @@
 | **hirudo** | NOUN | `L032459` | 1 |  |  | hirudo 1 |  |  |  |
 | **hirundo** | NOUN | `L032464` | 3 |  |  |  | hirundo 3 |  |  |
 | **hisco** | VERB | `L032465` | 1 |  |  |  |  |  | hisco 1 |
-| *hisimbaldus* — à trancher | PROPN | — | 4 |  |  |  |  | Hisimbaldus 4 |  |
+| **Hisimbaldus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Hisimbaldus 4 |  |
 | **Hispania** | PROPN | `L032472` | 12 | hispania 1 | Hispania 5 | Hispania 6 |  |  |  |
 | **Hispanus** | ADJ | `L032477` | 3 |  |  |  |  |  | hispanus 3 |
 | **Hispanus** | NOUN | `L032476` | 1 |  |  |  | hispanus 1 |  |  |
@@ -205,26 +233,30 @@
 | **historialis** | ADJ | `L032491` | 1 |  |  |  |  |  | historialis 1 |
 | **historiographus** | NOUN | `L032497` | 1 |  |  |  |  |  | historiographus 1 |
 | **Histria** | PROPN | `L032499` | 1 |  |  |  |  |  | histria 1 |
-| *histrianus* — à trancher | ADJ | — | 2 |  |  |  |  |  | histrianus 2 |
+| **histrianus** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  |  |  |  | histrianus 2 |
 | **histrio** | NOUN | `L032505` | 3 |  | histrio 1 | histrio 2 |  |  |  |
 | **hittus** | PROPN | `L032513` | 1 |  |  |  |  | Hittus 1 |  |
-| *hiudiperga* — à trancher | PROPN | — | 3 |  |  |  |  | Hiudiperga 3 |  |
-| *hiudus* — à trancher | PROPN | — | 7 |  |  |  |  | Hiudus 7 |  |
-| *hlotharus* — à trancher | PROPN | — | 151 |  |  |  |  | Hlotharus 151 |  |
-| *hludowicus* — à trancher | PROPN | — | 198 |  |  |  |  | Hludowicus 198 |  |
+| **Hiudiperga** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Hiudiperga 3 |  |
+| **Hiudus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Hiudus 7 |  |
+| **Hlotharus** (LX-8, hors Vocabularium) | PROPN | — | 151 |  |  |  |  | Hlotharus 151 |  |
+| **Hludowicus** (LX-8, hors Vocabularium) | PROPN | — | 198 |  |  |  |  | Hludowicus 198 |  |
+| **Hodellericus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hodellericus 1 |  |
 | **hodie** | ADV | `L032525` | 46 | hodie 3 | hodie 3 | hodie 27 | hodie 10 | hodie 3 |  |
 | **hodiernus** | ADJ | `L032527` | 20 |  |  | hodiernus 9 |  | hodiernus 11 |  |
-| *hodolpertus* — à trancher | PROPN | — | 4 |  |  |  |  | Hodolpertus 4 |  |
-| *hodolsindus* — à trancher | PROPN | — | 6 |  |  |  |  | Hodolsindus 6 |  |
+| **Hodolpaldus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hodolpaldus 1 |  |
+| **Hodolpertus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Hodolpertus 4 |  |
+| **Hodolsindus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Hodolsindus 6 |  |
 | **holocaustoma** | NOUN | `L032544` | 1 |  |  | holocaustoma 1 |  |  |  |
+| **holosculum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | holosculum 1 |  |  |  |
 | **holus** | NOUN | `L032565` | 9 |  |  | holus 9 |  |  |  |
-| *hom* — à trancher | X | — | 2 |  |  |  |  |  | hom 2 |
+| **hom** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | hom 2 |
 | **Homerista** | PROPN | `L032572` | 1 |  | Homerista 1 |  |  |  |  |
+| **Homeros** (LX-8, hors Vocabularium) | PROPN | — | 1 |  | Homeros 1 |  |  |  |  |
 | **Homerus** | PROPN | `L032578` | 5 |  | Homerus 2 |  | homerus 1 |  | homerus 2 |
 | **homicida** | NOUN | `L032579` | 8 |  |  | homicida 7 | homicida 1 |  |  |
 | **homicidium** | NOUN | `L032584` | 14 | homicidium 1 | homicidium 1 | homicidium 9 | homicidium 3 |  |  |
 | **homo** | NOUN | `L032587` | 3928 | homo 9 | homo 55 | homo 760 | homo 2510 | homo 436 | homo 158 |
-| *homogeneus* — à trancher | ADJ | — | 6 |  |  |  | homogeneus 2 |  | homogeneus 4 |
+| **homogeneus** (LX-8, hors Vocabularium) | ADJ | — | 6 |  |  |  | homogeneus 2 |  | homogeneus 4 |
 | **homullus** | PROPN | `L032613` | 1 |  |  |  |  | Homulus 1 |  |
 | **homuncio** | NOUN | `L032614` | 2 |  | homuncio 2 |  |  |  |  |
 | **honestas** | NOUN | `L032619` | 21 |  |  | honestas 18 | honestas 2 |  | honestas 1 |
@@ -239,6 +271,8 @@
 | **honorabilis** | ADJ | `L032632` | 11 |  |  | honorabilis 1 | honorabilis 8 |  | honorabilis 2 |
 | **Honoratus** | PROPN | `L032639` | 1 |  |  |  |  | Honoratus 1 |  |
 | **honoratus** | ADJ | `L032640` | 2 | honoratus 1 |  | honoratus 1 |  |  |  |
+| **honore** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | honore 1 |
+| **honorificabilitudinitate** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | honorificabilitudinitate 1 |
 | **honorifice** | ADV | `L032647` | 2 |  |  | honorifice 1 |  | honorifice 1 |  |
 | **honorifico** | VERB | `L032649` | 15 |  |  | honorifico 11 | honorifico 3 |  | honorifico 1 |
 | **honorificus** | ADJ | `L032650` | 6 |  |  | honorificus 5 |  |  | honorificus 1 |
@@ -248,8 +282,9 @@
 | **Horatius** | ADJ | `L076715` | 1 |  |  |  |  |  | horatius 1 |
 | **Horatius** | PROPN | `L032673` | 3 |  |  |  |  |  | horatius 3 |
 | **hordeaceus** | ADJ | `L032682` | 1 |  |  | hordeaceus 1 |  |  |  |
+| **Hordeonius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  | Hordeonius 1 |  |  |  |  |
 | **hordeum** | NOUN | `L032688` | 15 | hordeum 1 | hordeum 2 | hordeum 11 |  | hordeum 1 |  |
-| *hordiacius* — à trancher | ADJ | — | 2 |  |  | hordiacius 2 |  |  |  |
+| **hordiacius** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  | hordiacius 2 |  |  |  |
 | **horizon** | NOUN | `L032703` | 5 |  |  |  | horizon 2 |  | horizon 3 |
 | **horrendum** | ADV | `L032726` | 2 | horrendum 2 |  |  |  |  |  |
 | **horrendus** | ADJ | `L032727` | 6 | horrendus 5 |  |  |  |  | horrendus 1 |
@@ -265,38 +300,45 @@
 | **horrificus** | ADJ | `L032747` | 1 |  |  |  |  |  | horrificus 1 |
 | **horror** | NOUN | `L032751` | 6 | horror 3 | horror 1 | horror 1 | horror 1 |  |  |
 | **horror** | PROPN | `L032751` | 1 | horror 1 |  |  |  |  |  |
-| *hortale* — à trancher | NOUN | — | 15 |  |  |  |  | hortale 15 |  |
+| **hortale** (LX-8, hors Vocabularium) | NOUN | — | 15 |  |  |  |  | hortale 15 |  |
 | **Hortalus** | PROPN | `L032753` | 2 |  |  | Hortalus 2 |  |  |  |
 | **hortamen** | NOUN | `L032754` | 1 | hortamen 1 |  |  |  |  |  |
 | **hortator** | NOUN | `L032762` | 1 |  |  | hortator 1 |  |  |  |
 | **Hortensianus** | ADJ | `L032769` | 1 |  |  | Hortensianus 1 |  |  |  |
 | **Hortensius** | PROPN | `L032771` | 16 |  |  | Hortensius 16 |  |  |  |
+| **horticellus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | horticellus 1 |  |
 | **hortor** | VERB | `L032778` | 39 | hortor 2 | hortor 6 | hortor 25, horto 4 |  |  | hortor 2 |
 | **hortulanus** | NOUN | `L032781` | 1 |  |  | hortulanus 1 |  |  |  |
 | **hortulus** | NOUN | `L032783` | 1 |  |  | hortulus 1 |  |  |  |
 | **hortus** | NOUN | `L032784` | 266 | hortus 1 |  | hortus 34 |  | hortus 229 | hortus 2 |
-| *hoschisus* — à trancher | PROPN | — | 9 |  |  |  |  | Hoschisus 9 |  |
-| *hoscus* — à trancher | PROPN | — | 5 |  |  |  |  | Hoscus 5 |  |
+| **Hoschisulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hoschisulus 1 |  |
+| **Hoschisus** (LX-8, hors Vocabularium) | PROPN | — | 9 |  |  |  |  | Hoschisus 9 |  |
+| **Hoscus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Hoscus 5 |  |
 | **hospes** | NOUN | `L032788` | 31 | hospes 11 | hospes 2 | hospes 18 |  |  |  |
 | **hospita** | NOUN | `L032789` | 2 |  | hospita 1 | hospita 1 |  |  |  |
 | **hospitalis** | ADJ | `L032793` | 3 | hospitalis 2 |  | hospitalis 1 |  |  |  |
 | **hospitalitas** | NOUN | `L032795` | 2 |  |  | hospitalitas 1 |  |  | hospitalitas 1 |
 | **hospitium** | NOUN | `L032800` | 17 | hospitium 5 | hospitium 3 | hospitium 9 |  |  |  |
+| **hospito** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | hospito 1 |
 | **hospitor** | VERB | `L032802` | 3 |  |  | hospitor 3 |  |  |  |
 | **hospitus** | ADJ | `L032803` | 1 | hospitus 1 |  |  |  |  |  |
 | **hostia** | NOUN | `L032804` | 19 | hostia 3 | hostia 1 | hostia 8 | hostia 7 |  |  |
+| **hostiarius** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | hostiarius 1 |
 | **hosticus** | ADJ | `L032809` | 2 | hosticus 2 |  |  |  |  |  |
 | **hostilis** | ADJ | `L032817` | 7 | hostilis 5 | hostilis 1 |  |  |  | hostilis 1 |
 | **Hostilius** | PROPN | `L032820` | 1 |  |  |  |  |  | hostilius 1 |
 | **hostis** | NOUN | `L032825` | 236 | hostis 24 | hostis 31 | hostis 176 |  |  | hostis 5 |
+| **hostium** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | hostium 1 |
+| **Hotticherus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hotticherus 1 |  |
 | **huc** | ADV | `L032831` | 69 | huc 23 | huc 5 | huc 38 |  |  | huc 3 |
 | **hucusque** | ADV | `L032833` | 3 |  |  |  |  |  | hucusque 3 |
-| *hugo* — à trancher | PROPN | — | 2 |  |  |  | hugo 2 |  |  |
+| **Hugo** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  | hugo 2 |  |  |
 | **hui** | INTJ | `L032834` | 2 |  |  | hui 2 |  |  |  |
 | **hujuscemodi** | ADV | `L032835` | 3 |  |  |  | modus 2, huiuscemodi 1 |  |  |
 | **hujuscemodi** | DET | `L032835` | 652 |  |  |  | huiusmodi 629 |  | huiusmodi 23 |
 | **humana** | ADJ | `L032837,L032838` | 1 | humana 1 |  |  |  |  |  |
 | **humana** | NOUN | `L032837,L032838` | 1 | humana 1 |  |  |  |  |  |
+| **humanatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | humanatio 1 |  |  |
 | **humane** | ADV | `L032839` | 2 |  |  | humane 2 |  |  |  |
 | **humanitas** | NOUN | `L032841` | 93 | humanitas 1 | humanitas 1 | humanitas 19 | humanitas 69 |  | humanitas 3 |
 | **humaniter** | ADV | `L032842` | 4 |  |  | humaniter 4 |  |  |  |
@@ -305,6 +347,7 @@
 | **humanum** | NOUN | `L032845` | 1 |  |  | humanum 1 |  |  |  |
 | **humanus** | ADJ | `L032846` | 1007 | humanus 8 | humanus 6 | humanus 24 | humanus 868 |  | humanus 101 |
 | **humanus** | NOUN | `L032846` | 5 |  |  |  | humanus 5 |  |  |
+| **Humfridus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Humfridus 1 |  |
 | **humiditas** | NOUN | `L032850` | 4 |  |  |  | humiditas 4 |  |  |
 | **humilio** | VERB | `L032855` | 15 |  |  | humilio 11 | humilio 4 |  |  |
 | **humilis** | ADJ | `L032856` | 222 | humilis 3 | humilis 3 | humilis 12 | humilis 6 | humilis 192 | humilis 6 |
@@ -312,11 +355,16 @@
 | **humiliter** | ADV | `L032858` | 3 |  |  |  | humiliter 1 |  | humiliter 2 |
 | **humo** | VERB | `L032863` | 5 |  |  |  |  | humo 5 |  |
 | **humus** | NOUN | `L032864` | 10 | humus 6 | humus 3 |  |  |  | humus 1 |
+| **Hunichisus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hunichisus 1 |  |
+| **Hunueldus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hunueldus 1 |  |
+| **Hunuroc** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hunuroc 1 |  |
+| **Huscit** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Huscit 1 |  |
 | **hyacinthinus** | ADJ | `L032869` | 1 |  |  | hyacinthinus 1 |  |  |  |
 | **hyacinthus** | NOUN | `L032872` | 2 |  |  | hyacinthus 2 |  |  |  |
 | **hyaena** | NOUN | `L032874` | 1 |  |  | hyaena 1 |  |  |  |
 | **Hybla** | PROPN | `L032889` | 1 | hybla 1 |  |  |  |  |  |
 | **Hydra** | NOUN | `L032901` | 3 | hydra 2 |  |  |  |  | hydra 1 |
+| **hydraulis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | hydraulis 1 |
 | **hydraulus** | NOUN | `L032917` | 1 |  | hydraulus 1 |  |  |  |  |
 | **hydria** | NOUN | `L032925` | 3 |  |  | hydria 3 |  |  |  |
 | **hydropicus** | ADJ | `L032949` | 1 |  |  | hydropicus 1 |  |  |  |

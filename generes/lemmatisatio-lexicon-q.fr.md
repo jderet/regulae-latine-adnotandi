@@ -1,4 +1,4 @@
-240 entrées.
+252 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -38,7 +38,7 @@
 | **quaestiuncula** | NOUN | `L058954` | 5 |  |  |  | quaestiuncula 5 |  |  |
 | **quaestor** | NOUN | `L058955` | 10 |  |  | quaestor 10 |  |  |  |
 | **quaestus** | NOUN | `L058967` | 12 | quaestus 1 | quaestus 1 | quaestus 9 | quaestus 1 |  |  |
-| *qualifico* — à trancher | VERB | — | 2 |  |  |  |  |  | qualifico 2 |
+| **qualifico** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | qualifico 2 |
 | **qualis** | ADV | `L058972` | 1 |  |  |  | qualis 1 |  |  |
 | **qualis** | DET | `L058972` | 259 | qualis 19 | qualis 6 |  | qualis 59 | qualis 161 | qualis 14 |
 | **qualis** | PRON | `L058972` | 38 |  |  | qualis 38 |  |  |  |
@@ -57,7 +57,7 @@
 | **quamplures** | DET | `L058998` | 6 |  |  |  |  |  | quamplures 6 |
 | **quamquam** | ADV | `L059002` | 8 |  |  | quamquam 8 |  |  |  |
 | **quamquam** | SCONJ | `L059002` | 55 | quamquam 8 | quamquam 4 | quamquam 23 |  | quamquam 2 | quamquam 18 |
-| *quamque* — à trancher | CCONJ | — | 2 |  |  |  |  | quamque 2 |  |
+| **quamque** (LX-8, hors Vocabularium) | CCONJ | — | 2 |  |  |  |  | quamque 2 |  |
 | **quamvis** | ADV | `L059003` | 6 |  | quamvis 1 | quamvis 2 | quamuis 1 | quamuis 2 |  |
 | **quamvis** | SCONJ | `L059003` | 264 | quamuis 9 | quamvis 10 | quamvis 13 | quamuis 215 |  | quamuis 17 |
 | **quando** | ADV | `L059006` | 83 | quando 3 | quando 3 | quando 48 | quando 2 | quando 1 | quando 26 |
@@ -67,7 +67,9 @@
 | **quandoque** | PRON | `L059010,L059011` | 1 |  |  |  |  | quandoque 1 |  |
 | **quandoque** | SCONJ | `L059010,L059011` | 8 |  |  |  |  | quandoque 3 | quandoque 5 |
 | **quandoquidem** | ADV | `L059012` | 1 |  | quandoquidem 1 |  |  |  |  |
+| **quandrans** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | quandrans 1 |  |  |  |
 | **quantitas** | NOUN | `L059016` | 191 |  |  |  | quantitas 179 |  | quantitas 12 |
+| **quantitativus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | quantitatiuus 1 |  |  |
 | **quanto** | ADV | `L059018` | 215 | quanto 2 | quantus 5, quanto 2 | quanto 20 | quanto 186 |  |  |
 | **quanto** | SCONJ | `L059018` | 12 |  |  |  |  |  | quanto 12 |
 | **quantopere** | ADV | `L059020` | 1 |  |  | quantopere 1 |  |  |  |
@@ -88,10 +90,13 @@
 | **quantuslibet** | DET | `L059037` | 3 |  |  |  | quantuslibet 2 |  | quantuslibet 1 |
 | **quapropter** | ADV | `L059039` | 6 |  | quapropter 2 | quapropter 4 |  |  |  |
 | **quapropter** | CCONJ | `L059039` | 13 |  |  |  |  |  | quapropter 13 |
-| *quaratana* — à trancher | PROPN | — | 13 |  |  |  |  | Quaratana 13 |  |
+| **Quarantula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Quarantula 1 |  |
+| **Quaratana** (LX-8, hors Vocabularium) | PROPN | — | 13 |  |  |  |  | Quaratana 13 |  |
+| **Quaratianensis** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Quaratianensis 1 |  |
 | **quare** | ADV | `L059045` | 131 | quare 4 | quare 7 | quare 81 | quare 36 |  | quare 3 |
 | **quare** | INTJ | `L059045` | 1 |  | quare 1 |  |  |  |  |
-| *quarrata* — à trancher | PROPN | — | 3 |  |  |  |  | Quarrata 3 |  |
+| **Quarquitana** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Quarquitana 1 |  |
+| **Quarrata** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Quarrata 3 |  |
 | **quartanarius** | ADJ | `L059055` | 1 |  |  | quartanarius 1 |  |  |  |
 | **quartanus** | ADJ | `L059057` | 1 |  |  | quartanus 1 |  |  |  |
 | **quarto** | ADV | `L059064` | 11 |  |  |  | quarto 9 |  | quarto 2 |
@@ -110,13 +115,16 @@
 | **quaternio** | NOUN | `L059094` | 1 |  |  | quaternio 1 |  |  |  |
 | **quaternus** | ADJ | `L059096` | 3 |  |  | quaternus 3 |  |  |  |
 | **quatio** | VERB | `L059097` | 10 | quatio 9 | quatio 1 |  |  |  |  |
+| **quatraro** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | quatraro 1 |
 | **quattuor** | NUM | `L059101` | 192 |  | quattuor 17 | quattuor 83 | quattuor 15 | quattuor 72 | quattuor 5 |
 | **quattuordecim** | NUM | `L059105` | 16 |  | quattuordecim 2 | quattuordecim 7 |  | quattuordecim 7 |  |
 | **que** | ADV | `L059115` | 12 |  |  |  |  | que 12 |  |
 | **que** | CCONJ | `L059115` | 3117 | que 660 | que 334 | que 1831 | que 34 | que 120 | que 138 |
 | **que** | X | `L059115` | 1 |  |  |  |  |  | que 1 |
+| **quem** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  | quem 1 |  |  |  |
 | **quemadmodum** | ADV | `L059122` | 51 |  | quemadmodum 3 | quemadmodum 42 | quemadmodum 6 |  |  |
 | **quemadmodum** | SCONJ | `L059122` | 36 |  |  |  |  |  | quemadmodum 36 |
+| **quemque** (LX-8, hors Vocabularium) | PRON | — | 1 |  |  | quemque 1 |  |  |  |
 | **queo** | VERB | `L059124` | 18 | queo 7 | queo 2 | queo 7 |  |  | queo 2 |
 | **quercetum** | NOUN | `L059128` | 12 |  |  |  |  | quercetum 12 |  |
 | **quercetum** | PROPN | `L059128` | 6 |  |  |  |  | quercetum 6 |  |
@@ -124,9 +132,11 @@
 | **querela** | NOUN | `L059133` | 14 |  | querela 8 | querela 6 |  |  |  |
 | **querimonia** | NOUN | `L059137` | 5 |  |  | querimonia 1 |  | querimonia 4 |  |
 | **querneus** | ADJ | `L059141` | 1 |  |  | quernus 1 |  |  |  |
+| **quero** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | quero 1 |
 | **queror** | VERB | `L059143` | 36 | queror 3 | queror 13 | queror 20 |  |  |  |
 | **querulus** | ADJ | `L059154` | 1 | querulus 1 |  |  |  |  |  |
-| *quesina* — à trancher | PROPN | — | 3 |  |  |  |  | Quesina 3 |  |
+| **Quesina** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Quesina 3 |  |
+| **questa** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | questa 1 |
 | **questus** | NOUN | `L059158` | 6 | questus 5 | questus 1 |  |  |  |  |
 | **qui** | ADJ | `L059160` | 1 |  | qui 1 |  |  |  |  |
 | **qui** | ADV | `L059161` | 8 |  | qui 3 | qui 2 | qui 3 |  |  |
@@ -141,7 +151,7 @@
 | **quicumque** | PRON | `L059168` | 134 |  |  | quicumque 131 |  |  | quicumque 3 |
 | **quidam** | DET | `L059171` | 1503 | quidam 19 | quidam 24 | quidam 161 | quidam 1148 | quidam 2 | quidam 149 |
 | **quidam** | PRON | `L059171` | 124 |  |  | quidam 124 |  |  |  |
-| *quidditas* — à trancher | NOUN | — | 117 |  |  |  | quidditas 117 |  |  |
+| **quidditas** (LX-8, hors Vocabularium) | NOUN | — | 117 |  |  |  | quidditas 117 |  |  |
 | **quidem** | ADV | `L059173` | 320 |  | quidem 6 | quidem 314 |  |  |  |
 | **quidem** | PART | `L059173` | 732 | quidem 23 | quidem 21 |  | quidem 577 | quidem 24 | quidem 87 |
 | **quies** | ADJ | `L059184` | 1 |  |  |  | quies 1 |  |  |
@@ -158,6 +168,7 @@
 | **quin** | SCONJ | `L059206` | 140 |  | quin 6 | quin 36 | quin 72 |  | quin 26 |
 | **quindecim** | NUM | `L059223` | 32 |  |  | quindecim 18 | quindecim 1 | quindecim 12 | quindecim 1 |
 | **quin etiam** | CCONJ | `L059208` | 2 |  |  |  |  |  | quinetiam 2 |
+| **quingentesimo** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | quingentesimo 1 |  |  |  |
 | **quingenti** | ADJ | `L059238` | 3 |  | quingenti 3 |  |  |  |  |
 | **quingenti** | NUM | `L059238` | 9 |  |  | quingenti 7 |  | quingenti 2 |  |
 | **quingenties** | ADV | `L059239` | 1 |  | quingentiens 1 |  |  |  |  |
@@ -169,7 +180,7 @@
 | **quinque** | NUM | `L059260` | 139 | quinque 1 | quinque 4 | quinque 77 | quinque 4 | quinque 50 | quinque 3 |
 | **quinquennium** | NOUN | `L059281` | 3 |  |  | quinquennium 3 |  |  |  |
 | **quinquiens** | ADV | `L059301` | 2 |  | quinquiens 1 | quinquiens 1 |  |  |  |
-| *quint* — à trancher | ADV | — | 2 |  |  | Quint 1, Quint. 1 |  |  |  |
+| **quint** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  | Quint 1, Quint. 1 |  |  |  |
 | **Quintilis** | ADJ | `L059320` | 5 |  |  | Quintilis 5 |  |  |  |
 | **Quintilis** | ADV | `L059320` | 7 |  |  | Quintilis 7 |  |  |  |
 | **Quintilius** | PROPN | `L059321` | 1 |  | Quintilius 1 |  |  |  |  |
@@ -183,7 +194,7 @@
 | **quintusdecimus** | ADJ | `L059335` | 2 |  |  | quintusdecimus 1 | quintusdecimus 1 |  |  |
 | **quippe** | ADV | `L059337` | 26 | quippe 1 | quippe 4 | quippe 8 | quippe 1 |  | quippe 12 |
 | **quippini** | ADV | `L059338` | 1 |  |  | quippini 1 |  |  |  |
-| *quiricus* — à trancher | PROPN | — | 35 |  |  |  |  | Quiricus 35 |  |
+| **Quiricus** (LX-8, hors Vocabularium) | PROPN | — | 35 |  |  |  |  | Quiricus 35 |  |
 | **Quiris** | PROPN | `L059351` | 2 |  | Quiris 2 |  |  |  |  |
 | **quis** | ADV | `L059360,L059361` | 106 | quis 59, quid 5 | quid 8, Quid 5 |  |  |  | quid 29 |
 | **quis** | PRON | `L059360,L059361` | 1880 | quis 197 | quis 99 | quis 1054 | quis 366 | quis 57 | quis 107 |
@@ -197,9 +208,10 @@
 | **quisquiliae** | NOUN | `L059367` | 2 |  | quisquilia 1 | quisquiliae 1 |  |  |  |
 | **quisquis** | DET | `L059368` | 53 | quisquis 52 |  | quisquis 1 |  |  |  |
 | **quisquis** | PRON | `L059368` | 214 | quisquis 1 | quisquis 9 | quisquis 19 | quisquis 123 | quisquis 28 | quisquis 34 |
-| *quit* — à trancher | SCONJ | — | 2 |  |  |  |  | quit 2 |  |
+| **quit** (LX-8, hors Vocabularium) | SCONJ | — | 2 |  |  |  |  | quit 2 |  |
 | **quivis** | DET | `L059371` | 6 |  | quivis 1 | quivis 5 |  |  |  |
 | **quivis** | PRON | `L059371` | 10 |  | quivis 2 | quivis 4 | quiuis 4 |  |  |
+| **Quntitum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Quntitum 1 |  |
 | **quo** | ADV | `L059376` | 101 | quo 16 | quo 18 | quo 57 | quo 4 |  | quo 6 |
 | **quo** | PRON | `L059376` | 1 |  |  | quo 1 |  |  |  |
 | **quo** | SCONJ | `L059376` | 40 | quo 11 | quo 3 | quo 23 |  |  | quo 3 |

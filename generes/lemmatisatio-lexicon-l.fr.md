@@ -1,9 +1,9 @@
-580 entrées.
+641 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
 | **L** | X | `L038706,L038707` | 8 |  |  |  |  |  | l 8 |
-| *la* — à trancher | X | — | 4 |  |  |  |  |  | la 4 |
+| **la** (LX-8, hors Vocabularium) | X | — | 4 |  |  |  |  |  | la 4 |
 | **Labdacides** | PROPN | `L038719` | 1 | labdacides 1 |  |  |  |  |  |
 | **Labdacus** | PROPN | `L038722` | 2 | labdacus 2 |  |  |  |  |  |
 | **labellum** | NOUN | `L038734,L038735` | 1 |  |  |  |  |  | labellum 1 |
@@ -21,11 +21,11 @@
 | **labrum** | NOUN | `L038786,L038787` | 7 |  | labrum 3 | labrum 1 |  |  | labrum 3 |
 | **labyrinthus** | NOUN | `L038796` | 1 |  | labyrinthus 1 |  |  |  |  |
 | **lac** | NOUN | `L038797` | 21 | lac 3 | lac 1 | lac 7 | lac 3 |  | lac 7 |
-| *lacaenus* — à trancher | ADJ | — | 2 | lacaenus 2 |  |  |  |  |  |
+| **lacaenus** (LX-8, hors Vocabularium) | ADJ | — | 2 | lacaenus 2 |  |  |  |  |  |
 | **Lacedaemonius** | ADJ | `L038804` | 8 |  | Lacedaemonius 1 | Lacedaemonius 7 |  |  |  |
 | **lacer** | ADJ | `L038806` | 8 | lacer 8 |  |  |  |  |  |
 | **laceratio** | NOUN | `L038809` | 1 |  |  |  | laceratio 1 |  |  |
-| *lacercle* — à trancher | PROPN | — | 2 |  |  |  |  | Lacercle 2 |  |
+| **Lacercle** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Lacercle 2 |  |
 | **lacero** | VERB | `L038818` | 17 | lacero 5 | lacero 7 | lacero 2 | lacero 2 |  | lacero 1 |
 | **lacerta** | NOUN | `L038819` | 2 |  | lacerta 1 | lacerta 1 |  |  |  |
 | **lacertus** | NOUN | `L038823` | 12 | lacertus 5 | lacertus 5 | lacertus 2 |  |  |  |
@@ -53,6 +53,7 @@
 | **laetamen** | NOUN | `L038974` | 6 |  |  | laetamen 6 |  |  |  |
 | **laetanter** | ADV | `L038977` | 1 |  |  |  |  |  | laetanter 1 |
 | **laetifico** | VERB | `L038985` | 1 |  |  | laetifico 1 |  |  |  |
+| **laetifluus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | laetifluus 1 |
 | **laetitia** | NOUN | `L038989` | 19 | laetitia 2 | laetitia 3 | laetitia 5 | laetitia 6 |  | laetitia 3 |
 | **laeto** | VERB | `L038992` | 1 |  | laeto 1 |  |  |  |  |
 | **laetor** | VERB | `L038993` | 23 | laetor 3 | laetor 3 | laetor 14 |  |  | laetor 3 |
@@ -62,33 +63,38 @@
 | **Lageus** | ADJ | `L039019` | 1 |  |  |  |  |  | lageus 1 |
 | **lagoena** | NOUN | `L039026` | 3 |  | lagena 2 | lagona 1 |  |  |  |
 | **laicus** | ADJ | `L039044` | 3 |  |  |  |  | laicus 2 | laicus 1 |
+| **Laipus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Laipus 1 |  |
 | **Laius** | PROPN | `L039049` | 8 | laius 8 |  |  |  |  |  |
 | **lama** | NOUN | `L039058` | 1 |  |  | lama 1 |  |  |  |
 | **lama** | PROPN | `L039058` | 2 |  |  |  |  | Lama 2 |  |
-| *lamarensis* — à trancher | ADJ | — | 2 |  |  |  |  | Lamarensis 2 |  |
-| *lamari* — à trancher | PROPN | — | 6 |  |  |  |  | Lamari 6 |  |
+| **lamarensis** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  |  |  | Lamarensis 2 |  |
+| **Lamari** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Lamari 6 |  |
+| **Lamaria** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lamaria 1 |  |
 | **lambo** | VERB | `L039068` | 4 | lambo 2 | lambo 2 |  |  |  |  |
+| **Lamech** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Lamech 1 |  |  |  |
 | **lamellula** | NOUN | `L039073` | 1 |  | lamellula 1 |  |  |  |  |
 | **lamenta** | NOUN | `L039074` | 1 | lamenta 1 |  |  |  |  |  |
 | **lamentabilis** | ADJ | `L039075` | 2 | lamentabilis 1 |  |  |  |  | lamentabilis 1 |
 | **lamentatio** | NOUN | `L039078` | 1 |  | lamentatio 1 |  |  |  |  |
 | **lamento** | VERB | `L039081` | 3 |  |  | lamento 3 |  |  |  |
-| *lamfridus* — à trancher | PROPN | — | 16 |  |  |  |  | Lamfridus 16 |  |
+| **Lamfridus** (LX-8, hors Vocabularium) | PROPN | — | 16 |  |  |  |  | Lamfridus 16 |  |
 | **Lamia** | PROPN | `L039085,L039086` | 1 |  |  | Lamia 1 |  |  |  |
 | **lamina** | NOUN | `L039090` | 4 | lamina 1 | lamina 2, lamna 1 |  |  |  |  |
 | **lampas** | NOUN | `L039108` | 9 | lampas 2 |  | lampas 6, lampada 1 |  |  |  |
-| *lampertus* — à trancher | PROPN | — | 95 |  |  |  |  | Lampertus 95 |  |
-| *lamprandus* — à trancher | PROPN | — | 27 |  |  |  |  | Lamprandus 27 |  |
-| *lampulus* — à trancher | PROPN | — | 3 |  |  |  |  | Lampulus 3 |  |
-| *lamula* — à trancher | PROPN | — | 2 |  |  |  |  | Lamula 2 |  |
+| **Lampertus** (LX-8, hors Vocabularium) | PROPN | — | 95 |  |  |  |  | Lampertus 95 |  |
+| **Lamprandulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lamprandulus 1 |  |
+| **Lamprandus** (LX-8, hors Vocabularium) | PROPN | — | 27 |  |  |  |  | Lamprandus 27 |  |
+| **Lampulus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Lampulus 3 |  |
+| **Lamula** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Lamula 2 |  |
 | **lana** | NOUN | `L039133` | 7 |  | lana 5 | lana 1 | lana 1 |  |  |
 | **lanatus** | ADJ | `L039142` | 1 |  | lanatus 1 |  |  |  |  |
 | **lancea** | NOUN | `L039143` | 3 | lancea 1 |  | lancea 1 |  |  | lancea 1 |
 | **lanciarius** | NOUN | `L039150` | 1 |  |  | lanciarius 1 |  |  |  |
 | **lancino** | VERB | `L039156` | 1 |  |  |  |  |  | lancino 1 |
-| *landimarus* — à trancher | PROPN | — | 3 |  |  |  |  | Landimarus 3 |  |
-| *landipertus* — à trancher | PROPN | — | 11 |  |  |  |  | Landipertus 11 |  |
-| *langobardia* — à trancher | PROPN | — | 116 |  |  |  |  | Langobardia 116 |  |
+| **Landimarus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Landimarus 3 |  |
+| **Landipertus** (LX-8, hors Vocabularium) | PROPN | — | 11 |  |  |  |  | Landipertus 11 |  |
+| **Landulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Landulus 1 |  |
+| **Langobardia** (LX-8, hors Vocabularium) | PROPN | — | 116 |  |  |  |  | Langobardia 116 |  |
 | **Langobardus** | NOUN | `L039167` | 139 | langobardi 1 |  |  |  | langobardi 138 |  |
 | **langueo** | VERB | `L039172` | 4 |  | langueo 1 | langueo 3 |  |  |  |
 | **languesco** | VERB | `L039173` | 3 | languesco 1 | languesco 1 | languesco 1 |  |  |  |
@@ -99,9 +105,9 @@
 | **lanista** | NOUN | `L039220` | 1 |  |  | lanista 1 |  |  |  |
 | **lanius** | NOUN | `L039228` | 3 |  | lanius 3 |  |  |  |  |
 | **lanterna** | NOUN | `L039235` | 2 |  |  | lanterna 2 |  |  |  |
-| *lantruda* — à trancher | PROPN | — | 7 |  |  |  |  | Lantruda 7 |  |
+| **Lantruda** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Lantruda 7 |  |
 | **lanx** | NOUN | `L039248` | 2 |  | lanx 1 | lanx 1 |  |  |  |
-| *laodica* — à trancher | PROPN | — | 2 |  |  | Laodica 2 |  |  |  |
+| **Laodica** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Laodica 2 |  |  |  |
 | **Laodicea** | PROPN | `L039253` | 16 |  |  | Laodicea 16 |  |  |  |
 | **lapideus** | ADJ | `L039282` | 5 |  | lapideus 1 | lapideus 3 | lapideus 1 |  |  |
 | **lapido** | VERB | `L039285` | 15 |  |  | lapido 15 |  |  |  |
@@ -109,7 +115,9 @@
 | **lapillus** | NOUN | `L039291` | 2 |  | lapillus 2 |  |  |  |  |
 | **lapis** | NOUN | `L039293` | 150 | lapis 2 | lapis 9 | lapis 76 | lapis 61 |  | lapis 2 |
 | **Lapithae** | PROPN | `L039296` | 1 | lapithae 1 |  |  |  |  |  |
+| **Lappatum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lappatum 1 |  |
 | **lapsus** | NOUN | `L039311` | 3 | lapsus 1 |  |  | lapsus 1 |  | lapsus 1 |
+| **Lapus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | lapus 1 |
 | **laqueus** | NOUN | `L039321` | 9 | laqueus 2 |  | laqueus 4 | laqueus 1 |  | laqueus 2 |
 | **Lar** | PROPN | `L039322` | 13 | lar 13 |  |  |  |  |  |
 | **Lares** | PROPN | `L039337,L039338` | 2 |  | Lares 2 |  |  |  |  |
@@ -125,11 +133,13 @@
 | **Larinum** | PROPN | `L039372` | 1 |  |  | Larinum 1 |  |  |  |
 | **Lartidius** | PROPN | `L039386` | 1 |  |  | Lartidius 1 |  |  |  |
 | **lasanum** | NOUN | `L039404` | 1 |  | lasanum 1 |  |  |  |  |
+| **lasciato** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | lasciato 1 |
 | **lascivia** | NOUN | `L039410` | 1 | lasciuia 1 |  |  |  |  |  |
 | **lascivio** | VERB | `L039412` | 2 | lasciuio 2 |  |  |  |  |  |
+| **Lascius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lascius 1 |  |
 | **lascivus** | ADJ | `L039419` | 2 | lasciuus 1 |  | lascivus 1 |  |  |  |
 | **laserpiciarius** | ADJ | `L039425` | 1 |  | laserpiciarius 1 |  |  |  |  |
-| *lassi* — à trancher | X | — | 2 |  |  |  |  |  | lassi 2 |
+| **lassi** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | lassi 2 |
 | **lassitudo** | NOUN | `L039433` | 4 |  | lassitudo 1 | lassitudo 2 | lassitudo 1 |  |  |
 | **lasso** | VERB | `L039434` | 4 | lasso 1 | lasso 3 |  |  |  |  |
 | **lassus** | ADJ | `L039437` | 7 | lassus 7 |  |  |  |  |  |
@@ -162,6 +172,7 @@
 | **lator** | NOUN | `L039543` | 4 |  |  | lator 2 | lator 1 |  | lator 1 |
 | **latratus** | NOUN | `L039551` | 2 | latratus 1 | latratus 1 |  |  |  |  |
 | **latria** | NOUN | `L039554` | 36 |  |  |  | latria 36 |  |  |
+| **Latritum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Latritum 1 |  |
 | **latro** | NOUN | `L039562` | 34 |  | latro 4 | latro 18 | latro 11 |  | latro 1 |
 | **latro** | VERB | `L039561` | 4 | latro 3 | latro 1 |  |  |  |  |
 | **latrocinium** | NOUN | `L039568` | 7 | latrocinium 2 | latrocinium 1 | latrocinium 4 |  |  |  |
@@ -171,6 +182,7 @@
 | **latus** | ADV | `L039581,L039582,L039583` | 2 |  | latus 2 |  |  |  |  |
 | **latus** | NOUN | `L039582` | 542 | latus 28 | latus 4 | latus 26 | latus 2 | latus 479 | latus 3 |
 | **lavacrum** | NOUN | `L039588` | 5 |  |  | lavacrum 3 | lauacrum 2 |  |  |
+| **Lavaculum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lauaculum 1 |  |
 | **laudabilis** | ADJ | `L039600` | 27 |  |  | laudabilis 2 | laudabilis 21 |  | laudabilis 4 |
 | **laudabilis** | NOUN | `L039600` | 3 |  |  |  | laudabilis 3 |  |  |
 | **laudabilitas** | NOUN | `L039601` | 1 |  |  |  | laudabilitas 1 |  |  |
@@ -178,7 +190,7 @@
 | **laudatio** | NOUN | `L039608` | 1 |  |  | laudatio 1 |  |  |  |
 | **laudator** | NOUN | `L039612` | 4 | laudator 1 |  | laudator 3 |  |  |  |
 | **laudo** | VERB | `L039622` | 85 | laudo 7 | laudo 19 | laudo 44 | laudo 14 |  | laudo 1 |
-| *lauerianum* — à trancher | PROPN | — | 3 |  |  |  |  | Lauerianum 3 |  |
+| **Laverianum** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Lauerianum 3 |  |
 | **Lavinia** | PROPN | `L039634` | 2 |  |  |  |  |  | lauinia 2 |
 | **Lavinium** | PROPN | `L039636` | 1 |  | Lavinium 1 |  |  |  |  |
 | **lavo** | VERB | `L039641` | 42 | lauo 3 | lavo 3, lavo, 1 | lavo 27 | lauo 4 |  | lauo 4 |
@@ -196,6 +208,7 @@
 | **laxo** | VERB | `L039712` | 17 | laxo 8 | laxo 2 | laxo 5 |  | laxo 2 |  |
 | **laxus** | ADJ | `L039713` | 5 | laxus 3 |  | laxus 2 |  |  |  |
 | **Lazarus** | PROPN | `L039714` | 36 |  |  | Lazarus 15 |  | Lazarus 21 |  |
+| **le** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | le 1 |
 | **lea** | NOUN | `L039717` | 1 | lea 1 |  |  |  |  |  |
 | **lectica** | NOUN | `L039740` | 1 |  |  | lectica 1 |  |  |  |
 | **lectio** | NOUN | `L039746` | 3 |  |  | lectio 2 |  |  | lectio 1 |
@@ -214,11 +227,13 @@
 | **legislatio** | NOUN | `L039804` | 1 |  |  |  | legislatio 1 |  |  |
 | **legislator** | NOUN | `L039805` | 8 |  |  |  | legislator 7 |  | legislator 1 |
 | **legitime** | ADV | `L039808` | 33 |  |  | legitime 1 | legitime 1 | legitime 31 |  |
+| **legitimitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | legitimitas 1 |  |  |
 | **legitimus** | ADJ | `L039809` | 29 |  | legitimus 2 | legitimus 3 | legitimus 2 | legitimus 20 | legitimus 2 |
 | **lego** | VERB | `L039812,L039813` | 690 | lego 6 | lego 18 | lego 67 | lego 34 | lego 553 | lego 12 |
 | **legumen** | NOUN | `L039817` | 2 |  |  | legumen 2 |  |  |  |
 | **lema** | NOUN | `L039829` | 1 |  |  | lema 1 |  |  |  |
 | **Lemannus** | PROPN | `L039831` | 3 |  |  | Lemannus 3 |  |  |  |
+| **Lemnus** (LX-8, hors Vocabularium) | PROPN | — | 1 | lemnus 1 |  |  |  |  |  |
 | **Lemovius** | NOUN | `L039851` | 1 | lemouii 1 |  |  |  |  |  |
 | **lenio** | VERB | `L039866` | 1 | lenio 1 |  |  |  |  |  |
 | **lenis** | ADJ | `L039867` | 17 | lenis 5 | lenis 4 | lenis 7 |  |  | lenis 1 |
@@ -238,11 +253,19 @@
 | **lentus** | ADJ | `L039918` | 20 | lentus 7 | lentus 6 | lentus 5 |  |  | lentus 2 |
 | **Leo** | PROPN | `L039923` | 138 |  |  |  |  | Leo 137 | leo 1 |
 | **leo** | NOUN | `L039925` | 39 | leo 13 | leo 7 | leo 9 | leo 5 |  | leo 5 |
-| *leonacis* — à trancher | PROPN | — | 2 |  |  |  |  | Leonacis 2 |  |
-| *leopaldus* — à trancher | PROPN | — | 2 |  |  |  |  | Leopaldus 2 |  |
+| **Leofinus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Leofinus 1 |  |
+| **Leofridus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Leofridus 1 |  |
+| **Leonacis** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Leonacis 2 |  |
+| **Leonianus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Leonianus 1 |  |
+| **Leontius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Leontius 1 |  |
+| **Leopaldus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Leopaldus 2 |  |
 | **leopardus** | PROPN | `L039956` | 1 |  |  |  |  | Leopardus 1 |  |
-| *leoprandus* — à trancher | PROPN | — | 55 |  |  |  |  | Leoprandus 55 |  |
-| *leotardus* — à trancher | PROPN | — | 3 |  |  |  |  | Leotardus 3 |  |
+| **Leopoldus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Leopoldus 1 |  |
+| **Leopranda** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Leopranda 1 |  |
+| **Leoprandulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Leoprandulus 1 |  |
+| **Leoprandus** (LX-8, hors Vocabularium) | PROPN | — | 55 |  |  |  |  | Leoprandus 55 |  |
+| **Leotardulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Leotardulus 1 |  |
+| **Leotardus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Leotardus 3 |  |
 | **lepide** | ADV | `L039966` | 1 |  |  | lepide 1 |  |  |  |
 | **Lepidus** | PROPN | `L039972` | 2 |  |  | Lepidus 2 |  |  |  |
 | **lepidus** | ADJ | `L039973` | 3 |  |  | lepidus 3 |  |  |  |
@@ -257,10 +280,13 @@
 | **Lernaeus** | ADJ | `L040014` | 3 | lernaeus 3 |  |  |  |  |  |
 | **Lesbius** | ADJ | `L040024` | 2 | lesbius 1 | Lesbius 1 |  |  |  |  |
 | **letalis** | ADJ | `L040034` | 1 | letalis 1 |  |  |  |  |  |
-| *letamente* — à trancher | X | — | 2 |  |  |  |  |  | letamente 2 |
+| **letamen** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | letamen 1 |  |  |  |
+| **letamente** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | letamente 2 |
 | **Lethaeus** | ADJ | `L040039` | 1 | lethaeus 1 |  |  |  |  |  |
 | **lethargicus** | NOUN | `L040042` | 2 |  |  |  | lethargicus 2 |  |  |
 | **Lethe** | PROPN | `L040045` | 3 | lethe 2 |  |  |  |  | lethe 1 |
+| **letitia** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | letitia 1 |
+| **letous** (LX-8, hors Vocabularium) | ADJ | — | 1 | letous 1 |  |  |  |  |  |
 | **letum** | NOUN | `L040052` | 12 | letum 11 | letum 1 |  |  |  |  |
 | **letum** | PROPN | `L040052` | 1 | letum 1 |  |  |  |  |  |
 | **levamen** | NOUN | `L040057` | 2 | leuamen 2 |  |  |  |  |  |
@@ -271,6 +297,7 @@
 | **Leuctra** | PROPN | `L040138` | 1 |  |  | Leuctra 1 |  |  |  |
 | **Leuctricus** | ADJ | `L040139` | 1 |  |  | Leuctricus 1 |  |  |  |
 | **Leucus** | NOUN | `L040140` | 1 |  |  | Leuci 1 |  |  |  |
+| **leve** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | leue 1 |
 | **Levi** | PROPN | `L040145` | 11 |  |  | Levi 6 |  |  | leui 5 |
 | **levigo** | VERB | `L040160,L040161` | 6 |  |  | levigo 6 |  |  |  |
 | **levis** | ADJ | `L040165,L040166` | 99 | leuis 41 | levis 6 | levis 17 | leuis 29 |  | leuis 6 |
@@ -281,9 +308,12 @@
 | **Levites** | NOUN | `L040172` | 4 |  |  | Levites 3 |  |  | leuites 1 |
 | **Leviticus** | ADJ | `L040173` | 7 |  |  |  | leuiticus 5 |  | leuiticus 2 |
 | **Leviticus** | NOUN | `L040174` | 1 |  |  |  |  |  | leuiticus 1 |
+| **Leulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Leulus 1 |  |
 | **levo** | VERB | `L040180,L040181` | 100 | leuo 8 | levo 4 | levo 24 |  | leuo 63 | leuo 1 |
+| **Leutariula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Leutariula 1 |  |
 | **lex** | NOUN | `L040188` | 758 | lex 12 | lex 10 | lex 263 | lex 216 | lex 209 | lex 48 |
 | **Lexobius** | NOUN | `L040196` | 4 |  |  | Lexovii 4 |  |  |  |
+| **li** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | li 1 |
 | **libellarius** | ADJ | `L040223` | 237 |  |  |  |  | libellarius 237 |  |
 | **libellus** | NOUN | `L040229` | 245 |  | libellus 3 | libellus 6 |  | libellus 236 |  |
 | **libens** | ADJ | `L040230` | 12 | libens 7 |  | libens 4 |  |  | libens 1 |
@@ -304,6 +334,7 @@
 | **libertas** | NOUN | `L040258` | 99 | libertas 11 | libertas 10 | libertas 19 | libertas 29 |  | libertas 30 |
 | **libertinus** | ADJ | `L040262` | 1 |  |  | libertinus 1 |  |  |  |
 | **libertinus** | NOUN | `L040263` | 4 | libertinus 2 | libertinus 1 | libertinus 1 |  |  |  |
+| **liberto** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  | liberto 1 |  |
 | **libertus** | ADJ | `L040264` | 2 |  | libertus 1 | libertus 1 |  |  |  |
 | **libertus** | NOUN | `L040265` | 16 | libertus 1 | libertus 3 | libertus 12 |  |  |  |
 | **libet** | ADV | `L040266` | 6 |  | libet 6 |  |  |  |  |
@@ -320,17 +351,20 @@
 | **librariolus** | NOUN | `L040296` | 1 |  |  | librariolus 1 |  |  |  |
 | **librarius** | ADJ | `L040298,L040300` | 2 |  |  | librarius 2 |  |  |  |
 | **librarius** | NOUN | `L040299,L040301` | 2 |  |  | librarius 2 |  |  |  |
+| **libratim** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | libratim 1 |
 | **libratio** | NOUN | `L040303` | 1 |  |  |  |  |  | libratio 1 |
 | **libro** | VERB | `L040314` | 13 | libro 7 | libro 1 |  |  |  | libro 5 |
 | **Liburna** | NOUN | `L040321` | 1 | liburna 1 |  |  |  |  |  |
 | **Libya** | PROPN | `L040332` | 3 | libya 1 |  |  |  |  | libya 1, libye 1 |
 | **Libycus** | ADJ | `L040335` | 3 | libycus 3 |  |  |  |  |  |
 | **Libys** | ADJ | `L040339` | 1 | libys 1 |  |  |  |  |  |
+| **liccetum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | liccetum 1 |  |
 | **licentia** | NOUN | `L040352` | 66 | licentia 2 | licentia 4 | licentia 3 |  | licentia 53 | licentia 4 |
-| *licentio* — à trancher | VERB | — | 2 |  |  |  |  |  | licentio 2 |
+| **licentio** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | licentio 2 |
 | **liceo** | VERB | `L040357` | 5 |  |  | liceo 5 |  |  |  |
 | **liceor** | VERB | `L040358` | 3 |  |  | liceor 2 |  |  | liceor 1 |
 | **licet** | VERB | `L040363` | 185 | licet 28 | licet 14 | licet 87 | licet 14 | licet 24 | licet 18 |
+| **Liciniana** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Liciniana 1 |  |
 | **Licinianus** | ADJ | `L040376` | 1 |  |  |  |  | Licinianus 1 |  |
 | **Licinius** | ADJ | `L040381` | 2 |  |  | Licinius 2 |  |  |  |
 | **Licinus** | PROPN | `L040382` | 1 |  |  | Licinus 1 |  |  |  |
@@ -339,11 +373,13 @@
 | **liciturum esset** | SCONJ | `L040391` | 279 | licet 12 | licet 1 | licet 4 | licet 228 |  | licet 34 |
 | **liciturum esset** | X | `L040391` | 1 |  |  |  | licet 1 |  |  |
 | **licitus** | ADJ | `L040392` | 3 | licitus 1 |  |  |  |  | licitus 2 |
+| **Licori** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Licori 1 |  |
 | **lictor** | NOUN | `L040394` | 6 |  | lictor 1 | lictor 5 |  |  |  |
 | **ligatura** | NOUN | `L040413` | 1 |  |  | ligatura 1 |  |  |  |
 | **Liger** | PROPN | `L040420` | 1 |  |  | Liger 1 |  |  |  |
 | **lignamen** | NOUN | `L040429` | 6 |  |  |  |  | lignamen 6 |  |
-| *lignanensis* — à trancher | PROPN | — | 2 |  |  |  |  | Lignanensis 2 |  |
+| **Lignanensis** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Lignanensis 2 |  |
+| **lignanensis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Lignanensis 1 |  |
 | **lignarius** | NOUN | `L040431` | 1 |  |  | lignarius 1 |  |  |  |
 | **ligneus** | ADJ | `L040435` | 3 |  |  | ligneus 2 |  | ligneus 1 |  |
 | **lignum** | NOUN | `L040441` | 66 | lignum 1 | lignum 4 | lignum 18 | lignum 39 |  | lignum 4 |
@@ -354,8 +390,9 @@
 | **Ligur** | NOUN | `L040449` | 1 |  |  |  |  |  | ligur 1 |
 | **Ligur** | PROPN | `L040449` | 1 |  |  | Ligur 1 |  |  |  |
 | **Ligurinus** | ADJ | `L040454` | 1 |  |  | Ligurinus 1 |  |  |  |
-| *liliodarus* — à trancher | PROPN | — | 6 |  |  |  |  | Liliodarus 6 |  |
-| *liliofonsus* — à trancher | PROPN | — | 4 |  |  |  |  | Liliofonsus 4 |  |
+| **Liliodarus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Liliodarus 6 |  |
+| **Liliofonsus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Liliofonsus 4 |  |
+| **Liliolus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Liliolus 1 |  |
 | **lilium** | NOUN | `L040480` | 8 |  |  | lilium 4 | lilium 3 |  | lilium 1 |
 | **limax** | NOUN | `L040500` | 2 |  |  | limax 2 |  |  |  |
 | **limen** | NOUN | `L040504` | 19 | limen 7 | limen 9 |  |  |  | limen 3 |
@@ -390,7 +427,7 @@
 | **liquo** | VERB | `L040709` | 1 |  |  | liquo 1 |  |  |  |
 | **liquor** | NOUN | `L040711` | 11 | liquor 3 | liquor 4 | liquor 1 | liquor 3 |  |  |
 | **lis** | NOUN | `L040726` | 13 |  | lis 1 | lis 3 | lis 6 | lis 2 | lis 1 |
-| *liscus* — à trancher | PROPN | — | 4 |  |  | Liscus 4 |  |  |  |
+| **Liscus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  | Liscus 4 |  |  |  |
 | **lithostrotus** | PROPN | `L040754` | 1 |  |  | Lithostrotus 1 |  |  |  |
 | **litigiosus** | ADJ | `L040764` | 1 |  |  | litigiosus 1 |  |  |  |
 | **litigium** | NOUN | `L040765` | 16 |  |  |  |  |  | litigium 16 |
@@ -400,58 +437,67 @@
 | **littera** | NOUN | `L040774` | 282 | littera 2 | littera 9 | littera 230 | littera 23 |  | littera 18 |
 | **Litterae** | NOUN | `L040775` | 9 |  |  |  |  |  | litterae 9 |
 | **litteralis** | ADJ | `L040776` | 2 |  |  |  |  |  | litteralis 2 |
-| *litteraliter* — à trancher | ADV | — | 2 |  |  |  |  |  | litteraliter 2 |
+| **litteraliter** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  |  |  |  | litteraliter 2 |
 | **litteratus** | ADJ | `L040786` | 2 |  | litteratus 1 | litteratus 1 |  |  |  |
+| **littere** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | littere 1 |
 | **litura** | NOUN | `L040792` | 1 |  |  |  |  |  | litura 1 |
 | **litus** | NOUN | `L040797,L040798` | 48 | litus 14 | litus 9 | litus 13 |  |  | litus 12 |
 | **lituus** | NOUN | `L040799` | 3 | lituus 1 | lituus 1 | lituus 1 |  |  |  |
-| *liuderamus* — à trancher | PROPN | — | 7 |  |  |  |  | Liuderamus 7 |  |
+| **Liuderadus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Liuderadus 1 |  |
+| **Liuderamus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Liuderamus 7 |  |
+| **Liudus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Liudus 1 |  |
 | **liveo** | VERB | `L040804` | 1 | liueo 1 |  |  |  |  |  |
 | **lividus** | ADJ | `L040816` | 2 | liuidus 1 | lividus 1 |  |  |  |  |
 | **Livineius** | PROPN | `L040818` | 2 |  |  | Livineius 2 |  |  |  |
 | **Livius** | PROPN | `L040821` | 14 |  |  |  |  |  | liuius 14 |
+| **Liulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Liulus 1 |  |
 | **livor** | NOUN | `L040823` | 5 |  | livor 3 |  |  |  | liuor 2 |
-| *liutcharus* — à trancher | PROPN | — | 3 |  |  |  |  | Liutcharus 3 |  |
-| *liutfridus* — à trancher | PROPN | — | 61 |  |  |  |  | Liutfridus 61 |  |
-| *liuthardus* — à trancher | PROPN | — | 3 |  |  |  |  | Liuthardus 3 |  |
-| *liutpaldus* — à trancher | PROPN | — | 2 |  |  |  |  | Liutpaldus 2 |  |
-| *liutpertus* — à trancher | PROPN | — | 6 |  |  |  |  | Liutpertus 6 |  |
-| *liutprandus* — à trancher | PROPN | — | 20 |  |  |  |  | Liutprandus 20 |  |
+| **Liutcharus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Liutcharus 3 |  |
+| **Liutfridus** (LX-8, hors Vocabularium) | PROPN | — | 61 |  |  |  |  | Liutfridus 61 |  |
+| **Liuthardus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Liuthardus 3 |  |
+| **Liutpaldus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Liutpaldus 2 |  |
+| **Liutpertus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Liutpertus 6 |  |
+| **Liutprandus** (LX-8, hors Vocabularium) | PROPN | — | 20 |  |  |  |  | Liutprandus 20 |  |
 | **lixa** | NOUN | `L040826,L040827` | 1 | lixa 1 |  |  |  |  |  |
-| *lo* — à trancher | X | — | 11 |  |  |  |  |  | lo 11 |
+| **lo** (LX-8, hors Vocabularium) | X | — | 11 |  |  |  |  |  | lo 11 |
 | **localis** | ADJ | `L040842` | 40 |  |  |  | localis 38 |  | localis 2 |
 | **localiter** | ADV | `L040844` | 8 |  |  |  | localiter 8 |  |  |
 | **locatio** | NOUN | `L040852` | 2 |  |  | locatio 2 |  |  |  |
-| *lociseruator* — à trancher | NOUN | — | 4 |  |  |  |  | lociseruator 4 |  |
+| **lociseruator** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  |  | lociseruator 4 |  |
 | **loco** | VERB | `L040860` | 20 | loco 4 |  | loco 13 | loco 1 |  | loco 2 |
-| *locopositus* — à trancher | NOUN | — | 16 |  |  |  |  | locopositus 16 |  |
+| **locopositus** (LX-8, hors Vocabularium) | NOUN | — | 16 |  |  |  |  | locopositus 16 |  |
 | **Locrus** | NOUN | `L040864` | 1 |  |  | Locri 1 |  |  |  |
 | **loculus** | NOUN | `L040869` | 2 |  |  | loculus 2 |  |  |  |
-| *locum* — à trancher | NOUN | — | 175 |  | locum 6 | locum 4 |  | locum 165 |  |
+| **locum** (LX-8, hors Vocabularium) | NOUN | — | 175 |  | locum 6 | locum 4 |  | locum 165 |  |
+| **locumtenens** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | locumtenens 1 |
 | **locuples** | ADJ | `L040870` | 8 | locuples 1 | locuples 2 | locuples 5 |  |  |  |
 | **locupleto** | VERB | `L040876` | 4 |  |  | locupleto 4 |  |  |  |
 | **locus** | NOUN | `L040878` | 1911 | locus 61 | locus 39 | locus 428 | locus 210 | locus 1136 | locus 37 |
 | **locusta** | NOUN | `L040881` | 8 |  |  | locusta 8 |  |  |  |
 | **locutio** | NOUN | `L040883` | 47 |  |  | locutio 1 | locutio 15 |  | locutio 31 |
+| **logicalis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | logicalis 1 |
 | **logicus** | ADJ | `L040906` | 2 |  |  |  | logicus 2 |  |  |
 | **logicus** | NOUN | `L040906` | 1 |  |  |  |  |  | logicus 1 |
 | **logos** | NOUN | `L040913` | 1 |  |  |  | logus 1 |  |  |
 | **lolium** | NOUN | `L040918` | 1 |  |  | lolium 1 |  |  |  |
-| *lombardia* — à trancher | PROPN | — | 4 |  |  |  |  |  | lombardia 4 |
-| *lombardus* — à trancher | ADJ | — | 5 |  |  |  |  |  | lombardus 5 |
+| **Lombardia** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  |  | lombardia 4 |
+| **lombardus** (LX-8, hors Vocabularium) | ADJ | — | 5 |  |  |  |  |  | lombardus 5 |
 | **longaevus** | ADJ | `L040935` | 1 |  |  |  |  |  | longaeuus 1 |
 | **longanimitas** | NOUN | `L040937` | 4 |  |  | longanimitas 3 |  |  | longanimitas 1 |
 | **longe** | ADV | `L040944` | 111 | longe 3 | longus 2 | longe 93 | longe 10 | longe 1 | longe 2 |
+| **longevus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | longevus 1 |  |  |  |
 | **longinquus** | ADJ | `L040956` | 10 | longinquus 2 | longinquus 1 | longinquus 6 |  |  | longinquus 1 |
 | **longitudo** | NOUN | `L040964` | 16 |  |  | longitudo 9 | longitudo 1 |  | longitudo 6 |
-| *longobardus* — à trancher | ADJ | — | 3 |  |  |  |  |  | longobardus 3 |
-| *longurium* — à trancher | NOUN | — | 2 |  |  | longurium 2 |  |  |  |
+| **longobardus** (LX-8, hors Vocabularium) | ADJ | — | 3 |  |  |  |  |  | longobardus 3 |
+| **longurium** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  | longurium 2 |  |  |  |
 | **Longus** | NOUN | `L040980` | 2 |  |  |  | longus 2 |  |  |
 | **longus** | ADJ | `L040981` | 117 | longus 34 | longus 20 | longus 33 | longus 9 | longus 10 | longus 11 |
 | **longus** | ADV | `L040981` | 10 |  | longus 10 |  |  |  |  |
-| *lontano* — à trancher | X | — | 2 |  |  |  |  |  | lontano 2 |
+| **lontano** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | lontano 2 |
+| **Loppia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Loppia 1 |  |
 | **loquax** | ADJ | `L040990` | 1 |  |  | loquax 1 |  |  |  |
 | **loquela** | NOUN | `L040991` | 20 |  |  | loquela 3 | loquela 3 |  | loquela 14 |
+| **loquele** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | loquele 1 |
 | **loquor** | VERB | `L040997` | 622 | loquor 14 | loquor 24 | loquor 318 | loquor 179 | loquor 2 | loquor 85 |
 | **lora** | NOUN | `L040998` | 9 |  |  |  |  | lora 9 |  |
 | **lorica** | NOUN | `L041007` | 7 | lorica 1 |  | lorica 5 |  |  | lorica 1 |
@@ -460,16 +506,19 @@
 | **lotio** | NOUN | `L041028` | 1 |  |  |  |  |  | lotio 1 |
 | **lubricus** | ADJ | `L041048` | 5 | lubricus 1 |  | lubricus 1 |  |  | lubricus 3 |
 | **Luca** | PROPN | `L041049` | 661 |  |  |  |  | Luca 661 |  |
+| **Lucanae** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Lucanae 1 |  |  |  |
 | **Lucanus** | PROPN | `L041058,L041060` | 9 |  |  |  |  |  | lucanus 9 |
 | **lucanus** | ADJ | `L041061` | 270 |  |  |  |  | lucanus 270 |  |
 | **Lucas** | ADJ | `L041067` | 14 |  |  |  | lucas 14 |  |  |
 | **Lucas** | PROPN | `L041067` | 22 |  |  | Lucas 2 | lucas 11 |  | lucas 9 |
+| **lucca** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | lucca 1 |
 | **Lucceius** | NOUN | `L041069` | 1 |  |  | Lucceius 1 |  |  |  |
 | **Lucceius** | PROPN | `L041069` | 9 |  |  | Lucceius 9 |  |  |  |
 | **Lucensis** | ADJ | `L041076` | 101 |  |  |  |  | lucensis 99 | lucensis 2 |
 | **Lucensis** | PROPN | `L041076` | 3 |  |  |  |  | lucensis 3 |  |
 | **luceo** | VERB | `L041080` | 32 | luceo 1 | luceo 2 | luceo 16 | luceo 13 |  |  |
 | **Luceria** | PROPN | `L041082` | 5 |  |  | Luceria 5 |  |  |  |
+| **Lucerius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lucerius 1 |  |
 | **lucerna** | NOUN | `L041085` | 19 |  | lucerna 5 | lucerna 14 |  |  |  |
 | **lucesco** | VERB | `L041094` | 2 |  |  | lucesco 2 |  |  |  |
 | **Lucia** | PROPN | `L041097` | 4 |  |  |  |  | Lucia 4 |  |
@@ -478,14 +527,18 @@
 | **lucidus** | NOUN | `L041104` | 1 |  |  |  | lucidus 1 |  |  |
 | **Lucifer** | PROPN | `L041105` | 4 | lucifer 2 |  |  |  |  | lucifer 2 |
 | **lucifer** | ADJ | `L041106` | 2 |  |  |  | lucifer 2 |  |  |
-| *lucifis* — à trancher | PROPN | — | 7 |  |  |  |  | Lucifis 7 |  |
-| *lucifridus* — à trancher | PROPN | — | 3 |  |  |  |  | Lucifridus 3 |  |
+| **luciferianus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | luciferianus 1 |  |  |
+| **Lucifis** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Lucifis 7 |  |
+| **Lucifridus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Lucifridus 3 |  |
 | **Lucilius** | PROPN | `L041116` | 1 |  |  | Lucilius 1 |  |  |  |
 | **Lucina** | PROPN | `L041118` | 1 | lucina 1 |  |  |  |  |  |
+| **Lucinandus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lucinandus 1 |  |
+| **Lucinianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lucinianum 1 |  |
 | **Luciola** | PROPN | `L041123` | 1 |  |  |  |  | Luciolus 1 |  |
-| *lucipertus* — à trancher | PROPN | — | 3 |  |  |  |  | Lucipertus 3 |  |
-| *luciprandulus* — à trancher | PROPN | — | 2 |  |  |  |  | Luciprandulus 2 |  |
-| *luciprandus* — à trancher | PROPN | — | 6 |  |  |  |  | Luciprandus 6 |  |
+| **Lucipertulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lucipertulus 1 |  |
+| **Lucipertus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Lucipertus 3 |  |
+| **Luciprandulus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Luciprandulus 2 |  |
+| **Luciprandus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Luciprandus 6 |  |
 | **Lucius** | PROPN | `L041128` | 67 |  | Lucius 4 | Lucius 57 |  | Lucius 6 |  |
 | **Lucretius** | PROPN | `L041140` | 3 |  | Lucretius 1 | Lucretius 2 |  |  |  |
 | **lucrifio** | VERB | `L041147` | 1 |  |  |  | lucrifacio 1 |  |  |
@@ -513,34 +566,38 @@
 | **lues** | NOUN | `L041248,L041249` | 5 | lues 5 |  |  |  |  |  |
 | **lues** | PROPN | `L041248,L041249` | 1 | lues 1 |  |  |  |  |  |
 | **lugeo** | VERB | `L041254` | 21 | lugeo 7 | lugeo 2 | lugeo 9 |  |  | lugeo 3 |
+| **Lugii** (LX-8, hors Vocabularium) | PROPN | — | 1 | lugii 1 |  |  |  |  |  |
+| **lugii** (LX-8, hors Vocabularium) | NOUN | — | 1 | lugii 1 |  |  |  |  |  |
 | **lugubria** | NOUN | `L041257` | 1 | lugubria 1 |  |  |  |  |  |
 | **lugubris** | ADJ | `L041258` | 2 | lugubris 2 |  |  |  |  |  |
+| **Luianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Luianum 1 |  |
 | **lumbus** | NOUN | `L041274` | 6 |  |  | lumbus 6 |  |  |  |
 | **lumen** | NOUN | `L041276` | 188 | lumen 16 | lumen 11 | lumen 38 | lumen 112 |  | lumen 11 |
 | **luminare** | NOUN | `L041278` | 90 |  |  |  | luminare 3 | luminare 79 | luminare 8 |
-| *luminarium* — à trancher | NOUN | — | 2 |  |  | luminarium 1 |  | luminarium 1 |  |
+| **luminarium** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  | luminarium 1 |  | luminarium 1 |  |
 | **luminosus** | PROPN | `L041283` | 2 |  |  |  |  | Luminosus 2 |  |
 | **Luna** | PROPN | `L041285` | 3 | luna 2 |  | luna 1 |  |  |  |
 | **luna** | NOUN | `L041286` | 61 | luna 2 | luna 3 | luna 21 | luna 16 |  | luna 19 |
-| *lunata* — à trancher | PROPN | — | 40 |  |  |  |  | Lunata 40 |  |
+| **Lunata** (LX-8, hors Vocabularium) | PROPN | — | 40 |  |  |  |  | Lunata 40 |  |
 | **lunaticus** | ADJ | `L041288` | 1 |  |  | lunaticus 1 |  |  |  |
 | **lunatus** | ADJ | `L041291` | 2 | lunatus 1 |  | lunatus 1 |  |  |  |
 | **Lunenses** | PROPN | `L041292` | 3 |  |  |  |  | Lunensis 3 |  |
 | **Lunensis** | ADJ | `L041293` | 4 |  |  |  |  | lunensis 3 | lunensis 1 |
-| *lungiamente* — à trancher | X | — | 2 |  |  |  |  |  | lungiamente 2 |
+| **lungiamente** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | lungiamente 2 |
+| **Lunianus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lunianus 1 |  |
 | **luo** | VERB | `L041297,L041298` | 11 | luo 5 | luo 2 | luo 1 |  |  | luo 3 |
-| *lupaccianus* — à trancher | PROPN | — | 11 |  |  |  |  | Lupaccianus 11 |  |
+| **Lupaccianus** (LX-8, hors Vocabularium) | PROPN | — | 11 |  |  |  |  | Lupaccianus 11 |  |
 | **lupatria** | NOUN | `L041308` | 1 |  | lupatria 1 |  |  |  |  |
-| *lupelia* — à trancher | PROPN | — | 2 |  |  |  |  | Lupelia 2 |  |
+| **Lupelia** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Lupelia 2 |  |
 | **Lupercal** | PROPN | `L041311` | 1 |  | Lupercal 1 |  |  |  |  |
 | **Lupercalis** | PROPN | `L041313` | 1 |  | Lupercalis 1 |  |  |  |  |
 | **Lupicinus** | PROPN | `L041318` | 1 |  |  |  |  | Lupicinus 1 |  |
 | **lupinus** | NOUN | `L041325` | 7 |  |  | lupinus 5, lupinum 2 |  |  |  |
-| *lupulus* — à trancher | PROPN | — | 11 |  |  |  |  | Lupulus 11 |  |
+| **Lupulus** (LX-8, hors Vocabularium) | PROPN | — | 11 |  |  |  |  | Lupulus 11 |  |
 | **Lupus** | PROPN | `L041330` | 117 |  |  |  |  | lupus 117 |  |
 | **lupus** | NOUN | `L041331` | 22 | lupus 1 | lupus 8 | lupus 7 | lupus 6 |  |  |
 | **Lurco** | PROPN | `L041334` | 1 |  |  | Lurco 1 |  |  |  |
-| *luscianum* — à trancher | PROPN | — | 6 |  |  |  |  | Luscianum 6 |  |
+| **Luscianum** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Luscianum 6 |  |
 | **luscinia** | NOUN | `L041347` | 2 |  | luscinia 1, luscinius 1 |  |  |  |  |
 | **luscus** | ADJ | `L041358` | 1 |  |  | luscus 1 |  |  |  |
 | **luscus** | PROPN | `L041358` | 1 |  |  | Luscus 1 |  |  |  |
@@ -549,6 +606,7 @@
 | **lustro** | VERB | `L041388` | 6 | lustro 2 | lustro 1 | lustro 2 | lustro 1 |  |  |
 | **lustrum** | NOUN | `L041391,L041392` | 3 | lustrum 1 |  | lustrum 2 |  |  |  |
 | **lusus** | NOUN | `L041394` | 6 | lusus 2 | lusus 4 |  |  |  |  |
+| **Lutecia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Lutecia 1 |  |  |  |
 | **luteus** | ADJ | `L041411,L041412` | 1 | luteus 1 |  |  |  |  |  |
 | **lutosus** | ADJ | `L041419` | 4 |  |  | lutosus 4 |  |  |  |
 | **lutum** | NOUN | `L041425,L041426` | 14 |  | lutum 1 | lutum 11 | lutum 2 |  |  |
@@ -557,8 +615,10 @@
 | **luxuriose** | ADV | `L041443` | 1 |  |  | luxuriose 1 |  |  |  |
 | **luxuriosus** | ADV | `L041444` | 1 |  | luxuriosus 1 |  |  |  |  |
 | **luxus** | NOUN | `L041446,L041447` | 1 |  | luxus 1 |  |  |  |  |
-| *ly* — à trancher | DET | — | 8 |  |  |  | ly 8 |  |  |
+| **lxuii** (LX-8, hors Vocabularium) | NUM | — | 1 |  |  |  |  |  | lxuii 1 |
+| **ly** (LX-8, hors Vocabularium) | DET | — | 8 |  |  |  | ly 8 |  |  |
 | **Lyaeus** | PROPN | `L041448` | 1 | lyaeus 1 |  |  |  |  |  |
+| **Lybia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Lybia 1 |  |  |  |
 | **Lycaeus** | PROPN | `L041454` | 2 |  | Lycaeus 1 |  |  |  | lycaeus 1 |
 | **Lycaon** | PROPN | `L041459,L041460` | 2 |  | Lycaon 2 |  |  |  |  |
 | **Lycaonia** | PROPN | `L041462` | 2 |  |  | Lycaonia 2 |  |  |  |
@@ -575,9 +635,10 @@
 | **lympha** | NOUN | `L041544` | 3 | lympha 1 | lympha 2 |  |  |  |  |
 | **lynx** | NOUN | `L041568` | 1 |  |  |  |  |  | lynx 1 |
 | **lyra** | NOUN | `L041570` | 3 | lyra 2 | lyra 1 |  |  |  |  |
+| **lyrcea** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | *lyrcea 1 |  |  |  |  |
 | **Lyrnesis** | ADJ | `L041581` | 1 | lyrnesis 1 |  |  |  |  |  |
 | **Lysander** | PROPN | `L041587` | 1 |  |  | Lysander 1 |  |  |  |
-| *lysandrus* — à trancher | PROPN | — | 2 |  |  | Lysandrus 2 |  |  |  |
+| **Lysandrus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Lysandrus 2 |  |  |  |
 | **Lysanias** | PROPN | `L041588` | 1 |  |  | Lysanias 1 |  |  |  |
 | **Lysias** | PROPN | `L041593,L041594` | 2 |  |  | Lysias 2 |  |  |  |
 | **Lysis** | PROPN | `L041604,L041605` | 1 |  |  | Lysis 1 |  |  |  |

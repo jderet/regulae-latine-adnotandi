@@ -4,7 +4,7 @@ Tables tirées du Vocabularium d'adnotationes-latinae et des six treebanks UD. E
 
 ## Lexique des treebanks {#lexicon}
 
-Tous les lemmes des treebanks, avec leur lemme normatif et leur identifiant.
+Tous les lemmes des treebanks, avec leur lemme normatif et leur identifiant. Un lemme marqué « LX-8, hors Vocabularium » est construit par la règle LX-8 ; il n'a pas de `Lemme=`.
 
 [A](lexicon/a.md) · [B](lexicon/b.md) · [C](lexicon/c.md) · [D](lexicon/d.md) · [E](lexicon/e.md) · [F](lexicon/f.md) · [G](lexicon/g.md) · [H](lexicon/h.md) · [I](lexicon/i.md) · [K](lexicon/k.md) · [L](lexicon/l.md) · [M](lexicon/m.md) · [N](lexicon/n.md) · [O](lexicon/o.md) · [P](lexicon/p.md) · [Q](lexicon/q.md) · [R](lexicon/r.md) · [S](lexicon/s.md) · [T](lexicon/t.md) · [U](lexicon/u.md) · [X](lexicon/x.md) · [Y](lexicon/y.md) · [Z](lexicon/z.md) · [autres](lexicon/autres.md)
 

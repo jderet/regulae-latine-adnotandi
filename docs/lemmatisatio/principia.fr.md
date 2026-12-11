@@ -67,6 +67,16 @@ La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md
     - adjectif : le masculin nominatif singulier du positif ;
     - verbe : la première personne de l'indicatif présent actif, passive pour un verbe qui n'a que des formes passives.
 
+    La graphie se construit mécaniquement, sans jugement :
+
+    - on retire quantités, accents et tout signe qui n'est pas une lettre (*in+quantum* ⇒ découpé par LT-5 s'il s'agit d'une soudure, sinon *inquantum*) ;
+    - minuscules, avec une majuscule initiale pour un nom propre ;
+    - *u* consonne ⇒ *v*, à l'initiale devant voyelle (*uirgareum* ⇒ *virgareum*) ou entre deux voyelles, sauf après *q* et *g* ;
+    - *i* ⇒ *j* à l'initiale devant une autre voyelle que *i*, sauf dans un nom propre (décision 98) ;
+    - rien d'autre : pas de restitution de *ae*, de *h* ni de consonne double, ce qui relève de LG quand le mot existe.
+
+    `scripts/lemmatisatio.py` applique cette construction (fonction `construire`) : chaque mot des treebanks reçoit donc un lemme déterminé, et il n'y a plus de cas « à trancher ».
+
     Un mot médiéval absent du Vocabularium mais présent dans le Du Cange prend la vedette du Du Cange, dans la graphie de LX-3, avec `DuCange=` en MISC (LE-7).
 
     **LX-9. Unicité.** Une même forme, dans un même emploi, reçoit toujours le même lemme dans tout le corpus. Deux annotateurs qui appliquent LX-1 à LX-8 au même mot, avec la même catégorie et le même sens, obtiennent le même LEMMA et le même `Lemme=`. Si ce n'est pas le cas, c'est un défaut de la norme, qu'il faut corriger par une règle, et non par un choix local.

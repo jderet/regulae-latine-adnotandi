@@ -31,11 +31,11 @@ Le Vocabularium compte 2 598 groupes d'homonymes : des lemmes de même graphie, 
     | *vis* | *vis* « force », *volo* « tu veux » | catégorie |
     | *anus* | « vieille », « anneau » | genre, puis sens |
     | *ius* | « droit », « sauce » | sens |
-    | *hostium* | *hostis*, *ostium* | graphie du texte (*h*), puis sens (LG-10) |
+    | *hostium* | *hostis*, *ostium* | graphie du texte : avec *h* ⇒ *hostis* ; sans *h* ⇒ *ostium* (LG-10) |
     | *maris* | *mare*, *mas* | sens ; défaut *mare* |
     | *generis* | *genus*, *gener* | sens ; *gener* seulement « gendre » |
     | *modo* | *modo* adverbe, *modus* | catégorie (LA-3) |
 
     **LH-5. Gloses.** Le sens se lit dans la colonne `glose_fr` du Vocabularium, qui donne le sens de base de chaque homonyme. Le sens du passage doit correspondre à cette glose ou à un sens dérivé de l'article du dictionnaire auquel l'entrée renvoie (`LS=`).
 
-    **LH-6. Indécidable.** Si le sens reste indécidable après LH-2 à LH-5 (fragment, texte corrompu), on choisit l'homonyme le plus fréquent dans les textes du LASLA, puis le plus bas numéro, et on ajoute `Doute=homonyme`.
+    **LH-6. Indécidable.** Si le sens reste indécidable après LH-2 à LH-5 (fragment, texte corrompu), on choisit l'homonyme le plus fréquent dans les textes du LASLA, puis le plus bas numéro, et on ajoute `Doute=homonyme`. Le choix reste donc unique ; `Doute=` signale seulement qu'il ne repose pas sur le texte.

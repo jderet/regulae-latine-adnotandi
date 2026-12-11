@@ -1,10 +1,12 @@
-1744 entrées.
+1946 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
 | **C** | CCONJ | `L010161,L010162` | 1 |  |  |  |  | c 1 |  |
 | **C** | X | `L010161,L010162` | 1 |  |  |  |  |  | c 1 |
 | **caballus** | NOUN | `L010175` | 2 |  |  |  |  | caballus 2 |  |
+| **Cabbianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cabbianum 1 |  |
+| **Cabilis** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cabilis 1 |  |
 | **Caburus** | PROPN | `L010188` | 1 |  |  | Caburus 1 |  |  |  |
 | **cacabus** | NOUN | `L010197` | 1 |  | caccabus 1 |  |  |  |  |
 | **cacula** | NOUN | `L010238` | 1 |  |  | cacula 1 |  |  |  |
@@ -26,7 +28,7 @@
 | **caedes** | NOUN | `L010323` | 41 | caedes 21 | caedes 14 | caedes 5 |  |  | caedes 1 |
 | **caedo** | VERB | `L010328` | 55 | caedo 11 | caedo 5 | caedo 38 | caedo 1 |  |  |
 | **caelebs** | ADJ | `L010333` | 2 | caelebs 2 |  |  |  |  |  |
-| *caelestes* — à trancher | NOUN | — | 3 | caelestes 3 |  |  |  |  |  |
+| **caelestes** (LX-8, hors Vocabularium) | NOUN | — | 3 | caelestes 3 |  |  |  |  |  |
 | **caelestis** | ADJ | `L010343` | 439 |  | caelestis 3 | caelestis 22 | caelestis 413 | Caelestis 1 |  |
 | **caelestis** | NOUN | `L010344` | 1 |  |  |  | caelestis 1 |  |  |
 | **caelicola** | NOUN | `L010354` | 2 | caelicola 1 | caelicola 1 |  |  |  |  |
@@ -53,13 +55,19 @@
 | **Caesonius** | PROPN | `L010481` | 1 |  |  | Caesonius 1 |  |  |  |
 | **caespes** | NOUN | `L010484` | 4 | caespes 1 | caespes 1 | caespes 1 |  |  | caespes 1 |
 | **caestus** | NOUN | `L010490` | 2 | caestus 2 |  |  |  |  |  |
-| *caiaphas* — à trancher | PROPN | — | 9 |  |  | Caiaphas 9 |  |  |  |
+| **caetanus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | caetanus 1 |
+| **Cafagiolum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cafagiolum 1 |  |
+| **Caiaphas** (LX-8, hors Vocabularium) | PROPN | — | 9 |  |  | Caiaphas 9 |  |  |  |
 | **Caieta** | PROPN | `L010512` | 2 |  |  | Caieta 2 |  |  |  |
 | **Cain** | PROPN | `L010514` | 1 |  |  | Cain 1 |  |  |  |
-| *cainan* — à trancher | PROPN | — | 2 |  |  | Cainan 2 |  |  |  |
+| **Caina** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Caina 1 |  |
+| **Cainan** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Cainan 2 |  |  |  |
 | **Caiphas** | PROPN | `L010521` | 1 |  |  |  |  |  | caiphas 1 |
+| **Caistrus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | caistrus 1 |
+| **calabrus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | calabrus 1 |
 | **calamitas** | NOUN | `L010556` | 20 |  | calamitas 1 | calamitas 17 |  |  | calamitas 2 |
 | **calamus** | NOUN | `L010562` | 14 |  | calamus 2 | calamus 5 |  |  | calamus 7 |
+| **Calavurna** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Calauurna 1 |  |
 | **calcaneum** | NOUN | `L010591` | 1 |  |  | calcaneum 1 |  |  |  |
 | **calcar** | NOUN | `L010592` | 2 |  |  | calcar 2 |  |  |  |
 | **calcatorium** | NOUN | `L010604` | 2 |  |  | calcatorium 2 |  |  |  |
@@ -80,25 +88,29 @@
 | **calefacio** | VERB | `L010665` | 70 |  | calefactus 1, calfacio 1 | calefacio 4, calefio 2 | calefacio 62 |  |  |
 | **calefactabilis** | ADJ | `L010666` | 1 |  |  |  | calefactibilis 1 |  |  |
 | **calefactio** | NOUN | `L010667` | 17 |  |  |  | calefactio 17 |  |  |
-| *calendar* — à trancher | ADV | — | 121 |  |  | calendar 121 |  |  |  |
-| *calendarexpression* — à trancher | ADV | — | 10 |  |  | calendar.expression 10 |  |  |  |
+| **calenda** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | calenda 1 |  |  |  |
+| **calendar** (LX-8, hors Vocabularium) | ADV | — | 121 |  |  | calendar 121 |  |  |  |
+| **calendar** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | calendar 1 |  |  |  |
+| **calendarexpression** (LX-8, hors Vocabularium) | ADV | — | 10 |  |  | calendar.expression 10 |  |  |  |
 | **Calenum** | PROPN | `L010678` | 1 |  |  | Calenum 1 |  |  |  |
 | **caleo** | VERB | `L010681` | 7 | caleo 1 | caleo 1 | caleo 4 | caleo 1 |  |  |
 | **calesco** | VERB | `L010683` | 3 |  |  |  | calesco 2 |  | calesco 1 |
 | **Caletes** | NOUN | `L010684` | 1 |  |  | Caleti 1 |  |  |  |
 | **calida** | NOUN | `L010693` | 1 |  |  | calida 1 |  |  |  |
-| *caliditas* — à trancher | NOUN | — | 9 |  |  |  | caliditas 9 |  |  |
+| **caliditas** (LX-8, hors Vocabularium) | NOUN | — | 9 |  |  |  | caliditas 9 |  |  |
 | **Calidus** | NOUN | `L010701` | 3 |  |  |  | calidus 3 |  |  |
 | **calidus** | ADJ | `L010702` | 68 | calidus 3 | calidus 3 | calidus 23 | calidus 38 |  | calidus 1 |
 | **caliga** | NOUN | `L010704` | 1 |  |  | caliga 1 |  |  |  |
 | **caligo** | NOUN | `L010715` | 9 | caligo 3 | caligo 2 | caligo 2 | caligo 1 | caligo 1 |  |
 | **calix** | NOUN | `L010725` | 49 |  | calix 3 | calix 31 | calix 11 | calix 4 |  |
 | **calleo** | VERB | `L010740` | 1 |  |  |  |  |  | calleo 1 |
+| **Callianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Callianum 1 |  |
 | **Callicratidas** | PROPN | `L010754` | 2 |  |  | Callicratidas 2 |  |  |  |
 | **callide** | ADV | `L010760` | 1 |  |  |  |  |  | callide 1 |
 | **calliditas** | NOUN | `L010764` | 1 |  |  | calliditas 1 |  |  |  |
 | **callidus** | ADJ | `L010767` | 9 | callidus 4 |  | callidus 4 |  |  | callidus 1 |
 | **Calliope** | PROPN | `L010780` | 1 |  |  | Calliope 1 |  |  |  |
+| **calliopeus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | calliopeus 1 |
 | **callis** | NOUN | `L010797` | 2 |  |  |  |  |  | callis 2 |
 | **callosus** | ADJ | `L010814` | 1 |  |  | callosus 1 |  |  |  |
 | **calo** | NOUN | `L010817` | 8 |  |  | calo 8 |  |  |  |
@@ -113,40 +125,45 @@
 | **calx** | NOUN | `L010880,L010881` | 18 |  | calx 1 | calx 17 |  |  |  |
 | **calx** | PROPN | `L010880,L010881` | 1 |  |  |  |  | Calx 1 |  |
 | **Calypso** | PROPN | `L010897` | 2 |  | Calypso 1 | Calypso 1 |  |  |  |
-| *cambiatio* — à trancher | NOUN | — | 5 |  |  |  |  | cambiatio 5 |  |
-| *cambium* — à trancher | NOUN | — | 31 |  |  |  |  | cambium 31 |  |
+| **cambiatio** (LX-8, hors Vocabularium) | NOUN | — | 5 |  |  |  |  | cambiatio 5 |  |
+| **cambium** (LX-8, hors Vocabularium) | NOUN | — | 31 |  |  |  |  | cambium 31 |  |
 | **camella** | NOUN | `L010937` | 1 |  | camella 1 |  |  |  |  |
 | **camelus** | NOUN | `L010940` | 6 |  |  | camelus 6 |  |  |  |
 | **camera** | NOUN | `L010944` | 10 |  | camera 3 | camera 6 |  | camera 1 |  |
 | **Camillus** | PROPN | `L010969` | 4 |  |  | Camillus 2 |  |  | camillus 2 |
-| *caminata* — à trancher | NOUN | — | 3 |  |  |  |  | caminata 3 |  |
+| **caminata** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  | caminata 3 |  |
 | **caminus** | NOUN | `L010973` | 4 | caminus 1 |  | caminus 3 |  |  |  |
-| *cammiana* — à trancher | PROPN | — | 4 |  |  |  |  | Cammiana 4 |  |
+| **Cammiana** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Cammiana 4 |  |
 | **Campanus** | ADJ | `L010998` | 5 |  |  | Campanus 5 |  |  |  |
 | **campe** | NOUN | `L011001` | 3 |  |  | campa 2, campe 1 |  |  |  |
 | **campester** | ADJ | `L011003` | 3 |  |  | campester 2, campestris 1 |  |  |  |
 | **campestria** | NOUN | `L011008` | 1 | campestria 1 |  |  |  |  |  |
-| *campora* — à trancher | PROPN | — | 2 |  |  |  |  | Campora 2 |  |
+| **Campinula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Campinula 1 |  |
+| **Campora** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Campora 2 |  |
 | **campso** | VERB | `L011022` | 1 |  |  |  |  |  | campso 1 |
 | **campulus** | PROPN | `L011025` | 20 |  |  |  |  | Campulus 20 |  |
 | **Campus** | PROPN | `L011026` | 18 |  |  |  |  | campus 18 |  |
 | **campus** | NOUN | `L011027,L011028` | 56 | campus 11 | campus 4 | campus 21 | campus 3 | campus 16 | campus 1 |
-| *campuslongus* — à trancher | PROPN | — | 2 |  |  |  |  | Campuslongus 2 |  |
+| **Campuslongus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Campuslongus 2 |  |
 | **camus** | NOUN | `L011034` | 1 |  |  |  |  |  | camus 1 |
 | **Cana** | PROPN | `L011035,L011036` | 4 |  |  | Cana 4 |  |  |  |
 | **canalis** | NOUN | `L011058` | 2 |  |  | canalis 2 |  |  |  |
 | **canalis** | PROPN | `L011058` | 2 |  |  |  |  | Canalis 2 |  |
-| *cananeus* — à trancher | ADJ | — | 2 |  |  | Cananeus 2 |  |  |  |
+| **cananeus** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  | Cananeus 2 |  |  |  |
+| **Canavarium** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Canauarium 1 |  |
 | **cancer** | NOUN | `L011087,L011088` | 4 |  | cancer 1 | cancer 2 | cancer 1 |  |  |
+| **Candaces** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Candaces 1 |  |  |  |
 | **Candavia** | PROPN | `L011101` | 1 |  |  | Candavia 1 |  |  |  |
 | **candela** | NOUN | `L011106` | 6 |  |  |  | candela 2 | candela 4 |  |
 | **candelabrum** | NOUN | `L011108` | 15 |  | candelabrum 4 | candelabrum 11 |  |  |  |
+| **Candianus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Candianus 1 |  |
 | **candidatorius** | ADJ | `L011125` | 1 |  |  | candidatorius 1 |  |  |  |
 | **candidatus** | ADJ | `L011126` | 2 |  | candidatus 2 |  |  |  |  |
 | **candidatus** | NOUN | `L011127,L011128` | 12 |  |  | candidatus 12 |  |  |  |
 | **candidus** | ADJ | `L011134` | 23 | candidus 6 | candidus 2 | candidus 14 |  |  | candidus 1 |
 | **candidus** | PROPN | `L011134` | 2 |  |  |  |  | Candidus 2 |  |
-| *candioni* — à trancher | PROPN | — | 2 |  |  |  |  | Candioni 2 |  |
+| **Candioni** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Candioni 2 |  |
+| **Candipertus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Candipertus 1 |  |
 | **candor** | NOUN | `L011137` | 6 |  | candor 5 | candor 1 |  |  |  |
 | **caneo** | VERB | `L011145` | 1 | caneo 1 |  |  |  |  |  |
 | **cani** | NOUN | `L011150` | 1 | cani 1 |  |  |  |  |  |
@@ -160,17 +177,22 @@
 | **cannabis** | NOUN | `L011193` | 1 |  |  | cannabis 1 |  |  |  |
 | **cannetum** | PROPN | `L011202` | 3 |  |  |  |  | Cannetum 3 |  |
 | **canneus** | ADJ | `L011203` | 1 |  |  |  |  |  | canneus 1 |
+| **Cannitum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cannitum 1 |  |
 | **cano** | VERB | `L011211` | 56 | cano 6 | cano 9 | cano 16 |  |  | cano 25 |
 | **canon** | NOUN | `L011212` | 2 |  |  |  | canon 2 |  |  |
 | **canonicus** | ADJ | `L011219` | 17 |  |  |  | canonicus 4 | canonicus 13 |  |
 | **canorus** | ADJ | `L011235` | 5 | canorus 1 | canorus 2 |  |  |  | canorus 2 |
 | **Cantabri** | NOUN | `L011243` | 1 |  |  | Cantabri 1 |  |  |  |
+| **cantar** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | cantar 1 |
+| **cantarz** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | cantarz 1 |
 | **cantharis** | NOUN | `L011266` | 2 |  |  | cantharis 2 |  |  |  |
 | **canthus** | NOUN | `L011275` | 1 |  |  |  |  |  | canthus 1 |
 | **cantica** | NOUN | `L011277` | 5 |  |  |  |  |  | cantica 5 |
 | **canticum** | NOUN | `L011279` | 14 |  | canticum 5 | canticum 6 | canticum 2 |  | canticum 1 |
 | **cantilena** | NOUN | `L011282` | 2 |  |  |  | cantilena 1 |  | cantilena 1 |
+| **Cantinianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cantinianum 1 |  |
 | **cantio** | NOUN | `L011286` | 65 |  |  |  |  |  | cantio 65 |
+| **cantionarius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | cantionarius 1 |
 | **canto** | VERB | `L011291` | 41 | canto 2 | canto 9 | canto 18 |  |  | canto 12 |
 | **cantor** | NOUN | `L011292` | 1 |  |  |  |  |  | cantor 1 |
 | **cantus** | NOUN | `L011297` | 24 | cantus 3 | cantus 2 | cantus 1 | cantus 1 |  | cantus 17 |
@@ -180,34 +202,38 @@
 | **capacitas** | NOUN | `L011310` | 20 |  |  |  | capacitas 18 |  | capacitas 2 |
 | **capanna** | NOUN | `L011315` | 66 |  |  |  |  | capanna 66 |  |
 | **capanna** | PROPN | `L011315` | 1 |  |  |  |  | capanna 1 |  |
-| *capannula* — à trancher | PROPN | — | 12 |  |  |  |  | Capannula 12 |  |
+| **Capannula** (LX-8, hors Vocabularium) | PROPN | — | 12 |  |  |  |  | Capannula 12 |  |
+| **capannum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | capannum 1 |  |
 | **capax** | ADJ | `L011316` | 23 | capax 7 |  |  | capax 14 |  | capax 2 |
 | **capella** | NOUN | `L011322` | 10 |  | capella 3 |  |  |  | capella 7 |
 | **Capenus** | ADJ | `L011330` | 2 |  | Capenus 1 | Capenus 1 |  |  |  |
 | **caper** | NOUN | `L011332` | 1 |  |  |  |  |  | caper 1 |
 | **capero** | VERB | `L011334` | 1 |  | capero 1 |  |  |  |  |
 | **capesso** | VERB | `L011335` | 4 |  |  | capesso 3 | capesso 1 |  |  |
+| **Capetiana** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Capetiana 1 |  |
 | **Caphareus** | PROPN | `L011338` | 1 | caphareus 1 |  |  |  |  |  |
 | **Capharnaum** | PROPN | `L011342` | 16 |  |  | Capharnaum 16 |  |  |  |
 | **capillatus** | ADJ | `L011358` | 4 |  | capillatus 4 |  |  |  |  |
 | **capillus** | NOUN | `L011363` | 24 | capillus 2 | capillus 4 | capillus 14 | capillus 3 |  | capillus 1 |
+| **capilo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  | capilo 1 |  |
 | **capio** | VERB | `L011364` | 289 | capio 23 | capio 22 | capio 76 | capio 41 | capio 118, capso 2 | capio 7 |
 | **capis** | NOUN | `L011366` | 1 |  | capis 1 |  |  |  |  |
 | **capitalis** | ADJ | `L011377` | 1 |  |  | capitalis 1 |  |  |  |
 | **capitaneus** | NOUN | `L011379` | 1 |  |  |  |  |  | capitaneus 1 |
 | **capitellum** | NOUN | `L011384` | 1 |  |  |  |  | capitellum 1 |  |
-| *capititulum* — à trancher | PROPN | — | 2 |  |  |  |  | Capititulum 2 |  |
+| **Capititulum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Capititulum 2 |  |
 | **Capito** | PROPN | `L011389` | 2 |  | Capito 2 |  |  |  |  |
 | **Capitolinus** | ADJ | `L011393` | 2 |  | Capitolinus 1 | Capitolinus 1 |  |  |  |
 | **Capitolium** | PROPN | `L011395` | 11 |  | Capitolium 5 | Capitolium 3 |  |  | capitolium 3 |
 | **capitulum** | NOUN | `L011406` | 116 |  |  |  | capitulum 37 | capitulum 67 | capitulum 12 |
 | **capitum** | NOUN | `L011407` | 1 |  |  | capitum 1 |  |  |  |
 | **Cappadocia** | PROPN | `L011422` | 8 |  |  | Cappadocia 8 |  |  |  |
-| *cappella* — à trancher | PROPN | — | 8 |  |  |  |  | cappella 6, Cappella 2 |  |
-| *cappellanus* — à trancher | NOUN | — | 3 |  |  |  |  | cappellanus 3 |  |
-| *cappianum* — à trancher | PROPN | — | 2 |  |  |  |  | Cappianum 2 |  |
+| **Cappella** (LX-8, hors Vocabularium) | PROPN | — | 8 |  |  |  |  | cappella 6, Cappella 2 |  |
+| **cappellanus** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  | cappellanus 3 |  |
+| **Cappianum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cappianum 2 |  |
 | **capra** | NOUN | `L011431` | 6 |  |  | capra 2 |  | capra 2 | capra 2 |
 | **caprea** | NOUN | `L011443` | 2 |  | caprea 1 |  |  |  | caprea 1 |
+| **Capriaticum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Capriaticum 1 |  |
 | **caprinus** | ADJ | `L011465` | 3 |  |  | caprinus 2 |  | caprinus 1 |  |
 | **captio** | NOUN | `L011501` | 2 |  |  | captio 2 |  |  |  |
 | **captivitas** | NOUN | `L011510` | 10 | captiuitas 1 |  | captivitas 5 | captiuitas 1 |  | captiuitas 3 |
@@ -220,15 +246,18 @@
 | **Capua** | PROPN | `L011523` | 10 |  |  | Capua 10 |  |  |  |
 | **capulus** | NOUN | `L011532` | 2 | capulus 2 |  |  |  |  |  |
 | **caput** | NOUN | `L011534` | 756 | caput 72 | caput 23 | caput 97 | caput 12 | caput 543 | caput 9 |
-| *carbasa* — à trancher | NOUN | — | 3 | carbasa 3 |  |  |  |  |  |
+| **carbasa** (LX-8, hors Vocabularium) | NOUN | — | 3 | carbasa 3 |  |  |  |  |  |
 | **Carbo** | PROPN | `L011570` | 2 | carbo 2 |  |  |  |  |  |
 | **carbo** | NOUN | `L011571` | 4 |  |  | carbo 2 | carbo 1 |  | carbo 1 |
 | **carbunculus** | NOUN | `L011583` | 1 |  |  | carbunculus 1 |  |  |  |
 | **Carcaso** | PROPN | `L011586` | 1 |  |  | Carcaso 1 |  |  |  |
+| **carcedonius** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | carcedonius 1 |  |  |  |
 | **carcer** | NOUN | `L011589` | 54 | carcer 5 | carcer 3 | carcer 42 | carcer 1 |  | carcer 3 |
 | **carcero** | VERB | `L011594` | 1 |  |  |  |  |  | carcero 1 |
 | **carchesium** | NOUN | `L011599` | 1 | carchesium 1 |  |  |  |  |  |
 | **cardinalis** | ADJ | `L011628` | 4 |  |  |  |  |  | cardinalis 4 |
+| **cardisianulus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Cardisianulus 1 |  |
+| **Carditulum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Carditulum 1 |  |
 | **cardo** | NOUN | `L011635` | 7 | cardo 1 | cardo 1 |  | cardo 3 |  | cardo 2 |
 | **carduelis** | NOUN | `L011637` | 1 |  | cardelis 1 |  |  |  |  |
 | **care** | ADV | `L011640` | 2 |  |  |  |  |  | care 2 |
@@ -236,11 +265,13 @@
 | **careor** | NOUN | `L011648` | 8 |  |  |  | carentia 8 |  |  |
 | **carex** | NOUN | `L011654` | 1 |  |  | carex 1 |  |  |  |
 | **Carica** | NOUN | `L011662` | 2 |  |  | carica 2 |  |  |  |
-| *caricinum* — à trancher | PROPN | — | 5 |  |  |  |  | Caricinum 5 |  |
+| **Caricinum** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Caricinum 5 |  |
 | **caries** | NOUN | `L011667` | 1 |  |  | caries 1 |  |  |  |
 | **carina** | NOUN | `L011671` | 3 |  | carina 1 | carina 2 |  |  |  |
+| **Cario** (LX-8, hors Vocabularium) | PROPN | — | 1 |  | Cario 1 |  |  |  |  |
 | **caritas** | NOUN | `L011690` | 181 |  | caritas 1 | caritas 60 | caritas 106 | caritas 1 | caritas 13 |
-| *carlomannus* — à trancher | PROPN | — | 15 |  |  |  |  | Carlomannus 15 |  |
+| **Carlomannus** (LX-8, hors Vocabularium) | PROPN | — | 15 |  |  |  |  | Carlomannus 15 |  |
+| **Carmandus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Carmandus 1 |  |
 | **carmen** | NOUN | `L011702,L011703` | 83 | carmen 12 | carmen 14 |  | carmen 1 |  | carmen 56 |
 | **carmino** | VERB | `L011713,L011714` | 1 |  |  |  |  |  | carmino 1 |
 | **carnalis** | ADJ | `L011720` | 43 |  |  | carnalis 10 | carnalis 33 |  |  |
@@ -250,54 +281,65 @@
 | **carnis** | NOUN | `L011748` | 1 |  | carnis 1 |  |  |  |  |
 | **Carnutes** | NOUN | `L011762` | 6 |  |  | Carnutes 6 |  |  |  |
 | **caro** | NOUN | `L011764` | 352 |  | caro 2 | caro 116 | caro 233 |  | caro 1 |
-| *carofine* — à trancher | PROPN | — | 3 |  |  |  |  | Carofine 3 |  |
-| *carolus* — à trancher | PROPN | — | 223 |  |  |  |  | Carolus 221 | carolus 2 |
+| **Carofine** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Carofine 3 |  |
+| **Carolus** (LX-8, hors Vocabularium) | PROPN | — | 223 |  |  |  |  | Carolus 221 | carolus 2 |
 | **carpentarius** | NOUN | `L011781` | 1 |  |  |  | carpentarius 1 |  |  |
 | **carpo** | VERB | `L011800` | 13 | carpo 5 | carpo 4 | carpo 2 |  |  | carpo 2 |
 | **Carpus** | PROPN | `L011808,L011809` | 3 |  | Carpus 2 | Carpus 1 |  |  |  |
+| **carraricius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | carraricius 1 |  |
 | **carrus** | NOUN | `L011830` | 8 |  |  | carrus 8 |  |  |  |
-| *carsiana* — à trancher | PROPN | — | 2 |  |  |  |  | Carsiana 2 |  |
+| **Carsiana** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Carsiana 2 |  |
+| **carthaginensis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | carthaginensis 1 |
 | **Carthaginiensis** | ADJ | `L011848,L011849` | 1 |  | Carthaginiensis 1 |  |  |  |  |
 | **Carthago** | PROPN | `L011850,L011851` | 2 |  |  | Carthago 1 |  |  | carthago 1 |
 | **carus** | ADJ | `L011870` | 53 | carus 8 | carus 4 | carus 32 |  |  | carus 9 |
+| **Carusulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Carusulus 1 |  |
 | **caryota** | NOUN | `L011883` | 1 |  | caryota 1 |  |  |  |  |
 | **casa** | NOUN | `L011890` | 1616 | casa 1 | casa 1 |  |  | casa 1614 |  |
 | **casa** | PROPN | `L011890` | 2 |  |  |  |  | casa 2 |  |
-| *casalactium* — à trancher | PROPN | — | 2 |  |  |  |  | Casalactium 2 |  |
-| *casalinus* — à trancher | NOUN | — | 40 |  |  |  |  | casalinus 40 |  |
+| **Casalactium** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Casalactium 2 |  |
+| **casalina** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | casalina 1 |  |
+| **Casalinus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | casalinus 1 |  |
+| **casalinus** (LX-8, hors Vocabularium) | NOUN | — | 40 |  |  |  |  | casalinus 40 |  |
 | **casalis** | ADJ | `L011894` | 1 |  |  |  |  | casalis 1 |  |
 | **casalis** | PROPN | `L011894` | 10 |  |  |  |  | Casalis 10 |  |
 | **casarius** | ADJ | `L011902` | 2 |  |  |  |  | casarius 2 |  |
-| *cascium* — à trancher | PROPN | — | 4 |  |  |  |  | Cascium 4 |  |
+| **cascioli** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | cascioli 1 |
+| **Cascium** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Cascium 4 |  |
 | **casella** | NOUN | `L011912` | 19 |  |  |  |  | casella 19 |  |
+| **casentinensis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | casentinensis 1 |
 | **caseus** | NOUN | `L011916` | 7 |  | caseus 3 | caseus 2, caseum 1 | caseus 1 |  |  |
-| *casicula* — à trancher | PROPN | — | 2 |  |  |  |  | Casicula 2 |  |
-| *casiolus* — à trancher | PROPN | — | 2 |  |  |  |  | Casiolus 2 |  |
-| *casisi* — à trancher | PROPN | — | 2 |  |  |  |  | Casisi 2 |  |
+| **Casicula** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Casicula 2 |  |
+| **Casiolus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Casiolus 2 |  |
+| **Casisi** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Casisi 2 |  |
 | **Caspius** | ADJ | `L011945` | 1 | caspius 1 |  |  |  |  |  |
 | **Cassandra** | PROPN | `L011949` | 4 | cassandra 2 | Cassandra 2 |  |  |  |  |
 | **Cassiana** | PROPN | `L011961` | 2 |  |  |  |  | Cassiana 2 |  |
 | **Cassianum** | PROPN | `L011963` | 3 |  |  |  |  | Cassianum 3 |  |
 | **Cassianus** | ADJ | `L011964` | 1 |  |  | Cassianus 1 |  |  |  |
 | **Cassianus** | PROPN | `L011964` | 16 |  |  |  |  | Cassianus 16 |  |
-| *cassiaticum* — à trancher | PROPN | — | 2 |  |  |  |  | Cassiaticum 2 |  |
+| **Cassiaticum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cassiaticum 2 |  |
+| **Cassiolus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cassiolus 1 |  |
 | **cassis** | NOUN | `L011980` | 2 | cassis 2 |  |  |  |  |  |
 | **cassis** | PROPN | `L011980` | 1 |  |  |  |  | Cassis 1 |  |
-| *cassium* — à trancher | PROPN | — | 7 |  |  |  |  | Cassium 7 |  |
+| **Cassium** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Cassium 7 |  |
 | **Cassius** | ADJ | `L011986` | 3 |  | Cassius 1 | Cassius 2 |  |  |  |
 | **casso** | VERB | `L011988,L011989` | 4 |  |  |  | casso 4 |  |  |
-| *castaldulus* — à trancher | PROPN | — | 2 |  |  |  |  | Castaldulus 2 |  |
+| **Castaldulus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Castaldulus 2 |  |
 | **Castalia** | PROPN | `L011996` | 1 | castalia 1 |  |  |  |  |  |
 | **Castalius** | ADJ | `L011999` | 4 | castalius 2 |  |  |  |  | castalius 2 |
 | **castanea** | NOUN | `L012002` | 5 |  |  |  |  | castanea 5 |  |
-| *castanearius* — à trancher | ADJ | — | 3 |  |  |  |  | castanearius 3 |  |
-| *castaneolum* — à trancher | PROPN | — | 10 |  |  |  |  | Castaneolum 10 |  |
+| **castanearius** (LX-8, hors Vocabularium) | ADJ | — | 3 |  |  |  |  | castanearius 3 |  |
+| **Castaneolum** (LX-8, hors Vocabularium) | PROPN | — | 10 |  |  |  |  | Castaneolum 10 |  |
+| **Castanetulum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Castanetulum 1 |  |
 | **castanetum** | NOUN | `L012003` | 10 |  |  |  |  | castanetum 10 |  |
 | **caste** | ADV | `L012005` | 5 |  |  |  |  | caste 5 |  |
+| **Castella** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | castella 1 |
 | **castellanus** | ADJ | `L012008` | 1 |  |  |  |  |  | castellanus 1 |
-| *castellio* — à trancher | PROPN | — | 3 |  |  |  |  | Castellio 3 |  |
+| **Castellio** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Castellio 3 |  |
 | **castellum** | NOUN | `L012011` | 33 |  |  | castellum 33 |  |  |  |
 | **castellum** | PROPN | `L012011` | 5 |  |  |  |  | Castellum 3, castellum 2 |  |
+| **Casticus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Casticus 1 |  |  |  |
 | **castigatio** | NOUN | `L012021` | 3 |  |  | castigatio 3 |  |  |  |
 | **castigo** | VERB | `L012025` | 10 |  | castigo 1 | castigo 5 | castigo 3 |  | castigo 1 |
 | **castitas** | NOUN | `L012029` | 8 |  |  | castitas 3 | castitas 5 |  |  |
@@ -306,7 +348,7 @@
 | **castra** | NOUN | `L012040` | 185 | castra 4 | castra 3 | castra 173 |  |  | castra 5 |
 | **castratorius** | ADJ | `L012045` | 1 |  |  | castratorius 1 |  |  |  |
 | **castro** | VERB | `L012058` | 1 |  |  | castro 1 |  |  |  |
-| *castronouum* — à trancher | PROPN | — | 18 |  |  |  |  | Castronouum 18 |  |
+| **Castronovum** (LX-8, hors Vocabularium) | PROPN | — | 18 |  |  |  |  | Castronouum 18 |  |
 | **castrum** | NOUN | `L012059` | 9 |  | castrum 8 |  |  |  | castrum 1 |
 | **castrum** | PROPN | `L012059` | 1 |  |  |  |  | Castrum 1 |  |
 | **castus** | ADJ | `L012066` | 11 | castus 5 | castus 1 | castus 2 |  | castus 3 |  |
@@ -317,15 +359,18 @@
 | **casula** | NOUN | `L012075` | 3 |  | casula 3 |  |  |  |  |
 | **casula** | PROPN | `L012075` | 3 |  |  |  |  | Casula 3 |  |
 | **casus** | NOUN | `L012078` | 121 | casus 14 | casus 2 | casus 31 | casus 72 |  | casus 2 |
+| **Casusulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Casusulus 1 |  |
 | **cataclysmos** | NOUN | `L012099` | 1 |  |  |  |  |  | cataclysmos 1 |
+| **Catamantaloedes** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Catamantaloedes 1 |  |  |  |
+| **cataphaga** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | cataphaga 1 |  |  |  |  |
 | **catechumenus** | NOUN | `L012180` | 1 |  |  |  | catechumenus 1 |  |  |
-| *catecizo* — à trancher | VERB | — | 2 |  |  | catecizo 2 |  |  |  |
+| **catecizo** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  | catecizo 2 |  |  |  |
 | **categoricus** | ADJ | `L012182` | 1 |  |  |  | categoricus 1 |  |  |
 | **catellus** | NOUN | `L012185,L012186` | 4 |  | catella 2 | catellus 2 |  |  |  |
 | **catena** | NOUN | `L012187` | 23 | catena 7 | catena 2 | catena 14 |  |  |  |
 | **catenarius** | ADJ | `L012188` | 1 |  | catenarius 1 |  |  |  |  |
 | **catenatio** | NOUN | `L012191` | 1 |  | catenatio 1 |  |  |  |  |
-| *cateriana* — à trancher | PROPN | — | 2 |  |  |  |  | Cateriana 2 |  |
+| **Cateriana** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cateriana 2 |  |
 | **caterva** | NOUN | `L012196` | 6 | caterua 5 |  |  |  |  | caterua 1 |
 | **cathedra** | NOUN | `L012201` | 9 |  |  | cathedra 7 | cathedra 2 |  |  |
 | **catholicus** | ADJ | `L012214` | 42 |  |  |  | catholicus 42 |  |  |
@@ -337,6 +382,9 @@
 | **Catulus** | PROPN | `L012273` | 14 |  |  | Catulus 14 |  |  |  |
 | **catulus** | NOUN | `L012274` | 5 |  | catulus 4 |  | catulus 1 |  |  |
 | **Caturix** | NOUN | `L012278` | 1 |  |  | Caturiges 1 |  |  |  |
+| **Catuvolcus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Catuvolcus 1 |  |  |  |
+| **Cavalcantis** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | caualcantis 1 |
+| **cavallarius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Cauallarius 1 |  |
 | **Cavarinus** | PROPN | `L012286` | 1 |  |  | Cavarinus 1 |  |  |  |
 | **Caucasus** | PROPN | `L012296` | 3 | caucasus 1 |  |  |  |  | caucasus 2 |
 | **cauda** | NOUN | `L012302` | 19 | cauda 4 | cauda 3 | cauda 6 |  |  | cauda 6 |
@@ -350,23 +398,27 @@
 | **cavillor** | VERB | `L012345` | 1 |  |  | cavillor 1 |  |  |  |
 | **caulae** | NOUN | `L012350` | 1 |  |  |  |  |  | caulae 1 |
 | **caulis** | NOUN | `L012359` | 5 |  |  | caulis 5 |  |  |  |
+| **caunea** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | caunea 1 |  |  |  |  |
 | **cavo** | VERB | `L012372` | 2 |  |  | cavo 2 |  |  |  |
 | **cauponor** | VERB | `L012381` | 1 |  |  |  |  |  | cauponor 1 |
 | **caurus** | NOUN | `L012391` | 2 | caurus 1 |  | Caurus 1 |  |  |  |
 | **caurus** | PROPN | `L012391` | 2 | caurus 1 |  | Caurus 1 |  |  |  |
 | **causa** | NOUN | `L012392` | 1740 | causa 18 | causa 23 | causa 253 | causa 1324 | causa 47 | causa 75 |
 | **causa** | PROPN | `L012392` | 1 |  |  |  |  | causa 1 |  |
-| *causalitas* — à trancher | NOUN | — | 27 |  |  |  | causalitas 25 |  | causalitas 2 |
-| *causarus* — à trancher | PROPN | — | 5 |  |  |  |  | Causarus 5 |  |
+| **Causaldus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Causaldus 1 |  |
+| **causalitas** (LX-8, hors Vocabularium) | NOUN | — | 27 |  |  |  | causalitas 25 |  | causalitas 2 |
+| **Causarus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Causarus 5 |  |
 | **causatio** | NOUN | `L012402` | 8 |  |  | causatio 1 |  | causatio 7 |  |
 | **causativus** | ADJ | `L012404` | 2 |  |  |  | causatiuus 2 |  |  |
-| *causeradus* — à trancher | PROPN | — | 7 |  |  |  |  | Causeradus 7 |  |
-| *causeramus* — à trancher | PROPN | — | 21 |  |  |  |  | Causeramus 21 |  |
+| **Causeradus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Causeradus 7 |  |
+| **Causeramus** (LX-8, hors Vocabularium) | PROPN | — | 21 |  |  |  |  | Causeramus 21 |  |
 | **causidicus** | NOUN | `L012412` | 2 |  | causidicus 2 |  |  |  |  |
-| *causipertus* — à trancher | PROPN | — | 5 |  |  |  |  | Causipertus 5 |  |
-| *causo* — à trancher | VERB | — | 315 |  |  |  | causo 305 |  | causo 10 |
+| **Causipertulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Causipertulus 1 |  |
+| **Causipertus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Causipertus 5 |  |
+| **causo** (LX-8, hors Vocabularium) | VERB | — | 315 |  |  |  | causo 305 |  | causo 10 |
 | **causor** | VERB | `L012415` | 19 |  |  | causor 1 |  | causor 16 | causor 2 |
-| *causualdus* — à trancher | PROPN | — | 7 |  |  |  |  | Causualdus 7 |  |
+| **Causualdus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Causualdus 7 |  |
+| **Causulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Causulus 1 |  |
 | **caute** | ADV | `L012423` | 2 |  |  | caute 2 |  |  |  |
 | **cautela** | NOUN | `L012424` | 2 |  |  |  | cautela 1 |  | cautela 1 |
 | **cauter** | NOUN | `L012426` | 2 |  |  | cauter 2 |  |  |  |
@@ -375,10 +427,13 @@
 | **cautus** | ADJ | `L012440` | 1 |  |  | cautus 1 |  |  |  |
 | **cavum** | NOUN | `L012441` | 1 | cauum 1 |  |  |  |  |  |
 | **cavus** | ADJ | `L012442` | 12 | cauus 4 | cavus 5 | cavus 1 |  | Cauus 1 | cauus 1 |
+| **cccc** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  | CCCC 1 |  |  |  |
 | **CCCLX** | NUM | — | 1 |  |  | CCCLX 1 |  |  |  |
+| **cci** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  | CCIↃↃ 1 |  |  |  |
 | **cedo** | VERB | `L012469,L012470` | 75 | cedo 20 | cedo 12 | cedo 17 | cedo 18 | cedo 1 | cedo 7 |
 | **Cedron** | PROPN | `L012477` | 1 |  |  | Cedron 1 |  |  |  |
 | **cedrus** | NOUN | `L012481` | 2 |  |  | cedrus 2 |  |  |  |
+| **cedula** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | cedula 1 |
 | **celator** | NOUN | `L012496` | 1 |  |  |  |  |  | celator 1 |
 | **celeber** | ADJ | `L012499` | 6 |  | celeber 4 |  | celeber 1 |  | celeber 1 |
 | **celebratio** | NOUN | `L012502` | 2 |  |  | celebratio 1 | celebratio 1 |  |  |
@@ -388,21 +443,24 @@
 | **celer** | ADV | `L012519` | 2 |  | celer 2 |  |  |  |  |
 | **celeritas** | NOUN | `L012527` | 24 |  | celeritas 1 | celeritas 20 | celeritas 1 |  | celeritas 2 |
 | **celeriter** | ADV | `L012528` | 46 |  |  | celeriter 44 |  | celeriter 1 | celeriter 1 |
-| *celestis* — à trancher | ADJ | — | 17 |  |  |  |  |  | celestis 17 |
+| **celestis** (LX-8, hors Vocabularium) | ADJ | — | 17 |  |  |  |  |  | celestis 17 |
 | **cella** | NOUN | `L012543` | 10 |  | cella 2 | cella 8 |  |  |  |
 | **cella** | PROPN | `L012543` | 3 |  |  |  |  | Cella 3 |  |
 | **cellarium** | NOUN | `L012550` | 1 |  |  | cellarium 1 |  |  |  |
 | **cellula** | NOUN | `L012557` | 1 |  |  |  | cellula 1 |  |  |
+| **Cellulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cellulus 1 |  |
 | **celo** | VERB | `L012560` | 9 | celo 2 | celo 3 | celo 4 |  |  |  |
 | **celsitudo** | NOUN | `L012572` | 4 |  |  |  |  | celsitudo 1 | celsitudo 3 |
+| **Celsula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Celsula 1 |  |
 | **Celsus** | PROPN | `L012573` | 15 |  |  |  |  | Celsus 15 |  |
 | **celsus** | ADJ | `L012574` | 12 | celsus 5 | celsus 3 | celsus 1 |  |  | celsus 3 |
 | **Celta** | NOUN | `L012575` | 1 |  |  | Celtae 1 |  |  |  |
 | **cena** | NOUN | `L012595` | 40 |  | cena 6 | cena 15 | coena 5 | cena 12 | cena 2 |
 | **cenaculum** | NOUN | `L012605` | 7 |  |  | cenaculum 7 |  |  |  |
+| **cenam** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | cenam 1 |
 | **cenatio** | NOUN | `L012614` | 2 |  | cenatio 2 |  |  |  |  |
 | **Cenchreae** | PROPN | `L012622` | 1 |  |  | Cenchreae 1 |  |  |  |
-| *cenith* — à trancher | NOUN | — | 2 |  |  |  |  |  | cenith 2 |
+| **cenith** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  |  | cenith 2 |
 | **ceno** | VERB | `L012637` | 16 |  | ceno 5 | ceno 11 |  |  |  |
 | **censeo** | VERB | `L012647,L012648` | 32 |  | censeo 4 | censeo 20 | censeo 3 |  | censeo 5 |
 | **censor** | NOUN | `L012652` | 10 |  | censor 1 | censor 8 |  |  | censor 1 |
@@ -410,15 +468,17 @@
 | **census** | NOUN | `L012662` | 340 |  | census 1 | census 6 |  | census 332 | census 1 |
 | **Centaurus** | PROPN | `L012670` | 2 | centaurus 2 |  |  |  |  |  |
 | **centeni** | ADJ | `L012675` | 1 |  |  | centeni 1 |  |  |  |
-| *centensimus* — à trancher | ADJ | — | 6 |  |  | cente(n)simus 6 |  |  |  |
+| **centensimus** (LX-8, hors Vocabularium) | ADJ | — | 6 |  |  | cente(n)simus 6 |  |  |  |
 | **centenus** | ADJ | `L012680` | 3 | centenus 3 |  |  |  |  |  |
 | **centesima** | NOUN | `L012681` | 1 |  |  | centesima 1 |  |  |  |
 | **centesimus** | ADJ | `L012684` | 2 |  |  | centesimus 2 |  |  |  |
 | **centiens** | ADV | `L012686` | 4 |  | centiens 2 | centiens 2 |  |  |  |
-| *centiloquium* — à trancher | NOUN | — | 3 |  |  |  | centiloquium 3 |  |  |
+| **centiloquium** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  | centiloquium 3 |  |  |
+| **Centius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Centius 1 |  |
 | **centralis** | ADJ | `L012711` | 4 |  |  |  |  |  | centralis 4 |
 | **Centro** | NOUN | `L012715` | 1 |  |  | Ceutrones 1 |  |  |  |
 | **centrum** | NOUN | `L012717` | 35 |  |  |  | centrum 5 |  | centrum 30 |
+| **Centulaticum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Centulaticum 1 |  |
 | **centum** | NUM | `L012718` | 87 | centum 2 | centum 6 | centum 27 | centum 2 | centum 48 | centum 2 |
 | **centumviri** | NOUN | `L012728` | 1 |  | centumviri 1 |  |  |  |  |
 | **centuplum** | NOUN | `L012738` | 1 |  |  | centuplum 1 |  |  |  |
@@ -428,30 +488,42 @@
 | **cenula** | NOUN | `L012756` | 1 |  |  |  |  |  | cenula 1 |
 | **Ceos** | PROPN | `L012758` | 1 |  |  | Ceos 1 |  |  |  |
 | **Cephalus** | PROPN | `L012782` | 1 |  |  | Cephalus 1 |  |  |  |
-| *cephas* — à trancher | PROPN | — | 7 |  |  | Cephas 7 |  |  |  |
+| **Cephas** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  | Cephas 7 |  |  |  |
+| **cephisidas** (LX-8, hors Vocabularium) | ADJ | — | 1 |  | Cephisidas 1 |  |  |  |  |
 | **cera** | NOUN | `L012817` | 13 |  | cera 1 | cera 2 | cera 6 | cera 3 | cera 1 |
 | **Ceramicus** | PROPN | `L012821` | 1 |  |  | Ceramicus 1 |  |  |  |
 | **cerasinus** | ADJ | `L012831` | 2 |  | cerasinus 2 |  |  |  |  |
 | **cerasus** | NOUN | `L012837` | 1 |  |  | cerasus 1 |  |  |  |
 | **ceratum** | NOUN | `L012848` | 1 |  |  | cerotum 1 |  |  |  |
 | **Ceraunii** | PROPN | `L012854` | 1 |  | Ceraunia 1 |  |  |  |  |
-| *cerbarium* — à trancher | PROPN | — | 2 |  |  |  |  | Cerbarium 2 |  |
+| **Cerbaria** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cerbaria 1 |  |
+| **Cerbarium** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cerbarium 2 |  |
 | **Cerberus** | PROPN | `L012866` | 5 | cerberus 5 |  |  |  |  |  |
-| *cerbonius* — à trancher | PROPN | — | 17 |  |  |  |  | Cerbonius 17 |  |
+| **Cerbonius** (LX-8, hors Vocabularium) | PROPN | — | 17 |  |  |  |  | Cerbonius 17 |  |
+| **cerchio** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | cerchio 1 |
+| **cerdonianus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | cerdonianus 1 |  |  |
 | **Cerealia** | NOUN | `L012894` | 2 |  |  | Cerialia 2 |  |  |  |
 | **cerebrum** | NOUN | `L012902` | 5 | cerebrum 2 | cerebrum 2 |  | cerebrum 1 |  |  |
 | **Ceres** | PROPN | `L012906` | 6 | ceres 6 |  |  |  |  |  |
 | **ceria** | NOUN | `L012911` | 2 |  |  |  |  | cerea 2 |  |
+| **Cerilianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cerilianum 1 |  |
+| **Ceriniana** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ceriniana 1 |  |
+| **cerinthianus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | cerinthianus 1 |  |  |
 | **Cerinthus** | PROPN | `L012921` | 3 |  |  |  | cerinthus 3 |  |  |
+| **Ceritulum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ceritulum 1 |  |
+| **Cermalus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Cermalus 1 |  |  |  |
 | **cerno** | VERB | `L012935` | 40 | cerno 7 | cerno 5 | cerno 20 | cerno 1 |  | cerno 7 |
-| *cerpetum* — à trancher | PROPN | — | 2 |  |  |  |  | Cerpetum 2 |  |
+| **Cerpetum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cerpetum 2 |  |
+| **cerretum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | cerretum 1 |  |
 | **cerrus** | NOUN | `L012972` | 1 |  |  | cerrus 1 |  |  |  |
 | **certamen** | NOUN | `L012974` | 14 | certamen 1 | certamen 3 | certamen 2 | certamen 1 | certamen 1 | certamen 6 |
 | **certatim** | ADV | `L012976` | 1 |  | certatim 1 |  |  |  |  |
 | **certatio** | NOUN | `L012977` | 1 |  | certatio 1 |  |  |  |  |
 | **certe** | ADJ | `L012982` | 1 |  |  |  |  | certe 1 |  |
 | **certe** | ADV | `L012982` | 52 | certe 2 |  | certe 43 | certe 2 | certe 4 | certe 1 |
+| **certificatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | certificatio 1 |  |  |
 | **certifico** | VERB | `L012984` | 2 |  |  |  | certifico 2 |  |  |
+| **certitudinaliter** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  | certitudinaliter 1 |  |  |
 | **certitudo** | NOUN | `L012991` | 41 |  |  |  | certitudo 35 |  | certitudo 6 |
 | **certo** | ADV | `L012993` | 7 |  |  | certo 7 |  |  |  |
 | **certo** | VERB | `L012992` | 17 | certo 2 | certo 3 | certo 4 | certo 2 | certo 2 | certo 4 |
@@ -462,12 +534,15 @@
 | **cerva** | NOUN | `L012998` | 2 | cerua 1 | cerva 1 |  |  |  |  |
 | **cervical** | NOUN | `L013004` | 1 |  |  | cervical 1 |  |  |  |
 | **cervix** | NOUN | `L013013` | 21 | ceruix 11 | cervix 5 | cervix 3 |  |  | ceruix 2 |
-| *cerulianum* — à trancher | PROPN | — | 3 |  |  |  |  | Cerulianum 3 |  |
+| **Cerulianum** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Cerulianum 3 |  |
 | **cervus** | NOUN | `L013022` | 9 | ceruus 3 | cervus 4 | cervus 2 |  |  |  |
+| **ces** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | ces 1 |
+| **cespito** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | cespito 1 |
 | **cessatio** | NOUN | `L013028` | 1 |  |  |  | cessatio 1 |  |  |
 | **cesso** | VERB | `L013037` | 71 | cesso 12 | cesso 5 | cesso 18 | cesso 33 |  | cesso 3 |
 | **Cestius** | PROPN | `L013042` | 1 |  |  | Cestius 1 |  |  |  |
-| *ceteri* — à trancher | NOUN | — | 2 | ceteri 2 |  |  |  |  |  |
+| **ceter** (LX-8, hors Vocabularium) | ADV | — | 1 |  | ceter 1 |  |  |  |  |
+| **ceteri** (LX-8, hors Vocabularium) | NOUN | — | 2 | ceteri 2 |  |  |  |  |  |
 | **ceteroqui** | ADV | `L013059` | 1 |  |  | ceteroqui 1 |  |  |  |
 | **ceterum** | ADV | `L013061` | 14 | ceterum 7 | ceterum 6 |  | ceterum 1 |  |  |
 | **ceterum** | NOUN | `L013061` | 4 |  | ceterum 3 | ceterum 1 |  |  |  |
@@ -478,79 +553,108 @@
 | **cetus** | NOUN | `L013072` | 1 |  |  | cetus 1 |  |  |  |
 | **ceu** | SCONJ | `L013073` | 8 |  |  |  |  |  | ceu 8 |
 | **Ceyx** | PROPN | `L013079` | 1 | ceyx 1 |  |  |  |  |  |
-| *ch* — à trancher | X | — | 5 |  |  |  |  |  | ch 5 |
+| **ch** (LX-8, hors Vocabularium) | X | — | 5 |  |  |  |  |  | ch 5 |
 | **Chaerippus** | PROPN | `L013090` | 2 |  |  | Chaerippus 2 |  |  |  |
 | **Chalcedon** | PROPN | `L013114` | 1 | calchedon 1 |  |  |  |  |  |
 | **Chaldaeus** | NOUN | `L013142` | 1 |  |  | Chaldaei 1 |  |  |  |
 | **chamaeleon** | NOUN | `L013162` | 1 |  |  |  | chamaeleon 1 |  |  |
 | **Chamavus** | NOUN | `L013179` | 2 | chamaui 2 |  |  |  |  |  |
 | **Chanaan** | PROPN | `L013187` | 1 |  |  | Chanaan 1 |  |  |  |
+| **chananeus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | chananeus 1 |  |  |  |
 | **Chaonius** | ADJ | `L013200` | 2 | chaonius 1 | Chaonius 1 |  |  |  |  |
 | **Chaos** | NOUN | `L013201` | 6 | chaos 6 |  |  |  |  |  |
 | **character** | NOUN | `L013211` | 22 |  | caracter 2 | caracter 7, character 1 | character 12 |  |  |
+| **Charcinus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Charcinus 1 |  |
 | **charisma** | NOUN | `L013236` | 1 |  |  | charisma 1 |  |  |  |
 | **Charon** | PROPN | `L013252` | 2 | charon 1 | Charon 1 |  |  |  |  |
-| *charra* — à trancher | PROPN | — | 2 |  |  | Charra 2 |  |  |  |
+| **Charra** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Charra 2 |  |  |  |
 | **charta** | NOUN | `L013258` | 4 |  |  | charta 2 |  | charta 2 |  |
 | **chartula** | NOUN | `L013273` | 1422 |  |  |  |  | chartula 1421 | chartula 1 |
 | **chasma** | NOUN | `L013278` | 1 |  |  | chasma 1 |  |  |  |
 | **Chattus** | NOUN | `L013284` | 12 | chatti 12 |  |  |  |  |  |
 | **Chaucus** | NOUN | — | 3 | chauci 3 |  |  |  |  |  |
-| *che* — à trancher | X | — | 20 |  |  |  |  |  | che 20 |
-| *cheifridus* — à trancher | PROPN | — | 5 |  |  |  |  | Cheifridus 5 |  |
-| *cheipulus* — à trancher | PROPN | — | 2 |  |  |  |  | Cheipulus 2 |  |
+| **che** (LX-8, hors Vocabularium) | X | — | 20 |  |  |  |  |  | che 20 |
+| **Cheideradus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cheideradus 1 |  |
+| **Cheifridus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Cheifridus 5 |  |
+| **Cheipertus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cheipertus 1 |  |
+| **Cheipulus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cheipulus 2 |  |
+| **Cheiulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cheiulus 1 |  |
 | **chelys** | NOUN | `L013309` | 3 | chelys 2 |  |  |  |  | chelys 1 |
 | **Cherronesus** | PROPN | `L013327` | 1 |  |  | Chersonesus 1 |  |  |  |
 | **Cherub** | NOUN | `L013335` | 2 |  |  |  | cherub 2 |  |  |
 | **Cheruscus** | NOUN | `L013336` | 4 | cherusci 3 |  | Cherusci 1 |  |  |  |
+| **chesto** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | chesto 1 |
+| **chiangesse** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | chiangesse 1 |
+| **chignamente** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | chignamente 1 |
 | **Chii** | PROPN | `L013343` | 1 |  |  | Chius 1 |  |  |  |
-| *chiliasta* — à trancher | NOUN | — | 2 |  |  |  | chiliasta 2 |  |  |
+| **chiliasta** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | chiliasta 2 |  |  |
 | **chirographum** | NOUN | `L013380` | 2 |  |  | chirographus 1, chirographum 1 |  |  |  |
 | **Chiron** | PROPN | `L013382` | 2 | chiron 1 |  |  |  |  | chiron 1 |
 | **chirurgia** | NOUN | `L013392` | 1 |  |  | chirurgia 1 |  |  |  |
+| **Chiseratus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Chiseratus 1 |  |
 | **Chius** | ADJ | `L013399` | 1 |  | Chius 1 |  |  |  |  |
 | **chlamys** | NOUN | `L013406` | 2 |  |  | clamys 2 |  |  |  |
 | **Chloe** | PROPN | `L013410` | 1 |  |  | Chloe 1 |  |  |  |
+| **Cho** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Cho 1 |  |  |  |
 | **cholericus** | ADJ | `L013443` | 2 |  |  |  | cholericus 2 |  |  |
 | **chorda** | NOUN | `L013460` | 2 | chorda 1 | corda 1 |  |  |  |  |
 | **chorus** | NOUN | `L013487` | 11 | chorus 5 | chorus 3 | chorus 3 |  |  |  |
 | **Chremes** | PROPN | `L013489` | 2 |  |  | Chremes 1 |  |  | chremes 1 |
 | **chrisma** | NOUN | `L013497` | 8 |  |  |  | chrisma 8 |  |  |
+| **Christianulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Christianulus 1 |  |
 | **Christianus** | ADJ | `L013505` | 31 |  |  | Christianus 2 | christianus 24 |  | christianus 5 |
 | **Christianus** | PROPN | `L013505` | 85 |  |  |  |  | Christianus 85 |  |
-| *christina* — à trancher | PROPN | — | 7 |  |  |  |  | Christina 7 |  |
-| *christinus* — à trancher | PROPN | — | 6 |  |  |  |  | Christinus 6 |  |
-| *christofanus* — à trancher | PROPN | — | 2 |  |  |  |  | Christofanus 2 |  |
-| *christofaris* — à trancher | PROPN | — | 3 |  |  |  |  | Christofaris 3 |  |
-| *christoforus* — à trancher | PROPN | — | 3 |  |  |  |  | Christoforus 3 |  |
+| **Christina** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Christina 7 |  |
+| **Christinus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Christinus 6 |  |
+| **Christofalus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Christofalus 1 |  |
+| **Christofanus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Christofanus 2 |  |
+| **Christofaris** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Christofaris 3 |  |
+| **Christoforus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Christoforus 3 |  |
 | **Christus** | NOUN | `L013512` | 12 |  |  |  | christus 12 |  |  |
 | **Christus** | PROPN | `L013512` | 669 |  |  | Christus 409 |  | Christus 186 | christus 74 |
 | **christus** | ADJ | `L013513` | 760 |  |  |  | christus 760 |  |  |
+| **Chrysanthus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  | Chrysanthus 1 |  |  |  |  |
 | **Chrysippus** | PROPN | `L013551` | 2 |  |  |  |  |  | chrysippus 2 |
-| *chunulus* — à trancher | PROPN | — | 5 |  |  |  |  | Chunulus 5 |  |
+| **chrysolitus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | chrysolitus 1 |  |  |  |
+| **chrysoprassus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | chrysoprassus 1 |  |  |  |
+| **Chunamundus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Chunamundus 1 |  |
+| **Chunula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Chunula 1 |  |
+| **Chunulus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Chunulus 5 |  |
+| **Chuza** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Chuza 1 |  |  |  |
 | **cibaria** | NOUN | `L013615` | 1 |  | cibaria 1 |  |  |  |  |
 | **cibarium** | NOUN | `L013616` | 4 |  |  | cibarium 4 |  |  |  |
 | **cibo** | VERB | `L013623` | 2 |  |  | cibo 1 | cibo 1 |  |  |
+| **Cibola** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cibola 1 |  |
 | **cibus** | NOUN | `L013630` | 137 | cibus 4 | cibus 5 | cibus 27 | cibus 101 |  |  |
 | **Cibyrata** | ADJ | `L013633` | 1 |  |  | Cibyrata 1 |  |  |  |
 | **Cibyrata** | NOUN | `L013633` | 1 |  |  | Cibyrata 1 |  |  |  |
 | **Cibyraticus** | ADJ | `L013635` | 1 |  |  | Cibyraticus 1 |  |  |  |
 | **cicada** | NOUN | `L013637` | 1 |  | cicada 1 |  |  |  |  |
+| **Cicala** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cicala 1 |  |
 | **cicaro** | NOUN | `L013639` | 2 |  | cicaro 2 |  |  |  |  |
 | **cicer** | NOUN | `L013647` | 1 |  |  | cicer 1 |  |  |  |
 | **cicercula** | NOUN | `L013650` | 2 |  |  | cicercula 2 |  |  |  |
+| **Cicerianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cicerianum 1 |  |
 | **Cicero** | NOUN | `L013653` | 1 |  |  | Cicero 1 |  |  |  |
 | **Cicero** | PROPN | `L013653` | 32 |  | Cicero 9 | Cicero 19 |  |  | cicero 4 |
+| **Cichus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cichus 1 |  |
+| **Cicianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cicianum 1 |  |
+| **Cicilia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Cicilia 1 |  |  |  |
+| **Cicina** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cicina 1 |  |
 | **ciconia** | NOUN | `L013669` | 3 |  | ciconia 3 |  |  |  |  |
-| *ciculus* — à trancher | PROPN | — | 2 |  |  |  |  | Ciculus 2 |  |
-| *cielo* — à trancher | X | — | 2 |  |  |  |  |  | cielo 2 |
+| **Ciculus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Ciculus 2 |  |
+| **cielo** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | cielo 2 |
 | **cieo** | ADV | `L013684` | 4 |  | cieo 4 |  |  |  |  |
 | **cieo** | VERB | `L013684` | 9 | cieo 5 | cieo 2 |  |  |  | cieo 2 |
+| **Cieppetum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cieppetum 1 |  |
+| **Cilianus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cilianus 1 |  |
 | **Cilicia** | PROPN | `L013695` | 20 |  |  | Cilicia 20 |  |  |  |
 | **cilicinus** | ADJ | `L013698` | 1 |  |  | cilicinus 1 |  |  |  |
 | **cilicium** | NOUN | `L013700` | 2 |  |  | cilicium 2 |  |  |  |
+| **Cillulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cillulus 1 |  |
 | **cillus** | PROPN | `L013719` | 5 |  |  |  |  | Cillus 5 |  |
 | **Cimber** | NOUN | `L013728,L013729` | 6 | cimbri 2 |  | Cimbri 4 |  |  |  |
+| **Cimberius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Cimberius 1 |  |  |  |
 | **Cimbricus** | ADJ | `L013733` | 1 |  | Cimbricus 1 |  |  |  |  |
 | **cimex** | NOUN | `L013739` | 1 |  |  | cimex 1 |  |  |  |
 | **Cincinnatus** | PROPN | `L013776` | 2 |  |  |  |  |  | cincinnatus 2 |
@@ -563,8 +667,12 @@
 | **cinifes** | NOUN | `L013815` | 1 |  |  |  |  |  | sciniphes 1 |
 | **cinis** | NOUN | `L013818` | 26 | cinis 6 | cinis 1 | cinis 14 | cinis 5 |  |  |
 | **cinnamomum** | NOUN | `L013832` | 2 | cinnamum 1 |  | cinnamomum 1 |  |  |  |
+| **cinneus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | cinneus 1 |  |  |  |
 | **Cinyras** | PROPN | `L013844` | 1 |  |  |  |  |  | cinyras 1 |
-| *ciprianum* — à trancher | PROPN | — | 9 |  |  |  |  | Ciprianum 9 |  |
+| **cio** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | cio 1 |
+| **Ciolus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | ciolus 1 |
+| **Ciprianum** (LX-8, hors Vocabularium) | PROPN | — | 9 |  |  |  |  | Ciprianum 9 |  |
+| **Ciprianus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ciprianus 1 |  |
 | **circa** | ADP | `L013855` | 339 | circa 7 | circa 6 | circa 52 | circa 228 | circa 6 | circa 40 |
 | **circa** | ADV | `L013855` | 9 | circa 3 | circa 1 | circa 4 | circa 1 |  |  |
 | **circa** | SCONJ | `L013855` | 2 |  |  |  | circa 2 |  |  |
@@ -575,9 +683,10 @@
 | **circitor** | NOUN | `L013881` | 1 |  | circumitor 1 |  |  |  |  |
 | **circuitus** | NOUN | `L013889` | 14 |  |  | circuitus 14 |  |  |  |
 | **circularis** | ADJ | `L013891` | 11 |  |  |  | circularis 6 |  | circularis 5 |
-| *circulariter* — à trancher | ADV | — | 4 |  |  |  | circulariter 3 |  | circulariter 1 |
+| **circulariter** (LX-8, hors Vocabularium) | ADV | — | 4 |  |  |  | circulariter 3 |  | circulariter 1 |
 | **circulatio** | NOUN | `L013893` | 12 |  |  |  | circulatio 10 |  | circulatio 2 |
 | **circulator** | NOUN | `L013894` | 1 |  | circulator 1 |  |  |  |  |
+| **Circuletum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Circuletum 1 |  |
 | **circulum** | NOUN | `L013901` | 1 |  |  |  |  |  | circulum 1 |
 | **circulus** | NOUN | `L013902` | 31 |  | circulus 3 | circulus 1 | circulus 15 | circulus 5 | circulus 7 |
 | **circum** | ADP | `L013903` | 12 |  | circum 3 | circum 8 |  | circum 1 |  |
@@ -620,16 +729,19 @@
 | **circumvectio** | NOUN | `L014199` | 1 |  |  | circumvectio 1 |  |  |  |
 | **circumvenio** | VERB | `L014204` | 24 |  | circumvenio 2 | circumvenio 22 |  |  |  |
 | **circus** | NOUN | `L014226` | 1 |  |  | circus 1 |  |  |  |
+| **Ciriciulum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ciriciulum 1 |  |
 | **Cirrhaeus** | ADJ | `L014233` | 1 | cirrhaeus 1 |  |  |  |  |  |
+| **Cirus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | cirus 1 |
 | **cis** | ADP | `L014241` | 2 |  |  | cis 2 |  |  |  |
 | **cis** | PROPN | `L014241` | 1 |  |  | Cis 1 |  |  |  |
 | **Cisalpinus** | ADJ | `L014242` | 1 |  |  | Cisalpinus 1 |  |  |  |
-| *cisiana* — à trancher | PROPN | — | 2 |  |  |  |  | Cisiana 2 |  |
+| **cisanus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Cisanus 1 |  |
+| **Cisiana** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cisiana 2 |  |
 | **Cisrhenanus** | ADJ | `L014259` | 1 |  |  | Cisrhenanus 1 |  |  |  |
 | **cisterna** | ADJ | `L014283` | 1 |  |  | cisterna 1 |  |  |  |
 | **cisterna** | NOUN | `L014283` | 5 |  | cisterna 1 | cisterna 3 | cisterna 1 |  |  |
 | **cistophorus** | NOUN | `L014290` | 2 |  |  | cistophorus 2 |  |  |  |
-| *cita* — à trancher | X | — | 2 |  |  |  |  |  | cita 2 |
+| **cita** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | cita 2 |
 | **citatus** | ADJ | `L014296` | 7 | citatus 7 |  |  |  |  |  |
 | **citer** | ADJ | `L014298` | 1 |  |  |  | citer 1 |  |  |
 | **citer** | ADP | `L014298` | 1 |  | citer 1 |  |  |  |  |
@@ -642,16 +754,19 @@
 | **cito** | VERB | `L014322` | 5 | cito 1 |  | cito 3 | cito 1 |  |  |
 | **citra** | ADP | `L014326` | 11 | citra 2 |  | citra 5 |  |  | citra 4 |
 | **citrago** | NOUN | `L014327` | 1 |  |  | citreago 1 |  |  |  |
+| **citrinum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | citrinum 1 |
+| **citrinus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | citrinus 1 |  |  |
 | **citro** | ADV | `L014338` | 2 |  |  | citro 2 |  |  |  |
 | **citus** | ADJ | `L014344` | 4 | citus 4 |  |  |  |  |  |
-| *ciucculus* — à trancher | PROPN | — | 2 |  |  |  |  | Ciucculus 2 |  |
+| **Ciucculus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Ciucculus 2 |  |
+| **civico** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | ciuico 1 |
 | **Civilis** | NOUN | `L014349` | 2 |  | civilis 1 |  | ciuilis 1 |  |  |
 | **civilis** | ADJ | `L014350` | 30 | ciuilis 3 | civilis 3 | civilis 8 | ciuilis 12 |  | ciuilis 4 |
 | **civilitas** | NOUN | `L014351` | 12 |  |  |  |  |  | ciuilitas 12 |
 | **civiliter** | ADV | `L014352` | 1 |  |  |  |  |  | ciuiliter 1 |
 | **civis** | NOUN | `L014354` | 75 | ciuis 9 | civis 17 | civis 30 | ciuis 3 | ciuis 3 | ciuis 13 |
 | **civitas** | NOUN | `L014355` | 564 | ciuitas 15 | civitas 23 | civitas 280 | ciuitas 34 | ciuitas 185 | ciuitas 27 |
-| *ciumpica* — à trancher | PROPN | — | 2 |  |  |  |  | Ciumpica 2 |  |
+| **Ciumpica** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Ciumpica 2 |  |
 | **clades** | NOUN | `L014365` | 15 | clades 12 | clades 3 |  |  |  |  |
 | **clam** | ADV | `L014369` | 5 |  | clam 1 | clam 4 |  |  |  |
 | **clamito** | VERB | `L014375` | 2 |  | clamito 1 | clamito 1 |  |  |  |
@@ -664,16 +779,17 @@
 | **claresco** | VERB | `L014402` | 3 | claresco 2 |  | claresco 1 |  |  |  |
 | **clarificatio** | NOUN | `L014405` | 1 |  |  |  | clarificatio 1 |  |  |
 | **clarifico** | VERB | `L014406` | 34 |  |  | clarifico 21 | clarifico 13 |  |  |
-| *clarissimus* — à trancher | PROPN | — | 2 |  |  |  |  | Clarissimus 2 |  |
+| **Clarissimus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Clarissimus 2 |  |
 | **claritas** | NOUN | `L014416` | 46 | claritas 1 | claritas 1 | claritas 17 | claritas 27 |  |  |
 | **Claros** | PROPN | `L014425` | 1 |  | Claros 1 |  |  |  |  |
 | **Clarus** | NOUN | `L014426` | 1 |  |  |  | clarus 1 |  |  |
 | **clarus** | ADJ | `L014427` | 37 | clarus 16 | clarus 8 | clarus 8 | clarus 4 | clarus 1 |  |
+| **clarzir** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | clarzir 1 |
 | **classicum** | NOUN | `L014434` | 1 | classicum 1 |  |  |  |  |  |
 | **classis** | NOUN | `L014437` | 27 | classis 14 | classis 2 | classis 10 |  |  | classis 1 |
-| *classus* — à trancher | NOUN | — | 7 |  |  |  |  | classus 7 |  |
+| **classus** (LX-8, hors Vocabularium) | NOUN | — | 7 |  |  |  |  | classus 7 |  |
 | **clava** | NOUN | `L014444` | 3 | claua 3 |  |  |  |  |  |
-| *clauaca* — à trancher | NOUN | — | 2 |  |  |  |  | clauaca 2 |  |
+| **clavaca** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | clauaca 2 |  |
 | **Claudia** | PROPN | `L014452` | 1 |  |  | Claudia 1 |  |  |  |
 | **claudicatio** | NOUN | `L014458` | 7 |  |  |  | claudicatio 7 |  |  |
 | **claudico** | VERB | `L014459` | 2 |  |  |  | claudico 2 |  |  |
@@ -685,24 +801,29 @@
 | **clavis** | NOUN | `L014481` | 29 |  | clavis 1 | clavis 6 | clauis 17 |  | clauis 5 |
 | **claustra** | NOUN | `L014488` | 3 | claustrum 3 |  |  |  |  |  |
 | **clausula** | NOUN | `L014493` | 1 |  |  |  |  |  | clausula 1 |
+| **clausulo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | clausulo 1 |
 | **clausum** | NOUN | `L014494` | 9 |  |  |  |  | clausum 9 |  |
 | **clausura** | NOUN | `L014495` | 18 |  |  |  |  | clausura 18 |  |
 | **clausura** | PROPN | `L014495` | 1 |  |  |  |  | clausura 1 |  |
 | **clavus** | NOUN | `L014501` | 7 |  |  | clavus 6 | clauus 1 |  |  |
+| **Clefus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Clefus 1 |  |
+| **Clelia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | clelia 1 |
 | **Clemens** | PROPN | `L014518` | 2 |  |  | Clemens 1 |  |  | clemens 1 |
 | **clemens** | ADJ | `L014519` | 17 |  |  | clemens 8 | clemens 2 | clemens 3 | clemens 4 |
 | **clementer** | ADV | `L014520` | 3 | clementer 2 |  | clementer 1 |  |  |  |
 | **clementia** | NOUN | `L014521` | 85 |  |  | clementia 7 | clementia 1 | clementia 74 | clementia 3 |
 | **Cleombrotus** | PROPN | `L014528` | 1 |  |  | Cleombrotus 1 |  |  |  |
 | **Cleonaeus** | ADJ | `L014533` | 1 | cleonaeus 1 |  |  |  |  |  |
+| **Cleopa** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Cleopa 1 |  |  |  |
+| **Cleopas** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Cleopas 1 |  |  |  |
 | **Cleopatra** | PROPN | `L014538` | 1 |  | Cleopatra 1 |  |  |  |  |
 | **clericus** | NOUN | `L014553` | 934 |  |  |  | clericus 1 | clericus 931 | clericus 2 |
 | **clerus** | NOUN | `L014555` | 8 |  |  |  |  | clerus 6 | clerus 2 |
 | **clibanus** | NOUN | `L014568` | 3 |  | clibanus 1 | clibanus 2 |  |  |  |
 | **cliens** | NOUN | `L014573` | 11 |  | cliens 2 | cliens 9 |  |  |  |
 | **clientela** | NOUN | `L014575` | 4 |  |  | clientela 4 |  |  |  |
-| *clifferadus* — à trancher | PROPN | — | 4 |  |  |  |  | Clifferadus 4 |  |
-| *cliffus* — à trancher | PROPN | — | 19 |  |  |  |  | Cliffus 19 |  |
+| **Clifferadus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Clifferadus 4 |  |
+| **Cliffus** (LX-8, hors Vocabularium) | PROPN | — | 19 |  |  |  |  | Cliffus 19 |  |
 | **clima** | NOUN | `L014578` | 4 |  |  |  |  |  | clima 4 |
 | **clipeus** | NOUN | `L014606` | 4 | clipeus 2 |  |  |  |  | clipeus 2 |
 | **clitellae** | NOUN | `L014612` | 3 |  | clitellae 2 | clitellae 1 |  |  |  |
@@ -710,18 +831,26 @@
 | **Clodianus** | ADJ | `L014644` | 5 |  |  | Clodianus 5 |  |  |  |
 | **Clodianus** | PROPN | `L014645` | 1 |  |  | Clodianus 1 |  |  |  |
 | **Cluvius** | ADJ | `L014713` | 1 |  |  | Cluvius 1 |  |  |  |
+| **clxxx** (LX-8, hors Vocabularium) | NUM | — | 1 |  |  |  |  |  | clxxx 1 |
+| **Clycops** (LX-8, hors Vocabularium) | PROPN | — | 1 |  | Clycops 1 |  |  |  |  |
 | **Clymene** | PROPN | `L014715` | 1 |  | Clymene 1 |  |  |  |  |
+| **Cn** (LX-8, hors Vocabularium) | PROPN | — | 1 |  | Cn 1 |  |  |  |  |
+| **co** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  | co 1 |  |  |
 | **coacervo** | VERB | `L014752` | 2 |  |  | coacervo 2 |  |  |  |
 | **coacte** | ADV | `L014756` | 2 |  |  |  | coacte 2 |  |  |
 | **coactio** | NOUN | `L014762` | 7 |  |  |  | coactio 7 |  |  |
 | **coactivus** | ADJ | `L014763` | 1 |  |  |  | coactiuus 1 |  |  |
 | **coacto** | VERB | `L014764` | 1 |  |  | coacto 1 |  |  |  |
+| **coadduco** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | coadduco 1 |
+| **coadiutrix** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | coadiutrix 1 |
 | **coadjuvo** | VERB | `L014775` | 2 |  |  |  | coadiuuo 2 |  |  |
 | **coadoro** | VERB | `L014776` | 3 |  |  |  | coadoro 3 |  |  |
+| **coadscendo** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | coadscendo 1 |
 | **coaedifico** | VERB | `L014783` | 1 |  |  | coaedifico 1 |  |  |  |
 | **coaequalis** | ADJ | `L014787` | 3 |  |  | coaequalis 1 |  |  | coaequalis 2 |
 | **coaequaliter** | ADV | `L014789` | 1 |  |  |  |  | coaequaliter 1 |  |
 | **coaequo** | VERB | `L014791` | 7 |  |  | coaequo 2 | coaequo 1 |  | coaequo 4 |
+| **coaequus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | coaequus 1 |
 | **coaetaneus** | ADJ | `L014794` | 1 |  |  |  |  |  | coaetaneus 1 |
 | **coaeternus** | ADJ | `L014797` | 4 |  |  |  | coaeternus 2 |  | coaeternus 2 |
 | **coagito** | VERB | `L014802` | 1 |  |  | coagito 1 |  |  |  |
@@ -733,15 +862,18 @@
 | **coarguo** | VERB | `L014836` | 1 | coarguo 1 |  |  |  |  |  |
 | **coartatio** | NOUN | `L014842` | 1 |  |  |  | coarctatio 1 |  |  |
 | **coarto** | VERB | `L014844` | 16 |  | coarto 1 | coarto 3 | coarto 9 |  | coarto 3 |
+| **coathleta** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | coathleta 1 |
 | **coaxo** | VERB | `L014851,L014852` | 1 |  |  |  |  |  | coaxo 1 |
 | **coccineus** | ADJ | `L014870` | 5 |  | coccineus 3 | coccineus 2 |  |  |  |
 | **coccinum** | NOUN | `L014871` | 1 |  |  | coccinum 1 |  |  |  |
+| **coccinus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | coccinus 1 |  |  |
 | **coccum** | NOUN | `L014872` | 2 |  |  | coccum 2 |  |  |  |
 | **cochlear** | NOUN | `L014879` | 1 |  | cochlear 1 |  |  |  |  |
 | **coclea** | NOUN | `L014893` | 3 |  | coclea 2 | coclea 1 |  |  |  |
 | **Cocles** | PROPN | `L014899` | 1 |  |  | Cocles 1 |  |  |  |
 | **Cocosas** | NOUN | `L014906` | 1 |  |  | Cocosates 1 |  |  |  |
 | **coctilis** | ADJ | `L014910` | 1 |  |  |  |  |  | coctilis 1 |
+| **coctius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | Coctius 1 |  |  |  |
 | **Cocytus** | PROPN | `L014926` | 2 | cocytus 2 |  |  |  |  |  |
 | **codicilli** | NOUN | `L014933` | 1 |  |  | codicilli 1 |  |  |  |
 | **coemo** | VERB | `L014957` | 2 |  | coemo 1 | coemo 1 |  |  |  |
@@ -750,11 +882,13 @@
 | **coeptum** | NOUN | `L014978` | 2 | coeptum 1 | coeptum 1 |  |  |  |  |
 | **coeptus** | ADJ | `L014980` | 1 | coeptus 1 |  |  |  |  |  |
 | **coerceo** | VERB | `L014986` | 13 | coerceo 3 | coerceo 6 | coerceo 3 | coerceo 1 |  |  |
+| **coerco** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | coerco 1 |  |  |  |
 | **coessentialis** | ADJ | `L014993` | 1 |  |  |  | coessentialis 1 |  |  |
-| *coexisto* — à trancher | VERB | — | 6 |  |  |  | coexisto 6 |  |  |
-| *cofinus* — à trancher | NOUN | — | 6 |  |  | cofinus 6 |  |  |  |
+| **coexisto** (LX-8, hors Vocabularium) | VERB | — | 6 |  |  |  | coexisto 6 |  |  |
+| **Coffulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Coffulus 1 |  |
+| **cofinus** (LX-8, hors Vocabularium) | NOUN | — | 6 |  |  | cofinus 6 |  |  |  |
 | **cogitatio** | NOUN | `L015014` | 58 | cogitatio 3 |  | cogitatio 34 | cogitatio 20 |  | cogitatio 1 |
-| *cogitatiuus* — à trancher | ADJ | — | 21 |  |  |  | cogitatiuus 21 |  |  |
+| **cogitativus** (LX-8, hors Vocabularium) | ADJ | — | 21 |  |  |  | cogitatiuus 21 |  |  |
 | **cogitatus** | ADJ | `L015018` | 1 |  |  | cogitatus 1 |  |  |  |
 | **cogito** | VERB | `L015019,L015020` | 141 | cogito 1 | cogito 8 | cogito 90 | cogito 39 | cogito 1 | cogito 2 |
 | **cognata** | NOUN | `L015021` | 2 |  |  |  |  | cognata 2 |  |
@@ -762,14 +896,15 @@
 | **cognatus** | ADJ | `L015025` | 15 | cognatus 4 |  | cognatus 10 | cognatus 1 |  |  |
 | **cognatus** | NOUN | `L015026` | 1 | cognatus 1 |  |  |  |  |  |
 | **cognitio** | NOUN | `L015027` | 666 |  |  | cognitio 14 | cognitio 644 |  | cognitio 8 |
-| *cognitiuus* — à trancher | ADJ | — | 2 |  |  |  | cognitiuus 2 |  |  |
+| **cognitivus** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  |  | cognitiuus 2 |  |  |
 | **cognitor** | NOUN | `L015031` | 4 |  |  |  | cognitor 4 |  |  |
 | **cognitus** | ADJ | `L015036` | 2 |  |  | cognitus 2 |  |  |  |
 | **cognomen** | NOUN | `L015040` | 4 |  | cognomen 1 | cognomen 2 |  |  | cognomen 1 |
 | **cognomino** | VERB | `L015047,L015048` | 16 |  | cognomino 1 | cognomino 15 |  |  |  |
 | **cognoscibilis** | ADJ | `L015053` | 17 |  |  |  | cognoscibilis 17 |  |  |
 | **cognoscibilis** | NOUN | `L015053` | 2 |  |  |  | cognoscibilis 2 |  |  |
-| *cognoscitiuus* — à trancher | ADJ | — | 53 |  |  |  | cognoscitiuus 53 |  |  |
+| **cognoscibilitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | cognoscibilitas 1 |  |  |
+| **cognoscitivus** (LX-8, hors Vocabularium) | ADJ | — | 53 |  |  |  | cognoscitiuus 53 |  |  |
 | **cognosco** | VERB | `L015055` | 1267 | cognosco 1 | cognosco 11 | cognosco 243 | cognosco 984 | cognosco 6 | cognosco 22 |
 | **cogo** | VERB | `L015056` | 156 | cogo 18 | cogo 15 | cogo 64 | cogo 48 |  | cogo 11 |
 | **cohaereo** | VERB | `L015064` | 3 | cohaereo 1 |  | cohaereo 1 | cohaereo 1 |  |  |
@@ -781,9 +916,10 @@
 | **cohortor** | VERB | `L015088` | 16 |  |  | cohortor 15 |  |  | cohortor 1 |
 | **coinquinatus** | ADJ | `L015105` | 1 |  |  | coinquinatus 1 |  |  |  |
 | **coinquino** | VERB | `L015106` | 10 |  |  | coinquino 8 | coinquino 2 |  |  |
-| *cointelligo* — à trancher | VERB | — | 2 |  |  |  | cointelligo 2 |  |  |
+| **cointelligo** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  | cointelligo 2 |  |  |
 | **coitio** | NOUN | `L015112` | 2 |  |  | coitio 2 |  |  |  |
 | **coitus** | NOUN | `L015113` | 25 | coetus 5 | coitus 1 | coetus 1 | coitus 17, coetus 1 |  |  |
+| **Colaccium** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Colaccium 1 |  |
 | **colaphizo** | VERB | `L015117` | 1 |  |  | colaphizo 1 |  |  |  |
 | **colaphus** | NOUN | `L015118` | 3 |  |  | colaphus 3 |  |  |  |
 | **Colchus** | ADJ | `L015132` | 1 |  |  |  |  |  | colchus 1 |
@@ -796,6 +932,7 @@
 | **collectivus** | ADJ | `L015204` | 1 |  |  |  | collectiuus 1 |  |  |
 | **collega** | NOUN | `L015210` | 15 |  | collega 7 | collega 6 |  |  | collega 2 |
 | **collegium** | NOUN | `L015217,L015218` | 6 |  | collegium 1 | collegium 1 |  |  | collegium 4 |
+| **colletor** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | colletor 1 |
 | **collibertus** | NOUN | `L015229` | 2 |  | collibertus 2 |  |  |  |  |
 | **collibet** | VERB | `L015231` | 1 |  | collibet 1 |  |  |  |  |
 | **colligatio** | NOUN | `L015245` | 3 |  |  | colligatio 1 | colligatio 2 |  |  |
@@ -824,36 +961,40 @@
 | **colona** | NOUN | `L015339` | 1 |  | colona 1 |  |  |  |  |
 | **Colonia** | PROPN | `L015345` | 2 |  |  |  |  | Colonia 2 |  |
 | **colonia** | NOUN | `L015346` | 14 | colonia 2 | colonia 7 | colonia 5 |  |  |  |
-| *colonianum* — à trancher | PROPN | — | 2 |  |  |  |  | Colonianum 2 |  |
-| *coloniula* — à trancher | PROPN | — | 7 |  |  |  |  | Coloniula 7 |  |
+| **Colonianum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Colonianum 2 |  |
+| **Coloniula** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Coloniula 7 |  |
 | **colonus** | NOUN | `L015353` | 11 | colonus 4 | colonus 1 | colonus 6 |  |  |  |
 | **color** | NOUN | `L015362` | 93 | color 9 | color 2 | color 9 | color 69 |  | color 4 |
 | **coloro** | VERB | `L015370` | 12 |  |  |  | coloro 12 |  |  |
 | **Colossae** | PROPN | `L015372` | 2 |  |  | Colossae 2 |  |  |  |
-| *colossensis* — à trancher | ADJ | — | 11 |  |  |  | colossensis 11 |  |  |
+| **colossensis** (LX-8, hors Vocabularium) | ADJ | — | 11 |  |  |  | colossensis 11 |  |  |
+| **colossensis** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | colossensis 1 |  |  |
 | **coluber** | NOUN | `L015388` | 2 |  |  |  |  |  | coluber 2 |
 | **colubra** | NOUN | `L015389` | 2 | colubra 1 | colubra 1 |  |  |  |  |
+| **Coluccius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Coluccius 1 |  |
 | **columba** | NOUN | `L015399` | 21 |  | columba 2 | columba 11 | columba 7 |  | columba 1 |
 | **columba** | PROPN | `L015399` | 1 |  |  |  |  | Columba 1 |  |
-| *columbanus* — à trancher | PROPN | — | 10 |  |  |  |  | Columbanus 10 |  |
+| **Columbanus** (LX-8, hors Vocabularium) | PROPN | — | 10 |  |  |  |  | Columbanus 10 |  |
 | **columbarium** | NOUN | `L015401` | 3 |  |  | columbarium 2 |  | columbarium 1 |  |
 | **columbinus** | ADJ | `L015408` | 2 |  |  | columbinus 2 |  |  |  |
 | **columbus** | NOUN | `L015412` | 1 |  |  | columbus 1 |  |  |  |
 | **Columella** | PROPN | `L015413` | 5 |  |  | Columella 5 |  |  |  |
 | **columna** | NOUN | `L015418` | 9 | columna 1 |  | columna 3 | columna 3 | columna 1 | columna 1 |
+| **Columnata** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Columnata 1 |  |
 | **colus** | NOUN | `L015433` | 2 | colus 2 |  |  |  |  |  |
 | **coma** | NOUN | `L015445` | 26 | coma 23 |  | coma 2 |  |  | coma 1 |
 | **combibo** | VERB | `L015471` | 1 | combibo 1 |  |  |  |  |  |
 | **combinatio** | NOUN | `L015473` | 1 |  |  |  |  |  | combinatio 1 |
 | **comburo** | VERB | `L015478` | 21 |  | comburo 1 | comburo 12 | comburo 8 |  |  |
-| *combustibilis* — à trancher | ADJ | — | 3 |  |  |  | combustibilis 3 |  |  |
+| **combustibilis** (LX-8, hors Vocabularium) | ADJ | — | 3 |  |  |  | combustibilis 3 |  |  |
 | **combustio** | NOUN | `L015479` | 4 |  |  |  | combustio 4 |  |  |
-| *comedia* — à trancher | NOUN | — | 15 |  |  |  |  |  | comedia 15 |
+| **comedia** (LX-8, hors Vocabularium) | NOUN | — | 15 |  |  |  |  |  | comedia 15 |
 | **comedo** | VERB | `L015485` | 58 |  | comedo 8 | comedo 15 | comedo 32 |  | comedo 3 |
 | **Comensis** | ADJ | `L015489` | 1 |  |  | Comensis 1 |  |  |  |
 | **comes** | NOUN | `L015490` | 100 | comes 22 | comes 8 | comes 9 |  | comes 56 | comes 5 |
 | **comestio** | NOUN | `L015493` | 9 |  |  |  | comestio 9 |  |  |
 | **comice** | ADV | `L015503` | 3 |  |  |  |  |  | comice 3 |
+| **comicomus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | comicomus 1 |
 | **comicus** | ADJ | `L015505` | 2 |  |  |  |  |  | comicus 2 |
 | **comicus** | NOUN | `L015506` | 1 |  |  |  |  |  | comicus 1 |
 | **comis** | ADJ | `L015514` | 2 |  |  | comis 1 |  |  | comis 1 |
@@ -863,12 +1004,13 @@
 | **comitatus** | NOUN | `L015523` | 14 | comitatus 5 | comitatus 1 | comitatus 3 |  | comitatus 5 |  |
 | **comiter** | ADV | `L015525` | 1 |  |  | comiter 1 |  |  |  |
 | **comitialis** | ADJ | `L015528` | 1 |  |  | comitialis 1 |  |  |  |
-| *comitissa* — à trancher | NOUN | — | 4 |  |  |  |  | comitissa 1 | comitissa 3 |
+| **comitissa** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  |  | comitissa 1 | comitissa 3 |
 | **comitium** | NOUN | `L015538` | 45 |  | comitium 6 | comitium 39 |  |  |  |
 | **comito** | VERB | `L015540` | 3 |  |  |  |  |  | comito 3 |
 | **comitor** | VERB | `L015541` | 20 | comitor 11 | comitor 1 | comitor 5 | comitor 2 |  | comitor 1 |
 | **commaculo** | VERB | `L015549` | 2 |  |  |  | commaculo 1 |  | commaculo 1 |
 | **commanduco** | VERB | `L015562` | 1 |  |  | commanduco 1 |  |  |  |
+| **commanentia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | commanentia 1 |  |  |
 | **commaneo** | VERB | `L015563` | 9 |  |  |  | commaneo 7 | commaneo 2 |  |
 | **commeatus** | NOUN | `L015590` | 14 |  |  | commeatus 14 |  |  |  |
 | **commemoratio** | NOUN | `L015600` | 8 |  |  | commemoratio 5 | commemoratio 2 | commemoratio 1 |  |
@@ -879,7 +1021,7 @@
 | **commendo** | VERB | `L015616,L015617` | 39 |  | commendo 1 | commendo 25 | commendo 4 | commendo 1 | commendo 8 |
 | **commensurabilis** | ADJ | `L015618` | 1 |  |  |  | commensurabilis 1 |  |  |
 | **commensuratio** | NOUN | `L015619` | 14 |  |  |  | commensuratio 14 |  |  |
-| *commensuro* — à trancher | VERB | — | 5 |  |  |  | commensuro 5 |  |  |
+| **commensuro** (LX-8, hors Vocabularium) | VERB | — | 5 |  |  |  | commensuro 5 |  |  |
 | **commentarium** | NOUN | `L015625` | 2 |  |  | commentarium 2 |  |  |  |
 | **commentarius** | NOUN | `L015626` | 2 |  |  |  | commentarius 2 |  |  |
 | **commentator** | NOUN | `L015628` | 40 |  |  |  | commentator 38 |  | commentator 2 |
@@ -893,6 +1035,7 @@
 | **comminor** | VERB | `L015680` | 16 |  |  | comminor 12 | comminor 4 |  |  |
 | **comminuo** | VERB | `L015681` | 7 | comminuo 1 | comminuo 1 | comminuo 4 | comminuo 1 |  |  |
 | **comminus** | ADV | `L015682` | 5 | cominus 2 | comminus 1 | comminus 2 |  |  |  |
+| **commisator** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | commisator 1 |  |  |  |
 | **commisceo** | VERB | `L015685` | 11 |  |  | commisceo 3 | commisceo 8 |  |  |
 | **commiscibilis** | ADJ | `L015686` | 1 |  |  |  | commiscibilis 1 |  |  |
 | **commisero** | VERB | `L015694` | 1 |  |  |  |  |  | commisero 1 |
@@ -913,6 +1056,7 @@
 | **commoveo** | VERB | `L015780` | 44 | commoueo 4 | commoveo 2, conmoveo 1 | commoveo 36 | commoueo 1 |  |  |
 | **commune** | NOUN | `L015788` | 3 | commune 2 |  | commune 1 |  |  |  |
 | **communicabilis** | ADJ | `L015789` | 9 |  |  |  | communicabilis 9 |  |  |
+| **communicantia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | communicantia 1 |  |  |
 | **communicatio** | NOUN | `L015792` | 21 |  |  | communicatio 8 | communicatio 13 |  |  |
 | **communico** | VERB | `L015798` | 106 |  | communico 2 | communico 19 | communico 80 |  | communico 5 |
 | **communio** | NOUN | `L015801` | 2 |  |  |  | communio 2 |  |  |
@@ -923,13 +1067,15 @@
 | **communiter** | ADV | `L015804` | 56 |  |  | communiter 1 | communiter 44 | communiter 3 | communiter 8 |
 | **commutabilis** | ADJ | `L015810` | 2 |  |  | commutabilis 1 | commutabilis 1 |  |  |
 | **commutatio** | NOUN | `L015814` | 467 |  |  | commutatio 7 | commutatio 2 | commutatio 458 |  |
-| *commutatiuus* — à trancher | ADJ | — | 2 |  |  |  | commutatiuus 2 |  |  |
+| **commutativus** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  |  | commutatiuus 2 |  |  |
 | **commuto** | VERB | `L015816` | 13 |  | commuto 1 | commuto 9 | commuto 2 |  | commuto 1 |
 | **como** | VERB | `L015817,L015818` | 2 | como 2 |  |  |  |  |  |
 | **comoedia** | NOUN | `L015819` | 1 |  |  | comoedia 1 |  |  |  |
+| **comos** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | comos 1 |
 | **compactus** | ADJ | `L015836,L015837` | 1 |  |  |  |  |  | compactus 1 |
 | **compages** | NOUN | `L015841` | 7 | compages 1 | compago 1 |  | compago 1 |  | compago 2, compages 2 |
 | **compagino** | VERB | `L015845` | 2 |  |  |  | compagino 2 |  |  |
+| **compago** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | compago 1 |  |  |  |
 | **compar** | ADJ | `L015849` | 2 |  |  | compar 1 | compar 1 |  |  |
 | **comparabilis** | ADJ | `L015850` | 1 |  |  |  | comparabilis 1 |  |  |
 | **comparatio** | NOUN | `L015855,L015856` | 122 |  |  | comparatio 1 | comparatio 53 | comparatio 62 | comparatio 6 |
@@ -956,21 +1102,24 @@
 | **complaceo** | VERB | `L015960` | 12 |  |  | complaceo 6 | complaceo 4 | complaceo 2 |  |
 | **complano** | VERB | `L015966` | 1 |  |  |  | complano 1 |  |  |
 | **complanto** | VERB | `L015968` | 1 |  |  | complanto 1 |  |  |  |
+| **complecio** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | complecio 1 |  |  |  |
 | **complector** | VERB | `L015973` | 30 | complector 3 | complector 2 | complector 11 | complector 13 |  | complector 1 |
 | **complementum** | NOUN | `L015974` | 32 |  |  |  | complementum 32 |  |  |
 | **compleo** | VERB | `L015975` | 614 | compleo 1 | compleo 2, conpleo 2 | compleo 26 | compleo 92 | compleo 489 | compleo 2 |
+| **complete** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  | complete 1 |  |  |
 | **completio** | NOUN | `L015977` | 9 |  |  |  | completio 9 |  |  |
 | **completivus** | ADJ | `L015979` | 7 |  |  |  | completiuus 7 |  |  |
 | **completus** | ADJ | `L015982` | 61 |  |  |  | completus 60 |  | completus 1 |
 | **completus** | NOUN | `L015982` | 1 |  |  |  | completus 1 |  |  |
 | **complexio** | NOUN | `L015988` | 37 |  |  |  | complexio 37 |  |  |
-| *complexiono* — à trancher | VERB | — | 7 |  |  |  | complexiono 5 |  | complexiono 2 |
+| **complexiono** (LX-8, hors Vocabularium) | VERB | — | 7 |  |  |  | complexiono 5 |  | complexiono 2 |
 | **complexo** | VERB | `L015991` | 1 |  |  | complexo 1 |  |  |  |
 | **complexus** | NOUN | `L015993` | 5 | complexus 1 | complexus 2 | complexus 2 |  |  |  |
-| *compliceo* — à trancher | VERB | — | 7 |  |  |  |  | compliceo 7 |  |
-| *complir* — à trancher | X | — | 2 |  |  |  |  |  | complir 2 |
+| **compliceo** (LX-8, hors Vocabularium) | VERB | — | 7 |  |  |  |  | compliceo 7 |  |
+| **complir** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | complir 2 |
 | **complures** | ADJ | `L016005` | 27 |  |  | complures 27 |  |  |  |
 | **complures** | DET | `L016005` | 3 | complures 1 | complures 2 |  |  |  |  |
+| **componibilis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | componibilis 1 |  |  |
 | **compono** | VERB | `L016020` | 688 | compono 5 | compono 5 | compono 5 | compono 226 | compono 447 |  |
 | **comporto** | VERB | `L016025` | 7 |  |  | comporto 7 |  |  |  |
 | **compos** | ADJ | `L016026` | 2 | compos 1 |  | compos 1 |  |  |  |
@@ -986,18 +1135,22 @@
 | **compungo** | VERB | `L016115` | 2 |  | compungo 1 | compungo 1 |  |  |  |
 | **computo** | VERB | `L016123` | 19 | computo 2 | computo 1 | computo 4 | computo 11 | computo 1 |  |
 | **comula** | NOUN | `L016128` | 1 |  | comula 1 |  |  |  |  |
-| *comunis* — à trancher | ADJ | — | 4 |  |  |  |  |  | comunis 4 |
+| **comunis** (LX-8, hors Vocabularium) | ADJ | — | 4 |  |  |  |  |  | comunis 4 |
+| **comuno** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | comuno 1 |
+| **con** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | con 1 |
 | **conamen** | NOUN | `L016135` | 1 |  |  |  |  |  | conamen 1 |
-| *conatum* — à trancher | NOUN | — | 2 |  |  | conatum 2 |  |  |  |
+| **conatum** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  | conatum 2 |  |  |  |
 | **conatus** | NOUN | `L016142` | 8 |  | conatus 2 | conatus 2 | conatus 4 |  |  |
 | **concaco** | VERB | `L016144` | 1 |  | concaco 1 |  |  |  |  |
 | **concallesco** | VERB | `L016153` | 1 |  |  | concallesco 1 |  |  |  |
-| *concambium* — à trancher | NOUN | — | 3 |  |  |  |  | concambium 3 |  |
+| **concambium** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  | concambium 3 |  |
 | **concaptivus** | NOUN | `L016164` | 2 |  |  | concaptivus 2 |  |  |  |
 | **concatenatio** | NOUN | `L016169` | 2 |  |  |  |  |  | concatenatio 2 |
+| **concausa** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | concausa 1 |  |  |
 | **concavus** | ADJ | `L016179` | 1 | concauus 1 |  |  |  |  |  |
 | **concedo** | VERB | `L016181` | 82 | concedo 7 | concedo 2 | concedo 27 | concedo 25 | concedo 6 | concedo 15 |
-| *concentricus* — à trancher | ADJ | — | 6 |  |  |  |  |  | concentricus 6 |
+| **concentricitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | concentricitas 1 |
+| **concentricus** (LX-8, hors Vocabularium) | ADJ | — | 6 |  |  |  |  |  | concentricus 6 |
 | **concentus** | NOUN | `L016192` | 1 | concentus 1 |  |  |  |  |  |
 | **conceptio** | NOUN | `L016197` | 83 |  |  |  | conceptio 78 |  | conceptio 5 |
 | **conceptus** | NOUN | `L016205` | 6 | conceptus 1 |  |  | conceptus 3 |  | conceptus 2 |
@@ -1019,9 +1172,10 @@
 | **concito** | VERB | `L016297` | 16 | concito 3 | concito 3 | concito 9 |  |  | concito 1 |
 | **concivis** | NOUN | `L016302` | 1 |  |  |  |  |  | conciuis 1 |
 | **conclamo** | VERB | `L016308` | 5 | conclamo 1 | conclamo 1 | conclamo 2 |  |  | conclamo 1 |
+| **conclavis** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | conclauis 1 |
 | **concludo** | VERB | `L016317` | 108 |  |  | concludo 9 | concludo 91 |  | concludo 8 |
 | **conclusio** | NOUN | `L016319` | 63 |  |  |  | conclusio 48 |  | conclusio 15 |
-| *concomitantia* — à trancher | NOUN | — | 7 |  |  |  | concomitantia 7 |  |  |
+| **concomitantia** (LX-8, hors Vocabularium) | NOUN | — | 7 |  |  |  | concomitantia 7 |  |  |
 | **concomitor** | VERB | `L016336` | 9 |  |  |  | concomitor 8 |  | concomitor 1 |
 | **concoquo** | VERB | `L016338` | 1 |  | concoquo 1 |  |  |  |  |
 | **Concordia** | PROPN | `L016343` | 1 |  | Concordia 1 |  |  |  |  |
@@ -1069,8 +1223,10 @@
 | **condiscipulus** | NOUN | `L016512` | 2 |  |  | condiscipulus 2 |  |  |  |
 | **condisco** | VERB | `L016513` | 1 | condisco 1 |  |  |  |  |  |
 | **conditio** | NOUN | `L016520,L016521` | 95 |  |  | conditio 1 | conditio 90 | conditio 1 | conditio 3 |
-| *conditiono* — à trancher | VERB | — | 4 |  |  |  | conditiono 4 |  |  |
+| **conditionalis** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | conditionalis 1 |  |  |
+| **conditiono** (LX-8, hors Vocabularium) | VERB | — | 4 |  |  |  | conditiono 4 |  |  |
 | **conditor** | NOUN | `L016527,L016528` | 9 | conditor 4 |  | conditor 1 | conditor 2 |  | conditor 2 |
+| **condivido** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | condiuido 1 |  |  |
 | **condo** | VERB | `L016539` | 44 | condo 10 | condo 5 | condo 8 | condo 18 | condo 1 | condo 2 |
 | **condono** | VERB | `L016551` | 6 |  | condono 1 | condono 3 |  | condono 1 | condono 1 |
 | **Condrusus** | NOUN | `L016557` | 3 |  |  | Condrusi 3 |  |  |  |
@@ -1079,6 +1235,7 @@
 | **conecto** | VERB | `L016587` | 8 | conecto 1 | conecto 1 | conecto 1 | connecto 2 |  | connecto 3 |
 | **conexio** | NOUN | `L016589` | 3 |  |  |  | connexio 3 |  |  |
 | **confectio** | NOUN | `L016610` | 3 |  |  | confectio 2 | confectio 1 |  |  |
+| **confecto** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | confecto 1 |
 | **confercio** | VERB | `L016620` | 3 |  | confercio 1 | confercio 2 |  |  |  |
 | **confero** | VERB | `L016624` | 175 | confero 3 | confero 7 | confero 64 | confero 83 | confero 6 | confero 12 |
 | **confertus** | ADJ | `L016628` | 5 |  | confertus 1 | confertus 4 |  |  |  |
@@ -1134,6 +1291,7 @@
 | **congregabilis** | ADJ | `L016881` | 1 |  |  | congregabilis 1 |  |  |  |
 | **congregatio** | NOUN | `L016884` | 8 |  |  | congregatio 1 | congregatio 5 | congregatio 2 |  |
 | **congrego** | VERB | `L016889` | 75 |  | congrego 2 | congrego 49 | congrego 21 |  | congrego 3 |
+| **congremiatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | congremiatio 1 |
 | **congressus** | NOUN | `L016893` | 3 |  |  | congressus 3 |  |  |  |
 | **congrue** | ADV | `L016896` | 5 |  |  |  | congrue 5 |  |  |
 | **congruenter** | ADV | `L016898` | 4 |  |  |  | congruenter 4 |  |  |
@@ -1141,7 +1299,7 @@
 | **congruitas** | NOUN | `L016901` | 1 |  |  |  |  |  | congruitas 1 |
 | **congruo** | VERB | `L016902` | 35 | congruo 1 | congruo 1 | congruo 2 | congruo 31 |  |  |
 | **congruus** | ADJ | `L016904` | 21 |  |  |  | congruus 15 | congruus 3 | congruus 3 |
-| *coni* — à trancher | SCONJ | — | 2 |  | coni 2 |  |  |  |  |
+| **coni** (LX-8, hors Vocabularium) | SCONJ | — | 2 |  | coni 2 |  |  |  |  |
 | **conicio** | VERB | `L016908` | 36 |  | conicio 5 | conicio 17, coicio 12 |  |  | conicio 2 |
 | **conjecto** | VERB | `L016914` | 1 |  |  |  | coniecto 1 |  |  |
 | **conjectura** | NOUN | `L016918` | 4 |  |  | coniectura 4 |  |  |  |
@@ -1149,6 +1307,7 @@
 | **conjectus** | NOUN | `L016923` | 1 |  |  | coniectus 1 |  |  |  |
 | **conjugalis** | ADJ | `L016944` | 2 | coniugalis 1 |  |  | coniugalis 1 |  |  |
 | **conjugatio** | NOUN | `L016946` | 4 |  |  |  |  |  | coniugatio 4 |
+| **coniugio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | coniugio 1 |  |  |  |
 | **conjugium** | NOUN | `L016951` | 8 | coniugium 5 |  |  | coniugium 1 |  | coniugium 2 |
 | **conjugo** | VERB | `L016954` | 3 |  |  | coniugo 1 |  |  | coniugo 2 |
 | **conjunctim** | ADV | `L016961` | 1 |  |  | coniunctim 1 |  |  |  |
@@ -1160,17 +1319,19 @@
 | **conjuratio** | NOUN | `L016975` | 19 |  | coniuratio 11 | coniuratio 8 |  |  |  |
 | **conjuro** | VERB | `L016977` | 6 |  |  | coniuro 6 |  |  |  |
 | **connaturalis** | ADJ | `L016981` | 15 |  |  |  | connaturalis 15 |  |  |
-| *connaturalitas* — à trancher | NOUN | — | 2 |  |  |  | connaturalitas 1 |  | connaturalitas 1 |
-| *connaturaliter* — à trancher | ADV | — | 2 |  |  |  | connaturaliter 2 |  |  |
+| **connaturalitas** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | connaturalitas 1 |  | connaturalitas 1 |
+| **connaturaliter** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  |  | connaturaliter 2 |  |  |
 | **connumero** | VERB | `L016991` | 11 |  |  | connumero 1 | connumero 10 |  |  |
+| **connutritio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | connutritio 1 |  |  |
 | **conor** | VERB | `L017003` | 74 | conor 3 | conor 4 | conor 29 | conor 18 |  | conor 20 |
+| **conplexus** (LX-8, hors Vocabularium) | VERB | — | 1 |  | conplexus 1 |  |  |  |  |
 | **conquasso** | VERB | `L017009` | 1 |  |  | conquasso 1 |  |  |  |
 | **conqueror** | VERB | `L017012` | 1 | conqueror 1 |  |  |  |  |  |
 | **conquiesco** | VERB | `L017016` | 2 |  |  | conquiesco 2 |  |  |  |
 | **conquiro** | VERB | `L017018` | 14 |  |  | conquiro 9 | conquiro 2 | conquiro 2 | conquiro 1 |
 | **conquisitio** | NOUN | `L017020` | 1 |  |  | conquisitio 1 |  |  |  |
 | **conquisitor** | NOUN | `L017021` | 1 |  |  | conquisitor 1 |  |  |  |
-| *conquisitum* — à trancher | NOUN | — | 3 |  |  |  |  | conquisitum 3 |  |
+| **conquisitum** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  | conquisitum 3 |  |
 | **consalutatio** | NOUN | `L017035` | 1 |  |  | consalutatio 1 |  |  |  |
 | **consanguineus** | NOUN | `L017042` | 4 |  |  | consanguineus 4 |  |  |  |
 | **consaucio** | VERB | `L017052` | 1 |  | consaucio 1 |  |  |  |  |
@@ -1202,7 +1363,7 @@
 | **consequor** | VERB | `L017132` | 637 | consequor 1 | consequor 2 | consequor 45 | consequor 525 | consequor 1 | consequor 63 |
 | **consero** | VERB | `L017135,L017136` | 12 | consero 3 | consero 1 | consero 7 |  |  | consero 1 |
 | **conservatio** | NOUN | `L017143` | 49 |  |  | conservatio 2 | conseruatio 47 |  |  |
-| *conseruatiuus* — à trancher | ADJ | — | 2 |  |  |  | conseruatiuus 2 |  |  |
+| **conseruativus** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  |  | conseruatiuus 2 |  |  |
 | **conservator** | NOUN | `L017145` | 3 |  |  |  | conseruator 1 | conseruator 2 |  |
 | **conservatrix** | ADJ | `L017146` | 1 |  |  |  | conseruatrix 1 |  |  |
 | **conservo** | VERB | `L017148` | 347 |  | conservo 3 | conservo 34 | conseruo 109 | conseruo 198 | conseruo 3 |
@@ -1286,10 +1447,11 @@
 | **consultum** | NOUN | `L017421` | 36 |  | consultum 1 | consultum 35 |  |  |  |
 | **consultus** | NOUN | `L017423,L017424` | 2 |  |  | consultus 1 |  |  | consultus 1 |
 | **consummatio** | NOUN | `L017428` | 17 |  |  | consummatio 7 | consummatio 9 |  | consummatio 1 |
-| *consummatiuus* — à trancher | ADJ | — | 3 |  |  |  | consummatiuus 3 |  |  |
+| **consummativus** (LX-8, hors Vocabularium) | ADJ | — | 3 |  |  |  | consummatiuus 3 |  |  |
 | **consummo** | VERB | `L017433` | 52 | consummo 1 | consummo 2 | consummo 35 | consummo 10 |  | consummo 4 |
 | **consumo** | VERB | `L017434` | 37 | consumo 3 | consumo 5 | consumo 17 | consumo 12 |  |  |
 | **consumptio** | NOUN | `L017437` | 4 |  |  |  | consumptio 4 |  |  |
+| **consumptivus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | consumptiuus 1 |  |  |
 | **consuo** | VERB | `L017441` | 1 |  |  | consuo 1 |  |  |  |
 | **consurgo** | VERB | `L017443` | 19 | consurgo 3 |  | consurgo 5 | consurgo 10 |  | consurgo 1 |
 | **consurrectio** | NOUN | `L017444` | 1 |  |  | consurrectio 1 |  |  |  |
@@ -1298,6 +1460,7 @@
 | **contagio** | NOUN | `L017457` | 4 |  | contagio 1 | contagio 2 |  |  | contagio 1 |
 | **contaminatio** | NOUN | `L017465` | 1 |  |  | contaminatio 1 |  |  |  |
 | **contamino** | VERB | `L017468` | 4 | contamino 1 |  | contamino 1 | contamino 1 |  | contamino 1 |
+| **contatim** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | contatim 1 |
 | **contego** | VERB | `L017476` | 4 | contego 2 | contego 1 |  |  |  | contego 1 |
 | **contemno** | VERB | `L017481` | 48 | contemno 3 | contemno 8 | contemno 25 | contemno 10 |  | contemno 2 |
 | **contempero** | VERB | `L017484` | 2 |  |  |  | contempero 2 |  |  |
@@ -1310,13 +1473,15 @@
 | **contemptibilis** | ADJ | `L017503` | 3 |  |  | contemptibilis 3 |  |  |  |
 | **contemptibilis** | NOUN | `L017503` | 2 |  |  |  | contemptibilis 2 |  |  |
 | **contemptio** | NOUN | `L017508` | 2 |  |  | contemptio 2 |  |  |  |
+| **contemptive** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | contemptiue 1 |
 | **contemptor** | NOUN | `L017511` | 3 | contemptor 2 |  | contemptor 1 |  |  |  |
 | **contemptus** | NOUN | `L017515` | 3 |  |  | contemptus 1 | contemptus 2 |  |  |
+| **contemtrix** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | contemtrix 1 |
 | **contendo** | VERB | `L017516` | 95 | contendo 2 | contendo 5 | contendo 75 |  | contendo 9 | contendo 4 |
 | **contenebro** | VERB | `L017522` | 1 |  |  | contenebro 1 |  |  |  |
 | **contentio** | NOUN | `L017526` | 32 |  |  | contentio 30 |  | contentio 1 | contentio 1 |
 | **contentiosus** | ADJ | `L017528` | 1 |  |  | contentiosus 1 |  |  |  |
-| *contentiuus* — à trancher | ADJ | — | 2 |  |  |  | contentiuus 2 |  |  |
+| **contentivus** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  |  | contentiuus 2 |  |  |
 | **contentus** | ADJ | `L017531,L017532` | 19 | contentus 3 | contentus 5 | contentus 11 |  |  |  |
 | **conterminus** | ADJ | `L017537` | 2 | conterminus 1 | conterminus 1 |  |  |  |  |
 | **contero** | VERB | `L017542` | 6 |  | contero 1 | contero 5 |  |  |  |
@@ -1324,9 +1489,11 @@
 | **contestor** | VERB | `L017556` | 12 |  | contestor 1 | contestor 2 | contestor 2 |  | contestor 7 |
 | **contexo** | VERB | `L017557` | 10 |  |  | contexo 3 |  |  | contexo 7 |
 | **contextus** | NOUN | `L017565` | 4 |  |  |  | contextus 1 |  | contextus 3 |
+| **conticentia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | conticentia 1 |
 | **conticesco** | VERB | `L017568` | 2 |  | conticesco 1 | conticesco 1 |  |  |  |
 | **contignatio** | NOUN | `L017574` | 2 |  |  | contignatio 2 |  |  |  |
-| *contiguatio* — à trancher | NOUN | — | 2 |  |  |  | contiguatio 2 |  |  |
+| **contiguatio** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | contiguatio 2 |  |  |
+| **contiguitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | contiguitas 1 |
 | **continens** | ADJ | `L017581` | 2 |  |  | continens 2 |  |  |  |
 | **continens** | NOUN | `L017582,L017583` | 7 |  |  | continens 7 |  |  |  |
 | **continenter** | ADV | `L017584` | 3 |  |  | continenter 3 |  |  |  |
@@ -1347,7 +1514,7 @@
 | **contio** | NOUN | `L017607` | 26 |  | contio 5 | contio 21 |  |  |  |
 | **contionalis** | ADJ | `L017610` | 1 |  |  | contionalis 1 |  |  |  |
 | **contionor** | VERB | `L017614` | 3 |  | contionor 1 | contionor 2 |  |  |  |
-| *contisula* — à trancher | PROPN | — | 2 |  |  |  |  | Contisula 2 |  |
+| **Contisula** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Contisula 2 |  |
 | **contiuncula** | NOUN | `L017616` | 1 |  |  | contiuncula 1 |  |  |  |
 | **contorqueo** | VERB | `L017624` | 1 | contorqueo 1 |  |  |  |  |  |
 | **contra** | ADP | `L017634` | 442 | contra 2 | contra 15 | contra 78 | contra 281 | contra 30 | contra 36 |
@@ -1355,7 +1522,7 @@
 | **contractio** | NOUN | `L017639` | 2 |  |  | contractio 2 |  |  |  |
 | **contradico** | VERB | `L017648` | 29 |  |  | contradico 11 | contradico 6 | contradico 7 | contradico 5 |
 | **contradictio** | NOUN | `L017649` | 21 |  |  | contradictio 1 | contradictio 13 | contradictio 6 | contradictio 1 |
-| *contradictorium* — à trancher | NOUN | — | 6 |  |  |  |  |  | contradictorium 6 |
+| **contradictorium** (LX-8, hors Vocabularium) | NOUN | — | 6 |  |  |  |  |  | contradictorium 6 |
 | **contradictorius** | ADJ | `L017652` | 2 |  |  |  | contradictorius 2 |  |  |
 | **contraho** | VERB | `L017658` | 51 | contraho 1 | contraho 2 | contraho 14 | contraho 27 |  | contraho 7 |
 | **contrarietas** | NOUN | `L017666` | 45 |  |  |  | contrarietas 40 |  | contrarietas 5 |
@@ -1366,9 +1533,11 @@
 | **contrecto** | VERB | `L017691` | 2 |  |  | contrecto 1 | contracto 1 |  |  |
 | **contribulis** | NOUN | `L017697` | 1 |  |  | contribulis 1 |  |  |  |
 | **contristo** | VERB | `L017706` | 36 |  |  | contristo 27 | contristo 9 |  |  |
+| **contristor** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | contristor 1 |  |  |  |
 | **contritio** | NOUN | `L017707` | 8 |  |  | contritio 1 | contritio 7 |  |  |
-| *contro* — à trancher | PROPN | — | 2 |  |  |  |  | Contro 2 |  |
-| *contronensis* — à trancher | PROPN | — | 3 |  |  |  |  | Contronensis 3 |  |
+| **Contro** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Contro 2 |  |
+| **contro** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  | contro 1 |  |
+| **Contronensis** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Contronensis 3 |  |
 | **controversia** | NOUN | `L017711` | 10 |  | controversia 1 | controversia 9 |  |  |  |
 | **contubernalis** | NOUN | `L017721` | 3 |  | contubernalis 3 |  |  |  |  |
 | **contubernium** | NOUN | `L017722` | 3 |  | contubernium 2 | contubernium 1 |  |  |  |
@@ -1386,6 +1555,7 @@
 | **convallis** | NOUN | `L017762` | 3 | conuallis 1 | convallis 1 | convallis 1 |  |  |  |
 | **conubium** | NOUN | `L017769` | 6 | connubium 3 | conubium 1 | conubium 1 |  |  | connubium 1 |
 | **convello** | VERB | `L017778` | 5 | conuello 1 | convello 1 | convello 2 | conuello 1 |  |  |
+| **conuen** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | conuen 1 |
 | **conveniens** | ADJ | `L017785` | 9 |  | conveniens 1 | conveniens 1 |  |  | conueniens 7 |
 | **convenienter** | ADV | `L017786` | 83 |  |  | convenienter 1 | conuenienter 82 |  |  |
 | **convenientia** | NOUN | `L017787` | 52 |  |  | convenientia 2 | conuenientia 35 | conuenientia 12 | conuenientia 3 |
@@ -1396,7 +1566,7 @@
 | **conversatio** | NOUN | `L017803` | 17 | conuersatio 1 |  | conversatio 2 | conuersatio 11 | conuersatio 3 |  |
 | **conversio** | NOUN | `L017806` | 64 |  |  | conversio 1 | conuersio 61 |  | conuersio 2 |
 | **converso** | VERB | `L017808` | 18 |  |  | conversor 6 | conuersor 10 |  | conuersor 2 |
-| *conuersum* — à trancher | NOUN | — | 2 |  |  |  | conuersum 2 |  |  |
+| **conuersum** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | conuersum 2 |  |  |
 | **conversus** | ADJ | `L017809` | 22 |  |  |  | conuersus 22 |  |  |
 | **conversus** | NOUN | `L017809` | 49 |  |  |  | conuersus 49 |  |  |
 | **convertibilis** | ADJ | `L017811` | 1 |  |  |  |  |  | conuertibilis 1 |
@@ -1421,6 +1591,7 @@
 | **cooperator** | NOUN | `L017892` | 3 |  |  | cooperator 2 | cooperator 1 |  |  |
 | **cooperio** | VERB | `L017895` | 18 |  |  | cooperio 9 |  | cooperio 9 |  |
 | **cooperor** | VERB | `L017896` | 15 |  |  | cooperor 3 | cooperor 12 |  |  |
+| **coordino** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | coordino 1 |  |  |
 | **coorior** | VERB | `L017905` | 3 |  | coorior 1 | coorior 2 |  |  |  |
 | **copia** | NOUN | `L017919` | 130 | copia 1 | copia 20 | copia 108 | copia 1 |  |  |
 | **copiose** | ADV | `L017924` | 4 |  |  | copiose 3 | copiose 1 |  |  |
@@ -1435,17 +1606,19 @@
 | **coquus** | NOUN | `L017979` | 5 |  | coquus 4 |  | coquus 1 |  |  |
 | **cor** | NOUN | `L017980` | 215 | cor 9 | cor 2 | cor 130 | cor 67 |  | cor 7 |
 | **cor** | X | `L017980` | 4 |  |  |  |  |  | cor 4 |
+| **corada** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | corada 1 |
 | **coram** | ADP | `L018006` | 88 | coram 2 | coram 5 | coram 64 | coram 11 | coram 2 | coram 4 |
 | **coram** | ADV | `L018006` | 15 |  | coram 2 | coram 13 |  |  |  |
-| *corazain* — à trancher | PROPN | — | 2 |  |  | Corazain 2 |  |  |  |
+| **Corazain** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Corazain 2 |  |  |  |
+| **corban** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | corban 1 |  |  |  |
 | **corbicula** | NOUN | `L018020` | 3 |  |  | corbicula 3 |  |  |  |
 | **corbis** | NOUN | `L018022` | 2 |  |  | corbis 2 |  |  |  |
 | **corbona** | NOUN | `L018026` | 1 |  |  | corbanas 1 |  |  |  |
 | **corcillum** | NOUN | `L018034` | 1 |  | corcillum 1 |  |  |  |  |
 | **Corcyra** | PROPN | `L018039` | 3 |  |  | Corcyra 3 |  |  |  |
 | **Cordus** | PROPN | `L018059` | 1 |  | Cordus 1 |  |  |  |  |
-| *core* — à trancher | X | — | 4 |  |  |  |  |  | core 4 |
-| *corfilianum* — à trancher | PROPN | — | 3 |  |  |  |  | Corfilianum 3 |  |
+| **core** (LX-8, hors Vocabularium) | X | — | 4 |  |  |  |  |  | core 4 |
+| **Corfilianum** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Corfilianum 3 |  |
 | **Corfinium** | PROPN | `L018070` | 6 |  |  | Corfinium 6 |  |  |  |
 | **coriandrum** | NOUN | `L018079` | 1 |  |  | coriandrum 1 |  |  |  |
 | **coriarius** | NOUN | `L018081` | 3 |  |  | coriarius 3 |  |  |  |
@@ -1454,14 +1627,17 @@
 | **Corinthius** | ADJ | `L018096` | 95 | corinthius 1 |  | Corinthius 1 | corinthius 91 |  | corinthius 2 |
 | **Corinthius** | NOUN | `L018096` | 1 |  |  |  | corinthius 1 |  |  |
 | **Corinthus** | PROPN | `L018097` | 9 |  | Corinthus 2 | Corinthus 7 |  |  |  |
+| **coriosolitae** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | Coriosolitae 1 |  |  |  |
 | **corium** | NOUN | `L018107` | 8 |  | corium 1 | corium 7 |  |  |  |
 | **Cornelius** | ADJ | `L018116` | 2 |  | Cornelius 2 |  |  |  |  |
 | **Cornelius** | PROPN | `L018117` | 12 |  |  | Cornelius 12 |  |  |  |
 | **cornicen** | NOUN | `L018125` | 2 |  | cornicen 1, cornicen, 1 |  |  |  |  |
 | **Cornicinus** | PROPN | `L018126` | 1 |  |  | Cornicinus 1 |  |  |  |
-| *cornificus* — à trancher | PROPN | — | 2 |  |  | Cornificus 2 |  |  |  |
+| **Cornificus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Cornificus 2 |  |  |  |
 | **corniger** | ADJ | `L018140` | 1 | corniger 1 |  |  |  |  |  |
-| *corninum* — à trancher | PROPN | — | 8 |  |  |  |  | Corninum 8 |  |
+| **Cornina** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cornina 1 |  |
+| **Corninum** (LX-8, hors Vocabularium) | PROPN | — | 8 |  |  |  |  | Corninum 8 |  |
+| **Cornium** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cornium 1 |  |
 | **cornu** | NOUN | `L018150` | 42 | cornu 7 | cornu 8 | cornu 24 | cornu 1 |  | cornu 2 |
 | **cornum** | NOUN | `L018157` | 1 |  | cornum 1 |  |  |  |  |
 | **cornutae** | PROPN | `L018163` | 1 |  |  |  |  | Cornuta 1 |  |
@@ -1469,10 +1645,11 @@
 | **corolla** | NOUN | `L018172` | 1 |  | corolla 1 |  |  |  |  |
 | **corona** | NOUN | `L018175` | 26 | corona 1 | corona 4 | corona 17 | corona 1 |  | corona 3 |
 | **corono** | VERB | `L018196` | 127 | corono 1 |  |  | corono 1 | corono 124 | corono 1 |
+| **corpo** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | corpo 1 |
 | **corporalis** | ADJ | `L018203` | 338 |  |  | corporalis 2 | corporalis 335 |  | corporalis 1 |
 | **corporalis** | NOUN | `L018203` | 9 |  |  |  | corporalis 9 |  |  |
 | **corporaliter** | ADV | `L018205` | 17 |  |  | corporaliter 1 | corporaliter 15 |  | corporaliter 1 |
-| *corporeitas* — à trancher | NOUN | — | 22 |  |  |  | corporeitas 22 |  |  |
+| **corporeitas** (LX-8, hors Vocabularium) | NOUN | — | 22 |  |  |  | corporeitas 22 |  |  |
 | **corporeus** | ADJ | `L018214` | 103 |  |  |  | corporeus 103 |  |  |
 | **corporeus** | NOUN | `L018214` | 1 |  |  |  | corporeus 1 |  |  |
 | **corpulentia** | NOUN | `L018219` | 1 |  |  |  | corpulentia 1 |  |  |
@@ -1480,8 +1657,9 @@
 | **corpusculum** | NOUN | `L018223` | 1 |  |  | corpusculum 1 |  |  |  |
 | **correctio** | NOUN | `L018230` | 4 |  |  | correctio 1 |  |  | correctio 3 |
 | **correlatio** | NOUN | `L018239` | 1 |  |  |  |  |  | correlatio 1 |
+| **correlativus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | correlatiuus 1 |  |  |
 | **correptio** | NOUN | `L018242` | 4 |  |  | correptio 3 |  |  | correptio 1 |
-| *correspondeo* — à trancher | VERB | — | 4 |  |  |  | correspondeo 4 |  |  |
+| **correspondeo** (LX-8, hors Vocabularium) | VERB | — | 4 |  |  |  | correspondeo 4 |  |  |
 | **corrigia** | NOUN | `L018255` | 3 |  |  | corrigia 3 |  |  |  |
 | **corrigo** | VERB | `L018257` | 15 |  | corrigo 1 | corrigo 12 | corrigo 1 |  | corrigo 1 |
 | **corripio** | VERB | `L018258` | 15 | corripio 3 | corripio 3 | corripio 8 | corripio 1 |  |  |
@@ -1499,13 +1677,14 @@
 | **corruptivus** | ADJ | `L018290` | 4 |  |  |  | corruptiuus 3 |  | corruptiuus 1 |
 | **corruptor** | NOUN | `L018291` | 1 |  | corruptor 1 |  |  |  |  |
 | **corruptus** | ADJ | `L018294,L018295` | 5 |  | corruptus 2 | corruptus 3 |  |  |  |
-| *corsania* — à trancher | PROPN | — | 2 |  |  |  |  | Corsania 2 |  |
-| *corsanicum* — à trancher | PROPN | — | 4 |  |  |  |  | Corsanicum 4 |  |
+| **Corsania** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Corsania 2 |  |
+| **Corsanicum** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Corsanicum 4 |  |
 | **cortex** | NOUN | `L018309` | 13 |  | cortex 2 | cortex 10 | cortex 1 |  |  |
 | **coruscatio** | NOUN | `L018336` | 1 |  |  |  |  |  | coruscatio 1 |
 | **corusco** | VERB | `L018338` | 2 |  |  | corusco 1 |  |  | corusco 1 |
 | **coruscus** | ADJ | `L018340` | 2 | coruscus 1 | coruscus 1 |  |  |  |  |
-| *coruulus* — à trancher | PROPN | — | 2 |  |  |  |  | Coruulus 2 |  |
+| **Coruulus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Coruulus 2 |  |
+| **coruulus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | coruulus 1 |
 | **corvus** | NOUN | `L018343` | 6 |  | corvus 4 | corvus 1 |  |  | coruus 1 |
 | **Corydon** | PROPN | `L018357` | 1 |  |  |  |  |  | corydon 1 |
 | **corymbus** | NOUN | `L018368` | 1 | corymbus 1 |  |  |  |  |  |
@@ -1513,14 +1692,16 @@
 | **cos** | NOUN | `L018387` | 2 |  |  | cos 2 |  |  |  |
 | **Cosa** | PROPN | `L018388` | 1 |  |  | Cosa 1 |  |  |  |
 | **Cosconius** | PROPN | `L018394` | 1 |  |  | Cosconius 1 |  |  |  |
-| *cosfridus* — à trancher | PROPN | — | 4 |  |  |  |  | Cosfridus 4 |  |
+| **Cosella** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cosella 1 |  |
+| **Cosfridus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Cosfridus 4 |  |
 | **cosmographus** | NOUN | `L018411` | 1 |  |  |  |  |  | cosmographus 1 |
-| *cospertus* — à trancher | PROPN | — | 58 |  |  |  |  | Cospertus 58 |  |
-| *cosprandus* — à trancher | PROPN | — | 11 |  |  |  |  | Cosprandus 11 |  |
+| **Cospertus** (LX-8, hors Vocabularium) | PROPN | — | 58 |  |  |  |  | Cospertus 58 |  |
+| **Cosprandus** (LX-8, hors Vocabularium) | PROPN | — | 11 |  |  |  |  | Cosprandus 11 |  |
+| **Cospulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cospulus 1 |  |
 | **Cossinius** | PROPN | `L018421` | 4 |  |  | Cossinius 4 |  |  |  |
 | **costa** | NOUN | `L018432` | 3 |  |  |  | costa 3 |  |  |
-| *cotianum* — à trancher | PROPN | — | 2 |  |  |  |  | Cotianum 2 |  |
-| *cotini* — à trancher | NOUN | — | 3 | cotini 3 |  |  |  |  |  |
+| **Cotianum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cotianum 2 |  |
+| **cotini** (LX-8, hors Vocabularium) | NOUN | — | 3 | cotini 3 |  |  |  |  |  |
 | **Cotta** | PROPN | `L018468` | 7 | aurelius 1 | Cotta 1 | Cotta 4 |  | Aurelius 1 |  |
 | **cottidianus** | ADJ | `L018477` | 17 |  |  | cottidianus 12 | quotidianus 4 |  | quotidianus 1 |
 | **cottidie** | ADV | `L018478` | 55 |  | cotidie 5 | cottidie 34 | cottidie 9 | cottidie 2 | cotidie 5 |
@@ -1551,6 +1732,7 @@
 | **credibilis** | ADJ | `L018627` | 4 | credibilis 1 |  | credibilis 2 |  |  | credibilis 1 |
 | **creditor** | NOUN | `L018633` | 7 |  | creditor 1 | creditor 5 | creditor 1 |  |  |
 | **credo** | VERB | `L018636` | 498 | credo 27 | credo 21 | credo 298 | credo 105 | credo 19 | credo 28 |
+| **credra** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | credra 1 |  |  |  |  |
 | **credulitas** | NOUN | `L018639` | 6 |  | credulitas 2 |  | credulitas 3 |  | credulitas 1 |
 | **credulus** | ADJ | `L018640` | 2 | credulus 1 | credulus 1 |  |  |  |  |
 | **crementum** | NOUN | `L018647` | 1 |  |  |  | crementum 1 |  |  |
@@ -1566,16 +1748,21 @@
 | **crepusculum** | NOUN | `L018701` | 1 |  | crepusculum 1 |  |  |  |  |
 | **Cres** | NOUN | `L018702` | 2 |  |  | Cres 2 |  |  |  |
 | **Cres** | PROPN | `L018702` | 1 |  | Cres 1 |  |  |  |  |
+| **Crescens** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Crescens 1 |  |  |  |
+| **Cresciulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cresciulus 1 |  |
+| **Cresciusulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cresciusulus 1 |  |
 | **cresco** | VERB | `L018704` | 45 | cresco 5 | cresco 7 | cresco 23 | cresco 8 |  | cresco 2 |
 | **Creta** | PROPN | `L018712` | 7 |  |  | Creta 5 |  | Creta 2 |  |
 | **creta** | NOUN | `L018713` | 4 |  |  | creta 4 |  |  |  |
 | **creta** | X | `L018713` | 1 |  |  |  |  |  | creta 1 |
 | **cretatus** | ADJ | `L018720` | 1 |  |  | cretatus 1 |  |  |  |
 | **Cretenses** | NOUN | `L018722` | 1 |  |  | Cretenses 1 |  |  |  |
+| **Creti** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Creti 1 |  |
 | **Creticus** | PROPN | `L018733` | 1 |  |  | Creticus 1 |  |  |  |
 | **cretosus** | ADJ | `L018738` | 1 |  |  | cretosus 1 |  |  |  |
 | **cretura** | NOUN | `L018741` | 1 |  |  | cretura 1 |  |  |  |
 | **Creusa** | PROPN | `L018744` | 2 |  |  |  |  |  | creusa 2 |
+| **cribellatus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | cribellatus 1 |  |  |  |
 | **cribellum** | NOUN | `L018750` | 1 |  |  |  |  |  | cribellum 1 |
 | **cribro** | VERB | `L018754` | 3 |  |  | cribro 1 |  |  | cribro 2 |
 | **cribrum** | NOUN | `L018755` | 2 |  |  |  |  |  | cribrum 2 |
@@ -1583,11 +1770,11 @@
 | **criminor** | VERB | `L018766` | 3 |  | criminor 1 | criminor 2 |  |  |  |
 | **criminosus** | ADJ | `L018768` | 1 |  |  |  |  |  | criminosus 1 |
 | **crinis** | NOUN | `L018778` | 11 | crinis 7 | crinis 2 |  |  |  | crinis 2 |
-| *crispinulus* — à trancher | PROPN | — | 4 |  |  |  |  | Crispinulus 4 |  |
+| **Crispinulus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Crispinulus 4 |  |
 | **Crispus** | PROPN | `L018800` | 2 |  |  | Crispus 2 |  |  |  |
 | **crispus** | ADJ | `L018801` | 1 |  |  |  | crispus 1 |  |  |
 | **crista** | NOUN | `L018803` | 3 | crista 1 |  | crista 2 |  |  |  |
-| *cristallus* — à trancher | NOUN | — | 3 |  |  | cristallus 3 |  |  |  |
+| **cristallus** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  | cristallus 3 |  |  |  |
 | **cristatus** | ADJ | `L018805` | 1 | cristatus 1 |  |  |  |  |  |
 | **croceus** | ADJ | `L018835` | 2 | croceus 1 | croceus 1 |  |  |  |  |
 | **crocodilus** | NOUN | `L018856` | 1 |  |  | crocodilus 1 |  |  |  |
@@ -1596,9 +1783,10 @@
 | **Croesus** | PROPN | `L018873` | 1 |  | Croesus 1 |  |  |  |  |
 | **crotalistria** | NOUN | `L018886` | 1 |  | crotalistria 1 |  |  |  |  |
 | **cruciatus** | NOUN | `L018914` | 8 |  |  | cruciatus 8 |  |  |  |
-| *crucicula* — à trancher | PROPN | — | 3 |  |  |  |  | Crucicula 3 |  |
+| **Crucicula** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Crucicula 3 |  |
 | **crucifigo** | VERB | `L018918` | 63 |  |  | crucifigo 50 | crucifigo 12 |  | crucifigo 1 |
 | **crucio** | VERB | `L018921` | 16 | crucio 1 | crucio 3 | crucio 9 | crucio 1 |  | crucio 2 |
+| **crude** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | crude 1 |
 | **crudelis** | ADJ | `L018930` | 14 | crudelis 1 | crudelis 5 | crudelis 4 | crudelis 3 |  | crudelis 1 |
 | **crudelitas** | NOUN | `L018931` | 5 |  | crudelitas 1 | crudelitas 2 | crudelitas 2 |  |  |
 | **crudeliter** | ADV | `L018932` | 5 |  | crudeliter 1 | crudeliter 2 |  |  | crudeliter 2 |
@@ -1618,15 +1806,18 @@
 | **cubicus** | ADJ | `L019035` | 1 |  |  |  | cubicus 1 |  |  |
 | **cubile** | NOUN | `L019036` | 7 | cubile 1 | cubile 3 | cubile 3 |  |  |  |
 | **cubitalis** | ADJ | `L019038` | 1 |  |  |  |  | cubitalis 1 |  |
+| **cubitaria** (LX-8, hors Vocabularium) | ADJ | — | 1 |  | cubitaria 1 |  |  |  |  |
 | **cubitum** | NOUN | `L019045` | 6 |  | cubitum 2 | cubitum 4 |  |  |  |
 | **cubitus** | NOUN | `L019047` | 1 |  |  | cubitus 1 |  |  |  |
 | **cubo** | VERB | `L019048` | 2 |  | cubo 1 |  |  |  | cubo 1 |
 | **cucullus** | NOUN | `L019066` | 1 |  |  | cucullus 1 |  |  |  |
 | **cucumis** | NOUN | `L019075` | 5 |  |  | cucumis 5 |  |  |  |
-| *cufinianum* — à trancher | PROPN | — | 2 |  |  |  |  | Cufinianum 2 |  |
+| **Cufinianum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cufinianum 2 |  |
+| **cuique** (LX-8, hors Vocabularium) | PRON | — | 1 |  |  | cuique 1 |  |  |  |
 | **cujusmodi** | DET | `L019104` | 3 |  |  |  | cuiusmodi 3 |  |  |
 | **culcita** | NOUN | `L019114` | 1 |  | culcitra 1 |  |  |  |  |
 | **culex** | NOUN | `L019120` | 3 |  |  | culex 3 |  |  |  |
+| **Culfinianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Culfinianum 1 |  |
 | **Culleo** | PROPN | `L019136` | 1 |  |  | Culleo 1 |  |  |  |
 | **culleus** | NOUN | `L019138` | 2 |  | coleus 1, culleus 1 |  |  |  |  |
 | **culmen** | NOUN | `L019140` | 9 | culmen 1 |  | culmen 2 |  |  | culmen 6 |
@@ -1648,10 +1839,13 @@
 | **cum** | SCONJ | `L019179,L019180` | 3532 | cum 56 | cum 102 | cum 1141 | cum 1869 | cum 14 | cum 350 |
 | **Cumanum** | PROPN | `L019187` | 3 |  |  | Cumanum 3 |  |  |  |
 | **Cumanus** | ADJ | `L019188` | 3 |  |  | Cumanus 3 |  |  |  |
+| **cumi** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | cumi 1 |  |  |  |
 | **cuminum** | NOUN | `L019197` | 5 |  |  | cuminum 3, cyminum 2 |  |  |  |
 | **cumque** | SCONJ | `L019210` | 9 |  |  | cumque 9 |  |  |  |
 | **cumulo** | VERB | `L019219` | 6 | cumulo 1 | cumulo 1 | cumulo 4 |  |  |  |
 | **cumulus** | NOUN | `L019220` | 3 |  |  | cumulus 3 |  |  |  |
+| **Cunallariolum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cunallariolum 1 |  |
+| **cuncta** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | cuncta 1 |
 | **cunctatio** | NOUN | `L019231` | 5 | cunctatio 2 |  | cunctatio 3 |  |  |  |
 | **cuncto** | VERB | `L019241` | 4 |  | cuncto 2 | cuncto 2 |  |  |  |
 | **cunctor** | VERB | `L019242` | 7 | cunctor 1 | cunctor 2 | cunctor 2 |  |  | cunctor 2 |
@@ -1659,12 +1853,12 @@
 | **cunctus** | DET | `L019243` | 82 | cunctus 16 | cunctus 12 |  | cunctus 26 | cunctus 6 | cunctus 22 |
 | **cuneus** | NOUN | `L019252` | 6 | cuneus 2 |  | cuneus 4 |  |  |  |
 | **cuniculus** | NOUN | `L019263` | 3 |  |  | cuniculus 2, cuniculum 1 |  |  |  |
-| *cunimundus* — à trancher | PROPN | — | 109 |  |  |  |  | Cunimundus 109 |  |
-| *cunipertulus* — à trancher | PROPN | — | 2 |  |  |  |  | Cunipertulus 2 |  |
-| *cunipertus* — à trancher | PROPN | — | 38 |  |  |  |  | Cunipertus 38 |  |
-| *cuniradus* — à trancher | PROPN | — | 40 |  |  |  |  | Cuniradus 40 |  |
-| *cunius* — à trancher | PROPN | — | 2 |  |  |  |  | Cunius 2 |  |
-| *cunulus* — à trancher | PROPN | — | 3 |  |  |  |  | Cunulus 3 |  |
+| **Cunimundus** (LX-8, hors Vocabularium) | PROPN | — | 109 |  |  |  |  | Cunimundus 109 |  |
+| **Cunipertulus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cunipertulus 2 |  |
+| **Cunipertus** (LX-8, hors Vocabularium) | PROPN | — | 38 |  |  |  |  | Cunipertus 38 |  |
+| **Cuniradus** (LX-8, hors Vocabularium) | PROPN | — | 40 |  |  |  |  | Cuniradus 40 |  |
+| **Cunius** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Cunius 2 |  |
+| **Cunulus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Cunulus 3 |  |
 | **cupa** | NOUN | `L019273,L019274,L019275` | 6 |  | cupa 1 | cupa 5 |  |  |  |
 | **cupide** | ADV | `L019281` | 5 |  |  | cupide 5 |  |  |  |
 | **cupiditas** | NOUN | `L019284` | 51 | cupiditas 2 | cupiditas 3 | cupiditas 26 |  |  | cupiditas 20 |
@@ -1699,13 +1893,16 @@
 | **curius** | ADJ | `L019389` | 1 |  |  | Curius 1 |  |  |  |
 | **curo** | VERB | `L019393` | 161 | curo 1 | curo 6 | curo 121 | curo 25 |  | curo 8 |
 | **curriculum** | NOUN | `L019398` | 1 |  |  |  | curriculum 1 |  |  |
+| **currigerus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | currigerus 1 |
 | **curro** | VERB | `L019401` | 65 | curro 9 | curro 10 | curro 26 | curro 14 |  | curro 6 |
 | **currus** | NOUN | `L019404` | 21 | currus 13 | currus 1 | currus 6 |  |  | currus 1 |
 | **cursor** | NOUN | `L019415` | 1 |  | cursor 1 |  |  |  |  |
 | **cursus** | NOUN | `L019421` | 62 | cursus 13 | cursus 4 | cursus 25 | cursus 12 |  | cursus 8 |
-| *curtianum* — à trancher | PROPN | — | 2 |  |  |  |  | Curtianum 2 |  |
-| *curticella* — à trancher | NOUN | — | 21 |  |  |  |  | curticella 21 |  |
-| *curtis* — à trancher | NOUN | — | 273 |  |  |  |  | curtis 273 |  |
+| **Curtianum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Curtianum 2 |  |
+| **curticella** (LX-8, hors Vocabularium) | NOUN | — | 21 |  |  |  |  | curticella 21 |  |
+| **curtificium** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | curtificium 1 |  |
+| **Curtis** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | curtis 1 |  |
+| **curtis** (LX-8, hors Vocabularium) | NOUN | — | 273 |  |  |  |  | curtis 273 |  |
 | **Curtius** | PROPN | `L019423` | 1 |  |  | Curtius 1 |  |  |  |
 | **curto** | VERB | `L019425` | 1 |  |  | curto 1 |  |  |  |
 | **curvatura** | NOUN | `L019431` | 1 |  |  | curvatura 1 |  |  |  |
@@ -1714,10 +1911,13 @@
 | **curvo** | VERB | `L019444` | 4 | curuo 2 |  | curvo 2 |  |  |  |
 | **curvus** | ADJ | `L019447` | 9 | curuus 5 | curvus 2 | curvus 1 | curuus 1 |  |  |
 | **curvus** | NOUN | `L019447` | 1 |  |  |  | curuus 1 |  |  |
+| **Cusella** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cusella 1 |  |
 | **cuspis** | NOUN | `L019459` | 5 | cuspis 3 | cuspis 1 |  |  |  | cuspis 1 |
+| **Cussianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cussianum 1 |  |
 | **custodia** | NOUN | `L019466` | 19 |  | custodia 2 | custodia 14 | custodia 3 |  |  |
 | **custodio** | VERB | `L019470` | 66 | custodio 3 | custodio 1 | custodio 46 | custodio 12 | custodio 4 |  |
 | **custos** | NOUN | `L019474` | 75 | custos 6 | custos 2 | custos 17 | custos 4 | custos 43 | custos 3 |
+| **Custugula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Custugula 1 |  |
 | **cutis** | NOUN | `L019490` | 3 | cutis 1 | cutis 1 | cutis 1 |  |  |  |
 | **cyathus** | NOUN | `L019502` | 2 |  |  | cyathus 2 |  |  |  |
 | **Cybistra** | PROPN | `L019514` | 3 |  |  | Cybistra 3 |  |  |  |
@@ -1743,6 +1943,8 @@
 | **Cyrenensis** | ADJ | `L019699` | 3 |  |  | Cyrenensis 3 |  |  |  |
 | **Cyrillus** | NOUN | `L019702` | 4 |  |  |  | cyrillus 4 |  |  |
 | **Cyrillus** | PROPN | `L019702` | 1 |  |  |  | cyrillus 1 |  |  |
+| **Cyrinus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Cyrinus 1 |  |  |  |
 | **Cyrrhestica** | PROPN | `L019711` | 2 |  |  | Cyrrhestica 2 |  |  |  |
 | **Cyrus** | PROPN | `L019715` | 1 |  |  | Cyrus 1 |  |  |  |
+| **cytaeinis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  | Cytaeinis 1 |  |  |  |  |
 | **Cyzicum** | PROPN | `L019745` | 4 |  |  | Cyzicum 4 |  |  |  |

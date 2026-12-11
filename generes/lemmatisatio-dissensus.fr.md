@@ -85,7 +85,7 @@
 | *facile* | ADV | 78 | *facile* | *facilis* | *facile* | *facile* |  | *facile* | **facile** `L027573` (LX-4) |
 | *plus* | ADV | 78 | *multum* | *multus* | *multum* | *plus* | *plus* | *multum* | **plurimum** `L054792` (LA-4) |
 | *summa* | ADJ | 76 | *superus* | *superus* | *summus* | *summus* |  | *summus* | **superus** `L068781` (LJ-3) |
-| *iii* | NUM | 75 |  |  | *tres* | *iii* |  |  | **tres** `L072271` (LX-4) |
+| *iii* | NUM | 75 |  |  | *tres* | *iii* |  |  | **iii** — (LX-8) |
 | *loca* | NOUN | 71 | *locus* | *locum* | *locus* | *locus* | *locum* |  | **locus** `L040878` (LX-4) |
 | *hierusalem* | PROPN | 70 |  | *hierusalem* | *hierosolyma* |  |  |  | **Hierosolyma** `L032267` (LX-4) |
 | *uoluit* | VERB | 70 | *uoluo* | *uolo* | *uolo* | *uolo* | *uolo* | *uolo* | **volo** `L075795` (LX-4) |
@@ -153,7 +153,7 @@
 | *inferior* | ADJ | 33 | *inferus* |  |  | *inferus* |  | *inferior* | **inferus** `L035882` (LX-4) |
 | *paulo* | ADV | 33 | *paulo* | *paulus* | *paulo* | *paulus* |  |  | **paulo** `L051298` (LX-4) |
 | *proximum* | ADJ | 33 | *propior* |  | *proximus* | *proximus* |  |  | **propinquus** `L057578` (LJ-3) |
-| *siluestri* | PROPN | 33 |  |  |  |  | *syluester* | *siluester* | **Silvester** `L065271` (LX-4) |
+| *siluestri* | PROPN | 33 |  |  |  |  | *syluester* | *siluester* | **Syluester** — (LX-8) |
 | *plerumque* | ADV | 32 | *plerumque* | *plerusque* | *plerumque* |  |  |  | **plerumque** `L054676` (LX-4) |
 | *proximi* | ADJ | 31 | *propior* |  | *proximus* | *proximus* | *proximus* |  | **propinquus** `L057578` (LJ-3) |
 | *tenebris* | NOUN | 31 | *tenebrae* | *tenebrae* | *tenebrae* | *tenebra* |  | *tenebrae* | **tenebrae** `L070150` (LX-4) |
@@ -206,10 +206,10 @@
 | *potissime* | ADV | 22 |  |  |  | *potius* |  | *potissime* | **potissime** `L055596` (LX-4) |
 | *proximis* | ADJ | 22 | *propior* | *propior* | *proximus* | *proximus* |  | *propior* | **propinquus** `L057578` (LJ-3) |
 | *quantum* | PRON | 22 | *quantum* |  | *quantus* |  |  |  | **quantus** `L059033` (LX-4) |
-| *ui* | NUM | 22 |  | *sex* |  | *ui* |  |  | **sex** `L064917` (LX-4) |
+| *ui* | NUM | 22 |  | *sex* |  | *ui* |  |  | **vi** — (LX-8) |
 | *aperte* | ADV | 21 |  | *apertus* | *aperte* | *aperte* |  | *aperte* | **aperte** `L005047` (LX-4) |
 | *dictum* | NOUN | 21 |  | *dictum* | *dictum* | *dictum* |  | *dico* | **dictum** `L022079` (LX-4) |
-| *gerardus* | PROPN | 21 |  |  |  |  | *gherardus* | *gerardus* | à trancher (LX-8) |
+| *gerardus* | PROPN | 21 |  |  |  |  | *gherardus* | *gerardus* | **Gherardus** — (LX-8) |
 | *inferiori* | ADJ | 21 |  |  | *inferus* | *inferus* |  | *infra* | **inferus** `L035882` (LX-4) |
 | *infima* | ADJ | 21 |  |  | *infimus* | *inferus* |  |  | **inferus** `L035882` (LX-4) |
 | *intelliguntur* | VERB | 21 |  |  |  | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
@@ -224,7 +224,7 @@
 | *comis* | NOUN | 19 | *coma* |  |  |  | *comes* |  | **comes** `L015490` (LX-4) |
 | *consulto* | NOUN | 19 |  |  | *consultum* |  |  | *consultus* | **consultum** `L017421` (LX-4) |
 | *generum* | NOUN | 19 | *gener* |  | *genus* | *genus* |  | *gener* | **genus** `L030323` (LX-4) |
-| *causari* | VERB | 18 |  |  |  | *causo* |  | *causor* | **causor** `L012415` (LX-4) |
+| *causari* | VERB | 18 |  |  |  | *causo* |  | *causor* | **causo** — (LX-8) |
 | *germanorum* | NOUN | 18 |  |  | *germani* |  | *germanus* |  | **Germanus** `L030388` (LX-4) |
 | *libris* | NOUN | 18 |  | *libra* | *liber* | *liber* |  | *liber* | **liber** `L040239` (LX-4) |
 | *nouissimo* | ADJ | 18 | *nouus* |  | *nouissimus* | *nouus* |  | *nouus* | **novus** `L047237` (LX-4) |
@@ -236,7 +236,7 @@
 | *summus* | ADJ | 18 | *superus* |  | *summus* | *summus* |  | *summus* | **superus** `L068781` (LJ-3) |
 | *c* | NOUN | 17 |  | *consultum* |  |  |  | *c* | **Petronius** `L053330` (LX-4) |
 | *diligentius* | ADV | 17 | *diligenter* | *diligo* | *diligenter* | *diligenter* | *diligenter* |  | **diligenter** `L022299` (LX-4) |
-| *domi* | ADV | 17 |  | *domus* | *domi* |  |  |  | **domus** `L023358` (LX-4) |
+| *domi* | ADV | 17 |  | *domus* | *domi* |  |  |  | **domi** — (LX-8) |
 | *exterior* | ADJ | 17 | *exter* |  |  | *exterior* |  |  | **exter** `L027346` (LJ-3) |
 | *inferius* | ADV | 17 |  |  |  | *infra* | *infere* | *infra* | **infra** `L036007` (LA-4) |
 | *intelligamus* | VERB | 17 |  |  |  | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
@@ -377,12 +377,12 @@
 | *auis* | NOUN | 9 | *auis* | *auis* | *auis* | *auis* |  | *auus* | **avis** `L007739` (LX-4) |
 | *complectitur* | VERB | 9 |  |  | *complecio* | *complector* |  | *complector* | **complector** `L015973` (LX-4) |
 | *coniugi* | NOUN | 9 | *coniux* |  | *coniunx* |  | *coniunx* |  | **conjunx** `L016972` (LX-4) |
-| *conplacuit* | VERB | 9 |  |  | *complaceo* |  | *compliceo* |  | **complaceo** `L015960` (LX-4) |
+| *conplacuit* | VERB | 9 |  |  | *complaceo* |  | *compliceo* |  | **compliceo** — (LX-8) |
 | *epistola* | NOUN | 9 |  |  |  | *epistola* | *epistula* | *epistola* | **epistula** `L025380` (LX-4) |
 | *frigore* | NOUN | 9 | *frigus* | *frigor* | *frigus* | *frigus* |  |  | **frigus** `L029310` (LX-4) |
 | *impune* | ADV | 9 | *impune* | *impunis* | *impune* |  |  |  | **impune** `L034477` (LX-4) |
 | *intellexi* | VERB | 9 |  | *intellego* | *intellego* | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
-| *karoli* | PROPN | 9 |  |  |  |  | *carolus* | *karolus* | **Karolus** `L038698` (LX-4) |
+| *karoli* | PROPN | 9 |  |  |  |  | *carolus* | *karolus* | **Carolus** — (LX-8) |
 | *late* | ADV | 9 | *late* | *latus* | *late* |  |  |  | **late** `L039442` (LX-4) |
 | *minimo* | ADJ | 9 |  | *minimus* | *paruus* |  |  | *paruus* | **parvus** `L051008` (LX-4) |
 | *natus* | NOUN | 9 | *natus* | *nascor* |  |  |  |  | **natus** `L046037` (LX-4) |
@@ -410,7 +410,7 @@
 | *nihilo* | ADV | 8 |  |  | *nihilominus* |  | *nihilo* |  | **nihilominus** `L046738` (LX-4) |
 | *nouissimus* | ADJ | 8 |  |  | *nouissimus* | *nouus* |  |  | **novissimus** `L047226` (LX-4) |
 | *obedire* | VERB | 8 |  |  |  | *obedio* | *oboedio* | *oboedio* | **oboedio** `L047822` (LX-4) |
-| *obiectis* | NOUN | 8 |  |  |  | *obiectum* |  | *obiectus* | **objectus** `L047682` (LX-4) |
+| *obiectis* | NOUN | 8 |  |  |  | *obiectum* |  | *obiectus* | **obiectum** — (LX-8) |
 | *pascua* | NOUN | 8 |  | *pascua* | *pascuum* |  |  | *pascuum* | **pascuum** `L051022` (LX-4) |
 | *paulisper* | ADV | 8 |  | *paulisper* | *paullisper* |  |  |  | **paulisper** `L051297` (LX-4) |
 | *posteriora* | ADJ | 8 |  |  |  | *posterus* |  | *post* | **posterus** `L055455` (LX-4) |
@@ -454,7 +454,7 @@
 | *triduo* | NOUN | 7 |  |  | *triduum* | *triduus* |  |  | **triduum** `L072412` (LX-4) |
 | *ulteriorem* | ADJ | 7 |  |  | *ulterior* | *ultimus* |  |  | **ulterior** `L075393` (LJ-3) |
 | *umeros* | NOUN | 7 | *humerus* | *umerus* | *umerus* |  |  |  | **umerus** `L075481` (LX-4) |
-| *unianimiter* | ADV | 7 |  |  | *unianimiter* |  | *unanimiter* |  | **unanimiter** `L075503` (LX-4) |
+| *unianimiter* | ADV | 7 |  |  | *unianimiter* |  | *unanimiter* |  | **unianimiter** — (LX-8) |
 | *uno* | ADJ | 7 |  | *unus* | *unus* | *primus* |  |  | **unus** `L075692` (LX-4) |
 | *unum* | ADJ | 7 |  | *unus* |  | *primus* |  |  | **unus** `L075692` (LX-4) |
 | *abeam* | VERB | 6 |  |  | *abeo* |  | *habeo* |  | **habeo** `L031307` (LX-4) |
@@ -500,7 +500,7 @@
 | *temptat* | VERB | 6 | *tento* | *tento* | *tempto* |  |  |  | **tento** `L070210` (LX-4) |
 | *uallis* | NOUN | 6 | *uallis* |  | *ualles* |  |  | *uallis* | **valles** `L073524` (LX-4) |
 | *uarie* | ADV | 6 |  | *uarius* | *uarie* |  |  | *uarie* | **varie** `L073633` (LX-4) |
-| *xiiii* | NUM | 6 |  |  | *xiiii* |  | ** | *xiiii* | **XIIII** — (LN-5) |
+| *xiiii* | NUM | 6 |  |  | *xiiii* |  | ** | *xiiii* | **xiiii** — (LX-8) |
 | *abiectis* | VERB | 5 |  |  | *abicio* | *abiicio* |  |  | **abicio** `L000134` (LX-4) |
 | *aderit* | VERB | 5 | *assum* | *adsum* | *adsum* |  |  |  | **adsum** `L001591` (LX-4) |
 | *audacius* | ADV | 5 |  | *audax* | *audacter* |  |  |  | **audacter** `L007551` (LX-4) |
@@ -523,7 +523,7 @@
 | *molliter* | ADV | 5 |  | *mollis* | *molliter* |  |  |  | **mollis** `L044693` (LX-4) |
 | *natu* | NOUN | 5 | *natu* | *natus* | *natus* |  |  | *natus* | **natus** `L046037` (LX-4) |
 | *olera* | NOUN | 5 |  |  | *holus* | *olus* |  |  | **holus** `L032565` (LX-4) |
-| *omega* | NOUN | 5 |  |  | *omega* | ** |  | *omega* | à trancher (LX-8) |
+| *omega* | NOUN | 5 |  |  | *omega* | ** |  | *omega* | **omega** — (LX-8) |
 | *operentur* | VERB | 5 |  |  |  | *operor* |  | *opero* | **operor** `L049014` (LX-4) |
 | *pascitur* | VERB | 5 | *pasco* | *pascor* | *pasco* | *pasco* |  |  | **pasco** `L051019` (LX-4) |
 | *pendens* | VERB | 5 | *pendeo* | *pendeo* | *pendo* | *pendeo* |  |  | **pendeo** `L051697` (LX-4) |
@@ -617,7 +617,7 @@
 | *relictam* | VERB | 4 | *relinquo* |  | *reliquo* |  | *relinquo* |  | **relinquo** `L060346` (LX-4) |
 | *remus* | NOUN | 4 | *remus* |  | *remi* |  |  |  | **remus** `L060476` (LX-4) |
 | *reuertor* | VERB | 4 | *reuertor* | *reuerto* |  |  |  |  | **reverto** `L061062` (LX-4) |
-| *samuhel* | PROPN | 4 |  |  | *samuhel* |  | *samuel* |  | **Samuel** `L062514` (LX-4) |
+| *samuhel* | PROPN | 4 |  |  | *samuhel* |  | *samuel* |  | **Samuhel** — (LX-8) |
 | *sublatum* | VERB | 4 |  |  | *suffero* | *tollo* |  |  | **suffero** `L068129` (LX-4) |
 | *temptauit* | VERB | 4 | *tento* |  | *tempto* |  |  | *tempto* | **tento** `L070210` (LX-4) |
 | *terrestria* | ADJ | 4 |  |  | *terrestris* | *terrestris* |  | *terrester* | **terrestris** `L070379` (LX-4) |
@@ -638,7 +638,7 @@
 | *beatior* | ADJ | 3 |  | *beo* | *beatus* |  |  |  | **beo** `L008852` (LX-4) |
 | *brachio* | NOUN | 3 |  |  | *bracchium* |  |  | *brachium* | **bracchium** `L009631` (LX-4) |
 | *bruta* | NOUN | 3 |  |  |  | *brutus* |  | *brutum* | **Brutus** `L009851` (LX-4) |
-| *causati* | VERB | 3 |  |  | *causor* | *causo* |  |  | **causor** `L012415` (LX-4) |
+| *causati* | VERB | 3 |  |  | *causor* | *causo* |  |  | **causo** — (LX-8) |
 | *certissime* | ADV | 3 |  |  | *certe* | *certus* |  |  | **certe** `L012982` (LX-4) |
 | *certum* | NOUN | 3 | *certum* |  |  | *certus* |  |  | **certus** `L012997` (LX-4) |
 | *cibaria* | NOUN | 3 |  | *cibaria* | *cibarium* |  |  |  | **cibarium** `L013616` (LX-4) |
@@ -646,13 +646,13 @@
 | *coeperant* | VERB | 3 |  | *coepio* | *coepi* |  |  |  | **coepio** `L014973` (LX-4) |
 | *coeperint* | VERB | 3 |  | *coepio* | *coepi* |  |  |  | **coepio** `L014973` (LX-4) |
 | *coepta* | VERB | 3 |  | *coepio* | *coepi* |  |  |  | **coepio** `L014973` (LX-4) |
-| *complacui* | VERB | 3 |  |  |  | *complaceo* | *compliceo* |  | **complaceo** `L015960` (LX-4) |
+| *complacui* | VERB | 3 |  |  |  | *complaceo* | *compliceo* |  | **compliceo** — (LX-8) |
 | *concupiuit* | VERB | 3 | *concupisco* | *concupio* | *concupio* |  |  |  | **concupio** `L016413` (LX-4) |
 | *coniuges* | NOUN | 3 | *coniux* | *coniunx* |  |  |  |  | **conjunx** `L016972` (LX-4) |
 | *constiterat* | VERB | 3 |  | *consto* | *consisto* |  |  |  | **consisto** `L017197` (LX-4) |
 | *contemplantibus* | VERB | 3 |  |  | *contemplo* | *contemplor* |  |  | **contemplor** `L017498` (LX-4) |
 | *conubia* | NOUN | 3 | *connubium* | *conubium* | *conubium* |  |  |  | **conubium** `L017769` (LX-4) |
-| *cristallum* | NOUN | 3 |  | *crystallum* | *cristallus* |  |  |  | **crystallum** `L019009` (LX-4) |
+| *cristallum* | NOUN | 3 |  | *crystallum* | *cristallus* |  |  |  | **cristallus** — (LX-8) |
 | *decore* | NOUN | 3 | *decus* |  |  | *decor* |  | *decor* | **decor** `L020279` (LX-4) |
 | *dignamur* | VERB | 3 |  | *digno* |  |  |  | *dignor* | **dignor** `L022239` (LX-4) |
 | *dispersa* | VERB | 3 |  | *dispergo* | *dispergo* |  |  | *disperdo* | **dispergo** `L022777` (LX-4) |
@@ -676,7 +676,7 @@
 | *impendere* | VERB | 3 |  | *impendeo* | *impendeo* | *impendo* |  |  | **impendeo** `L034150` (LX-4) |
 | *incensorum* | NOUN | 3 |  | ** | *incensum* |  |  |  | **incensum** `L034753` (LX-4) |
 | *indos* | PROPN | 3 | *indi* | *indus* |  |  |  |  | **Indus** `L035349` (LS-4) |
-| *inobedientiam* | NOUN | 3 |  |  |  | *inobedientia* |  | *inoboedientia* | **inoboedientia** `L036376` (LX-4) |
+| *inobedientiam* | NOUN | 3 |  |  |  | *inobedientia* |  | *inoboedientia* | **inobedientia** — (LX-8) |
 | *intellegas* | VERB | 3 | *intelligo* |  | *intellego* |  |  |  | **intellego** `L036992` (LX-4) |
 | *intelligebant* | VERB | 3 |  |  |  | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
 | *iusta* | NOUN | 3 | *iusta* |  | *iustum* |  |  |  | **justa** `L038608` (LX-4) |
@@ -687,7 +687,7 @@
 | *minimam* | ADJ | 3 |  |  | *minimus* | *paruus* |  | *paruus* | **parvus** `L051008` (LX-4) |
 | *misso* | VERB | 3 |  |  | *misso* | *mitto* |  |  | **mitto** `L044489` (LX-4) |
 | *moreris* | VERB | 3 | *morior* |  | *moror* |  |  |  | **morior** `L044989` (LX-4) |
-| *neglegenter* | ADV | 3 | *negligenter* |  | *neglenter* |  |  |  | à trancher (LX-8) |
+| *neglegenter* | ADV | 3 | *negligenter* |  | *neglenter* |  |  |  | **negligenter** — (LX-8) |
 | *nouissimos* | ADJ | 3 |  |  | *nouissimus* |  |  | *nouus* | **novissimus** `L047226` (LX-4) |
 | *nymphe* | NOUN | 3 |  | *nymphe* |  |  |  | *nympha* | **nympha** `L047546` (LX-4) |
 | *obediendi* | VERB | 3 |  |  |  | *obedio* | *oboedio* |  | **oboedio** `L047822` (LX-4) |
@@ -704,9 +704,9 @@
 | *queruntur* | VERB | 3 |  | *queror* |  |  |  | *quaero* | **quaero** `L058939` (LX-4) |
 | *qui* | SCONJ | 3 |  | *qui* |  |  | *quia* |  | **quia** `L059162` (LX-4) |
 | *radicantur* | VERB | 3 |  |  |  | *radico* |  | *radicor* | **radico** `L059505` (LX-4) |
-| *redemi* | VERB | 3 | *redimo* | *redemo* |  |  |  |  | **redimo** `L060029` (LX-4) |
+| *redemi* | VERB | 3 | *redimo* | *redemo* |  |  |  |  | **redemo** — (LX-8) |
 | *redemisti* | VERB | 3 |  |  | *reemo* | *redimo* |  |  | **redimo** `L060029` (LX-4) |
-| *relatiuum* | NOUN | 3 |  |  |  | *relatiuus* |  | *relatiuum* | **relativus** `L060307` (LX-4) |
+| *relatiuum* | NOUN | 3 |  |  |  | *relatiuus* |  | *relatiuum* | **relativum** — (LX-8) |
 | *restiterunt* | VERB | 3 |  | *resto* | *resisto* | *resisto* |  |  | **resisto** `L060792` (LX-4) |
 | *salubris* | ADJ | 3 |  |  | *salubris* | *saluber* |  |  | **salubris** `L062404` (LX-4) |
 | *satis* | NOUN | 3 | *sata* |  | *satum* |  |  |  | **sata** `L062849` (LX-4) |

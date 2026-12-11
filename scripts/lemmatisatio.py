@@ -142,6 +142,10 @@ class Vocabularium:
                 for r in csv.DictReader(f, delimiter="\t"):
                     if r["type"] == "peuple" and r["garder"] == "oui":
                         self.peuples[r["vedette"]] = r["graphie"]
+        self.cles_peuples = {}
+        for pl, sg in self.peuples.items():
+            self.cles_peuples[cle(pl)] = pl
+            self.cles_peuples[cle(sg)] = pl
         self.par_lemme = {}
         for i, r in self.L.items():
             self.par_lemme.setdefault(r["lemme"], []).append(i)
@@ -186,6 +190,8 @@ def normatif(V, lemme, forme, upos):
     k, kf, g = cle(lemme), cle(forme), groupe(upos)
     if upos == "PUNCT":
         return forme, "", "EX-6"
+    if "greek" in lemme.lower() or re.search(r"[\u0370-\u03ff\u1f00-\u1fff]", forme):
+        return forme, "", "LE-1"
     if re.search(r"[0-9]", forme):
         return forme, "", "LN-5"
     if k in ("esse", "fore"):
@@ -208,13 +214,40 @@ def normatif(V, lemme, forme, upos):
         lem = FERMES[k] if k in FERMES else FERMES[kf]
         i = V.chercher(lem, upos)
         return lem, i or "", "LI-2" if g == "I" else "LP-2"
+    if upos == "NOUN" and forme[:1].isupper() and cle(lemme) in V.cles_peuples:
+        upos = "PROPN"   # LS-4 : un peuple est PROPN, même si le treebank le met en NOUN (CIRCSE)
+        lemme = V.cles_peuples[cle(lemme)]
     i = V.chercher(lemme, upos)
     if i:
         lem = V.L[i]["lemme"]
         if lem in V.peuples:
             return V.peuples[lem], i, "LS-4"
         return lem, i, "LX-4"
-    return None, "", "LX-8"
+    return construire(lemme, upos), "", "LX-8"
+
+
+VOYELLES = "aeiouy"
+
+
+def construire(lemme, upos):
+    """LX-8 : lemme d'un mot hors Vocabularium, construit mécaniquement à partir de sa forme de citation.
+
+    Minuscules (majuscule initiale pour PROPN) ; v pour u consonne : à l'initiale devant voyelle, ou entre deux voyelles ;
+    j pour i consonne : à l'initiale devant voyelle, sauf devant i et dans les noms propres en I- (grecs, hébreux :
+    décision 98 d'adnotationes) ; aucun autre changement."""
+    s = re.sub(r"[^a-z]", "", sans_quantites(lemme).lower().replace("v", "u").replace("j", "i"))
+    out = []
+    for n, c in enumerate(s):
+        av = s[n - 1] if n else ""
+        ap = s[n + 1] if n + 1 < len(s) else ""
+        if c == "u" and ap in VOYELLES and ap and (n == 0 or (av in VOYELLES and av)) and not (av == "q" or av == "g"):
+            out.append("v")
+        elif c == "i" and n == 0 and ap in VOYELLES and ap and ap != "i" and upos != "PROPN":
+            out.append("j")
+        else:
+            out.append(c)
+    r = "".join(out)
+    return r[:1].upper() + r[1:] if upos == "PROPN" else r
 
 
 def lire_treebanks():
@@ -270,14 +303,14 @@ def main():
     exemple = {}
     for tb in tbs:
         for (forme, upos, lemme), n in data[tb].items():
-            cle_c = (lemme, forme.lower() if upos != "PROPN" else forme, upos)
+            cle_c = (lemme, forme if forme[:1].isupper() else forme.lower(), upos)
             if cle_c not in cache:
                 cache[cle_c] = normatif(V, lemme, forme, upos)
             lem, i, regle = cache[cle_c]
             m = mesures[tb]
             m["mots"] += n
             m["lemmes"] += 0
-            if lem is None:
+            if regle == "LX-8":
                 m["hors"] += n
                 lem_aff = None
             else:
@@ -289,7 +322,7 @@ def main():
                 else:
                     m["autre"] += n
             regles[regle] += n
-            par_lemme[(lem_aff or "∅ " + cle(lemme), upos if lem_aff else upos)][tb][lemme] += n
+            par_lemme[(lem_aff or "∅ " + lem, upos)][tb][lemme] += n
             par_forme[(cle(forme), upos)][tb][cle(lemme)] += n
             exemple.setdefault((tb, cle(forme), upos, cle(lemme)), cle_c)
     for tb in tbs:
@@ -350,8 +383,6 @@ def main():
     for (lem, upos), v in par_lemme.items():
         hors = lem.startswith("∅ ")
         tot = sum(sum(c.values()) for c in v.values())
-        if hors and tot < 2:
-            continue
         cells = []
         for tb in tbs:
             if tb in v:
@@ -363,7 +394,7 @@ def main():
             cand = V.par_lemme.get(lem, [])
             cand = [c for c in cand if groupe(V.L[c]["upos"]) == groupe(upos)] or cand
             i = cand[0] if len(cand) == 1 else (",".join(cand[:3]) if cand else "")
-        nom = f"*{echapper(lem[2:])}* — à trancher" if hors else f"**{echapper(lem)}**"
+        nom = f"**{echapper(lem[2:])}** (LX-8, hors Vocabularium)" if hors else f"**{echapper(lem)}**"
         pages[lettre(lem[2:] if hors else lem)].append(
             (cle(lem), lem, f"| {nom} | {upos} | {('`'+i+'`') if i else '—'} | {tot} | " + " | ".join(cells) + " |"))
     for L in LETTRES:

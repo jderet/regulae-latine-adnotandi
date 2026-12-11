@@ -1,13 +1,18 @@
-24 entrées.
+31 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
-| *z* — à trancher | NOUN | — | 4 |  |  |  |  |  | z 4 |
+| **z** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  |  |  |  | z 4 |
+| **zabius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | zabius 1 |  |  |
 | **Zabulon** | PROPN | `L076424` | 3 |  |  | Zabulon 3 |  |  |  |
-| *zaccharias* — à trancher | PROPN | — | 11 |  |  | Zaccharias 11 |  |  |  |
-| *zaccheus* — à trancher | PROPN | — | 3 |  |  | Zaccheus 3 |  |  |  |
+| **Zaccharias** (LX-8, hors Vocabularium) | PROPN | — | 11 |  |  | Zaccharias 11 |  |  |  |
+| **Zaccheus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  | Zaccheus 3 |  |  |  |
+| **zacharia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | zacharia 1 |  |  |
 | **Zacharias** | PROPN | `L076428` | 4 |  |  |  | zacharias 4 |  |  |
+| **zacritus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  | zacritus 1 |  |  |  |  |
+| **Zalacus** (LX-8, hors Vocabularium) | PROPN | — | 1 | zalacus 1 |  |  |  |  |  |
 | **Zaleucus** | PROPN | `L076440` | 1 |  |  | Zaleucus 1 |  |  |  |
+| **Zana** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Zana 1 |  |
 | **Zara** | PROPN | `L076458` | 1 |  |  | Zara 1 |  |  |  |
 | **Zebedaeus** | NOUN | `L076474` | 1 |  |  |  | zebedaeus 1 |  |  |
 | **Zebedaeus** | PROPN | `L076474` | 13 |  |  | Zebedaeus 12 |  |  | zebedeus 1 |
@@ -23,6 +28,8 @@
 | **Zethus** | PROPN | `L076524` | 3 | zethus 3 |  |  |  |  |  |
 | **zizania** | NOUN | `L076554` | 11 |  |  | zizania 8 | zizania 3 |  |  |
 | **zizyphus** | NOUN | `L076557` | 1 |  |  | zizyphus 1 |  |  |  |
+| **zmintheus** (LX-8, hors Vocabularium) | ADJ | — | 1 | zmintheus 1 |  |  |  |  |  |
 | **zodiacus** | NOUN | `L076566` | 3 |  |  |  |  |  | zodiacus 3 |
 | **zona** | NOUN | `L076580` | 11 | zona 1 | zona 1 | zona 8 |  |  | zona 1 |
-| *zorobabel* — à trancher | PROPN | — | 3 |  |  | Zorobabel 3 |  |  |  |
+| **Zorobabel** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  | Zorobabel 3 |  |  |  |
+| **Zostera** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Zostera 1 |  |  |  |

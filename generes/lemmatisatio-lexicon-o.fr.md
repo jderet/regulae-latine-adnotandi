@@ -1,4 +1,4 @@
-427 entrées.
+464 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -12,16 +12,18 @@
 | **obdormio** | VERB | `L047627` | 2 |  |  | obdormio 2 |  |  |  |
 | **obduco** | VERB | `L047631` | 8 | obduco 2 | obduco 1 | obduco 5 |  |  |  |
 | **obduro** | VERB | `L047640` | 1 |  |  |  | obduro 1 |  |  |
-| *obed* — à trancher | PROPN | — | 3 |  |  | Obed 3 |  |  |  |
+| **Obed** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  | Obed 3 |  |  |  |
+| **obedibilis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | obedibilis 1 |
 | **obeo** | VERB | `L047649` | 7 | obeo 1 | obeo 3 | obeo 3 |  |  |  |
 | **oberro** | VERB | `L047651` | 5 | oberro 3 |  |  | oberro 1 |  | oberro 1 |
 | **obex** | NOUN | `L047659` | 3 | obex 2 |  |  |  |  | obex 1 |
 | **objaceo** | VERB | `L047669` | 1 | obiaceo 1 |  |  |  |  |  |
+| **obiacio** (LX-8, hors Vocabularium) | VERB | — | 1 |  | obiacio 1 |  |  |  |  |
 | **obicio** | NOUN | `L047670` | 3 |  |  |  | obicio 3 |  |  |
 | **obicio** | VERB | `L047670` | 70 | obicio 3 | obicio 2 | obicio 13 | obicio 47 |  | obicio 5 |
 | **objectio** | NOUN | `L047677` | 23 |  |  |  | obiectio 23 |  |  |
 | **objecto** | VERB | `L047678` | 2 |  |  |  |  |  | obiecto 2 |
-| *obiectum* — à trancher | NOUN | — | 177 |  |  |  | obiectum 175 |  | obiectum 2 |
+| **obiectum** (LX-8, hors Vocabularium) | NOUN | — | 177 |  |  |  | obiectum 175 |  | obiectum 2 |
 | **objectus** | NOUN | `L047682` | 5 | obiectus 1 |  | obiectus 2 |  |  | obiectus 2 |
 | **obiter** | ADV | `L047693` | 1 |  | obiter 1 |  |  |  |  |
 | **obitus** | NOUN | `L047696` | 40 | obitus 1 |  | obitus 2 |  | obitus 37 |  |
@@ -75,6 +77,7 @@
 | **obsessio** | NOUN | `L047935` | 1 |  |  | obsessio 1 |  |  |  |
 | **obsideo** | VERB | `L047942` | 10 | obsideo 4 | obsideo 2 | obsideo 4 |  |  |  |
 | **obsidio** | NOUN | `L047944` | 3 |  |  | obsidio 1 |  |  | obsidio 2 |
+| **obsidione** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | obsidione 1 |  |  |  |
 | **obsido** | VERB | `L047950` | 3 |  | obsido 2 |  |  |  | obsido 1 |
 | **obsigno** | VERB | `L047953` | 4 |  |  | obsigno 4 |  |  |  |
 | **obsisto** | VERB | `L047955` | 7 | obsisto 1 | obsisto 1 | obsisto 2 | obsisto 3 |  |  |
@@ -111,17 +114,19 @@
 | **obverto** | VERB | `L048115` | 1 |  | obverto 1 |  |  |  |  |
 | **obviam** | ADP | `L048116` | 9 |  |  | obviam 8 | obuiam 1 |  |  |
 | **obviam** | ADV | `L048116` | 7 |  |  | obviam 7 |  |  |  |
+| **obuiatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | obuiatio 1 |  |  |
 | **obvio** | VERB | `L048119` | 24 |  |  | obvio 3 | obuio 20 |  | obuio 1 |
 | **obvius** | ADJ | `L048121` | 10 | obuius 8 |  | obvius 1 |  |  | obuius 1 |
 | **obumbratio** | NOUN | `L048128` | 1 |  |  |  | obumbratio 1 |  |  |
 | **obumbro** | VERB | `L048130` | 5 |  |  | obumbro 5 |  |  |  |
 | **obvolvo** | VERB | `L048140` | 1 |  |  | obvolvo 1 |  |  |  |
-| *oc* — à trancher | X | — | 5 |  |  |  |  |  | oc 5 |
+| **oc** (LX-8, hors Vocabularium) | X | — | 5 |  |  |  |  |  | oc 5 |
 | **occaeco** | VERB | `L048152` | 2 |  |  | occaeco 1 |  |  | occaeco 1 |
 | **occallesco** | VERB | `L048157` | 1 |  |  | occallesco 1 |  |  |  |
 | **occasio** | NOUN | `L048161` | 52 | occasio 1 | occasio 5 | occasio 10 | occasio 34 | occasio 1 | occasio 1 |
 | **occasio** | PROPN | `L048161` | 1 | occasio 1 |  |  |  |  |  |
 | **occasionaliter** | ADV | `L048162` | 1 |  |  |  | occasionaliter 1 |  |  |
+| **occasiono** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | occasiono 1 |  |  |
 | **occasus** | NOUN | `L048166` | 13 | occasus 5 |  | occasus 6 |  |  | occasus 2 |
 | **occidens** | NOUN | `L048185` | 14 | occidens 4 |  | occidens 7 |  | occidens 1 | occidens 2 |
 | **occidentalis** | ADJ | `L048187` | 7 |  |  |  |  |  | occidentalis 7 |
@@ -138,16 +143,20 @@
 | **occupatio** | NOUN | `L048239` | 25 |  |  | occupatio 11 | occupatio 13 |  | occupatio 1 |
 | **occupatus** | ADJ | `L048241` | 1 |  |  | occupatus 1 |  |  |  |
 | **occupo** | VERB | `L048244` | 69 | occupo 15 | occupo 7 | occupo 35 | occupo 9 |  | occupo 3 |
+| **occuro** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | occuro 1 |  |  |  |
 | **occurro** | VERB | `L048246` | 46 | occurro 7 | occurro 1 | occurro 25 | occurro 11 |  | occurro 2 |
 | **occursus** | NOUN | `L048257` | 3 |  |  |  | occursus 3 |  |  |
 | **Oceanus** | NOUN | `L048266` | 15 | oceanus 15 |  |  |  |  |  |
 | **Oceanus** | PROPN | `L048266` | 18 | oceanus 5 |  | Oceanus 8 |  |  | oceanus 5 |
 | **ocellus** | NOUN | `L048274` | 3 |  | ocellus 3 |  |  |  |  |
 | **Ocelum** | PROPN | `L048275` | 1 |  |  | Ocelum 1 |  |  |  |
+| **ochiover** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | ochiouer 1 |
 | **ocimum** | NOUN | `L048282` | 1 |  |  | ocimum 1 |  |  |  |
 | **ocior** | ADJ | `L048285` | 2 |  | ocior 2 |  |  |  |  |
 | **ocissime** | ADV | `L048286` | 4 | ociter 3 | ocior 1 |  |  |  |  |
+| **oclo** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | oclo 1 |
 | **ocrea** | NOUN | `L048294` | 1 |  |  | ocrea 1 |  |  |  |
+| **Octarus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Octarus 1 |  |
 | **Octavia** | PROPN | `L048322` | 1 |  | Octavia 1 |  |  |  |  |
 | **Octavianus** | PROPN | `L048325` | 1 |  |  |  |  |  | octauianus 1 |
 | **Octavius** | PROPN | `L048326` | 6 |  | Octavius 3 | Octavius 3 |  |  |  |
@@ -157,31 +166,33 @@
 | **octingentesimus** | ADJ | `L048336` | 18 |  |  |  |  | octingentesimus 18 |  |
 | **octingenti** | ADJ | `L048337` | 1 |  | octingenti 1 |  |  |  |  |
 | **octingenti** | NUM | `L048337` | 3 |  | octingenti 1 | octingenti 2 |  |  |  |
-| *octipertus* — à trancher | PROPN | — | 6 |  |  |  |  | Octipertus 6 |  |
+| **Octipertus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Octipertus 6 |  |
 | **octo** | NUM | `L048340` | 58 |  |  | octo 22 |  | octo 36 |  |
 | **octo** | PROPN | `L048340` | 1 |  |  |  |  |  | octo 1 |
 | **October** | ADJ | `L048342` | 38 |  |  |  |  | october 38 |  |
 | **October** | NOUN | `L048343,L048344` | 5 |  |  | October 1 |  | october 4 |  |
-| *octobr* — à trancher | ADV | — | 2 |  |  | Octobr 2 |  |  |  |
-| *octobris* — à trancher | ADV | — | 7 |  |  | Octobris 7 |  |  |  |
-| *octobrius* — à trancher | ADJ | — | 9 |  |  |  |  | octobrius 9 |  |
+| **octobr** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  | Octobr 2 |  |  |  |
+| **octobris** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | octobris 1 |  |  |  |
+| **octobris** (LX-8, hors Vocabularium) | ADV | — | 7 |  |  | Octobris 7 |  |  |  |
+| **octobrius** (LX-8, hors Vocabularium) | ADJ | — | 9 |  |  |  |  | octobrius 9 |  |
 | **Octodurus** | PROPN | `L048348` | 1 |  |  | Octodurus 1 |  |  |  |
-| *octogenti* — à trancher | NUM | — | 2 |  |  | octogenti 2 |  |  |  |
+| **octogenti** (LX-8, hors Vocabularium) | NUM | — | 2 |  |  | octogenti 2 |  |  |  |
 | **octogesimus** | ADJ | `L048354` | 1 |  |  |  |  | octogesimus 1 |  |
 | **octoginta** | NUM | `L048357` | 11 |  | octoginta 1 | octoginta 4 | octoginta 3 | octoginta 3 |  |
 | **octoni** | ADJ | `L048366` | 1 |  |  | octonus 1 |  |  |  |
 | **oculatus** | ADJ | `L048389` | 1 |  |  | oculatus 1 |  |  |  |
 | **oculus** | NOUN | `L048396` | 239 | oculus 26 | oculus 16 | oculus 111 | oculus 67 | oculus 1 | oculus 18 |
 | **oda** | NOUN | `L048405` | 6 |  |  |  |  |  | oda 6 |
-| *odalfridus* — à trancher | PROPN | — | 3 |  |  |  |  | Odalfridus 3 |  |
-| *odalprandus* — à trancher | PROPN | — | 9 |  |  |  |  | Odalprandus 9 |  |
-| *odalsindus* — à trancher | PROPN | — | 2 |  |  |  |  | Odalsindus 2 |  |
+| **Odalfridus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Odalfridus 3 |  |
+| **Odalprandus** (LX-8, hors Vocabularium) | PROPN | — | 9 |  |  |  |  | Odalprandus 9 |  |
+| **Odalsindus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Odalsindus 2 |  |
 | **odi** | VERB | `L048415` | 66 | odi 8 | odi 4 | odi 32, odio 1 | odi 19 |  | odio 2 |
 | **odibilis** | ADJ | `L048418` | 1 |  |  | odibilis 1 |  |  |  |
 | **odiosus** | ADJ | `L048428` | 5 |  |  | odiosus 5 |  |  |  |
 | **odium** | NOUN | `L048430` | 75 | odium 17 | odium 5 | odium 34 | odium 16 |  | odium 3 |
-| *odolpaldus* — à trancher | PROPN | — | 7 |  |  |  |  | Odolpaldus 7 |  |
-| *odolpertus* — à trancher | PROPN | — | 22 |  |  |  |  | Odolpertus 22 |  |
+| **Odolfus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Odolfus 1 |  |
+| **Odolpaldus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Odolpaldus 7 |  |
+| **Odolpertus** (LX-8, hors Vocabularium) | PROPN | — | 22 |  |  |  |  | Odolpertus 22 |  |
 | **odor** | NOUN | `L048441` | 25 | odor 2 | odor 1 | odor 13 | odor 7 |  | odor 2 |
 | **odoramentum** | NOUN | `L048444` | 2 |  |  | odoramentum 2 |  |  |  |
 | **odoratus** | NOUN | `L048449` | 1 |  |  | odoratus 1 |  |  |  |
@@ -200,10 +211,10 @@
 | **offensio** | NOUN | `L048585` | 12 |  |  | offensio 11 |  | offensio 1 |  |
 | **offensus** | ADJ | `L048592` | 2 |  |  | offensus 2 |  |  |  |
 | **offero** | VERB | `L048595` | 324 | offero 4 | offero 1 | offero 46 | offero 18 | offero 245 | offero 9, obfero 1 |
-| *offersio* — à trancher | NOUN | — | 42 |  |  |  |  | offersio 42 |  |
+| **offersio** (LX-8, hors Vocabularium) | NOUN | — | 42 |  |  |  |  | offersio 42 |  |
 | **offertor** | NOUN | `L048596` | 2 |  |  |  |  | offertor 2 |  |
 | **offertor** | VERB | `L048596` | 1 |  | offertor 1 |  |  |  |  |
-| *offertum* — à trancher | NOUN | — | 18 |  |  |  |  | offertum 18 |  |
+| **offertum** (LX-8, hors Vocabularium) | NOUN | — | 18 |  |  |  |  | offertum 18 |  |
 | **officio** | VERB | `L048609` | 3 |  | officio 3 |  |  |  |  |
 | **officiose** | ADV | `L048611` | 2 |  |  | officiose 2 |  |  |  |
 | **officiosus** | ADJ | `L048613` | 1 |  | officiosus 1 |  |  |  |  |
@@ -211,11 +222,12 @@
 | **offirmatus** | ADJ | `L048622` | 1 |  |  | offirmatus 1 |  |  |  |
 | **offoco** | VERB | `L048626` | 1 |  |  | offoco 1 |  |  |  |
 | **offula** | NOUN | `L048633` | 4 |  | offula 2 | offula 2 |  |  |  |
+| **Offulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Offulus 1 |  |
 | **offundo** | VERB | `L048637` | 1 |  | offundo 1 |  |  |  |  |
-| *offus* — à trancher | PROPN | — | 24 |  |  |  |  | Offus 24 |  |
+| **Offus** (LX-8, hors Vocabularium) | PROPN | — | 24 |  |  |  |  | Offus 24 |  |
 | **Ogygius** | ADJ | `L048650` | 2 | ogygius 2 |  |  |  |  |  |
 | **oh** | INTJ | `L048652` | 1 |  |  |  |  |  | oh 1 |
-| *oil* — à trancher | X | — | 4 |  |  |  |  |  | oil 4 |
+| **oil** (LX-8, hors Vocabularium) | X | — | 4 |  |  |  |  |  | oil 4 |
 | **olea** | NOUN | `L048687` | 4 | olea 1 |  | olea 3 |  |  |  |
 | **olearis** | ADJ | `L048692` | 1 |  |  | olearis 1 |  |  |  |
 | **oleaster** | NOUN | `L048697` | 4 |  |  | oleaster 4 |  |  |  |
@@ -223,18 +235,22 @@
 | **olens** | ADJ | `L048709` | 1 | olens 1 |  |  |  |  |  |
 | **oleo** | VERB | `L048713,L048714` | 3 |  | oleo 1 | oleo 2 |  |  |  |
 | **oleum** | NOUN | `L048726` | 69 |  | oleum 1 | oleum 29 | oleum 7 | oleum 31 | oleum 1 |
+| **oligarchia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | oligarchia 1 |
 | **olim** | ADV | `L048743` | 38 | olim 12 | olim 13 | olim 9 | olim 1 | olim 2 | olim 1 |
+| **oliorum** (LX-8, hors Vocabularium) | ADV | — | 1 |  | oliorum 1 |  |  |  |  |
 | **oliva** | NOUN | `L048754` | 86 |  | oliva 2 | oliva 11 | oliua 2 | oliua 71 |  |
 | **oliva** | PROPN | `L048754` | 2 |  |  |  |  | oliua 2 |  |
 | **olivetum** | NOUN | `L048760` | 58 |  |  | olivetum 7 |  | oliuetum 51 |  |
 | **olivetum** | PROPN | `L048760` | 9 |  |  | Olivetum 1 |  | oliuetum 8 |  |
 | **olivum** | NOUN | `L048765` | 1 |  | olivum 1 |  |  |  |  |
 | **olla** | NOUN | `L048767` | 1 |  |  | olla 1 |  |  |  |
+| **Ollulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ollulus 1 |  |
 | **olor** | NOUN | `L048790,L048791` | 2 | olor 1 |  |  |  |  | olor 1 |
 | **Olus** | NOUN | `L048801` | 1 |  |  |  | olus 1 |  |  |
 | **Olympias** | PROPN | `L048813,L048814` | 1 |  |  | Olympias 1 |  |  |  |
 | **Olympus** | PROPN | `L048828,L048829,L048830` | 3 | olympus 3 |  |  |  |  |  |
-| *omega* — à trancher | NOUN | — | 4 |  |  | omega 3 |  |  | omega 1 |
+| **ombra** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | ombra 1 |
+| **omega** (LX-8, hors Vocabularium) | NOUN | — | 4 |  |  | omega 3 |  |  | omega 1 |
 | **omen** | NOUN | `L048849,L048850` | 4 | omen 4 |  |  |  |  |  |
 | **omentum** | NOUN | `L048852` | 1 | omentum 1 |  |  |  |  |  |
 | **omitto** | NOUN | `L048861` | 1 |  |  | omitto 1 |  |  |  |
@@ -254,22 +270,29 @@
 | **omnis** | PRON | `L048898` | 644 |  |  | omnis 644 |  |  |  |
 | **omnitenens** | ADJ | `L048901` | 1 |  |  |  | omnitenens 1 |  |  |
 | **onager** | NOUN | `L048917` | 2 |  |  | onager 1 |  |  | onagrus 1 |
+| **onche** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | onche 1 |
 | **Onchesmites** | NOUN | `L048920` | 1 |  |  | Onchesmites 1 |  |  |  |
 | **onerarius** | ADJ | `L048929` | 5 |  |  | onerarius 5 |  |  |  |
 | **onero** | VERB | `L048932` | 14 | onero 4 | onero 3 | onero 6 | onero 1 |  |  |
 | **onerosus** | ADJ | `L048935` | 1 |  |  | onerosus 1 |  |  |  |
+| **Onesiforus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Onesiforus 1 |  |  |  |
 | **Onesimus** | PROPN | `L048937` | 1 |  |  | Onesimus 1 |  |  |  |
+| **Oniperga** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Oniperga 1 |  |
+| **Onnulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Onnulus 1 |  |
 | **onus** | NOUN | `L048973` | 31 | onus 8 | onus 2 | onus 18 | onus 3 |  |  |
 | **onustus** | ADJ | `L048975` | 1 |  |  | onustus 1 |  |  |  |
 | **opacitas** | NOUN | `L048987` | 1 |  |  |  |  |  | opacitas 1 |
+| **opacum** (LX-8, hors Vocabularium) | NOUN | — | 1 | opacum 1 |  |  |  |  |  |
 | **opacus** | ADJ | `L048989` | 12 | opacus 6 | opacus 2 | opacus 2 | opacus 2 |  |  |
+| **Openaldus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Openaldus 1 |  |
 | **opera** | NOUN | `L048994` | 63 | opera 2 | opera 6 | opera 54 |  | opera 1 |  |
-| *operabilis* — à trancher | ADJ | — | 10 |  |  |  | operabilis 8 |  | operabilis 2 |
+| **operabilis** (LX-8, hors Vocabularium) | ADJ | — | 10 |  |  |  | operabilis 8 |  | operabilis 2 |
 | **operarius** | NOUN | `L049000` | 13 |  |  | operarius 12 | operarius 1 |  |  |
 | **operatio** | NOUN | `L049001` | 768 |  |  | operatio 8 | operatio 736 |  | operatio 24 |
 | **operativus** | ADJ | `L049002` | 29 |  |  |  | operatiuus 28 |  | operatiuus 1 |
 | **operativus** | NOUN | `L049002` | 2 |  |  |  | operatiuus 2 |  |  |
 | **operatrix** | NOUN | `L049005` | 1 |  |  |  | operatrix 1 |  |  |
+| **opere** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  | opere 1 |  |  |  |
 | **operio** | VERB | `L049012` | 20 |  | operio 1 | operio 12 | operio 3 |  | operio 4 |
 | **opero** | VERB | `L049013` | 1 |  |  |  |  |  | opero 1 |
 | **operor** | VERB | `L049014` | 457 |  |  | operor 65 | operor 371 |  | operor 21 |
@@ -298,7 +321,7 @@
 | **opportunitas** | NOUN | `L049183` | 11 |  | opportunitas 1 | opportunitas 9 | opportunitas 1 |  |  |
 | **opportunus** | ADJ | `L049184` | 29 |  | opportunus 6 | opportunus 7 | opportunus 5 | opportunus 11 |  |
 | **oppositio** | NOUN | `L049187` | 21 |  |  |  | oppositio 21 |  |  |
-| *oppositum* — à trancher | NOUN | — | 2 |  |  |  |  |  | oppositum 2 |
+| **oppositum** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  |  | oppositum 2 |
 | **oppositus** | ADJ | `L049188` | 4 | oppositus 3 |  | oppositus 1 |  |  |  |
 | **oppositus** | NOUN | `L049190` | 3 | oppositus 1 |  |  |  |  | oppositus 2 |
 | **oppressio** | NOUN | `L049192` | 1 |  |  | oppressio 1 |  |  |  |
@@ -336,7 +359,10 @@
 | **orbo** | VERB | `L049327` | 3 |  |  | orbo 1 | orbo 2 |  |  |
 | **orbus** | ADJ | `L049330` | 1 | orbus 1 |  |  |  |  |  |
 | **Orcus** | PROPN | `L049361` | 5 |  | Orcus 4 |  |  |  | orcus 1 |
+| **Orcynia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Orcynia 1 |  |  |  |
+| **Ordimannus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ordimannus 1 |  |
 | **ordinabilis** | ADJ | `L049366` | 3 |  |  |  | ordinabilis 3 |  |  |
+| **ordinamentum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | ordinamentum 1 |
 | **ordinarius** | ADJ | `L049369` | 3 |  |  |  |  |  | ordinarius 3 |
 | **ordinate** | ADV | `L049371` | 4 |  |  |  | ordinate 4 |  |  |
 | **ordinatio** | NOUN | `L049373` | 116 |  |  | ordinatio 1 | ordinatio 49 | ordinatio 63 | ordinatio 3 |
@@ -348,24 +374,30 @@
 | **ordo** | NOUN | `L049381` | 1258 | ordo 6 | ordo 9 | ordo 49 | ordo 799 | ordo 363 | ordo 32 |
 | **Orestes** | PROPN | `L049395` | 4 | orestes 4 |  |  |  |  |  |
 | **Orestilla** | PROPN | `L049398` | 2 |  | Orestilla 2 |  |  |  |  |
-| *organice* — à trancher | ADV | — | 4 |  |  |  | organice 4 |  |  |
+| **oretenus** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | oretenus 1 |
+| **organice** (LX-8, hors Vocabularium) | ADV | — | 4 |  |  |  | organice 4 |  |  |
 | **organicus** | ADJ | `L049415` | 7 |  |  |  | organicus 7 |  |  |
-| *organizatio* — à trancher | NOUN | — | 2 |  |  |  | organizatio 2 |  |  |
-| *organizo* — à trancher | VERB | — | 7 |  |  |  | organizo 7 |  |  |
+| **organista** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | organista 1 |
+| **organizabilis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | organizabilis 1 |  |  |
+| **organizatio** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | organizatio 2 |  |  |
+| **organizo** (LX-8, hors Vocabularium) | VERB | — | 7 |  |  |  | organizo 7 |  |  |
 | **organum** | NOUN | `L049418` | 131 |  |  |  | organum 123 |  | organum 8 |
 | **Orgetorix** | PROPN | `L049422` | 8 |  |  | Orgetorix 8 |  |  |  |
 | **Orgia** | NOUN | `L049423` | 1 | orgia 1 |  |  |  |  |  |
+| **Orgianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Orgianum 1 |  |
 | **orichalcum** | NOUN | `L049435` | 2 |  |  | orichalcum 2 |  |  |  |
+| **orichalcus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | orichalcus 1 |  |
 | **Oricos** | PROPN | `L049440` | 1 |  | Oricos 1 |  |  |  |  |
 | **oricularius** | ADJ | `L049441` | 1 |  | oricularius 1 |  |  |  |  |
 | **oriens** | NOUN | `L049444` | 17 | oriens 4 |  | oriens 9 |  | oriens 1 | oriens 3 |
 | **orientalis** | ADJ | `L049447` | 4 |  |  |  |  |  | orientalis 4 |
+| **orientaliter** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | orientaliter 1 |
 | **origanum** | NOUN | `L049453` | 4 |  |  | origanum 3 |  |  | origanum 1 |
 | **Origenes** | NOUN | `L049454` | 1 |  |  |  | origenes 1 |  |  |
 | **Origenes** | PROPN | `L049454` | 18 |  |  |  | origenes 18 |  |  |
 | **originalis** | ADJ | `L049458` | 41 |  |  |  | originalis 41 |  |  |
 | **originaliter** | ADV | `L049459` | 2 |  |  |  | originaliter 2 |  |  |
-| *origino* — à trancher | VERB | — | 3 |  |  |  | origino 3 |  |  |
+| **origino** (LX-8, hors Vocabularium) | VERB | — | 3 |  |  |  | origino 3 |  |  |
 | **origo** | NOUN | `L049465` | 123 | origo 5 | origo 4 | origo 3 | origo 108 |  | origo 3 |
 | **Orion** | PROPN | `L049470` | 1 | orion 1 |  |  |  |  |  |
 | **orior** | VERB | `L049471` | 60 | orior 7 | orior 4 | orior 17 | orior 21 | orior 3 | orior 8 |
@@ -383,19 +415,21 @@
 | **Orosius** | PROPN | `L049543` | 6 |  |  |  |  |  | orosius 6 |
 | **orphanus** | NOUN | `L049551` | 1 |  |  | orphanus 1 |  |  |  |
 | **Orpheus** | PROPN | `L049553` | 1 | orpheus 1 |  |  |  |  |  |
-| *orticaria* — à trancher | PROPN | — | 7 |  |  |  |  | Orticaria 7 |  |
-| *orticeta* — à trancher | PROPN | — | 2 |  |  |  |  | Orticeta 2 |  |
+| **Orticaria** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Orticaria 7 |  |
+| **Orticeta** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Orticeta 2 |  |
 | **ortus** | NOUN | `L049611` | 26 | ortus 17 | ortus 2 | ortus 4 | ortus 2 |  | ortus 1 |
 | **ortygia** | ADJ | `L049614` | 1 |  | Ortygia 1 |  |  |  |  |
 | **os** | NOUN | `L049624,L049625` | 222 | os 49 | os 29 | os 80 | os 52 |  | os 12 |
-| *osanna* — à trancher | INTJ | — | 6 |  |  | osanna 6 |  |  |  |
+| **Osaces** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Osaces 1 |  |  |  |
+| **osanna** (LX-8, hors Vocabularium) | INTJ | — | 6 |  |  | osanna 6 |  |  |  |
 | **osculor** | VERB | `L049653` | 10 |  | osculor 1 | osculor 9 |  |  |  |
 | **osculum** | NOUN | `L049654` | 13 | osculum 1 | osculum 5 | osculum 6 |  |  | osculum 1 |
-| *osee* — à trancher | PROPN | — | 6 |  |  | Osee 1 | osee 5 |  |  |
+| **Osee** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  | Osee 1 | osee 5 |  |  |
 | **Osi** | NOUN | `L049661` | 4 | osi 4 |  |  |  |  |  |
 | **Osismi** | NOUN | `L049667` | 2 |  |  | Osismi 2 |  |  |  |
-| *ospertus* — à trancher | PROPN | — | 7 |  |  |  |  | Ospertus 7 |  |
-| *osprandus* — à trancher | PROPN | — | 38 |  |  |  |  | Osprandus 38 |  |
+| **Ospertus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Ospertus 7 |  |
+| **Osprandus** (LX-8, hors Vocabularium) | PROPN | — | 38 |  |  |  |  | Osprandus 38 |  |
+| **Ospulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ospulus 1 |  |
 | **Ossa** | PROPN | `L049680` | 2 | ossa 2 |  |  |  |  |  |
 | **ossum** | NOUN | `L049706` | 3 |  | ossum 3 |  |  |  |  |
 | **ostendo** | VERB | `L049708` | 1344 | ostendo 11 | ostendo 9 | ostendo 70 | ostendo 1188 | ostendo 13 | ostendo 53 |
@@ -418,7 +452,9 @@
 | **otiose** | ADV | `L049804` | 2 |  |  |  |  |  | otiose 2 |
 | **otiosus** | ADJ | `L049806` | 14 | otiosus 1 |  | otiosus 7 | otiosus 2 |  | otiosus 4 |
 | **otium** | NOUN | `L049809` | 44 | otium 7 | otium 7 | otium 23 | otium 7 |  |  |
-| *ottichirus* — à trancher | PROPN | — | 2 |  |  |  |  | Ottichirus 2 |  |
+| **Ottichautius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ottichautius 1 |  |
+| **Ottichirus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Ottichirus 2 |  |
+| **ovelle** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | ouelle 1 |
 | **Ovidius** | PROPN | `L049837` | 4 |  |  |  |  |  | ouidius 4 |
 | **ovile** | NOUN | `L049840` | 5 |  |  | ovile 3 |  |  | ouile 2 |
 | **ovilis** | ADJ | `L049842` | 1 |  |  |  | ouilis 1 |  |  |
@@ -427,5 +463,6 @@
 | **ovo** | VERB | `L049854` | 2 |  |  |  |  |  | ouo 2 |
 | **ovum** | NOUN | `L049855` | 38 |  | ovum 4 | ovum 16 |  | ouum 18 |  |
 | **ovum** | NUM | `L049855` | 1 |  |  | ovum 1 |  |  |  |
-| *oza* — à trancher | PROPN | — | 2 |  |  |  |  |  | oza 2 |
-| *ozias* — à trancher | PROPN | — | 2 |  |  | Ozias 2 |  |  |  |
+| **oxionae** (LX-8, hors Vocabularium) | NOUN | — | 1 | oxionae 1 |  |  |  |  |  |
+| **Oza** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  |  | oza 2 |
+| **Ozias** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Ozias 2 |  |  |  |

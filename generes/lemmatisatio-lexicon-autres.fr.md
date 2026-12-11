@@ -1,4 +1,4 @@
-522 entrées.
+979 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -492,35 +492,492 @@
 | **9-6** | NUM | — | 3 |  |  |  | 9-6 3 |  |  |
 | **9-7** | NUM | — | 2 |  |  |  | 9-7 2 |  |  |
 | **9-9** | NUM | — | 3 |  |  |  | 9-9 3 |  |  |
-| ** — à trancher | NOUN | — | 7 |  | 1 1 |  | εἶδος 2, θεός 1, ἐγχειρίδιον 1 |  |  |
-| *wadia* — à trancher | NOUN | — | 45 |  |  |  |  | wadia 45 |  |
-| *walcarius* — à trancher | PROPN | — | 9 |  |  |  |  | Walcarius 9 |  |
-| *waldifridus* — à trancher | PROPN | — | 2 |  |  |  |  | Waldifridus 2 |  |
-| *waldifusus* — à trancher | PROPN | — | 7 |  |  |  |  | Waldifusus 7 |  |
-| *waldus* — à trancher | PROPN | — | 16 |  |  |  |  | Waldus 16 |  |
-| *walfridus* — à trancher | PROPN | — | 4 |  |  |  |  | Walfridus 4 |  |
-| *walfusus* — à trancher | PROPN | — | 2 |  |  |  |  | Walfusus 2 |  |
-| *walperga* — à trancher | PROPN | — | 2 |  |  |  |  | Walperga 2 |  |
-| *walpertus* — à trancher | PROPN | — | 44 |  |  |  |  | Walpertus 44 |  |
-| *walprandus* — à trancher | PROPN | — | 62 |  |  |  |  | Walprandus 62 |  |
-| *wamum* — à trancher | PROPN | — | 19 |  |  |  |  | Wamum 19 |  |
-| *warnerus* — à trancher | PROPN | — | 12 |  |  |  |  | Warnerus 12 |  |
-| *warnifridus* — à trancher | PROPN | — | 13 |  |  |  |  | Warnifridus 13 |  |
-| *warnipaldus* — à trancher | PROPN | — | 9 |  |  |  |  | Warnipaldus 9 |  |
-| *warnipertus* — à trancher | PROPN | — | 4 |  |  |  |  | Warnipertus 4 |  |
-| *wido* — à trancher | PROPN | — | 17 |  |  |  |  | Wido 17 |  |
-| *wileradus* — à trancher | PROPN | — | 55 |  |  |  |  | Wileradus 55 |  |
-| *wilichaus* — à trancher | PROPN | — | 7 |  |  |  |  | Wilichaus 7 |  |
-| *wilifridus* — à trancher | PROPN | — | 9 |  |  |  |  | Wilifridus 9 |  |
-| *wilimarus* — à trancher | PROPN | — | 6 |  |  |  |  | Wilimarus 6 |  |
-| *wilimundus* — à trancher | PROPN | — | 9 |  |  |  |  | Wilimundus 9 |  |
-| *wilipertus* — à trancher | PROPN | — | 41 |  |  |  |  | Wilipertus 41 |  |
-| *willelmus* — à trancher | PROPN | — | 12 |  |  |  |  | Willelmus 12 |  |
-| *willeramus* — à trancher | PROPN | — | 25 |  |  |  |  | Willeramus 25 |  |
-| *wineghildus* — à trancher | PROPN | — | 3 |  |  |  |  | Wineghildus 3 |  |
-| *winighisus* — à trancher | PROPN | — | 23 |  |  |  |  | Winighisus 23 |  |
-| *winipaldus* — à trancher | PROPN | — | 8 |  |  |  |  | Winipaldus 8 |  |
-| *winipertus* — à trancher | PROPN | — | 2 |  |  |  |  | Winipertus 2 |  |
-| *wistripertus* — à trancher | PROPN | — | 12 |  |  |  |  | Wistripertus 12 |  |
-| *witingus* — à trancher | PROPN | — | 22 |  |  |  |  | Witingus 22 |  |
-| *witteradus* — à trancher | PROPN | — | 16 |  |  |  |  | Witteradus 16 |  |
+| **Γυρέων** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Δήμητρα,** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Εὐμολπιδῶν** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Εὔπολιν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Θεοφάνης** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Κικέρων** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **Κικέρων** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Κορινθίων** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Κύρου** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Λαιστρυγονίην** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Μοῦσαι** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Μώμῳ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Πελληναίων** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Πολυκλέους** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Σπάρταν** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Σπάρταν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Τίτον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Τίτον** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Τεῦκρις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Τηλέπυλον** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Τρῳάδας** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Τρῶας** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **Φωκυλίδου.** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **α** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **αἰδέομαι** | VERB | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **αἰνήσει** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **αἰνιγμοῖς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **αἴδεσθεν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **αὐλίσκοις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **αὐτονομίαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **αὐτοῖς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **β** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **βίον** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **βαθύτης** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **βαθύτητα** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **βοεΐην** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **βοώπιδος** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **βοῶπιδος** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **βοῶπιν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **βοῶπις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γέγονεν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γε** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γενικῶς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γεωγραφικὰ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γλυκύπικρον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γλυκύτερον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γραμμὴν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γυμνασιώδη** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γυμνασιώδη** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γὰρ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **γὰρ** | X | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **δ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δέ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δέρρεις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δέσποινα** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δεῖ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δεῖσαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **διαίρεσιν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **διαλόγους** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **διαφάσεις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **διβάφῳ** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δρυός** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δυσδιάγνωστον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δυσεξείλητα** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δὲ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δὲ** | X | — | 4 |  |  | greek.expression 4 |  |  |  |
+| **δὴ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δ᾽** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **δ᾽** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ε** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εἰ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εἰδέναι** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εἰσι** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εἴη** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εἴπῃς** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εἴρωνα** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εἷς** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὐαγγέλια** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὐαγγέλια** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὐανατρέπτους** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὐγενῆ** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὐελπιστία** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὐημερήματι** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὐκαιρότερον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὐπόριστον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὐταξία** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὐταξίαν** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὑδούσῃ** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **εὖ** | X | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **ζώσης** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **θεωρητικόν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **θεῖοι** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κέρας** | NOUN | — | 3 |  |  | greek.expression 3 |  |  |  |
+| **καθῆκον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **καλὸν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **καλῷ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **καμπαὶ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κατάστασιν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κατακλεὶς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κατασκευαὶ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κατόρθωμα** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κατὰ** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **κατ’** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **καχέκτης** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **καὶ** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **καὶ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **καὶ** | X | — | 6 |  |  | greek.expression 6 |  |  |  |
+| **κενὰ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κενὸν** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κεφάλαιον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κηδεμονικὸν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κρατούντων** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κόσμει** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **κἂν** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **λέων** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **λαμπρά** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **λεπτὸν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ληκύθους** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **λοιπόν** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **λόχον** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μάλ’** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μέγ᾽** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μέλει** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μήπω** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μελέτη** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μετ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μετέωρος** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μετ᾽** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μηδὲν** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μικρὸς** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μιμνήσκεο** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μοι** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **μυστικώτερα** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μύθων** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μύρον** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μὰ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μὲν** | VERB | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **μὲν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **μὴ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **νεμεσᾶν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **νῦν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οἰκεῖον** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οἰκονομία** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οἰκονομίαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οἰωνὸς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οἱ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οἴχεται** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οἵαπερ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οἶκος** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οὐ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οὐδέν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οὐδέν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οὐδὲ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οὐδὲ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οὐδὲν** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **οὐδ᾽** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οὐκ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οὐκ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οὐχ** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **οὕτως** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **οὗτος** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πάγος** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πάντ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πάντ᾽** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πάρεργον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πάτρης** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πάτρια** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παιδείαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παλαμάσθων** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παλινῳδία** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παλινῳδίαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πανήγυρις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πανικά** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παντοίης** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παράπηγμα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παραδοξότατον** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παριστορῆσαι** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παροῦσαν** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παρρησίαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παρόδῳ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παρ᾽** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πατέρ'** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **παῖς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **περίοδοι** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **περίστασις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **περὶ** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **περὶ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πεφυσίωμαι** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολέμου** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολίτευμα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολιτείᾳ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολιτευτέον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολιτεύομαι** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολιτικοῖς** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολιτικός** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολιτικώτερον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολιτικώτερος** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολιτικὸν** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολιτικὸς** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολιτικῶς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πολλοῦ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πορπαπυμνα** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πρέπον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πραγμάτων** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πρακτικὸν** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **προσπέπονθα** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πρόβλημα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πρόπυλον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πρόσθε** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πρόσνευσιν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πρότερον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πρότερον** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πρὶν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πρὸς** | NOUN | — | 3 |  |  | greek.expression 3 |  |  |  |
+| **πρῶτον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πυκνῆς** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **πῦρ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σε** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σεμνότερός** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σιλλύβους** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σκήψεις** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σκοπὸς** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σκυλμὸν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σμικροῖσιν** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σπουδαιότερον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σπουδῆς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **στέγῃ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **συγκύρημα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **συμπάθεια** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **συμπάθειαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **συμπαθῶς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **συμπόσιον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **συμφιλοδοξοῦσιν** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **συνδιημερεύομεν** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **συνηγωνίων** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **συσκευάζεται** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σχεδιάζοντα** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σχολῆς** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σόλοικα** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σύκῳ,** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σῆμα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σῦκον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **σῶμα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τέθριππα** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τέρας** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τί** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τίς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ταγοὶ** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ταύταν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ταὐτόματον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ταῦθ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τεκταινέσθων** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τελευτήσαντ᾽** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τεχνολογίαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τι** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τις** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τοι** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τοποθεσίαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τοποθεσίᾳ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τοῖς** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **τοῦ** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τοῦ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τρισαρειοπαγίτας** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τρύξ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τυπωδῶς** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τυραννίδα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τυφλώττω** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τόδε** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τὰ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τὰς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τὴν** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **τὴν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τὸ** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τὸ** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τὸ** | NOUN | — | 6 |  |  | greek.expression 6 |  |  |  |
+| **τὸ** | X | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **τὸν** | NOUN | — | 4 |  |  | greek.expression 4 |  |  |  |
+| **τῇ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τῶν** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τῶν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **τῷ** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φίλος** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φακῇ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φθιμένοισιν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φθονεῖν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φιλέλληνες** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φιλοπροσηνέστατα** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φιλορήτορα** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φιλοσοφεῖν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φιλοσοφητέον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φιλοσοφῶμεν** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φιλόπατρις** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φιλόσοφος** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φορβειᾶς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φρενί** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φυρατής** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φυσᾷ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φωνῆς** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **φύσαισι** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **χαλκείων** | ADJ | — | 1 |  |  | calendar.expression 1 |  |  |  |
+| **χαλκείων** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **χρηστομαθῆ** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **χρύσεα** | NOUN | — | 1 |  |  | calendar.expression 1 |  |  |  |
+| **χρύσεα** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **χρὴ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ψακάδος** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀγρίαις** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀγῶνα** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀδιαφορία** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀδικαίαρχοι** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀδωροδόκητον** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀδύνατον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀκκιζόμεθα** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀκοινονοήτως** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀκούειν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀκροτελεύτιον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀκτῖνες** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀλλ"** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀλληγορίαις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀλλ᾽** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀμύνεσθαι** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀνάθημα** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀνέκδοτα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀνήνασθαι,** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀναβολαί** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀναντιφώνητον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀναφαίνεσθαι** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀνεξίαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀνθηρογραφεῖσθαι** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀνιστορησίαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀνὴρ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀπαντήσεις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀποθέωσιν** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀποσπασμάτια** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀποφθέγματα** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀπρακτότατος** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀπροσφωνήτους** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀπρόσιτον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀρετῆς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀριστοκρατικώτατος** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀριστοκρατικῶς** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **ἀσελγοῦς** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀσπάζεται** | X | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **ἀσυγκλώστων** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀσφάλειαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀσφαλές** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀττικισμὸς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀφελέστατος** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀφελῶς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἀφιλόδοξον** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἄγραφον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἄκρα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἄριστος** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἄτερ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἄτυφον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἅλις** | VERB | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **Ἀθηναίων** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Ἀθηναῖον** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Ἀμαλθείᾳ** | NOUN | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **Ἀμαλθεῖον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Ἀττικώτερα** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Ἄρειος** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐγκελεύσματα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐγκωμιαστικὰ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐκβολὴ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐμοὶ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐμοῦ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐμοῦ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐμπάζετο** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐμφιλοσοφῆσαι** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐν** | NOUN | — | 3 |  |  | greek.expression 3 |  |  |  |
+| **ἐν** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐνδομύχῳ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐνδόμυχον** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐνεπερπερευσάμην** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐνθυμήματα** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐνιαύσιον** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐντυραννεῖσθαι** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐξωτερικοὺς** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐπ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐπεὶ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐπικεφάλαια** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐπικώπων** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐπισημασίας** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐπιτομῇ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐπιφωνήματα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐπὶ** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐπὶ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐρέω** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἐσοφίζετο** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἑλικτὰ** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἑλκεσιπέπλους** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἓν** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἔκχυσις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἔλαθέ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἔλαχες** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἔμπεσε** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἔρδοι** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἔσπετε** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἔστω** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἔσω** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἔτι** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἠπόρησας** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἡ** | VERB | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **ἡμερολεγδὸν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἡμῶν** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἢ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Ἡρώδης** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἰσοδυναμοῦσαν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἱερήϊον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἱστορικὰ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἱστορικὸν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ἴδῃς** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὀξύπεινος** | VERB | — | 2 |  |  | greek.expression 2 |  |  |  |
+| **ὀπαδοὶ** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὀπώρην** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὁ** | NOUN | — | 3 |  |  | greek.expression 3 |  |  |  |
+| **ὁδοῦ** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὁμοειδεῖς** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὁμολογουμένως** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὁρμή** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὁρώμενον** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὁσίη** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὄναρ** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὄπιθεν** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὄψις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὅ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὅλων** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὅμοιον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὅππως** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **Ὁμηρικῶς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὑπερβολικῶς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὑποδέχθαι.** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὑποθέσει** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὑποθήκας** | ADV | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὑπομεμψιμοίρους** | ADJ | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὑπομνηματισμὸν** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὑποσόλοικον** | VERB | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὑπόθεσις** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὑπόμνημα** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὑπώπιον** | X | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὑπὸ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὕστερον** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὠνὰς** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **ὢ** | NOUN | — | 1 |  |  | greek.expression 1 |  |  |  |
+| **** (LX-8, hors Vocabularium) | NOUN | — | 7 |  | 1 1 |  | εἶδος 2, θεός 1, ἐγχειρίδιον 1 |  |  |
+| **** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | θεάομαι 1 |  |  |
+| **wadia** (LX-8, hors Vocabularium) | NOUN | — | 45 |  |  |  |  | wadia 45 |  |
+| **wadio** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  | wadio 1 |  |
+| **Walamundus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Walamundus 1 |  |
+| **Walcarius** (LX-8, hors Vocabularium) | PROPN | — | 9 |  |  |  |  | Walcarius 9 |  |
+| **Waldifridus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Waldifridus 2 |  |
+| **Waldifusus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Waldifusus 7 |  |
+| **Waldus** (LX-8, hors Vocabularium) | PROPN | — | 16 |  |  |  |  | Waldus 16 |  |
+| **waldus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Waldus 1 |  |
+| **Walfridus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Walfridus 4 |  |
+| **Walfusus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Walfusus 2 |  |
+| **Walperga** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Walperga 2 |  |
+| **Walpertus** (LX-8, hors Vocabularium) | PROPN | — | 44 |  |  |  |  | Walpertus 44 |  |
+| **Walprandulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Walprandulus 1 |  |
+| **Walprandus** (LX-8, hors Vocabularium) | PROPN | — | 62 |  |  |  |  | Walprandus 62 |  |
+| **Waltarus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Waltarus 1 |  |
+| **Wamum** (LX-8, hors Vocabularium) | PROPN | — | 19 |  |  |  |  | Wamum 19 |  |
+| **Warnerus** (LX-8, hors Vocabularium) | PROPN | — | 12 |  |  |  |  | Warnerus 12 |  |
+| **Warnifridus** (LX-8, hors Vocabularium) | PROPN | — | 13 |  |  |  |  | Warnifridus 13 |  |
+| **Warnipaldus** (LX-8, hors Vocabularium) | PROPN | — | 9 |  |  |  |  | Warnipaldus 9 |  |
+| **Warnipertulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Warnipertulus 1 |  |
+| **Warnipertus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Warnipertus 4 |  |
+| **Wibertus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Wibertus 1 |  |
+| **Wichelmus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Wichelmus 1 |  |
+| **Wicheramus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Wicheramus 1 |  |
+| **Wido** (LX-8, hors Vocabularium) | PROPN | — | 17 |  |  |  |  | Wido 17 |  |
+| **Wileradus** (LX-8, hors Vocabularium) | PROPN | — | 55 |  |  |  |  | Wileradus 55 |  |
+| **Wilichaus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Wilichaus 7 |  |
+| **Wilifridus** (LX-8, hors Vocabularium) | PROPN | — | 9 |  |  |  |  | Wilifridus 9 |  |
+| **Wilimarus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Wilimarus 6 |  |
+| **Wilimundus** (LX-8, hors Vocabularium) | PROPN | — | 9 |  |  |  |  | Wilimundus 9 |  |
+| **Wilipertus** (LX-8, hors Vocabularium) | PROPN | — | 41 |  |  |  |  | Wilipertus 41 |  |
+| **Willelmus** (LX-8, hors Vocabularium) | PROPN | — | 12 |  |  |  |  | Willelmus 12 |  |
+| **Willeramus** (LX-8, hors Vocabularium) | PROPN | — | 25 |  |  |  |  | Willeramus 25 |  |
+| **Wineghildus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Wineghildus 3 |  |
+| **Winighisus** (LX-8, hors Vocabularium) | PROPN | — | 23 |  |  |  |  | Winighisus 23 |  |
+| **Winipaldus** (LX-8, hors Vocabularium) | PROPN | — | 8 |  |  |  |  | Winipaldus 8 |  |
+| **Winipertus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Winipertus 2 |  |
+| **Wistripertus** (LX-8, hors Vocabularium) | PROPN | — | 12 |  |  |  |  | Wistripertus 12 |  |
+| **Witingus** (LX-8, hors Vocabularium) | PROPN | — | 22 |  |  |  |  | Witingus 22 |  |
+| **Witteradus** (LX-8, hors Vocabularium) | PROPN | — | 16 |  |  |  |  | Witteradus 16 |  |
