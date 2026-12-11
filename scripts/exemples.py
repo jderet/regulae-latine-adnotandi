@@ -42,7 +42,7 @@ TEXTES = {
            "@propre": "lemme propre", "@origine": "lemme d'origine",
            "@cmp": "comparatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
-           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas", "@voc": "vocatif",
+           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas", "@voc": "vocatif", "@compose": "nombre composé", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "chiffre romain",
            "supplement": "autre analyse"},
     "en": {"dp": ":", "phrase": "sentence", "freq_tb": "Treebank", "freq_n": "Occurrences", "freq_an": "Most frequent analyses",
            "source": "Source", "licence": "licence", "conllu": "CoNLL-U lines",
@@ -56,7 +56,7 @@ TEXTES = {
            "@propre": "own lemma", "@origine": "source lemma",
            "@cmp": "comparative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
-           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case", "@voc": "vocative",
+           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case", "@voc": "vocative", "@compose": "compound number", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "Roman numeral",
            "supplement": "another analysis"},
 }
 
@@ -819,6 +819,33 @@ def uocatiuus(p):
             yield f"@voc : {m['upos']} {m['rel']}", [m["id"]], m["rel"] != "vocative"
 
 
+CARDINAUX = {"duo", "tres", "quattuor", "quinque", "sex", "septem", "octo", "nouem", "decem", "undecim", "duodecim",
+             "uiginti", "triginta", "quadraginta", "quinquaginta", "sexaginta", "septuaginta", "octoginta",
+             "nonaginta", "centum", "ducenti", "trecenti", "quadringenti", "quingenti", "mille"}
+ORDINAUX = {"primus", "secundus", "tertius", "quartus", "quintus", "sextus", "septimus", "octauus", "nonus",
+            "decimus", "uicesimus", "centesimus", "millesimus"}
+ROMAIN = re.compile(r"[IVXLCDM]{2,}\.?|[VX]\.?")
+
+
+def numeri(p):
+    """Nombre cardinal (duo… mille, milia), ordinal (primus…), ou chiffre romain d'au moins deux lettres (ou V,
+    X). Analyse : catégorie et relation ; pour un cardinal qui dépend d'un autre nombre, « nombre composé »."""
+    for m in p["mots"]:
+        if not m["tete"]:
+            continue
+        l = u_i(m["lemme"]).lower()
+        h = par_id(p, m["tete"])
+        if l in CARDINAUX or m["forme"].lower() in ("milia", "millia"):
+            if h["upos"] == "NUM" or u_i(h["lemme"]).lower() in CARDINAUX:
+                yield f"@compose : {m['upos']} {m['rel']}", [m["id"], h["id"]], True
+            else:
+                yield f"@cardinal : {m['upos']} {m['rel']}", [m["id"]], False
+        elif l in ORDINAUX:
+            yield f"@ordinal : {m['upos']} {m['rel']}", [m["id"]], False
+        elif ROMAIN.fullmatch(m["forme"]) and m["upos"] not in ("PROPN",):
+            yield f"@romain : {m['upos']} {m['rel']}", [m["id"]], True
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -847,6 +874,7 @@ PHENOMENES = {
     "praepositiones": praepositiones,
     "nomen": nomen,
     "uocatiuus": uocatiuus,
+    "numeri": numeri,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -888,6 +916,9 @@ SUPPLEMENTS = {
     "uocatiuus": [("CIRCSE", "o : PART advmod:emph", lambda p: True),
                   ("PROIEL", "uae : INTJ root", lambda p: True),
                   ("LLCT", "@voc : PROPN obl:arg", lambda p: True)],
+    "numeri": [("PROIEL", "@compose : NUM fixed", lambda p: True),
+               ("ITTB", "@ordinal : NOUN advcl", lambda p: True),
+               ("LLCT", "@ordinal : ADJ flat", lambda p: True)],
 }
 
 
@@ -1004,7 +1035,7 @@ def svg_proiel(phrase, cibles):
 # --- Écriture des fragments ----------------------------------------------------------------------
 
 def libelle(analyse, t):
-    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole", "@predicat", "@soude", "@decoupe", "@gen", "@memecas", "@voc"):
+    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole", "@predicat", "@soude", "@decoupe", "@gen", "@memecas", "@voc", "@compose", "@cardinal", "@ordinal", "@romain"):
         analyse = analyse.replace(cle, t[cle])
     return analyse.replace("|", "/")
 

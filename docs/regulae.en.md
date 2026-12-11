@@ -308,3 +308,15 @@ Proposed departure, awaiting validation:
 | [VOC-4](phaenomena/uocatiuus.md#rule) | *ecce* and *en* + nominative or accusative (*ecce homo*, *en Priamus*, *ecce tibi*) form a verbless sentence ([SV-1](phaenomena/sine-verbo.md#rule)). The noun is the root, and *ecce* depends on it as `discourse`. The accusative of exclamation (*me miserum!*) is likewise the root. |
 | [VOC-5](phaenomena/uocatiuus.md#rule) | *uae*, *ei*, *heu* + dative (*uae uictis*, *ei mihi*): the interjection is the root, and the dative depends on it as `obl`. If the sentence has a verb, the interjection stays `discourse` of the verb and the dative is `obl` of the verb. |
 | [VOC-6](phaenomena/uocatiuus.md#rule) | Verbs used as interjections or formulas: |
+
+### [Numbers](phaenomena/numeri.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [NUM-1](phaenomena/numeri.md#rule) | Cardinals (*unus* to *nongenti*, singular *mille*) are `NUM`, with the feature `NumType=Card`. With a noun, they depend on it as `nummod`. Used alone, they take the relation of their function (`nsubj`, `obj`, `obl`…). *unus* falls under [DET-4](phaenomena/determinans.md#rule). |
+| [NUM-2](phaenomena/numeri.md#rule) | Plural *milia* is a number noun: `NUM` (`NumType=Card`), the head of its phrase. The multiplier depends on it as `nummod` (*duo milia*), and the counted thing, in the genitive, as `nmod` ([NOM-2](phaenomena/nomen.md#rule)): *duo milia passuum*. Singular *mille*, whether it agrees or is indeclinable, is `nummod` of the noun (*mille passus*). |
+| [NUM-3](phaenomena/numeri.md#rule) | A compound number written as several words is a unit: |
+| [NUM-4](phaenomena/numeri.md#rule) | Ordinals (*primus*, *secundus*… *millesimus*) are `ADJ`, with the feature `NumType=Ord`. They depend on the noun as `amod`, or take their function when used alone ([SUB-2](phaenomena/substantiuum.md#rule)): in *ad sextum dicendum*, *sextum* is `obl`. |
+| [NUM-5](phaenomena/numeri.md#rule) | A Roman numeral is `NUM`, with `NumForm=Roman` and its value in MISC (`NumValue=10`): |
+| [NUM-6](phaenomena/numeri.md#rule) | Distributives (*singuli*, *bini*, *terni*) are `ADJ` with `NumType=Dist`, and `amod` of the noun. Multiplicative adverbs (*semel*, *bis*, *ter*, *quater*, *deciens*, *miliens*) are `ADV` with `NumType=Mult`, and `advmod` of the verb or of the number they multiply (*bis mille*). |
+| [NUM-7](phaenomena/numeri.md#rule) | A number inside a measure keeps its own rule, and the measure takes the relation given by the relevant page: |
