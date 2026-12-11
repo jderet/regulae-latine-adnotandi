@@ -317,3 +317,14 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 | [NUM-5](phaenomena/numeri.md#rule) | A Roman numeral is `NUM`, with `NumForm=Roman` and its value in MISC (`NumValue=10`): |
 | [NUM-6](phaenomena/numeri.md#rule) | Distributives (*singuli*, *bini*, *terni*) are `ADJ` with `NumType=Dist`, and `amod` of the noun. Multiplicative adverbs (*semel*, *bis*, *ter*, *quater*, *deciens*, *miliens*) are `ADV` with `NumType=Mult`, and `advmod` of the verb or of the number they multiply (*bis mille*). |
 | [NUM-7](phaenomena/numeri.md#rule) | A number inside a measure keeps its own rule, and the measure takes the relation given by the relevant page: |
+
+### [Proper names and abbreviations](phaenomena/nomina.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [NP-1](phaenomena/nomina.md#rule) | A proper name made of several proper nouns in the same case, with no internal syntactic structure, is headed by its first word. The following words depend on it as `flat:name`, and all are `PROPN`. This covers: |
+| [NP-2](phaenomena/nomina.md#rule) | A genitive element expressing descent or belonging (*Dantes Alagherii*, *Hannibal Gisgonis*, *Caecilia Metelli*) is not a part of the name in the same case. It is `nmod` of the name ([NOM-1](phaenomena/nomen.md#rule)). *filius*, *filia*, *uxor* in *Marcus Marci filius* are `appos` of the name ([NOM-3](phaenomena/nomen.md#rule)), and the genitive is `nmod` of *filius*. |
+| [NP-3](phaenomena/nomina.md#rule) | A proper name with internal structure keeps that structure, with `PROPN` on its proper-noun words: *Forum Iulii* (*Iulii* `nmod`), *Aquae Sextiae* (*Sextiae* `amod`, `ADJ`), *Sanctus Petrus* (*Sanctus* `amod`). |
+| [NP-4](phaenomena/nomina.md#rule) | A common noun joined to a proper name (*Pontio Pilato praesidi*, *Andrea clerico*, *rex Ptolemaeus*) falls under apposition ([NOM-3](phaenomena/nomen.md#rule)). Two people named in a row, with or without a conjunction (*Castorem Pollucemque*), are coordinated: `conj` ([CO-1](phaenomena/coordinatio.md#rule)). |
+| [NP-5](phaenomena/nomina.md#rule) | An abbreviated word (*M.*, *C.*, *Cn.*, *Kal.*, *Id.*, *Non.*, *a. d.*, *cos.*, *cap.*, *S.P.Q.R.*) keeps its written form in FORM, full stop included. It receives the lemma, category and features of the full word, plus `Abbr=Yes`, and the relation that word would receive. A multiword initialism written as one token (*S.P.Q.R.*) is a single `PROPN` token, not split. |
+| [NP-6](phaenomena/nomina.md#rule) | Dates: |

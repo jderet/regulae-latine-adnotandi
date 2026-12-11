@@ -42,7 +42,7 @@ TEXTES = {
            "@propre": "lemme propre", "@origine": "lemme d'origine",
            "@cmp": "comparatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
-           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas", "@voc": "vocatif", "@compose": "nombre composé", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "chiffre romain",
+           "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas", "@voc": "vocatif", "@compose": "nombre composé", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "chiffre romain", "@autrecas": "autre cas", "@abrege": "abrégé",
            "supplement": "autre analyse"},
     "en": {"dp": ":", "phrase": "sentence", "freq_tb": "Treebank", "freq_n": "Occurrences", "freq_an": "Most frequent analyses",
            "source": "Source", "licence": "licence", "conllu": "CoNLL-U lines",
@@ -56,7 +56,7 @@ TEXTES = {
            "@propre": "own lemma", "@origine": "source lemma",
            "@cmp": "comparative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
-           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case", "@voc": "vocative", "@compose": "compound number", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "Roman numeral",
+           "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case", "@voc": "vocative", "@compose": "compound number", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "Roman numeral", "@autrecas": "different case", "@abrege": "abbreviation",
            "supplement": "another analysis"},
 }
 
@@ -846,6 +846,23 @@ def numeri(p):
             yield f"@romain : {m['upos']} {m['rel']}", [m["id"]], True
 
 
+def nomina(p):
+    """Deux noms propres voisins dont l'un dépend de l'autre : même cas (nom composé : Simon Petrus, Iesu Christi)
+    ou cas différent (filiation : Dantes Alagherii). Plus : mot abrégé (Abbr=Yes, ou forme d'une à quatre lettres
+    avec majuscule et point). Analyse : relation."""
+    M = p["mots"]
+    pos = {m["id"]: i for i, m in enumerate(M)}
+    for m in M:
+        if not m["tete"]:
+            continue
+        h = par_id(p, m["tete"])
+        if m["upos"] == "PROPN" and h["upos"] == "PROPN" and abs(pos[m["id"]] - pos[h["id"]]) == 1:
+            cle = "@memecas" if m["feats"].get("Case") == h["feats"].get("Case") else "@autrecas"
+            yield f"{cle} : {m['rel']}", [m["id"], h["id"]], cle == "@memecas"
+        elif m["feats"].get("Abbr") == "Yes" or re.fullmatch(r"[A-Z][a-z]{0,3}\.", m["forme"]):
+            yield f"@abrege : {m['upos']} {m['rel']}", [m["id"]], False
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -875,6 +892,7 @@ PHENOMENES = {
     "nomen": nomen,
     "uocatiuus": uocatiuus,
     "numeri": numeri,
+    "nomina": nomina,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -919,6 +937,9 @@ SUPPLEMENTS = {
     "numeri": [("PROIEL", "@compose : NUM fixed", lambda p: True),
                ("ITTB", "@ordinal : NOUN advcl", lambda p: True),
                ("LLCT", "@ordinal : ADJ flat", lambda p: True)],
+    "nomina": [("ITTB", "@memecas : nmod", lambda p: True),
+               ("CIRCSE", "@memecas : conj", lambda p: True),
+               ("UDante", "@autrecas : nmod", lambda p: True)],
 }
 
 
@@ -1035,7 +1056,7 @@ def svg_proiel(phrase, cibles):
 # --- Écriture des fragments ----------------------------------------------------------------------
 
 def libelle(analyse, t):
-    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole", "@predicat", "@soude", "@decoupe", "@gen", "@memecas", "@voc", "@compose", "@cardinal", "@ordinal", "@romain"):
+    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2", "@adn", "@seul2", "@parole", "@discours", "@isole", "@predicat", "@soude", "@decoupe", "@gen", "@memecas", "@voc", "@compose", "@cardinal", "@ordinal", "@romain", "@autrecas", "@abrege"):
         analyse = analyse.replace(cle, t[cle])
     return analyse.replace("|", "/")
 
