@@ -13,7 +13,7 @@
 
     **PTC-4.** Un participe substantivé prend la relation de sa fonction (`obj`, `nsubj`…). Pour sa catégorie et son lemme, voir [SUB-1](substantiuum.md#regle).
 
-    **PTC-5.** Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé qui a un article d'adjectif dans le Lewis & Short (*doctus*, *notus*, *tacitus*) et qui est employé dans ce sens. Il est alors `ADJ`, sous son propre lemme.
+    **PTC-5.** Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé qui a un article d'adjectif dans le Lewis & Short (*doctus*, *notus*, *tacitus*) et qui est employé dans ce sens. Il est alors `ADJ`, sous son propre lemme. Le choix entre `VERB` et `ADJ` suit les sept tests formels de [LD-4](../lemmatisatio/subordinata.md#4-regles), qui se terminent par une liste fermée tirée de l'usage du LASLA.
 
 **Tests**, à appliquer dans l'ordre :
 

@@ -120,7 +120,7 @@ Toutes les sources lues vont dans le même sens :
 
 Aucune source ne défend l'idée qu'un mot défini dans l'article d'un autre devrait prendre le lemme de cet article. La seule pratique qui le fait est celle de Morpheus et de LemLat pour les adverbes, et ce n'est pas une doctrine : elle vient de ce que leur lexique ne contient pas ces adverbes. LiLa (Mambrini et Passarotti 2019) a d'ailleurs prévu de les ajouter comme lemmes.
 
-Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'autre selon l'emploi. Le LASLA le tranche déjà par l'emploi. La norme fait de même, mais par une procédure explicite, à tests formels ordonnés et avec un choix par défaut (LD-4). Deux annotateurs qui l'appliquent arrivent donc au même lemme.
+Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'autre selon l'emploi. Le LASLA le tranche par l'emploi, mais cas par cas. La norme le tranche par sept tests formels et ordonnés, dont le dernier est une liste fermée tirée de l'usage du LASLA (LD-4). Deux annotateurs qui l'appliquent arrivent donc au même lemme.
 
 ## 4. Règles
 
@@ -152,10 +152,21 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
     3. **Valence verbale.** Le participe a un dépendant que seul le verbe peut avoir : objet direct (`obj`), objet indirect (`iobj`), complément d'agent (`obl:agent`), complétive (`ccomp`, `xcomp`) ou complément oblique régi par le verbe ⇒ `VERB` (*homines rem publicam amantes* ⇒ *amo*).
     4. **Degré.** Le mot est au comparatif ou au superlatif (*doctior*, *notissimus*, *apertius*) ⇒ `ADJ`. Un verbe n'a pas de degré : le degré est une flexion d'adjectif.
     5. **Coordination.** Le mot est coordonné à un adjectif qui n'est pas un participe (*doctus et prudens*, *tacitus ac tristis*) ⇒ `ADJ`.
-    6. **Sens.** On remplace le participe par la glose de l'entrée d'adjectif du Vocabularium (`glose_fr` : *doctus* « savant », *apertus* « franc », *notus* « connu ») et par la forme verbale « qui a été *x*-é », « qui *x*-e ». Si seule la glose d'adjectif convient ⇒ `ADJ`. Si seule la forme verbale convient ⇒ `VERB` (*aperta porta* « la porte qu'on a ouverte »).
-    7. **Défaut.** Si les deux paraphrases conviennent, on choisit `VERB`, lemme du verbe, avec `Doute=participe` en MISC. Le participe est d'abord une forme du verbe (LD-2), et c'est le choix majoritaire de tous les corpus (Passarotti et al. 2025 : 128 325 `VERB` contre 26 162 `ADJ`).
+    6. **Liste fermée.** Aucun des tests 2 à 5 ne s'applique. On prend la catégorie par défaut que donne la [liste des participes-adjectifs](#7-liste-fermee-des-participes-adjectifs) (§ 7) :
+        - `ADJ` si plus de la moitié des mots de ce lemme sont `ADJ` dans le LASLA (*doctus* 86 %, *notus* 93 %, *apertus* 81 %, *paratus* 71 %) ;
+        - `VERB` sinon (*natus* 14 %, *absolutus* 28 %, *abditus* 41 %).
 
-    Les tests 1 à 5 sont formels : ils se lisent sur le Vocabularium, la morphologie et l'arbre. Seul le test 6 demande de juger du sens, et le test 7 tranche ce qu'il laisse indécis.
+        À 50 % exactement, c'est `VERB`.
+    7. **Hors liste.** Un participe-adjectif du Vocabularium qui n'est pas dans la liste est `VERB`. Le participe est d'abord une forme du verbe (LD-2), et c'est le choix majoritaire de tous les corpus (Passarotti et al. 2025 : 128 325 `VERB` contre 26 162 `ADJ`).
+
+    Les sept tests sont formels. Ils se lisent sur le Vocabularium, la morphologie, l'arbre syntaxique et une liste fermée. Aucun ne demande de juger du sens, et ils couvrent tous les cas : deux annotateurs aboutissent au même lemme. Exemples :
+    - *aperta porta* seul ⇒ *apertus* (test 6) ;
+    - *porta a servo aperta* ⇒ *aperio* (test 3, complément d'agent) ;
+    - *porta aperta est* ⇒ *aperio* (test 2) ;
+    - *apertior* ⇒ *apertus* (test 4) ;
+    - *annos natus* ⇒ *nascor* (test 6).
+
+    La liste est tirée de l'usage mesuré du LASLA, le seul grand corpus qui a déjà tranché participe par participe. Elle est donc fixée par un corpus vérifié à la main, et non par l'annotateur.
 
     **LD-5. Noms tirés d'un adjectif ou d'un participe.** Un sous-lemme nom (*bonum*, *acceptum*, *subjectum*, *abortivum*) est le lemme d'un mot `NOUN` employé dans ce sens (LS-6). Un emploi substantivé occasionnel, sans entrée de nom, garde le lemme de l'adjectif (*boni viri* ⇒ *bonus* ; *bona* « les biens » ⇒ *bonum*).
 
@@ -182,7 +193,7 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
 
 - **Sources fermées.** Deux travaux n'ont pas pu être lus en entier, faute d'accès libre.
     - **Fantoli, Passarotti et Longrée (2024).** Chapitre payant chez De Gruyter. Les données qu'il décrit sont en revanche publiques : le corpus du LASLA relié à LiLa a été dépouillé intégralement (§ 2.6). L'article de 2022 sur le même travail a été lu.
-    - **Pinkster (1972), chapitre 5.** Payant chez Cambridge et chez De Gruyter. Le résumé de l'éditeur pose deux solutions : l'adverbe est une forme de l'adjectif, ou il lui est apparenté par dérivation. Il signale une difficulté pour la première : décrire le comparatif et le superlatif d'un adverbe sans flexion. La norme ne dépend pas de la conclusion de Pinkster. Elle suit le critère d'UD (changement de catégorie) et la pratique des corpus, LASLA compris.
+    - **Pinkster (1972), chapitre 5.** Payant chez Cambridge et chez De Gruyter. Il n'est ni sur archive.org ni dans le catalogue DOAB. Le résumé de l'éditeur pose deux solutions : l'adverbe est une forme de l'adjectif, ou il lui est apparenté par dérivation. Il signale une difficulté pour la première : décrire le comparatif et le superlatif d'un adverbe sans flexion. La norme ne dépend pas de la conclusion de Pinkster. Elle suit le critère d'UD (changement de catégorie) et la pratique des corpus, LASLA compris.
 
   Aucune ressource lue ne fait de la place dans un dictionnaire un critère de lemme. Ni le Forcellini lui-même, ni le LASLA, qui le suit, ne le font.
 - **Classes résiduelles.** La classe « autres » du § 1 a été dépouillée mot par mot, du plus fréquent au moins fréquent. Chaque cas relève d'une règle existante :
@@ -194,3 +205,9 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
     - superlatif défini dans l'article du positif (*novissimus* dans *novus*, 57 mots) : un degré, donc le positif (LD-2, LJ-3), même si le Vocabularium en fait une entrée `lemme`. *ultimus*, *potior* et les autres degrés sans positif usuel gardent leur lemme (liste fermée de LJ-3) ;
     - natures douteuses héritées des dictionnaires (*assiduissime* noté adjectif) : LX-7 s'applique, le lemme vient du Vocabularium et la catégorie des fiches.
 - **Mesures.** Les comptes sont reproductibles : `scripts/lemmatisatio.py` les produit à partir du Vocabularium, de UD 2.18 et, s'il est présent dans `.cache/lasla`, du corpus du LASLA. La classe d'un sous-lemme est définie par convention : catégorie du sous-lemme, puis catégorie de l'entrée du Vocabularium dont le lemme est la vedette de l'article. Quand aucune entrée ne porte cette vedette, on prend la graphie la plus proche. Le relevé des vedettes du Forcellini dépend de l'océrisation, d'où le témoin du § 2.6.
+
+## 7. Liste fermée des participes-adjectifs
+
+La table est tirée du corpus du LASLA (§ 2.6). On a pris chaque lemme `ADJ` que le LASLA relie à un hypolemme de LiLa, c'est-à-dire un participe-adjectif. Pour chacun, on compte ses mots `ADJ` et les participes `VERB` de même graphie. La dernière colonne donne la catégorie que retient le test 6 de LD-4.
+
+--8<-- "lemmatisatio-participia.fr.md"

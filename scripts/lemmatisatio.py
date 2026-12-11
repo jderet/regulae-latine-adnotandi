@@ -457,7 +457,75 @@ def lire_lasla():
                     GENRES[(t[1], t[3], t[2])][g.group(1)] += 1
                 if "VerbForm=Part" in t[5]:
                     PARTICIPES["LASLA"][(t[1], t[3], t[2])] += 1
+                if t[3] == "ADJ" and len(t) > 13 and "IpoLemma" in t[13]:
+                    LASLA_HYPO[cle(t[2])] += 1     # participe-adjectif (hypolemme de LiLa)
     return data
+
+
+LASLA_HYPO = collections.Counter()
+FINS_PART = {"us": ("us", "a", "um", "i", "ae", "o", "am", "os", "as", "is", "e", "orum", "arum"),
+             "ns": ("ns", "ntis", "nti", "ntem", "nte", "ntes", "ntium", "ntibus", "ntia", "ntum")}
+
+
+def participia(V, lasla):
+    """LD-4 : liste fermée des participes-adjectifs, par l'usage du LASLA. Pour chaque lemme de participe-adjectif
+    (adjectif relié à un hypolemme de LiLa), on compte ses mots ADJ et les participes VERB de même graphie."""
+    def nb(n):
+        return f"{n:,}".replace(",", "\u202f")
+    adj = collections.Counter()
+    for (forme, upos, lemme), n in lasla.items():
+        if upos == "ADJ" and cle(lemme) in LASLA_HYPO:
+            adj[cle(lemme)] += n
+    cands = {}
+    for a in adj:
+        if a.endswith("us") and len(a) > 4:
+            cands[a] = (a[:-2], FINS_PART["us"])
+        elif a.endswith("ns") and len(a) > 4:
+            cands[a] = (a[:-2], FINS_PART["ns"])
+    par_prefixe = collections.defaultdict(list)
+    for a, (p, fins) in cands.items():
+        par_prefixe[p].append(a)
+    verbe = collections.defaultdict(collections.Counter)
+    vb = collections.Counter()
+    for (forme, upos, lemme), n in PARTICIPES["LASLA"].items():
+        if upos != "VERB":
+            continue
+        kf = cle(forme)
+        for cut in range(1, 7):
+            p = kf[:-cut] if len(kf) > cut else None
+            if p and p in par_prefixe:
+                for a in par_prefixe[p]:
+                    if kf[len(p):] in cands[a][1]:
+                        vb[a] += n
+                        verbe[a][cle(lemme)] += n
+    agr = {}   # graphies LASLA d'un même lemme du Vocabularium réunies
+    for a in sorted(cands):
+        if adj[a] + vb[a] == 0:
+            continue
+        i = V.chercher(a, "ADJ")
+        k = i or a
+        x = agr.setdefault(k, [a, i, collections.Counter(), 0, 0])
+        x[2].update(verbe[a])
+        x[3] += adj[a]
+        x[4] += vb[a]
+    lignes = []
+    for a, i, vbs, n_adj, n_vb in agr.values():
+        lignes.append((a, i, vbs.most_common(1)[0][0] if vbs else "", n_adj, n_vb, n_adj / (n_adj + n_vb)))
+    lignes.sort(key=lambda l: cle(V.L[l[1]]["lemme"] if l[1] else l[0]))
+    n_a = sum(1 for l in lignes if l[5] > 0.5 and l[1])
+    n_sans = sum(1 for l in lignes if not l[1])
+    out = [f"{nb(len(lignes))} participes-adjectifs du LASLA (lemmes `ADJ` reliés à un hypolemme de LiLa). "
+           f"{nb(n_a)} sont `ADJ` par défaut (plus de la moitié de leurs mots sont `ADJ` dans le LASLA), "
+           f"{nb(len(lignes) - n_a)} sont `VERB` par défaut, dont {nb(n_sans)} parce que le Vocabularium n'a pas d'entrée d'adjectif "
+           f"pour cette graphie (test 1).", "",
+           "| Participe-adjectif | Identifiant | Verbe | Mots `ADJ` | Participes `VERB` | Part `ADJ` | Par défaut |",
+           "|---|---|---|---:|---:|---:|---|"]
+    for a, i, v, n_adj, n_vb, part in lignes:
+        lem = V.L[i]["lemme"] if i else a
+        out.append(f"| *{lem}* | {lien_id(i) if i else '—'} | *{v}* | {nb(n_adj)} | {nb(n_vb)} | "
+                   f"{100*part:.0f} % | {'`VERB` (test 1)' if not i else '`ADJ`' if part > 0.5 else '`VERB`'} |")
+    ecrire("lemmatisatio-participia.fr.md", "\n".join(out))
+    print("participes-adjectifs", len(lignes), "ADJ par défaut", n_a)
 
 
 def echapper(s):
@@ -791,6 +859,7 @@ def subordinata(V, data, tbs, cache):
                 gs = GENRES.get((forme, upos, lemme))
                 cache[c] = normatif(V, lemme, forme, upos, gs.most_common(1)[0][0] if gs else None)
         compter("LASLA")
+        participia(V, lasla)
         for (k, propre), c in sorted(EX_LASLA.items(), key=lambda x: -sum(x[1].values())):
             print("LASLA", k, "lemme propre" if propre else "AUTRE", sum(c.values()), c.most_common(12))
     out = ["| Treebank | Mots | Lemme normatif = sous-lemme du L&S | … dont le treebank donne l'article | "

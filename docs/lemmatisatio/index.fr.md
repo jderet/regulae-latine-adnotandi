@@ -52,10 +52,11 @@ Points que les décisions d'adnotationes-latinae ne tranchaient pas, arrêtés p
 4. **Homonymes indécidables** : plus bas numéro du Vocabularium, avec `Doute=homonyme` (LH-6).
 5. ***nos*, *vos*** : lemmes distincts de *ego* et *tu* (LP-2), tranché selon l'état de l'art : cinq treebanks sur six et le Vocabularium, contre UDante seul. Le Lewis & Short a un article *nos*, mais traite *vos* dans l'article *tu* (« v. tu »). *vos* est un lemme par LD-1, comme tout mot défini dans l'article d'un autre.
 6. **Peuples** : singulier de la liste `renvois.tsv` (LS-4), tranché selon l'état de l'art : usage de CIRCSE et de LLCT, et décision 67 d'adnotationes-latinae, contre PROIEL seul.
-7. **Mots définis dans l'article d'un autre** : lemmes à part entière s'ils sont un autre mot que celui de l'article, formes de ce mot sinon (LD-1 à LD-9). La question a été instruite par l'état de l'art et des mesures sur le Vocabularium et les treebanks ([chapitre](subordinata.md)). Six défauts du générateur ont été corrigés en chemin :
+7. **Mots définis dans l'article d'un autre** : lemmes à part entière s'ils sont un autre mot que celui de l'article, formes de ce mot sinon (LD-1 à LD-9). La question a été instruite par l'état de l'art et des mesures sur le Vocabularium et les treebanks ([chapitre](subordinata.md)). Six défauts du générateur ont été corrigés, et une procédure a été fixée en chemin :
     - un adverbe que le treebank rattache à son adjectif reçoit son propre lemme (LA-2, 295 mots) ;
     - entre homonymes, le genre du mot passe avant le numéro (LH-3 : *generis* ⇒ *genus* « race », et non « genou ») ;
     - un superlatif que le Vocabularium donne en lemme est rattaché à son positif (LJ-3 : *novissimus* ⇒ *novus*) ;
     - un adverbe que le Vocabularium fond dans un nom garde sa forme (LD-9 : *occulte*, et non *occultum*) ;
     - un adverbe publié au superlatif est cité au positif (LD-9 : *multum*, et non *plurimum*) ;
-    - un nom n'est jamais lemmatisé sous un adverbe (*multum* `NOUN` ⇒ *multus*).
+    - un nom n'est jamais lemmatisé sous un adverbe (*multum* `NOUN` ⇒ *multus*) ;
+    - le participe se tranche sans jugement de sens : sept tests formels, puis une liste fermée de 617 participes-adjectifs tirée de l'usage du LASLA (LD-4).

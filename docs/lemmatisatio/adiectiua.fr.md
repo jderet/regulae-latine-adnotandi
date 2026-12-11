@@ -31,9 +31,9 @@
     **LJ-5. Participes lexicalisés.** Un participe est `ADJ` sous son propre lemme **si et seulement si** les deux conditions sont remplies ([PTC-5](../phaenomena/participium.md#regle), décision 10) :
 
     1. le Vocabularium a une entrée d'adjectif ou de participe-adjectif pour cette graphie (*doctus*, *notus*, *tacitus*, *sapiens*, *apertus*, *praestans*, *patiens*, *elegans*, *iratus*, *quietus*) ;
-    2. le passage emploie le mot dans le sens de cette entrée, sans valeur verbale : pas d'objet ni d'agent, pas de complément propre au verbe, pas de valeur de temps ou d'aspect.
+    2. la procédure de [LD-4](subordinata.md#4-regles) donne `ADJ`. C'est le cas si le mot est au comparatif ou au superlatif, s'il est coordonné à un adjectif, ou, à défaut, s'il est `ADJ` par défaut dans la liste fermée tirée du LASLA. Mais un temps composé, un ablatif absolu, un objet, un agent ou un complément régi par le verbe font toujours `VERB`.
 
-    Sinon il est `VERB` sous le lemme du verbe. *natus* « âgé de » (*annos natus*) est un participe de *nascor*. *aperta porta* « la porte (qui a été) ouverte » ⇒ *aperio* ; *homo apertus* « homme franc » ⇒ *apertus*.
+    Sinon il est `VERB` sous le lemme du verbe. *annos natus* ⇒ *nascor* (*natus* est `VERB` par défaut) ; *porta a servo aperta* ⇒ *aperio* (agent) ; *homo apertus* ⇒ *apertus* (`ADJ` par défaut).
 
     **LJ-6. Adjectifs substantivés.** Voir [LS-6](substantiua.md) : `NOUN` sous un lemme de nom seulement avec une entrée de nom au Vocabularium. *maiores* « ancêtres » ⇒ *majores* (`NOUN`, entrée propre) ; *maiores* « plus grands » ⇒ *magnus*.
 

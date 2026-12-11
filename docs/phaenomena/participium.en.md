@@ -13,7 +13,7 @@
 
     **PTC-4.** A substantivized participle takes the relation of its function (`obj`, `nsubj`…). For its category and lemma, see [SUB-1](substantiuum.md#rule).
 
-    **PTC-5.** Participles are `VERB`, with the verb's lemma. The exception is a lexicalized participle used in the sense of an adjective entry in Lewis & Short (*doctus*, *notus*, *tacitus*). It is then `ADJ`, under its own lemma.
+    **PTC-5.** Participles are `VERB`, with the verb's lemma. The exception is a lexicalized participle used in the sense of an adjective entry in Lewis & Short (*doctus*, *notus*, *tacitus*). It is then `ADJ`, under its own lemma. The choice between `VERB` and `ADJ` follows the seven formal tests of [LD-4](../lemmatisatio/subordinata.md#4-regles), the last of which is a closed list drawn from LASLA usage.
 
 **Tests**, applied in order:
 
