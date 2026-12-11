@@ -1075,6 +1075,28 @@ def complementa(p):
         yield f"{k} · {t} : {m['rel']}", [h["id"], m["id"]], m["rel"] != attendu
 
 
+def modus(p):
+    """Souhaits et injonctions : utinam et o si ; age, agite, sis, sodes ; facio, uolo, nolo, malo, uideo, caueo
+    (à l'impératif ou au subjonctif, hors 3e personne) avec un subjonctif sans subordonnant. Analyse : catégorie
+    et relation, ou relation du subjonctif."""
+    M = p["mots"]
+    for m in M:
+        if not m["tete"]:
+            continue
+        f = u_i(m["forme"].lower())
+        if f in ("utinam", "age", "agite", "agedum", "sis", "sodes") and m["upos"] != "AUX":
+            yield f"{f} : {m['upos']} {m['rel']}", [m["id"]], False
+        elif f == "o" and any(x["id"] == m["id"] + 1 and u_i(x["forme"].lower()) == "si" for x in M):
+            yield f"o si : {m['upos']} {m['rel']}", [m["id"], m["id"] + 1], False
+        l = u_i(m["lemme"]).lower()
+        if l in ("facio", "uolo", "nolo", "malo", "uideo", "caueo") and m["feats"].get("Mood") in ("Imp", "Sub") \
+                and m["feats"].get("Person") != "3":
+            for x in M:
+                if x["tete"] == m["id"] and x["feats"].get("Mood") == "Sub" and \
+                        not any(y["tete"] == x["id"] and y["rel"] in ("mark", "cc") for y in M) and x["id"] > m["id"] - 3:
+                    yield f"{l} + subj. : {x['rel']}", [m["id"], x["id"]], x["rel"] != "ccomp"
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -1115,6 +1137,7 @@ PHENOMENES = {
     "focus": focus,
     "lemmata": lemmata,
     "complementa": complementa,
+    "modus": modus,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -1175,6 +1198,7 @@ SUPPLEMENTS = {
               ("PROIEL", "dislocated · @avant", lambda p: True),
               ("LLCT", "dep · @apres", lambda p: True),
               ("LLCT", "reparandum · @avant", lambda p: True)],
+    "modus": [("PROIEL", "uideo + subj. : conj", lambda p: True)],
     "complementa": [("PROIEL", "@surnomc · @inf : ccomp", lambda p: True),
                     ("LLCT", "@surnomc · @inf : xcomp", lambda p: True),
                     ("PROIEL", "@suradj · @inf : ccomp", lambda p: True)],

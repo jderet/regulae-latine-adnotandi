@@ -50,6 +50,7 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Focus adverbs](focus.md) | `advmod:emph`, `advmod` or `discourse` (PROIEL); *et* "also" as `CCONJ` |
 | [Lemmas and features](lemmata.md) | *se*/*sui*, *ac*/*atque*, v/j, deponent `Voice`, participle `Tense` |
 | [Noun and adjective complements](complementa.md) | infinitive under a noun as `acl`, `ccomp` (PROIEL) or `xcomp` (LLCT) |
+| [Wishes, injunctions, middle voice](modus.md) | *age* as `INTJ`, `conj` or `discourse`; *uide* + subjunctive as `conj` |
 
 ## Coming next
 

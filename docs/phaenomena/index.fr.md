@@ -50,6 +50,7 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Adverbes focalisants](focus.md) | `advmod:emph`, `advmod` ou `discourse` (PROIEL) ; *et* « aussi » `CCONJ` |
 | [Lemmes et traits](lemmata.md) | *se*/*sui*, *ac*/*atque*, v/j, `Voice` des déponents, `Tense` des participes |
 | [Compléments de nom et d'adjectif](complementa.md) | infinitif sous un nom `acl`, `ccomp` (PROIEL) ou `xcomp` (LLCT) |
+| [Souhaits, injonctions, voix moyenne](modus.md) | *age* `INTJ`, `conj` ou `discourse` ; *uide* + subjonctif `conj` |
 
 ## À venir
 
