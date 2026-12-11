@@ -44,14 +44,14 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 
 | Règle | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **19,0 (552)** | **23,5 (686)** | **87,8 (18047)** | **20,0 (9006)** | **44,7 (10847)** | **28,7 (1593)** |
+| **Total** | **18,3 (532)** | **23,2 (677)** | **87,4 (17968)** | **19,9 (8974)** | **43,8 (10609)** | **28,4 (1577)** |
 | AG-3 | 3,9 (112) | — | 0,2 (34) | 0,1 (35) | — | 1,9 (105) |
 | CIR-1 | 0,2 (7) | 0,8 (24) | 1,0 (207) | 0,1 (64) | 0,1 (19) | 0,2 (12) |
 | CO-2 | — | 0,1 (4) | 0,1 (15) | 2,6 (1164) | 2,4 (577) | 5,7 (314) |
 | COP-1 | — | 0,0 (1) | — | — | — | — |
 | COP-3 | — | — | 0,1 (12) | — | 0,1 (14) | — |
 | COP-4 | — | — | 0,1 (12) | — | 0,1 (14) | — |
-| DET-1 | 2,4 (70) | 8,3 (242) | 57,9 (11900) | 11,1 (4987) | 10,9 (2642) | 6,0 (331) |
+| DET-1 | 1,7 (50) | 8,0 (233) | 57,5 (11821) | 11,0 (4955) | 9,9 (2404) | 5,7 (315) |
 | DET-2 | 0,3 (9) | 1,5 (43) | 0,6 (123) | 0,0 (15) | 0,0 (6) | 0,3 (19) |
 | DET-3 | 0,2 (5) | 0,0 (1) | 0,7 (136) | 0,4 (172) | — | 1,8 (98) |
 | DET-5 | 4,0 (116) | 0,2 (6) | 6,3 (1302) | 0,2 (111) | 23,2 (5622) | 0,6 (34) |
@@ -71,3 +71,13 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 | mots-outils | 0,1 (3) | 2,1 (60) | 0,0 (3) | 0,0 (17) | 0,0 (2) | 0,6 (34) |
 
 Les plus gros postes viennent de choix de catégorie (DET-1 : PROIEL et ITTB font de *is*, *ille*, *hic* des `PRON`) et de relations propres à un treebank (`nsubj:outer`, `flat:gov`). Pour convertir un treebank vers la norme, ce sont donc les premières corrections à automatiser.
+
+## Corpus de référence
+
+Le fichier [`tests/reference.conllu`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/tests/reference.conllu) contient quinze phrases annotées selon la norme. Chacune porte, dans un commentaire `# regles`, les règles qu'elle illustre : copule, phrase sans verbe, hyperbate, conjoint disjoint, *-que*, ablatif absolu, adjectif verbal, infinitive, relative autonome, finale, agent, redoublement, *ne… quidem*, déterminant, comparaison. Le vérificateur n'y trouve aucun écart :
+
+```bash
+python3 scripts/verifier.py tests/reference.conllu
+```
+
+Toute modification de la norme ou du vérificateur doit laisser ce résultat à zéro. Lors de sa rédaction, le vérificateur a d'ailleurs relevé une erreur dans le corpus : *quidem* rattaché en `fixed` dans *ne Caesar quidem*, au lieu de `discourse` ([NEG-4](phaenomena/negatio.md#regle)).

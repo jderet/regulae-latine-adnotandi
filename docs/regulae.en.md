@@ -37,6 +37,20 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 
 ## Rules by page
 
+### [Decision principles](phaenomena/principia.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [GEN-1](phaenomena/principia.md#rule) | Rule priority. A rule specific to a construction overrides a general rule. A rule on the construction's own page overrides a cross-reference from another page. If two pages still conflict, the rule about the more specific word (a lemma named in the rule) overrides the one about a class. |
+| [GEN-2](phaenomena/principia.md#rule) | Text. The edition's text is annotated as it stands, with its punctuation and sentence division ([EX-7](phaenomena/extra.md#rule)), without correction or completion. A word added by the editor in angle brackets is annotated like any word of the text. A lacuna or a damaged word falls under [EX-8](phaenomena/extra.md#rule). |
+| [GEN-3](phaenomena/principia.md#rule) | Reading. When the text allows several analyses with different meanings (genuine ambiguity, not the annotator's hesitation), follow the corpus's reference translation. If there is none, choose the reading given by the standard commentaries. Otherwise apply GEN-4 to GEN-7. Mark the case with `Doubt=Yes` in MISC (adnotationes-latinae's `NOTE doute`). |
+| [GEN-4](phaenomena/principia.md#rule) | Attachment. When a dependent can attach to two heads without changing the meaning (for instance an adjunct between a main clause and an infinitive), attach it to the lower head in the tree, i.e. the subordinate verb. For a dependent shared by conjuncts, [CO-4](phaenomena/coordinatio.md#rule) applies. Between two heads at the same level, take the nearer in linear order; if they are equally near, the one on the left. |
+| [GEN-5](phaenomena/principia.md#rule) | Argument or adjunct. A complement is an argument (`obj`, `obl:arg`, `ccomp`, `xcomp`) only if the test of the relevant page is positive ([OBQ-1](phaenomena/obliqui.md#rule), [UT-1](phaenomena/ut-completiva.md#rule), [ACI-2](phaenomena/accusativus-cum-infinitivo.md#rule)). In case of doubt, it is an adjunct: `obl`, `advcl`, `advmod`. |
+| [GEN-6](phaenomena/principia.md#rule) | Subtype. A subtype (`obl:lmod`, `obl:tmod`, `advmod:tmod`, `advcl:pred`, `acl:relcl`…) is used only if its condition is met. In case of doubt, use the base relation (`obl`, `advmod`, `advcl`, `acl`). The exceptions are `:relcl`, `:pass` and `:agent`: they depend on form, so they can always be decided. |
+| [GEN-7](phaenomena/principia.md#rule) | Reconstruction. A missing word is restored only in the cases provided for: *sum* ([SV-1](phaenomena/sine-verbo.md#rule)) and the verb of an elliptical conjunct ([ELL-1](phaenomena/ellipsis.md#rule)). No empty node is ever added. No ellipsis is assumed when the sentence can be analysed without one ([CMP-2](phaenomena/comparatio.md#rule)). |
+| [GEN-8](phaenomena/principia.md#rule) | Category and lemma. The pages' closed lists decide first ([DET-1](phaenomena/determinans.md#rule), [LEM-5](phaenomena/lemmata.md#rule)). Failing that, follow the Lewis & Short entry that matches the meaning of the passage ([LEM-1](phaenomena/lemmata.md#rule), [SUB-1](phaenomena/substantiuum.md#rule)). The category depends on the lemma, not on the use. The exception is words that are sometimes prepositions and sometimes adverbs ([PRE-4](phaenomena/praepositiones.md#rule)). |
+| [GEN-9](phaenomena/principia.md#rule) | Information structure. Theme, focus and topic are annotated only through `dislocated` ([EX-1](phaenomena/extra.md#rule)) and `advmod:emph` ([FOC-1](phaenomena/focus.md#rule)). Word order is not encoded ([ORD-1](phaenomena/ordo.md#rule)). No other relation or feature marks salience. |
+
 ### [Copula: *sum*](phaenomena/copula.md#rule)
 
 | Rule | Statement |

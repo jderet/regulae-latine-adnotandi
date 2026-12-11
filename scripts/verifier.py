@@ -94,7 +94,7 @@ def verifier(mots):
             E.append(("COP-3", m["id"], f"{r} {lem}"))
         if r == "amod" and up == "VERB":
             E.append(("PTC-1", m["id"], "participe amod"))
-        if lem in DET and up not in ("DET",) and r != "fixed":
+        if lem in DET and up != "DET" and r != "fixed" and not (lem == "hic" and up == "ADV"):
             E.append(("DET-1", m["id"], f"{lem} {up}"))
         if lem in PRON and up != "PRON" and r != "fixed":
             E.append(("DET-2", m["id"], f"{lem} {up}"))

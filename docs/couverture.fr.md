@@ -29,8 +29,10 @@ Cette page associe chaque chapitre de *The Oxford Latin Syntax* de Harm Pinkster
 | II.23 | Ordre des mots | Hyperbate, non-projectivité, tmèse, enclitiques. | [Ordre des mots, hyperbate et tmèse](phaenomena/ordo.md#regle) (ORD-1–6) ; [Adverbes focalisants](phaenomena/focus.md#regle) (FOC-1–5) ; [Coordination par *-que*](phaenomena/coordinatio.md#regle) (CO-1–8) |
 | II.24 | Discours | Connecteurs, particules d'interaction, discours rapporté. | [Particules et connecteurs](phaenomena/particulae.md#regle) (PAR-1–6) ; [Discours rapporté](phaenomena/oratio.md#regle) (OR-1–7) ; [Expressions figées et subordonnants composés](phaenomena/fixed.md#regle) (FIX-1–5) ; [Adverbes focalisants](phaenomena/focus.md#regle) (FOC-1–5) |
 
-## Ce que la norme ne couvre pas
+## Cas douteux et choix par défaut
 
-- **L'interprétation.** Quand le texte admet deux lectures, la norme ne tranche pas entre elles. Elle dit comment annoter chacune. L'annotateur suit la traduction de référence.
-- **La structure informationnelle fine.** Thème, focus et topique ne sont pas annotés comme tels (Pinkster ch. 22), sauf par `dislocated` et `advmod:emph`.
-- **L'ordre des mots comme objet.** La place des constituants (Pinkster ch. 23) n'a pas d'effet sur l'arbre ([ORD-1](phaenomena/ordo.md#regle)) et n'est donc pas encodée.
+Trois questions ne relèvent d'aucun chapitre particulier. La norme les règle dans les [Principes de décision](phaenomena/principia.md#regle) :
+
+- **L'interprétation.** Si le texte admet deux lectures, on suit la traduction de référence, puis les commentaires usuels. En dernier recours, on applique les choix par défaut ([GEN-3](phaenomena/principia.md#regle) à [GEN-7](phaenomena/principia.md#regle)).
+- **La structure informationnelle** (Pinkster ch. 22). Elle n'est annotée que par `dislocated` et `advmod:emph`, et par aucune autre relation ni aucun trait ([GEN-9](phaenomena/principia.md#regle)).
+- **L'ordre des mots** (Pinkster ch. 23). Il n'a pas d'effet sur l'arbre ([ORD-1](phaenomena/ordo.md#regle)).

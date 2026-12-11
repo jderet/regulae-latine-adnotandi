@@ -44,14 +44,14 @@ Deviations per 1,000 words, with the raw count in brackets. These figures measur
 
 | Rule | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **19.0 (552)** | **23.5 (686)** | **87.8 (18047)** | **20.0 (9006)** | **44.7 (10847)** | **28.7 (1593)** |
+| **Total** | **18.3 (532)** | **23.2 (677)** | **87.4 (17968)** | **19.9 (8974)** | **43.8 (10609)** | **28.4 (1577)** |
 | AG-3 | 3.9 (112) | — | 0.2 (34) | 0.1 (35) | — | 1.9 (105) |
 | CIR-1 | 0.2 (7) | 0.8 (24) | 1.0 (207) | 0.1 (64) | 0.1 (19) | 0.2 (12) |
 | CO-2 | — | 0.1 (4) | 0.1 (15) | 2.6 (1164) | 2.4 (577) | 5.7 (314) |
 | COP-1 | — | 0.0 (1) | — | — | — | — |
 | COP-3 | — | — | 0.1 (12) | — | 0.1 (14) | — |
 | COP-4 | — | — | 0.1 (12) | — | 0.1 (14) | — |
-| DET-1 | 2.4 (70) | 8.3 (242) | 57.9 (11900) | 11.1 (4987) | 10.9 (2642) | 6.0 (331) |
+| DET-1 | 1.7 (50) | 8.0 (233) | 57.5 (11821) | 11.0 (4955) | 9.9 (2404) | 5.7 (315) |
 | DET-2 | 0.3 (9) | 1.5 (43) | 0.6 (123) | 0.0 (15) | 0.0 (6) | 0.3 (19) |
 | DET-3 | 0.2 (5) | 0.0 (1) | 0.7 (136) | 0.4 (172) | — | 1.8 (98) |
 | DET-5 | 4.0 (116) | 0.2 (6) | 6.3 (1302) | 0.2 (111) | 23.2 (5622) | 0.6 (34) |
@@ -71,3 +71,13 @@ Deviations per 1,000 words, with the raw count in brackets. These figures measur
 | function words | 0.1 (3) | 2.1 (60) | 0.0 (3) | 0.0 (17) | 0.0 (2) | 0.6 (34) |
 
 The largest items come from category choices (DET-1: PROIEL and ITTB make *is*, *ille*, *hic* `PRON`) and from relations specific to one treebank (`nsubj:outer`, `flat:gov`). To convert a treebank to the standard, these are the first corrections to automate.
+
+## Reference corpus
+
+The file [`tests/reference.conllu`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/tests/reference.conllu) holds fifteen sentences annotated to the standard. Each one lists, in a `# regles` comment, the rules it illustrates: copula, verbless clause, hyperbaton, discontinuous conjunct, *-que*, ablative absolute, gerundive, infinitive clause, free relative, purpose clause, agent, reduplication, *ne… quidem*, determiner, comparison. The checker finds no deviation in it:
+
+```bash
+python3 scripts/verifier.py tests/reference.conllu
+```
+
+Any change to the standard or the checker must keep this result at zero. While the corpus was being written, the checker in fact caught an error in it: *quidem* attached as `fixed` in *ne Caesar quidem*, instead of `discourse` ([NEG-4](phaenomena/negatio.md#rule)).

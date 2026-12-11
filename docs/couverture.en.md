@@ -29,8 +29,10 @@ This page maps each chapter of Harm Pinkster's *The Oxford Latin Syntax* (2015�
 | II.23 | Word order | Hyperbaton, non-projectivity, tmesis, enclitics. | [Word order, hyperbaton and tmesis](phaenomena/ordo.md#rule) (ORD-1–6); [Focus adverbs](phaenomena/focus.md#rule) (FOC-1–5); [Coordination with *-que*](phaenomena/coordinatio.md#rule) (CO-1–8) |
 | II.24 | Discourse | Connectors, interaction particles, reported speech. | [Particles and connectives](phaenomena/particulae.md#rule) (PAR-1–6); [Reported speech](phaenomena/oratio.md#rule) (OR-1–7); [Fixed expressions and compound subordinators](phaenomena/fixed.md#rule) (FIX-1–5); [Focus adverbs](phaenomena/focus.md#rule) (FOC-1–5) |
 
-## What the standard does not cover
+## Doubtful cases and defaults
 
-- **Interpretation.** When the text allows two readings, the standard does not choose between them. It says how to annotate each. The annotator follows the reference translation.
-- **Fine-grained information structure.** Theme, focus and topic are not annotated as such (Pinkster ch. 22), except through `dislocated` and `advmod:emph`.
-- **Word order as an object.** The position of constituents (Pinkster ch. 23) has no effect on the tree ([ORD-1](phaenomena/ordo.md#rule)) and is therefore not encoded.
+Three questions belong to no single chapter. The standard settles them in the [Decision principles](phaenomena/principia.md#rule):
+
+- **Interpretation.** If the text allows two readings, follow the reference translation, then the standard commentaries. As a last resort, apply the default choices ([GEN-3](phaenomena/principia.md#rule) to [GEN-7](phaenomena/principia.md#rule)).
+- **Information structure** (Pinkster ch. 22). It is annotated only through `dislocated` and `advmod:emph`, and by no other relation or feature ([GEN-9](phaenomena/principia.md#rule)).
+- **Word order** (Pinkster ch. 23). It has no effect on the tree ([ORD-1](phaenomena/ordo.md#rule)).

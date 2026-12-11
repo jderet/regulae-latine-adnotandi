@@ -1,0 +1,138 @@
+# sent_id = norme-01-cop
+# regles = COP-1
+# text = Caesar consul erat.
+1	Caesar	Caesar	PROPN	_	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	consul	consul	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+3	erat	sum	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|Aspect=Imp|VerbForm=Fin	2	cop	_	_
+4	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = norme-02-sv
+# regles = SV-1
+# text = hic Suebiae finis.
+1	hic	hic	ADV	_	_	0	root	_	_
+2	Suebiae	Suebia	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	3	nmod	_	_
+3	finis	finis	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = norme-03-ord
+# regles = ORD-2
+# text = magnum nobis attulit dolorem.
+1	magnum	magnus	ADJ	_	Case=Acc|Gender=Masc|Number=Sing|Degree=Pos	4	amod	_	_
+2	nobis	nos	PRON	_	Case=Dat|Number=Plur|Person=1|PronType=Prs	3	obl:arg	_	_
+3	attulit	adfero	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|Aspect=Perf|VerbForm=Fin|Voice=Act	0	root	_	_
+4	dolorem	dolor	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	3	obj	_	_
+5	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = norme-04-conj
+# regles = ORD-3
+# text = Gallos uicit et Belgas.
+1	Gallos	Gallus	PROPN	_	Case=Acc|Gender=Masc|Number=Plur	2	obj	_	_
+2	uicit	uinco	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|Aspect=Perf|VerbForm=Fin|Voice=Act	0	root	_	_
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	Belgas	Belga	PROPN	_	Case=Acc|Gender=Masc|Number=Plur	1	conj	_	_
+5	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = norme-05-que
+# regles = CO-2, CO-3
+# text = arma uirumque cano.
+1	arma	arma	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	4	obj	_	_
+2-3	uirumque	_	_	_	_	_	_	_	_
+2	uirum	uir	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	1	conj	_	_
+3	que	que	CCONJ	_	_	2	cc	_	_
+4	cano	cano	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|Aspect=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+5	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = norme-06-abs
+# regles = ABS-1, ABS-2, EX-6
+# text = urbe capta, Caesar ad castra rediit.
+1	urbe	urbs	NOUN	_	Case=Abl|Gender=Fem|Number=Sing	2	nsubj:pass	_	_
+2	capta	capio	VERB	_	Case=Abl|Gender=Fem|Number=Sing|Tense=Past|Aspect=Perf|VerbForm=Part|Voice=Pass	7	advcl:abs	_	_
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	Caesar	Caesar	PROPN	_	Case=Nom|Gender=Masc|Number=Sing	7	nsubj	_	_
+5	ad	ad	ADP	_	AdpType=Prep	6	case	_	_
+6	castra	castra	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	7	obl:lmod	_	_
+7	rediit	redeo	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|Aspect=Perf|VerbForm=Fin|Voice=Act	0	root	_	_
+8	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = norme-07-gdv
+# regles = GER-5, COP-3
+# text = delenda est Carthago.
+1	delenda	deleo	VERB	_	Case=Nom|Gender=Fem|Number=Sing|VerbForm=Gdv|Voice=Pass	0	root	_	_
+2	est	sum	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin	1	aux:pass	_	_
+3	Carthago	Carthago	PROPN	_	Case=Nom|Gender=Fem|Number=Sing	1	nsubj:pass	_	_
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = norme-08-aci
+# regles = ACI-1
+# text = dico te uenisse.
+1	dico	dico	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|Aspect=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+2	te	tu	PRON	_	Case=Acc|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	_
+3	uenisse	uenio	VERB	_	Tense=Past|Aspect=Perf|VerbForm=Inf|Voice=Act	1	ccomp	_	_
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = norme-09-rel
+# regles = REL-2, REL-3
+# text = qui bene amat, bene castigat.
+1	qui	qui	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	3	nsubj	_	_
+2	bene	bene	ADV	_	_	3	advmod	_	_
+3	amat	amo	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin|Voice=Act	6	csubj:relcl	_	_
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	bene	bene	ADV	_	_	6	advmod	_	_
+6	castigat	castigo	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+7	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = norme-10-fin
+# regles = UT-2
+# text = legatos misit ut pacem peterent.
+1	legatos	legatus	NOUN	_	Case=Acc|Gender=Masc|Number=Plur	2	obj	_	_
+2	misit	mitto	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|Aspect=Perf|VerbForm=Fin|Voice=Act	0	root	_	_
+3	ut	ut	SCONJ	_	_	5	mark	_	_
+4	pacem	pax	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	5	obj	_	_
+5	peterent	peto	VERB	_	Mood=Sub|Number=Plur|Person=3|Tense=Past|Aspect=Imp|VerbForm=Fin|Voice=Act	2	advcl	_	_
+6	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = norme-11-ag
+# regles = AG-1, COP-3
+# text = a Caesare uictus est.
+1	a	ab	ADP	_	AdpType=Prep	2	case	_	_
+2	Caesare	Caesar	PROPN	_	Case=Abl|Gender=Masc|Number=Sing	3	obl:agent	_	_
+3	uictus	uinco	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|Aspect=Perf|VerbForm=Part|Voice=Pass	0	root	_	_
+4	est	sum	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin	3	aux:pass	_	_
+5	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = norme-12-redup
+# regles = CO-8, LT-3
+# text = iam iam uenit.
+1	iam	iam	ADV	_	_	3	advmod:tmod	_	_
+2	iam	iam	ADV	_	_	1	flat:redup	_	_
+3	uenit	uenio	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+4	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = norme-13-neg
+# regles = NEG-1, NEG-4
+# text = ne Caesar quidem uenit.
+1	ne	ne	PART	_	Polarity=Neg	2	advmod:neg	_	_
+2	Caesar	Caesar	PROPN	_	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	quidem	quidem	PART	_	_	2	discourse	_	_
+4	uenit	uenio	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+5	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = norme-14-det
+# regles = DET-1, DET-5, OBQ-1
+# text = hic liber mihi placet.
+1	hic	hic	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	liber	liber	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	mihi	ego	PRON	_	Case=Dat|Number=Sing|Person=1|PronType=Prs	4	obl:arg	_	_
+4	placet	placeo	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+5	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = norme-15-cmp
+# regles = CMP-1, CMP-2
+# text = nihil est melius quam pax.
+1	nihil	nihil	PRON	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Neg	3	nsubj	_	_
+2	est	sum	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin	3	cop	_	_
+3	melius	bonus	ADJ	_	Case=Nom|Gender=Neut|Number=Sing|Degree=Cmp	0	root	_	_
+4	quam	quam	SCONJ	_	_	5	mark	_	_
+5	pax	pax	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	obl:cmp	_	_
+6	.	.	PUNCT	_	_	3	punct	_	_
+
