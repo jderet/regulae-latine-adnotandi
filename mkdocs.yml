@@ -81,6 +81,7 @@ plugins:
             Méthode: Method
             Règles: Rules
             Couverture: Coverage
+            Vérification: Verification
             État de l'art: State of the art
 
 nav:
@@ -150,5 +151,6 @@ nav:
       - phaenomena/ordo.md
   - Règles: regulae.md
   - Couverture: couverture.md
+  - Vérification: verification.md
   - État de l'art: status-quaestionis.md
   - Méthode: methode.md

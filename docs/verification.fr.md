@@ -1,0 +1,73 @@
+# Vérification automatique
+
+Une norme univoque doit pouvoir être contrôlée. Le script [`scripts/verifier.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/verifier.py) lit un ou plusieurs fichiers CoNLL-U et signale, phrase par phrase, chaque infraction aux règles de la norme qu'on peut vérifier mécaniquement. Chaque écart porte le numéro de la règle enfreinte.
+
+```bash
+python3 scripts/verifier.py corpus.conllu --details 5
+```
+
+Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les catégories fermées, les mots-outils sans dépendants et les lemmes normalisés. Il ne juge pas l'interprétation : une phrase sans écart peut encore être mal analysée (un `obl` pour un `obl:arg`, par exemple). Il sert de première passe avant la relecture, et de test de non-régression pour un corpus annoté selon la norme.
+
+## Règles contrôlées
+
+| Règle | Écart signalé |
+|---|---|
+| [AG-3](phaenomena/agens.md#regle) | `obl:agent` sans *a/ab* ni datif |
+| [CIR-1](phaenomena/circumstantiales.md#regle) | `SCONJ` hors de `mark` |
+| [CO-2](phaenomena/coordinatio.md#regle) | *-que*/*-ue* ou `CCONJ` hors de `cc` |
+| [COP-1](phaenomena/copula.md#regle) | *sum* non `AUX` |
+| [COP-3](phaenomena/copula.md#regle) | `aux` ou `aux:pass` autre que *sum* |
+| [COP-4](phaenomena/copula.md#regle) | copule ou `AUX` autre que *sum* |
+| [DET-1](phaenomena/determinans.md#regle) | lemme de la liste des déterminants non `DET` |
+| [DET-2](phaenomena/determinans.md#regle) | lemme de la liste des pronoms non `PRON` |
+| [DET-3](phaenomena/determinans.md#regle) | *qui* déterminant non `DET` |
+| [DET-5](phaenomena/determinans.md#regle) | `det` sur un mot non `DET` |
+| [EX-8](phaenomena/extra.md#regle) | `dep` sur un mot non endommagé |
+| [FIX-1](phaenomena/fixed.md#regle) | `fixed` non contigu |
+| [FOC-2](phaenomena/focus.md#regle) | *et*/*uel* « même » en `CCONJ` |
+| [GER-3](phaenomena/gerundium-gerundivum.md#regle) | préposition `case` d'un gérondif |
+| [LEM-5](phaenomena/lemmata.md#regle) | lemme non normalisé (*se*, *ac*, *nec*, *e*, *abs*, *nil*) |
+| [NEG-1](phaenomena/negatio.md#regle) | *non*/*haud* hors de `PART` `advmod:neg` |
+| [NP-1](phaenomena/nomina.md#regle) | `flat:name` hors de `PROPN` |
+| [NUM-1](phaenomena/numeri.md#regle) | `nummod` sur un mot non `NUM` |
+| [OBQ-2](phaenomena/obliqui.md#regle) | `iobj` |
+| [PAR-2](phaenomena/particulae.md#regle) | *igitur*, *ergo*, *itaque* en `cc` |
+| [PRE-1](phaenomena/praepositiones.md#regle) | `ADP` hors de `case`, ou `case` sur un mot non `ADP` |
+| [PTC-1](phaenomena/participium.md#regle) | participe en `amod` |
+| inventaire | relation absente de la norme (`nsubj:outer`, `flat:gov`, `dislocated:csubj`…) |
+| inventaire | dépendant d'un mot-outil (`case`, `mark`, `cc`, `cop`, `aux`, `punct`) |
+| [EX-6](phaenomena/extra.md#regle), [EX-7](phaenomena/extra.md#regle) | `PUNCT` sans `punct` ou l’inverse ; nombre de racines différent de 1 |
+
+## Application aux treebanks UD
+
+Écarts pour 1 000 mots, et nombre brut entre parenthèses. Ces chiffres mesurent la distance de chaque treebank à la norme, non sa qualité : chaque treebank suit sa propre norme.
+
+| Règle | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
+|---|---|---|---|---|---|---|
+| **Total** | **19,0 (552)** | **23,5 (686)** | **87,8 (18047)** | **20,0 (9006)** | **44,7 (10847)** | **28,7 (1593)** |
+| AG-3 | 3,9 (112) | — | 0,2 (34) | 0,1 (35) | — | 1,9 (105) |
+| CIR-1 | 0,2 (7) | 0,8 (24) | 1,0 (207) | 0,1 (64) | 0,1 (19) | 0,2 (12) |
+| CO-2 | — | 0,1 (4) | 0,1 (15) | 2,6 (1164) | 2,4 (577) | 5,7 (314) |
+| COP-1 | — | 0,0 (1) | — | — | — | — |
+| COP-3 | — | — | 0,1 (12) | — | 0,1 (14) | — |
+| COP-4 | — | — | 0,1 (12) | — | 0,1 (14) | — |
+| DET-1 | 2,4 (70) | 8,3 (242) | 57,9 (11900) | 11,1 (4987) | 10,9 (2642) | 6,0 (331) |
+| DET-2 | 0,3 (9) | 1,5 (43) | 0,6 (123) | 0,0 (15) | 0,0 (6) | 0,3 (19) |
+| DET-3 | 0,2 (5) | 0,0 (1) | 0,7 (136) | 0,4 (172) | — | 1,8 (98) |
+| DET-5 | 4,0 (116) | 0,2 (6) | 6,3 (1302) | 0,2 (111) | 23,2 (5622) | 0,6 (34) |
+| EX-8 | — | — | 0,2 (48) | — | — | — |
+| FIX-1 | — | — | 0,0 (8) | 0,0 (2) | — | — |
+| FOC-2 | 1,1 (31) | 2,3 (67) | 0,0 (1) | 2,5 (1136) | 2,0 (495) | 1,4 (79) |
+| GER-3 | — | — | 1,3 (262) | — | — | — |
+| LEM-5 | 5,1 (147) | — | 4,9 (1012) | 1,8 (812) | 0,2 (50) | 0,8 (47) |
+| NEG-1 | 0,0 (1) | — | 13,3 (2735) | 0,2 (84) | — | 0,5 (27) |
+| NP-1 | 0,0 (1) | — | — | — | — | 0,1 (3) |
+| NUM-1 | — | — | — | — | — | 0,0 (1) |
+| OBQ-2 | 0,3 (8) | 0,1 (4) | — | 0,0 (6) | 0,1 (28) | 0,0 (1) |
+| PAR-2 | 0,2 (5) | — | — | 0,1 (27) | — | — |
+| PRE-1 | 0,2 (5) | 0,5 (14) | 0,4 (77) | 0,3 (119) | 2,4 (586) | 0,2 (12) |
+| PTC-1 | 0,4 (12) | 7,4 (215) | 0,0 (7) | — | — | — |
+| inventaire | 0,7 (20) | 0,2 (5) | 0,7 (153) | 0,6 (255) | 3,3 (792) | 8,6 (476) |
+| mots-outils | 0,1 (3) | 2,1 (60) | 0,0 (3) | 0,0 (17) | 0,0 (2) | 0,6 (34) |
+
+Les plus gros postes viennent de choix de catégorie (DET-1 : PROIEL et ITTB font de *is*, *ille*, *hic* des `PRON`) et de relations propres à un treebank (`nsubj:outer`, `flat:gov`). Pour convertir un treebank vers la norme, ce sont donc les premières corrections à automatiser.
