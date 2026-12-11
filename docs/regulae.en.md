@@ -400,3 +400,13 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 | [EX-7](phaenomena/extra.md#rule) | Root: each sentence has a single root, the predicate of its main clause. If there are several coordinated main clauses, it is the first conjunct ([CO-1](phaenomena/coordinatio.md#rule)). A verbless sentence follows [SV-1](phaenomena/sine-verbo.md#rule) to [SV-3](phaenomena/sine-verbo.md#rule). A sentence is bounded by the edition's full stop, question mark and exclamation mark. Semicolons and colons do not split it ([OR-3](phaenomena/oratio.md#rule)). |
 | [EX-8](phaenomena/extra.md#rule) | Lacunae and editorial signs (*[--]*, *†*, *\*\*\**, *+*, *< >*) are `PUNCT` `punct`, attached according to EX-6. A damaged word whose function cannot be determined is `X`, attached as `dep` to the predicate of its clause. This is the only use of `dep`. |
 | [EX-9](phaenomena/extra.md#rule) | A scribal repetition or correction kept by the edition (dittography, false start): the abandoned form is `reparandum` of the form that replaces it. It keeps its category and has no other dependent. |
+
+### [Fixed expressions and compound subordinators](phaenomena/fixed.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [FIX-1](phaenomena/fixed.md#rule) | `fixed` is used only for a sequence of adjacent words that fills the role of a single grammatical word (adverb, subordinator, preposition, connective, interjection) and whose parts cannot be inflected, modified or separated. The first word is the head: it takes the relation of the whole expression, and each following word depends on it directly as `fixed`, with no other dependents. Each word keeps its own category and lemma. |
+| [FIX-2](phaenomena/fixed.md#rule) | Closed list of `fixed` expressions: |
+| [FIX-3](phaenomena/fixed.md#rule) | Sequences with a part that inflects or can be modified are not `fixed`. They receive their ordinary analysis: |
+| [FIX-4](phaenomena/fixed.md#rule) | *quod* before *si*, *nisi*, *ubi*, *cum*, *ut* or *utinam* at the start of a sentence (*quod si…*, *quod ubi…*) is a connective. It is `PART` (lemma *quod*) and depends on the main predicate as `discourse` ([PAR-3](phaenomena/particulae.md#rule)). It is neither a pronoun nor a subordinator, and it does not form a fixed expression with *si*. |
+| [FIX-5](phaenomena/fixed.md#rule) | Charter formulas: |

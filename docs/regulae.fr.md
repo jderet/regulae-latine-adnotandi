@@ -400,3 +400,13 @@ Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructi
 | [EX-7](phaenomena/extra.md#regle) | Racine : chaque phrase a une seule racine, le prédicat de sa proposition principale. S'il y a plusieurs principales coordonnées, c'est le premier conjoint ([CO-1](phaenomena/coordinatio.md#regle)). Une phrase sans verbe suit [SV-1](phaenomena/sine-verbo.md#regle) à [SV-3](phaenomena/sine-verbo.md#regle). La phrase est délimitée par le point, le point d'interrogation et le point d'exclamation de l'édition. Le point-virgule et le deux-points ne la coupent pas ([OR-3](phaenomena/oratio.md#regle)). |
 | [EX-8](phaenomena/extra.md#regle) | Lacunes et signes d'édition (*[--]*, *†*, *\*\*\**, *+*, *< >*) : `PUNCT` `punct`, rattachés selon EX-6. Un mot mutilé dont on ne peut pas dire la fonction est `X`, en `dep` du prédicat de sa proposition. C'est le seul emploi de `dep`. |
 | [EX-9](phaenomena/extra.md#regle) | Répétition ou correction de copiste conservée par l'édition (dittographie, faux départ) : la forme abandonnée est `reparandum` de celle qui la remplace. Elle garde sa catégorie et n'a pas d'autre dépendant. |
+
+### [Expressions figées et subordonnants composés](phaenomena/fixed.md#regle)
+
+| Règle | Énoncé |
+|---|---|
+| [FIX-1](phaenomena/fixed.md#regle) | `fixed` ne s'emploie que pour une suite de mots contigus qui remplit le rôle d'un seul mot grammatical (adverbe, subordonnant, préposition, connecteur, interjection), dont on ne peut ni fléchir, ni modifier, ni séparer les éléments. Le premier mot est la tête : il prend la relation de toute l'expression, et chacun des suivants en dépend directement en `fixed`, sans autre dépendant. Chaque mot garde sa catégorie et son lemme. |
+| [FIX-2](phaenomena/fixed.md#regle) | Liste fermée des expressions `fixed` : |
+| [FIX-3](phaenomena/fixed.md#regle) | Ne sont pas `fixed` les suites dont un élément fléchit ou se laisse modifier. Elles reçoivent leur analyse ordinaire : |
+| [FIX-4](phaenomena/fixed.md#regle) | *quod* devant *si*, *nisi*, *ubi*, *cum*, *ut* ou *utinam* en tête de phrase (*quod si…*, *quod ubi…*) est un connecteur. Il est `PART` (lemme *quod*) et dépend en `discourse` du prédicat principal ([PAR-3](phaenomena/particulae.md#regle)). Ce n'est ni un pronom ni un subordonnant, et il ne forme pas d'expression figée avec *si*. |
+| [FIX-5](phaenomena/fixed.md#regle) | Formules des chartes : |
