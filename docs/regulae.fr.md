@@ -410,3 +410,13 @@ Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructi
 | [FIX-3](phaenomena/fixed.md#regle) | Ne sont pas `fixed` les suites dont un élément fléchit ou se laisse modifier. Elles reçoivent leur analyse ordinaire : |
 | [FIX-4](phaenomena/fixed.md#regle) | *quod* devant *si*, *nisi*, *ubi*, *cum*, *ut* ou *utinam* en tête de phrase (*quod si…*, *quod ubi…*) est un connecteur. Il est `PART` (lemme *quod*) et dépend en `discourse` du prédicat principal ([PAR-3](phaenomena/particulae.md#regle)). Ce n'est ni un pronom ni un subordonnant, et il ne forme pas d'expression figée avec *si*. |
 | [FIX-5](phaenomena/fixed.md#regle) | Formules des chartes : |
+
+### [Supin](phaenomena/supinum.md#regle)
+
+| Règle | Énoncé |
+|---|---|
+| [SUP-1](phaenomena/supinum.md#regle) | Le supin est `VERB`, avec le trait `VerbForm=Sup` et un cas : `Case=Acc` en *-um*, `Case=Abl` en *-u*. Son lemme est celui du verbe (*salutatum* → *saluto*). Ce n'est pas un `NOUN`. |
+| [SUP-2](phaenomena/supinum.md#regle) | Le supin en *-um* après un verbe de mouvement ou qui implique un mouvement (*eo*, *uenio*, *mitto*, *proficiscor*, *uoco*, *do*) est `advcl` de ce verbe : c'est une proposition finale. Il n'est ni `obj`, ni `obl:lmod`, ni `ccomp`, ni `xcomp`. Ses compléments dépendent de lui (*rogatum auxilium* : *auxilium* `obj` de *rogatum*). |
+| [SUP-3](phaenomena/supinum.md#regle) | Le supin en *-u* qui précise un adjectif ou une expression d'évaluation (*facilis*, *difficilis*, *mirabilis*, *incredibilis*, *dignus*, *horribilis*, *optimus*, *fas*, *nefas*, *opus est*) est `advcl` de cet adjectif ou de ce nom prédicat. Ce n'est ni `obl` ni `nmod`. |
+| [SUP-4](phaenomena/supinum.md#regle) | Infinitif futur passif (*urbem captum iri*, *se occisum iri*) : *iri* est un `VERB` à l'infinitif, tête de la proposition, avec la relation de celle-ci (`ccomp` dans une infinitive, [ACI-1](phaenomena/accusativus-cum-infinitivo.md#regle)). Le supin en dépend en `advcl`, selon SUP-2. Le nom à l'accusatif (*urbem*) est l'`obj` du supin. Ce n'est pas le sujet de *iri*, qui est impersonnel. On n'emploie pas `aux` : seul *sum* est auxiliaire ([COP-3](phaenomena/copula.md#regle)). |
+| [SUP-5](phaenomena/supinum.md#regle) | Une forme en *-u* ou *-um* qui a un déterminant, un adjectif, une préposition, ou une fonction de nom (sujet, objet d'un verbe qui n'est pas de mouvement, complément du nom) est le nom verbal de la quatrième déclinaison, `NOUN` sous son propre lemme : *auditu* dans *auditu percipere*, *maior natu*, *in conspectum*, *intellectu* « par l'intelligence ». |

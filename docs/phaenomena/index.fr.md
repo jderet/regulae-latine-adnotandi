@@ -46,11 +46,11 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Corrélatives et comparatives de manière](correlatiuae.md) | *sicut* `advcl` ou `advcl:cmp` ; *sicut* `ADV` (PROIEL) ; *tam… quam* |
 | [Dislocation, parenthèse, ponctuation et racine](extra.md) | `dislocated` pour relatives reprises (PROIEL) ou précisions (LLCT) ; ponctuation |
 | [Expressions figées](fixed.md) | `fixed` absent (Perseus, UDante) ou très étendu (LLCT) |
+| [Supin](supinum.md) | supin `NOUN` (Perseus, ITTB) ; *-um* `ccomp` (PROIEL) ; *iri* `AUX` |
 
 ## À venir
 
 Chaque chapitre de Pinkster doit être couvert par au moins une fiche et sa règle. Fiches prévues :
 
-- Supin
 - Adverbes focalisants (*etiam*, *quoque*, *et* « même »)
 - Lemmes et traits morphologiques

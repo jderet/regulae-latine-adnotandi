@@ -410,3 +410,13 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 | [FIX-3](phaenomena/fixed.md#rule) | Sequences with a part that inflects or can be modified are not `fixed`. They receive their ordinary analysis: |
 | [FIX-4](phaenomena/fixed.md#rule) | *quod* before *si*, *nisi*, *ubi*, *cum*, *ut* or *utinam* at the start of a sentence (*quod si…*, *quod ubi…*) is a connective. It is `PART` (lemma *quod*) and depends on the main predicate as `discourse` ([PAR-3](phaenomena/particulae.md#rule)). It is neither a pronoun nor a subordinator, and it does not form a fixed expression with *si*. |
 | [FIX-5](phaenomena/fixed.md#rule) | Charter formulas: |
+
+### [The supine](phaenomena/supinum.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [SUP-1](phaenomena/supinum.md#rule) | The supine is `VERB`, with the feature `VerbForm=Sup` and a case: `Case=Acc` for *-um*, `Case=Abl` for *-u*. Its lemma is the verb's (*salutatum* → *saluto*). It is not a `NOUN`. |
+| [SUP-2](phaenomena/supinum.md#rule) | The supine in *-um* after a verb of motion, or a verb implying motion (*eo*, *uenio*, *mitto*, *proficiscor*, *uoco*, *do*), is `advcl` of that verb: it is a purpose clause. It is not `obj`, `obl:lmod`, `ccomp` or `xcomp`. Its complements depend on it (*rogatum auxilium*: *auxilium* is `obj` of *rogatum*). |
+| [SUP-3](phaenomena/supinum.md#rule) | The supine in *-u* that specifies an adjective or an evaluative expression (*facilis*, *difficilis*, *mirabilis*, *incredibilis*, *dignus*, *horribilis*, *optimus*, *fas*, *nefas*, *opus est*) is `advcl` of that adjective or predicate noun. It is neither `obl` nor `nmod`. |
+| [SUP-4](phaenomena/supinum.md#rule) | Future passive infinitive (*urbem captum iri*, *se occisum iri*): *iri* is a `VERB` in the infinitive and heads the clause, taking the clause's relation (`ccomp` in an infinitive clause, [ACI-1](phaenomena/accusativus-cum-infinitivo.md#rule)). The supine depends on it as `advcl`, under SUP-2. The accusative noun (*urbem*) is the `obj` of the supine, not the subject of *iri*, which is impersonal. `aux` is not used: only *sum* is an auxiliary ([COP-3](phaenomena/copula.md#rule)). |
+| [SUP-5](phaenomena/supinum.md#rule) | A form in *-u* or *-um* that has a determiner, an adjective or a preposition, or a noun function (subject, object of a verb that is not a verb of motion, complement of a noun), is the fourth-declension verbal noun: `NOUN` under its own lemma. Examples: *auditu* in *auditu percipere*, *maior natu*, *in conspectum*, *intellectu* "by the intellect". |

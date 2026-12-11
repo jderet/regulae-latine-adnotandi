@@ -40,7 +40,7 @@ TEXTES = {
            "@premier": "premier membre", "@suivant": "membre suivant", "@seule": "proposition seule",
            "@surnom": "nom", "@surverbe": "verbe", "@liaison": "relatif de liaison",
            "@propre": "lemme propre", "@origine": "lemme d'origine",
-           "@cmp": "comparatif", "@gradue": "mot que modifie tam", "@avant": "avant sa tête", "@figee": "figée", "@libre": "analysée", "@apres": "après sa tête", "@racine": "sur la racine", "@ailleurs2": "sur un autre mot", "@correl": "corrélatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
+           "@cmp": "comparatif", "@gradue": "mot que modifie tam", "@avant": "avant sa tête", "@figee": "figée", "@sup1": "supin en -um", "@sup2": "supin en -u", "@libre": "analysée", "@apres": "après sa tête", "@racine": "sur la racine", "@ailleurs2": "sur un autre mot", "@correl": "corrélatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
            "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine", "@adn": "déterminant", "@seul2": "seul",
            "@parole": "verbe de parole", "@discours": "discours", "@isole": "discours hors de la phrase", "@predicat": "prédicat", "@soude": "soudé", "@decoupe": "découpé", "@gen": "génitif", "@memecas": "même cas", "@voc": "vocatif", "@compose": "nombre composé", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "chiffre romain", "@autrecas": "autre cas", "@abrege": "abrégé",
            "supplement": "autre analyse"},
@@ -54,7 +54,7 @@ TEXTES = {
            "@premier": "first conjunct", "@suivant": "later conjunct", "@seule": "standalone clause",
            "@surnom": "noun", "@surverbe": "verb", "@liaison": "connecting relative",
            "@propre": "own lemma", "@origine": "source lemma",
-           "@cmp": "comparative", "@gradue": "word tam modifies", "@avant": "before its head", "@figee": "fixed", "@libre": "analysed", "@apres": "after its head", "@racine": "on the root", "@ailleurs2": "on another word", "@correl": "correlative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
+           "@cmp": "comparative", "@gradue": "word tam modifies", "@avant": "before its head", "@figee": "fixed", "@sup1": "supine in -um", "@sup2": "supine in -u", "@libre": "analysed", "@apres": "after its head", "@racine": "on the root", "@ailleurs2": "on another word", "@correl": "correlative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
            "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin", "@adn": "determiner", "@seul2": "alone",
            "@parole": "speech verb", "@discours": "speech", "@isole": "speech outside the sentence", "@predicat": "predicate", "@soude": "fused", "@decoupe": "split", "@gen": "genitive", "@memecas": "same case", "@voc": "vocative", "@compose": "compound number", "@cardinal": "cardinal", "@ordinal": "ordinal", "@romain": "Roman numeral", "@autrecas": "different case", "@abrege": "abbreviation",
            "supplement": "another analysis"},
@@ -987,6 +987,31 @@ def fixed(p):
                     yield f"{e} : {'@figee' if fig else '@libre'}", [x["id"] for x in grp], fig != oui
 
 
+ADJ_SUPIN = {"facilis", "difficilis", "dignus", "indignus", "mirabilis", "incredibilis", "optimus", "bonus",
+             "horribilis", "turpis", "honestus", "iucundus", "utilis", "nefas", "fas", "opus", "memorabilis"}
+VERBES_MOUV = {"eo", "uenio", "mitto", "proficiscor", "abeo", "redeo", "exeo", "uado", "curro", "pergo", "transeo",
+               "duco", "uoco", "ambulo", "accedo", "concurro", "egredior", "reuertor", "remitto", "dimitto"}
+
+
+def supinum(p):
+    """Supin : forme portant VerbForm=Sup, ou forme en -u dépendant d'un adjectif d'une liste (facilis, dignus,
+    mirabilis…), ou forme en -um d'un verbe dépendant d'un verbe de mouvement. Analyse : catégorie et relation."""
+    M = p["mots"]
+    for m in M:
+        if not m["tete"]:
+            continue
+        h = par_id(p, m["tete"])
+        f = u_i(m["forme"].lower())
+        sup = m["feats"].get("VerbForm") == "Sup"
+        u = f.endswith("tu") or f.endswith("su")
+        um = f.endswith("tum") or f.endswith("sum")
+        if sup or (u and u_i(h["lemme"]).lower() in ADJ_SUPIN and m["upos"] in ("NOUN", "VERB")) or \
+                (um and m["upos"] == "VERB" and m["feats"].get("VerbForm") not in ("Part", "Inf", "Fin")
+                 and u_i(h["lemme"]).lower() in VERBES_MOUV and m["feats"].get("Case") in (None, "Acc")):
+            k = "@sup1" if f.endswith("m") else "@sup2"
+            yield f"{k} : {m['upos']} {m['rel']}", [m["id"], h["id"]], m["rel"] not in ("advcl",)
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -1023,6 +1048,7 @@ PHENOMENES = {
     "correlatiuae": correlatiuae,
     "extra": extra,
     "fixed": fixed,
+    "supinum": supinum,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
