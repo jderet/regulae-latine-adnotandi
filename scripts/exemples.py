@@ -729,6 +729,21 @@ def negatio(p):
         yield f"{f} : {m['upos']} {m['rel']} → {tete_categorie(p, h)}", [m["id"], h["id"]], f != "non"
 
 
+# Connecteurs et particules de phrase (Pinkster, II, ch. 24).
+CONNECTEURS = ("nam", "namque", "enim", "etenim", "autem", "igitur", "itaque", "ergo", "uero", "tamen", "at",
+               "ceterum", "quippe", "nempe")
+
+
+def particulae(p):
+    """Connecteur de phrase d'une liste fermée (nam, namque, enim, etenim, autem, igitur, itaque, ergo, uero,
+    tamen, at, ceterum, quippe, nempe ; at préposition des chartes écarté). Analyse : catégorie et relation."""
+    for m in p["mots"]:
+        f = u_i(m["forme"].lower())
+        if f not in CONNECTEURS or not m["tete"] or m["upos"] in ("ADP", "ADJ", "NOUN"):
+            continue
+        yield f"{f} : {m['upos']} {m['rel']}", [m["id"]], f in ("itaque", "uero", "tamen", "at", "ergo")
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -753,6 +768,7 @@ PHENOMENES = {
     "circumstantiales": circumstantiales,
     "interrogatio": interrogatio,
     "negatio": negatio,
+    "particulae": particulae,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -782,6 +798,9 @@ SUPPLEMENTS = {
     "negatio": [("CIRCSE", "non : PART advmod:neg → NOUN", lambda p: True),
                 ("Perseus", "ne : ADV advmod → @predicat", lambda p: True),
                 ("ITTB", "non : PART conj → @predicat", lambda p: True)],
+    "particulae": [("PROIEL", "at : ADV discourse", lambda p: True),
+                   ("CIRCSE", "ergo : CCONJ cc", lambda p: True),
+                   ("ITTB", "uero : ADV advcl", lambda p: True)],
 }
 
 

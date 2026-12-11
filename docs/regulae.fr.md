@@ -22,6 +22,10 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 - **Attribut de l'objet** ([OC-2](phaenomena/complementum-obiecti.md#regle)) : jamais `advcl:pred`.
 - **Discours direct avec *inquit* en incise** ([OR-1](phaenomena/oratio.md#regle)) : le discours dépend du verbe en `ccomp:reported`, quelle que soit la place du verbe.
 
+Écart proposé, en attente de validation :
+
+- ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#regle)) : connecteurs `discourse`, et non `CCONJ` `cc` (décisions 15 et 38), pour suivre Pinkster et tous les treebanks hors CIRCSE.
+
 ## Règles par fiche
 
 ### [Copule : *sum*](phaenomena/copula.md#regle)
@@ -257,3 +261,14 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 | [NEG-7](phaenomena/negatio.md#regle) | Une négation reste seule quand le reste de la proposition est sous-entendu : *an non ?*, *si non*, *uel non*, *non ego*. Le négateur est alors le reste promu selon [ELL-1](phaenomena/ellipsis.md#regle). Il prend la relation de la proposition absente (`conj`, `advcl`…), et ses éventuels autres restes en dépendent en `orphan`. *necne* relève de [INT-4](phaenomena/interrogatio.md#regle). |
 | [NEG-8](phaenomena/negatio.md#regle) | Plusieurs négations dans une proposition (*non nihil*, *nemo non*, *non nescio*, *neque… non*) : chaque négateur reçoit sa propre analyse selon NEG-1 à NEG-6. On n'en fusionne aucun, même quand le sens est positif. |
 | [NEG-9](phaenomena/negatio.md#regle) | *nolo* est un verbe (`VERB`) : *noli* + infinitif suit la règle des verbes de volonté (infinitif `xcomp`, [ACI-2](phaenomena/accusativus-cum-infinitivo.md#regle)). *caue* + subjonctif sans subordonnant (*caue facias*) : la proposition au subjonctif est `ccomp` de *caue*. *haud scio an* : *haud* nie *scio*, et *an* est `mark` de la question ([INT-5](phaenomena/interrogatio.md#regle)). |
+
+### [Particules et connecteurs](phaenomena/particulae.md#regle)
+
+| Règle | Énoncé |
+|---|---|
+| [PAR-1](phaenomena/particulae.md#regle) | Les coordonnants gardent leur analyse quand ils relient deux phrases : *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* (« mais »). Ils sont `CCONJ` et dépendent en `cc` du prédicat de la proposition qu'ils introduisent ([CO-2](phaenomena/coordinatio.md#regle)). En tête de phrase, ce prédicat est la racine. |
+| [PAR-2](phaenomena/particulae.md#regle) | Les connecteurs et les particules d'interaction dépendent en `discourse` (PAR-3) : |
+| [PAR-3](phaenomena/particulae.md#regle) | Un connecteur de phrase dépend du prédicat de la phrase qu'il relie à la précédente, c'est-à-dire du prédicat principal. Cela vaut même quand il est écrit en deuxième position dans une subordonnée initiale ou dans un constituant (*cum autem uenisset*, *si enim*, *in eo autem*). Dans une proposition coordonnée, il dépend du prédicat de ce conjoint. Dans une subordonnée placée après sa principale, il dépend du prédicat de la subordonnée. Dans une proposition sans verbe, il dépend de la tête promue ([ELL-1](phaenomena/ellipsis.md#regle)). |
+| [PAR-4](phaenomena/particulae.md#regle) | Les adverbes de liaison sont `ADV` `advmod` du prédicat : *tamen*, *ceterum*, *contra*, *nihilominus*, *porro*, *praeterea*, *proinde*, *item*, *itidem*, *ideo*, *idcirco*, *propterea*, *ita*, *sic*. Il en va de même des adverbes d'attitude : *certe*, *profecto*, *sane*, *scilicet* « naturellement », *uidelicet*, *fortasse*, *forsitan*, *immo*. Les adverbes de temps et de lieu suivent [LT-3](phaenomena/loca-tempora.md#regle) (*tum*, *deinde*, *postea* : `advmod:tmod`). |
+| [PAR-5](phaenomena/particulae.md#regle) | Une reformulation introduite par *id est*, *hoc est*, *scilicet*, *uidelicet* ou *nempe* (« c'est-à-dire », « à savoir ») dépend de ce qu'elle reformule : en `appos` si elle est nominale, en `parataxis` si c'est une proposition. Le marqueur dépend de la reformulation. *scilicet*, *uidelicet* et *nempe* y sont `ADV` `advmod`. *id est* et *hoc est* forment une expression figée : *id* (ou *hoc*) en est la tête, *est* en dépend en `fixed`, et l'ensemble est `advmod`. |
+| [PAR-6](phaenomena/particulae.md#regle) | Plusieurs particules dans une même phrase (*sed tamen*, *at enim*, *et quidem*, *nam et*) reçoivent chacune leur analyse et dépendent toutes du même prédicat. Elles ne dépendent pas les unes des autres. |

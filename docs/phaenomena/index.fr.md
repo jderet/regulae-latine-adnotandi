@@ -34,12 +34,12 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Subordonnées circonstancielles](circumstantiales.md) | *ubi* et *quando* `SCONJ` ou adverbes ; *nisi* « sauf » en `advcl:cmp` (PROIEL) ou `CCONJ` (LLCT) |
 | [Interrogation](interrogatio.md) | *-ne* découpé ou soudé ; particules `PART` `discourse` ou `ADV` `advmod` ; *an* `cc`, `mark` ou `discourse` |
 | [Négation](negatio.md) | `PART` `advmod:neg` ou `ADV` `advmod` ; négation locale ; *ne* prohibitif ; *nec* « pas même » |
+| [Particules et connecteurs](particulae.md) | *igitur*, *ergo* `discourse` ou `cc` ; *tamen*, *at* ; rattachement après un subordonnant |
 
 ## À venir
 
 Chaque chapitre de Pinkster doit être couvert par au moins une fiche et sa règle. Fiches prévues :
 
-- Particules et connecteurs (*nam*, *enim*, *autem*, *igitur*, *quidem*, *uero*, *tamen*)
 - Prépositions : postposition, *mecum*, *tenus*, *causa*, prépositions employées comme adverbes
 - Groupe nominal : apposition, génitifs, compléments de l'adjectif
 - Vocatif et interjections

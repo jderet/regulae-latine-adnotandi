@@ -22,6 +22,10 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 - **Object complement** ([OC-2](phaenomena/complementum-obiecti.md#rule)): never `advcl:pred`.
 - **Direct speech with inserted *inquit*** ([OR-1](phaenomena/oratio.md#rule)): the speech depends on the verb as `ccomp:reported`, wherever the verb stands.
 
+Proposed departure, awaiting validation:
+
+- ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#rule)): `discourse` connectives, not `CCONJ` `cc` (decisions 15 and 38), to follow Pinkster and every treebank but CIRCSE.
+
 ## Rules by page
 
 ### [Copula: *sum*](phaenomena/copula.md#rule)
@@ -257,3 +261,14 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 | [NEG-7](phaenomena/negatio.md#rule) | A negation can stand alone when the rest of the clause is understood: *an non?*, *si non*, *uel non*, *non ego*. The negator is then the remnant promoted by [ELL-1](phaenomena/ellipsis.md#rule). It takes the relation of the missing clause (`conj`, `advcl`…), and any other remnants depend on it as `orphan`. *necne* falls under [INT-4](phaenomena/interrogatio.md#rule). |
 | [NEG-8](phaenomena/negatio.md#rule) | When a clause has several negators (*non nihil*, *nemo non*, *non nescio*, *neque… non*), each one gets its own analysis under NEG-1 to NEG-6. None are merged, even when the meaning is positive. |
 | [NEG-9](phaenomena/negatio.md#rule) | Three further cases: |
+
+### [Particles and connectives](phaenomena/particulae.md#rule)
+
+| Rule | Statement |
+|---|---|
+| [PAR-1](phaenomena/particulae.md#rule) | Coordinators keep their analysis when they link two sentences: *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* ("but"). They are `CCONJ` and depend as `cc` on the predicate of the clause they introduce ([CO-2](phaenomena/coordinatio.md#rule)). At the start of a sentence, that predicate is the root. |
+| [PAR-2](phaenomena/particulae.md#rule) | Connectives and interactional particles depend as `discourse` (PAR-3): |
+| [PAR-3](phaenomena/particulae.md#rule) | A sentence connective depends on the predicate of the sentence it links to the previous one, that is, the main predicate. This holds even when it is written in second position inside an initial subordinate clause or inside a constituent (*cum autem uenisset*, *si enim*, *in eo autem*). Other placements: |
+| [PAR-4](phaenomena/particulae.md#rule) | Linking adverbs are `ADV` `advmod` of the predicate: *tamen*, *ceterum*, *contra*, *nihilominus*, *porro*, *praeterea*, *proinde*, *item*, *itidem*, *ideo*, *idcirco*, *propterea*, *ita*, *sic*. So are adverbs of attitude: *certe*, *profecto*, *sane*, *scilicet* "naturally", *uidelicet*, *fortasse*, *forsitan*, *immo*. Adverbs of time and place follow [LT-3](phaenomena/loca-tempora.md#rule) (*tum*, *deinde*, *postea*: `advmod:tmod`). |
+| [PAR-5](phaenomena/particulae.md#rule) | A restatement introduced by *id est*, *hoc est*, *scilicet*, *uidelicet* or *nempe* ("that is", "namely") depends on what it restates: as `appos` if it is nominal, as `parataxis` if it is a clause. The marker depends on the restatement: |
+| [PAR-6](phaenomena/particulae.md#rule) | When a sentence has several particles (*sed tamen*, *at enim*, *et quidem*, *nam et*), each gets its own analysis, and all depend on the same predicate. They do not depend on one another. |

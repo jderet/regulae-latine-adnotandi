@@ -40,6 +40,10 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 - **Attribut de l'objet** ([OC-2](phaenomena/complementum-obiecti.md#regle)) : jamais `advcl:pred`.
 - **Discours direct avec *inquit* en incise** ([OR-1](phaenomena/oratio.md#regle)) : le discours dépend du verbe en `ccomp:reported`, quelle que soit la place du verbe.
 
+Écart proposé, en attente de validation :
+
+- ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#regle)) : connecteurs `discourse`, et non `CCONJ` `cc` (décisions 15 et 38), pour suivre Pinkster et tous les treebanks hors CIRCSE.
+
 ## Règles par fiche
 """,
         "colonnes": "| Règle | Énoncé |\n|---|---|",
@@ -70,6 +74,10 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 - **Determiner *qui*** ([DET-3](phaenomena/determinans.md#rule)): `DET`, not `PRON`.
 - **Object complement** ([OC-2](phaenomena/complementum-obiecti.md#rule)): never `advcl:pred`.
 - **Direct speech with inserted *inquit*** ([OR-1](phaenomena/oratio.md#rule)): the speech depends on the verb as `ccomp:reported`, wherever the verb stands.
+
+Proposed departure, awaiting validation:
+
+- ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#rule)): `discourse` connectives, not `CCONJ` `cc` (decisions 15 and 38), to follow Pinkster and every treebank but CIRCSE.
 
 ## Rules by page
 """,

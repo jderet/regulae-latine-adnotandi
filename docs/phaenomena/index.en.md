@@ -34,12 +34,12 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Adverbial clauses](circumstantiales.md) | *ubi* and *quando* as `SCONJ` or adverbs; *nisi* "except" as `advcl:cmp` (PROIEL) or `CCONJ` (LLCT) |
 | [Questions](interrogatio.md) | *-ne* split or joined; particles as `PART` `discourse` or `ADV` `advmod`; *an* as `cc`, `mark` or `discourse` |
 | [Negation](negatio.md) | `PART` `advmod:neg` or `ADV` `advmod`; local negation; prohibitive *ne*; *nec* "not even" |
+| [Particles and connectives](particulae.md) | *igitur*, *ergo* as `discourse` or `cc`; *tamen*, *at*; attachment after a subordinator |
 
 ## Coming next
 
 Every chapter of Pinkster must be covered by at least one page and its rule. Planned pages:
 
-- Particles and connectives (*nam*, *enim*, *autem*, *igitur*, *quidem*, *uero*, *tamen*)
 - Prepositions: postposition, *mecum*, *tenus*, *causa*, prepositions used as adverbs
 - The noun phrase: apposition, genitives, complements of adjectives
 - Vocatives and interjections
