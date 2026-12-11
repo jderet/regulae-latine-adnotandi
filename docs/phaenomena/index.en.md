@@ -28,11 +28,11 @@ Every page follows the same plan:
 | [Agent complement](agens.md) | `obl:agent`, `obl` or `obl:arg`; ablative of a force; dative of agent |
 | [Comparison](comparatio.md) | nominal second term `advcl:cmp` or `obl:cmp`; ablative `obl:cmp` or `obl`; attachment to the verb or the adverb; *quam* as head in PROIEL |
 | [Object complement](complementum-obiecti.md) | `xcomp` or `advcl:pred`; complement or accusative and infinitive without *esse* |
+| [Place and time](loca-tempora.md) | `obl:lmod`, `obl:tmod` used or not; accusative of direction `obj`, `obl:arg` or `obl:lmod` |
 
 ## Coming next
 
 - Reported speech: *inquit*, direct speech (`parataxis:reporting`, `ccomp:reported`)
-- Place and time (`obl:lmod`, `obl:tmod`, `advmod:lmod`)
 - Determiners and pronouns (`DET` or `PRON` for *hic*, *ille*, *is*)
 - Discourse particles (*nam*, *enim*, *autem*, *quidem*)
 - The enclitic *-ne* and questions

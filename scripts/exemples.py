@@ -41,6 +41,7 @@ TEXTES = {
            "@surnom": "nom", "@surverbe": "verbe", "@liaison": "relatif de liaison",
            "@propre": "lemme propre", "@origine": "lemme d'origine",
            "@cmp": "comparatif", "@ailleurs": "autre mot", "@prop": "prop.", "@pass": "passif", "@act": "actif",
+           "@tempsabl": "Abl. de temps", "@duree": "Acc. de durée", "@locatif": "locatif", "@direction": "Acc. de direction", "@origine2": "Abl. d'origine",
            "supplement": "autre analyse"},
     "en": {"dp": ":", "phrase": "sentence", "freq_tb": "Treebank", "freq_n": "Occurrences", "freq_an": "Most frequent analyses",
            "source": "Source", "licence": "licence", "conllu": "CoNLL-U lines",
@@ -53,6 +54,7 @@ TEXTES = {
            "@surnom": "noun", "@surverbe": "verb", "@liaison": "connecting relative",
            "@propre": "own lemma", "@origine": "source lemma",
            "@cmp": "comparative", "@ailleurs": "other word", "@prop": "clause", "@pass": "passive", "@act": "active",
+           "@tempsabl": "abl. of time", "@duree": "acc. of duration", "@locatif": "locative", "@direction": "acc. of direction", "@origine2": "abl. of origin",
            "supplement": "another analysis"},
 }
 
@@ -531,6 +533,62 @@ def complementum_obiecti(p):
                 yield f"@act : ccomp ({sujet[0]['rel']})", [v["id"], k["id"], sujet[0]["id"]], k["upos"] == "ADJ"
 
 
+# Noms de temps ; quantifieurs qui font d'un accusatif de temps une durée (multos annos, totam noctem).
+TEMPORA = {"dies", "nox", "annus", "hora", "mensis", "tempus", "aetas", "saeculum", "aestas", "hiems", "uer",
+           "autumnus", "lux", "uesper", "meridies", "uigilia", "biduum", "triduum", "momentum", "hebdomas"}
+DATES = {"kalendae", "nonae", "idus"}
+QUANTA = {"multus", "totus", "paucus", "aliquot", "tot", "complures", "unus", "plures", "plurimus", "tantus",
+          "quot", "perpetuus", "integer", "omnis", "longus"}
+# Noms de lieu qui se construisent sans préposition : domus, rus, humus, militia et les villes.
+LOCA = {"domus", "rus", "humus", "militia", "roma", "athenae", "carthago", "corinthus", "capua", "syracusae",
+        "delos", "rhodus", "alexandria", "brundisium", "tarentum", "hierosolyma", "ierusalem", "hierusalem",
+        "antiochia", "ephesus", "babylon", "troia", "argi", "thebae", "mycenae", "lacedaemon", "sparta",
+        "ithaca", "neapolis", "mediolanum", "rauenna", "constantinopolis", "damascus", "tyrus", "sidon",
+        "utica", "ueii", "gades", "massilia"}
+LOCATIFS = {"domi", "humi", "ruri", "militiae", "romae", "athenis", "carthagini", "corinthi", "capuae",
+            "syracusis", "rhodi", "alexandriae", "brundisii", "tarenti", "ephesi", "babylone", "troiae",
+            "thebis", "mycenis", "lacedaemone", "spartae", "neapoli", "mediolani", "rauennae",
+            "constantinopoli", "damasci", "tyri", "uticae", "gadibus", "massiliae", "hierosolymis"}
+# Verbes de mouvement, pour l'accusatif de direction (Romam uenit, domum redit) et l'ablatif d'origine ;
+# fugio et peto, transitifs (domum fugias, Romam petit : obj), n'y sont pas.
+MOTUS = {"eo", "abeo", "adeo", "redeo", "exeo", "transeo", "ineo", "uenio", "aduenio", "peruenio", "reuenio",
+         "conuenio", "mitto", "remitto", "dimitto", "emitto", "praemitto", "duco", "reduco", "deduco", "adduco",
+         "perduco", "fero", "refero", "defero", "perfero", "aufero", "reuertor", "reuerto", "proficiscor",
+         "confugio", "curro", "recurro", "concurro", "accurro", "propero",
+         "festino", "contendo", "pergo", "nauigo", "migro", "remeo", "meo", "ueho", "reueho", "cedo",
+         "discedo", "accedo", "recedo", "decedo", "regredior", "ingredior", "progredior", "egredior",
+         "gradior", "porto", "reporto", "deporto", "uoco", "reuoco", "redigo", "pello",
+         "expello", "fugo", "cado", "concedo", "demigro", "commigro", "reduco", "nuntio", "scribo"}
+GARDEES = ("obj", "obl", "advmod", "nmod", "iobj", "xcomp", "dislocated", "orphan")
+
+
+def loca_tempora(p):
+    """Nom de temps ou de lieu à un cas seul, sans préposition : ablatif de temps (eo die), accusatif de
+    durée (multos annos, totam noctem : nom de temps, sauf tempus, avec un nombre ou un quantifieur) ; locatif (Romae, domi, ruri), accusatif de
+    direction et ablatif d'origine d'un nom de LOCA auprès d'un verbe de mouvement (Romam uenit, domo
+    profugit). Une forme de locatif (Romae, Troiae) n'est comptée qu'auprès d'un verbe, pour écarter le
+    génitif (Troiae litora). Seuls les mots en fonction de complément sont comptés (pas les sujets ni les conjoints).
+    Analyse : construction et relation."""
+    for m in p["mots"]:
+        if (m["upos"] not in ("NOUN", "PROPN") or not m["rel"].startswith(GARDEES)
+                or any(k["upos"] == "ADP" for k in enfants(p, m))):
+            continue
+        l, f, cas = u_i(m["lemme"]), u_i(m["forme"]), m["feats"].get("Case")
+        h = par_id(p, m["tete"]) if m["tete"] else None
+        if l in TEMPORA or l in DATES:
+            if cas == "Abl" and not (h is not None and u_i(h["lemme"]) in REGIMES["Abl"]):
+                yield f"@tempsabl : {m['rel']}", [m["id"]] + ([h["id"]] if h else []), l in TEMPORA
+            elif cas == "Acc" and l in TEMPORA - {"tempus"} and any(
+                    k["upos"] == "NUM" or u_i(k["lemme"]) in QUANTA for k in enfants(p, m)):
+                yield f"@duree : {m['rel']}", [m["id"]] + ([h["id"]] if h else []), True
+        elif l in LOCA:
+            if cas == "Loc" or (f in LOCATIFS and h is not None and h["upos"] in ("VERB", "AUX")):
+                yield f"@locatif : {m['rel']}", [m["id"]] + ([h["id"]] if h else []), True
+            elif h is not None and u_i(h["lemme"]) in MOTUS and cas in ("Acc", "Abl"):
+                yield (f"{'@direction' if cas == 'Acc' else '@origine2'} : {m['rel']}", [m["id"], h["id"]],
+                       m["upos"] == "PROPN" or l == "domus")
+
+
 PHENOMENES = {
     "copula": copula,
     "ablativus-absolutus": ablativus_absolutus,
@@ -549,6 +607,7 @@ PHENOMENES = {
     "agens": agens,
     "comparatio": comparatio,
     "complementum-obiecti": complementum_obiecti,
+    "loca-tempora": loca_tempora,
 }
 
 # Exemples supplémentaires, pour une analyse qui n'est pas la plus fréquente du treebank mais que la
@@ -563,6 +622,8 @@ SUPPLEMENTS = {
     "comparatio": [("CIRCSE", "quam + @nom : mark · advcl:cmp → @ailleurs", lambda p: True),
                    ("CIRCSE", "quam + @nom : mark · obl:cmp → @cmp", lambda p: True)],
     "complementum-obiecti": [("CIRCSE", "@act : advcl:pred + obj", lambda p: True)],
+    "loca-tempora": [("CIRCSE", "@direction : obj", lambda p: True),
+                     ("PROIEL", "@direction : obl:arg", lambda p: True)],
 }
 
 
@@ -679,7 +740,7 @@ def svg_proiel(phrase, cibles):
 # --- Écriture des fragments ----------------------------------------------------------------------
 
 def libelle(analyse, t):
-    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act"):
+    for cle in ("@hote", "@autre", "@tete", "@part", "@nom", "@inf", "@acc", "@premier", "@suivant", "@seule", "@surnom", "@surverbe", "@liaison", "@propre", "@origine", "@cmp", "@ailleurs", "@prop", "@pass", "@act", "@tempsabl", "@duree", "@locatif", "@direction", "@origine2"):
         analyse = analyse.replace(cle, t[cle])
     return analyse.replace("|", "/")
 
