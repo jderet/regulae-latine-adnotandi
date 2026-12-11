@@ -40,7 +40,7 @@
 | *mundi* | NOUN | 191 | *mundus* | *mundum* | *mundus* | *mundus* | *mundus* | *mundus* | **mundus** `L045334` (LX-4) |
 | *e* | ADP | 190 | *ex* | *ex* | *ex* | *ex* |  | *e* | **ex** `L026295` (LI-2) |
 | *coepit* | VERB | 186 | *coepio* | *coepio* | *coepi* | *coepi* | *capio* |  | **coepio** `L014973` (LX-4) |
-| *generis* | NOUN | 182 | *genus* | *genus* | *genus* | *genus* | *gener* | *genus* | **genus** `L030323` (LX-4) |
+| *generis* | NOUN | 182 | *genus* | *genus* | *genus* | *genus* | *gener* | *genus* | **genus** `L030324` (LX-4) |
 | *itaque* | ADV | 180 |  | *ita* | *itaque* | *itaque* |  |  | **itaque** `L038302` (LI-2) |
 | *finibus* | NOUN | 179 | *finis* | *finis* | *finis* | *finis* | *finis* | *fines* | **finis** `L028481` (LX-4) |
 | *agens* | VERB | 153 | *ago* | *ago* | *ago* | *ago* |  | *agens* | **ago** `L002550` (LX-4) |
@@ -223,7 +223,7 @@
 | *amodo* | ADV | 19 |  |  | *amodo* | *amodo* | *admodum* | *amodo* | **amodo** `L003760` (LX-4) |
 | *comis* | NOUN | 19 | *coma* |  |  |  | *comes* |  | **comes** `L015490` (LX-4) |
 | *consulto* | NOUN | 19 |  |  | *consultum* |  |  | *consultus* | **consultum** `L017421` (LX-4) |
-| *generum* | NOUN | 19 | *gener* |  | *genus* | *genus* |  | *gener* | **genus** `L030323` (LX-4) |
+| *generum* | NOUN | 19 | *gener* |  | *genus* | *genus* |  | *gener* | **genus** `L030324` (LX-4) |
 | *causari* | VERB | 18 |  |  |  | *causo* |  | *causor* | **causo** `DuCange=CAUSARE` (LE-7) |
 | *germanorum* | NOUN | 18 |  |  | *germani* |  | *germanus* |  | **Germanus** `L030388` (LX-4) |
 | *libris* | NOUN | 18 |  | *libra* | *liber* | *liber* |  | *liber* | **liber** `L040239` (LX-4) |
@@ -258,7 +258,7 @@
 | *plurimum* | ADJ | 16 |  | *plurimus* | *multus* |  |  |  | **multus** `L045294` (LX-4) |
 | *soli* | NOUN | 16 | *solum* |  | *solum* | *sol* |  |  | **solum** `L065877` (LX-4) |
 | *suprema* | ADJ | 16 | *superus* | *superus* |  | *superior* |  | *superior* | **superus** `L068781` (LJ-3) |
-| *uasa* | NOUN | 16 | *uas* | *uasum* | *uas* | *uas* |  |  | **vas** `L073665` (LX-4) |
+| *uasa* | NOUN | 16 | *uas* | *uasum* | *uas* | *uas* |  |  | **vas** `L073666` (LX-4) |
 | *ultimo* | ADV | 16 |  | *ultimo* | *ultimo* | *ultra* |  | *ultimo* | **ultimo** `L075404` (LX-4) |
 | *clamauit* | VERB | 15 |  | *exclamo* | *clamo* |  |  |  | **clamo** `L014376` (LX-4) |
 | *diuitiarum* | NOUN | 15 |  |  | *diuitiae* | *diuitiae* |  | *diuitie* | **divitiae** `L023113` (LX-4) |
@@ -335,7 +335,7 @@
 | *infimis* | ADJ | 11 |  |  | *infimus* | *inferus* |  |  | **inferus** `L035882` (LX-4) |
 | *intelligentiam* | NOUN | 11 |  |  |  | *intellegentia* |  | *intelligentia* | **intellegentia** `L036988` (LX-4) |
 | *milo* | PROPN | 11 |  |  | *milo* |  | *milus* |  | **Milo** `L044137` (LX-4) |
-| *nouissima* | ADJ | 11 |  | *nouissimus* | *nouissimus* |  | *nouus* | *nouus* | **novissimus** `L047226` (LX-4) |
+| *nouissima* | ADJ | 11 |  | *nouissimus* | *nouissimus* |  | *nouus* | *nouus* | **novus** `L047237` (LJ-3) |
 | *posteriorum* | ADJ | 11 |  |  |  | *posterus* |  | *post* | **posterus** `L055455` (LX-4) |
 | *pudet* | VERB | 11 | *pudeo* | *pudeo* | *pudet* |  |  | *pudeo* | **pudeo** `L058232` (LX-4) |
 | *sanctam* | ADJ | 11 |  | *sancio* | *sanctus* | *sanctus* | *sanctus* |  | **sanctus** `L062555` (LX-4) |
@@ -355,8 +355,8 @@
 | *itemque* | ADV | 10 |  |  | *item* | *item* | *itemque* |  | **item** `L038306` (LX-4) |
 | *iuda* | PROPN | 10 |  |  | *iuda* | *iuda* |  | *iudas* | **Judas** `L038392` (LX-4) |
 | *liberaliter* | ADV | 10 |  | *liberalis* | *liberaliter* | *liberaliter* |  |  | **liberaliter** `L040247` (LX-4) |
-| *nouissime* | ADV | 10 |  | *nouus* | *nouissime* | *nouus* |  |  | **novus** `L047237` (LX-4) |
-| *nouissimi* | ADJ | 10 |  |  | *nouissimus* |  |  | *nouus* | **novissimus** `L047226` (LX-4) |
+| *nouissime* | ADV | 10 |  | *nouus* | *nouissime* | *nouus* |  |  | **novissime** `L047223` (LA-2) |
+| *nouissimi* | ADJ | 10 |  |  | *nouissimus* |  |  | *nouus* | **novus** `L047237` (LJ-3) |
 | *nubibus* | NOUN | 10 | *nubes* | *nubis* | *nubes* |  |  | *nubes* | **nubes** `L047257` (LX-4) |
 | *omnibus* | ADJ | 10 |  | *omnes* | *omnis* |  |  |  | **omnis** `L048898` (LX-4) |
 | *oris* | NOUN | 10 | *os* | *ora* | *os* |  |  | *ora* | **os** `L049624` (LX-4) |
@@ -386,7 +386,7 @@
 | *late* | ADV | 9 | *late* | *latus* | *late* |  |  |  | **late** `L039442` (LX-4) |
 | *minimo* | ADJ | 9 |  | *minimus* | *paruus* |  |  | *paruus* | **parvus** `L051008` (LX-4) |
 | *natus* | NOUN | 9 | *natus* | *nascor* |  |  |  |  | **natus** `L046037` (LX-4) |
-| *nouissimis* | ADJ | 9 |  |  | *nouissimus* | *nouus* |  |  | **novissimus** `L047226` (LX-4) |
+| *nouissimis* | ADJ | 9 |  |  | *nouissimus* | *nouus* |  |  | **novus** `L047237` (LJ-3) |
 | *oblitus* | VERB | 9 | *obliuiscor* | *obliuiscor* | *oblino* | *obliuiscor* |  | *obliuiscor* | **obliviscor** `L047764` (LX-4) |
 | *offert* | VERB | 9 | *offero* | *offertor* |  | *offero* |  |  | **offero** `L048595` (LX-4) |
 | *ouis* | NOUN | 9 |  | *ouis* | *ouum* | *ouis* |  | *ouis* | **ovis** `L049850` (LX-4) |
@@ -408,7 +408,7 @@
 | *lares* | PROPN | 8 | *lar* | *lares* |  |  |  |  | **Lar** `L039322` (LX-4) |
 | *meriti* | NOUN | 8 |  | *mereo* | *meritum* | *meritum* |  |  | **meritum** `L043737` (LX-4) |
 | *nihilo* | ADV | 8 |  |  | *nihilominus* |  | *nihilo* |  | **nihilominus** `L046738` (LX-4) |
-| *nouissimus* | ADJ | 8 |  |  | *nouissimus* | *nouus* |  |  | **novissimus** `L047226` (LX-4) |
+| *nouissimus* | ADJ | 8 |  |  | *nouissimus* | *nouus* |  |  | **novus** `L047237` (LJ-3) |
 | *obedire* | VERB | 8 |  |  |  | *obedio* | *oboedio* | *oboedio* | **oboedio** `L047822` (LX-4) |
 | *obiectis* | NOUN | 8 |  |  |  | *obiectum* |  | *obiectus* | **obiectum** — (LX-8) |
 | *pascua* | NOUN | 8 |  | *pascua* | *pascuum* |  |  | *pascuum* | **pascuum** `L051022` (LX-4) |
@@ -483,7 +483,7 @@
 | *inposuit* | VERB | 6 |  | *inpono* | *impono* |  |  |  | **impono** `L034330` (LX-4) |
 | *interpretatur* | VERB | 6 | *interpretor* |  | *interpretor* | *interpretor* |  | *interpreto* | **interpretor** `L037345` (LX-4) |
 | *iudici* | NOUN | 6 |  |  | *iudicium* | *iudex* |  | *iudex* | **judex** `L038393` (LX-4) |
-| *libentissime* | ADV | 6 |  | *libet* | *libenter* |  |  |  | **libet** `L040266` (LX-4) |
+| *libentissime* | ADV | 6 |  | *libet* | *libenter* |  |  |  | **libenter** `L040231` (LA-2) |
 | *media* | NOUN | 6 |  |  |  | *medius* |  | *medium* | **medium** `L043081` (LX-4) |
 | *neglecta* | VERB | 6 | *negligo* |  | *neglego* |  |  | *neglego* | **neglego** `L046308` (LX-4) |
 | *ni* | SCONJ | 6 | *ni* | *ni* | *ni* |  |  | *ne* | **ni** `L046623` (LX-4) |
@@ -503,7 +503,7 @@
 | *xiiii* | NUM | 6 |  |  | *xiiii* |  | ** | *xiiii* | **xiiii** — (LN-5) |
 | *abiectis* | VERB | 5 |  |  | *abicio* | *abiicio* |  |  | **abicio** `L000134` (LX-4) |
 | *aderit* | VERB | 5 | *assum* | *adsum* | *adsum* |  |  |  | **adsum** `L001591` (LX-4) |
-| *audacius* | ADV | 5 |  | *audax* | *audacter* |  |  |  | **audacter** `L007551` (LX-4) |
+| *audacius* | ADV | 5 |  | *audax* | *audacter* |  |  |  | **audaciter** `L007550` (LA-2) |
 | *beniuolentia* | NOUN | 5 |  |  | *beneuolentia* |  |  | *beniuolentia* | **benevolentia** `L008835` (LX-4) |
 | *brachia* | NOUN | 5 | *brachium* |  | *bracchium* |  |  | *brachium* | **bracchium** `L009631` (LX-4) |
 | *brachium* | NOUN | 5 |  | *bracchium* | *bracchium* |  |  | *brachium* | **bracchium** `L009631` (LX-4) |
@@ -520,7 +520,7 @@
 | *iudae* | PROPN | 5 |  |  | *iudas* | *iuda* |  |  | **Judas** `L038392` (LX-4) |
 | *lateribus* | NOUN | 5 | *latus* | *later* | *latus* |  |  |  | **latus** `L039582` (LX-4) |
 | *maribus* | NOUN | 5 | *mas* |  | *mare* | *mas* |  |  | **mas** `L042672` (LX-4) |
-| *molliter* | ADV | 5 |  | *mollis* | *molliter* |  |  |  | **mollis** `L044693` (LX-4) |
+| *molliter* | ADV | 5 |  | *mollis* | *molliter* |  |  |  | **molliter** `L044694` (LA-2) |
 | *natu* | NOUN | 5 | *natu* | *natus* | *natus* |  |  | *natus* | **natus** `L046037` (LX-4) |
 | *olera* | NOUN | 5 |  |  | *holus* | *olus* |  |  | **holus** `L032565` (LX-4) |
 | *omega* | NOUN | 5 |  |  | *omega* | ** |  | *omega* | **omega** — (LX-8) |
@@ -566,7 +566,7 @@
 | *coepero* | VERB | 4 |  | *coepio* | *coepi* |  |  |  | **coepio** `L014973` (LX-4) |
 | *coepisset* | VERB | 4 |  | *coepio* | *coepi* |  |  |  | **coepio** `L014973` (LX-4) |
 | *coetu* | NOUN | 4 | *coetus* | *coitus* |  | *coetus* |  |  | **coitus** `L015113` (LX-4) |
-| *collegiis* | NOUN | 4 |  |  | *collega* |  |  | *collegium* | **collegium** `L015217` (LX-4) |
+| *collegiis* | NOUN | 4 |  |  | *collega* |  |  | *collegium* | **collegium** `L015218` (LX-4) |
 | *colonis* | NOUN | 4 | *colonus* | *colonia* | *colonus* |  |  |  | **colonus** `L015353` (LX-4) |
 | *coniugio* | NOUN | 4 | *coniugium* |  | *coniugio* | *coniugium* |  | *coniugium* | **conjugium** `L016951` (LX-4) |
 | *continenter* | ADV | 4 |  | *contineo* | *continenter* |  |  |  | **continenter** `L017584` (LX-4) |
@@ -668,7 +668,7 @@
 | *grai* | PROPN | 3 |  | *graii* |  |  |  | *graius* | **Graius** `L030941` (LX-4) |
 | *gratificauit* | VERB | 3 |  |  | *gratificor* | *gratifico* |  | *gratifico* | **gratificor** `L031046` (LX-4) |
 | *hiemis* | NOUN | 3 | *hiems* | *hiems* | *hiemps* |  |  |  | **hiems** `L032226` (LX-4) |
-| *honorifice* | ADV | 3 |  |  | *honorificus* |  | *honorifice* |  | **honorificus** `L032650` (LX-4) |
+| *honorifice* | ADV | 3 |  |  | *honorificus* |  | *honorifice* |  | **honorifice** `L032647` (LA-2) |
 | *hospitatur* | VERB | 3 |  |  | *hospitor* |  |  | *hospito* | **hospitor** `L032802` (LX-4) |
 | *iacta* | VERB | 3 | *iacio* |  | *iacto* |  |  |  | **jacio** `L033188` (LX-4) |
 | *ieremia* | PROPN | 3 |  |  |  |  | *hieremias* | *hieremia* | **Jeremias** `L033496` (LX-4) |
@@ -688,7 +688,7 @@
 | *misso* | VERB | 3 |  |  | *misso* | *mitto* |  |  | **mitto** `L044489` (LX-4) |
 | *moreris* | VERB | 3 | *morior* |  | *moror* |  |  |  | **morior** `L044989` (LX-4) |
 | *neglegenter* | ADV | 3 | *negligenter* |  | *neglenter* |  |  |  | **negligenter** — (LX-8) |
-| *nouissimos* | ADJ | 3 |  |  | *nouissimus* |  |  | *nouus* | **novissimus** `L047226` (LX-4) |
+| *nouissimos* | ADJ | 3 |  |  | *nouissimus* |  |  | *nouus* | **novus** `L047237` (LJ-3) |
 | *nymphe* | NOUN | 3 |  | *nymphe* |  |  |  | *nympha* | **nympha** `L047546` (LX-4) |
 | *obediendi* | VERB | 3 |  |  |  | *obedio* | *oboedio* |  | **oboedio** `L047822` (LX-4) |
 | *paulo* | ADJ | 3 |  | *paulus* | *paullus* | *paulus* |  |  | **paulus** `L051308` (LX-4) |
@@ -713,7 +713,7 @@
 | *scelestis* | ADJ | 3 | *scelestus* | *scelestus* |  |  |  | *scelestis* | **scelestus** `L063225` (LX-4) |
 | *senis* | ADJ | 3 |  | *senex* | *seni* |  |  |  | **senex** `L064320` (LX-4) |
 | *sepe* | NOUN | 3 | *sepes* |  |  |  | *saepes* |  | **saepes** `L062072` (LX-4) |
-| *seuerissime* | ADV | 3 |  | *seuerus* | *seuere* |  |  |  | **severus** `L064901` (LX-4) |
+| *seuerissime* | ADV | 3 |  | *seuerus* | *seuere* |  |  |  | **severe** `L064891` (LA-2) |
 | *sulphur* | NOUN | 3 |  |  | *sulphur* | *sulfur* |  |  | **sulfur** `L068265` (LX-4) |
 | *summisso* | VERB | 3 | *submitto* |  |  |  | *summitto* |  | **summitto** `L068341` (LX-4) |
 | *summo* | NOUN | 3 |  | *summum* | *summum* | *summus* |  |  | **summum** `L068359` (LX-4) |

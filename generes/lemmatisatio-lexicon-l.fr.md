@@ -1,4 +1,4 @@
-641 entrées.
+633 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -121,14 +121,13 @@
 | **laqueus** | NOUN | `L039321` | 9 | laqueus 2 |  | laqueus 4 | laqueus 1 |  | laqueus 2 |
 | **Lar** | PROPN | `L039322` | 13 | lar 13 |  |  |  |  |  |
 | **Lares** | PROPN | `L039337,L039338` | 2 |  | Lares 2 |  |  |  |  |
-| **large** | ADV | `L039342` | 5 |  |  | large 4 | large 1 |  |  |
+| **large** | ADV | `L039342` | 7 |  | largus 2 | large 4 | large 1 |  |  |
 | **largior** | VERB | `L039350` | 22 |  | largior 1 | largior 4 | largior 14 | largior 2 | largior 1 |
 | **largitas** | NOUN | `L039351` | 2 |  |  |  |  | largitas 2 |  |
 | **largiter** | ADV | `L039352` | 1 |  |  | largiter 1 |  |  |  |
 | **largitio** | NOUN | `L039353` | 5 |  | largitio 2 | largitio 2 | largitio 1 |  |  |
 | **largitor** | NOUN | `L039357` | 2 |  |  | largitor 1 |  |  | largitor 1 |
 | **largus** | ADJ | `L039364` | 8 | largus 3 |  | largus 1 | largus 1 |  | largus 3 |
-| **largus** | ADV | `L039364` | 2 |  | largus 2 |  |  |  |  |
 | **laridum** | NOUN | `L039366` | 3 |  | lardum 1 | lardum 2 |  |  |  |
 | **Larinum** | PROPN | `L039372` | 1 |  |  | Larinum 1 |  |  |  |
 | **Lartidius** | PROPN | `L039386` | 1 |  |  | Lartidius 1 |  |  |  |
@@ -143,7 +142,7 @@
 | **lassitudo** | NOUN | `L039433` | 4 |  | lassitudo 1 | lassitudo 2 | lassitudo 1 |  |  |
 | **lasso** | VERB | `L039434` | 4 | lasso 1 | lasso 3 |  |  |  |  |
 | **lassus** | ADJ | `L039437` | 7 | lassus 7 |  |  |  |  |  |
-| **late** | ADV | `L039442` | 19 | late 5 |  | late 14 |  |  |  |
+| **late** | ADV | `L039442` | 21 | late 5 | latus 2 | late 14 |  |  |  |
 | **latebra** | NOUN | `L039443` | 9 | latebra 6 | latebra 2 | latebra 1 |  |  |  |
 | **latebrosus** | ADJ | `L039446` | 1 | latebrosus 1 |  |  |  |  |  |
 | **latenter** | ADV | `L039448` | 1 |  |  |  |  |  | latenter 1 |
@@ -179,7 +178,6 @@
 | **latrocinor** | VERB | `L039569` | 1 |  | latrocinor 1 |  |  |  |  |
 | **latus** | ADJ | `L039581,L039583` | 23 | latus 6 | latus 3 | latus 12 |  | latus 1 | latus 1 |
 | **latus** | ADP | `L039581,L039582,L039583` | 19 |  |  |  |  | latus 19 |  |
-| **latus** | ADV | `L039581,L039582,L039583` | 2 |  | latus 2 |  |  |  |  |
 | **latus** | NOUN | `L039582` | 542 | latus 28 | latus 4 | latus 26 | latus 2 | latus 479 | latus 3 |
 | **lavacrum** | NOUN | `L039588` | 5 |  |  | lavacrum 3 | lauacrum 2 |  |  |
 | **Lavaculum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lauaculum 1 |  |
@@ -301,10 +299,9 @@
 | **Levi** | PROPN | `L040145` | 11 |  |  | Levi 6 |  |  | leui 5 |
 | **levigo** | VERB | `L040160,L040161` | 6 |  |  | levigo 6 |  |  |  |
 | **levis** | ADJ | `L040165,L040166` | 99 | leuis 41 | levis 6 | levis 17 | leuis 29 |  | leuis 6 |
-| **levis** | ADV | `L040165,L040166` | 3 |  | levis 3 |  |  |  |  |
 | **levis** | NOUN | `L040165,L040166` | 3 |  |  |  | leuis 3 |  |  |
 | **levitas** | NOUN | `L040169,L040170` | 18 |  | levitas 1 | levitas 9 | leuitas 6 |  | leuitas 2 |
-| **leviter** | ADV | `L040171` | 21 | leuiter 2 |  | leviter 12 | leuiter 4 |  | leuiter 3 |
+| **leviter** | ADV | `L040171` | 24 | leuiter 2 | levis 3 | leviter 12 | leuiter 4 |  | leuiter 3 |
 | **Levites** | NOUN | `L040172` | 4 |  |  | Levites 3 |  |  | leuites 1 |
 | **Leviticus** | ADJ | `L040173` | 7 |  |  |  | leuiticus 5 |  | leuiticus 2 |
 | **Leviticus** | NOUN | `L040174` | 1 |  |  |  |  |  | leuiticus 1 |
@@ -317,14 +314,13 @@
 | **libellarius** | ADJ | `L040223` | 237 |  |  |  |  | libellarius 237 |  |
 | **libellus** | NOUN | `L040229` | 245 |  | libellus 3 | libellus 6 |  | libellus 236 |  |
 | **libens** | ADJ | `L040230` | 12 | libens 7 |  | libens 4 |  |  | libens 1 |
-| **libenter** | ADV | `L040231` | 24 | libenter 1 |  | libenter 23 |  |  |  |
+| **libenter** | ADV | `L040231` | 30 | libenter 1 | libet 6 | libenter 23 |  |  |  |
 | **liber** | ADJ | `L040237` | 184 | liber 6 | liber 10 | liber 39 | liber 98 | liber 12 | liber 19 |
 | **liber** | NOUN | `L040239` | 287 |  | liber 10 | liber 81 | liber 174 |  | liber 22 |
 | **Liberalia** | NOUN | `L040242` | 1 |  |  | Liberalia 1 |  |  |  |
 | **liberalis** | ADJ | `L040244` | 18 |  | liberalis 1 | liberalis 13 | liberalis 4 |  |  |
-| **liberalis** | ADV | `L040244` | 1 |  | liberalis 1 |  |  |  |  |
 | **liberalitas** | NOUN | `L040245` | 36 | liberalitas 1 | liberalitas 5 | liberalitas 16 | liberalitas 14 |  |  |
-| **liberaliter** | ADV | `L040247` | 11 |  |  | liberaliter 6 | liberaliter 5 |  |  |
+| **liberaliter** | ADV | `L040247` | 12 |  | liberalis 1 | liberaliter 6 | liberaliter 5 |  |  |
 | **liberatio** | NOUN | `L040249` | 3 |  |  |  | liberatio 2 |  | liberatio 1 |
 | **libere** | ADV | `L040252` | 31 |  |  | libere 5 | libere 22 |  | libere 4 |
 | **liberi** | NOUN | `L040253` | 36 | liberi 16 | liberi 3 | liberi 16 |  |  | liberi 1 |
@@ -337,11 +333,9 @@
 | **liberto** (LE-7, Du Cange : LIBERTARE) | VERB | — | 1 |  |  |  |  | liberto 1 |  |
 | **libertus** | ADJ | `L040264` | 2 |  | libertus 1 | libertus 1 |  |  |  |
 | **libertus** | NOUN | `L040265` | 16 | libertus 1 | libertus 3 | libertus 12 |  |  |  |
-| **libet** | ADV | `L040266` | 6 |  | libet 6 |  |  |  |  |
 | **libet** | VERB | `L040266` | 25 | libet 6 | libet 3 | libet 10 |  |  | libet 6 |
-| **libidinose** | ADV | `L040274` | 1 |  |  | libidinose 1 |  |  |  |
+| **libidinose** | ADV | `L040274` | 2 |  | libidinosus 1 | libidinose 1 |  |  |  |
 | **libidinosus** | ADJ | `L040275` | 1 |  |  | libidinosus 1 |  |  |  |
-| **libidinosus** | ADV | `L040275` | 1 |  | libidinosus 1 |  |  |  |  |
 | **libido** | NOUN | `L040276` | 22 | libido 1 | libido 12 | libido 8 | libido 1 |  |  |
 | **libita** | NOUN | `L040281` | 3 |  |  |  | libitus 1 |  | libitus 2 |
 | **libitinarius** | NOUN | `L040283` | 1 |  | libitinarius 1 |  |  |  |  |
@@ -484,7 +478,7 @@
 | **lombardus** (LX-8, hors Vocabularium) | ADJ | — | 5 |  |  |  |  |  | lombardus 5 |
 | **longaevus** | ADJ | `L040935` | 1 |  |  |  |  |  | longaeuus 1 |
 | **longanimitas** | NOUN | `L040937` | 4 |  |  | longanimitas 3 |  |  | longanimitas 1 |
-| **longe** | ADV | `L040944` | 111 | longe 3 | longus 2 | longe 93 | longe 10 | longe 1 | longe 2 |
+| **longe** | ADV | `L040944` | 121 | longe 3 | longus 12 | longe 93 | longe 10 | longe 1 | longe 2 |
 | **longevus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | longevus 1 |  |  |  |
 | **longinquus** | ADJ | `L040956` | 10 | longinquus 2 | longinquus 1 | longinquus 6 |  |  | longinquus 1 |
 | **longitudo** | NOUN | `L040964` | 16 |  |  | longitudo 9 | longitudo 1 |  | longitudo 6 |
@@ -492,7 +486,6 @@
 | **longurium** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  | longurium 2 |  |  |  |
 | **Longus** | NOUN | `L040980` | 2 |  |  |  | longus 2 |  |  |
 | **longus** | ADJ | `L040981` | 117 | longus 34 | longus 20 | longus 33 | longus 9 | longus 10 | longus 11 |
-| **longus** | ADV | `L040981` | 10 |  | longus 10 |  |  |  |  |
 | **lontano** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | lontano 2 |
 | **Loppia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Loppia 1 |  |
 | **loquax** | ADJ | `L040990` | 1 |  |  | loquax 1 |  |  |  |
@@ -612,8 +605,7 @@
 | **lutum** | NOUN | `L041425,L041426` | 14 |  | lutum 1 | lutum 11 | lutum 2 |  |  |
 | **lux** | NOUN | `L041427` | 188 | lux 30 | lux 4 | lux 51 | lux 83 |  | lux 20 |
 | **luxuria** | NOUN | `L041438` | 16 | luxuria 1 | luxuria 5 | luxuria 8 | luxuria 1 |  | luxuries 1 |
-| **luxuriose** | ADV | `L041443` | 1 |  |  | luxuriose 1 |  |  |  |
-| **luxuriosus** | ADV | `L041444` | 1 |  | luxuriosus 1 |  |  |  |  |
+| **luxuriose** | ADV | `L041443` | 2 |  | luxuriosus 1 | luxuriose 1 |  |  |  |
 | **luxus** | NOUN | `L041446,L041447` | 1 |  | luxus 1 |  |  |  |  |
 | **lxuii** (LX-8, hors Vocabularium) | NUM | — | 1 |  |  |  |  |  | lxuii 1 |
 | **ly** (LX-8, hors Vocabularium) | DET | — | 8 |  |  |  | ly 8 |  |  |

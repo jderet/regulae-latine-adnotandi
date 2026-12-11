@@ -101,7 +101,7 @@ Pour chaque mot syntaxique, après la tokenisation ([Segmentation](segmentatio.m
 
 1. **Est-ce le même mot ?** Deux formes ont le même lemme si elles appartiennent au même paradigme et ont le même sens de base. *fero* et *tuli* : oui. *uenio* et *ueneo* : non, ce sont deux paradigmes. *tempus* « temps » et *tempus* « tempe » : non, ce sont deux sens.
 2. **Est-ce seulement une graphie ?** Deux graphies sont un même lemme si le Vocabularium les relie par un renvoi `graphie`, ou si elles ne diffèrent que par u/v, i/j, une assimilation de préfixe, ae/e, une consonne simple ou double, ou ti/ci ([Graphie](graphia.md)).
-3. **Le mot est-il dérivé ?** Un adverbe en *-e*, *-ter* ou *-im*, un nom d'action ou un adjectif en *-bilis* a son propre lemme ([UD](status-quaestionis.md#11-directives-generales)) : *fortiter* ≠ *fortis*, *lectio* ≠ *lego*. Une forme fléchie, même figée, ne l'a pas (*rogatu*, supin ⇒ *rogo*), sauf si le Vocabularium lui donne une entrée et qu'elle est employée dans ce sens (LA-2, LJ-5, LJ-6).
+3. **Le mot est-il dérivé ?** Un adverbe en *-e*, *-ter* ou *-im*, un nom d'action ou un adjectif en *-bilis* a son propre lemme ([UD](status-quaestionis.md#11-directives-generales)) : *fortiter* ≠ *fortis*, *lectio* ≠ *lego*. Une forme fléchie, même figée, ne l'a pas (*rogatu*, supin ⇒ *rogo*), sauf si le Vocabularium lui donne une entrée et qu'elle est employée dans ce sens (LA-2, LJ-5, LJ-6). Que le dictionnaire définisse le mot dans l'article d'un autre ne change rien ([LD-1](subordinata.md#4-regles)).
 
 ## Rapport aux autres normes
 

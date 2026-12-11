@@ -1,4 +1,4 @@
-1903 entrées.
+1891 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -100,11 +100,9 @@
 | **absurdus** | ADJ | `L000413` | 17 |  | absurdus 1 | absurdus 2 | absurdus 11 |  | absurdus 3 |
 | **abuius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | abuius 1 |
 | **abundans** | ADJ | `L000423` | 8 |  |  | abundans 8 |  |  |  |
-| **abundanter** | ADV | `L000424` | 13 |  |  | abundanter 11 | abundanter 1 |  | abundanter 1 |
+| **abundanter** | ADV | `L000424` | 16 |  |  | abundanter 11 | abundantius 2, abundanter 1, abundo 1 |  | abundanter 1 |
 | **abundantia** | NOUN | `L000425` | 21 |  |  | abundantia 11 | abundantia 9 |  | abundantia 1 |
-| **abundantius** (LX-8, hors Vocabularium) | ADV | — | 2 |  |  |  | abundantius 2 |  |  |
 | **abunde** | ADV | `L000427` | 4 | abunde 1 |  | abunde 2 | abunde 1 |  |  |
-| **abundo** | ADV | `L000428` | 1 |  |  |  | abundo 1 |  |  |
 | **abundo** | VERB | `L000428` | 53 |  | abundo 1 | abundo 45 | abundo 5 |  | abundo 2 |
 | **abusive** | ADV | `L000434` | 3 |  |  |  | abusiue 3 |  |  |
 | **abusus** | NOUN | `L000438` | 1 |  |  |  | abusus 1 |  |  |
@@ -163,10 +161,9 @@
 | **accuso** | VERB | `L000656` | 49 | accuso 1 |  | accuso 47 |  |  | accuso 1 |
 | **accusor** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | accusor 1 |  |  |  |
 | **acer** | ADJ | `L000668` | 19 | acer 7 | acer 3 | acer 9 |  |  |  |
-| **acerbe** | ADV | `L000673` | 3 |  |  | acerbe 2 |  |  | acerbe 1 |
+| **acerbe** | ADV | `L000673` | 4 |  | acerbus 1 | acerbe 2 |  |  | acerbe 1 |
 | **acerbitas** | NOUN | `L000674` | 7 |  |  | acerbitas 5 |  |  | acerbitas 2 |
 | **acerbus** | ADJ | `L000679` | 9 | acerbus 2 | acerbus 2 | acerbus 5 |  |  |  |
-| **acerbus** | ADV | `L000679` | 1 |  | acerbus 1 |  |  |  |  |
 | **acernus** | ADJ | `L000682` | 1 |  |  |  |  |  | acernus 1 |
 | **acervo** | VERB | `L000695` | 2 | aceruo 1 |  | acervo 1 |  |  |  |
 | **acervus** | NOUN | `L000697` | 3 |  |  | acervus 3 |  |  |  |
@@ -458,10 +455,9 @@
 | **aequabilitas** | NOUN | `L001992` | 3 |  |  | aequabilitas 3 |  |  |  |
 | **aequaevus** | ADJ | `L001994` | 1 | aequaeuus 1 |  |  |  |  |  |
 | **aequalis** | ADJ | `L001995` | 77 | aequalis 1 | aequalis 2 | aequalis 11 | aequalis 61 |  | aequalis 2 |
-| **aequalis** | ADV | `L001995` | 2 |  | aequalis 2 |  |  |  |  |
 | **aequalis** | NOUN | `L001995` | 9 |  |  |  | aequalis 9 |  |  |
 | **aequalitas** | NOUN | `L001996` | 34 |  |  | aequalitas 2 | aequalitas 29 |  | aequalitas 3 |
-| **aequaliter** | ADV | `L001997` | 39 |  |  | aequaliter 6 | aequaliter 16 | aequaliter 3 | aequaliter 14 |
+| **aequaliter** | ADV | `L001997` | 41 |  | aequalis 2 | aequaliter 6 | aequaliter 16 | aequaliter 3 | aequaliter 14 |
 | **aequanimiter** | ADV | `L002003` | 1 |  |  |  |  | aequanimiter 1 |  |
 | **aequator** | NOUN | `L002007` | 1 |  |  |  |  |  | aequator 1 |
 | **aeque** | ADV | `L002009` | 6 |  |  | aeque 6 |  |  |  |
@@ -471,9 +467,8 @@
 | **aequiparantia** | NOUN | `L002044` | 1 |  |  |  | aequiparantia 1 |  |  |
 | **aequitas** | NOUN | `L002060` | 18 |  | aequitas 1 | aequitas 11 | aequitas 4 |  | aequitas 2 |
 | **aequivocatio** | NOUN | `L002065` | 13 |  |  |  | aequiuocatio 13 |  |  |
-| **aequivoce** | ADV | `L002067` | 24 |  |  |  | aequiuoce 24 |  |  |
+| **aequivoce** | ADV | `L002067` | 25 |  |  |  | aequiuoce 24, aequiuocus 1 |  |  |
 | **aequivocus** | ADJ | `L002068` | 10 |  |  |  | aequiuocus 10 |  |  |
-| **aequivocus** | ADV | `L002068` | 1 |  |  |  | aequiuocus 1 |  |  |
 | **aequo** | VERB | `L002069` | 16 | aequo 1 | aequo 2 | aequo 7 | aequo 4 |  | aequo 2 |
 | **aequor** | NOUN | `L002071` | 17 | aequor 8 | aequor 5 |  |  |  | aequor 4 |
 | **aequoreus** | ADJ | `L002072` | 1 | aequoreus 1 |  |  |  |  |  |
@@ -710,7 +705,7 @@
 | **Alfusus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Alfusus 2 |  |
 | **Algazel** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  | algazel 2 |  |  |
 | **algor** | NOUN | `L002984` | 4 |  |  | algor 3 |  |  | algor 1 |
-| **alias** | ADV | `L002993` | 47 |  |  | alias 9 | alias 36 |  | alias 2 |
+| **alias** | ADV | `L002993` | 57 |  |  | alias 9 | alias 36, alius 10 |  | alias 2 |
 | **alibi** | ADV | `L002995` | 67 | alibi 1 |  |  | alibi 11 | alibi 51 | alibi 4 |
 | **alicubi** | ADV | `L003005` | 4 |  |  |  | alicubi 4 |  |  |
 | **alicula** | NOUN | `L003006` | 1 |  | alicula 1 |  |  |  |  |
@@ -747,11 +742,10 @@
 | **aliquoties** | ADV | `L003092` | 2 |  |  | aliquotiens 1 | aliquotiens 1 |  |  |
 | **Aliseus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Aliseus 4 |  |
 | **Alisus** (LX-8, hors Vocabularium) | PROPN | — | 16 |  |  |  |  | Alisus 16 |  |
-| **aliter** | ADV | `L003101` | 137 | aliter 1 | aliter 2 | aliter 18 | aliter 78 | aliter 3 | aliter 35 |
+| **aliter** | ADV | `L003101` | 154 | aliter 1 | aliter 2, alius 1 | aliter 18 | aliter 78, alius 16 | aliter 3 | aliter 35 |
 | **Alitruda** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Alitruda 6 |  |
 | **aliunde** | ADV | `L003108` | 12 |  |  | aliunde 3 | aliunde 9 |  |  |
 | **alius** | ADJ | `L003111` | 6 |  | alius 1 | alius 5 |  |  |  |
-| **alius** | ADV | `L003111` | 27 |  | alius 1 |  | alius 26 |  |  |
 | **alius** | DET | `L003111` | 3615 | alius 42 | alius 52 | alius 178 | alius 2345 | alius 719 | alius 279 |
 | **alius** | PRON | `L003111` | 262 |  |  | alius 262 |  |  |  |
 | **allabor** | VERB | `L003116` | 1 | allabor 1 |  |  |  |  |  |
@@ -800,7 +794,7 @@
 | **alsus** | ADJ | `L003274` | 1 |  |  | alsus 1 |  |  |  |
 | **altare** (LE-7, Du Cange : ALTARE) | ADV | — | 1 |  |  |  | altare 1 |  |  |
 | **altaria** | NOUN | `L003280` | 40 |  | altar 1 | altare 17, altarium 3 | altare 14 | altarium 3, altar 1 | altare 1 |
-| **alte** | ADV | `L003282` | 15 | alte 3 |  | alte 9 | alte 3 |  |  |
+| **alte** | ADV | `L003282` | 16 | alte 3 | altus 1 | alte 9 | alte 3 |  |  |
 | **alter** | ADJ | `L003285` | 160 |  |  | alter 160 |  |  |  |
 | **alter** | DET | `L003285` | 536 | alter 12 | alter 32 |  | alter 419 | alter 7 | alter 66 |
 | **alter** | PRON | `L003285` | 2 |  |  | alter 2 |  |  |  |
@@ -834,7 +828,6 @@
 | **altum** | ADV | `L003361` | 1 |  |  | altum 1 |  |  |  |
 | **altum** | NOUN | `L003360` | 10 | altum 7 |  | altum 3 |  |  |  |
 | **altus** | ADJ | `L003362` | 249 | altus 49 | altus 9 | altus 44 | altus 112 | altus 4 | altus 31 |
-| **altus** | ADV | `L003362,L003363` | 1 |  | altus 1 |  |  |  |  |
 | **altus** | NOUN | `L003363` | 1 |  |  |  | altus 1 |  |  |
 | **alvearium** | NOUN | `L003372` | 5 |  |  | alvearium 5 |  |  |  |
 | **alveolus** | NOUN | `L003375` | 1 |  |  |  |  |  | alueolus 1 |
@@ -881,8 +874,8 @@
 | **ambio** | VERB | `L003555` | 10 | ambio 8 |  | ambio 2 |  |  |  |
 | **Ambiorix** | PROPN | `L003556` | 16 |  |  | Ambiorix 16 |  |  |  |
 | **ambitio** | NOUN | `L003559` | 11 | ambitio 1 | ambitio 3 | ambitio 7 |  |  |  |
+| **ambitiose** | ADV | `L003560` | 1 |  | ambitiosus 1 |  |  |  |  |
 | **ambitiosus** | ADJ | `L003561` | 5 | ambitiosus 1 | ambitiosus 1 | ambitiosus 2 | ambitiosus 1 |  |  |
-| **ambitiosus** | ADV | `L003561` | 1 |  | ambitiosus 1 |  |  |  |  |
 | **ambitus** | NOUN | `L003566` | 21 | ambitus 4 | ambitus 2 | ambitus 5 | ambitus 3 |  | ambitus 7 |
 | **Ambivaritus** | NOUN | `L003569` | 1 |  |  | Ambivariti 1 |  |  |  |
 | **ambo** | ADJ | `L003574` | 13 |  |  | ambo 13 |  |  |  |
@@ -1160,13 +1153,11 @@
 | **Apenas** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Apenas 1 |  |  |  |
 | **Apenninus** | PROPN | `L005033` | 6 |  | Apenninus 1 |  |  |  | appenninus 5 |
 | **aper** | NOUN | `L005035` | 10 | aper 2 | aper 7 |  |  |  | aper 1 |
-| **aperio** | ADV | `L005043` | 1 |  |  |  | aperio 1 |  |  |
 | **aperio** | VERB | `L005043` | 134 | aperio 7 | aperio 16 | aperio 91 | aperio 15 |  | aperio 5 |
-| **aperte** | ADV | `L005047` | 20 |  |  | aperte 12 | aperte 4 |  | aperte 4 |
+| **aperte** | ADV | `L005047` | 23 |  | apertus 2 | aperte 12 | aperte 4, aperio 1 |  | aperte 4 |
 | **apertio** | NOUN | `L005051` | 2 |  |  | apertio 2 |  |  |  |
 | **apertum** | NOUN | `L005056` | 3 | apertum 2 |  | apertum 1 |  |  |  |
 | **apertus** | ADJ | `L005058` | 23 | apertus 3 | apertus 3 | apertus 17 |  |  |  |
-| **apertus** | ADV | `L005058` | 2 |  | apertus 2 |  |  |  |  |
 | **apex** | NOUN | `L005062` | 3 |  |  | apex 2 |  |  | apex 1 |
 | **aphractum** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  | aphractum 3 |  |  |  |
 | **apianus** | ADJ | `L005106` | 1 |  |  | apianus 1 |  |  |  |
@@ -1575,10 +1566,9 @@
 | **assevero** | VERB | `L006907` | 1 |  |  |  |  |  | asseuero 1 |
 | **assideo** | VERB | `L006913` | 2 | assideo 1 |  | assideo 1 |  |  |  |
 | **assido** | VERB | `L006914` | 2 |  |  | assido 2 |  |  |  |
-| **assidue** | ADV | `L006915` | 3 |  |  | assidue 3 |  |  |  |
+| **assidue** | ADV | `L006915` | 4 |  | assiduus 1 | assidue 3 |  |  |  |
 | **assiduitas** | NOUN | `L006917` | 6 |  | assiduitas 1 | assiduitas 3 |  |  | assiduitas 2 |
 | **assiduus** | ADJ | `L006920` | 13 | assiduus 2 | assiduus 3 | assiduus 6 |  | assiduus 1 | assiduus 1 |
-| **assiduus** | ADV | `L006919,L006920` | 1 |  | assiduus 1 |  |  |  |  |
 | **assignatio** | NOUN | `L006921` | 3 |  |  |  | assignatio 3 |  |  |
 | **assigno** | VERB | `L006924` | 44 | assigno 3 | assigno 1 | assigno 4 | assigno 30 | assigno 2 | assigno 4 |
 | **assilio** | VERB | `L006926` | 1 |  | assilio 1 |  |  |  |  |
@@ -1673,17 +1663,16 @@
 | **Atripertus** (LX-8, hors Vocabularium) | PROPN | — | 23 |  |  |  |  | Atripertus 23 |  |
 | **Atriprandus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Atriprandus 3 |  |
 | **atrium** | NOUN | `L007345` | 14 |  |  | atrium 12 |  | atrium 2 |  |
+| **atrociter** | ADV | `L007348` | 1 |  | atrox 1 |  |  |  |  |
 | **atrox** | ADJ | `L007358` | 4 | atrox 1 | atrox 3 |  |  |  |  |
-| **atrox** | ADV | `L007358` | 1 |  | atrox 1 |  |  |  |  |
 | **Atrualdus** (LX-8, hors Vocabularium) | PROPN | — | 53 |  |  |  |  | Atrualdus 53 |  |
 | **Atruccius** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Atruccius 2 |  |
 | **Atrulus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Atrulus 3 |  |
 | **attactus** | NOUN | `L007364` | 1 |  |  | attactus 1 |  |  |  |
 | **Attalea** | PROPN | `L007369` | 1 |  |  | Attalea 1 |  |  |  |
-| **attendo** | ADV | `L007387` | 1 |  | attendo 1 |  |  |  |  |
 | **attendo** | VERB | `L007387` | 97 |  | attendo 4 | attendo 10 | attendo 72 | attendo 1 | attendo 10 |
 | **attendo** | X | `L007387` | 1 |  |  |  |  |  | attendo 1 |
-| **attente** | ADV | `L007391` | 4 |  |  | attente 1 | attente 1 | attente 1 | adtente 1 |
+| **attente** | ADV | `L007391` | 5 |  | attendo 1 | attente 1 | attente 1 | attente 1 | adtente 1 |
 | **attentio** | NOUN | `L007392` | 5 |  |  |  | attentio 4 |  | attentio 1 |
 | **attento** | VERB | `L007393` | 1 |  |  |  |  |  | attento 1 |
 | **attenuo** | VERB | `L007399` | 1 |  |  |  |  |  | attenuo 1 |
@@ -1718,10 +1707,10 @@
 | **aucupor** | VERB | `L007548` | 1 | aucupor 1 |  |  |  |  |  |
 | **Audaccarus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Audaccarus 2 |  |
 | **audacia** | NOUN | `L007549` | 14 |  | audacia 7 | audacia 3 | audacia 2 |  | audacia 2 |
-| **audaciter** | ADV | `L007550` | 1 | audaciter 1 |  |  |  |  |  |
-| **audacter** | ADV | `L007551` | 8 |  | audacter 1 | audacter 6 |  |  | audacter 1 |
+| **audaciter** | ADV | `L007550` | 6 | audaciter 1 | audax 1 | audacter 4 |  |  |  |
+| **audacter** | ADV | `L007551` | 4 |  | audacter 1 | audacter 2 |  |  | audacter 1 |
 | **audax** | ADJ | `L007554` | 17 | audax 12 | audax 2 | audax 3 |  |  |  |
-| **audax** | ADV | `L007554` | 2 |  | audax 2 |  |  |  |  |
+| **audax** | ADV | `L007554` | 1 |  | audax 1 |  |  |  |  |
 | **audenter** | ADV | `L007557` | 1 |  |  | audenter 1 |  |  |  |
 | **audentia** | NOUN | `L007558` | 2 | audentia 2 |  |  |  |  |  |
 | **audeo** | VERB | `L007559` | 92 | audeo 16 | audeo 5 | audeo 56 | audeo 5 | audeo 1 | audeo 9 |
@@ -1789,10 +1778,9 @@
 | **Avicebron** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  | auicebron 1 |  |  |
 | **avicellus** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  |  | auicellus 3 |  |
 | **Avicenna** (LX-8, hors Vocabularium) | PROPN | — | 33 |  |  |  | auicenna 33 |  |  |
-| **avide** | ADV | `L007726` | 3 | auide 1 |  | avide 2 |  |  |  |
+| **avide** | ADV | `L007726` | 4 | auide 1 | avidus 1 | avide 2 |  |  |  |
 | **aviditas** | NOUN | `L007728` | 1 |  |  | aviditas 1 |  |  |  |
 | **avidus** | ADJ | `L007732` | 20 | auidus 15 | avidus 2 | avidus 1 |  |  | auidus 2 |
-| **avidus** | ADV | `L007732` | 1 |  | avidus 1 |  |  |  |  |
 | **avieo** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | auieo 2 |
 | **Avinichisus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Auinichisus 1 |  |
 | **Aviones** | NOUN | `L007737` | 1 | auiones 1 |  |  |  |  |  |

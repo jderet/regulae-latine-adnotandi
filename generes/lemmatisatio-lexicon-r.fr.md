@@ -1,4 +1,4 @@
-733 entrées.
+730 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -181,14 +181,14 @@
 | **recreo** | VERB | `L059934` | 6 |  | recreo 2 | recreo 3 | recreo 1 |  |  |
 | **recrudesco** | VERB | `L059939` | 1 | recrudesco 1 |  |  |  |  |  |
 | **recta** | ADP | `L059940` | 14 |  |  |  |  | recta 14 |  |
-| **recte** | ADV | `L059942` | 90 |  |  | recte 20 | recte 45 | recte 14 | recte 11 |
+| **recta** | ADV | `L059940` | 3 |  | rego 3 |  |  |  |  |
+| **recte** | ADV | `L059942` | 94 |  | rectus 4 | recte 20 | recte 45 | recte 14 | recte 11 |
 | **rectilineus** | ADJ | `L059947` | 1 |  |  |  | rectilineus 1 |  |  |
 | **rectitudo** | NOUN | `L059951` | 21 |  |  |  | rectitudo 15 |  | rectitudo 6 |
 | **rector** | NOUN | `L059953` | 209 | rector 6 | rector 2 | rector 1 | rector 7 | rector 193 |  |
 | **rectrix** | NOUN | `L059954` | 3 |  |  |  |  | rectrix 2 | rectrix 1 |
 | **rectum** | NOUN | `L059956` | 2 | rectum 2 |  |  |  |  |  |
 | **rectus** | ADJ | `L059958` | 119 | rectus 3 | rectus 1 | rectus 25 | rectus 35 | rectus 54 | rectus 1 |
-| **rectus** | ADV | `L059958` | 4 |  | rectus 4 |  |  |  |  |
 | **recubitus** | NOUN | `L059960` | 1 |  |  | recubitus 1 |  |  |  |
 | **recumbo** | VERB | `L059964` | 21 | recumbo 1 | recumbo 1 | recumbo 18 |  |  | recumbo 1 |
 | **recurro** | VERB | `L059967` | 9 | recurro 1 |  | recurro 2 | recurro 1 |  | recurro 5 |
@@ -270,7 +270,6 @@
 | **regnator** | NOUN | `L060253` | 1 | regnator 1 |  |  |  |  |  |
 | **regno** | VERB | `L060256` | 504 | regno 14 | regno 3 | regno 23 | regno 14 | regno 447 | regno 3 |
 | **regnum** | NOUN | `L060258` | 621 | regnum 86 | regnum 13 | regnum 178 | regnum 46 | regnum 253 | regnum 45 |
-| **rego** | ADV | `L060259` | 3 |  | rego 3 |  |  |  |  |
 | **rego** | VERB | `L060259` | 352 | rego 20 | rego 4 | rego 13 | rego 61 | rego 216 | rego 38 |
 | **regredior** | VERB | `L060265` | 11 |  |  | regredior 9 | regredior 2 |  |  |
 | **regula** | NOUN | `L060269,L060270` | 52 |  |  | regula 7 | regula 36 | regula 2 | regula 7 |
@@ -373,9 +372,8 @@
 | **repedo** | VERB | `L060553` | 2 |  |  |  |  |  | repedo 2 |
 | **repello** | VERB | `L060554` | 27 | repello 1 | repello 1 | repello 11 | repello 10 |  | repello 4 |
 | **rependo** | VERB | `L060555` | 7 | rependo 1 | rependo 1 |  | rependo 2 | rependo 1 | rependo 2 |
-| **repens** | ADV | `L060556` | 3 |  | repens 3 |  |  |  |  |
 | **repens** | NOUN | `L060556` | 1 |  |  |  | repens 1 |  |  |
-| **repente** | ADV | `L060563` | 14 | repente 3 |  | repente 11 |  |  |  |
+| **repente** | ADV | `L060563` | 17 | repente 3 | repens 3 | repente 11 |  |  |  |
 | **repentinus** | ADJ | `L060568` | 13 |  |  | repentinus 11 | repentinus 1 |  | repentinus 1 |
 | **repercussio** | NOUN | `L060570` | 2 |  |  |  |  |  | repercussio 2 |
 | **repercussus** | NOUN | `L060571` | 1 | repercussus 1 |  |  |  |  |  |
@@ -516,9 +514,8 @@
 | **reverberatio** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | reuerberatio 2 |  |  |
 | **reverendus** | ADJ | `L061051` | 1 |  |  |  |  |  | reuerendus 1 |
 | **reverens** | ADJ | `L061052` | 1 | reuerens 1 |  |  |  |  |  |
-| **reverenter** | ADV | `L061053` | 1 |  |  |  |  |  | reuerenter 1 |
+| **reverenter** | ADV | `L061053` | 2 |  |  |  | reuereor 1 |  | reuerenter 1 |
 | **reverentia** | NOUN | `L061054` | 25 | reuerentia 3 | reverentia 1 | reverentia 2 | reuerentia 14 |  | reuerentia 5 |
-| **revereor** | ADV | `L061055` | 1 |  |  |  | reuereor 1 |  |  |
 | **revereor** | VERB | `L061055` | 4 |  |  | revereor 2 | reuereor 1 | reuereor 1 |  |
 | **reverto** | VERB | `L061062` | 145 | reuertor 12, reuerto 1 | reverto 1, revorto 1 | revertor 76, revorto 1, reverto 1 | reuertor 6 | reuorto 43 | reuertor 3 |
 | **revestio** | VERB | `L061063` | 1 |  |  |  |  | reuestio 1 |  |

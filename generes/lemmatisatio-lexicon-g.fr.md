@@ -1,4 +1,4 @@
-449 entrées.
+447 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -16,7 +16,6 @@
 | **Gahagiacula** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Gahagiacula 1 |  |
 | **Gahagium** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | gahagium 4 |  |
 | **gahagium** (LX-8, hors Vocabularium) | NOUN | — | 9 |  |  |  |  | gahagium 9 |  |
-| **Gaia** | PROPN | `L029835` | 6 | caius 2 | Caius 1 | Caius 3 |  |  |  |
 | **Gaidimarus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Gaidimarus 5 |  |
 | **Gaifridulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Gaifridulus 1 |  |
 | **Gaifridus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Gaifridus 1 |  |
@@ -28,7 +27,7 @@
 | **Gairepertus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Gairepertus 1 |  |
 | **Gairipaldus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Gairipaldus 1 |  |
 | **Gaiulus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Gaiulus 6 |  |
-| **Gaius** | PROPN | `L029840` | 48 |  | Gaius 4 | Gaius 44 |  |  |  |
+| **Gaius** | PROPN | `L029840` | 54 | caius 2 | Gaius 4, Caius 1 | Gaius 44, Caius 3 |  |  |  |
 | **Galata** | NOUN | `L029851,L029852` | 11 |  |  | Galatae 1 | galata 10 |  |  |
 | **Galatea** | PROPN | `L029853` | 1 |  | Galatea 1 |  |  |  |  |
 | **Galathea** (LE-7, Du Cange : GALATHEA) | PROPN | — | 1 |  |  |  |  |  | galathea 1 |
@@ -310,11 +309,11 @@
 | **gradior** | VERB | `L030899` | 7 | gradior 4 |  |  |  |  | gradior 3 |
 | **Gradivus** | PROPN | `L030901` | 1 | gradiuus 1 |  |  |  |  |  |
 | **gradus** | NOUN | `L030903` | 161 | gradus 30 | gradus 3 | gradus 11 | gradus 101 | gradus 4 | gradus 12 |
-| **Graeca** | NOUN | `L030906` | 33 |  |  | Graeci 33 |  |  |  |
 | **Graece** | ADV | `L030916` | 10 |  |  | Graece 9 | graece 1 |  |  |
 | **Graecia** | PROPN | `L030917` | 10 | graecia 5 | Graecia 1 | Graecia 4 |  |  |  |
 | **Graeculus** | PROPN | `L030933` | 1 |  | Graeculus 1 |  |  |  |  |
 | **Graecus** | ADJ | `L030937` | 49 | graecus 1 | Graecus 3 | Graecus 25 | graecus 16 |  | graecus 4 |
+| **Graecus** | NOUN | `L030935,L030936` | 33 |  |  | Graeci 33 |  |  |  |
 | **Graiocelus** | NOUN | `L030939` | 1 |  |  | Graioceli 1 |  |  |  |
 | **Graius** | ADJ | `L030942` | 5 | graius 4 |  |  |  |  | graius 1 |
 | **Graius** | PROPN | `L030941` | 4 | grai 1 | Graii 1 |  |  |  | graius 2 |
@@ -361,11 +360,10 @@
 | **graveolens** | ADJ | `L031081` | 1 |  |  | graveolens 1 |  |  |  |
 | **gravidus** | ADJ | `L031089` | 1 |  |  |  |  |  | grauidus 1 |
 | **gravis** | ADJ | `L031092` | 186 | grauis 63 | gravis 20 | gravis 53 | grauis 34 |  | grauis 16 |
-| **gravis** | ADV | `L031092` | 2 |  | gravis 2 |  |  |  |  |
 | **gravis** | NOUN | `L031092` | 6 |  |  |  | grauis 6 |  |  |
 | **gravitas** | NOUN | `L031097` | 28 |  |  | gravitas 9 | grauitas 7 |  | grauitas 12 |
 | **gravitate** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | grauitate 1 |
-| **graviter** | ADV | `L031098` | 33 | grauiter 1 |  | graviter 28 | grauiter 1 |  | grauiter 3 |
+| **graviter** | ADV | `L031098` | 35 | grauiter 1 | gravis 2 | graviter 28 | grauiter 1 |  | grauiter 3 |
 | **gravo** | VERB | `L031101` | 21 | grauo 7 | gravo 1 | gravo 10 | grauo 1 |  | grauo 2 |
 | **grece** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | grece 1 |
 | **gregarius** | ADJ | `L031106` | 2 |  | gregarius 2 |  |  |  |  |

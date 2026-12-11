@@ -1,4 +1,4 @@
-1947 entrées.
+1936 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -136,11 +136,10 @@
 | **Paratianus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Paratianus 1 |  |
 | **paratus** | ADJ | `L050705` | 25 | paratus 3 | paratus 1 | paratus 21 |  |  |  |
 | **Parca** | PROPN | `L050710` | 2 | parca 2 |  |  |  |  |  |
-| **parce** | ADV | `L050711` | 2 |  |  | parce 2 |  |  |  |
+| **parce** | ADV | `L050711` | 3 |  | parcus 1 | parce 2 |  |  |  |
 | **parcitas** | NOUN | `L050714` | 1 |  |  | parcitas 1 |  |  |  |
 | **parco** | VERB | `L050716` | 46 | parco 13 | parco 10 | parco 13 | parco 4 |  | parco 6 |
 | **parcus** | ADJ | `L050718` | 1 |  | parcus 1 |  |  |  |  |
-| **parcus** | ADV | `L050718` | 1 |  | parcus 1 |  |  |  |  |
 | **pardus** | NOUN | `L050727` | 1 |  |  | pardus 1 |  |  |  |
 | **parens** | ADJ | `L050739` | 1 |  |  | parens 1 |  |  |  |
 | **parens** | NOUN | `L050740,L050742` | 178 | parens 65 | parens 9 | parens 22 | parens 43 | parens 38 | parens 1 |
@@ -209,7 +208,6 @@
 | **parvulus** | NOUN | `L051004` | 2 |  |  | parvulus 1 |  |  | paruulus 1 |
 | **parvum** | NOUN | `L051005,L051006,L051007` | 1 | paruum 1 |  |  |  |  |  |
 | **parvus** | ADJ | `L051008` | 305 | paruus 19 | parvus 23, minimus 2 | parvus 95, minimus 2 | paruus 119 | paruus 12 | paruus 32, minor 1 |
-| **parvus** | ADV | `L051008` | 1 |  | parvus 1 |  |  |  |  |
 | **parvus** | DET | `L051008` | 1 |  |  |  | paruus 1 |  |  |
 | **parvus** | NOUN | `L051008` | 6 |  |  |  | paruus 6 |  |  |
 | **pascha** | NOUN | `L051015` | 35 |  |  | pascha 28 |  | pascha 7 |  |
@@ -576,7 +574,7 @@
 | **Perprandus** (LX-8, hors Vocabularium) | PROPN | — | 9 |  |  |  |  | Perprandus 9 |  |
 | **perquiro** | VERB | `L052817` | 5 |  |  | perquiro 1 | perquiro 3 | perquiro 1 |  |
 | **perrumpo** | VERB | `L052840` | 6 | perrumpo 1 |  | perrumpo 5 |  |  |  |
-| **Persa** | NOUN | `L052841,L052842,L052843` | 2 |  |  |  | persa 2 |  |  |
+| **Persa** | NOUN | `L052841,L052842,L052843` | 5 |  |  |  | persa 2 |  | persa 3 |
 | **persaepe** | ADV | `L052846` | 4 |  | persaepe 1 |  |  |  | persaepe 3 |
 | **perscribo** | VERB | `L052867` | 24 |  |  | perscribo 24 |  |  |  |
 | **perscriptio** | NOUN | `L052868` | 1 |  |  | perscriptio 1 |  |  |  |
@@ -590,7 +588,7 @@
 | **perseverantia** | NOUN | `L052911` | 7 |  |  |  | perseuerantia 7 |  |  |
 | **persevero** | VERB | `L052914` | 35 | perseuero 1 | persevero 2 | persevero 8 | perseuero 24 |  |  |
 | **Perseus** | PROPN | `L052916` | 1 | perseus 1 |  |  |  |  |  |
-| **Persicum** | NOUN | `L052930` | 5 |  |  | persicum 2 |  |  | persa 3 |
+| **Persicum** | NOUN | `L052930` | 2 |  |  | persicum 2 |  |  |  |
 | **Persicus** | ADJ | `L052931,L052933` | 2 | persicus 1 |  | Persicus 1 |  |  |  |
 | **persicus** | NOUN | `L052932` | 3 |  |  | persicus 3 |  |  |  |
 | **Persida** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Persida 1 |  |  |  |
@@ -627,11 +625,10 @@
 | **pertimeo** | VERB | `L053058` | 2 | pertimeo 1 |  | pertimeo 1 |  |  |  |
 | **pertimesco** | VERB | `L053059` | 10 |  | pertimesco 5 | pertimesco 5 |  |  |  |
 | **pertinacia** | NOUN | `L053060` | 3 |  | pertinacia 1 | pertinacia 2 |  |  |  |
-| **pertinaciter** | ADV | `L053061` | 3 |  |  |  | pertinaciter 1 |  | pertinaciter 2 |
+| **pertinaciter** | ADV | `L053061` | 4 |  | pertinax 1 |  | pertinaciter 1 |  | pertinaciter 2 |
 | **Pertinandulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Pertinandulus 1 |  |
 | **Pertinandus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Pertinandus 2 |  |
 | **pertinax** | ADJ | `L053063` | 4 | pertinax 2 |  | pertinax 1 |  |  | pertinax 1 |
-| **pertinax** | ADV | `L053063` | 1 |  | pertinax 1 |  |  |  |  |
 | **pertinentia** (LE-7, Du Cange : PERTINENTIA) | NOUN | — | 1 |  |  |  |  | pertinentia 1 |  |
 | **pertineo** | VERB | `L053065` | 1214 |  | pertineo 4 | pertineo 44 | pertineo 346 | pertineo 820 |  |
 | **pertingo** | VERB | `L053066` | 79 |  |  | pertingo 2 | pertingo 68 |  | pertingo 9 |
@@ -912,9 +909,8 @@
 | **Placentinus** | ADJ | `L054445` | 1 |  |  |  |  |  | placentinus 1 |
 | **placeo** | VERB | `L054446` | 154 | placeo 16 | placeo 14 | placeo 88 | placeo 13 | placeo 10 | placeo 13 |
 | **placevole** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | placeuole 1 |
-| **placide** | ADV | `L054451` | 2 | placide 1 |  | placide 1 |  |  |  |
+| **placide** | ADV | `L054451` | 3 | placide 1 | placidus 1 | placide 1 |  |  |  |
 | **placidus** | ADJ | `L054459` | 17 | placidus 11 | placidus 3 | placidus 3 |  |  |  |
-| **placidus** | ADV | `L054459` | 1 |  | placidus 1 |  |  |  |  |
 | **placitum** | NOUN | `L054464` | 7 |  |  |  |  | placitum 6 | placitum 1 |
 | **placitus** | ADJ | `L054465` | 2 |  |  | placitus 1 |  |  | placitus 1 |
 | **placitus** | NOUN | `L054465` | 1 |  |  |  |  | placitus 1 |  |
@@ -927,7 +923,7 @@
 | **planca** | NOUN | `L054501` | 1 |  |  | planca 1 |  |  |  |
 | **Plancius** | PROPN | `L054505` | 3 |  |  | Plancius 3 |  |  |  |
 | **planctus** | NOUN | `L054507` | 2 | planctus 1 |  | planctus 1 |  |  |  |
-| **plane** | ADV | `L054511` | 37 |  |  | plane 37 |  |  |  |
+| **plane** | ADV | `L054511` | 42 |  | planus 5 | plane 37 |  |  |  |
 | **Planegulum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Planegulum 1 |  |
 | **planeta** | NOUN | `L054514` | 2 |  |  |  | planeta 1 |  | planeta 1 |
 | **plango** | VERB | `L054520` | 10 | plango 2 | plango 2 | plango 6 |  |  |  |
@@ -938,7 +934,6 @@
 | **planto** | VERB | `L054547` | 23 |  |  | planto 11 | planto 3 | planto 7 | planto 2 |
 | **planum** | NOUN | `L054549` | 3 | planum 3 |  |  |  |  |  |
 | **planus** | ADJ | `L054550` | 21 |  | planus 1 | planus 9 | planus 9 |  | planus 2 |
-| **planus** | ADV | `L054550,L054551` | 5 |  | planus 5 |  |  |  |  |
 | **plasmo** | VERB | `L054557` | 1 |  |  |  |  |  | plasmo 1 |
 | **Plataeae** | PROPN | `L054566` | 1 |  |  | Plataeae 1 |  |  |  |
 | **platanus** | NOUN | `L054578` | 2 | platanus 1 |  |  |  |  | platanus 1 |
@@ -1164,7 +1159,6 @@
 | **potabilis** | ADJ | `L055536` | 1 |  |  |  | potabilis 1 |  |  |
 | **potatio** | NOUN | `L055547` | 2 |  |  |  | potatio 2 |  |  |
 | **potator** | NOUN | `L055548` | 1 |  |  | potator 1 |  |  |  |
-| **pote** | ADV | `L055552` | 1 |  |  |  |  |  | pote 1 |
 | **potens** | ADJ | `L055553` | 36 | potens 7 | potens 2 | potens 22 |  |  | potens 5 |
 | **potentatus** | NOUN | `L055555` | 1 |  |  | potentatus 1 |  |  |  |
 | **potentia** | NOUN | `L055558` | 1186 | potentia 2 | potentia 5 | potentia 13 | potentia 1142 |  | potentia 24 |
@@ -1177,7 +1171,7 @@
 | **potior** | ADJ | `L055593` | 20 |  |  |  | potior 20 |  |  |
 | **potior** | VERB | `L055590` | 20 | potior 1 | potior 1 | potior 12 | potior 4 |  | potior 2 |
 | **potis** | ADJ | `L055594` | 19 | potis 1 | potis 2 | potis 1 |  |  | potis 15 |
-| **potissime** | ADV | `L055596` | 15 |  |  |  |  |  | potissime 15 |
+| **potissime** | ADV | `L055596` | 16 |  |  |  |  |  | potissime 15, pote 1 |
 | **potiuncula** | NOUN | `L055606` | 1 |  | potiuncula 1 |  |  |  |  |
 | **potius** | ADV | `L055607` | 133 | potius 11 | potis 5 | potius 64, potissimum 8 | pote 21, potius 6 |  | potius 18 |
 | **poto** | VERB | `L055610` | 15 | poto 1 | poto 2, poto, 1 | poto 2 | poto 5 |  | poto 4 |
@@ -1211,10 +1205,9 @@
 | **praecipitium** | NOUN | `L055721` | 2 |  |  |  |  |  | praecipitium 2 |
 | **praecipito** | VERB | `L055722` | 8 |  | praecipito 1 | praecipito 4 | praecipito 2 |  | praecipito 1 |
 | **praecipua** | NOUN | `L055724` | 1 |  |  | praecipua 1 |  |  |  |
-| **praecipue** | ADV | `L055725` | 94 | praecipue 2 |  | praecipue 6 | praecipue 85 |  | praecipue 1 |
+| **praecipue** | ADV | `L055725` | 96 | praecipue 2 | praecipuus 2 | praecipue 6 | praecipue 85 |  | praecipue 1 |
 | **praecipuum** | NOUN | `L055727,L055728` | 1 |  |  | praecipuum 1 |  |  |  |
 | **praecipuus** | ADJ | `L055729` | 32 | praecipuus 6 | praecipuus 2 | praecipuus 3 | praecipuus 21 |  |  |
-| **praecipuus** | ADV | `L055729` | 2 |  | praecipuus 2 |  |  |  |  |
 | **praecise** | ADV | `L055732` | 1 |  |  | praecise 1 |  |  |  |
 | **praecisio** | NOUN | `L055733` | 2 |  |  |  | praecisio 2 |  |  |
 | **praeclare** | ADV | `L055741` | 4 |  |  | praeclare 4 |  |  |  |
@@ -1418,8 +1411,8 @@
 | **pratermitto** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | pratermitto 1 |  |  |  |
 | **pratum** | NOUN | `L056687` | 178 | pratum 6 | pratum 3 | pratum 5 |  | pratum 162 | pratum 2 |
 | **pratum** | PROPN | `L056687` | 4 |  |  |  |  | Pratum 4 |  |
+| **prave** | ADV | `L056689` | 1 |  | pravus 1 |  |  |  |  |
 | **pravus** | ADJ | `L056694` | 12 | prauus 1 | pravus 2 | pravus 4 | prauus 2 | prauus 3 |  |
-| **pravus** | ADV | `L056694` | 1 |  | pravus 1 |  |  |  |  |
 | **praxim** (LE-7, Du Cange : PRAXIM) | NOUN | — | 1 |  | praxim 1 |  |  |  |  |
 | **preallego** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | preallego 2 |
 | **precaria** (LE-7, Du Cange : PRECARIA) | NOUN | — | 12 |  |  |  |  | precaria 12 |  |
@@ -1635,10 +1628,9 @@
 | **promereo** | VERB | `L057390` | 10 |  | promereo 1 |  | promereo 6 |  | promereor 2, promereo 1 |
 | **Prometheus** | ADJ | `L057394` | 2 | prometheus 1 | Prometheus 1 |  |  |  |  |
 | **promineo** | VERB | `L057402` | 1 |  |  | promineo 1 |  |  |  |
-| **promiscue** | ADV | `L057408` | 1 |  |  | promiscue 1 |  |  |  |
+| **promiscue** | ADV | `L057408` | 2 |  | promiscuus 1 | promiscue 1 |  |  |  |
 | **promiscuum** (LX-8, hors Vocabularium) | NOUN | — | 1 | promiscuum 1 |  |  |  |  |  |
 | **promiscuus** | ADJ | `L057409` | 2 | promiscuus 2 |  |  |  |  |  |
-| **promiscuus** | ADV | `L057409` | 1 |  | promiscuus 1 |  |  |  |  |
 | **promissio** | NOUN | `L057411` | 60 |  |  | promissio 21 | promissio 7 | promissio 32 |  |
 | **promissum** | NOUN | `L057415` | 11 |  |  | promissum 11 |  |  |  |
 | **promitto** | VERB | `L057422` | 117 | promitto 2 | promitto 2 | promitto 19 | promitto 15 | promitto 73 | promitto 6 |
@@ -1677,10 +1669,9 @@
 | **propemodum** | ADV | `L057531` | 2 |  |  | propemodum 2 |  |  |  |
 | **propendeo** | ADJ | `L057533` | 1 |  |  | propendeo 1 |  |  |  |
 | **propensus** | ADJ | `L057538` | 1 |  |  | propensus 1 |  |  |  |
-| **propere** | ADV | `L057547` | 4 | propere 4 |  |  |  |  |  |
+| **propere** | ADV | `L057547` | 7 | propere 4 | properus 3 |  |  |  |  |
 | **propero** | VERB | `L057550` | 43 | propero 21 | propero 6 | propero 13 |  |  | propero 3 |
 | **properus** | ADJ | `L057552` | 3 | properus 3 |  |  |  |  |  |
-| **properus** | ADV | `L057552` | 3 |  | properus 3 |  |  |  |  |
 | **propheta** | NOUN | `L057556` | 179 |  | propheta 2 | propheta 140 | propheta 31 |  | propheta 6 |
 | **prophetalis** | ADJ | `L057557` | 1 |  |  |  | prophetalis 1 |  |  |
 | **prophetatio** | NOUN | `L057558` | 1 |  |  | prophetatio 1 |  |  |  |
@@ -1817,11 +1808,10 @@
 | **pubes** | NOUN | `L058190` | 2 | pubes 2 |  |  |  |  |  |
 | **publicanus** | ADJ | `L058196` | 1 |  |  | publicanus 1 |  |  |  |
 | **publicanus** | NOUN | `L058197` | 37 | publicanus 1 |  | publicanus 36 |  |  |  |
-| **publice** | ADV | `L058203` | 19 | publice 4 |  | publice 13 | publice 2 |  |  |
+| **publice** | ADV | `L058203` | 24 | publice 4 | publicus 5 | publice 13 | publice 2 |  |  |
 | **publico** | VERB | `L058209` | 2 | publico 1 |  | publico 1 |  |  |  |
 | **publicum** | NOUN | `L058212` | 1 | publicum 1 |  |  |  |  |  |
 | **publicus** | ADJ | `L058213` | 390 | publicus 6 | publicus 52 | publicus 187 |  | publicus 119 | publicus 26 |
-| **publicus** | ADV | `L058213,L058214` | 5 |  | publicus 5 |  |  |  |  |
 | **publicus** | NOUN | `L058214` | 2 |  | publicus 1 | publicus 1 |  |  |  |
 | **Publius** | PROPN | `L058220` | 54 |  |  | Publius 53 |  |  | publius 1 |
 | **pudendus** | ADJ | `L058227` | 2 | pudendus 2 |  |  |  |  |  |
@@ -1836,7 +1826,7 @@
 | **puella** | NOUN | `L058244` | 44 | puella 5 | puella 20 | puella 19 |  |  |  |
 | **puer** | NOUN | `L058254` | 158 | puer 11 | puer 28 | puer 84 | puer 30 |  | puer 5 |
 | **puerilis** | ADJ | `L058261` | 8 | puerilis 2 | puerilis 1 | puerilis 1 | puerilis 1 |  | puerilis 3 |
-| **puerilis** | ADV | `L058261` | 1 |  | puerilis 1 |  |  |  |  |
+| **pueriliter** | ADV | `L058263` | 1 |  | puerilis 1 |  |  |  |  |
 | **pueritia** | NOUN | `L058266` | 2 |  |  |  | pueritia 1 |  | pueritia 1 |
 | **pugil** | NOUN | `L058274` | 6 |  |  |  | pugil 1 |  | pugil 5 |
 | **pugillar** | NOUN | `L058280` | 1 |  |  | pugillaris 1 |  |  |  |
@@ -1848,9 +1838,9 @@
 | **Pulchellus** | PROPN | `L058314` | 3 |  |  | Pulchellus 3 |  |  |  |
 | **pulchellus** | ADJ | `L058315` | 1 |  |  | pulchellus 1 |  |  |  |
 | **pulcher** | ADJ | `L058317` | 23 |  | pulcher 4 | pulcher 5 | pulcher 3 |  | pulcher 9, pulcer 2 |
-| **pulcher** | ADV | `L058317` | 2 |  | pulcher 2 |  |  |  |  |
+| **pulcher** | ADV | `L058317` | 1 |  | pulcher 1 |  |  |  |  |
 | **pulchre** | ADJ | `L058320` | 1 |  |  |  |  |  | pulchre 1 |
-| **pulchre** | ADV | `L058320` | 1 |  |  |  |  |  | pulchre 1 |
+| **pulchre** | ADV | `L058320` | 2 |  | pulcher 1 |  |  |  | pulchre 1 |
 | **pulchritudo** | NOUN | `L058323` | 21 |  |  | pulchritudo 4 | pulchritudo 14 |  | pulchritudo 3 |
 | **pulex** | NOUN | `L058329` | 2 |  |  | pulex 2 |  |  |  |
 | **Pulica** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Pulica 1 |  |
@@ -1887,7 +1877,7 @@
 | **pupillus** | NOUN | `L058476` | 1 |  |  | pupillus 1 |  |  |  |
 | **Puppianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Puppianum 1 |  |
 | **puppis** | NOUN | `L058487` | 14 | puppis 8 | puppis 1 | puppis 5 |  |  |  |
-| **pure** | ADV | `L058491` | 6 |  |  |  | pure 3 |  | pure 3 |
+| **pure** | ADV | `L058491` | 7 |  |  |  | pure 3, purus 1 |  | pure 3 |
 | **purgabilis** | ADJ | `L058493` | 4 |  |  |  | purgabilis 4 |  |  |
 | **purgamentum** | NOUN | `L058495` | 5 |  | purgamentum 1 | purgamentum 4 |  |  |  |
 | **Purgatile** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Purgatile 2 |  |
@@ -1901,7 +1891,6 @@
 | **purpuraria** | NOUN | `L058525` | 1 |  |  | purpuraria 1 |  |  |  |
 | **purpureus** | ADJ | `L058537` | 5 | purpureus 1 |  | purpureus 2 |  |  | purpureus 2 |
 | **purus** | ADJ | `L058550` | 152 | purus 7 | purus 1 | purus 10 | purus 68 | purus 64 | purus 2 |
-| **purus** | ADV | `L058550` | 1 |  |  |  | purus 1 |  |  |
 | **pusilla** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | pusilla 1 |  |  |  |
 | **pusillanimitas** | NOUN | `L058556` | 1 |  |  |  |  |  | pusillanimitas 1 |
 | **pusillianimis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | pusillianimis 1 |  |  |  |

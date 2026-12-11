@@ -1,4 +1,4 @@
-1627 entrées.
+1618 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -147,7 +147,7 @@
 | **sanctus** | ADJ | `L062555` | 2996 | sanctus 12 |  | sanctus 187 | sanctus 464 | sanctus 2332 | sanctus 1 |
 | **sanctus** | NOUN | `L062554` | 17 |  | sanctus 2 | sanctus 10 | sanctus 5 |  |  |
 | **sandalium** | NOUN | `L062568` | 1 |  |  | sandalium 1 |  |  |  |
-| **sane** | ADV | `L062579` | 48 | sane 1 |  | sane 43 | sane 2 |  | sane 2 |
+| **sane** | ADV | `L062579` | 54 | sane 1 | sanus 6 | sane 43 | sane 2 |  | sane 2 |
 | **Sanga** | PROPN | `L062581` | 1 |  | Sanga 1 |  |  |  |  |
 | **sanguen** | NOUN | `L062583` | 1 |  | sanguen 1 |  |  |  |  |
 | **sanguinarius** | ADJ | `L062587` | 1 |  |  | sanguinarius 1 |  |  |  |
@@ -164,7 +164,6 @@
 | **sano** | VERB | `L062613` | 77 | sano 3 | sano 4 | sano 30 | sano 39 | sano 1 |  |
 | **Santoni** | NOUN | `L062620` | 3 |  |  | Santoni 3 |  |  |  |
 | **sanus** | ADJ | `L062624` | 35 | sanus 3 | sanus 1 | sanus 22 | sanus 5 | sanus 1 | sanus 3 |
-| **sanus** | ADV | `L062624` | 6 |  | sanus 6 |  |  |  |  |
 | **sanus** | NOUN | `L062624` | 1 |  |  |  | sanus 1 |  |  |
 | **sapa** | NOUN | `L062627` | 2 |  | sapa 1 | sapa 1 |  |  |  |
 | **sapidus** | ADJ | `L062639` | 3 |  |  |  |  |  | sapidus 3 |
@@ -360,15 +359,14 @@
 | **sebum** | NOUN | `L063706` | 3 |  |  | sebum 3 |  |  |  |
 | **secale** | NOUN | `L063711` | 3 |  |  |  |  | secale 3 |  |
 | **secedo** | VERB | `L063714` | 14 | secedo 1 | secedo 2 | secedo 10 | secedo 1 |  |  |
-| **secerno** | ADV | `L063716` | 1 |  |  |  | secerno 1 |  |  |
 | **secerno** | VERB | `L063716` | 9 |  | secerno 4 | secerno 3 | secerno 2 |  |  |
 | **secessus** | NOUN | `L063720` | 2 |  |  | secessus 2 |  |  |  |
 | **secludo** | VERB | `L063725` | 1 |  | secludo 1 |  |  |  |  |
 | **seco** | VERB | `L063729` | 22 | seco 8 | seco 2 | seco 6 | seco 6 |  |  |
 | **secor** (LX-8, hors Vocabularium) | VERB | — | 1 |  | secor 1 |  |  |  |  |
 | **secretarium** | NOUN | `L063731` | 1 |  |  |  |  | secretarium 1 |  |
-| **secreto** | ADV | `L063735` | 7 |  |  | secreto 7 |  |  |  |
-| **secretum** | ADV | `L063736` | 1 |  | secretum 1 |  |  |  |  |
+| **secrete** | ADV | `L063732` | 1 |  |  |  | secerno 1 |  |  |
+| **secreto** | ADV | `L063735` | 8 |  | secretum 1 | secreto 7 |  |  |  |
 | **secretum** | NOUN | `L063736` | 14 | secretum 5 |  | secretum 1 | secretum 7 |  | secretum 1 |
 | **secretus** | ADJ | `L063738` | 7 | secretus 7 |  |  |  |  |  |
 | **secta** | NOUN | `L063739,L063740` | 9 |  | secta 1 | secta 6 | secta 2 |  |  |
@@ -478,8 +476,8 @@
 | **sempervivum** | NOUN | `L064271` | 1 |  |  | sempervivum 1 |  |  |  |
 | **sempiternitas** | NOUN | `L064275` | 9 |  |  |  | sempiternitas 9 |  |  |
 | **sempiterno** | VERB | `L064276` | 1 |  |  |  |  |  | sempiterno 1 |
+| **sempiternum** | ADV | `L064277` | 1 |  | sempiternus 1 |  |  |  |  |
 | **sempiternus** | ADJ | `L064278` | 58 |  |  | sempiternus 4 | sempiternus 46 | sempiternus 2 | sempiternus 6 |
-| **sempiternus** | ADV | `L064278` | 1 |  | sempiternus 1 |  |  |  |  |
 | **sempiternus** | NOUN | `L064278` | 1 |  |  |  | sempiternus 1 |  |  |
 | **sempre** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | sempre 1 |
 | **Sempronia** | PROPN | `L064279` | 1 |  | Sempronia 1 |  |  |  |  |
@@ -579,7 +577,6 @@
 | **seraph** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  | seraph 3 |  |  |
 | **Seraphin** | NOUN | `L064585` | 1 |  |  |  |  |  | seraphin 1 |
 | **Serapio** | PROPN | `L064590` | 3 |  |  | Serapio 3 |  |  |  |
-| **Sere** | ADV | `L064599` | 1 |  |  | sere 1 |  |  |  |
 | **serenitas** | NOUN | `L064608` | 4 |  |  |  |  |  | serenitas 4 |
 | **sereno** | VERB | `L064609` | 1 | sereno 1 |  |  |  |  |  |
 | **serenus** | ADJ | `L064612` | 136 | serenus 3 |  | serenus 4 |  | serenus 127 | serenus 2 |
@@ -590,7 +587,7 @@
 | **Sericus** | ADJ | `L064638` | 1 |  |  |  |  |  | sericus 1 |
 | **series** | NOUN | `L064640` | 4 | series 1 | series 1 |  |  |  | series 2 |
 | **serius** | ADJ | `L064654` | 4 | serius 1 |  | serius 2 |  |  | serius 1 |
-| **serius** | ADV | `L064655` | 1 |  | serus 1 |  |  |  |  |
+| **serius** | ADV | `L064655` | 2 |  | serus 1 | sere 1 |  |  |  |
 | **sermo** | NOUN | `L064656` | 228 | sermo 4 | sermo 10 | sermo 153 | sermo 40 | sermo 2 | sermo 19 |
 | **sero** | ADV | `L064671` | 13 | sero 3 | sero 1 | sero 9 |  |  |  |
 | **sero** | VERB | `L064668,L064669,L064670` | 55 | sero 3 | sero 3 | sero 47 | sero 1 |  | sero 1 |
@@ -645,10 +642,9 @@
 | **Sestos** | PROPN | `L064865` | 1 | sestus 1 |  |  |  |  |  |
 | **Seterianum** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Seterianum 3 |  |
 | **Seth** | PROPN | `L064872` | 1 |  |  | Seth 1 |  |  |  |
-| **severe** | ADV | `L064891` | 5 |  |  | severe 4 |  |  | seuere 1 |
+| **severe** | ADV | `L064891` | 7 |  | severus 2 | severe 4 |  |  | seuere 1 |
 | **severitas** | NOUN | `L064896` | 16 | seueritas 1 | severitas 3 | severitas 10 | seueritas 1 |  | seueritas 1 |
 | **severus** | ADJ | `L064901` | 10 | seuerus 2 | severus 2 | severus 4 |  |  | seuerus 2 |
-| **severus** | ADV | `L064901` | 2 |  | severus 2 |  |  |  |  |
 | **Seulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Seulus 1 |  |
 | **sevoco** | VERB | `L064912` | 1 |  |  | sevoco 1 |  |  |  |
 | **sex** | NUM | `L064917` | 104 | sex 1 | sex 5 | sex 34 | sex 3 | sex 59 | sex 2 |
@@ -773,8 +769,7 @@
 | **simila** | NOUN | `L065306` | 1 |  |  | simila 1 |  |  |  |
 | **Similis** | NOUN | `L065313` | 14 |  |  |  | similis 14 |  |  |
 | **similis** | ADJ | `L065314` | 343 | similis 12 | similis 12 | similis 75 | similis 229 | similis 8 | similis 7 |
-| **similis** | ADV | `L065314` | 1 |  | similis 1 |  |  |  |  |
-| **similiter** | ADV | `L065316` | 479 |  |  | similiter 42 | similiter 288 | similiter 128 | similiter 21 |
+| **similiter** | ADV | `L065316` | 480 |  | similis 1 | similiter 42 | similiter 288 | similiter 128 | similiter 21 |
 | **similiter** | CCONJ | `L065316` | 1 |  |  |  | similiter 1 |  |  |
 | **similitudinarie** | ADV | `L065317` | 2 |  |  |  | similitudinarie 2 |  |  |
 | **similitudo** | NOUN | `L065318` | 552 | similitudo 2 | similitudo 1 | similitudo 23 | similitudo 515 |  | similitudo 11 |
@@ -902,10 +897,10 @@
 | **Soldulus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Soldulus 4 |  |
 | **soldurii** | NOUN | `L065764` | 1 |  |  | soldurii 1 |  |  |  |
 | **soleo** | VERB | `L065775` | 126 | soleo 20 | soleo 19 | soleo 56 | soleo 19 | soleo 1 | soleo 11 |
+| **solide** | ADV | `L065787` | 1 |  |  | solidus 1 |  |  |  |
 | **soliditas** | NOUN | `L065790` | 6 |  |  | soliditas 5 | soliditas 1 |  |  |
 | **solido** | VERB | `L065791` | 6 |  |  | solido 5 | solido 1 |  |  |
 | **solidus** | ADJ | `L065794` | 9 | solidus 1 | solidus 2 | solidus 4 | solidus 2 |  |  |
-| **solidus** | ADV | `L065794,L065795` | 1 |  |  | solidus 1 |  |  |  |
 | **solidus** | NOUN | `L065795` | 397 |  |  |  |  | solidus 397 |  |
 | **soliloquia** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  | soliloquia 3 |  |  |
 | **solitudo** | NOUN | `L065823` | 14 |  | solitudo 1 | solitudo 12 | solitudo 1 |  |  |
@@ -935,12 +930,11 @@
 | **solstitium** | NOUN | `L065873` | 1 |  |  | solstitium 1 |  |  |  |
 | **solubilis** | ADJ | `L065875` | 1 |  |  |  | solubilis 1 |  |  |
 | **solueo** (LE-7, Du Cange : SOLVERE) | VERB | — | 1 |  |  | solveo 1 |  |  |  |
-| **solum** | ADV | `L065878` | 680 | solum 2 | solum 2 | solum 59 | solum 567 | solum 1 | solum 49 |
+| **solum** | ADV | `L065878` | 716 | solum 2 | solum 2 | solum 59 | solum 567, solus 36 | solum 1 | solum 49 |
 | **solum** | NOUN | `L065877` | 53 | solum 28 |  | solum 23 |  |  | solum 2 |
 | **solummodo** | ADV | `L065879` | 7 |  |  |  | solummodo 7 |  |  |
 | **solvo** | VERB | `L065882` | 183 | soluo 23 | solvo 6 | solvo 69 | soluo 59 | soluo 1 | soluo 25 |
 | **solus** | ADJ | `L065884` | 75 |  | solus 1 | solus 74 |  |  |  |
-| **solus** | ADV | `L065884` | 36 |  |  |  | solus 36 |  |  |
 | **solus** | DET | `L065884` | 521 | solus 30 | solus 17 |  | solus 388 |  | solus 86 |
 | **solutio** | NOUN | `L065888` | 72 |  |  | solutio 2 | solutio 66 |  | solutio 4 |
 | **solutus** | ADJ | `L065893` | 4 | solutus 4 |  |  |  |  |  |
@@ -1204,10 +1198,9 @@
 | **studiose** | ADV | `L067165` | 8 |  |  | studiose 8 |  |  |  |
 | **studiosus** | ADJ | `L067168` | 7 |  |  | studiosus 3 | studiosus 4 |  |  |
 | **studium** | NOUN | `L067169` | 109 |  | studium 10 | studium 62 | studium 32 |  | studium 5 |
-| **stulte** | ADV | `L067170` | 5 |  |  | stulte 4 | stulte 1 |  |  |
+| **stulte** | ADV | `L067170` | 7 |  | stultus 2 | stulte 4 | stulte 1 |  |  |
 | **stultitia** | NOUN | `L067175` | 15 |  | stultitia 1 | stultitia 7 | stultitia 4 |  | stultitia 3 |
 | **stultus** | ADJ | `L067177` | 54 | stultus 2 | stultus 10 | stultus 21 | stultus 17 |  | stultus 4 |
-| **stultus** | ADV | `L067177,L067178` | 2 |  | stultus 2 |  |  |  |  |
 | **stultus** | NOUN | `L067178` | 2 |  |  | stultus 1 |  |  | stultus 1 |
 | **stupefacio** | VERB | `L067179` | 2 |  |  | stupefacio 2 |  |  |  |
 | **stupeo** | VERB | `L067182` | 23 | stupeo 7 | stupeo 2 | stupeo 14 |  |  |  |
@@ -1245,7 +1238,6 @@
 | **subdolus** | ADJ | `L067409` | 3 | subdolus 1 | subdolus 1 | subdolus 1 |  |  |  |
 | **subduco** | VERB | `L067412` | 14 | subduco 1 | subduco 3 | subduco 9 | subduco 1 |  |  |
 | **subductio** | NOUN | `L067414` | 1 |  |  | subductio 1 |  |  |  |
-| **subeo** | ADV | `L067427` | 8 |  | subeo 6 |  | subeo 2 |  |  |
 | **subeo** | VERB | `L067427` | 38 | subeo 4 | subeo 9 | subeo 11 | subeo 10 |  | subeo 4 |
 | **suber** | NOUN | `L067428` | 1 |  |  | suber 1 |  |  |  |
 | **Subgruminium** (LX-8, hors Vocabularium) | PROPN | — | 13 |  |  |  |  | Subgruminium 13 |  |
@@ -1267,7 +1259,7 @@
 | **subintro** | VERB | `L067506` | 1 |  |  | subintro 1 |  |  |  |
 | **subintroduco** | VERB | `L067507` | 1 |  |  | subintroduco 1 |  |  |  |
 | **subintroeo** | VERB | `L067508` | 2 |  |  | subintroeo 2 |  |  |  |
-| **subito** | ADV | `L067522` | 49 | subito 4 | subito 6 | subito 31 | subito 4 |  | subito 4 |
+| **subito** | ADV | `L067522` | 57 | subito 4 | subito 6, subeo 6 | subito 31 | subito 4, subeo 2 |  | subito 4 |
 | **subitus** | ADJ | `L067525` | 12 | subitus 9 |  | subitus 2 |  |  | subitus 1 |
 | **subiugale** | NOUN | `L067526` | 1 |  |  | subiugale 1 |  |  |  |
 | **subjungo** | VERB | `L067539` | 34 |  |  |  | subiungo 33 |  | subiungo 1 |
@@ -1530,10 +1522,9 @@
 | **supplementum** | NOUN | `L068826` | 5 |  |  | supplementum 2 | supplementum 2 |  | supplementum 1 |
 | **suppleo** | VERB | `L068827` | 19 |  |  | suppleo 6 | suppleo 10 | suppleo 1 | suppleo 2 |
 | **supplex** | ADJ | `L068831` | 16 | supplex 10 | supplex 4 | supplex 1 |  |  | supplex 1 |
-| **supplex** | ADV | `L068831,L068832` | 1 |  | supplex 1 |  |  |  |  |
 | **supplex** | NOUN | `L068832` | 1 | supplex 1 |  |  |  |  |  |
 | **supplicatio** | NOUN | `L068835` | 4 |  |  | supplicatio 2 | supplicatio 2 |  |  |
-| **suppliciter** | ADV | `L068839` | 5 |  |  | suppliciter 1 | suppliciter 1 |  | suppliciter 3 |
+| **suppliciter** | ADV | `L068839` | 6 |  | supplex 1 | suppliciter 1 | suppliciter 1 |  | suppliciter 3 |
 | **supplicium** | NOUN | `L068840` | 30 | supplicium 9 | supplicium 5 | supplicium 12 | supplicium 1 |  | supplicium 3 |
 | **supplico** | VERB | `L068841` | 4 |  | supplico 1 |  | supplico 1 |  | supplico 2 |
 | **suppono** | VERB | `L068848` | 85 | suppono 1 | suppono 1 | suppono 14 | suppono 62 | suppono 1 | suppono 6 |

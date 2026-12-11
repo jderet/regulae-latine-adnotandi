@@ -1,4 +1,4 @@
-252 entrées.
+251 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -39,12 +39,11 @@
 | **quaestor** | NOUN | `L058955` | 10 |  |  | quaestor 10 |  |  |  |
 | **quaestus** | NOUN | `L058967` | 12 | quaestus 1 | quaestus 1 | quaestus 9 | quaestus 1 |  |  |
 | **qualifico** (LE-7, Du Cange : QUALIFICARE) | VERB | — | 2 |  |  |  |  |  | qualifico 2 |
-| **qualis** | ADV | `L058972` | 1 |  |  |  | qualis 1 |  |  |
 | **qualis** | DET | `L058972` | 259 | qualis 19 | qualis 6 |  | qualis 59 | qualis 161 | qualis 14 |
 | **qualis** | PRON | `L058972` | 38 |  |  | qualis 38 |  |  |  |
 | **qualiscumque** | DET | `L058973` | 10 |  | qualiscumque 1 | qualiscumque 1 | qualiscumque 7 | qualiscumque 1 |  |
 | **qualitas** | NOUN | `L058978` | 130 |  |  | qualitas 2 | qualitas 123 |  | qualitas 5 |
-| **qualiter** | ADV | `L058980` | 70 |  |  | qualiter 6 | qualiter 52 | qualiter 7 | qualiter 5 |
+| **qualiter** | ADV | `L058980` | 71 |  |  | qualiter 6 | qualiter 52, qualis 1 | qualiter 7 | qualiter 5 |
 | **qualiter** | SCONJ | `L058980` | 480 |  |  |  |  | qualiter 479 | qualiter 1 |
 | **qualitercumque** | ADV | `L058982` | 9 |  |  |  | qualitercumque 9 |  |  |
 | **quam** | ADV | `L058984` | 536 | quam 11 | quam 21 | quam 493 | quam 3 |  | quam 8 |

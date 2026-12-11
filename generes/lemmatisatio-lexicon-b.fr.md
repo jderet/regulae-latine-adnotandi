@@ -1,4 +1,4 @@
-394 entrées.
+390 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -36,12 +36,11 @@
 | **Baldus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Baldus 1 |  |
 | **Balearis** | ADJ | `L008293` | 1 |  |  | Balearis 1 |  |  |  |
 | **Baliaris** | ADJ | `L008300` | 1 |  | Baliaris 1 |  |  |  |  |
-| **balineae** | NOUN | `L008301` | 1 |  |  | balineum 1 |  |  |  |
 | **baliscus** | NOUN | `L008306` | 1 |  | baliscus 1 |  |  |  |  |
 | **ballata** (LX-8, hors Vocabularium) | NOUN | — | 7 |  |  |  |  |  | ballata 7 |
 | **ballivus** (LE-7, Du Cange : BALLIVUS) | NOUN | — | 1 |  |  |  | balliuus 1 |  |  |
 | **balneator** | NOUN | `L008335` | 1 |  | balneator 1 |  |  |  |  |
-| **balneum** | NOUN | `L008341` | 18 |  | balneum 7 | balneum 10 |  | balneum 1 |  |
+| **balneum** | NOUN | `L008341` | 19 |  | balneum 7 | balneum 10, balineum 1 |  | balneum 1 |  |
 | **balneus** | NOUN | `L008342` | 1 |  | balneus 1 |  |  |  |  |
 | **balsamo** (LE-7, Du Cange : BALSAMARE) | VERB | — | 1 |  |  |  |  |  | balsamo 1 |
 | **balsamum** | NOUN | `L008352` | 4 | balsamum 1 |  | balsamum 1 | balsamum 2 |  |  |
@@ -123,7 +122,7 @@
 | **Belial** | PROPN | `L008714` | 2 |  |  | Belial 1 | belial 1 |  |  |
 | **Belisarius** | PROPN | `L008723` | 43 |  |  |  |  | Belisarius 43 |  |
 | **bellator** | NOUN | `L008726` | 2 | bellator 1 |  | bellator 1 |  |  |  |
-| **belle** | ADV | `L008731` | 10 |  |  | belle 10 |  |  |  |
+| **belle** | ADV | `L008731` | 11 |  | bellus 1 | belle 10 |  |  |  |
 | **Bellerifonsus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Bellerifonsus 5 |  |
 | **bellicosus** | ADJ | `L008737` | 5 | bellicosus 2 | bellicosus 1 | bellicosus 2 |  |  |  |
 | **bellicus** | ADJ | `L008740` | 14 | bellicus 3 |  | bellicus 8 | bellicus 2 |  | bellicus 1 |
@@ -139,7 +138,6 @@
 | **bellum** | NOUN | `L008767` | 314 | bellum 69 | bellum 43 | bellum 167 | bellum 2 |  | duellum 18, bellum 15 |
 | **bellum** | PROPN | `L008767` | 1 | bellum 1 |  |  |  |  |  |
 | **bellus** | ADJ | `L008769` | 7 |  | bellus 2 | bellus 5 |  |  |  |
-| **bellus** | ADV | `L008769` | 1 |  | bellus 1 |  |  |  |  |
 | **bellus** | PROPN | `L008769` | 1 |  |  |  |  | Bellus 1 |  |
 | **Belnui** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  |  | belnui 2 |
 | **belua** | NOUN | `L008774` | 6 | belua 1 |  | belua 4 |  |  | belua 1 |
@@ -148,7 +146,7 @@
 | **benacius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | benacius 1 |
 | **benaventuratissimo** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | benauenturatissimo 1 |
 | **bene** | ADJ | `L008792` | 1 |  |  |  |  | bene 1 |  |
-| **bene** | ADV | `L008792` | 511 | bene 16 | bene 6, melius 2, bonus 1 | bene 93 | bene 101, melius 7 | bene 159, melius 28 | bene 98 |
+| **bene** | ADV | `L008792` | 515 | bene 16 | bene 6, benus 4, melius 2 | bene 93 | bene 101, melius 7 | bene 159, melius 28 | bene 98 |
 | **bene** | X | `L008792` | 1 |  |  |  |  |  | bene 1 |
 | **benedico** | VERB | `L008796` | 36 |  |  | benedico 28 | benedico 6 |  | benedico 2 |
 | **benedictio** | NOUN | `L008797` | 19 |  |  | benedictio 11 | benedictio 6 |  | benedictio 2 |
@@ -176,7 +174,6 @@
 | **benignus** | ADJ | `L008846` | 9 |  | benignus 1 | benignus 5 | benignus 1 | benignus 1 | benignus 1 |
 | **benignus** | PROPN | `L008846` | 1 |  |  |  |  | Benignus 1 |  |
 | **Bennus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Bennus 1 |  |
-| **Benus** | ADV | `L008851` | 4 |  | benus 4 |  |  |  |  |
 | **beo** | ADJ | `L008852` | 2 |  | beo 2 |  |  |  |  |
 | **beo** | VERB | `L008852` | 1 |  |  |  |  |  | beo 1 |
 | **Berengarius** (LX-8, hors Vocabularium) | PROPN | — | 33 |  |  |  |  | Berengarius 33 |  |
@@ -329,10 +326,9 @@
 | **breviarium** | NOUN | `L009708` | 1 |  |  |  |  | breuiarium 1 |  |
 | **brevio** | VERB | `L009720` | 6 |  |  | brevio 6 |  |  |  |
 | **brevis** | ADJ | `L009721` | 49 | breuis 6 | brevis 7 | brevis 32 | breuis 2 | breuis 1 | breuis 1 |
-| **brevis** | ADV | `L009721,L009722,L009723` | 3 |  | brevis 2 |  | breuis 1 |  |  |
 | **brevis** | NOUN | `L009722,L009723` | 14 |  |  |  | breuis 1 | breuis 13 |  |
 | **brevitas** | NOUN | `L009724` | 10 |  | brevitas 2 | brevitas 6 | breuitas 1 | breuitas 1 |  |
-| **breviter** | ADV | `L009725` | 14 | breuiter 1 |  | breviter 6 |  |  | breuiter 7 |
+| **breviter** | ADV | `L009725` | 17 | breuiter 1 | brevis 2 | breviter 6 | breuis 1 |  | breuiter 7 |
 | **Brisciana** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Brisciana 1 |  |
 | **Britannia** | PROPN | `L009760` | 23 |  |  | Britannia 23 |  |  |  |
 | **Britannicus** | ADJ | `L009764` | 3 | britannicus 1 |  | Britannicus 2 |  |  |  |

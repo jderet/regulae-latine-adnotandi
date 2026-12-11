@@ -1,4 +1,4 @@
-732 entrées.
+728 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -35,10 +35,9 @@
 | **faciebam** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | faciebam 1 |  |  |  |
 | **faciemus** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | faciemus 1 |  |  |  |
 | **facies** | NOUN | `L027571` | 128 | facies 9 | facies 9 | facies 65 | facies 33 |  | facies 12 |
-| **facile** | ADV | `L027573` | 113 | facile 7 | facilis 3 | facile 82 | faciliter 7, facile 7 |  | facile 7 |
+| **facile** | ADV | `L027573` | 127 | facile 7 | facilis 17 | facile 82 | faciliter 7, facile 7 |  | facile 7 |
 | **facili** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  | facili 1 |  |  |
 | **facilis** | ADJ | `L027574` | 83 | facilis 6 | facilis 9 | facilis 20 | facilis 38 |  | facilis 10 |
-| **facilis** | ADV | `L027574` | 14 |  | facilis 14 |  |  |  |  |
 | **facilis** | NOUN | `L027574` | 1 |  |  |  | facilis 1 |  |  |
 | **facilitas** | NOUN | `L027575` | 8 | facilitas 2 | facilitas 1 | facilitas 5 |  |  |  |
 | **faciliter** | ADV | `L027576` | 6 |  |  |  | faciliter 6 |  |  |
@@ -89,10 +88,9 @@
 | **familia** | NOUN | `L027774` | 48 | familia 5 | familia 13 | familia 20 | familia 3 | familia 2 | familia 5 |
 | **familiares** (LE-7, Du Cange : FAMILIARES) | NOUN | — | 1 |  |  | familiares 1 |  |  |  |
 | **familiaris** | ADJ | `L027777` | 22 |  | familiaris 2 | familiaris 14 | familiaris 4 |  | familiaris 2 |
-| **familiaris** | ADV | `L027777,L027778` | 1 |  | familiaris 1 |  |  |  |  |
 | **familiaris** | NOUN | `L027778` | 26 |  | familiaris 1 | familiaris 23 |  |  | familiaris 2 |
 | **familiaritas** | NOUN | `L027779` | 8 |  | familiaritas 1 | familiaritas 7 |  |  |  |
-| **familiariter** | ADV | `L027780` | 5 |  |  | familiariter 3 | familiariter 1 |  | familiariter 1 |
+| **familiariter** | ADV | `L027780` | 6 |  | familiaris 1 | familiariter 3 | familiariter 1 |  | familiariter 1 |
 | **famosus** | ADJ | `L027786` | 2 |  |  |  | famosus 1 |  | famosus 1 |
 | **famulatus** | NOUN | `L027794` | 2 |  |  |  | famulatus 1 |  | famulatus 1 |
 | **famulor** | VERB | `L027798` | 2 |  |  |  | famulor 2 |  |  |
@@ -485,9 +483,9 @@
 | **formido** | VERB | `L029009` | 6 |  |  | formido 4 |  |  | formido 2 |
 | **formidulosus** | ADJ | `L029014` | 2 |  | formidulosus 1 |  |  |  | formidolosus 1 |
 | **formo** | VERB | `L029018` | 97 |  | formo 2 | formo 9 | formo 84 |  | formo 2 |
+| **formose** | ADV | `L029020` | 1 |  | formosus 1 |  |  |  |  |
 | **formositas** | NOUN | `L029021` | 1 |  |  |  | formositas 1 |  |  |
 | **formosus** | ADJ | `L029024` | 13 | formosus 1 | formosus 10 | formosus 1 |  |  | formosus 1 |
-| **formosus** | ADV | `L029024` | 1 |  | formosus 1 |  |  |  |  |
 | **formula** | NOUN | `L029026` | 1 |  |  |  |  |  | formula 1 |
 | **fornax** | NOUN | `L029037` | 7 |  |  | fornax 5 | fornax 2 |  |  |
 | **fornicaria** | NOUN | `L029038` | 1 |  |  | fornicaria 1 |  |  |  |
@@ -505,14 +503,13 @@
 | **forsan** | ADV | `L029057` | 10 | forsan 1 | forsan 1 |  | forsan 1 |  | forsan 7 |
 | **forsitan** | ADV | `L029060` | 24 |  |  | forsitan 8 | forsitan 4 | forsitan 8 | forsitan 4 |
 | **fortasse** | ADV | `L029062` | 31 | fortasse 2 | fortasse 1 | fortasse 21 | fortasse 4 | fortasse 1 | fortasse 2 |
-| **forte** | ADV | `L029065` | 123 | forte 2 |  | forte 47 | forte 59 |  | forte 15 |
+| **forte** | ADV | `L029065` | 124 | forte 2 | fortis 1 | forte 47 | forte 59 |  | forte 15 |
 | **fortifico** | VERB | `L029071` | 2 |  |  |  | fortifico 2 |  |  |
 | **Fortiolus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Fortiolus 2 |  |
 | **fortis** | ADJ | `L029073` | 114 | fortis 24 | fortis 11 | fortis 53 | fortis 24 |  | fortis 2 |
-| **fortis** | ADV | `L029073` | 2 |  | fortis 2 |  |  |  |  |
 | **fortis** | NOUN | `L029073` | 3 |  |  |  | fortis 3 |  |  |
 | **fortis** | PROPN | `L029073` | 1 |  |  |  |  | Fortis 1 |  |
-| **fortiter** | ADV | `L029075` | 35 | fortiter 1 |  | fortiter 15 | fortiter 19 |  |  |
+| **fortiter** | ADV | `L029075` | 36 | fortiter 1 | fortis 1 | fortiter 15 | fortiter 19 |  |  |
 | **fortitudo** | NOUN | `L029076` | 32 | fortitudo 1 | fortitudo 2 | fortitudo 13 | fortitudo 16 |  |  |
 | **fortuito** | ADV | `L029080` | 5 | fortuito 1 |  | fortuito 2 | fortuito 2 |  |  |
 | **fortuitus** | ADJ | `L029082` | 31 | fortuitus 3 | fortuitus 1 |  | fortuitus 26 |  | fortuitus 1 |
@@ -575,10 +572,9 @@
 | **freno** | VERB | `L029234` | 2 | freno 2 |  |  |  |  |  |
 | **frenum** | NOUN | `L029238` | 9 | frenum 3 | frenum 3 | frenum 2 |  |  | frenum 1 |
 | **frequens** | ADJ | `L029240` | 22 | frequens 4 | frequens 4 | frequens 12 | frequens 1 |  | frequens 1 |
-| **frequens** | ADV | `L029240` | 3 |  | frequens 3 |  |  |  |  |
 | **frequens** | VERB | `L029240` | 1 |  |  |  |  |  | frequens 1 |
 | **frequentatio** | NOUN | `L029243` | 1 |  |  |  | frequentatio 1 |  |  |
-| **frequenter** | ADV | `L029250` | 39 |  |  | frequenter 11 | frequenter 25 |  | frequenter 3 |
+| **frequenter** | ADV | `L029250` | 42 |  | frequens 3 | frequenter 11 | frequenter 25 |  | frequenter 3 |
 | **frequentia** | NOUN | `L029251` | 9 |  | frequentia 3 | frequentia 6 |  |  |  |
 | **frequento** | VERB | `L029253` | 10 | frequento 1 | frequento 2 | frequento 4 | frequento 1 |  | frequento 2 |
 | **fretum** | NOUN | `L029259` | 28 | fretum 20 |  | fretum 8 |  |  |  |

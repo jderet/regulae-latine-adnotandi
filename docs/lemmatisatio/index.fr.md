@@ -26,6 +26,7 @@ Elle repose sur trois choses :
 | [Segmentation](segmentatio.md) | LT-1 à LT-7 | enclitiques, prodélision, soudures, tmèse |
 | [Homonymes](homonyma.md) | LH-1 à LH-6 | catégorie, flexion, sens |
 | [Hors lexique](extra.md) | LE-1 à LE-8 | grec, abréviations, latin tardif, Du Cange |
+| [Lemmes traités dans l'article d'un autre](subordinata.md) | LD-1 à LD-8 | sous-lemmes des dictionnaires : adverbes, participes, substantivés, dérivés de noms propres |
 | [Désaccords entre treebanks](dissensus.md) | — | 726 formes tranchées |
 | [Lexique de référence](lexicon/index.md) | — | lemmes des treebanks, graphies, homonymes (tables générées) |
 
@@ -49,5 +50,9 @@ Points que les décisions d'adnotationes-latinae ne tranchaient pas, arrêtés p
 2. **Pronom ou déterminant** : *aliqui* et *qui* avec un nom, *aliquis* et *quis* seuls (LP-5), selon l'usage majoritaire des treebanks.
 3. **Du Cange** : consulté pour les mots absents du Vocabularium (LE-7), à la demande de Jules Deret ; il atteste le mot (`DuCange=`) sans changer la forme de citation.
 4. **Homonymes indécidables** : plus bas numéro du Vocabularium, avec `Doute=homonyme` (LH-6).
-5. ***nos*, *vos*** : lemmes distincts de *ego* et *tu* (LP-2), tranché selon l'état de l'art : cinq treebanks sur six et le Lewis & Short, contre UDante seul.
+5. ***nos*, *vos*** : lemmes distincts de *ego* et *tu* (LP-2), tranché selon l'état de l'art : cinq treebanks sur six et le Vocabularium, contre UDante seul. Le Lewis & Short a un article *nos*, mais traite *vos* dans l'article *tu* (« v. tu »). *vos* est un lemme par LD-1, comme tout mot défini dans l'article d'un autre.
 6. **Peuples** : singulier de la liste `renvois.tsv` (LS-4), tranché selon l'état de l'art : usage de CIRCSE et de LLCT, et décision 67 d'adnotationes-latinae, contre PROIEL seul.
+7. **Mots définis dans l'article d'un autre** : lemmes à part entière s'ils sont un autre mot que celui de l'article, formes de ce mot sinon (LD-1 à LD-8). La question a été instruite par l'état de l'art et des mesures sur le Vocabularium et les treebanks ([chapitre](subordinata.md)). Trois défauts du générateur ont été corrigés en chemin :
+    - un adverbe que le treebank rattache à son adjectif reçoit son propre lemme (LA-2, 295 mots) ;
+    - entre homonymes, le genre du mot passe avant le numéro (LH-3 : *generis* ⇒ *genus* « race », et non « genou ») ;
+    - un superlatif que le Vocabularium donne en lemme est rattaché à son positif (LJ-3 : *novissimus* ⇒ *novus*).

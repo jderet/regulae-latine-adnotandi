@@ -1,4 +1,4 @@
-1947 entrées.
+1936 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -333,7 +333,7 @@
 | **Castaneolum** (LX-8, hors Vocabularium) | PROPN | — | 10 |  |  |  |  | Castaneolum 10 |  |
 | **Castanetulum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Castanetulum 1 |  |
 | **castanetum** | NOUN | `L012003` | 10 |  |  |  |  | castanetum 10 |  |
-| **caste** | ADV | `L012005` | 5 |  |  |  |  | caste 5 |  |
+| **caste** | ADV | `L012005` | 6 |  | castus 1 |  |  | caste 5 |  |
 | **Castella** (LE-7, Du Cange : CASTELLA) | PROPN | — | 1 |  |  |  |  |  | castella 1 |
 | **castellanus** | ADJ | `L012008` | 1 |  |  |  |  |  | castellanus 1 |
 | **Castellio** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Castellio 3 |  |
@@ -352,7 +352,6 @@
 | **castrum** | NOUN | `L012059` | 9 |  | castrum 8 |  |  |  | castrum 1 |
 | **castrum** | PROPN | `L012059` | 1 |  |  |  |  | Castrum 1 |  |
 | **castus** | ADJ | `L012066` | 11 | castus 5 | castus 1 | castus 2 |  | castus 3 |  |
-| **castus** | ADV | `L012066,L012067` | 1 |  | castus 1 |  |  |  |  |
 | **casualis** | ADJ | `L012070` | 28 |  |  |  | casualis 28 |  |  |
 | **casualis** | NOUN | `L012070` | 1 |  |  |  | casualis 1 |  |  |
 | **casualiter** | ADV | `L012071` | 12 |  |  |  | casualiter 11 |  | casualiter 1 |
@@ -440,9 +439,9 @@
 | **celebritas** | NOUN | `L012506` | 7 |  |  | celebritas 4 | celebritas 2 |  | celebritas 1 |
 | **celebro** | VERB | `L012508` | 26 | celebro 5 | celebro 4 | celebro 5 | celebro 11 |  | celebro 1 |
 | **celer** | ADJ | `L012519` | 12 | celer 6 | celer 2 | celer 4 |  |  |  |
-| **celer** | ADV | `L012519` | 2 |  | celer 2 |  |  |  |  |
+| **celere** | ADV | `L012522` | 1 |  | celer 1 |  |  |  |  |
 | **celeritas** | NOUN | `L012527` | 24 |  | celeritas 1 | celeritas 20 | celeritas 1 |  | celeritas 2 |
-| **celeriter** | ADV | `L012528` | 46 |  |  | celeriter 44 |  | celeriter 1 | celeriter 1 |
+| **celeriter** | ADV | `L012528` | 47 |  | celer 1 | celeriter 44 |  | celeriter 1 | celeriter 1 |
 | **celestis** (LX-8, hors Vocabularium) | ADJ | — | 17 |  |  |  |  |  | celestis 17 |
 | **cella** | NOUN | `L012543` | 10 |  | cella 2 | cella 8 |  |  |  |
 | **cella** | PROPN | `L012543` | 3 |  |  |  |  | Cella 3 |  |
@@ -520,7 +519,7 @@
 | **certatim** | ADV | `L012976` | 1 |  | certatim 1 |  |  |  |  |
 | **certatio** | NOUN | `L012977` | 1 |  | certatio 1 |  |  |  |  |
 | **certe** | ADJ | `L012982` | 1 |  |  |  |  | certe 1 |  |
-| **certe** | ADV | `L012982` | 52 | certe 2 |  | certe 43 | certe 2 | certe 4 | certe 1 |
+| **certe** | ADV | `L012982` | 63 | certe 2 | certus 10 | certe 43 | certe 2, certus 1 | certe 4 | certe 1 |
 | **certificatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | certificatio 1 |  |  |
 | **certifico** | VERB | `L012984` | 2 |  |  |  | certifico 2 |  |  |
 | **certitudinaliter** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  | certitudinaliter 1 |  |  |
@@ -529,7 +528,6 @@
 | **certo** | VERB | `L012992` | 17 | certo 2 | certo 3 | certo 4 | certo 2 | certo 2 | certo 4 |
 | **certum** | NOUN | `L012995,L012996` | 3 | certum 3 |  |  |  |  |  |
 | **certus** | ADJ | `L012997` | 204 | certus 25 | certus 12 | certus 91 | certus 65 | certus 3 | certus 8 |
-| **certus** | ADV | `L012997` | 11 |  | certus 10 |  | certus 1 |  |  |
 | **certus** | NOUN | `L012997` | 2 |  |  |  | certus 2 |  |  |
 | **cerva** | NOUN | `L012998` | 2 | cerua 1 | cerva 1 |  |  |  |  |
 | **cervical** | NOUN | `L013004` | 1 |  |  | cervical 1 |  |  |  |
@@ -544,10 +542,9 @@
 | **ceter** (LX-8, hors Vocabularium) | ADV | — | 1 |  | ceter 1 |  |  |  |  |
 | **ceteri** (LX-8, hors Vocabularium) | NOUN | — | 2 | ceteri 2 |  |  |  |  |  |
 | **ceteroqui** | ADV | `L013059` | 1 |  |  | ceteroqui 1 |  |  |  |
-| **ceterum** | ADV | `L013061` | 14 | ceterum 7 | ceterum 6 |  | ceterum 1 |  |  |
+| **ceterum** | ADV | `L013061` | 15 | ceterum 7 | ceterum 6, ceterus 1 |  | ceterum 1 |  |  |
 | **ceterum** | NOUN | `L013061` | 4 |  | ceterum 3 | ceterum 1 |  |  |  |
 | **ceterus** | ADJ | `L013062` | 132 | ceterus 3 |  | ceterus 129 |  |  |  |
-| **ceterus** | ADV | `L013062` | 1 |  | ceterus 1 |  |  |  |  |
 | **ceterus** | DET | `L013062` | 100 | ceterus 16 | ceterus 20 |  | ceterus 47 | ceterus 10 | ceterus 7 |
 | **Cethegus** | PROPN | `L013063` | 6 |  | Cethegus 6 |  |  |  |  |
 | **cetus** | NOUN | `L013072` | 1 |  |  | cetus 1 |  |  |  |
@@ -645,7 +642,6 @@
 | **ciconia** | NOUN | `L013669` | 3 |  | ciconia 3 |  |  |  |  |
 | **Ciculus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Ciculus 2 |  |
 | **cielo** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | cielo 2 |
-| **cieo** | ADV | `L013684` | 4 |  | cieo 4 |  |  |  |  |
 | **cieo** | VERB | `L013684` | 9 | cieo 5 | cieo 2 |  |  |  | cieo 2 |
 | **Cieppetum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cieppetum 1 |  |
 | **Cilianus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cilianus 1 |  |
@@ -751,7 +747,7 @@
 | **cithara** | NOUN | `L014303` | 7 | cithara 1 | cithara 1 | cithara 4 |  |  | cithara 1 |
 | **citharizo** | VERB | `L014307` | 2 |  |  | citharizo 2 |  |  |  |
 | **citharoedus** | NOUN | `L014310` | 4 |  | citharoedus 1 | citharoedus 2 |  |  | citharoedus 1 |
-| **cito** | ADV | `L014321` | 59 | cito 5 | cito 8, cieo 1 | cito 41 | cito 2 |  | cito 2 |
+| **cito** | ADV | `L014321` | 63 | cito 5 | cito 8, cieo 5 | cito 41 | cito 2 |  | cito 2 |
 | **cito** | VERB | `L014322` | 5 | cito 1 |  | cito 3 | cito 1 |  |  |
 | **citra** | ADP | `L014326` | 11 | citra 2 |  | citra 5 |  |  | citra 4 |
 | **citrago** | NOUN | `L014327` | 1 |  |  | citreago 1 |  |  |  |
@@ -1358,9 +1354,9 @@
 | **consepelio** | VERB | `L017124` | 1 |  |  | consepelio 1 |  |  |  |
 | **consequens** | ADJ | `L017127` | 1 |  |  | consequens 1 |  |  |  |
 | **consequens** | ADV | `L017127,L017128` | 2 |  |  |  | consequens 2 |  |  |
-| **consequenter** | ADV | `L017129` | 10 |  |  |  | consequenter 9 |  | consequenter 1 |
+| **consequenter** | ADV | `L017129` | 11 |  |  |  | consequenter 9, consequor 1 |  | consequenter 1 |
 | **consequentia** | NOUN | `L017130` | 14 |  |  |  | consequentia 3 |  | consequentia 11 |
-| **consequor** | ADV | `L017132` | 3 |  |  |  | consequor 3 |  |  |
+| **consequor** | ADV | `L017132` | 2 |  |  |  | consequor 2 |  |  |
 | **consequor** | VERB | `L017132` | 637 | consequor 1 | consequor 2 | consequor 45 | consequor 525 | consequor 1 | consequor 63 |
 | **consero** | VERB | `L017135,L017136` | 12 | consero 3 | consero 1 | consero 7 |  |  | consero 1 |
 | **conservatio** | NOUN | `L017143` | 49 |  |  | conservatio 2 | conseruatio 47 |  |  |
@@ -1413,7 +1409,7 @@
 | **conspiro** | VERB | `L017290,L017291` | 4 |  |  | conspiro 2 |  |  | conspiro 2 |
 | **conspuo** | VERB | `L017303` | 4 |  |  | conspuo 4 |  |  |  |
 | **constans** | ADJ | `L017311` | 5 |  |  | constans 5 |  |  |  |
-| **constanter** | ADV | `L017312` | 10 |  |  | constanter 9 | constanter 1 |  |  |
+| **constanter** | ADV | `L017312` | 11 |  | consto 1 | constanter 9 | constanter 1 |  |  |
 | **constantia** | NOUN | `L017315` | 23 | constantia 2 | constantia 1 | constantia 18 | constantia 1 |  | constantia 1 |
 | **Constantinopolis** | NOUN | `L017322` | 1 |  |  |  | constantinopolis 1 |  |  |
 | **Constantinopolis** | PROPN | `L017322` | 1 |  |  |  |  |  | constantinopolis 1 |
@@ -1425,7 +1421,6 @@
 | **constitutio** | NOUN | `L017340` | 23 |  |  | constitutio 6 | constitutio 16 | constitutio 1 |  |
 | **constitutivus** | ADJ | `L017342` | 7 |  |  |  | constitutiuus 6 |  | constitutiuus 1 |
 | **constitutum** | NOUN | `L017346` | 27 |  | constitutum 1 |  |  | constitutum 26 |  |
-| **consto** | ADV | `L017351` | 1 |  | consto 1 |  |  |  |  |
 | **consto** | VERB | `L017351` | 147 | consto 3 | consto 7 | consto 30 | consto 68 | consto 27 | consto 12 |
 | **constrictio** | NOUN | `L017357` | 2 |  |  |  | constrictio 2 |  |  |
 | **constringo** | VERB | `L017364` | 4 |  | constringo 1 | constringo 2 |  | constringo 1 |  |
@@ -1497,13 +1492,11 @@
 | **contiguitas** (LE-7, Du Cange : CONTIGUITAS) | NOUN | — | 1 |  |  |  |  |  | contiguitas 1 |
 | **continens** | ADJ | `L017581` | 2 |  |  | continens 2 |  |  |  |
 | **continens** | NOUN | `L017582,L017583` | 7 |  |  | continens 7 |  |  |  |
-| **continenter** | ADV | `L017584` | 3 |  |  | continenter 3 |  |  |  |
+| **continenter** | ADV | `L017584` | 4 |  | contineo 1 | continenter 3 |  |  |  |
 | **continentia** | NOUN | `L017585,L017586` | 28 |  |  | continentia 2 | continentia 24 | continentia 2 |  |
-| **contineo** | ADV | `L017588` | 1 |  | contineo 1 |  |  |  |  |
 | **contineo** | VERB | `L017588` | 241 | contineo 2 | contineo 12 | contineo 37 | contineo 123 | contineo 48 | contineo 19 |
-| **contingenter** | ADV | `L017589` | 10 |  |  |  | contingenter 10 |  |  |
+| **contingenter** | ADV | `L017589` | 12 |  |  |  | contingenter 10, contingo 2 |  |  |
 | **contingentia** | NOUN | `L017590` | 20 |  |  |  | contingentia 20 |  |  |
-| **contingo** | ADV | `L017591,L017592` | 2 |  |  |  | contingo 2 |  |  |
 | **contingo** | VERB | `L017591,L017592` | 341 | contingo 7 | contingo 7 | contingo 22 | contingo 279 | contingo 4 | contingo 22 |
 | **continuatio** | NOUN | `L017597` | 27 |  |  | continuatio 1 | continuatio 26 |  |  |
 | **continue** | ADV | `L017600` | 18 |  |  | continue 1 | continue 16 |  | continue 1 |
@@ -1542,9 +1535,8 @@
 | **controversia** | NOUN | `L017711` | 10 |  | controversia 1 | controversia 9 |  |  |  |
 | **contubernalis** | NOUN | `L017721` | 3 |  | contubernalis 3 |  |  |  |  |
 | **contubernium** | NOUN | `L017722` | 3 |  | contubernium 2 | contubernium 1 |  |  |  |
-| **contumaciter** | ADV | `L017727` | 1 |  |  | contumaciter 1 |  |  |  |
+| **contumaciter** | ADV | `L017727` | 2 |  | contumax 1 | contumaciter 1 |  |  |  |
 | **contumax** | ADJ | `L017729` | 2 | contumax 1 |  |  |  |  | contumax 1 |
-| **contumax** | ADV | `L017729` | 1 |  | contumax 1 |  |  |  |  |
 | **contumelia** | NOUN | `L017731` | 27 |  | contumelia 2 | contumelia 23 | contumelia 2 |  |  |
 | **contumeliose** | ADV | `L017734` | 2 |  |  | contumeliose 2 |  |  |  |
 | **contundo** | VERB | `L017738` | 5 |  | contundo 2 | contundo 3 |  |  |  |
@@ -1726,10 +1718,9 @@
 | **creatrix** | NOUN | `L018607` | 2 |  |  |  | creatrix 2 |  |  |
 | **creatura** | NOUN | `L018608` | 588 |  |  | creatura 18 | creatura 569 |  | creatura 1 |
 | **creber** | ADJ | `L018611` | 19 | creber 5 | creber 1 | creber 13 |  |  |  |
-| **creber** | ADV | `L018611` | 1 |  | creber 1 |  |  |  |  |
 | **crebresco** | VERB | `L018617` | 1 |  |  |  |  |  | crebresco 1 |
 | **crebritas** | NOUN | `L018621` | 1 |  |  | crebritas 1 |  |  |  |
-| **crebro** | ADV | `L018624` | 7 |  |  | crebro 7 |  |  |  |
+| **crebro** | ADV | `L018624` | 8 |  | creber 1 | crebro 7 |  |  |  |
 | **credibilis** | ADJ | `L018627` | 4 | credibilis 1 |  | credibilis 2 |  |  | credibilis 1 |
 | **creditor** | NOUN | `L018633` | 7 |  | creditor 1 | creditor 5 | creditor 1 |  |  |
 | **credo** | VERB | `L018636` | 498 | credo 27 | credo 21 | credo 298 | credo 105 | credo 19 | credo 28 |
@@ -1861,12 +1852,11 @@
 | **Cunius** (LE-7, Du Cange : CUNIUS) | PROPN | — | 2 |  |  |  |  | Cunius 2 |  |
 | **Cunulus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Cunulus 3 |  |
 | **cupa** | NOUN | `L019273,L019274,L019275` | 6 |  | cupa 1 | cupa 5 |  |  |  |
-| **cupide** | ADV | `L019281` | 5 |  |  | cupide 5 |  |  |  |
+| **cupide** | ADV | `L019281` | 6 |  | cupidus 1 | cupide 5 |  |  |  |
 | **cupiditas** | NOUN | `L019284` | 51 | cupiditas 2 | cupiditas 3 | cupiditas 26 |  |  | cupiditas 20 |
 | **Cupido** | PROPN | `L019285` | 1 | cupido 1 |  |  |  |  |  |
 | **cupido** | NOUN | `L019286` | 10 | cupido 2 | cupido 3 | cupido 1 |  |  | cupido 4 |
 | **cupidus** | ADJ | `L019287` | 19 |  | cupidus 6 | cupidus 12 | cupidus 1 |  |  |
-| **cupidus** | ADV | `L019287` | 1 |  | cupidus 1 |  |  |  |  |
 | **cupio** | VERB | `L019291` | 82 | cupio 18 | cupio 11 | cupio 41 | cupio 3 | cupio 4 | cupio 5 |
 | **cupressus** | NOUN | `L019311` | 3 | cupressus 1 |  | cupressus 2 |  |  |  |
 | **cuprinus** | ADJ | `L019312` | 1 |  |  | cuprinus 1 |  |  |  |
@@ -1884,12 +1874,11 @@
 | **Curianus** | ADJ | `L019355` | 1 |  |  | Curianus 1 |  |  |  |
 | **curiatus** | ADJ | `L019360` | 3 |  |  | curiatus 2 |  |  | curiatius 1 |
 | **Curio** | PROPN | `L019368` | 25 |  |  | Curio 24 |  |  | curio 1 |
-| **curiose** | ADV | `L019377` | 1 |  |  | curiose 1 |  |  |  |
+| **curiose** | ADV | `L019377` | 2 |  | curiosus 1 | curiose 1 |  |  |  |
 | **curiositas** | NOUN | `L019378` | 1 |  |  | curiositas 1 |  |  |  |
 | **Curiosolis** | NOUN | `L019379` | 1 |  |  | Coriosolites 1 |  |  |  |
 | **Curiosolis** | PROPN | `L019379` | 1 |  |  | Coriosolites 1 |  |  |  |
 | **curiosus** | ADJ | `L019381` | 6 |  | curiosus 1 | curiosus 5 |  |  |  |
-| **curiosus** | ADV | `L019381,L019382` | 1 |  | curiosus 1 |  |  |  |  |
 | **Curius** | PROPN | `L019388` | 4 |  | Curius 2 | Curius 2 |  |  |  |
 | **curius** | ADJ | `L019389` | 1 |  |  | Curius 1 |  |  |  |
 | **curo** | VERB | `L019393` | 161 | curo 1 | curo 6 | curo 121 | curo 25 |  | curo 8 |

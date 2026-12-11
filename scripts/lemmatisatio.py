@@ -88,7 +88,35 @@ DEGRES_ADJ = {  # LJ-3 : degrés supplétifs ou à positif rare
     "prior": "prior", "primus": "primus", "ulterior": "ulterior", "ultimus": "ultimus",
     "interior": "interior", "intimus": "intimus", "citerior": "citerior", "citimus": "citerior",
     "deterior": "deterior", "deterrimus": "deterior", "ocior": "ocior", "potior": "potior", "potissimus": "potior",
+    "nequior": "nequam", "nequissimus": "nequam", "divitior": "dives", "divitissimus": "dives",
+    "ditior": "dives", "ditissimus": "dives", "anterior": "anterior",
 }
+
+
+def positif_adj(V, k):
+    """LJ-3 : positif d'un comparatif ou d'un superlatif régulier (-ior, -issimus, -errimus, -illimus),
+    s'il est au Vocabularium comme adjectif."""
+    m = re.fullmatch(r"(.+?)(ior|issimus|issumus|errimus|illimus)", k)
+    if not m:
+        return None
+    st, fin = m.groups()
+    if fin == "errimus":
+        st += "er"
+    elif fin == "illimus":
+        st += "il"
+    cands = [st + "us", st + "is", st, st + "er", st + "e"]
+    if st.endswith("nt"):
+        cands.append(st[:-1] + "s")
+    if st.endswith("c"):
+        cands.append(st[:-1] + "x")
+    if st.endswith("g"):
+        cands.append(st[:-1] + "x")
+    for c in cands:
+        for _, j in V.par_cle.get(c, []):
+            r = V.L[j]
+            if (r["upos"] or "").split(",")[0] == "ADJ" and r["entree"] == "lemme":
+                return j
+    return None
 FERMES = {  # LP, LI : lemmes normalisés (clé → lemme publié)
     "se": "sui", "sese": "sui", "sibi": "sui", "sui": "sui",
     "ac": "atque", "nec": "neque", "neque": "neque", "atque": "atque",
@@ -161,8 +189,9 @@ class Vocabularium:
                 return cible[0]
         return i
 
-    def chercher(self, lemme, upos):
-        """Entrée du Vocabularium pour un lemme de treebank et son UPOS (LX-4 à LX-6)."""
+    def chercher(self, lemme, upos, genre=None):
+        """Entrée du Vocabularium pour un lemme de treebank et son UPOS (LX-4 à LX-6) ;
+        entre homonymes, le genre du mot (LH-3) passe avant le numéro."""
         cands = self.par_cle.get(cle(lemme), [])
         if not cands:
             return None
@@ -176,7 +205,8 @@ class Vocabularium:
             propre = (r["propre"] == "oui") != (upos == "PROPN")
             exact = 0 if r["upos"].split(",")[0] == upos else 1
             h = int(r["homonyme"] or 0)
-            cle_tri = (compat, rang, propre, exact, h)
+            g_ok = 0 if not genre or not r["genre"] or genre in r["genre"].split() else 1
+            cle_tri = (compat, rang, propre, exact, g_ok, h)
             if i not in vus or cle_tri < vus[i]:
                 vus[i] = cle_tri
         if not vus:
@@ -229,7 +259,51 @@ class DuCange:
 DC = None
 
 
-def normatif(V, lemme, forme, upos):
+DEGRE_ADV_FIN = ("issime", "issume", "errime", "illime", "ius")
+
+
+def adverbe(V, i, kf):
+    """LA-2 : adverbe propre d'un mot ADV que le treebank rattache à un adjectif ou à un verbe :
+    l'entrée d'adverbe de même graphie ; pour un degré (-ius, -issime), l'adverbe au positif
+    tiré de la base (-e, -ter, -iter, -nter, -o), pris au Vocabularium."""
+    def adv(k):
+        for _, j in V.par_cle.get(k, []):
+            r = V.L[j]
+            if (r["upos"] or "").split(",")[0] == "ADV" and r["entree"] in ("lemme", "locution"):
+                return j
+        return None
+    j = adv(kf)
+    if j:
+        return j
+    if not kf.endswith(DEGRE_ADV_FIN):
+        return None
+    for k in positifs_adv(kf, cle(V.L[i]["lemme"]) if i else None):
+        if adv(k):
+            return adv(k)
+    return None
+
+
+def positifs_adv(kf, base=None):
+    """Positifs candidats d'un adverbe au comparatif ou au superlatif (LA-4) : radical du degré,
+    puis base adjectivale, avec -e, -iter, -ter, -er (radical en -nt), -o."""
+    st = re.sub(r"(issime|issume|errime|illime|ius)$", "", kf)
+    if kf.endswith(("errime",)):
+        st += "er"
+    if kf.endswith("illime"):
+        st += "il"
+    c = [st + "e", st + "iter", st + "ter", st + "er" if st.endswith("nt") else None, st + "o"]
+    if base:
+        b = re.sub(r"(us|um|is|e|o)$", "", base)
+        c += [b + "e", b + "iter", b + "ter", base + "iter", base[:-1] + "ter" if base.endswith("ns") else None,
+              base[:-1] + "citer" if base.endswith("x") else None, b + "o"]
+    vus = []
+    for k in c:
+        if k and k not in vus:
+            vus.append(k)
+    return vus
+
+
+def normatif(V, lemme, forme, upos, genre=None):
     """Lemme normatif et identifiant pour un mot de treebank. Rend (lemme, id ou '', règle)."""
     k, kf, g = cle(lemme), cle(forme), groupe(upos)
     if upos == "PUNCT":
@@ -254,6 +328,10 @@ def normatif(V, lemme, forme, upos):
         lem = DEGRES_ADJ[k]
         i = V.chercher(lem, "ADJ")
         return (V.L[i]["lemme"] if i else lem), i or "", "LJ-3"
+    if g == "A" and upos != "DET" and k not in DEGRES_ADJ:
+        j = positif_adj(V, k)
+        if j:
+            return V.L[j]["lemme"], j, "LJ-3"
     if k in FERMES or (g == "I" and kf in FERMES):
         lem = FERMES[k] if k in FERMES else FERMES[kf]
         i = V.chercher(lem, upos)
@@ -261,12 +339,21 @@ def normatif(V, lemme, forme, upos):
     if upos == "NOUN" and forme[:1].isupper() and cle(lemme) in V.cles_peuples:
         upos = "PROPN"   # LS-4 : un peuple est PROPN, même si le treebank le met en NOUN (CIRCSE)
         lemme = V.cles_peuples[cle(lemme)]
-    i = V.chercher(lemme, upos)
+    i = V.chercher(lemme, upos, genre)
+    if i and upos == "ADV" and kf != k and groupe(V.L[i]["upos"]) in ("A", "V", "N"):
+        j = adverbe(V, i, kf)      # LA-2 : l'adverbe n'est jamais rattaché à sa base
+        if j:
+            return V.L[j]["lemme"], j, "LA-2"
     if i:
         lem = V.L[i]["lemme"]
         if lem in V.peuples:
             return V.peuples[lem], i, "LS-4"
         return lem, i, "LX-4"
+    if upos == "ADV" and kf.endswith(DEGRE_ADV_FIN):
+        for kk in positifs_adv(kf):
+            for _, j in V.par_cle.get(kk, []):
+                if (V.L[j]["upos"] or "").split(",")[0] == "ADV" and V.L[j]["entree"] in ("lemme", "locution"):
+                    return V.L[j]["lemme"], j, "LA-4"
     construit = construire(lemme, upos)
     if DC is not None:
         dc = DC.chercher(construit, upos)
@@ -299,6 +386,10 @@ def construire(lemme, upos):
     return r[:1].upper() + r[1:] if upos == "PROPN" else r
 
 
+GENRES = collections.defaultdict(collections.Counter)   # (forme, upos, lemme) -> Gender
+PARTICIPES = collections.defaultdict(collections.Counter)  # tb -> (forme, upos, lemme) -> mots VerbForm=Part
+
+
 def lire_treebanks():
     data = collections.defaultdict(collections.Counter)
     for d in sorted(glob.glob(os.path.join(UD, "UD_Latin-*"))):
@@ -312,6 +403,11 @@ def lire_treebanks():
                     if "-" in t[0] or "." in t[0] or t[3] == "PUNCT" or t[2] == "_":
                         continue
                     data[tb][(t[1], t[3], t[2])] += 1
+                    g = re.search(r"Gender=([A-Za-z]+)(?:\||$)", t[5])
+                    if g:
+                        GENRES[(t[1], t[3], t[2])][g.group(1)] += 1
+                    if "VerbForm=Part" in t[5]:
+                        PARTICIPES[tb][(t[1], t[3], t[2])] += 1
     return data
 
 
@@ -356,7 +452,8 @@ def main():
         for (forme, upos, lemme), n in data[tb].items():
             cle_c = (lemme, forme if forme[:1].isupper() else forme.lower(), upos)
             if cle_c not in cache:
-                cache[cle_c] = normatif(V, lemme, forme, upos)
+                gs = GENRES.get((forme, upos, lemme))
+                cache[cle_c] = normatif(V, lemme, forme, upos, gs.most_common(1)[0][0] if gs else None)
             lem, i, regle = cache[cle_c]
             m = mesures[tb]
             m["mots"] += n
@@ -499,11 +596,143 @@ def main():
         out = ["| Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |", "|---|---:|---|---|---|---|---|"]
         ecrire(f"lemmatisatio-homonyma-{L}.fr.md", f"{len(rows)} lemmes.\n\n" + "\n".join(out + [r[3] for r in rows]))
 
+    # 7. Lemmes traités dans l'article d'un autre (sous-lemmes du Lewis & Short).
+    subordinata(V, data, tbs, cache)
+
     print(f"Du Cange : {DC.n} vedettes")
     print(f"Vocabularium : {len(V.L)} lemmes, {len(V.renvois)} renvois, {n_groupes} groupes d'homonymes")
     print("Règles appliquées :", dict(regles.most_common()))
     for tb in tbs:
         print(tb, dict(mesures[tb]))
+
+
+CLASSES_SUB = [  # (UPOS du sous-lemme, UPOS de l'article) -> classe
+    (("ADV", "ADJ"), "adverbe tiré d'un adjectif", "*acerbe* < *acerbus*, *absurde* < *absurdus*, *similiter* < *similis*"),
+    (("ADV", "VERB"), "adverbe tiré d'un participe", "*docte* < *doceo*, *absolute* < *absolvo*"),
+    (("ADJ", "VERB"), "participe-adjectif", "*abditus* < *abdo*, *praedictus* < *praedico*"),
+    (("NOUN", "ADJ"), "adjectif substantivé", "*bonum* < *bonus*, *abortivum* < *abortivus*"),
+    (("NOUN", "VERB"), "participe ou gérondif substantivé", "*acceptum* < *accipio*"),
+    (("NOUN", "NOUN"), "nom dérivé d'un nom", "*abbatissa* < *abbas*"),
+    (("ADJp", "PROPNp"), "adjectif tiré d'un nom propre", "*Romanus* < *Roma*"),
+    (("PROPNp", "PROPNp"), "nom propre tiré d'un nom propre", "*Abantiades* < *Abas*"),
+]
+
+
+def subordinata(V, data, tbs, cache):
+    """Mesures du chapitre « Lemmes traités dans l'article d'un autre » (LD)."""
+    def nb(n):
+        return f"{n:,}".replace(",", "\u202f")
+    princ, ved, par_unite = {}, {}, collections.defaultdict(list)
+    gaff_sub = 0
+    with open(os.path.join(VOC, "vedettes.tsv"), encoding="utf8") as f:
+        lignes = [l for l in f if not l.startswith("#")]
+    for r in csv.DictReader(lignes, delimiter="\t"):
+        if r["role"] != "principale" or r["id"] not in V.L:
+            continue
+        if r["dico"] == "ls":
+            princ[r["id"]] = r["unite"]
+            ved[r["id"]] = r["vedette"]
+            par_unite[r["unite"]].append(r["id"])
+        elif r["dico"] == "gaffiot" and "." in r["unite"]:
+            gaff_sub += 1
+    lemmes = [i for i, r in V.L.items() if r["entree"] in ("lemme", "locution", "degré")]
+    def ailleurs(i):
+        """Mot défini dans l'article d'un autre sans sous-lemme : la vedette principale est celle d'un autre lemme."""
+        kv = cle(ved[i])
+        return kv != cle(V.L[i]["lemme"]) and any(cle(V.L[j]["lemme"]) == kv for j in par_unite[princ[i]] if j != i)
+    art = [i for i in lemmes if i in princ and "." not in princ[i] and not ailleurs(i)]
+    sub_s = [i for i in lemmes if i in princ and "." in princ[i]]
+    sub_r = [i for i in lemmes if i in princ and "." not in princ[i] and ailleurs(i)]
+    sub = sub_s + sub_r
+    hors_ls = [i for i in lemmes if i not in princ]
+
+    def u(r):
+        return (r["upos"] or "?").split(",")[0] + ("p" if r["propre"] == "oui" else "")
+
+    def tete(i):
+        cands = [j for j in par_unite.get(princ[i].split(".")[0], []) if j != i]
+        if not cands:
+            return None
+        k = cle(V.L[i]["lemme"])
+        def pref(j):
+            kj = cle(V.L[j]["lemme"])
+            n = 0
+            while n < min(len(k), len(kj)) and k[n] == kj[n]:
+                n += 1
+            propre_art = cle(ved[j]) == cle(V.L[j]["lemme"])   # le mot même de l'article
+            return (not propre_art, -n, u(V.L[j]) == "INTJ", j)
+        return min(cands, key=pref)
+
+    classe = {}
+    for i in sub:
+        j = tete(i)
+        classe[i] = (u(V.L[i]), u(V.L[j]) if j else "-")
+    subset = set(sub)
+    # treebanks
+    tok = collections.defaultdict(collections.Counter)
+    attest = collections.Counter()
+    for tb in tbs:
+        for (forme, upos, lemme), n in data[tb].items():
+            lem, i, regle = cache[(lemme, forme if forme[:1].isupper() else forme.lower(), upos)]
+            m = tok[tb]
+            m["mots"] += n
+            if i in subset:
+                m["sub"] += n
+                attest[i] += n
+                j = tete(i)
+                if j and cle(lemme) == cle(V.L[j]["lemme"]) and cle(lemme) != cle(lem):
+                    m["sub_tete"] += n
+            if upos == "ADV" and i in subset and classe[i][1] in ("ADJ", "VERB"):
+                if cle(lemme) == cle(lem):
+                    m["adv_propre"] += n
+                else:
+                    m["adv_base"] += n
+            np_ = PARTICIPES[tb].get((forme, upos, lemme), 0)
+            if np_:
+                vb = any((V.L[x]["upos"] or "").startswith("VERB") for _, x in V.par_cle.get(cle(lemme), []))
+                if vb and cle(lemme) != cle(forme):
+                    m["part_verbe"] += np_
+                else:
+                    m["part_propre"] += np_
+    out = []
+    out.append(f"| Lemmes du Vocabularium | Nombre | Part |\n|---|---:|---:|")
+    tot = len(lemmes)
+    for lib, n in (("vedette principale du Lewis & Short = un article", len(art)),
+                   ("vedette principale du Lewis & Short = un sous-lemme dans l'article d'un autre mot", len(sub_s)),
+                   ("vedette principale du Lewis & Short = l'article d'un autre mot, sans sous-lemme (renvoi « v. »)", len(sub_r)),
+                   ("absents du Lewis & Short (Gaffiot ou Georges seuls)", len(hors_ls))):
+        out.append(f"| {lib} | {nb(n)} | {100*n/tot:.1f} % |")
+    out.append(f"| total (lemmes, locutions, degrés) | {nb(tot)} | 100 % |")
+    out.append("")
+    out.append(f"Le Gaffiot traite de son côté {nb(gaff_sub)} de ces lemmes dans l'article d'un autre (sous-lemme « || »).")
+    out.append("")
+    out.append("| Classe (sous-lemme < article) | Sous-lemmes | Attestés dans UD | Mots dans UD | Exemples |")
+    out.append("|---|---:|---:|---:|---|")
+    vus = set()
+    for (k, lib, exs) in CLASSES_SUB:
+        ids = [i for i in sub if classe[i] == k]
+        vus.update(ids)
+        at = [i for i in ids if attest[i]]
+        out.append(f"| {lib} | {nb(len(ids))} | {nb(len(at))} | {nb(sum(attest[i] for i in at))} | {exs} |")
+    reste = [i for i in sub if i not in vus]
+    at = [i for i in reste if attest[i]]
+    print("Sous-lemmes « autres » les plus fréquents :", ", ".join(
+        f"{V.L[i]['lemme']}<{V.L[tete(i)]['lemme'] if tete(i) else '?'} {classe[i]} {attest[i]}"
+        for i in sorted(at, key=lambda i: -attest[i])[:25]))
+    out.append(f"| autres (noms propres tirés d'un nom commun, variantes, voix…) | {nb(len(reste))} | {nb(len(at))} | "
+               f"{nb(sum(attest[i] for i in at))} | *Campus* < *campus*, *adstipulo* < *astipulor* |")
+    out.append("")
+    plus = ", ".join(f"*{V.L[i]['lemme']}* ({nb(n)})" for i, n in attest.most_common(25))
+    out.append(f"Sous-lemmes les plus fréquents dans UD : {plus}.")
+    ecrire("lemmatisatio-subordinata-vocabularium.fr.md", "\n".join(out))
+    out = ["| Treebank | Mots | Lemme normatif = sous-lemme du L&S | … dont le treebank donne l'article | "
+           "Adverbes dérivés : lemme propre | sous la base | Participes : sous le verbe | lemme propre |",
+           "|---|---:|---:|---:|---:|---:|---:|---:|"]
+    for tb in tbs:
+        m = tok[tb]
+        out.append(f"| {tb} | {nb(m['mots'])} | {nb(m['sub'])} ({100*m['sub']/m['mots']:.1f} %) | {nb(m['sub_tete'])} | "
+                   f"{nb(m['adv_propre'])} | {nb(m['adv_base'])} | {nb(m['part_verbe'])} | {nb(m['part_propre'])} |")
+    ecrire("lemmatisatio-subordinata-treebanks.fr.md", "\n".join(out))
 
 
 if __name__ == "__main__":

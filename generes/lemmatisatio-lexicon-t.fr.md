@@ -1,4 +1,4 @@
-853 entrées.
+848 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -18,13 +18,12 @@
 | **tabulatim** | ADV | `L069413` | 2 |  |  | tabulatim 2 |  |  |  |
 | **tabulatum** | NOUN | `L069415` | 3 |  |  | tabulatum 3 |  |  |  |
 | **tabum** | NOUN | `L069419` | 1 | tabum 1 |  |  |  |  |  |
-| **taceo** | ADV | `L069426` | 1 |  | taceo 1 |  |  |  |  |
 | **taceo** | VERB | `L069426` | 56 | taceo 7 | taceo 11 | taceo 32 | taceo 5 |  | taceo 1 |
 | **Tachinardus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Tachinardus 2 |  |
 | **Tachipertus** (LX-8, hors Vocabularium) | PROPN | — | 30 |  |  |  |  | Tachipertus 30 |  |
 | **Tachiprandus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Tachiprandus 3 |  |
 | **Tacholfus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Tacholfus 3 |  |
-| **tacite** | ADV | `L069432` | 1 |  |  |  | tacite 1 |  |  |
+| **tacite** | ADV | `L069432` | 2 |  | taceo 1 |  | tacite 1 |  |  |
 | **taciturnus** | ADJ | `L069439` | 1 |  | taciturnus 1 |  |  |  |  |
 | **tacitus** | ADJ | `L069442` | 17 | tacitus 8 |  | tacitus 4 |  | tacitus 2 | tacitus 3 |
 | **tactivus** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | tactiuus 2 |  |  |
@@ -404,10 +403,9 @@
 | **timefactus** | ADJ | `L071343` | 1 |  |  | timefactus 1 |  |  |  |
 | **timeo** | VERB | `L071346` | 235 | timeo 52 | timeo 18 | timeo 129 | timeo 24 | timeo 2 | timeo 10 |
 | **Timeus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Timeus 1 |  |  |  |
-| **timide** | ADV | `L071352` | 2 |  |  | timide 2 |  |  |  |
+| **timide** | ADV | `L071352` | 3 |  | timidus 1 | timide 2 |  |  |  |
 | **timiditas** | NOUN | `L071354` | 1 |  |  |  |  |  | timiditas 1 |
 | **timidus** | ADJ | `L071356` | 28 | timidus 7 | timidus 9 | timidus 9 | timidus 1 |  | timidus 2 |
-| **timidus** | ADV | `L071356` | 1 |  | timidus 1 |  |  |  |  |
 | **Timon** | PROPN | `L071366` | 1 |  |  | Timon 1 |  |  |  |
 | **timor** | NOUN | `L071369` | 131 | timor 12 | timor 9 | timor 76 | timor 25 | timor 4 | timor 5 |
 | **timoratus** | ADJ | `L071370` | 2 |  |  | timoratus 2 |  |  |  |
@@ -539,11 +537,10 @@
 | **trames** | PROPN | `L071964` | 1 |  |  |  |  | Trames 1 |  |
 | **trano** | VERB | `L071967` | 3 | transno 1 |  | trano 1 |  |  | trano 1 |
 | **tranquilitas** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  | tranquilitas 2 |  |  |  |
-| **tranquille** | ADV | `L071968` | 1 |  |  | tranquille 1 |  |  |  |
+| **tranquille** | ADV | `L071968` | 2 |  | tranquillus 1 | tranquille 1 |  |  |  |
 | **tranquillitas** | NOUN | `L071970` | 13 |  |  | tranquillitas 6 | tranquillitas 2 |  | tranquillitas 5 |
 | **tranquillum** | NOUN | `L071973` | 1 |  |  | tranquillum 1 |  |  |  |
 | **tranquillus** | ADJ | `L071976` | 6 | tranquillus 3 |  | tranquillus 3 |  |  |  |
-| **tranquillus** | ADV | `L071976` | 1 |  | tranquillus 1 |  |  |  |  |
 | **trans** | ADP | `L071977` | 48 | trans 3 | trans 1 | trans 41 |  | trans 3 |  |
 | **Transalpinus** | ADJ | `L071988` | 1 |  | transalpinus 1 |  |  |  |  |
 | **transcendo** | VERB | `L071994` | 29 |  | transcendo 1 | transcendo 2 | transcendo 21 |  | transcendo 5 |
@@ -756,7 +753,6 @@
 | **Tuccianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Tuccianum 1 |  |
 | **Tuder** | PROPN | `L072942` | 1 | tuder 1 |  |  |  |  |  |
 | **tueor** | ADJ | `L072954,L072955` | 2 |  |  | tueor 2 |  |  |  |
-| **tueor** | ADV | `L072954,L072955` | 1 |  | tueor 1 |  |  |  |  |
 | **tueor** | VERB | `L072954,L072955` | 49 | tueor 7 | tueor 6 | tueor 34 |  |  | tueor 2 |
 | **tugurium** | NOUN | `L072963` | 1 |  | tugurium 1 |  |  |  |  |
 | **tui** (LX-8, hors Vocabularium) | DET | — | 2 | tui 2 |  |  |  |  |  |
@@ -809,8 +805,7 @@
 | **turpilucrus** | ADJ | `L073157` | 1 |  |  | turpilucrus 1 |  |  |  |
 | **Turpio** | PROPN | `L073158` | 9 |  | L 6 | Turpio 1 |  |  | l 2 |
 | **turpis** | ADJ | `L073159` | 63 | turpis 15 | turpis 6 | turpis 34 | turpis 4 |  | turpis 4 |
-| **turpis** | ADV | `L073159` | 1 |  | turpis 1 |  |  |  |  |
-| **turpiter** | ADV | `L073160` | 7 |  |  | turpiter 4 | turpiter 1 |  | turpiter 2 |
+| **turpiter** | ADV | `L073160` | 8 |  | turpis 1 | turpiter 4 | turpiter 1 |  | turpiter 2 |
 | **turpitudo** | NOUN | `L073161` | 13 |  | turpitudo 2 | turpitudo 9 | turpitudo 2 |  |  |
 | **Turranius** | PROPN | `L073165` | 3 |  |  | Turranius 3 |  |  |  |
 | **turricula** | NOUN | `L073166` | 1 |  |  | turricula 1 |  |  |  |
@@ -830,7 +825,7 @@
 | **tussis** | NOUN | `L073222` | 1 |  |  |  | tussis 1 |  |  |
 | **tutamentum** | NOUN | `L073227` | 1 |  |  |  |  |  | tutamentum 1 |
 | **tutela** | NOUN | `L073233` | 4 | tutela 1 |  | tutela 3 |  |  |  |
-| **tuto** | ADV | `L073250` | 12 | tuto 2 | tuto 1 | tuto 9 |  |  |  |
+| **tuto** | ADV | `L073250` | 13 | tuto 2 | tueor 1, tuto 1 | tuto 9 |  |  |  |
 | **tutor** | NOUN | `L073252` | 7 |  |  | tutor 1 |  | tutor 4 | tutor 2 |
 | **tutor** | VERB | `L073253` | 4 | tutor 1 | tutor 1 | tutor 1 |  |  | tuto 1 |
 | **tutto** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | tutto 1 |

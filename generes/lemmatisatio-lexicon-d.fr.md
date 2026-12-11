@@ -1,4 +1,4 @@
-1012 entrées.
+1006 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -405,9 +405,9 @@
 | **desiderabilis** | ADJ | `L021422` | 6 |  |  |  | desiderabilis 5 |  | desiderabilis 1 |
 | **desiderabilis** | NOUN | `L021422` | 3 |  |  |  | desiderabilis 3 |  |  |
 | **desiderans** | ADJ | `L021424` | 1 |  |  | desiderans 1 |  |  |  |
+| **desideranter** | ADV | `L021425` | 1 |  |  |  | desidero 1 |  |  |
 | **desiderium** | NOUN | `L021431` | 161 |  | desiderium 2 | desiderium 23 | desiderium 130 | desiderium 1 | desiderium 5 |
 | **Desiderius** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Desiderius 2 | desiderius 1 |
-| **desidero** | ADV | `L021432` | 1 |  |  |  | desidero 1 |  |  |
 | **desidero** | VERB | `L021432` | 170 |  | desidero 8 | desidero 48 | desidero 110 |  | desidero 4 |
 | **desidia** | NOUN | `L021434,L021435` | 4 |  | desidia 2 | desidia 1 |  |  | desidia 1 |
 | **desido** | VERB | `L021440` | 1 |  |  | desido 1 |  |  |  |
@@ -558,17 +558,15 @@
 | **diesis** | NOUN | `L022128` | 9 |  |  |  |  |  | diesis 9 |
 | **diffamo** | VERB | `L022138` | 4 |  |  | diffamo 4 |  |  |  |
 | **differens** | ADJ | `L022142` | 1 |  |  |  |  |  | differens 1 |
-| **differenter** | ADV | `L022143` | 2 |  |  |  | differenter 2 |  |  |
+| **differenter** | ADV | `L022143` | 5 |  |  |  | differo 3, differenter 2 |  |  |
 | **differentia** | NOUN | `L022144` | 193 |  |  | differentia 3 | differentia 185 |  | differentia 5 |
 | **differentiale** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  |  | differentiale 2 |
-| **differo** | ADV | `L022146` | 3 |  |  |  | differo 3 |  |  |
 | **differo** | VERB | `L022146` | 213 | differo 8 | differo 4 | differo 19 | differo 173 |  | differo 9 |
 | **difficile** | ADV | `L022149` | 5 |  |  | difficile 4 | difficile 1 |  |  |
 | **difficilis** | ADJ | `L022151` | 56 | difficilis 2 |  | difficilis 26 | difficilis 28 |  |  |
-| **difficilis** | ADV | `L022151` | 1 |  | difficilis 1 |  |  |  |  |
 | **difficiliter** | ADV | `L022152` | 1 |  |  |  | difficiliter 1 |  |  |
 | **difficultas** | NOUN | `L022155` | 50 |  | difficultas 1 | difficultas 8 | difficultas 39 |  | difficultas 2 |
-| **difficulter** | ADV | `L022156` | 4 |  | difficulter 1 | difficulter 1 | difficulter 2 |  |  |
+| **difficulter** | ADV | `L022156` | 5 |  | difficilis 1, difficulter 1 | difficulter 1 | difficulter 2 |  |  |
 | **diffidentia** | NOUN | `L022160` | 3 |  |  | diffidentia 3 |  |  |  |
 | **diffido** | VERB | `L022161` | 5 |  | diffido 1 | diffido 4 |  |  |  |
 | **difformis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | difformis 1 |  |  |
@@ -607,10 +605,9 @@
 | **dilectus** | ADJ | `L022291` | 19 |  |  | dilectus 11 |  | dilectus 4 | dilectus 4 |
 | **dilectus** | NOUN | `L022292,L022293` | 11 |  |  | dilectus 11 |  |  |  |
 | **diligens** | ADJ | `L022298` | 7 |  |  | diligens 6 |  |  | diligens 1 |
-| **diligenter** | ADV | `L022299` | 97 | diligenter 1 | diligenter 1 | diligenter 58 | diligenter 26 | diligenter 7 | diligenter 4 |
+| **diligenter** | ADV | `L022299` | 98 | diligenter 1 | diligenter 1, diligo 1 | diligenter 58 | diligenter 26 | diligenter 7 | diligenter 4 |
 | **diligentia** | NOUN | `L022300` | 36 |  | diligentia 3 | diligentia 31 | diligentia 1 |  | diligentia 1 |
 | **diligibilis** | ADJ | `L022301` | 9 |  |  |  | diligibilis 8 |  | diligibilis 1 |
-| **diligo** | ADV | `L022302` | 1 |  | diligo 1 |  |  |  |  |
 | **diligo** | VERB | `L022302` | 256 | diligo 3 | diligo 3 | diligo 125 | diligo 107 |  | diligo 18 |
 | **dilucido** | VERB | `L022312` | 1 |  |  |  |  |  | dilucido 1 |
 | **diluculum** | NOUN | `L022315` | 4 |  |  | diluculum 4 |  |  |  |
@@ -803,21 +800,19 @@
 | **dives** | NOUN | `L023064` | 6 |  |  |  | diues 6 |  |  |
 | **dives** | PROPN | `L023064` | 1 |  |  | Dives 1 |  |  |  |
 | **Divico** | PROPN | `L023072` | 2 |  |  | Divico 2 |  |  |  |
-| **divido** | ADV | `L023076` | 1 |  |  |  | diuido 1 |  |  |
 | **divido** | VERB | `L023076` | 170 | diuido 5 | divido 7 | divido 47 | diuido 91 | diuido 5 | diuido 15 |
 | **divinatio** | NOUN | `L023084` | 2 |  |  |  | diuinatio 2 |  |  |
-| **divine** | ADV | `L023087` | 1 |  |  |  | diuine 1 |  |  |
+| **divine** | ADV | `L023087` | 2 |  |  |  | diuinus 1, diuine 1 |  |  |
 | **divinitas** | NOUN | `L023090` | 97 |  |  | divinitas 3 | diuinitas 94 |  |  |
 | **divinitus** | ADV | `L023091` | 54 |  |  | divinitus 2 | diuinitus 47 |  | diuinitus 5 |
 | **divino** | VERB | `L023092` | 2 |  |  | divino 2 |  |  |  |
 | **divinum** | NOUN | `L023093` | 1 |  |  | divinum 1 |  |  |  |
 | **divinus** | ADJ | `L023094` | 1960 |  | divinus 3 | divinus 11 | diuinus 1807 | diuinus 76 | diuinus 63 |
-| **divinus** | ADV | `L023094,L023095` | 1 |  |  |  | diuinus 1 |  |  |
 | **divinus** | NOUN | `L023095` | 106 |  |  | divinus 1 | diuinus 105 |  |  |
 | **divise** | ADV | `L023098` | 1 |  |  |  | diuise 1 |  |  |
 | **divisibilis** | ADJ | `L023099` | 19 |  |  |  | diuisibilis 19 |  |  |
 | **divisibilis** | NOUN | `L023099` | 2 |  |  |  | diuisibilis 2 |  |  |
-| **divisim** | ADV | `L023101` | 6 |  |  |  | diuisim 6 |  |  |
+| **divisim** | ADV | `L023101` | 7 |  |  |  | diuisim 6, diuido 1 |  |  |
 | **divisio** | NOUN | `L023102` | 92 |  |  | divisio 5 | diuisio 67 | diuisio 10 | diuisio 10 |
 | **divisivus** | ADJ | `L023103` | 2 |  |  |  | diuisiuus 1 |  | diuisiuus 1 |
 | **diviso** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  | diviso 1 |  |  |  |
@@ -963,8 +958,7 @@
 | **Dulcipertus** (LX-8, hors Vocabularium) | PROPN | — | 28 |  |  |  |  | Dulcipertus 28 |  |
 | **Dulciprandus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Dulciprandus 3 |  |
 | **dulcis** | ADJ | `L023675` | 31 | dulcis 5 | dulcis 4 | dulcis 14 | dulcis 3 |  | dulcis 5 |
-| **dulcis** | ADV | `L023675` | 1 |  | dulcis 1 |  |  |  |  |
-| **dulciter** | ADV | `L023680` | 1 |  |  |  |  |  | dulciter 1 |
+| **dulciter** | ADV | `L023680` | 2 |  | dulcis 1 |  |  |  | dulciter 1 |
 | **dulgubini** (LX-8, hors Vocabularium) | NOUN | — | 1 | dulgubini 1 |  |  |  |  |  |
 | **dum** | ADP | `L023694` | 1 |  |  |  | dum 1 |  |  |
 | **dum** | ADV | `L023694` | 3 |  |  | dum 2 | dum 1 |  |  |

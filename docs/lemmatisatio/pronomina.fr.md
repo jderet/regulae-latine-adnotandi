@@ -17,7 +17,7 @@ Le lemme des pronoms et des déterminants est fixé par des listes fermées (LX-
     | *vos*, *vestri*, *vestrum*, *vobis*, *voster* (archaïque, possessif : *vester*) | *vos* |
     | *sui*, *sibi*, *se*, *sese*, *semet*, *sed* (archaïque) | *sui* |
 
-    *nos* et *vos* sont des lemmes distincts de *ego* et *tu* : le Vocabularium et le Lewis & Short leur donnent une entrée, et [DET-2](../phaenomena/determinans.md#regle) les cite comme pronoms. Les particules *-met*, *-te*, *-pte* ne sont pas découpées ; elles ne changent pas le lemme. *mecum*, *tecum*, *secum*, *nobiscum*, *vobiscum*, *quocum*, *quibuscum* sont découpés en deux mots ([LT-2](segmentatio.md)) : *me* + *cum*.
+    *nos* et *vos* sont des lemmes distincts de *ego* et *tu* : le Vocabularium leur donne une entrée (le Lewis & Short a un article *nos*, et définit *vos* dans l'article *tu*, ce qui en fait un lemme par [LD-1](subordinata.md#4-regles)), et [DET-2](../phaenomena/determinans.md#regle) les cite comme pronoms. Les particules *-met*, *-te*, *-pte* ne sont pas découpées ; elles ne changent pas le lemme. *mecum*, *tecum*, *secum*, *nobiscum*, *vobiscum*, *quocum*, *quibuscum* sont découpés en deux mots ([LT-2](segmentatio.md)) : *me* + *cum*.
 
     **LP-3. Possessifs.** *meus* (aussi *mi* vocatif), *tuus*, *suus*, *noster*, *vester* (*voster*), *cuius, a, um* adjectif possessif archaïque (*cuium pecus*) ⇒ *cujus* 1 ; *cuius* génitif de *qui* ou *quis* ⇒ *qui* ou *quis* (LP-5). *nostri* génitif du pronom (« de nous ») ⇒ *nos* ; *nostri* nominatif pluriel de l'adjectif ⇒ *noster*. Un possessif seul (*sui* « les siens ») garde *suus* ([POS-4](../phaenomena/possessiuus.md#regle)).
 

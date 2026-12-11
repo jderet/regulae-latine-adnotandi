@@ -1,4 +1,4 @@
-790 entrées.
+788 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -64,8 +64,7 @@
 | **effero** | VERB | `L024170,L024171` | 27 | effero 10 | effero 3 | effero 13, ecfero 1 |  |  |  |
 | **efferus** | ADJ | `L024177` | 4 | efferus 2 |  |  |  |  | efferus 2 |
 | **efficacia** | NOUN | `L024183` | 69 |  |  |  | efficacia 67 |  | efficacia 2 |
-| **efficaciter** | ADV | `L024185` | 13 | efficaciter 1 |  |  | efficaciter 12 |  |  |
-| **efficacius** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  | efficacius 1 |  |  |
+| **efficaciter** | ADV | `L024185` | 14 | efficaciter 1 |  |  | efficaciter 12, efficacius 1 |  |  |
 | **efficax** | ADJ | `L024186` | 21 | efficax 1 |  |  | efficax 18 |  | efficax 2 |
 | **efficiens** | ADJ | `L024187` | 44 |  |  |  | efficiens 44 |  |  |
 | **efficiens** | NOUN | `L024187` | 3 |  |  |  | efficiens 3 |  |  |
@@ -679,11 +678,10 @@
 | **expositio** | NOUN | `L027044` | 6 |  |  |  | expositio 3 |  | expositio 3 |
 | **expositor** | NOUN | `L027046` | 1 |  |  |  | expositor 1 |  |  |
 | **expostulo** | VERB | `L027051` | 1 |  |  |  |  |  | expostulo 1 |
-| **expresse** | ADV | `L027056` | 34 |  |  |  | expresse 31 |  | expresse 3 |
+| **expresse** | ADV | `L027056` | 35 |  |  |  | expresse 31, exprimo 1 |  | expresse 3 |
 | **expressio** | NOUN | `L027058` | 10 |  |  |  | expressio 10 |  |  |
 | **expression** (LX-8, hors Vocabularium) | ADV | — | 171 |  |  | expression 171 |  |  |  |
 | **expression** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | expression 1 |  |  |  |
-| **exprimo** | ADV | `L027064` | 1 |  |  |  | exprimo 1 |  |  |
 | **exprimo** | VERB | `L027064` | 83 | exprimo 5 | exprimo 2 | exprimo 6 | exprimo 63 |  | exprimo 7 |
 | **exprobro** | VERB | `L027071` | 5 |  | exprobro 1 | exprobro 3 |  |  | exprobro 1 |
 | **expromo** | VERB | `L027075` | 5 | expromo 3 | expromo 1 | expromo 1 |  |  |  |

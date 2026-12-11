@@ -1,4 +1,4 @@
-477 entrées.
+473 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -113,9 +113,8 @@
 | **nebulo** | NOUN | `L046207` | 4 |  |  | nebulo 3 |  |  | nebulo 1 |
 | **neccessitudino** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | neccessitudino 1 |  |  |  |  |
 | **necdum** | SCONJ | `L046217` | 2 |  | necdum 2 |  |  |  |  |
-| **necessario** | ADV | `L046224` | 34 |  |  | necessario 8 | necessario 24 |  | necessario 2 |
+| **necessario** | ADV | `L046224` | 35 |  | necessarius 1 | necessario 8 | necessario 24 |  | necessario 2 |
 | **necessarius** | ADJ | `L046225` | 352 |  | necessarius 1 | necessarius 38 | necessarius 285 |  | necessarius 28 |
-| **necessarius** | ADV | `L046225,L046226` | 1 |  | necessarius 1 |  |  |  |  |
 | **necessarius** | NOUN | `L046226` | 46 |  |  | necessarius 1 | necessarius 45 |  |  |
 | **necesse** | ADJ | `L046227` | 318 | necesse 4 | necesse 1 |  | necesse 275 |  | necesse 38 |
 | **necesse** | ADV | `L046227` | 31 |  |  | necesse 31 |  |  |  |
@@ -381,15 +380,13 @@
 | **noverca** | NOUN | `L047202` | 9 | nouerca 9 |  |  |  |  |  |
 | **novercalis** | ADJ | `L047204` | 2 | nouercalis 2 |  |  |  |  |  |
 | **Noviodunum** | PROPN | `L047219` | 1 |  |  | Noviodunum 1 |  |  |  |
-| **novissime** | ADV | `L047223` | 6 |  |  | novissime 6 |  |  |  |
-| **novissimus** | ADJ | `L047226` | 55 |  | novissimus 1 | novissimus 54 |  |  |  |
+| **novissime** | ADV | `L047223` | 10 |  | novus 2 | novissime 6 | nouus 2 |  |  |
 | **novitas** | NOUN | `L047227` | 15 | nouitas 1 | novitas 2 | novitas 5 | nouitas 7 |  |  |
 | **noviter** | ADV | `L047228` | 1 |  |  |  |  |  | nouiter 1 |
 | **novo** | VERB | `L047232` | 1 | nouo 1 |  |  |  |  |  |
 | **novum** | NOUN | `L047235` | 1 |  |  |  | nouus 1 |  |  |
 | **novum** | PROPN | `L047235` | 1 |  | Novum 1 |  |  |  |  |
-| **novus** | ADJ | `L047237` | 355 | nouus 50 | novus 32 | novus 111 | nouus 133 | nouus 6 | nouus 23 |
-| **novus** | ADV | `L047237` | 4 |  | novus 2 |  | nouus 2 |  |  |
+| **novus** | ADJ | `L047237` | 410 | nouus 50 | novus 32, novissimus 1 | novus 111, novissimus 54 | nouus 133 | nouus 6 | nouus 23 |
 | **nox** | NOUN | `L047239` | 217 | nox 49 | nox 26 | nox 105 | nox 6 | nox 24 | nox 7 |
 | **noxa** | NOUN | `L047241` | 4 | noxa 1 |  | noxa 3 |  |  |  |
 | **noxia** | NOUN | `L047244` | 1 |  |  | noxia 1 |  |  |  |
@@ -445,8 +442,7 @@
 | **nummulus** | NOUN | `L047416` | 2 |  |  | nummulus 2 |  |  |  |
 | **nummus** | NOUN | `L047417` | 19 |  | nummus 5 | nummus 14 |  |  |  |
 | **numquam** | ADV | `L047420` | 193 | numquam 11 | numquam 19 | numquam 55 | numquam 72 | numquam 6 | numquam 30 |
-| **numquid** | ADV | `L047425` | 73 |  | numquid 1 | numquid 71 | numquid 1 |  |  |
-| **numquis** | ADV | `L047427` | 2 |  |  |  | numquis 2 |  |  |
+| **numquid** | ADV | `L047425` | 75 |  | numquid 1 | numquid 71 | numquis 2, numquid 1 |  |  |
 | **numquis** | PRON | `L047427` | 3 |  |  |  | numquis 3 |  |  |
 | **nunc** | ADV | `L047428` | 597 | nunc 69 | nunc 41 | nunc 275 | nunc 123 | nunc 24 | nunc 65 |
 | **nuncupo** | VERB | `L047441` | 15 |  | nuncupo 2 |  | nuncupo 5 | nuncupo 4 | nuncupo 4 |

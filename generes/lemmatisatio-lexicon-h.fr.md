@@ -1,4 +1,4 @@
-380 entrées.
+377 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -51,8 +51,7 @@
 | **harenarium** | PROPN | `L031540` | 1 |  |  |  |  | Arenarium 1 |  |
 | **harenosus** | ADJ | `L031553` | 1 |  |  | harenosus 1 |  |  |  |
 | **Harii** | NOUN | `L031555` | 2 | harii 2 |  |  |  |  |  |
-| **hariolatio** | NOUN | `L031556` | 1 |  |  |  | ariolus 1 |  |  |
-| **hariolus** | NOUN | `L031558` | 2 |  | hariolus 2 |  |  |  |  |
+| **hariolus** | NOUN | `L031558` | 3 |  | hariolus 2 |  | ariolus 1 |  |  |
 | **harmonia** | NOUN | `L031566` | 20 |  |  |  | harmonia 18 |  | armonia 2 |
 | **Harpyiae** | PROPN | `L031590` | 1 | harpyia 1 |  |  |  |  |  |
 | **Harudes** | NOUN | `L031591` | 2 |  |  | Harudes 2 |  |  |  |
@@ -260,12 +259,11 @@
 | **homullus** | PROPN | `L032613` | 1 |  |  |  |  | Homulus 1 |  |
 | **homuncio** | NOUN | `L032614` | 2 |  | homuncio 2 |  |  |  |  |
 | **honestas** | NOUN | `L032619` | 21 |  |  | honestas 18 | honestas 2 |  | honestas 1 |
-| **honeste** | ADV | `L032620` | 15 |  |  | honeste 15 |  |  |  |
+| **honeste** | ADV | `L032620` | 19 |  | honestus 4 | honeste 15 |  |  |  |
 | **honesto** | VERB | `L032625` | 1 |  |  | honesto 1 |  |  |  |
 | **honestum** | ADJ | `L032626` | 1 |  |  | honestum 1 |  |  |  |
 | **honestum** | NOUN | `L032626` | 13 |  |  | honestum 12 |  |  | honestum 1 |
 | **honestus** | ADJ | `L032629` | 42 | honestus 3 | honestus 4 | honestus 32 | honestus 2 |  | honestus 1 |
-| **honestus** | ADV | `L032629` | 4 |  | honestus 4 |  |  |  |  |
 | **honestus** | PROPN | `L032629` | 2 |  |  |  |  |  | honestus 2 |
 | **honor** | NOUN | `L032631` | 152 | honor 8 | honor 13, honos 1 | honor 47 | honor 44 | honor 26 | honor 13 |
 | **honorabilis** | ADJ | `L032632` | 11 |  |  | honorabilis 1 | honorabilis 8 |  | honorabilis 2 |
@@ -273,10 +271,9 @@
 | **honoratus** | ADJ | `L032640` | 2 | honoratus 1 |  | honoratus 1 |  |  |  |
 | **honore** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | honore 1 |
 | **honorificabilitudinitate** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | honorificabilitudinitate 1 |
-| **honorifice** | ADV | `L032647` | 2 |  |  | honorifice 1 |  | honorifice 1 |  |
+| **honorifice** | ADV | `L032647` | 4 |  |  | honorificus 2, honorifice 1 |  | honorifice 1 |  |
 | **honorifico** | VERB | `L032649` | 15 |  |  | honorifico 11 | honorifico 3 |  | honorifico 1 |
 | **honorificus** | ADJ | `L032650` | 6 |  |  | honorificus 5 |  |  | honorificus 1 |
-| **honorificus** | ADV | `L032650` | 2 |  |  | honorificus 2 |  |  |  |
 | **honoro** | VERB | `L032655` | 22 |  | honoro 1 | honoro 10 | honoro 8 | honoro 1 | honoro 2 |
 | **hora** | NOUN | `L032663` | 149 | hora 4 | hora 7 | hora 127 | hora 10 |  | hora 1 |
 | **Horatius** | ADJ | `L076715` | 1 |  |  |  |  |  | horatius 1 |

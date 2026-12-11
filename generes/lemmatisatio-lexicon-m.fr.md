@@ -1,4 +1,4 @@
-956 entrées.
+954 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -72,11 +72,10 @@
 | **Magnentiolus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Magnentiolus 1 |  |
 | **Magnes** | ADJ | `L041928,L041929` | 2 |  |  | Magnes 2 |  |  |  |
 | **Magnes** | NOUN | `L041928,L041929` | 3 |  |  |  | magnes 2 |  | magnes 1 |
-| **magnifice** | ADV | `L041944` | 2 |  |  | magnifice 2 |  |  |  |
+| **magnifice** | ADV | `L041944` | 3 |  | magnificus 1 | magnifice 2 |  |  |  |
 | **magnificentia** | NOUN | `L041947` | 15 |  | magnificentia 1 | magnificentia 3 | magnificentia 4 |  | magnificentia 7 |
 | **magnifico** | VERB | `L041949` | 19 |  | magnifico 1 | magnifico 17 | magnifico 1 |  |  |
 | **magnificus** | ADJ | `L041950` | 13 | magnificus 3 | magnificus 1 | magnificus 5, magnificens 1 | magnificus 2 |  | magnificus 1 |
-| **magnificus** | ADV | `L041950` | 1 |  | magnificus 1 |  |  |  |  |
 | **magnificus** | NOUN | `L041950` | 2 |  |  |  |  | magnificus 2 |  |
 | **Magnifredulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Magnifredulus 1 |  |
 | **Magnifridus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Magnifridus 5 |  |
@@ -327,9 +326,9 @@
 | **matutinus** | ADJ | `L042878` | 10 | matutinus 1 | matutinus 1 | matutinus 4 | matutinus 2 |  | matutinus 2 |
 | **Mavors** | PROPN | `L042882` | 1 | mauors 1 |  |  |  |  |  |
 | **Maurellus** (LE-7, Du Cange : MAURELLUS) | PROPN | — | 6 |  |  |  |  | Maurellus 6 |  |
-| **Mauretania** | NOUN | `L042889` | 1 |  |  |  | mauri 1 |  |  |
 | **Mauricius** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Mauricius 5 |  |
 | **Mauriscus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Mauriscus 2 |  |
+| **Maurus** | NOUN | `L042897` | 1 |  |  |  | mauri 1 |  |  |
 | **Maurus** | PROPN | `L042897` | 20 |  |  |  |  | Maurus 20 |  |
 | **maxilla** | NOUN | `L042910` | 2 |  |  | maxilla 2 |  |  |  |
 | **Maximus** | PROPN | `L042925` | 3 |  |  | Maximus 3 |  |  |  |
@@ -426,7 +425,7 @@
 | **memoria** | NOUN | `L043437` | 575 | memoria 10 | memoria 4 | memoria 33 | memoria 15 | memoria 502 | memoria 11 |
 | **memoro** | NOUN | `L043449` | 2 |  | memoro 2 |  |  |  |  |
 | **memoro** | VERB | `L043449` | 61 | memoro 9 | memoro 5 | memoro 2 | memoro 2 | memoro 39 | memoro 4 |
-| **Menapia** | NOUN | `L043472` | 18 |  |  | Menapii 18 |  |  |  |
+| **Menapius** | NOUN | `L043474` | 18 |  |  | Menapii 18 |  |  |  |
 | **menato** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | menato 2 |
 | **mendaciter** | ADV | `L043484` | 1 |  |  |  |  |  | mendaciter 1 |
 | **mendacium** | NOUN | `L043485` | 19 |  |  | mendacium 8 | mendacium 9 |  | mendacium 2 |
@@ -580,6 +579,7 @@
 | **Minerva** | NOUN | `L044210` | 1 |  |  | Minerva 1 |  |  |  |
 | **Minerva** | PROPN | `L044210` | 4 |  | Minerva 1 | Minerva 3 |  |  |  |
 | **miniatus** | PROPN | `L044229` | 12 |  |  |  |  | Miniatus 12 |  |
+| **minimum** | ADV | `L044234` | 1 |  | parvus 1 |  |  |  |  |
 | **minister** | ADJ | `L044241` | 6 |  |  |  | minister 6 |  |  |
 | **minister** | NOUN | `L044242` | 118 | minister 3 |  | minister 46 | minister 55 | minister 2 | minister 12 |
 | **ministerialis** | NOUN | `L044244` | 77 |  |  |  |  | ministerialis 77 |  |
@@ -663,9 +663,9 @@
 | **Mocatus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | mocatus 1 |
 | **moderamen** | NOUN | `L044536` | 49 |  |  |  |  | moderamen 48 | moderamen 1 |
 | **moderantia** (LE-7, Du Cange : MODERANTIA) | NOUN | — | 1 |  |  |  | moderantia 1 |  |  |
+| **moderate** | ADV | `L044539` | 2 |  | moderatus 2 |  |  |  |  |
 | **moderatio** | NOUN | `L044541` | 8 |  |  | moderatio 6 | moderatio 1 | moderatio 1 |  |
 | **moderatus** | ADJ | `L044545` | 2 |  |  | moderatus 2 |  |  |  |
-| **moderatus** | ADV | `L044545` | 2 |  | moderatus 2 |  |  |  |  |
 | **Moderichus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Moderichus 2 |  |
 | **modernus** | ADJ | `L044547` | 9 |  |  |  | modernus 2 | modernus 3 | modernus 4 |
 | **modero** | VERB | `L044548` | 10 |  |  | modero 1 | modero 8 | modero 1 |  |
@@ -714,8 +714,7 @@
 | **mollifico** | VERB | `L044687` | 1 |  |  |  | mollifico 1 |  |  |
 | **mollio** | VERB | `L044691` | 3 | mollio 3 |  |  |  |  |  |
 | **mollis** | ADJ | `L044693` | 43 | mollis 15 | mollis 9 | mollis 13 | mollis 3 |  | mollis 3 |
-| **mollis** | ADV | `L044693` | 5 |  | mollis 5 |  |  |  |  |
-| **molliter** | ADV | `L044694` | 2 |  |  | molliter 1 |  |  | molliter 1 |
+| **molliter** | ADV | `L044694` | 7 |  | mollis 5 | molliter 1 |  |  | molliter 1 |
 | **mollitia** | NOUN | `L044695` | 7 |  | mollitia 1 | mollitia 2 | mollities 1 |  | mollities 3 |
 | **Molo** | PROPN | `L044703` | 1 |  |  | Molo 1 |  |  |  |
 | **molo** | VERB | `L044704,L044705` | 2 |  |  | molo 2 |  |  |  |
@@ -936,12 +935,11 @@
 | **Mutinensis** | ADJ | `L045578` | 3 |  |  |  |  |  | mutinensis 3 |
 | **mutio** | VERB | `L045581` | 2 |  | mutio 1 |  |  |  | mutio 1 |
 | **muto** | VERB | `L045588` | 127 | muto 12 | muto 15 | muto 15 | muto 82 | muto 1 | muto 2 |
-| **mutuo** | ADV | `L045605` | 6 |  |  |  | mutuo 6 |  |  |
+| **mutuo** | ADV | `L045605` | 7 |  | mutuus 1 |  | mutuo 6 |  |  |
 | **mutuor** | VERB | `L045606` | 2 |  | mutuor 1 | mutuor 1 |  |  |  |
 | **mutus** | ADJ | `L045607` | 18 | mutus 4 |  | mutus 14 |  |  |  |
 | **mutus** | NOUN | `L045608` | 1 |  |  |  | mutus 1 |  |  |
 | **mutuus** | ADJ | `L045613` | 19 | mutuus 2 | mutuus 3 | mutuus 3 | mutuus 9 |  | mutuus 2 |
-| **mutuus** | ADV | `L045613` | 1 |  | mutuus 1 |  |  |  |  |
 | **Mycenae** | PROPN | `L045631` | 8 | mycenae 8 |  |  |  |  |  |
 | **Mycenaeus** | ADJ | `L045632` | 1 | mycenaeus 1 |  |  |  |  |  |
 | **Mylae** | PROPN | `L045655` | 1 |  | Mylae 1 |  |  |  |  |

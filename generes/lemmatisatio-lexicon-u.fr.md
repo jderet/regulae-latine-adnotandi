@@ -1,4 +1,4 @@
-846 entrées.
+840 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -25,7 +25,7 @@
 | **vagulus** | ADJ | `L073462` | 1 |  |  |  |  |  | uagulus 1 |
 | **vagus** | ADJ | `L073464` | 13 | uagus 11 | vagus 2 |  |  |  |  |
 | **vah** | INTJ | `L073465` | 1 |  | vah 1 |  |  |  |  |
-| **valde** | ADV | `L073471` | 98 |  |  | valde 75 | ualde 18 |  | ualde 5 |
+| **valde** | ADV | `L073471` | 101 |  | validus 3 | valde 75 | ualde 18 |  | ualde 5 |
 | **valedico** | VERB | `L073472` | 1 |  |  | valedico 1 |  |  |  |
 | **valefacio** | VERB | `L073473` | 4 |  |  | valefacio 4 |  |  |  |
 | **valens** | ADJ | `L073475` | 2 | ualens 2 |  |  |  |  |  |
@@ -38,9 +38,8 @@
 | **Valesinus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Valesinus 1 |  |
 | **valetudo** | NOUN | `L073506` | 9 |  | valetudo 3 | valetudo 5 |  |  | ualetudo 1 |
 | **Valgitana** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Valgitana 2 |  |
-| **valide** | ADV | `L073511` | 1 |  |  | valide 1 |  |  |  |
+| **valide** | ADV | `L073511` | 3 |  | validus 2 | valide 1 |  |  |  |
 | **validus** | ADJ | `L073514` | 14 | ualidus 6 | validus 1 | validus 3 | ualidus 3 | ualidus 1 |  |
-| **validus** | ADV | `L073514` | 5 |  | validus 5 |  |  |  |  |
 | **validus** | NOUN | `L073514` | 1 |  |  |  | ualidus 1 |  |  |
 | **vallatrensis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | uallatrensis 1 |
 | **Vallerinus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Vallerinus 2 |  |
@@ -69,13 +68,12 @@
 | **variabilitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | uariabilitas 1 |  |  |
 | **Varianus** | PROPN | `L073618` | 4 |  |  |  |  | Varianus 4 |  |
 | **variatio** | NOUN | `L073621` | 24 |  |  |  | uariatio 14 |  | uariatio 10 |
-| **varie** | ADV | `L073633` | 4 |  |  | varie 2 |  |  | uarie 2 |
+| **varie** | ADV | `L073633` | 6 |  | varius 2 | varie 2 |  |  | uarie 2 |
 | **varietas** | NOUN | `L073635` | 16 |  | varietas 3 | varietas 8 | uarietas 2 |  | uarietas 3 |
 | **Varinus** | NOUN | `L073639` | 1 | uarini 1 |  |  |  |  |  |
 | **vario** | VERB | `L073640` | 43 | uario 2 | vario 1 |  | uario 26 |  | uario 14 |
 | **Varius** | PROPN | `L073647` | 2 |  |  | Varius 2 |  |  |  |
 | **varius** | ADJ | `L073648` | 43 | uarius 5 | varius 7 | varius 11 | uarius 16 |  | uarius 4 |
-| **varius** | ADV | `L073648` | 2 |  | varius 2 |  |  |  |  |
 | **Varro** | NOUN | `L073653` | 1 |  |  | Varro 1 |  |  |  |
 | **Varro** | PROPN | `L073653` | 12 |  |  | Varro 12 |  |  |  |
 | **Varus** | PROPN | `L073661,L073662` | 2 | uarus 1 | Varus 1 |  |  |  |  |
@@ -223,7 +221,7 @@
 | **verbosus** | ADJ | `L074194` | 2 |  | verbosus 2 |  |  |  |  |
 | **verbum** | NOUN | `L074197` | 1215 | uerbum 18 | verbum 29 | verbum 266 | uerbum 856 |  | uerbum 46 |
 | **Vercellae** | PROPN | `L074198` | 1 |  |  |  |  |  | uercellae 1 |
-| **vere** | ADV | `L074207` | 133 |  |  | vere 38 | uere 76 | uere 5 | uere 14 |
+| **vere** | ADV | `L074207` | 136 |  | verus 1, verissime 1, verissume 1 | vere 38 | uere 76 | uere 5 | uere 14 |
 | **verecundia** | NOUN | `L074211` | 10 |  |  | verecundia 9 | uerecundia 1 |  |  |
 | **verecundus** | ADJ | `L074214` | 2 |  | verecundus 1 | verecundus 1 |  |  |  |
 | **vereor** | VERB | `L074222` | 62 | uereor 2 | vereor 9 | vereor 50 | uereor 1 |  |  |
@@ -234,8 +232,6 @@
 | **verifico** | VERB | `L074249` | 6 |  |  |  | uerifico 6 |  |  |
 | **verisimilis** | ADJ | `L074253` | 2 |  |  |  | uerisimilis 2 |  |  |
 | **veri similitudo** | NOUN | `L074243` | 1 |  |  |  | uerisimilitudo 1 |  |  |
-| **verissime** (LX-8, hors Vocabularium) | ADV | — | 1 |  | verissime 1 |  |  |  |  |
-| **verissume** (LX-8, hors Vocabularium) | ADV | — | 1 |  | verissume 1 |  |  |  |  |
 | **veritas** | NOUN | `L074256` | 530 | ueritas 2 | veritas 2 | veritas 79 | ueritas 373 | ueritas 16 | ueritas 58 |
 | **vermis** | NOUN | `L074273` | 10 |  | vermis 1 | vermis 5 | uermis 4 |  |  |
 | **verna** | NOUN | `L074274` | 1 |  |  |  |  |  | uerna 1 |
@@ -245,7 +241,7 @@
 | **verno** | VERB | `L074297` | 2 |  |  |  |  |  | uerno 2 |
 | **vernus** | ADJ | `L074304` | 10 | uernus 4 | vernus 1 | vernus 4 |  |  | uernus 1 |
 | **vernus** | NOUN | `L074304` | 1 |  |  | vernus 1 |  |  |  |
-| **vero** | ADV | `L074307` | 1350 | uero 1 | vero 11 | vero 279 | uero 700 | uero 227 | uero 132 |
+| **vero** | ADV | `L074307` | 1351 | uero 1 | vero 11, verus 1 | vero 279 | uero 700 | uero 227 | uero 132 |
 | **Veromanduus** | NOUN | `L074310` | 3 |  |  | Viromandui 3 |  |  |  |
 | **Verona** | PROPN | `L074311` | 4 |  |  |  |  |  | uerona 4 |
 | **Veronensis** | ADJ | `L074313` | 3 |  |  |  |  |  | ueronensis 3 |
@@ -270,12 +266,11 @@
 | **verto** | VERB | `L074398` | 58 | uerto 23 | verto 5 | verto 10 | uerto 9 | uerto 3 | uerto 8 |
 | **Verucloetius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Verucloetius 1 |  |  |  |
 | **vervex** | NOUN | `L074415` | 13 |  |  | vervex 1 |  | ueruex 12 |  |
-| **verum** | ADV | `L074424` | 38 |  | verum 2 | verum 35 |  | uerum 1 |  |
+| **verum** | ADV | `L074424` | 39 |  | verum 2, verus 1 | verum 35 |  | uerum 1 |  |
 | **verum** | NOUN | `L074421,L074422,L074423` | 28 | uerum 10 | verum 6 | verum 9 | uerum 3 |  |  |
 | **verumtamen** | ADV | `L074425` | 33 |  |  | verumtamen 23 |  | uerumtamen 10 |  |
 | **Verus** | NOUN | `L074426` | 5 |  | verus 1 |  | uerus 4 |  |  |
 | **verus** | ADJ | `L074427` | 477 | uerus 11 | verus 9 | verus 53 | uerus 344 | uerus 6 | uerus 54 |
-| **verus** | ADV | `L074427` | 3 |  | verus 3 |  |  |  |  |
 | **verus** | SCONJ | `L074427` | 2 |  | verus 2 |  |  |  |  |
 | **vesania** | NOUN | `L074432` | 1 |  |  |  |  |  | uesania 1 |
 | **vesanus** | ADJ | `L074435` | 3 | uesanus 3 |  |  |  |  |  |
@@ -349,7 +344,8 @@
 | **vicesimus** | PROPN | `L074738` | 2 |  |  |  |  | uicesimus 2 |  |
 | **Vicetia** | PROPN | `L074739` | 1 |  |  |  |  |  | uicentia 1 |
 | **vicia** | NOUN | `L074741,L074742` | 2 |  |  | vicia 2 |  |  |  |
-| **viciens** | ADV | `L074745` | 3 |  | viciens 1 | vicie(n)s 2 |  |  |  |
+| **viciens** | ADV | `L074745` | 2 |  | viciens 1 | vicie(n)s 1 |  |  |  |
+| **vicies** | ADV | `L074746` | 1 |  |  | vicie(n)s 1 |  |  |  |
 | **vicina** | NOUN | `L074748,L074749` | 1 |  |  | vicina 1 |  |  |  |
 | **vicine** | ADV | `L074753` | 3 |  |  |  | uicine 2 |  | uicine 1 |
 | **vicinia** | NOUN | `L074754` | 3 |  |  |  |  |  | uicinia 3 |
@@ -464,6 +460,7 @@
 | **virago** | NOUN | `L075044` | 1 | uirago 1 |  |  |  |  |  |
 | **Virbonus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Virbonus 2 |  |
 | **virens** | ADJ | `L075054` | 4 | uirens 4 |  |  |  |  |  |
+| **vireo** | PROPN | `L075057` | 1 |  |  |  |  | Viridis 1 |  |
 | **vireo** | VERB | `L075056` | 5 | uireo 3 | vireo 1 |  | uireo 1 |  |  |
 | **virga** | NOUN | `L075060` | 20 | uirga 1 | virga 2 | virga 15 | uirga 2 |  |  |
 | **Virgareum** (LE-7, Du Cange : VIRGAREUM) | PROPN | — | 1 |  |  |  |  | uirgareum 1 |  |
@@ -471,15 +468,14 @@
 | **virgifer** | NOUN | `L075069` | 1 |  |  |  |  |  | uirgifer 1 |
 | **virginalis** | ADJ | `L075075` | 1 |  |  |  | uirginalis 1 |  |  |
 | **virgineus** | ADJ | `L075079` | 3 | uirgineus 3 |  |  |  |  |  |
-| **Virginia** | PROPN | `L075080` | 1 |  | Verginius 1 |  |  |  |  |
 | **virginitas** | NOUN | `L075083` | 6 |  | virginitas 2 | virginitas 1 | uirginitas 3 |  |  |
+| **Virginius** | PROPN | `L075084` | 1 |  | Verginius 1 |  |  |  |  |
 | **virgo** | NOUN | `L075087` | 111 | uirgo 21 | virgo 6 | virgo 19 | uirgo 41 | uirgo 16 | uirgo 8 |
 | **virgula** | NOUN | `L075089` | 1 |  |  | virgula 1 |  |  |  |
 | **virgultum** | NOUN | `L075092` | 6 |  |  | virgultum 4, virgulta 1 |  |  | uirgultum 1 |
 | **virgultus** | ADJ | `L075093` | 1 |  |  | virgultus 1 |  |  |  |
 | **viridarium** | NOUN | `L075102` | 1 |  |  | viridarium 1 |  |  |  |
 | **viride** | NOUN | `L075105` | 2 |  |  |  |  |  | uiride 2 |
-| **viridia** | PROPN | `L075108` | 1 |  |  |  |  | Viridis 1 |  |
 | **viridis** | ADJ | `L075114` | 25 | uiridis 3 | viridis 1 | viridis 11 |  | Viridis 6 | uiridis 4 |
 | **viriditas** | NOUN | `L075115` | 1 |  |  |  |  |  | uiriditas 1 |
 | **virido** | VERB | `L075116` | 1 |  |  |  |  |  | uirido 1 |
@@ -631,11 +627,10 @@
 | **uniformiter** | ADV | `L075639` | 6 |  |  |  | uniformiter 4 |  | uniformiter 2 |
 | **unigenitus** | ADJ | `L075641` | 20 |  |  | unigenitus 4 | unigenitus 15 |  | unigenitus 1 |
 | **unigenitus** | NOUN | `L075641` | 4 |  |  |  | unigenitus 4 |  |  |
-| **unio** | ADV | `L075648,L075649` | 1 |  |  |  | unio 1 |  |  |
 | **unio** | NOUN | `L075649` | 144 |  |  |  | unio 144 |  |  |
 | **unio** | VERB | `L075648` | 363 |  |  |  | unio 358 |  | unio 5 |
 | **unitas** | NOUN | `L075658` | 142 |  |  | unitas 1 | unitas 134 |  | unitas 7 |
-| **unite** | ADV | `L075659` | 1 |  |  |  | unite 1 |  |  |
+| **unite** | ADV | `L075659` | 2 |  |  |  | unio 1, unite 1 |  |  |
 | **unitive** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  | unitiue 1 |  |  |
 | **unitivus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | unitiuus 1 |  |  |
 | **unitus** | ADJ | `L075663` | 2 |  |  |  |  |  | unitus 2 |
@@ -829,9 +824,8 @@
 | **vulgaris** | ADJ | `L076250` | 17 |  | vulgaris 1 | vulgaris 1 |  |  | uulgaris 15 |
 | **vulgaritas** | NOUN | `L076251` | 1 |  |  |  |  |  | uulgaritas 1 |
 | **vulgariter** | ADV | `L076252` | 7 |  |  |  |  |  | uulgariter 7 |
-| **vulgo** | ADV | `L076262` | 5 |  |  | vulgo 5 |  |  |  |
+| **vulgo** | ADV | `L076262` | 6 |  | vulgus 1 | vulgo 5 |  |  |  |
 | **vulgo** | VERB | `L076261` | 2 | uulgo 1 | vulgo 1 |  |  |  |  |
-| **vulgus** | ADV | `L076263` | 1 |  | vulgus 1 |  |  |  |  |
 | **vulgus** | NOUN | `L076263` | 18 | uulgus 2 | vulgus 1 | vulgus 10 | uulgus 1 |  | uulgus 4 |
 | **Vulimarus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Vulimarus 2 |  |
 | **vulnero** | VERB | `L076269` | 13 |  | vulnero 2 | vulnero 8 | uulnero 3 |  |  |

@@ -1,4 +1,4 @@
-1430 entrées.
+1420 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -152,7 +152,6 @@
 | **illaesus** | NOUN | `L033665` | 1 |  |  |  | illaesus 1 |  |  |
 | **illatio** | NOUN | `L033678` | 1 |  |  |  |  |  | illatio 1 |
 | **illaudabilis** | ADJ | `L033685` | 1 |  |  |  | illaudabilis 1 |  |  |
-| **ille** | ADV | `L033688` | 1 |  | ille 1 |  |  |  |  |
 | **ille** | DET | `L033688` | 3696 | ille 112 | ille 245 | ille 453 | ille 1670 | ille 833 | ille 383 |
 | **ille** | PRON | `L033688` | 1784 |  |  | ille 1784 |  |  |  |
 | **illecebra** | NOUN | `L033689` | 2 | illecebra 1 |  |  | illecebra 1 |  |  |
@@ -169,6 +168,7 @@
 | **illinc** | ADV | `L033745` | 8 | illinc 5 | illinc 3 |  |  |  |  |
 | **illino** | VERB | `L033748` | 3 | illino 2 |  | inlino 1 |  |  |  |
 | **illo** | ADV | `L033764` | 5 | illo 1 |  | illo 4 |  |  |  |
+| **illoc** | ADV | `L033765` | 1 |  | ille 1 |  |  |  |  |
 | **illuc** | ADV | `L033774` | 31 | illuc 9 |  | illuc 17 | illuc 4 | illuc 1 |  |
 | **illuceo** | VERB | `L033775` | 1 |  |  |  |  | illuceo 1 |  |
 | **illucesco** | VERB | `L033776` | 2 |  |  | illucesco 2 |  |  |  |
@@ -252,9 +252,8 @@
 | **immobilitas** | NOUN | `L034021` | 14 |  |  |  | immobilitas 14 |  |  |
 | **immobiliter** | ADV | `L034022` | 14 |  |  |  | immobiliter 14 |  |  |
 | **immoderantia** | NOUN | `L034023` | 2 |  |  |  | immoderantia 2 |  |  |
-| **immoderate** | ADV | `L034024` | 1 |  |  | immoderate 1 |  |  |  |
+| **immoderate** | ADV | `L034024` | 2 |  |  | immoderate 1 | immoderatus 1 |  |  |
 | **immoderatus** | ADJ | `L034026` | 6 |  | immoderatus 2 | immoderatus 1 | immoderatus 3 |  |  |
-| **immoderatus** | ADV | `L034026` | 1 |  |  |  | immoderatus 1 |  |  |
 | **immodestus** | ADJ | `L034029` | 1 |  |  | immodestus 1 |  |  |  |
 | **immodestus** | ADV | `L034029` | 1 |  | immodestus 1 |  |  |  |  |
 | **immodice** | ADV | `L034030` | 1 |  |  | immodice 1 |  |  |  |
@@ -399,9 +398,8 @@
 | **impulsio** | NOUN | `L034468` | 2 |  |  |  | impulsio 2 |  |  |
 | **impulsivus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | impulsiuus 1 |  |  |
 | **impulsus** | NOUN | `L034473` | 8 |  |  | impulsus 2 | impulsus 6 |  |  |
-| **impune** | ADV | `L034477` | 5 | impune 3 |  | impune 2 |  |  |  |
+| **impune** | ADV | `L034477` | 9 | impune 3 | impunis 4 | impune 2 |  |  |  |
 | **impunis** | ADJ | `L034478` | 1 | impunis 1 |  |  |  |  |  |
-| **impunis** | ADV | `L034478` | 4 |  | impunis 4 |  |  |  |  |
 | **impunitas** | NOUN | `L034479` | 3 |  |  | impunitas 3 |  |  |  |
 | **impunitus** | ADJ | `L034481` | 1 |  |  |  | impunitus 1 |  |  |
 | **impuritas** | NOUN | `L034485` | 2 |  |  |  | impuritas 2 |  |  |
@@ -505,15 +503,13 @@
 | **inconstans** | ADJ | `L035037` | 2 |  |  | inconstans 2 |  |  |  |
 | **inconstantia** | NOUN | `L035039` | 6 |  | inconstantia 1 | inconstantia 4 | inconstantia 1 |  |  |
 | **inconsuetus** | ADJ | `L035043` | 1 |  |  |  | inconsuetus 1 |  |  |
-| **inconsulte** | ADV | `L035044` | 1 |  |  |  |  |  | inconsulte 1 |
-| **inconsultus** | ADV | `L035047,L035048` | 1 |  | inconsultus 1 |  |  |  |  |
+| **inconsulte** | ADV | `L035044` | 2 |  | inconsultus 1 |  |  |  | inconsulte 1 |
 | **inconsutilis** | ADJ | `L035053` | 3 |  |  | inconsutilis 1 |  |  | inconsutilis 2 |
 | **incontaminatus** | ADJ | `L035057` | 1 |  |  | incontaminatus 1 |  |  |  |
 | **incontinens** | ADJ | `L035063` | 4 |  |  |  | incontinens 4 |  |  |
 | **incontinentia** | NOUN | `L035065` | 1 |  |  | incontinentia 1 |  |  |  |
 | **inconveniens** | ADJ | `L035075` | 121 |  |  |  | inconueniens 117 |  | inconueniens 4 |
-| **inconveniens** | ADV | `L035075` | 1 |  |  |  | inconueniens 1 |  |  |
-| **inconvenienter** | ADV | `L035076` | 7 |  |  |  | inconuenienter 5 |  | inconuenienter 2 |
+| **inconvenienter** | ADV | `L035076` | 8 |  |  |  | inconuenienter 5, inconueniens 1 |  | inconuenienter 2 |
 | **incorporalis** | ADJ | `L035094` | 6 |  |  |  | incorporalis 6 |  |  |
 | **incorporeus** | ADJ | `L035101` | 44 |  |  |  | incorporeus 44 |  |  |
 | **incorporeus** | NOUN | `L035101` | 1 |  |  |  | incorporeus 1 |  |  |
@@ -590,11 +586,10 @@
 | **indigestus** | ADJ | `L035399` | 1 |  |  |  | indigestus 1 |  |  |
 | **indignanter** | ADV | `L035408` | 1 |  |  |  |  |  | indignanter 1 |
 | **indignatio** | NOUN | `L035409` | 8 |  | indignatio 1 | indignatio 4 | indignatio 1 |  | indignatio 2 |
-| **indigne** | ADV | `L035414` | 6 |  |  | indigne 4 |  |  | indigne 2 |
+| **indigne** | ADV | `L035414` | 8 |  | indignus 2 | indigne 4 |  |  | indigne 2 |
 | **indignitas** | NOUN | `L035415` | 1 |  |  | indignitas 1 |  |  |  |
 | **indignor** | VERB | `L035418` | 14 |  | indignor 4 | indignor 7 |  |  | indignor 3 |
 | **indignus** | ADJ | `L035419,L035420` | 17 | indignus 2 | indignus 2 | indignus 4 | indignus 4 | indignus 3 | indignus 2 |
-| **indignus** | ADV | `L035419,L035420` | 2 |  | indignus 2 |  |  |  |  |
 | **indignus** | NOUN | `L035419,L035420` | 1 |  |  |  | indignus 1 |  |  |
 | **indiligenter** | ADV | `L035424` | 1 |  |  | indiligenter 1 |  |  |  |
 | **indiligentia** | NOUN | `L035425` | 1 |  | indiligentia 1 |  |  |  |  |
@@ -645,8 +640,7 @@
 | **inebrio** | VERB | `L035602` | 9 |  |  | inebrio 4 | inebrio 5 |  |  |
 | **inedia** | NOUN | `L035604` | 1 | inedia 1 |  |  |  |  |  |
 | **ineffabilis** | ADJ | `L035606` | 1 |  |  |  |  |  | ineffabilis 1 |
-| **ineffabilis** | ADV | `L035606` | 1 |  |  |  | ineffabilis 1 |  |  |
-| **ineffabiliter** | ADV | `L035608` | 1 |  |  |  |  |  | ineffabiliter 1 |
+| **ineffabiliter** | ADV | `L035608` | 2 |  |  |  | ineffabilis 1 |  | ineffabiliter 1 |
 | **inefficax** | ADJ | `L035612` | 1 |  |  |  | inefficax 1 |  |  |
 | **inenarrabilis** | ADJ | `L035639` | 5 |  |  | inenarrabilis 2 | inenarrabilis 1 |  | inenarrabilis 2 |
 | **ineo** | VERB | `L035648` | 32 | ineo 4 |  | ineo 23 | ineo 2 |  | ineo 3 |
@@ -1002,9 +996,8 @@
 | **intemperantia** | NOUN | `L037005` | 1 |  |  | intemperantia 1 |  |  |  |
 | **intemperatus** | ADJ | `L037008` | 3 |  |  |  | intemperatus 3 |  |  |
 | **intemperies** | NOUN | `L037010` | 1 |  |  | intemperies 1 |  |  |  |
-| **intempestive** | ADV | `L037011` | 1 |  |  | intempestive 1 |  |  |  |
+| **intempestive** | ADV | `L037011` | 2 |  | intempestivus 1 | intempestive 1 |  |  |  |
 | **intempestivus** | ADJ | `L037014` | 1 |  |  | intempestivus 1 |  |  |  |
-| **intempestivus** | ADV | `L037014` | 1 |  | intempestivus 1 |  |  |  |  |
 | **intendo** | VERB | `L037020` | 279 | intendo 2 | intendo 5 | intendo 15 | intendo 205 |  | intendo 52 |
 | **intense** | ADV | `L037024` | 4 |  |  |  | intense 4 |  |  |
 | **intensio** | NOUN | `L037026` | 15 |  |  |  | intensio 15 |  |  |
@@ -1084,9 +1077,9 @@
 | **intestinus** | ADJ | `L037485` | 1 |  | intestinus 1 |  |  |  |  |
 | **intexo** | VERB | `L037487` | 2 |  |  |  |  |  | intexo 2 |
 | **intibus** | NOUN | `L037493` | 1 |  |  | intibum 1 |  |  |  |
+| **intime** | ADV | `L037497` | 1 |  |  |  | intimus 1 |  |  |
 | **intimo** | VERB | `L037499` | 2 |  |  |  |  |  | intimo 2 |
 | **intimus** | ADJ | `L037501` | 9 |  |  | intimus 1 | intimus 8 |  |  |
-| **intimus** | ADV | `L037501,L037502` | 1 |  |  |  | intimus 1 |  |  |
 | **intimus** | NOUN | `L037502` | 1 |  |  | intimus 1 |  |  |  |
 | **intingo** | VERB | `L037506` | 5 |  |  | intinguo 5 |  |  |  |
 | **intolerabilis** | ADJ | `L037510` | 3 |  |  | intolerabilis 1 |  |  | intolerabilis 2 |
@@ -1154,10 +1147,9 @@
 | **inviolatus** | ADJ | `L037722` | 1 | inuiolatus 1 |  |  |  |  |  |
 | **inviolo** | VERB | `L037724` | 1 |  |  |  |  | inuiolo 1 |  |
 | **invisibilis** | ADJ | `L037730` | 46 |  |  | invisibilis 3 | inuisibilis 38 |  | inuisibilis 5 |
-| **invisibilis** | ADV | `L037730` | 1 |  |  |  | inuisibilis 1 |  |  |
 | **invisibilis** | NOUN | `L037730` | 1 |  |  |  | inuisibilis 1 |  |  |
 | **invisibilitas** | NOUN | `L037731` | 1 |  |  |  | inuisibilitas 1 |  |  |
-| **invisibiliter** | ADV | `L037732` | 9 |  |  |  | inuisibiliter 9 |  |  |
+| **invisibiliter** | ADV | `L037732` | 10 |  |  |  | inuisibiliter 9, inuisibilis 1 |  |  |
 | **inviso** | VERB | `L037736` | 6 | inuiso 1 |  | inviso 5 |  |  |  |
 | **invisus** | ADJ | `L037738,L037739` | 14 | inuisus 13 | invisus 1 |  |  |  |  |
 | **invitatio** | NOUN | `L037744` | 1 |  |  | invitatio 1 |  |  |  |
@@ -1245,9 +1237,8 @@
 | **Irpicis** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Irpicis 1 |  |
 | **irradio** | VERB | `L037988` | 2 |  |  |  |  |  | irradio 2 |
 | **irrationabilis** | ADJ | `L037994` | 17 |  |  |  | irrationabilis 16 |  | irrationabilis 1 |
-| **irrationabilis** | ADV | `L037994` | 1 |  |  |  | irrationabilis 1 |  |  |
 | **irrationabilitas** | NOUN | `L037995` | 1 |  |  |  | irrationabilitas 1 |  |  |
-| **irrationabiliter** | ADV | `L037996` | 3 |  |  |  | irrationabiliter 3 |  |  |
+| **irrationabiliter** | ADV | `L037996` | 4 |  |  |  | irrationabiliter 3, irrationabilis 1 |  |  |
 | **irrationalis** | ADJ | `L037998` | 24 |  |  |  | irrationalis 24 |  |  |
 | **irrationalis** | NOUN | `L037998` | 1 |  |  |  | irrationalis 1 |  |  |
 | **irrationalitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | irrationalitas 1 |  |  |
@@ -1406,7 +1397,7 @@
 | **jussum** | NOUN | `L038605` | 2 | iussum 1 | iussum 1 |  |  |  |  |
 | **jussus** | NOUN | `L038606` | 10 | iussus 2 | iussus 3 | iussus 4 |  |  | iussus 1 |
 | **justa** | NOUN | `L038608` | 2 | iusta 2 |  |  |  |  |  |
-| **juste** | ADV | `L038609` | 18 |  |  | iuste 4 | iuste 10 | iuste 1 | iuste 3 |
+| **juste** | ADV | `L038609` | 19 |  | iustus 1 | iuste 4 | iuste 10 | iuste 1 | iuste 3 |
 | **justificatio** | NOUN | `L038611` | 12 |  |  | iustificatio 7 | iustificatio 5 |  |  |
 | **justifico** | VERB | `L038615` | 40 |  |  | iustifico 31, justifico 1 | iustifico 7 |  | iustifico 1 |
 | **Justinianus** | PROPN | `L038619` | 1 |  |  |  |  | Justinianus 1 |  |
@@ -1415,7 +1406,6 @@
 | **Justus** | NOUN | `L038627` | 3 |  |  |  | iustus 3 |  |  |
 | **Justus** | PROPN | `L038627` | 10 |  |  | Iustus 2 |  | Justus 8 |  |
 | **justus** | ADJ | `L038628` | 201 | iustus 3 | iustus 5 | iustus 84 | iustus 30 | iustus 61 | iustus 18 |
-| **justus** | ADV | `L038628` | 1 |  | iustus 1 |  |  |  |  |
 | **juvamentum** | NOUN | `L038639` | 1 |  |  |  | iuuamentum 1 |  |  |
 | **Juvenalis** | PROPN | `L038646` | 1 |  |  |  |  |  | iuuenalis 1 |
 | **juvenca** | NOUN | `L038649` | 3 | iuuenca 1 | iuvenca 2 |  |  |  |  |

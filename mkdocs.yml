@@ -167,6 +167,7 @@ nav:
       - lemmatisatio/segmentatio.md
       - lemmatisatio/homonyma.md
       - lemmatisatio/extra.md
+      - lemmatisatio/subordinata.md
       - lemmatisatio/dissensus.md
       - lemmatisatio/lexicon/index.md
   - Règles: regulae.md
