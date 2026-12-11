@@ -1,4 +1,4 @@
-954 entrées.
+955 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -862,6 +862,7 @@
 | **multo** | X | `L045290,L045291` | 1 |  |  |  |  |  | multo 1 |
 | **multoque** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  | multoque 1 |  |  |
 | **multoties** | ADV | `L045293` | 4 |  |  |  | multoties 2 |  | multotiens 2 |
+| **multum** | ADV | — | 150 | multum 9 | multus 7 | multum 80, multus 3 | plus 15, multum 11, multus 2 | plus 6 | multum 16, plus 1 |
 | **multus** | ADJ | `L045294` | 629 |  | plurimus 1 | multus 627, plurimus 1 |  |  |  |
 | **multus** | DET | `L045294` | 825 | multus 38, multum 1 | multus 58 |  | multus 626 | multus 21 | multus 81 |
 | **muluanius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | Mulvanius 1 |  |  |  |

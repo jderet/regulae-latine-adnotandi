@@ -1,7 +1,8 @@
-840 entrées.
+842 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
+| **u** | ADV | — | 10 |  |  | v 10 |  |  |  |
 | **vacatio** | NOUN | `L073380` | 5 |  |  | vacatio 2 | uacatio 3 |  |  |
 | **vacca** | NOUN | `L073383` | 3 | uacca 1 | vacca 1 |  |  | uacca 1 |  |
 | **Vaccula** | PROPN | `L073390` | 20 |  |  |  |  | Vaccula 20 |  |
@@ -488,7 +489,8 @@
 | **virtualis** (LX-8, hors Vocabularium) | ADJ | — | 5 |  |  |  | uirtualis 4 |  | uirtualis 1 |
 | **virtualiter** (LX-8, hors Vocabularium) | ADV | — | 3 |  |  |  | uirtualiter 3 |  |  |
 | **virtuo** (LX-8, hors Vocabularium) | VERB | — | 5 |  |  |  |  |  | uirtuo 5 |
-| **virtuose** (LE-7, Du Cange : VIRTUOSE) | ADV | — | 8 |  |  |  | uirtuose 3 |  | uirtuose 5 |
+| **virtuose** | ADV | — | 5 |  |  |  |  |  | uirtuose 5 |
+| **virtuose** (LE-7, Du Cange : VIRTUOSE) | ADV | — | 3 |  |  |  | uirtuose 3 |  |  |
 | **virtuosus** | ADJ | `L075145` | 35 |  |  |  | uirtuosus 35 |  |  |
 | **virtuosus** | NOUN | `L075145` | 2 |  |  |  | uirtuosus 2 |  |  |
 | **virtus** | NOUN | `L075146` | 1766 | uirtus 34 | virtus 20 | virtus 174 | uirtus 1453 | uirtus 5 | uirtus 80 |

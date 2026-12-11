@@ -1,4 +1,4 @@
-730 entrées.
+731 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -685,7 +685,8 @@
 | **Rubricatus** | ADJ | `L061628` | 1 |  | rubricatus 1 |  |  |  |  |
 | **rubus** | NOUN | `L061635` | 11 | rubus 1 |  | rubus 10 |  |  |  |
 | **Ruchi** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ruchi 1 |  |
-| **rude** (LE-7, Du Cange : RUDE) | ADV | — | 2 |  |  |  |  |  | rude 2 |
+| **rude** | ADV | — | 1 |  |  |  |  |  | rude 1 |
+| **rude** (LE-7, Du Cange : RUDE) | ADV | — | 1 |  |  |  |  |  | rude 1 |
 | **rudens** | NOUN | `L061652` | 1 | rudens 1 |  |  |  |  |  |
 | **rudimentum** | NOUN | `L061664` | 1 |  |  |  | rudimentum 1 |  |  |
 | **rudis** | ADJ | `L061666` | 14 | rudis 3 | rudis 2 | rudis 5 | rudis 1 |  | rudis 3 |

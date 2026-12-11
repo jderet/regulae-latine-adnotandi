@@ -9,6 +9,10 @@ du Gaffiot et du Georges) et les six treebanks UD latins de .cache/ud, puis écr
   lemmatisatio-lexicon-X.fr.md       tous les lemmes des treebanks, ramenés au lemme normatif (une page par lettre)
   lemmatisatio-graphiae-X.fr.md      graphies et formes de renvoi du Vocabularium → lemme (une page par lettre)
   lemmatisatio-homonyma-X.fr.md      groupes d'homonymes du Vocabularium (une page par lettre)
+  lemmatisatio-subordinata-*.fr.md   mots définis dans l'article d'un autre (chapitre LD)
+
+Le chapitre LD ajoute une ligne pour le corpus du LASLA relié à LiLa, s'il est présent dans .cache/lasla
+(ou la variable LASLA) : fichiers conllup/*.conllup de https://zenodo.org/records/8370759 (CC BY-NC-SA).
 
 La résolution suit la procédure de docs/lemmatisatio/principia.fr.md (LX-1 à LX-8).
 
@@ -212,6 +216,12 @@ class Vocabularium:
         if not vus:
             return None
         meilleur = min(vus, key=lambda i: vus[i])
+        if vus[meilleur][0] == 2 and g == "N" and groupe(self.L[meilleur]["upos"]) == "I":
+            # LD-5 : un nom n'est jamais lemmatisé sous un adverbe ; l'adjectif substantivé occasionnel
+            # garde l'adjectif (multum « beaucoup de choses » ⇒ multus, et non plurimum)
+            adj = [i for i in vus if groupe(self.L[i]["upos"]) == "A"]
+            if adj:
+                return self.publie(min(adj, key=lambda i: vus[i]))
         if vus[meilleur][0] == 2 and vus[meilleur][1] == 2:
             return None  # seulement un renvoi, d'une autre catégorie : pas le même mot
         return self.publie(meilleur)
@@ -323,6 +333,8 @@ def normatif(V, lemme, forme, upos, genre=None):
     if g == "I" and (kf in DEGRES_ADV or k in DEGRES_ADV):
         lem = DEGRES_ADV.get(kf) or DEGRES_ADV[k]
         i = V.chercher(lem, "ADV")
+        if i and cle(V.L[i]["lemme"]) != cle(lem) and DEGRES_ADV.get(cle(V.L[i]["lemme"])) == lem:
+            return lem, i, "LA-4"   # LD-2 : l'entrée publiée au superlatif (plurimum) est citée au positif
         return (V.L[i]["lemme"] if i else lem), i or "", "LA-4"
     if g == "A" and k in DEGRES_ADJ:
         lem = DEGRES_ADJ[k]
@@ -340,10 +352,24 @@ def normatif(V, lemme, forme, upos, genre=None):
         upos = "PROPN"   # LS-4 : un peuple est PROPN, même si le treebank le met en NOUN (CIRCSE)
         lemme = V.cles_peuples[cle(lemme)]
     i = V.chercher(lemme, upos, genre)
+    if (upos == "ADV" and kf != k and kf.endswith(DEGRE_ADV_FIN) and k in positifs_adv(kf)
+            and not any((V.L[j]["upos"] or "").startswith("ADV") for _, j in V.par_cle.get(k, []))):
+        propre = [j for _, j in V.par_cle.get(k, []) if cle(V.L[j]["lemme"]) == k]
+        if propre:   # entrée du positif mal catégorisée (audacter noté VERB) : lemme du Vocabularium (LX-7)
+            return V.L[propre[0]]["lemme"], propre[0], "LA-4"
+        return construire(lemme, upos), "", "LD-3"   # occultius ⇒ occulte, même absent du Vocabularium
     if i and upos == "ADV" and kf != k and groupe(V.L[i]["upos"]) in ("A", "V", "N"):
         j = adverbe(V, i, kf)      # LA-2 : l'adverbe n'est jamais rattaché à sa base
         if j:
             return V.L[j]["lemme"], j, "LA-2"
+    if i and upos == "ADV":
+        ki = cle(V.L[i]["lemme"])
+        if DEGRES_ADV.get(ki) and cle(DEGRES_ADV[ki]) == k:
+            return DEGRES_ADV[ki], i, "LA-4"   # multum ⇒ entrée publiée plurimum, citée au positif
+        if ki != k and groupe(V.L[i]["upos"]) in ("A", "V", "N") and not adverbe(V, i, kf):
+            # LD-3 : adverbe que le Vocabularium fond dans un nom ou un adjectif (occulte ⇒ occultum) :
+            # il garde sa propre forme de citation
+            return construire(lemme, upos), "", "LD-3"
     if i:
         lem = V.L[i]["lemme"]
         if lem in V.peuples:
@@ -408,6 +434,29 @@ def lire_treebanks():
                         GENRES[(t[1], t[3], t[2])][g.group(1)] += 1
                     if "VerbForm=Part" in t[5]:
                         PARTICIPES[tb][(t[1], t[3], t[2])] += 1
+    return data
+
+
+LASLA = os.environ.get("LASLA") or os.path.join(RACINE, ".cache", "lasla")
+# Corpus du LASLA relié à LiLa (Zenodo 8370759, CC BY-NC-SA) : facultatif, sert seulement aux mesures du chapitre LD.
+
+
+def lire_lasla():
+    data = collections.Counter()
+    for f in sorted(glob.glob(os.path.join(LASLA, "*.conllup"))):
+        with open(f, encoding="utf8") as fh:
+            for l in fh:
+                if not l[:1].isdigit():
+                    continue
+                t = l.rstrip("\n").split("\t")
+                if len(t) < 10 or t[3] in ("PUNCT", "X") or t[2] in ("_", ""):
+                    continue
+                data[(t[1], t[3], t[2])] += 1
+                g = re.search(r"Gender=([A-Za-z]+)(?:\||$)", t[5])
+                if g:
+                    GENRES[(t[1], t[3], t[2])][g.group(1)] += 1
+                if "VerbForm=Part" in t[5]:
+                    PARTICIPES["LASLA"][(t[1], t[3], t[2])] += 1
     return data
 
 
@@ -606,6 +655,8 @@ def main():
         print(tb, dict(mesures[tb]))
 
 
+EX_LASLA = collections.defaultdict(collections.Counter)  # (classe, lemme propre ?) -> (lemme LASLA, normatif) -> n
+
 CLASSES_SUB = [  # (UPOS du sous-lemme, UPOS de l'article) -> classe
     (("ADV", "ADJ"), "adverbe tiré d'un adjectif", "*acerbe* < *acerbus*, *absurde* < *absurdus*, *similiter* < *similis*"),
     (("ADV", "VERB"), "adverbe tiré d'un participe", "*docte* < *doceo*, *absolute* < *absolvo*"),
@@ -671,14 +722,15 @@ def subordinata(V, data, tbs, cache):
     # treebanks
     tok = collections.defaultdict(collections.Counter)
     attest = collections.Counter()
-    for tb in tbs:
+    def compter(tb, ud=True):
         for (forme, upos, lemme), n in data[tb].items():
             lem, i, regle = cache[(lemme, forme if forme[:1].isupper() else forme.lower(), upos)]
             m = tok[tb]
             m["mots"] += n
             if i in subset:
                 m["sub"] += n
-                attest[i] += n
+                if tb != "LASLA":
+                    attest[i] += n
                 j = tete(i)
                 if j and cle(lemme) == cle(V.L[j]["lemme"]) and cle(lemme) != cle(lem):
                     m["sub_tete"] += n
@@ -694,6 +746,10 @@ def subordinata(V, data, tbs, cache):
                     m["part_verbe"] += np_
                 else:
                     m["part_propre"] += np_
+            if tb == "LASLA" and i in subset and m is not None:
+                EX_LASLA[(classe[i], cle(lemme) == cle(lem))][(lemme, lem)] += n
+    for tb in tbs:
+        compter(tb)
     out = []
     out.append(f"| Lemmes du Vocabularium | Nombre | Part |\n|---|---:|---:|")
     tot = len(lemmes)
@@ -725,10 +781,22 @@ def subordinata(V, data, tbs, cache):
     plus = ", ".join(f"*{V.L[i]['lemme']}* ({nb(n)})" for i, n in attest.most_common(25))
     out.append(f"Sous-lemmes les plus fréquents dans UD : {plus}.")
     ecrire("lemmatisatio-subordinata-vocabularium.fr.md", "\n".join(out))
+    lasla = lire_lasla()
+    if lasla:
+        data = dict(data)
+        data["LASLA"] = lasla
+        for (forme, upos, lemme), n in lasla.items():
+            c = (lemme, forme if forme[:1].isupper() else forme.lower(), upos)
+            if c not in cache:
+                gs = GENRES.get((forme, upos, lemme))
+                cache[c] = normatif(V, lemme, forme, upos, gs.most_common(1)[0][0] if gs else None)
+        compter("LASLA")
+        for (k, propre), c in sorted(EX_LASLA.items(), key=lambda x: -sum(x[1].values())):
+            print("LASLA", k, "lemme propre" if propre else "AUTRE", sum(c.values()), c.most_common(12))
     out = ["| Treebank | Mots | Lemme normatif = sous-lemme du L&S | … dont le treebank donne l'article | "
            "Adverbes dérivés : lemme propre | sous la base | Participes : sous le verbe | lemme propre |",
            "|---|---:|---:|---:|---:|---:|---:|---:|"]
-    for tb in tbs:
+    for tb in tbs + (["LASLA"] if lasla else []):
         m = tok[tb]
         out.append(f"| {tb} | {nb(m['mots'])} | {nb(m['sub'])} ({100*m['sub']/m['mots']:.1f} %) | {nb(m['sub_tete'])} | "
                    f"{nb(m['adv_propre'])} | {nb(m['adv_base'])} | {nb(m['part_verbe'])} | {nb(m['part_propre'])} |")

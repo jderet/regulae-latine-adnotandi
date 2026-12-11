@@ -60,7 +60,7 @@ Le LASLA (Liège, depuis 1961) lemmatise et analyse les textes classiques à la 
 - les noms propres marqués `N`, les adjectifs tirés d'un nom propre marqués `A` (*Latinus N* le roi, *Latinus A* l'adjectif) ;
 - les degrés au positif, le degré étant noté dans l'analyse (code `A` comparatif, `J` superlatif) ;
 - les **adverbes dérivés** sous leur propre lemme : *aliter*, *breviter*, *graviter*, *pariter*, *crudeliter* sont des lemmes de l'*Énéide* (Mellet et Purnelle 2002) ;
-- les **participes** sous un lemme propre quand ils ont un emploi d'adjectif (Passarotti et al. 2025) ;
+- les **participes** sous un lemme propre quand ils ont un emploi d'adjectif (Passarotti et al. 2025). Dans le corpus publié, 17 097 mots `ADJ` ont pour lemme un participe-adjectif, et 73 685 participes `VERB` sont sous le verbe ([mesure](subordinata.md#26-le-forcellini-et-le-lasla-mesures)) ;
 - *se* sous *sui* ;
 - un code de catégorie et de flexion (`A3`, `B2`…).
 
@@ -253,7 +253,20 @@ Le lemme du LASLA suit le Forcellini. Ses indices d'homonymes (*populus1*, *popu
 *Apport* : il confirme le choix *aliquis* / *aliqui* (LP-5) et la nécessité d'identifiants plutôt que d'indices dans le lemme (LH-1).
 
 **Fantoli, M., Passarotti, M. et Longrée, D. (2024). « Lemmas in Dialogue: Linking the L.A.S.L.A. Corpus to the LiLa Knowledge Base ». *Recent Trends and Findings in Latin Linguistics* II, De Gruyter, p. 297–314** [non lu : accès payant].
-Version longue du précédent.
+Version longue du précédent. Les données qu'il décrit sont publiques et ont été dépouillées (entrée suivante).
+
+**CIRCSE/LASLA v1.0.1 (2023). *Linking LASLA corpus – LiLa LemmaBank*. Zenodo, doi:10.5281/zenodo.8370759, CC BY-NC-SA** [données dépouillées en entier].
+Le corpus du LASLA (1 839 371 mots, 242 fichiers CoNLL-U étendus) donne pour chaque mot :
+- le lemme LASLA et son indice d'homonyme (`LASLAVariant`, `N` pour les noms propres) ;
+- la catégorie UD et les traits ;
+- le lien vers un lemme (`lilaLemma`) ou vers un hypolemme (`lilaIpoLemma`) de LiLa.
+
+Les liens vers un hypolemme se répartissent ainsi :
+- 28 792 adverbes : le LASLA a un lemme *facile*, *certe*, *longe*, que LiLa range sous l'adjectif ;
+- 17 097 adjectifs : le LASLA a un lemme *altus*, *notus*, *doctus*, que LiLa range sous le verbe ;
+- quelques conjonctions et pronoms.
+
+*Apport* : la preuve, sur 1,8 million de mots, que le LASLA donne leur lemme aux adverbes dérivés et aux participes-adjectifs, même quand le Forcellini les traite dans l'article d'un autre mot ([§ 2.6](subordinata.md#26-le-forcellini-et-le-lasla-mesures)). Les hypolemmes de LiLa sont exactement les lemmes du LASLA qu'une autre ressource range sous leur base. C'est la correspondance que fixe LD-8.
 
 **Passarotti, M., Iurescia, F. et Ruffolo, P. (2025). « Harmonizing Divergent Lemmatization and Part-of-Speech Tagging Practices for Latin Participles through the LiLa Knowledge Base ». LAW XIX, p. 103–114** [lu en entier].
 L'étude mesure les participes dans six corpus reliés à LiLa (LASLA, ITTB, UDante, CIRCSE, CLaSSES, Fibonacci) :
@@ -269,6 +282,10 @@ L'Index Thomisticus met toujours le participe sous le verbe. Le LASLA et le Corp
 L'article décrit la fiche du LASLA (forme, lemme, référence, analyse) et la définition du lemme, « le mot tel qu'il figure au dictionnaire », celui de Forcellini. Le code morphologique note le degré de l'adjectif et de l'adverbe, la voix, et pour les mots subordonnants le mode du verbe régi. Les conventions d'indices d'homonymes sont détaillées en annexe (§ 2.2).
 *Apport* : c'est la première norme explicite de départage des homonymes. LH-2 (la catégorie d'abord) et LH-3 (la flexion ensuite) en reprennent l'ordre. Le dernier recours du LASLA, la fréquence, est remplacé ici par le sens (LH-4).
 
+**Forcellini, Ae. (1864–1871). *Lexicon totius Latinitatis*, éd. F. Corradini et J. Perin, Padoue, préfaces de Forcellini, Furlanetto et Corradini** [passages des préfaces sur les dérivés, les participes et les degrés lus ; volumes A à S consultés par l'océrisation d'archive.org].
+D'après la préface de Furlanetto, reprise par Corradini, les participes et les degrés des noms et des adverbes sont donnés dans l'article du mot de base, et répétés à la fin de l'article (*in calce vocabuli*). Le lexique comprend les noms propres et « tous les adjectifs qui en sont tirés ». Dans les volumes, les adverbes dérivés ont leur propre article (DOCTE, ABSURDE, ACERBE), alors que les participes-adjectifs sont souvent traités à la fin de l'article du verbe (*Abditus … est etiam adject.* dans ABDO ; *Abundans, v. abundo*).
+*Apport* : le dictionnaire de référence du LASLA ne range pas les mots comme le Lewis & Short. Le LASLA lui-même ne suit pas cette mise en page pour ses lemmes ([§ 2.6](subordinata.md#26-le-forcellini-et-le-lasla-mesures)). La place dans un dictionnaire n'est donc pas un critère de lemme.
+
 **Denooz, J. (2004). « Opera latina : une base de données sur internet ». *Euphrosyne* 32, p. 79–88** [lu en partie].
 L'article présente le site d'interrogation : environ 1,8 million de mots, recherche par lemme et indice, par code morphologique ou par subordination. Il précise l'édition de référence : Forcellini, éd. de Corradini, Padoue, 1864.
 *Apport* : l'édition exacte du dictionnaire de référence du LASLA.
@@ -282,6 +299,10 @@ Le corpus compte plus de 2,5 millions de mots, vérifiés par un philologue. Les
 *Apport* : la taille et le statut du corpus de référence d'EvaLatin et de CIRCSE.
 
 ### 5.4 Évaluation et outils
+
+**Marongiu, P. et Sassolini, E. (2026). « From Lemmatization to Legal Terminology: Assessing an Hybrid Pipeline on Justinian's Digest ». LT4HALA 2026, p. 418–428** [lu en partie].
+L'article lemmatise le Digeste avec LatinPipe (F1 95,05), puis fait corriger les lemmes par un grand modèle de langue (GPT-4o-mini). Le meilleur réglage, avec quelques exemples, atteint 96,49. Le gain porte surtout sur les lemmes fréquents et sur les verbes. Le grec reste un problème : LatinPipe écrit le pseudo-lemme *greek.expression*, et le modèle traduit καί en *et*. Le corpus du LASLA y sert de référence générale « pour l'excellente qualité de sa lemmatisation ».
+*Apport* : aucune convention nouvelle. Les lemmatiseurs les plus récents reproduisent les conventions de leurs données d'entraînement, d'où la nécessité d'une norme écrite (LE-1 pour le grec).
 
 **Eger, S., vor der Brück, T. et Mehler, A. (2015). « Lexicon-assisted tagging and lemmatization in Latin: A comparison of six taggers and two lemmatization methods ». LaTeCH 2015, p. 105–113** [sections 1, 2 et 6 lues].
 Sur un corpus du latin médiéval (Monumenta Germaniae Historica), la lemmatisation par lexique atteint 93 à 94 % et les lemmatiseurs appris 94 à 95 % (jusqu'à 95,30 %). Le lexique souffre des « variations libres de lemme » (*honos* / *honor*) et des nombres.
@@ -309,16 +330,20 @@ L'article harmonise les traits des cinq treebanks UD et du LASLA pour évaluer l
 
 ### 5.5 Linguistique et lexicographie
 
-**Pinkster, H. (1972). *On Latin Adverbs*. Amsterdam, North-Holland, ch. 5, « Adverbs as Derived Forms », p. 63–70** [résumé de l'éditeur seul].
-Le chapitre examine si l'adverbe est une forme fléchie de l'adjectif ou un mot dérivé, et distingue trois versions de la thèse flexionnelle.
+**Pinkster, H. (1972). *On Latin Adverbs*. Amsterdam, North-Holland (réimpr. Amsterdam University Press, 2005), ch. 5, « Adverbs as Derived Forms », p. 63–70** [résumé de l'éditeur seul : chapitre payant chez Cambridge et chez De Gruyter].
+Le chapitre se demande comment rendre compte du fait que la plupart des adverbes sont apparentés, par la forme et par le sens, à des adjectifs, des noms, des pronoms ou des verbes. Il oppose deux solutions :
+1. l'adverbe est une forme de ces mots, et n'est donc pas une catégorie à part ;
+2. l'adverbe leur est apparenté par dérivation, et c'est un mot invariable. C'est la vue traditionnelle, qui remonte à Chrysippe.
+
+La première solution a trois versions : adverbe et adjectif sont des formes d'un même lexème ; l'adverbe est formé par un morphème vide ; tous les adverbes sont des cas adverbiaux. Le résumé lui oppose une difficulté : il faut alors décrire le comparatif et le superlatif d'un adverbe.
 *Apport* : il montre que la question est réelle en linguistique latine. Une norme d'annotation doit donc la trancher par convention, et le fait ici avec le critère d'UD (changement de catégorie).
 
 **Hummel, M. (2014). « The Adjective-Adverb Interface in Romance and English »** [introduction lue].
 L'article rappelle que le statut de *-iter*, de l'anglais *-ly* et du roman *-ment(e)* est discuté (Pinkster 1972 ; Haspelmath 1996 ; Ricca 1998). Les uns y voient une flexion, les autres un suffixe.
 *Apport* : il confirme que le choix de LA-2 est une convention, alignée sur UD et sur la pratique majoritaire.
 
-**Lexème, flexion et dérivation (manuels de morphologie ; Atkins et Rundell 2008 pour la lexicographie)** [synthèses générales seulement].
-Le lexème réunit les formes fléchies. La dérivation relie deux lexèmes. Choisir les entrées d'un dictionnaire et choisir la forme du lemme sont deux décisions distinctes.
+**Lexème, flexion et dérivation** [notions générales de morphologie, prises dans la documentation d'UD et dans les articles de LiLa et de WFL cités ici].
+Le lexème réunit les formes fléchies, et la dérivation relie deux lexèmes. Les manuels de lexicographie n'ont pas été consultés. Le fait qu'un dictionnaire range ses mots pour des raisons de rédaction est établi ici directement, en comparant le Lewis & Short, le Gaffiot et le Forcellini ([§ 1 et 2.6](subordinata.md)).
 *Apport* : le cadre de LD-1 et LD-2.
 
 **Le Vocabularium d'adnotationes-latinae, décisions 6, 10, 11, 87 et 89** [lu en entier].
@@ -354,4 +379,7 @@ Il fait un lemme de chaque article et de chaque sous-lemme du Lewis & Short qui 
 - Pellegrini, M. et al. (2022). « Enhancing Derivational Information on Latin Lemmas in the LiLa Knowledge Base ». *PBML* 119, p. 67–92.
 - Pinkster, H. (1972). *On Latin Adverbs*. Amsterdam.
 - Reichle, E. (2017). *Annotation guidelines for substandard Latin* (PaLaFra).
+- Marongiu, P. et Sassolini, E. (2026). « From Lemmatization to Legal Terminology ». LT4HALA 2026, p. 418–428.
+- Forcellini, Ae. (1864–1871). *Lexicon totius Latinitatis*, éd. Corradini et Perin, Padoue. Archive.org : forcellini1 à forcellini4, 5forcellini.
+- CIRCSE/LASLA v1.0.1 (2023). *Linking LASLA corpus – LiLa LemmaBank*. Zenodo, doi:10.5281/zenodo.8370759.
 - adnotationes-latinae : `scripts/annotation/norme.md`, `decisions.md`, `lemmes.tsv`, `vedettes.tsv`.

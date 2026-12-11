@@ -577,6 +577,7 @@
 | **seraph** (LX-8, hors Vocabularium) | NOUN | — | 3 |  |  |  | seraph 3 |  |  |
 | **Seraphin** | NOUN | `L064585` | 1 |  |  |  |  |  | seraphin 1 |
 | **Serapio** | PROPN | `L064590` | 3 |  |  | Serapio 3 |  |  |  |
+| **Sere** | ADV | `L064599` | 1 |  |  | sere 1 |  |  |  |
 | **serenitas** | NOUN | `L064608` | 4 |  |  |  |  |  | serenitas 4 |
 | **sereno** | VERB | `L064609` | 1 | sereno 1 |  |  |  |  |  |
 | **serenus** | ADJ | `L064612` | 136 | serenus 3 |  | serenus 4 |  | serenus 127 | serenus 2 |
@@ -587,7 +588,7 @@
 | **Sericus** | ADJ | `L064638` | 1 |  |  |  |  |  | sericus 1 |
 | **series** | NOUN | `L064640` | 4 | series 1 | series 1 |  |  |  | series 2 |
 | **serius** | ADJ | `L064654` | 4 | serius 1 |  | serius 2 |  |  | serius 1 |
-| **serius** | ADV | `L064655` | 2 |  | serus 1 | sere 1 |  |  |  |
+| **serius** | ADV | `L064655` | 1 |  | serus 1 |  |  |  |  |
 | **sermo** | NOUN | `L064656` | 228 | sermo 4 | sermo 10 | sermo 153 | sermo 40 | sermo 2 | sermo 19 |
 | **sero** | ADV | `L064671` | 13 | sero 3 | sero 1 | sero 9 |  |  |  |
 | **sero** | VERB | `L064668,L064669,L064670` | 55 | sero 3 | sero 3 | sero 47 | sero 1 |  | sero 1 |
@@ -623,7 +624,6 @@
 | **sescenti** | ADJ | `L064778` | 2 |  | sescenti 2 |  |  |  |  |
 | **sescenti** | NUM | `L064778` | 12 |  |  | sescenti 11 |  | sescenti 1 |  |
 | **sescentorum** (LX-8, hors Vocabularium) | NUM | — | 1 |  |  | sescentorum 1 |  |  |  |
-| **sescuplaris** | ADV | `L064784` | 10 |  |  | v 10 |  |  |  |
 | **sescuplaris** | NOUN | `L064784` | 1 |  |  |  |  |  | u 1 |
 | **sescuplaris** | NUM | `L064784` | 14 |  |  | V 1 | u 13 |  |  |
 | **sescuplaris** | X | `L064784` | 1 |  |  |  |  |  | u 1 |

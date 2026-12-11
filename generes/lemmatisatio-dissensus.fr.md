@@ -83,7 +83,7 @@
 | *castris* | NOUN | 82 |  | *castrum* | *castra* |  |  | *castra* | **castra** `L012040` (LX-4) |
 | *litteris* | NOUN | 79 | *littera* | *littera* | *littera* | *littera* |  | *litterae* | **littera** `L040774` (LX-4) |
 | *facile* | ADV | 78 | *facile* | *facilis* | *facile* | *facile* |  | *facile* | **facile** `L027573` (LX-4) |
-| *plus* | ADV | 78 | *multum* | *multus* | *multum* | *plus* | *plus* | *multum* | **plurimum** `L054792` (LA-4) |
+| *plus* | ADV | 78 | *multum* | *multus* | *multum* | *plus* | *plus* | *multum* | **multum** `L054792` (LA-4) |
 | *summa* | ADJ | 76 | *superus* | *superus* | *summus* | *summus* |  | *summus* | **superus** `L068781` (LJ-3) |
 | *iii* | NUM | 75 |  |  | *tres* | *iii* |  |  | **iii** — (LN-5) |
 | *loca* | NOUN | 71 | *locus* | *locum* | *locus* | *locus* | *locum* |  | **locus** `L040878` (LX-4) |
@@ -97,7 +97,7 @@
 | *qua* | ADV | 61 | *qua* | *qua* | *quare* | *qua* |  | *qua* | **qua** `L058789` (LX-4) |
 | *inferiora* | ADJ | 60 |  | *inferus* |  | *inferus* |  | *infra* | **inferus** `L035882` (LX-4) |
 | *maris* | NOUN | 59 | *mare* | *mare* | *mare* | *mas* |  | *mare* | **mare** `L042498` (LX-4) |
-| *multum* | ADV | 59 | *multum* | *multus* | *multum* | *multum* |  | *multum* | **plurimum** `L054792` (LX-4) |
+| *multum* | ADV | 59 | *multum* | *multus* | *multum* | *multum* |  | *multum* | **multum** `L054792` (LA-4) |
 | *quantum* | DET | 59 | *quantum* | *quantus* |  | *quantus* | *quantus* | *quantus* | **quantus** `L059033` (LX-4) |
 | *summo* | ADJ | 59 | *superus* | *superus* | *summus* | *summus* | *summus* | *summus* | **superus** `L068781` (LJ-3) |
 | *germanis* | NOUN | 58 |  |  | *germani* |  | *germanus* |  | **germanus** `L030392` (LX-4) |
@@ -273,7 +273,7 @@
 | *obediens* | VERB | 15 |  |  |  | *obedio* | *oboedio* | *oboedio* | **oboedio** `L047822` (LX-4) |
 | *pauci* | ADJ | 15 |  | *pauci* | *paucus* |  |  |  | **paucus** `L051268` (LX-4) |
 | *pedem* | NOUN | 15 | *pes* | *pedis* | *pes* | *pes* |  | *pes* | **pes** `L053208` (LX-4) |
-| *plurimum* | ADV | 15 | *multum* | *multus* | *multum* |  |  | *multum* | **plurimum** `L054792` (LA-4) |
+| *plurimum* | ADV | 15 | *multum* | *multus* | *multum* |  |  | *multum* | **multum** `L054792` (LA-4) |
 | *pridem* | ADV | 15 | *dem* | *pridem* | *pridem* |  |  |  | **pridem** `L056789` (LX-4) |
 | *queritur* | VERB | 15 |  |  | *queror* |  |  | *quaero* | **quaero** `L058939` (LX-4) |
 | *quo* | DET | 15 | *quis* | *qui* | *quis* |  | *qui* | *qui* | **qui** `L059160` (LX-4) |
@@ -503,7 +503,7 @@
 | *xiiii* | NUM | 6 |  |  | *xiiii* |  | ** | *xiiii* | **xiiii** — (LN-5) |
 | *abiectis* | VERB | 5 |  |  | *abicio* | *abiicio* |  |  | **abicio** `L000134` (LX-4) |
 | *aderit* | VERB | 5 | *assum* | *adsum* | *adsum* |  |  |  | **adsum** `L001591` (LX-4) |
-| *audacius* | ADV | 5 |  | *audax* | *audacter* |  |  |  | **audaciter** `L007550` (LA-2) |
+| *audacius* | ADV | 5 |  | *audax* | *audacter* |  |  |  | **audacter** `L007551` (LA-4) |
 | *beniuolentia* | NOUN | 5 |  |  | *beneuolentia* |  |  | *beniuolentia* | **benevolentia** `L008835` (LX-4) |
 | *brachia* | NOUN | 5 | *brachium* |  | *bracchium* |  |  | *brachium* | **bracchium** `L009631` (LX-4) |
 | *brachium* | NOUN | 5 |  | *bracchium* | *bracchium* |  |  | *brachium* | **bracchium** `L009631` (LX-4) |
@@ -599,7 +599,7 @@
 | *multis* | NOUN | 4 | *multi* | *multa* |  |  |  |  | **multi** `L045201` (LX-4) |
 | *nubila* | NOUN | 4 | *nubilum* | *nubila* |  |  |  |  | **nubila** `L047265` (LX-4) |
 | *obediat* | VERB | 4 |  |  |  | *obedio* |  | *oboedio* | **oboedio** `L047822` (LX-4) |
-| *ocius* | ADV | 4 | *ociter* | *ocior* |  |  |  |  | **ocissime** `L048286` (LA-4) |
+| *ocius* | ADV | 4 | *ociter* | *ocior* |  |  |  |  | **ocius** `L048286` (LA-4) |
 | *pascendi* | VERB | 4 |  |  | *pascor* |  | *pasco* |  | **pasco** `L051019` (LX-4) |
 | *passis* | VERB | 4 |  | *patior* | *pando* | *patior* |  |  | **patior** `L051182` (LX-4) |
 | *periculosum* | ADJ | 4 |  | *periculosus* | *pericolosus* | *periculosus* |  |  | **periculosus** `L052373` (LX-4) |

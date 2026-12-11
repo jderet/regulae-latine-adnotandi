@@ -135,8 +135,8 @@
 | **occo** | VERB | `L048215` | 3 |  |  | occo 2 |  |  | occo 1 |
 | **occulo** | VERB | `L048223` | 31 | occulo 4 | occulo 4 | occulo 3 | occulo 17 |  | occulo 3 |
 | **occultatio** | NOUN | `L048227` | 3 |  |  | occultatio 1 | occultatio 2 |  |  |
+| **occulte** | ADV | — | 12 |  | occulte 4 | occulte 5 | occulte 3 |  |  |
 | **occulto** | VERB | `L048232` | 18 |  |  | occulto 11 | occulto 7 |  |  |
-| **occultum** | ADV | `L048233` | 12 |  | occulte 4 | occulte 5 | occulte 3 |  |  |
 | **occultum** | NOUN | `L048233` | 1 |  |  | occultum 1 |  |  |  |
 | **occultus** | ADJ | `L048234` | 27 | occultus 2 |  | occultus 21 | occultus 2 |  | occultus 2 |
 | **occumbo** | VERB | `L048235` | 2 |  | occumbo 1 | occumbo 1 |  |  |  |
@@ -153,7 +153,7 @@
 | **ochiover** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | ochiouer 1 |
 | **ocimum** | NOUN | `L048282` | 1 |  |  | ocimum 1 |  |  |  |
 | **ocior** | ADJ | `L048285` | 2 |  | ocior 2 |  |  |  |  |
-| **ocissime** | ADV | `L048286` | 4 | ociter 3 | ocior 1 |  |  |  |  |
+| **ocius** | ADV | — | 4 | ociter 3 | ocior 1 |  |  |  |  |
 | **oclo** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | oclo 1 |
 | **ocrea** | NOUN | `L048294` | 1 |  |  | ocrea 1 |  |  |  |
 | **Octarus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Octarus 1 |  |

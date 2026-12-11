@@ -967,7 +967,6 @@
 | **plerusque** | DET | `L054679` | 19 | plerusque 1 | plerusque 1 |  | plerusque 12 |  | plerusque 5 |
 | **plico** | VERB | `L054704` | 1 |  |  | plico 1 |  |  |  |
 | **Plinius** | PROPN | `L054707` | 1 |  |  |  |  |  | plinius 1 |
-| **ploera** | ADV | `L054729` | 1 |  |  |  | plures 1 |  |  |
 | **ploratus** | NOUN | `L054737` | 2 |  |  | ploratus 2 |  |  |  |
 | **ploro** | VERB | `L054738` | 15 |  | ploro 4 | ploro 11 |  |  |  |
 | **plu** (LX-8, hors Vocabularium) | VERB | — | 1 |  | plu 1 |  |  |  |  |
@@ -978,8 +977,8 @@
 | **pluralis** | NOUN | `L054780` | 1 |  |  |  | pluralis 1 |  |  |
 | **pluralitas** | NOUN | `L054781` | 30 |  |  |  | pluralitas 29 |  | pluralitas 1 |
 | **pluraliter** | ADV | `L054782` | 10 |  |  |  | pluraliter 10 |  |  |
+| **plures** | ADV | — | 1 |  |  |  | plures 1 |  |  |
 | **pluries** | ADV | `L054787` | 2 |  |  |  | pluries 2 |  |  |
-| **plurimum** | ADV | `L054792` | 150 | multum 9 | multus 7 | multum 80, multus 3 | plus 15, multum 11, multus 2 | plus 6 | multum 16, plus 1 |
 | **plurumus** (LX-8, hors Vocabularium) | ADV | — | 1 |  | plurumus 1 |  |  |  |  |
 | **Pluttianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Pluttianum 1 |  |
 | **pluvia** | NOUN | `L054810` | 5 |  |  | pluvia 5 |  |  |  |
@@ -1159,6 +1158,7 @@
 | **potabilis** | ADJ | `L055536` | 1 |  |  |  | potabilis 1 |  |  |
 | **potatio** | NOUN | `L055547` | 2 |  |  |  | potatio 2 |  |  |
 | **potator** | NOUN | `L055548` | 1 |  |  | potator 1 |  |  |  |
+| **pote** | ADV | `L055552` | 1 |  |  |  |  |  | pote 1 |
 | **potens** | ADJ | `L055553` | 36 | potens 7 | potens 2 | potens 22 |  |  | potens 5 |
 | **potentatus** | NOUN | `L055555` | 1 |  |  | potentatus 1 |  |  |  |
 | **potentia** | NOUN | `L055558` | 1186 | potentia 2 | potentia 5 | potentia 13 | potentia 1142 |  | potentia 24 |
@@ -1171,7 +1171,7 @@
 | **potior** | ADJ | `L055593` | 20 |  |  |  | potior 20 |  |  |
 | **potior** | VERB | `L055590` | 20 | potior 1 | potior 1 | potior 12 | potior 4 |  | potior 2 |
 | **potis** | ADJ | `L055594` | 19 | potis 1 | potis 2 | potis 1 |  |  | potis 15 |
-| **potissime** | ADV | `L055596` | 16 |  |  |  |  |  | potissime 15, pote 1 |
+| **potissime** | ADV | `L055596` | 15 |  |  |  |  |  | potissime 15 |
 | **potiuncula** | NOUN | `L055606` | 1 |  | potiuncula 1 |  |  |  |  |
 | **potius** | ADV | `L055607` | 133 | potius 11 | potis 5 | potius 64, potissimum 8 | pote 21, potius 6 |  | potius 18 |
 | **poto** | VERB | `L055610` | 15 | poto 1 | poto 2, poto, 1 | poto 2 | poto 5 |  | poto 4 |

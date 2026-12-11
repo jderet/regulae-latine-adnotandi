@@ -58,6 +58,7 @@
 | **nativus** | ADJ | `L046021` | 3 |  | nativus 1 | nativus 1 |  |  | natiuus 1 |
 | **nato** | VERB | `L046022` | 6 | nato 3 | nato 2 | nato 1 |  |  |  |
 | **Natta** | PROPN | `L046024` | 1 |  |  | Natta 1 |  |  |  |
+| **natu** | ADV | — | 5 |  |  | natu 5 |  |  |  |
 | **natura** | NOUN | `L046027` | 1994 | natura 11 | natura 8 | natura 95 | natura 1774 |  | natura 106 |
 | **natura** | PROPN | `L046027` | 1 | natura 1 |  |  |  |  |  |
 | **natura** | X | `L046027` | 1 |  |  |  |  |  | natura 1 |
@@ -68,7 +69,6 @@
 | **naturatus** (LX-8, hors Vocabularium) | ADJ | — | 2 |  |  |  | naturatus 2 |  |  |
 | **naturo** (LE-7, Du Cange : NATURARE) | VERB | — | 1 |  |  |  |  |  | naturo 1 |
 | **natus** | ADJ | `L046036` | 2 |  | natus 2 |  |  |  |  |
-| **natus** | ADV | `L046036,L046037,L046039` | 5 |  |  | natu 5 |  |  |  |
 | **natus** | NOUN | `L046037,L046039` | 70 | natus 62, natu 1 | natus 3 | natus 3 |  |  | natus 1 |
 | **natus** | VERB | `L046036,L046037,L046039` | 1 |  | natus 1 |  |  |  |  |
 | **navalis** | ADJ | `L046044` | 4 |  | navalis 3 | navalis 1 |  |  |  |

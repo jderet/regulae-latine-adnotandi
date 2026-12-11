@@ -1707,8 +1707,8 @@
 | **aucupor** | VERB | `L007548` | 1 | aucupor 1 |  |  |  |  |  |
 | **Audaccarus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Audaccarus 2 |  |
 | **audacia** | NOUN | `L007549` | 14 |  | audacia 7 | audacia 3 | audacia 2 |  | audacia 2 |
-| **audaciter** | ADV | `L007550` | 6 | audaciter 1 | audax 1 | audacter 4 |  |  |  |
-| **audacter** | ADV | `L007551` | 4 |  | audacter 1 | audacter 2 |  |  | audacter 1 |
+| **audaciter** | ADV | `L007550` | 2 | audaciter 1 | audax 1 |  |  |  |  |
+| **audacter** | ADV | `L007551` | 8 |  | audacter 1 | audacter 6 |  |  | audacter 1 |
 | **audax** | ADJ | `L007554` | 17 | audax 12 | audax 2 | audax 3 |  |  |  |
 | **audax** | ADV | `L007554` | 1 |  | audax 1 |  |  |  |  |
 | **audenter** | ADV | `L007557` | 1 |  |  | audenter 1 |  |  |  |
