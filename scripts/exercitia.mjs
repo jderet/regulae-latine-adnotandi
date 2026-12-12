@@ -165,6 +165,20 @@ function verifier() {
           });
           if (T.filter(t => t.head === 0).length !== 1) pb.push(`${ou} : ${T.filter(t => t.head === 0).length} racines`);
           if (cycle(heads)) pb.push(`${ou} : cycle`);
+          // FOC-3 : la particule d'emphase dépend de la tête du constituant voisin
+          // (qui la précède pour quoque, solum…, qui la suit pour etiam, tantum…).
+          const APRES = new Set(['quoque', 'solum', 'modo', 'demum', 'dumtaxat']);
+          const AVANT = new Set(['etiam', 'et', 'vel', 'tantum', 'saltem', 'praesertim', 'imprimis']);
+          const INTERNES = new Set(['amod', 'det', 'nummod', 'case', 'nmod', 'flat', 'flat:name', 'appos', 'fixed', 'acl', 'acl:relcl']);
+          if (!cycle(heads)) T.forEach(t => {
+            if (t.rel !== 'advmod:emph' || !(APRES.has(t.lemma) || AVANT.has(t.lemma))) return;
+            const v = T[t.id + (APRES.has(t.lemma) ? -2 : 0)];
+            if (!v) { pb.push(`${ou} : ${t.form} sans constituant voisin (FOC-3)`); return; }
+            // Remonter du voisin jusqu'à la tête de la particule par des relations internes au constituant.
+            let n = v, ok = n.id === t.head;
+            while (!ok && n.head && INTERNES.has(n.rel)) { n = T[n.head - 1]; ok = n.id === t.head; }
+            if (!ok) pb.push(`${ou} : ${t.form} devrait dépendre de la tête du constituant ${APRES.has(t.lemma) ? 'qui le précède' : 'qui le suit'} (${v.form}) (FOC-3)`);
+          });
           const asks = raw.ask || ['arbre'];
           asks.forEach(a => {
             const [type, w, x, y] = typeof a === 'string' ? [a] : a;
