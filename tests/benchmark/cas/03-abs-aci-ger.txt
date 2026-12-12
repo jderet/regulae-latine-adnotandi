@@ -1,0 +1,234 @@
+// Ablatif absolu (ABS), proposition infinitive (ACI), gérondif et adjectif verbal (GER).
+
+§ abs-01a ABS-1 ABS-2
+# note = participe passif : nom nsubj:pass, participe advcl:abs du prédicat principal
+urbe urbs NOUN 2 nsubj:pass Case=Abl @ABS-2
+capta capio VERB 7 advcl:abs Case=Abl|VerbForm=Part|Voice=Pass @ABS-1
+, , PUNCT 2 punct @EX-6
+Caesar Caesar PROPN 7 nsubj
+ad ad ADP 6 case
+castra castra NOUN 7 obl:lmod @LT-1 @LS-3:L
+rediit redeo VERB 0 root
+
+§ abs-01b ABS-1 ABS-2
+# note = nom prédicat d'un ablatif absolu : le nom prédicat est tête, l'autre nsubj
+Caesare Caesar PROPN 2 nsubj @ABS-2
+duce dux NOUN 4 advcl:abs @ABS-1
+Galli Gallus PROPN 4 nsubj:pass
+uicti vinco VERB 0 root VerbForm=Part|Voice=Pass
+sunt sum AUX 4 aux:pass
+
+§ abs-01c ABS-1 ABS-2
+# note = adjectif prédicat d'un ablatif absolu
+Hannibale Hannibal PROPN 2 nsubj @ABS-2
+uiuo vivus ADJ 4 advcl:abs @ABS-1
+Romani Romanus PROPN 4 nsubj
+timebant timeo VERB 0 root
+
+§ abs-01d ABS-1 ABS-2
+# note = pronom personnel + nom : me consule
+me ego PRON 2 nsubj Case=Abl @ABS-2
+consule consul NOUN 4 advcl:abs @ABS-1
+res res NOUN 4 nsubj
+floruit floreo VERB 0 root
+
+§ abs-02a ABS-2
+# note = participe présent actif : nom nsubj, non nsubj:pass
+regnante regno VERB 3 advcl:abs VerbForm=Part|Voice=Act|Aspect=Imp
+Augusto Augustus PROPN 1 nsubj @ABS-2
+natus nascor VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 3 aux
+
+§ abs-02b ABS-2
+# note = participe parfait d'un déponent : nom nsubj
+duce dux NOUN 2 nsubj @ABS-2
+profecto proficiscor VERB 4 advcl:abs VerbForm=Part|Voice=Pass @ABS-1
+milites miles NOUN 4 nsubj
+fugerunt fugio VERB 0 root
+
+§ abs-03 ABS-3
+# note = participe sans nom : la proposition qui en dépend est son sujet csubj:pass
+audito audio VERB 6 advcl:abs Case=Abl|VerbForm=Part|Voice=Pass @ABS-3
+eum is DET 4 nsubj
+Romam Roma PROPN 4 obl:lmod
+uenisse venio VERB 1 csubj:pass VerbForm=Inf @ABS-3
+, , PUNCT 1 punct
+profectus proficiscor VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 6 aux
+
+§ abs-04a ABS-4
+# note = accusatif absolu (latin tardif)
+uisa video VERB 5 advcl:abs Case=Acc|VerbForm=Part|Voice=Pass @ABS-4
+stella stella NOUN 1 nsubj:pass @ABS-2
+, , PUNCT 1 punct
+magi magus NOUN 5 nsubj
+gauisi gaudeo VERB 0 root VerbForm=Part|Voice=Pass
+sunt sum AUX 5 aux
+
+§ abs-04b ABS-4
+# note = génitif absolu
+dicentis dico VERB 4 advcl:abs Case=Gen|VerbForm=Part|Voice=Act @ABS-4
+eius is DET 1 nsubj @ABS-2
+omnes omnis DET 4 nsubj
+tacuerunt taceo VERB 0 root
+
+§ abs-05 ABS-5 REL-4
+# note = relatif de liaison dans un ablatif absolu : nsubj:pass, la proposition est racine
+quibus qui DET 2 det @DET-3:HDU
+rebus res NOUN 3 nsubj:pass @ABS-5
+cognitis cognosco VERB 5 advcl:abs VerbForm=Part|Voice=Pass @ABS-5
+Caesar Caesar PROPN 5 nsubj
+profectus proficiscor VERB 0 root VerbForm=Part|Voice=Pass @REL-4
+est sum AUX 5 aux
+
+§ aci-01a ACI-1
+# note = infinitive objet : infinitif ccomp, accusatif nsubj
+dico dico VERB 0 root
+Caesarem Caesar PROPN 3 nsubj @ACI-1
+uenisse venio VERB 1 ccomp VerbForm=Inf @ACI-1
+
+§ aci-01b ACI-1
+# note = infinitif passif : l'accusatif est nsubj:pass
+scio scio VERB 0 root
+urbem urbs NOUN 3 nsubj:pass @ACI-1
+captam capio VERB 1 ccomp VerbForm=Part|Voice=Pass @ACI-1
+esse sum AUX 3 aux:pass @COP-3
+
+§ aci-01c ACI-1 CN-4
+# note = infinitive sujet de necesse est : csubj
+necesse necesse ADJ 0 root
+est sum AUX 1 cop
+te tu PRON 4 nsubj
+abire abeo VERB 1 csubj VerbForm=Inf @ACI-1 @CN-4 @IMP-1
+
+§ aci-01d ACI-1
+# note = infinitive sujet d'un verbe passif : csubj:pass
+traditur trado VERB 0 root Voice=Pass
+Romulum Romulus PROPN 4 nsubj @ACI-1
+urbem urbs NOUN 4 obj
+condidisse condo VERB 1 csubj:pass VerbForm=Inf @ACI-1
+
+§ aci-02a ACI-2
+# note = infinitif sans sujet propre : xcomp
+uincere vinco VERB 2 xcomp VerbForm=Inf @ACI-2
+possum possum VERB 0 root @LV-2:L
+
+§ aci-02b ACI-2
+legere lego VERB 2 xcomp VerbForm=Inf @ACI-2
+incipit incipio VERB 0 root
+
+§ aci-02c ACI-2
+# note = uolo sans accusatif : xcomp
+uolo volo VERB 0 root @LG-2:L
+abire abeo VERB 1 xcomp VerbForm=Inf @ACI-2
+
+§ aci-03a ACI-3
+# note = iubeo + accusatif + infinitif actif : obj + xcomp
+iubet jubeo VERB 0 root @LG-2:L
+eos is DET 1 obj @ACI-3
+castra castra NOUN 4 obj
+munire munio VERB 1 xcomp VerbForm=Inf|Voice=Act @ACI-3
+
+§ aci-03b ACI-3
+# paire = aci-3
+# note = iubeo + infinitif passif : infinitive ccomp
+pontem pons NOUN 2 nsubj:pass @ACI-3
+rescindi rescindo VERB 3 ccomp VerbForm=Inf|Voice=Pass @ACI-3
+iubet jubeo VERB 0 root
+
+§ aci-03c ACI-3
+# paire = aci-3
+# note = iubeo sans accusatif : infinitive ccomp
+iubet jubeo VERB 0 root
+abire abeo VERB 1 ccomp VerbForm=Inf @ACI-3
+
+§ aci-03d ACI-3
+# note = cogo : toujours obj + xcomp
+hostes hostis NOUN 2 obj @ACI-3
+cogit cogo VERB 0 root
+cedere cedo VERB 2 xcomp VerbForm=Inf @ACI-3
+
+§ aci-03e ACI-3
+# note = patior : toujours une infinitive ccomp
+patior patior VERB 0 root
+te tu PRON 3 nsubj @ACI-3
+abire abeo VERB 1 ccomp VerbForm=Inf @ACI-3
+
+§ aci-03f ACI-3
+# note = uolo + accusatif + infinitif : infinitive ccomp
+uolo volo VERB 0 root
+te tu PRON 3 nsubj @ACI-3
+uenire venio VERB 1 ccomp VerbForm=Inf @ACI-3
+
+§ aci-04a ACI-4
+# note = nominatif + infinitif avec dicitur : nsubj:pass du verbe principal, infinitif xcomp
+Homerus Homerus PROPN 2 nsubj:pass @ACI-4
+dicitur dico VERB 0 root Voice=Pass
+caecus caecus ADJ 2 xcomp @ACI-4
+fuisse sum AUX 3 cop VerbForm=Inf
+
+§ aci-04b ACI-4
+# note = uidetur + infinitif : nominatif nsubj, infinitif xcomp
+Marcus Marcus PROPN 2 nsubj @ACI-4
+uidetur video VERB 0 root Voice=Pass
+errasse erro VERB 2 xcomp VerbForm=Inf @ACI-4
+
+§ aci-05 ACI-5
+# note = infinitif de narration : racine, le sujet reste nsubj
+hostes hostis NOUN 2 nsubj @ACI-5
+instare insto VERB 0 root VerbForm=Inf @ACI-5 @MOD-4
+
+§ ger-01a GER-1 GER-3 GER-4
+# note = gérondif après ad : VERB, VerbForm=Ger, ad mark, groupe advcl
+ad ad ADP 2 mark @GER-3
+pugnandum pugno VERB 3 advcl VerbForm=Ger|Case=Acc @GER-1:ULF @GER-4
+uenerunt venio VERB 0 root
+
+§ ger-01b GER-1 GER-3 GER-4
+# note = gérondif complément de nom avec objet : acl, l'objet reste obj
+cupiditas cupiditas NOUN 0 root
+agros ager NOUN 3 obj @GER-3
+uastandi vasto VERB 1 acl VerbForm=Ger|Case=Gen @GER-1:ULF @GER-4
+
+§ ger-02a GER-2 GER-3
+# note = adjectif verbal accordé : tête du groupe, le nom nsubj:pass, ad mark
+ad ad ADP 3 mark @GER-3
+pacem pax NOUN 3 nsubj:pass @GER-2
+petendam peto VERB 4 advcl VerbForm=Gdv|Case=Acc|Gender=Fem @GER-2 @GER-1:UF @GER-4
+uenerunt venio VERB 0 root
+
+§ ger-02b GER-2 PRE-3
+# note = génitif + causa : le groupe est acl de causa (GER-4 l'emporte sur le nmod de PRE-3, GEN-1), le nom nsubj:pass
+pacis pax NOUN 2 nsubj:pass @GER-2
+petendae peto VERB 3 acl VerbForm=Gdv|Case=Gen @GER-2 @GER-4
+causa causa NOUN 4 obl @PRE-3:HDU
+uenerunt venio VERB 0 root
+
+§ ger-02c GER-2
+# note = datif : l'adjectif verbal est tête
+decemuiri decemviri NOUN 0 root @LS-3:L
+legibus lex NOUN 3 nsubj:pass @GER-2
+scribundis scribo VERB 1 acl VerbForm=Gdv|Case=Dat @GER-2
+
+§ ger-04a GER-4
+# note = gérondif complément d'un adjectif : xcomp
+cupidus cupidus ADJ 0 root
+uidendi video VERB 1 xcomp VerbForm=Ger|Case=Gen @GER-4
+
+§ ger-04b GER-4
+# note = argument d'un verbe : xcomp, l'objet du verbe en obj
+curat curo VERB 0 root
+pontem pons NOUN 1 obj @GER-4
+faciendum facio VERB 1 xcomp VerbForm=Gdv|Case=Acc @GER-4
+
+§ ger-04c GER-4
+# note = gérondif complément de nom sans objet : acl
+ars ars NOUN 0 root
+dicendi dico VERB 1 acl VerbForm=Ger|Case=Gen @GER-4
+
+§ ger-05 GER-5 AG-2
+# note = périphrase obligative : l'adjectif verbal tête, sum aux:pass, datif d'agent obl:agent
+mihi ego PRON 2 obl:agent Case=Dat @GER-5 @AG-2
+legendus lego VERB 0 root VerbForm=Gdv @GER-5
+est sum AUX 2 aux:pass @GER-5 @COP-3
+liber liber NOUN 2 nsubj:pass

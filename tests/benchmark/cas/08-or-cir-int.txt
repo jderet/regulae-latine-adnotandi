@@ -1,0 +1,347 @@
+// Discours rapporté (OR), circonstancielles (CIR), interrogation (INT).
+
+§ or-01a OR-1 LEM-2
+# note = inquit en incise : le discours dépend de lui en ccomp:reported ; inquit est la racine
+uenio venio VERB 3 ccomp:reported @OR-1
+, , PUNCT 3 punct
+inquit inquam VERB 0 root @OR-1:HDUL @LEM-2:L
+, , PUNCT 3 punct
+Romam Roma PROPN 1 obl:lmod
+
+§ or-01b OR-1 OR-3 EX-6
+# note = verbe de parole avant le discours, deux-points : un seul arbre
+Marcus Marcus PROPN 2 nsubj
+dixit dico VERB 0 root @OR-3
+: : PUNCT 4 punct @EX-6
+ueni venio VERB 2 ccomp:reported Mood=Imp @OR-1 @OR-3
+
+§ or-01c OR-1
+# note = verbe de parole après le discours
+ueni venio VERB 3 ccomp:reported Mood=Imp @OR-1
+, , PUNCT 1 punct
+ait aio VERB 0 root @LX-7:UL
+
+§ or-02 OR-2
+# note = verbe de parole passif : csubj:reported
+dictum dico VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 1 aux:pass
+: : PUNCT 4 punct
+ama amo VERB 1 csubj:reported Mood=Imp @OR-2
+deum deus NOUN 4 obj
+
+§ or-04a OR-4 EX-5
+# note = verbe de demande en parenthèse : parataxis:reporting
+parce parco VERB 0 root Mood=Imp
+, , PUNCT 3 punct
+precor precor VERB 1 parataxis:reporting @OR-4 @EX-5
+, , PUNCT 3 punct
+mihi ego PRON 1 obl:arg
+
+§ or-04b OR-4
+# note = verbe d'opinion en parenthèse
+uenit venio VERB 0 root
+, , PUNCT 3 punct
+credo credo VERB 1 parataxis:reporting @OR-4
+, , PUNCT 3 punct
+Marcus Marcus PROPN 1 nsubj
+
+§ or-05 OR-5
+# note = mot qui prépare le discours : il garde sa relation, le discours reste ccomp:reported
+sic sic ADV 2 advmod @OR-5
+respondit respondeo VERB 0 root
+: : PUNCT 4 punct
+nolo nolo VERB 2 ccomp:reported @OR-5 @NEG-9:U
+
+§ or-05b OR-5
+hoc hic DET 2 obj @OR-5
+dixit dico VERB 0 root
+: : PUNCT 4 punct
+abi abeo VERB 2 ccomp:reported Mood=Imp @OR-5
+
+§ or-06a OR-6 ACI-5
+# note = discours indirect libre : l'infinitif est racine, l'accusatif nsubj
+se sui PRON 3 nsubj Reflex=Yes @OR-6 @LEM-5:L @IMP-7:ULF
+Romam Roma PROPN 3 obl:lmod
+iturum eo VERB 0 root VerbForm=Part|Aspect=Prosp @OR-6
+esse sum AUX 3 aux
+
+§ or-06b OR-6 MOD-6
+# note = ordre au subjonctif dans le discours indirect : racine
+Caesar Caesar PROPN 4 nsubj
+in in ADP 3 case
+Galliam Gallia PROPN 4 obl:lmod
+reuerteretur reverto VERB 0 root Mood=Sub @OR-6 @MOD-6:HDF
+
+§ or-07 OR-7
+# note = citation employée comme un nom : relation de sa fonction, hoc son det
+hoc hic DET 3 det @OR-7
+ipsum ipse DET 3 det
+honeste honeste ADV 4 obj @OR-7
+laudat laudo VERB 0 root
+
+§ cir-01a CIR-1 CIR-2
+# note = circonstancielle : advcl sans sous-type, subordonnant SCONJ mark
+cum cum SCONJ 2 mark @CIR-1:HDU @CIR-2:U
+uenisset venio VERB 4 advcl Mood=Sub @CIR-1
+, , PUNCT 2 punct
+abiit abeo VERB 0 root
+
+§ cir-01b CIR-1 CIR-4
+# note = circonstancielle dans une autre subordonnée : advcl du prédicat qu'elle modifie
+dixit dico VERB 0 root
+se sui PRON 3 nsubj
+abiturum abeo VERB 1 ccomp VerbForm=Part
+si si SCONJ 5 mark @CIR-2:U
+pluisset pluo VERB 3 advcl Mood=Sub @CIR-1 @IMP-6
+
+§ cir-02 CIR-2
+# note = subordonnants : SCONJ (dum, quia, quamquam, postquam, licet)
+dum dum SCONJ 2 mark @CIR-2:HDU
+legit lego VERB 9 advcl
+, , PUNCT 2 punct
+quia quia SCONJ 5 mark @CIR-2:HDU
+fessus fessus ADJ 9 advcl
+, , PUNCT 5 punct
+postquam postquam SCONJ 8 mark @CIR-2:HDU
+cenauit ceno VERB 9 advcl
+dormit dormio VERB 0 root
+
+§ cir-02b CIR-2
+# note = licet employé comme conjonction : SCONJ
+licet licet SCONJ 2 mark @CIR-2:HDU
+fremant fremo VERB 4 advcl Mood=Sub
+, , PUNCT 2 punct
+manebo maneo VERB 0 root
+
+§ cir-02c CIR-2 CIR-3
+# paire = cir-3
+# note = ubi temporel : SCONJ mark
+ubi ubi SCONJ 2 mark @CIR-2:HDU @CIR-3:U
+uenit venio VERB 4 advcl
+, , PUNCT 2 punct
+dixit dico VERB 0 root
+
+§ cir-03 CIR-3 REL-1
+# paire = cir-3
+# note = ubi de lieu après antécédent : ADV advmod:lmod, proposition acl:relcl
+locus locus NOUN 0 root
+ubi ubi ADV 3 advmod:lmod @CIR-3:HDU
+pugnatum pugno VERB 1 acl:relcl VerbForm=Part|Voice=Pass @CIR-3
+est sum AUX 3 aux:pass @IMP-5
+
+§ cir-04 CIR-4
+# note = corrélatif tum : advmod:tmod du prédicat principal ; la subordonnée ne s'y rattache pas
+cum cum SCONJ 2 mark
+uenerit venio VERB 5 advcl @CIR-4
+, , PUNCT 2 punct
+tum tum ADV 5 advmod:tmod @CIR-4
+loquar loquor VERB 0 root
+
+§ cir-05a CIR-5 FIX-2
+# note = subordonnant composé contigu : premier mot mark, les suivants fixed
+simul simul SCONJ 3 mark @CIR-5:HDU @FIX-2
+ac atque CCONJ 1 fixed @CIR-5 @FIX-2 @FIX-1
+uenit venio VERB 5 advcl
+, , PUNCT 3 punct
+abiit abeo VERB 0 root
+
+§ cir-05b CIR-5
+# note = prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée
+prius prius ADV 2 advmod @CIR-5
+abiit abeo VERB 0 root
+quam quam SCONJ 4 mark @CIR-5
+uenimus venio VERB 2 advcl @CIR-5
+
+§ cir-05c CIR-5 QQ-3 PRE-7
+# note = pro eo quod : eo obl, la proposition en quod acl de eo
+pro pro ADP 2 case @PRE-7
+eo is DET 6 obl @CIR-5 @QQ-3
+quod quod SCONJ 4 mark @QQ-6:U
+fecit facio VERB 2 acl @CIR-5 @QQ-3
+, , PUNCT 4 punct
+laudatur laudo VERB 0 root Voice=Pass
+
+§ cir-06a CIR-6
+# note = subordonnée sans verbe : le reste promu advcl, le subordonnant son mark
+quamquam quamquam SCONJ 2 mark @CIR-6
+fessus fessus ADJ 3 advcl @CIR-6
+pugnauit pugno VERB 0 root
+
+§ cir-06b CIR-6
+# note = nisi « sauf » après une négation : advcl, non advcl:cmp (tête non fixée par la norme : relation seule)
+nemo nemo PRON 4 nsubj
+nisi nisi SCONJ 3 mark @CIR-6:HDU
+Petrus Petrus PROPN 1 advcl @CIR-6:D
+uenit venio VERB 0 root
+
+§ cir-07 CIR-7 INT-1
+# note = quamquam en tête d'une indépendante : mark, la proposition reste racine
+quamquam quamquam SCONJ 3 mark @CIR-7:HDU
+quid quis PRON 3 obj
+loquor loquor VERB 0 root @CIR-7
+? ? PUNCT 3 punct
+
+§ cir-08a CIR-8 CO-1
+# note = deux subordonnées coordonnées, chacune avec son subordonnant : la seconde conj de la première
+si si SCONJ 2 mark
+manseris maneo VERB 7 advcl
+et et CCONJ 5 cc
+si si SCONJ 5 mark @CIR-8
+abieris abeo VERB 2 conj @CIR-8
+, , PUNCT 2 punct
+gaudebo gaudeo VERB 0 root
+
+§ cir-08b CIR-8
+# note = subordonnant non répété : il ne se rattache qu'au premier conjoint
+si si SCONJ 2 mark @CIR-8
+uenies venio VERB 6 advcl
+et et CCONJ 4 cc
+manebis maneo VERB 2 conj @CIR-8
+, , PUNCT 2 punct
+gaudebo gaudeo VERB 0 root
+
+§ int-01a INT-1
+# note = pronom interrogatif : garde sa fonction ; racine = le prédicat
+quis quis PRON 2 nsubj @INT-1:HDUL
+uenit venio VERB 0 root @INT-1
+? ? PUNCT 2 punct
+
+§ int-01b INT-1
+# note = adverbes interrogatifs de lieu, de temps et autres
+ubi ubi ADV 2 advmod:lmod @INT-1:HDU
+es sum AUX 0 root
+? ? PUNCT 2 punct
+
+§ int-01c INT-1
+quando quando ADV 2 advmod:tmod @INT-1:HDU
+uenies venio VERB 0 root
+? ? PUNCT 2 punct
+
+§ int-01d INT-1 LA-6
+# note = quare : adverbe simple, non découpé
+quare quare ADV 2 advmod @INT-1:HDUS @LA-6:L @SEG-2:SL
+fugis fugio VERB 0 root
+? ? PUNCT 2 punct
+
+§ int-02 INT-2 LEM-6
+# note = -ne enclitique : token séparé, PART discourse du prédicat
+uides video VERB 0 root
+~ne ne PART 1 discourse @INT-2:HDUSL @SEG-1:SL
+? ? PUNCT 1 punct
+
+§ int-02b INT-2 ORD-6
+# note = -ne sur un mot qui n'est pas le prédicat : il dépend du prédicat
+tu tu PRON 3 nsubj
+~ne ne PART 3 discourse @INT-2 @ORD-6
+uenis venio VERB 0 root
+? ? PUNCT 3 punct
+
+§ int-03 INT-3
+# note = num, nonne : PART discourse dans une question directe
+num num PART 2 discourse @INT-3:HDU
+dubitas dubito VERB 0 root
+? ? PUNCT 2 punct
+
+§ int-03b INT-3
+nonne nonne PART 2 discourse @INT-3:HDU
+uides video VERB 0 root
+? ? PUNCT 2 punct
+
+§ int-04a INT-4
+# note = utrum… an : le second membre conj du premier, an son cc, utrum discourse du premier
+utrum utrum PART 2 discourse @INT-4 @INT-3:U
+uenis venio VERB 0 root
+an an PART 4 cc @INT-4:HDU
+manes maneo VERB 2 conj @INT-4
+? ? PUNCT 2 punct
+
+§ int-04b INT-4
+# note = an seul ouvrant une question simple : discourse
+an an PART 2 discourse @INT-4
+amas amo VERB 0 root
+? ? PUNCT 2 punct
+
+§ int-04c INT-4
+# note = necne : second membre réduit, conj du premier prédicat
+uenis venio VERB 0 root
+necne necne CCONJ 1 conj @INT-4
+? ? PUNCT 1 punct
+
+§ int-05a INT-5
+# note = question indirecte : ccomp ; la particule mark (INT-5, en attente)
+quaero quaero VERB 0 root
+num num PART 3 mark @INT-5:HDU
+ueniat venio VERB 1 ccomp Mood=Sub @INT-5
+
+§ int-05b INT-5
+# note = question indirecte sujet : csubj
+incertum incertus ADJ 0 root
+est sum AUX 1 cop
+utrum utrum PART 4 mark @INT-5
+ueniat venio VERB 1 csubj Mood=Sub @INT-5
+
+§ int-05c INT-5
+# note = question indirecte après un passif : csubj:pass
+quaeritur quaero VERB 0 root Voice=Pass
+utrum utrum PART 3 mark
+mundus mundus NOUN 4 nsubj
+aeternus aeternus ADJ 1 csubj:pass @INT-5
+sit sum AUX 4 cop
+
+§ int-05d INT-5 REL-5
+# note = l'adverbe interrogatif garde sa fonction : pas de mark
+scio scio VERB 0 root
+ubi ubi ADV 3 advmod:lmod @INT-5
+sit sum AUX 1 ccomp Mood=Sub @INT-5 @REL-5
+
+§ int-06a INT-6
+# note = si interrogatif : SCONJ mark, la proposition ccomp
+quaero quaero VERB 0 root
+si si SCONJ 3 mark @INT-6:HDU
+ueniat venio VERB 1 ccomp Mood=Sub @INT-6
+
+§ int-06b INT-6 NEG-3
+# note = uide ne : ne SCONJ mark, ccomp
+uide video VERB 0 root Mood=Imp
+ne ne SCONJ 3 mark @INT-6:HDU @NEG-3:HDU
+cadas cado VERB 1 ccomp Mood=Sub @INT-6
+
+§ int-07 INT-7 FIX-2
+# note = nescio quid indéfini : nescio tête avec la relation du constituant, quid fixed
+grande grandis ADJ 2 amod
+nescio nescio VERB 4 obj @INT-7
+quid quis PRON 2 fixed @INT-7 @FIX-2
+parat paro VERB 0 root
+
+§ int-07b INT-7
+# paire = int-7
+# note = l'interrogatif a son propre verbe : interrogative indirecte (INT-5), pas d'expression figée
+nescio nescio VERB 0 root
+quid quis PRON 3 obj @INT-7
+paret paro VERB 1 ccomp Mood=Sub @INT-7
+
+§ int-07c INT-7
+# paire = int-7
+# note = nescio qui + nom : nescio det du nom
+nescio nescio VERB 3 det @INT-7
+qua qui DET 1 fixed @INT-7
+dulcedine dulcedo NOUN 4 obl
+capitur capio VERB 0 root Voice=Pass
+
+§ int-08a INT-8
+# note = question sans verbe : le reste promu est la racine (obj avant advmod)
+quid quis PRON 0 root @INT-8:HDU
+tum tum ADV 1 orphan @INT-8
+? ? PUNCT 1 punct
+
+§ int-08b INT-8
+# note = quid ? seul : PRON racine
+quid quis PRON 0 root @INT-8:HDU
+? ? PUNCT 1 punct
+
+§ int-09 INT-9
+# note = quam exclamatif : ADV advmod du mot qu'il modifie
+quam quam ADV 2 advmod @INT-9:HDU
+magnus magnus ADJ 0 root
+est sum AUX 2 cop
+! ! PUNCT 2 punct

@@ -1,0 +1,60 @@
+// Banc de fautes : chaque ligne altère un mot d'une phrase d'or et nomme la règle que verifier.py doit signaler.
+// Format : id_phrase  n°_mot  champ=valeur[,champ=valeur]  -> RÈGLE  [conv]
+// champs : lemme, upos, tete, rel, traits (traits au format FEATS). « conv » : convertir.py doit rendre l'or à l'identique.
+
+// Racine et ponctuation
+ex-07a 3 tete=0,rel=root               -> EX-7
+ex-06 3 rel=advmod                     -> EX-6 conv
+ex-06 2 upos=PUNCT                     -> EX-6
+ex-08 2 upos=NOUN                      -> EX-8
+
+// Inventaire des relations
+ex-06 1 rel=nsubj:agens                -> inventaire conv
+imp-02b 2 rel=iobj                     -> OBQ-2 conv
+imp-05b 2 rel=expl                     -> IMP-6
+cn-04 3 tete=2                         -> mots-outils
+
+// Copule et auxiliaires
+lx-06b 3 upos=VERB                     -> COP-1 conv
+cn-04 2 lemme=fio                      -> COP-4
+lv-04b 2 lemme=habeo                   -> COP-3
+le-01b 1 lemme=sum,upos=VERB           -> COP-1
+
+// Participe, déterminants, pronoms, nombres, noms propres
+ld-04 1 upos=VERB                      -> PTC-1
+lj-08 1 upos=ADJ                       -> DET-1 conv
+ld-09b 3 upos=ADJ                      -> DET-1 conv
+lp-01 1 upos=DET                       -> DET-2 conv
+abs-05 1 upos=PRON                     -> DET-3 conv
+le-02 1 upos=PRON                      -> DET-5
+lp-04b 1 rel=nummod                    -> NUM-1
+lr-05 1 rel=flat:name                  -> NP-1
+
+// Coordination, connecteurs, négation, focalisants
+li-02 4 rel=obj                        -> CO-2
+li-02 4 rel=mark                       -> CO-2 conv
+co-02a 3 rel=advmod                    -> FOC-2
+par-02b 2 upos=CCONJ,rel=cc            -> PAR-2 conv
+la-07 1 upos=ADV                       -> NEG-1 conv
+la-07 1 rel=advmod                     -> NEG-1 conv
+la-07 1 rel=discourse                  -> NEG-1 conv
+
+// Lemmes des mots-outils
+li-02b 3 lemme=nec                     -> LEM-5 conv
+li-02 1 lemme=abs                      -> LEM-5 conv
+imp-07c 1 lemme=sibi                   -> LEM-5 conv
+
+// Prépositions, subordonnants, gérondif, agent, expressions figées
+lh-01 1 rel=advmod                     -> PRE-1
+li-01 1 upos=ADV                       -> PRE-1
+cn-05 2 rel=case                       -> GER-3 conv
+lh-01b 1 rel=advmod                    -> CIR-1
+ag-01 1 rel=advmod                     -> AG-3
+ag-01 1 tete=3                         -> AG-3
+fix-01a 2 rel=case,tete=3              -> FIX-1
+
+// Bornes des exemptions : une négation promue ne porte que des restes (NEG-7), nec « pas même » seul est admis en advmod:neg (NEG-5), nescio en det seulement s'il est figé (INT-7)
+neg-07b 1 rel=nsubj                    -> NEG-1
+neg-05 1 rel=advmod                    -> FOC-2
+neg-05 1 lemme=et,traits=_             -> FOC-2
+int-07c 2 rel=obj,tete=4               -> DET-5

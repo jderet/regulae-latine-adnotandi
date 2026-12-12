@@ -82,6 +82,7 @@ plugins:
             Règles: Rules
             Couverture: Coverage
             Vérification: Verification
+            Banc d'essai: Benchmark
             État de l'art: State of the art
             Lemmatisation: Lemmatisation
 
@@ -175,5 +176,6 @@ nav:
   - Règles: regulae.md
   - Couverture: couverture.md
   - Vérification: verification.md
+  - Banc d'essai: benchmark.md
   - État de l'art: status-quaestionis.md
   - Méthode: methode.md

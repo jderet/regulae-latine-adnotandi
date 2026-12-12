@@ -1,0 +1,808 @@
+#!/usr/bin/env python3
+"""Banc d'essai de la norme Regulae Latine adnotandi.
+
+Le banc mesure à quel point une annotation suit la norme, règle par règle. Il a quatre volets.
+
+1. Un corpus d'or de phrases minimales (tests/benchmark/cas/*.txt), annotées selon la norme. Chaque mot qui
+   illustre une règle porte une sonde : `@PTC-2` (tête et relation), `@DET-1:U` (catégorie)…
+2. L'évaluation d'une annotation produite par un système, un annotateur ou un convertisseur : score par règle,
+   par fiche, par paire contrastive, et scores globaux (UAS, LAS, UPOS, lemme).
+3. Le contrôle du corpus d'or lui-même : arbres bien formés, aucune règle de la norme sans sonde, aucun écart
+   signalé par scripts/verifier.py, lemmes présents dans le Vocabularium.
+4. Le banc du vérificateur et du convertisseur (tests/benchmark/fautes.txt) : on introduit une faute dans
+   une phrase d'or. Le vérificateur doit la signaler sous la bonne règle, et le convertisseur doit la réparer
+   s'il prétend la traiter.
+
+Usage :
+    python3 scripts/benchmark.py construire           écrit or.conllu, entree.conllu et entree.txt
+    python3 scripts/benchmark.py valider              contrôle le corpus d'or (code de sortie 1 en cas d'erreur)
+    python3 scripts/benchmark.py evaluer SYSTEME.conllu [--details N] [--json FICHIER] [--regle PREFIXE]
+    python3 scripts/benchmark.py fautes               banc du vérificateur et du convertisseur
+    python3 scripts/benchmark.py couverture           liste des règles et nombre de sondes
+
+Format des cas (une phrase par bloc, séparés par une ligne vide) :
+
+    § ptc-02 PTC-2                      identifiant de la phrase, puis règles illustrées
+    # paire = ptc-1/2                   (facultatif) phrases à réussir ensemble
+    # note = …                          (facultatif) commentaire repris dans le CoNLL-U
+    flens fleo VERB 2 advcl:pred VerbForm=Part|Case=Nom @PTC-2 @PTC-5:UL
+    abiit abeo VERB 0 root
+
+Un mot : FORME LEMME UPOS TÊTE RELATION [TRAITS] [MISC] [@sondes]. `_` pour un champ vide. Un mot précédé de
+`~` est soudé au précédent dans un mot multi-tokens (`uirum … ` puis `~que …` donne `uirumque`). Une ligne
+`+ 2-3 nostin` impose la forme d'un mot multi-tokens qui n'est pas la simple concaténation de ses mots.
+
+Une sonde `@RÈGLE[:CHAMPS]` vérifie les champs indiqués du mot (H tête, D relation, U catégorie, L lemme,
+F traits notés dans l'or, M clés MISC notées dans l'or, S segmentation). Sans champs : HD.
+
+Arbres alternatifs (AMB-2 à AMB-6) : une phrase ambiguë porte `# alt = b` ; chaque autre lecture est un bloc
+`§ id~b …` avec `# alt_desc = …` et `# alt_source = …`. Les alternatives vont dans or.alt.conllu ; l'évaluation
+retient, pour chaque phrase, la lecture (référence ou alternative) la mieux réussie par le système.
+"""
+import json
+import re
+import subprocess
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+BANC = RACINE / "tests" / "benchmark"
+CAS = BANC / "cas"
+OR = BANC / "or.conllu"
+OR_ALT = BANC / "or.alt.conllu"
+ENTREE = BANC / "entree.conllu"
+TEXTE = BANC / "entree.txt"
+FAUTES = BANC / "fautes.txt"
+VOCAB = RACINE.parent / "adnotationes-latinae" / "scripts" / "annotation" / "lemmes.tsv"
+
+sys.path.insert(0, str(RACINE / "scripts"))
+from verifier import RELATIONS, verifier as verifier_phrase  # noqa: E402
+from convertir import corriger  # noqa: E402
+
+# Règles dont l'écart avec adnotationes-latinae attend la validation de l'auteur : leurs sondes sont
+# évaluées à part, sans entrer dans le taux de conformité.
+EN_ATTENTE = {"VOC-1", "VOC-3", "INT-5", "CO-5", "FOC-1"}
+# Règles qu'on ne peut pas sonder sur une phrase isolée (procédure, choix d'une source, ordre de priorité).
+# Elles sont exclues du contrôle de couverture, avec la raison.
+NON_SONDABLES = {
+    "GEN-1": "ordre de priorité entre règles, sans effet propre sur un mot",
+    "LX-1": "choix du lexique de référence",
+    "LX-2": "ordre d'application des règles de lemmatisation",
+    "LX-4": "procédure de recherche dans le Vocabularium",
+    "LX-5": "procédure de choix entre candidats",
+    "LX-9": "exigence d'unicité, mesurée par la cohérence des sondes de lemme",
+    "LH-5": "procédure de lecture des gloses",
+    "LE-7": "recherche dans le Du Cange, base locale",
+}
+# Lemmes imposés par une règle alors que le Vocabularium n'a pas d'entrée de ce nom : fio (LV-4, LEM-2),
+# multum (LA-3, LA-4 : plus, plurimum ⇒ multum, que le Vocabularium traite en renvoi vers multus), Pompeius
+# (LX-3 : « -eius dans les gentilices (Pompeius) », alors que le Vocabularium publie Pompejus).
+LEMMES_IMPOSES = {"fio", "multum", "Pompeius"}
+UPOS = set("NOUN PROPN PRON DET ADJ NUM VERB AUX ADV ADP SCONJ CCONJ PART INTJ PUNCT X".split())
+CHAMPS = {"H": "tête", "D": "relation", "U": "catégorie", "L": "lemme", "F": "traits", "M": "MISC",
+          "S": "segmentation", "E": "DEPS"}
+PONCT_COLLEE = set(",.;:?!)»”")
+
+
+# ---------------------------------------------------------------- lecture des cas
+
+class ErreurCas(Exception):
+    pass
+
+
+def lire_cas(chemins=None):
+    """Renvoie la liste des phrases d'or : dict(id, regles, meta, mots, mwt, fichier, ligne)."""
+    phrases = []
+    for chemin in chemins or sorted(CAS.glob("*.txt")):
+        bloc, debut = [], 0
+        lignes = chemin.read_text(encoding="utf-8").split("\n") + [""]
+        for n, l in enumerate(lignes, 1):
+            if l.strip() == "" or l.startswith("//"):
+                if l.strip() == "" and bloc:
+                    phrases.append(lire_bloc(bloc, chemin, debut))
+                    bloc = []
+                continue
+            if not bloc:
+                debut = n
+            bloc.append(l.rstrip())
+    return phrases
+
+
+def references(phrases):
+    return [p for p in phrases if "~" not in p["id"]]
+
+
+def alternatives(phrases):
+    """{id de la référence: [phrases alternatives]}"""
+    alts = defaultdict(list)
+    for p in phrases:
+        if "~" in p["id"]:
+            alts[p["id"].split("~")[0]].append(p)
+    return alts
+
+
+def meta(p, cle):
+    for l in p["meta"]:
+        if l.startswith(f"# {cle} = "):
+            return l.split(" = ", 1)[1].strip()
+    return None
+
+
+def lire_bloc(bloc, chemin, debut):
+    ou = f"{chemin.name}:{debut}"
+    if not bloc[0].startswith("§ "):
+        raise ErreurCas(f"{ou} : un bloc doit commencer par « § id règles »")
+    tete = bloc[0][2:].split()
+    p = {"id": tete[0], "regles": [r.strip(",") for r in tete[1:]], "meta": [], "mots": [], "mwt": {},
+         "fichier": chemin.name, "ligne": debut}
+    forcees = {}
+    for l in bloc[1:]:
+        if l.startswith("#"):
+            p["meta"].append(l)
+            continue
+        if l.startswith("+ "):
+            _, plage, forme = l.split(maxsplit=2)
+            forcees[plage] = forme
+            continue
+        champs = l.split()
+        sondes = [c[1:] for c in champs if c.startswith("@")]
+        deps = [c[5:] for c in champs if c.startswith("deps=")]
+        champs = [c for c in champs if not c.startswith("@") and not c.startswith("deps=")]
+        if len(champs) < 5:
+            raise ErreurCas(f"{ou} : mot incomplet « {l} »")
+        forme = champs[0]
+        soude = forme.startswith("~") and len(forme) > 1
+        if soude:
+            forme = forme[1:]
+        traits = champs[5] if len(champs) > 5 else "_"
+        misc = champs[6] if len(champs) > 6 else "_"
+        if len(champs) > 7:
+            raise ErreurCas(f"{ou} : trop de champs « {l} »")
+        try:
+            tete_mot = int(champs[3])
+        except ValueError:
+            raise ErreurCas(f"{ou} : tête non numérique « {l} »")
+        mot = {"id": len(p["mots"]) + 1, "forme": forme, "lemme": champs[1], "upos": champs[2],
+               "tete": tete_mot, "rel": champs[4], "traits": traits, "misc": misc, "soude": soude,
+               "deps": deps[0] if deps else "_", "sondes": []}
+        for s in sondes:
+            regle, _, ch = s.partition(":")
+            ch = ch or "HD"
+            if any(c not in CHAMPS for c in ch):
+                raise ErreurCas(f"{ou} : champs de sonde inconnus « @{s} »")
+            mot["sondes"].append((regle, ch))
+        p["mots"].append(mot)
+    # mots multi-tokens
+    groupes, courant = [], None
+    for m in p["mots"]:
+        if m["soude"]:
+            if courant is None:
+                courant = [p["mots"][m["id"] - 2]] if m["id"] > 1 else []
+                groupes.append(courant)
+            courant.append(m)
+        else:
+            courant = None
+    for g in groupes:
+        plage = f"{g[0]['id']}-{g[-1]['id']}"
+        p["mwt"][g[0]["id"]] = (g[-1]["id"], forcees.pop(plage, "".join(m["forme"] for m in g)))
+    if forcees:
+        raise ErreurCas(f"{ou} : forme imposée sans mot multi-tokens ({', '.join(forcees)})")
+    return p
+
+
+def texte(p):
+    morceaux, i = [], 1
+    while i <= len(p["mots"]):
+        if i in p["mwt"]:
+            fin, forme = p["mwt"][i]
+            i = fin + 1
+        else:
+            forme = p["mots"][i - 1]["forme"]
+            i += 1
+        if morceaux and (forme in PONCT_COLLEE or morceaux[-1] in ("(", "«", "“")):
+            morceaux[-1] += forme
+        else:
+            morceaux.append(forme)
+    return " ".join(morceaux)
+
+
+def conllu(p, vide=False):
+    lignes = [f"# sent_id = {p['id']}"]
+    if "~" in p["id"]:
+        lignes.append(f"# alt_of = {p['id'].split('~')[0]}")
+    lignes.append(f"# text = {texte(p)}")
+    if not vide:
+        sondees = [r for m in p["mots"] for r, _ in m["sondes"]]
+        lignes.append(f"# regles = {', '.join(dict.fromkeys(p['regles'] + sondees))}")
+        lignes += [l for l in p["meta"]]
+    for m in p["mots"]:
+        if m["id"] in p["mwt"]:
+            fin, forme = p["mwt"][m["id"]]
+            lignes.append(f"{m['id']}-{fin}\t{forme}\t_\t_\t_\t_\t_\t_\t_\t_")
+        if vide:
+            c = [m["id"], m["forme"], "_", "_", "_", "_", "_", "_", "_", "_"]
+        else:
+            misc = m["misc"]
+            if m["sondes"]:
+                s = "Proba=" + ",".join(r + ("" if ch == "HD" else ":" + ch) for r, ch in m["sondes"])
+                misc = s if misc == "_" else misc + "|" + s
+            c = [m["id"], m["forme"], m["lemme"], m["upos"], "_", m["traits"], m["tete"], m["rel"], m["deps"], misc]
+        lignes.append("\t".join(str(x) for x in c))
+    return "\n".join(lignes) + "\n"
+
+
+# ---------------------------------------------------------------- lecture d'un CoNLL-U quelconque
+
+def lire_conllu(chemin):
+    phrases, meta, mots, mwt = [], {}, [], {}
+    for l in list(open(chemin, encoding="utf-8")) + [""]:
+        l = l.rstrip("\n")
+        if not l.strip():
+            if mots:
+                phrases.append({"meta": meta, "mots": mots, "mwt": mwt})
+            meta, mots, mwt = {}, [], {}
+            continue
+        if l.startswith("#"):
+            if " = " in l:
+                k, v = l[1:].split(" = ", 1)
+                meta[k.strip()] = v
+            continue
+        c = l.split("\t")
+        if len(c) != 10:
+            continue
+        if "-" in c[0]:
+            a, b = c[0].split("-")
+            mwt[int(a)] = (int(b), c[1])
+            continue
+        if "." in c[0]:
+            continue
+        mots.append({"id": int(c[0]), "forme": c[1], "lemme": c[2], "upos": c[3], "traits": c[5],
+                     "tete": int(c[6]) if c[6].isdigit() else -1, "rel": c[7], "deps": c[8], "misc": c[9]})
+    return phrases
+
+
+def dico(s):
+    return dict(x.split("=", 1) for x in s.split("|") if "=" in x) if s and s != "_" else {}
+
+
+# ---------------------------------------------------------------- construction
+
+def construire(phrases=None, bavard=True):
+    phrases = phrases or lire_cas()
+    refs = references(phrases)
+    alts = [p for p in phrases if "~" in p["id"]]
+    OR.write_text("\n".join(conllu(p) for p in refs), encoding="utf-8")
+    OR_ALT.write_text("\n".join(conllu(p) for p in alts), encoding="utf-8")
+    ENTREE.write_text("\n".join(conllu(p, vide=True) for p in refs), encoding="utf-8")
+    TEXTE.write_text("".join(f"{p['id']}\t{texte(p)}\n" for p in refs), encoding="utf-8")
+    if bavard:
+        n = sum(len(m["sondes"]) for p in phrases for m in p["mots"])
+        print(f"{len(refs)} phrases et {len(alts)} arbres alternatifs, {sum(len(p['mots']) for p in refs)} mots, "
+              f"{n} sondes → {OR.relative_to(RACINE)}, {OR_ALT.relative_to(RACINE)}, {ENTREE.relative_to(RACINE)}, "
+              f"{TEXTE.relative_to(RACINE)}")
+    return phrases
+
+
+# ---------------------------------------------------------------- inventaire des règles
+
+def regles_norme():
+    """Renvoie {règle: fiche} pour toutes les règles de la norme (syntaxe et lemmatisation)."""
+    out = {}
+    fiche = ""
+    for l in (RACINE / "docs" / "regulae.fr.md").read_text(encoding="utf-8").split("\n"):
+        m = re.match(r"^### \[(.+?)\]\(", l)
+        if m:
+            fiche = re.sub(r"[*:]", "", m.group(1)).strip()
+        r = re.match(r"^\| \[([A-Z]+-\d+)\]\(", l)
+        if r and fiche:
+            out[r.group(1)] = fiche
+    for f in sorted((RACINE / "docs" / "lemmatisatio").glob("*.fr.md")):
+        src = f.read_text(encoding="utf-8")
+        titre = (re.search(r"^# (.+)$", src, re.M) or [None, f.stem])[1]
+        for r in re.finditer(r"^\s*\*\*(L[A-Z]-\d+)\.", src, re.M):
+            id_ = r.group(1)
+            if f.name.startswith("segmentatio"):
+                id_ = id_.replace("LT-", "SEG-")
+            out.setdefault(id_, "Lemmatisation · " + titre)
+    return out
+
+
+# ---------------------------------------------------------------- validation du corpus d'or
+
+def cycle(mots):
+    tetes = {m["id"]: m["tete"] for m in mots}
+    for i in tetes:
+        vus, j = set(), i
+        while j != 0:
+            if j in vus or j not in tetes:
+                return True
+            vus.add(j)
+            j = tetes[j]
+    return False
+
+
+def vocabulaire():
+    if not VOCAB.exists():
+        return None
+    v = set()
+    for l in VOCAB.read_text(encoding="utf-8").split("\n"):
+        c = l.split("\t")
+        if len(c) > 4 and c[0].startswith("L") and c[4] in ("lemme", "locution"):
+            v.add(c[1])
+    return v
+
+
+def valider():
+    try:
+        phrases = lire_cas()
+    except ErreurCas as e:
+        print(f"ERREUR DE FORMAT : {e}")
+        return 1
+    construire(phrases)
+    pb, avert = [], []
+    ids = Counter(p["id"] for p in phrases)
+    pb += [f"identifiant en double : {i}" for i, k in ids.items() if k > 1]
+    textes = defaultdict(list)
+    norme = regles_norme()
+    sondes = Counter()
+    vocab = vocabulaire()
+    absents = defaultdict(list)
+    faux_positifs, faux_conv = [], []
+    for p in phrases:
+        ou = f"{p['id']} ({p['fichier']}:{p['ligne']})"
+        if "~" not in p["id"]:
+            textes[texte(p)].append(p["id"])
+        mots = p["mots"]
+        racines = [m for m in mots if m["tete"] == 0]
+        if len(racines) != 1:
+            pb.append(f"{ou} : {len(racines)} racines")
+        if cycle(mots):
+            pb.append(f"{ou} : cycle ou tête hors de la phrase")
+        for m in mots:
+            q = f"{ou} #{m['id']} {m['forme']}"
+            if m["upos"] not in UPOS:
+                pb.append(f"{q} : UPOS {m['upos']}")
+            if m["rel"] not in RELATIONS:
+                pb.append(f"{q} : relation {m['rel']} hors norme")
+            if (m["tete"] == 0) != (m["rel"] == "root"):
+                pb.append(f"{q} : root et tête 0 incohérents")
+            if m["deps"] != "_" and f"{m['tete']}:{m['rel']}" not in m["deps"].split("|"):
+                pb.append(f"{q} : DEPS sans l'arc de base {m['tete']}:{m['rel']}")
+            if m["tete"] == m["id"]:
+                pb.append(f"{q} : mot tête de lui-même")
+            for t in (m["traits"], m["misc"]):
+                if t != "_" and any("=" not in x for x in t.split("|")):
+                    pb.append(f"{q} : champ mal formé {t}")
+            for r, ch in m["sondes"]:
+                sondes[r] += 1
+                if r not in norme:
+                    pb.append(f"{q} : sonde sur une règle inconnue {r}")
+                if "F" in ch and m["traits"] == "_":
+                    pb.append(f"{q} : sonde F sans traits dans l'or")
+                if "E" in ch and m["deps"] == "_":
+                    pb.append(f"{q} : sonde E sans DEPS dans l'or")
+                if "M" in ch and m["misc"] == "_":
+                    pb.append(f"{q} : sonde M sans MISC dans l'or")
+            if vocab is not None and m["upos"] not in ("PUNCT", "X", "NUM") and m["lemme"] not in vocab and m["lemme"] not in LEMMES_IMPOSES \
+                    and "Doute=" not in m["misc"] and "Foreign=Yes" not in m["traits"]:
+                absents[m["lemme"]].append(p["id"])
+        regles_sondees = {r for m in mots for r, _ in m["sondes"]}
+        for r in p["regles"]:
+            if r not in norme:
+                pb.append(f"{ou} : règle d'en-tête inconnue {r}")
+        attendus = {x.strip() for l in p["meta"] if l.startswith("# verifier = ")
+                    for x in l.split(" = ", 1)[1].split(",")}
+        for regle, i, msg in verifier_phrase([{"id": m["id"], "forme": m["forme"], "lemme": m["lemme"],
+                                               "upos": m["upos"], "feats": dico(m["traits"]),
+                                               "tete": m["tete"], "rel": m["rel"]} for m in mots]):
+            if regle in attendus:
+                faux_positifs.append(f"{ou} : {regle} sur #{i} ({msg})")
+            else:
+                pb.append(f"{ou} : verifier.py signale {regle} sur #{i} ({msg})")
+        # Le convertisseur ne doit rien changer à une phrase déjà conforme.
+        conv_attendus = {x.strip() for l in p["meta"] if l.startswith("# convertir = ")
+                         for x in l.split(" = ", 1)[1].split(",")}
+        copie = [{"id": m["id"], "forme": m["forme"], "lemme": m["lemme"], "upos": m["upos"],
+                  "feats": dico(m["traits"]), "tete": m["tete"], "rel": m["rel"]} for m in mots]
+        corriger(copie)
+        for a, c in zip(mots, copie):
+            for k in ("lemme", "upos", "tete", "rel"):
+                if a[k] != c[k]:
+                    regles_c = set(c.get("regles", []))
+                    msg = f"{ou} #{a['id']} {a['forme']} : {k} {a[k]} → {c[k]} ({','.join(sorted(regles_c))})"
+                    if regles_c & conv_attendus:
+                        faux_conv.append(msg)
+                    else:
+                        pb.append("convertir.py modifie l'or : " + msg)
+    pb += controler_alternatives(phrases)
+    for t, l in textes.items():
+        if len(l) > 1:
+            avert.append(f"même texte dans {', '.join(l)} : « {t} »")
+    manquantes = [r for r in norme if r not in sondes and r not in NON_SONDABLES]
+    for r in manquantes:
+        pb.append(f"règle sans sonde : {r} ({norme[r]})")
+    print(f"{len(norme)} règles dans la norme, {len([r for r in norme if r in sondes])} sondées, "
+          f"{len(NON_SONDABLES)} non sondables, {len(manquantes)} sans sonde")
+    print(f"{sum(sondes.values())} sondes ; règles les moins sondées : "
+          + ", ".join(f"{r} ({sondes[r]})" for r in sorted(norme, key=lambda r: sondes[r])
+                      if r in sondes)[:400])
+    if vocab is None:
+        avert.append(f"Vocabularium introuvable ({VOCAB}) : lemmes non contrôlés")
+    elif absents:
+        avert.append(f"{len(absents)} lemme(s) absent(s) du Vocabularium : "
+                     + ", ".join(f"{l} ({v[0]})" for l, v in sorted(absents.items())))
+    if faux_positifs:
+        print(f"\n{len(faux_positifs)} faux positif(s) connu(s) de verifier.py (phrases d'or conformes que le "
+              f"vérificateur signale ; « # verifier = » dans le cas)\n  " + "\n  ".join(faux_positifs))
+    if faux_conv:
+        print(f"\n{len(faux_conv)} modification(s) connue(s) de l'or par convertir.py (« # convertir = » dans le "
+              f"cas)\n  " + "\n  ".join(faux_conv))
+    if avert:
+        print(f"\n{len(avert)} avertissement(s)\n  " + "\n  ".join(avert))
+    if pb:
+        print(f"\n{len(pb)} PROBLÈME(S)\n  " + "\n  ".join(pb))
+        return 1
+    print("\nCorpus d'or valide : aucun problème, verifier.py n'y signale aucun écart.")
+    return 0
+
+
+CHAMPS_LECTURE = ("lemme", "upos", "tete", "rel", "traits")
+
+
+def controler_alternatives(phrases):
+    """AMB-2 à AMB-4 : liste des problèmes de forme des arbres alternatifs."""
+    pb = []
+    par_id = {p["id"]: p for p in phrases}
+    alts = alternatives(phrases)
+    for p in references(phrases):
+        annonce = (meta(p, "alt") or "").split()
+        if annonce or alts.get(p["id"]):
+            ecrits = sorted(a["id"].split("~", 1)[1] for a in alts.get(p["id"], []))
+            if sorted(annonce) != ecrits:
+                pb.append(f"{p['id']} : « # alt = {' '.join(annonce)} » mais arbres alternatifs {ecrits or 'aucun'} (AMB-2)")
+            if not any(dico(m["misc"]).get("Doubt") == "Yes" for m in p["mots"]):
+                pb.append(f"{p['id']} : phrase à alternatives sans aucun mot Doubt=Yes (AMB-2)")
+    for base, liste in alts.items():
+        ref = par_id.get(base)
+        for a in liste:
+            ou = f"{a['id']} ({a['fichier']}:{a['ligne']})"
+            if ref is None:
+                pb.append(f"{ou} : référence {base} introuvable (AMB-3)")
+                continue
+            for cle in ("alt_desc", "alt_source"):
+                if not meta(a, cle):
+                    pb.append(f"{ou} : « # {cle} = » manquant (AMB-3)")
+            if texte(a) != texte(ref):
+                pb.append(f"{ou} : texte différent de la référence (AMB-3)")
+                continue
+            if [m["forme"] for m in a["mots"]] != [m["forme"] for m in ref["mots"]]:
+                continue  # ambiguïté de découpage : les mots peuvent différer (AMB-3)
+            for mr, ma in zip(ref["mots"], a["mots"]):
+                diff = [k for k in CHAMPS_LECTURE if mr[k] != ma[k]]
+                if dico(mr["misc"]).get("Lemme") != dico(ma["misc"]).get("Lemme"):
+                    diff.append("Lemme=")
+                doute = dico(mr["misc"]).get("Doubt") == "Yes" and dico(ma["misc"]).get("Doubt") == "Yes"
+                if diff and not doute:
+                    pb.append(f"{ou} #{mr['id']} {mr['forme']} : {', '.join(diff)} change sans Doubt=Yes "
+                              f"dans les deux arbres (AMB-2, AMB-4)")
+        if ref is None:
+            continue
+        # un mot Doubt=Yes doit changer dans au moins une lecture (AMB-4)
+        for m in ref["mots"]:
+            if dico(m["misc"]).get("Doubt") == "Yes" and all(
+                    all(m[k] == a["mots"][m["id"] - 1][k] for k in CHAMPS_LECTURE)
+                    and dico(m["misc"]).get("Lemme") == dico(a["mots"][m["id"] - 1]["misc"]).get("Lemme")
+                    for a in liste if len(a["mots"]) == len(ref["mots"])):
+                pb.append(f"{base} #{m['id']} {m['forme']} : Doubt=Yes sur un mot qu'aucune lecture ne change (AMB-4)")
+        for a in liste:
+            ou = f"{a['id']} ({a['fichier']}:{a['ligne']})"
+            if texte(a) != texte(ref):
+                continue
+            if all(mr[k] == ma[k] for mr, ma in zip(ref["mots"], a["mots"]) for k in CHAMPS_LECTURE) and \
+                    all(dico(mr["misc"]).get("Lemme") == dico(ma["misc"]).get("Lemme")
+                        for mr, ma in zip(ref["mots"], a["mots"])):
+                pb.append(f"{ou} : identique à la référence (AMB-3)")
+    return pb
+
+
+def couverture():
+    norme = regles_norme()
+    phrases = lire_cas()
+    sondes, ph = Counter(), defaultdict(set)
+    for p in phrases:
+        for m in p["mots"]:
+            for r, _ in m["sondes"]:
+                sondes[r] += 1
+                ph[r].add(p["id"])
+    fiche = None
+    for r, f in norme.items():
+        if f != fiche:
+            print(f"\n{f}")
+            fiche = f
+        etat = "non sondable : " + NON_SONDABLES[r] if r in NON_SONDABLES else \
+            f"{sondes[r]} sondes, {len(ph[r])} phrases" if sondes[r] else "AUCUNE SONDE"
+        print(f"  {r:8} {etat}{'  (en attente)' if r in EN_ATTENTE else ''}")
+
+
+# ---------------------------------------------------------------- évaluation
+
+def aligner(gold, sys_):
+    """Aligne les mots par leur position dans la suite des caractères (sans espaces). Renvoie {id or: id sys}."""
+    def bornes(mots):
+        pos, out = 0, {}
+        for m in mots:
+            out[(pos, pos + len(m["forme"]))] = m["id"]
+            pos += len(m["forme"])
+        return out
+    if [m["forme"] for m in gold] == [m["forme"] for m in sys_]:
+        return {m["id"]: m["id"] for m in gold}
+    bs = bornes(sys_)
+    return {i: bs[b] for b, i in bornes(gold).items() if b in bs}
+
+
+def segmentation(p_or, p_sys, i_or, i_sys):
+    """Vrai si le mot appartient au même mot multi-tokens (même étendue, même forme) dans les deux phrases."""
+    def groupe(mwt, i):
+        for debut, (fin, forme) in mwt.items():
+            if debut <= i <= fin:
+                return (i - debut, fin - debut, forme)
+        return None
+    return groupe(p_or["mwt"], i_or) == groupe(p_sys["mwt"], i_sys)
+
+
+def noter(p, ps, prefixe=None):
+    """Note une lecture d'or p contre la phrase du système ps : ([(règle, champs, nom, échecs)], Counter)."""
+    sondes_p, glob = [], Counter()
+    al = aligner(p["mots"], ps["mots"]) if ps else {}
+    sm = {m["id"]: m for m in ps["mots"]} if ps else {}
+    inv = {v: k for k, v in al.items()}
+    for m in p["mots"]:
+        s = sm.get(al.get(m["id"]))
+        if m["upos"] != "PUNCT":
+            glob["mots"] += 1
+            if s:
+                glob["alignés"] += 1
+                tete_s = 0 if s["tete"] == 0 else inv.get(s["tete"], -1)
+                glob["UAS"] += tete_s == m["tete"]
+                glob["LAS"] += tete_s == m["tete"] and s["rel"] == m["rel"]
+                glob["UPOS"] += s["upos"] == m["upos"]
+                glob["LEMME"] += s["lemme"] == m["lemme"]
+        if s and dico(m["misc"]).get("Doubt") == "Yes":
+            # accord du système avec cette lecture sur les mots ambigus (AMB-6)
+            tete_s = 0 if s["tete"] == 0 else inv.get(s["tete"], -1)
+            glob["DOUTE"] += (tete_s == m["tete"]) + (s["rel"] == m["rel"]) + (s["upos"] == m["upos"]) \
+                + (s["lemme"] == m["lemme"]) + (dico(s["misc"]).get("Lemme") == dico(m["misc"]).get("Lemme"))
+        for regle, ch in m["sondes"]:
+            if prefixe and not regle.startswith(prefixe):
+                continue
+            ko = []
+            if s is None:
+                ko = ["mot absent ou mal segmenté"]
+            else:
+                tete_s = 0 if s["tete"] == 0 else inv.get(s["tete"], -1)
+                if "H" in ch and tete_s != m["tete"]:
+                    ko.append(f"tête {tete_s} au lieu de {m['tete']}")
+                if "D" in ch and s["rel"] != m["rel"]:
+                    ko.append(f"{s['rel']} au lieu de {m['rel']}")
+                if "U" in ch and s["upos"] != m["upos"]:
+                    ko.append(f"{s['upos']} au lieu de {m['upos']}")
+                if "L" in ch and s["lemme"] != m["lemme"]:
+                    ko.append(f"lemme {s['lemme']} au lieu de {m['lemme']}")
+                for lettre, champ in (("F", "traits"), ("M", "misc")):
+                    if lettre in ch:
+                        attendu, obtenu = dico(m[champ]), dico(s[champ])
+                        diff = [f"{k}={v}" for k, v in attendu.items() if obtenu.get(k) != v and k != "Proba"]
+                        if diff:
+                            ko.append(f"{champ} sans {'|'.join(diff)}")
+                if "E" in ch:
+                    def arcs(d, table):
+                        return {(table.get(int(h), -1) if h != "0" else 0, r) for h, _, r in
+                                (x.partition(":") for x in d.split("|"))} if d not in ("_", "") else set()
+                    if arcs(s["deps"], inv) != arcs(m["deps"], {i: i for i in range(len(p["mots"]) + 1)}):
+                        ko.append(f"DEPS {s['deps']} au lieu de {m['deps']}")
+                if "S" in ch and not segmentation(p, ps, m["id"], s["id"]):
+                    ko.append("segmentation")
+            sondes_p.append((regle, ch, f"{p['id']} #{m['id']} {m['forme']}", ko))
+    return sondes_p, glob
+
+
+def evaluer(chemin, details=0, sortie_json=None, prefixe=None):
+    phrases = lire_cas()
+    systeme = {p["meta"].get("sent_id"): p for p in lire_conllu(chemin)}
+    norme = regles_norme()
+    res = defaultdict(lambda: [0, 0])          # règle -> [réussies, total]
+    champs_ko = defaultdict(Counter)           # règle -> champ -> échecs
+    echecs = defaultdict(list)
+    glob = Counter()
+    paires = defaultdict(lambda: [True, set()])
+    absentes = []
+    alts = alternatives(phrases)
+    choix_alt = []
+    for p in references(phrases):
+        ps = systeme.get(p["id"])
+        if ps is None:
+            absentes.append(p["id"])
+        # AMB-6 : le système est noté contre la meilleure des lectures admises
+        lectures = [noter(v, ps, prefixe) for v in [p] + alts.get(p["id"], [])]
+        def score(k):
+            sp, gp = lectures[k]
+            return (gp["DOUTE"], sum(1 for x in sp if not x[3]) / len(sp) if sp else 1, -k)
+        meilleure = max(range(len(lectures)), key=score)
+        if meilleure:
+            choix_alt.append(alts[p["id"]][meilleure - 1]["id"])
+        sondes_p, glob_p = lectures[meilleure]
+        glob.update(glob_p)
+        reussie = all(not x[3] for x in sondes_p)
+        for regle, ch, nom, ko in sondes_p:
+            res[regle][1] += 1
+            if ko:
+                for c in ch:
+                    champs_ko[regle][c] += 1
+                echecs[regle].append(f"{nom} : " + " ; ".join(ko))
+            else:
+                res[regle][0] += 1
+        for l in p["meta"]:
+            if l.startswith("# paire = "):
+                pa = paires[l.split(" = ", 1)[1].strip()]
+                pa[0] = pa[0] and reussie
+                pa[1].add(p["id"])
+    regles_eval = {r: v for r, v in res.items() if r not in EN_ATTENTE}
+    ok = sum(v[0] for v in regles_eval.values())
+    tot = sum(v[1] for v in regles_eval.values())
+    att = [res[r] for r in EN_ATTENTE if r in res]
+    print(f"Évaluation de {chemin} sur {len(references(phrases))} phrases du banc")
+    if absentes:
+        print(f"  {len(absentes)} phrase(s) absente(s) du fichier évalué : {', '.join(absentes[:10])}"
+              + (" …" if len(absentes) > 10 else ""))
+    pct = lambda a, b: f"{100 * a / b:5.1f} %" if b else "    —"  # noqa: E731
+    print(f"\nConformité à la norme : {pct(ok, tot)} des sondes ({ok}/{tot}), "
+          f"{sum(1 for v in regles_eval.values() if v[0] == v[1])}/{len(regles_eval)} règles entièrement réussies")
+    if att:
+        a_ok, a_tot = sum(v[0] for v in att), sum(v[1] for v in att)
+        print(f"Règles en attente de validation ({', '.join(sorted(EN_ATTENTE))}) : {pct(a_ok, a_tot)} ({a_ok}/{a_tot})")
+    if alts:
+        print(f"Arbres alternatifs (AMB-6) : {len(choix_alt)} phrase(s) sur {len(alts)} notée(s) contre une "
+              f"alternative{' : ' + ', '.join(choix_alt) if choix_alt else ''}")
+    if paires:
+        pr = sum(1 for v in paires.values() if v[0])
+        print(f"Paires contrastives réussies en entier : {pct(pr, len(paires))} ({pr}/{len(paires)})")
+    n = glob["mots"]
+    print(f"Scores globaux (hors ponctuation, {n} mots, {glob['alignés']} alignés) : UAS {pct(glob['UAS'], n)}, "
+          f"LAS {pct(glob['LAS'], n)}, UPOS {pct(glob['UPOS'], n)}, lemme {pct(glob['LEMME'], n)}")
+    par_fiche = defaultdict(lambda: [0, 0])
+    for r, (a, b) in regles_eval.items():
+        f = norme.get(r, "?")
+        par_fiche[f][0] += a
+        par_fiche[f][1] += b
+    print("\nPar fiche :")
+    for f, (a, b) in sorted(par_fiche.items(), key=lambda x: x[1][0] / x[1][1]):
+        print(f"  {pct(a, b)}  {a:4}/{b:<4} {f}")
+    print("\nPar règle (échecs seulement) :")
+    for r in sorted(res, key=lambda r: (res[r][0] / res[r][1], r)):
+        a, b = res[r]
+        if a == b:
+            continue
+        print(f"  {r:8} {pct(a, b)}  {a}/{b}  champs : "
+              + ", ".join(f"{CHAMPS[c]} {k}" for c, k in champs_ko[r].most_common())
+              + ("  (en attente)" if r in EN_ATTENTE else ""))
+        for e in echecs[r][:details]:
+            print(f"           {e}")
+    if sortie_json:
+        Path(sortie_json).write_text(json.dumps({
+            "conformite": ok / tot if tot else None, "sondes": tot, "reussies": ok,
+            "regles": {r: {"reussies": a, "total": b, "echecs": echecs[r]} for r, (a, b) in res.items()},
+            "paires": {k: v[0] for k, v in paires.items()},
+            "globaux": {k: glob[k] / n for k in ("UAS", "LAS", "UPOS", "LEMME")} if n else {},
+        }, ensure_ascii=False, indent=1), encoding="utf-8")
+    return 0
+
+
+# ---------------------------------------------------------------- banc du vérificateur et du convertisseur
+
+def lire_fautes():
+    """Chaque ligne : id_phrase  mot  champ=valeur[,champ=valeur]  -> RÈGLE [conv]
+
+    champ : lemme, upos, tete, rel, traits. `conv` : le convertisseur doit restaurer l'or."""
+    fautes = []
+    for n, l in enumerate(FAUTES.read_text(encoding="utf-8").split("\n"), 1):
+        l = l.split("//")[0].strip()
+        if not l:
+            continue
+        gauche, _, droite = l.partition("->")
+        g, d = gauche.split(), droite.split()
+        if len(g) != 3 or not d:
+            raise ErreurCas(f"fautes.txt:{n} : ligne mal formée")
+        modifs = dict(x.split("=", 1) for x in g[2].split(","))
+        fautes.append({"ligne": n, "phrase": g[0], "mot": int(g[1]), "modifs": modifs, "regle": d[0],
+                       "conv": "conv" in d[1:]})
+    return fautes
+
+
+def fautes():
+    phrases = {p["id"]: p for p in lire_cas()}
+    liste = lire_fautes()
+    detect, rep = Counter(), Counter()
+    tot, tot_conv = Counter(), Counter()
+    pb = []
+    for f in liste:
+        p = phrases.get(f["phrase"])
+        if p is None or not 1 <= f["mot"] <= len(p["mots"]):
+            pb.append(f"fautes.txt:{f['ligne']} : phrase ou mot introuvable")
+            continue
+        mots = [{"id": m["id"], "forme": m["forme"], "lemme": m["lemme"], "upos": m["upos"],
+                 "feats": dico(m["traits"]), "tete": m["tete"], "rel": m["rel"]} for m in p["mots"]]
+        cible = mots[f["mot"] - 1]
+        for k, v in f["modifs"].items():
+            k = {"traits": "feats"}.get(k, k)
+            if k == "feats":
+                cible[k] = dico(v)
+            elif k == "tete":
+                cible[k] = int(v)
+            else:
+                cible[k] = v
+        r = f["regle"]
+        tot[r] += 1
+        signales = verifier_phrase([dict(m) for m in mots])
+        if any(reg == r for reg, _, _ in signales):
+            detect[r] += 1
+        else:
+            pb.append(f"vérificateur : {r} non signalé ({f['phrase']} #{f['mot']} {f['modifs']}) ; "
+                      f"signalé : {sorted({x[0] for x in signales}) or 'rien'}")
+        if f["conv"]:
+            tot_conv[r] += 1
+            copie = [dict(m) for m in mots]
+            corriger(copie)
+            attendu = p["mots"]
+            ecarts = [f"#{a['id']} {k}" for a, c in zip(attendu, copie)
+                      for k, ka in (("lemme", "lemme"), ("upos", "upos"), ("tete", "tete"), ("rel", "rel"))
+                      if a[ka] != c[k]]
+            if ecarts:
+                pb.append(f"convertisseur : {r} non réparé ({f['phrase']} #{f['mot']}) : {', '.join(ecarts)}")
+            else:
+                rep[r] += 1
+    print(f"{len(liste)} fautes injectées dans {len({f['phrase'] for f in liste})} phrases d'or\n")
+    print(f"{'règle':10} {'détectées':>10} {'réparées':>10}")
+    for r in sorted(tot):
+        conv = f"{rep[r]}/{tot_conv[r]}" if tot_conv[r] else "—"
+        print(f"{r:10} {detect[r]:>5}/{tot[r]:<4} {conv:>10}")
+    print(f"\nVérificateur : {sum(detect.values())}/{sum(tot.values())} fautes détectées sous la bonne règle")
+    if sum(tot_conv.values()):
+        print(f"Convertisseur : {sum(rep.values())}/{sum(tot_conv.values())} fautes réparées à l'identique")
+    if pb:
+        print(f"\n{len(pb)} échec(s)\n  " + "\n  ".join(pb))
+        return 1
+    return 0
+
+
+def main():
+    a = sys.argv[1:]
+    if not a or a[0] in ("-h", "--help"):
+        print(__doc__)
+        return 0
+    cmd = a[0]
+    try:
+        if cmd == "construire":
+            construire()
+            return 0
+        if cmd == "valider":
+            return valider()
+        if cmd == "couverture":
+            couverture()
+            return 0
+        if cmd == "fautes":
+            return fautes()
+        if cmd == "evaluer":
+            opt = lambda n, d=None: a[a.index(n) + 1] if n in a else d  # noqa: E731
+            fichiers = [x for i, x in enumerate(a[1:], 1) if not x.startswith("--")
+                        and a[i - 1] not in ("--details", "--json", "--regle")]
+            return evaluer(fichiers[0], int(opt("--details", 0)), opt("--json"), opt("--regle"))
+    except ErreurCas as e:
+        print(f"ERREUR DE FORMAT : {e}")
+        return 1
+    print(__doc__)
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

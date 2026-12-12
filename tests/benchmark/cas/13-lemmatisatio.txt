@@ -1,0 +1,409 @@
+// Lemmatisation : règles LX, LG, LH, LE, LI, LS, LV, LP, LR, LJ, LA, LN, LD et segmentation (SEG) que les fiches de syntaxe ne sondaient pas.
+
+§ lx-06 LX-6
+# note = un paradigme, un lemme : formes supplétives, archaïques, syncopées
+tulit fero VERB 0 root @LX-6:L
+
+§ lx-06c LX-6
+amasti amo VERB 0 root @LX-6:L
+
+§ lx-06b LX-6
+# note = forme archaïque de sum
+utinam utinam ADV 2 advmod
+saluos salvus ADJ 0 root
+siet sum AUX 2 cop Mood=Sub @LX-6:L
+
+§ lx-08 LX-8 LE-6
+# note = mot nouveau hors Vocabularium : forme de citation reconstruite, Doute=lemme_hors_vocabularium
+quidditas quidditas NOUN 2 nsubj _ Doute=lemme_hors_vocabularium @LX-8:LM @LE-6:LM
+quaeritur quaero VERB 0 root Voice=Pass
+
+§ lx-08b LX-8 LE-6
+# note = nom au pluriel ramené au nominatif singulier reconstruit
+scabini scabinus NOUN 2 nsubj _ Doute=lemme_hors_vocabularium @LX-8:LM @LE-6:LM
+iudicant judico VERB 0 root @LG-2:L
+
+§ lg-01 LG-1 LG-4
+# note = graphie hors Vocabularium ramenée à la vedette par une équivalence (exs- / ex-)
+expectat exspecto VERB 0 root @LG-1:L @LG-4:L
+
+§ lg-04b LG-4
+exul exsul NOUN 2 nsubj @LG-4:L
+errat erro VERB 0 root
+
+§ lg-05 LG-5 LG-7
+# note = e pour ae, i pour e : vedette du Vocabularium
+celum caelum NOUN 2 obj @LG-5:L @LG-7:L
+intelligo intellego VERB 0 root @LG-5:L
+
+§ lg-05b LG-5
+# note = oe / e
+pena poena NOUN 2 nsubj @LG-5:L
+manet maneo VERB 0 root
+
+§ lg-06 LG-6
+# note = consonne simple / double ; ci / ti
+litera littera NOUN 2 obj @LG-6:L
+legit lego VERB 0 root
+nuncius nuntius NOUN 2 nsubj @LG-6:L
+
+§ lg-07 LG-7
+# note = graphie médiévale ch / h
+da do VERB 0 root Mood=Imp
+michi ego PRON 1 obl:arg Case=Dat @LG-7:L @LE-5:L
+panem panis NOUN 1 obj
+
+§ lg-08 LG-8
+# note = majuscule d'initiale de phrase et diacritiques ignorés
+Puer puer NOUN 2 nsubj @LG-8:L
+uenít venio VERB 0 root @LG-8:L
+
+§ lg-09 LG-9
+# note = faute évidente de l'édition : lemme du mot juste, Typo=Yes, CorrectForm=
+Caesar Caesar PROPN 2 nsubj
+uenti venio VERB 0 root Typo=Yes CorrectForm=uenit @LG-9:LFM
+
+§ lg-10 LG-10
+# note = deux graphies que le Vocabularium distingue restent deux lemmes
+conditio conditio NOUN 3 nsubj @LG-10:L
+urbis urbs NOUN 1 nmod
+antiqua antiquus ADJ 0 root
+est sum AUX 3 cop
+
+§ lg-10b LG-10
+condicio condicio NOUN 3 nsubj @LG-10:L
+dura durus ADJ 3 amod
+est sum AUX 0 root
+
+§ lg-10c LG-10 LH-1
+# note = ora « rivage » ≠ hora
+ora ora NOUN 2 nsubj @LG-10:L @LH-1:L
+patet pateo VERB 0 root
+
+§ lh-01 LH-1 LI-3
+# note = homonymes : LEMMA sans numéro, cum préposition et cum conjonction ont le même lemme
+cum cum ADP 2 case @LH-1:L @LI-3:LU
+amico amicus NOUN 3 obl
+uenit venio VERB 0 root
+
+§ lh-01b LI-3 LH-1
+cum cum SCONJ 2 mark @LI-3:LU @LH-1:L
+uenisset venio VERB 4 advcl Mood=Sub
+, , PUNCT 2 punct
+discessit discedo VERB 0 root
+
+§ lh-02 LH-2
+# note = labor verbe / labor nom : la catégorie départage
+labitur labor VERB 0 root @LH-2:LU
+
+§ lh-02b LH-2
+labor labor NOUN 2 nsubj @LH-2:LU
+uincit vinco VERB 0 root
+
+§ lh-03 LH-3
+# note = la flexion départage : ossa ⇒ os, ossis ; ore ⇒ os, oris
+ossa os NOUN 2 nsubj @LH-3:L
+iacent jaceo VERB 0 root
+
+§ lh-03b LH-3
+ore os NOUN 2 obl @LH-3:L
+loquitur loquor VERB 0 root
+
+§ lh-04 LH-4
+# note = le sens départage malum « pomme » et malum « mal » ; même LEMMA
+puer puer NOUN 3 nsubj
+malum malum NOUN 3 obj @LH-4:LU
+edit edo VERB 0 root @LV-7:L
+
+§ lh-06 LH-6
+# note = fragment indécidable : homonyme de plus bas numéro, Doute=homonyme
+legat lego VERB 0 root _ Doute=homonyme @LH-6:LM
+
+§ le-01 LE-1
+# note = mot en alphabet grec : forme pour lemme, X, Foreign=Yes
+dicitur dico VERB 0 root Voice=Pass
+λόγος λόγος X 1 nsubj:pass Foreign=Yes @LE-1:ULF
+
+§ le-01b LE-1
+# note = mot grec translittéré absent du Vocabularium : forme du texte, X, Foreign=Yes
+theos theos X 2 nsubj:pass Foreign=Yes @LE-1:ULF
+dicitur dico VERB 0 root Voice=Pass
+
+§ le-02 LE-2
+# note = ly scolastique : DET, lemme ly, Foreign=Yes
+ly ly DET 2 det Foreign=Yes @LE-2:ULF
+homo homo NOUN 3 nsubj
+currit curro VERB 0 root
+
+§ le-04 LE-4
+# note = abréviation des manuscrits : lemme du mot complet, Abbr=Yes
+dni dominus NOUN 2 nmod Abbr=Yes @LE-4:LF
+gratia gratia NOUN 0 root
+
+§ le-05 LE-5 LP-4
+# note = forme tardive d'un mot classique : lemme classique
+ipsus ipse DET 2 nsubj @LE-5:L @LP-4:L
+uenit venio VERB 0 root
+nichil nihil PRON 4 obj @LE-5:L @LG-7:L
+dixit dico VERB 2 conj
+
+§ li-01 LI-1 LI-5
+# note = mot invariable : sa forme pour lemme
+apud apud ADP 2 case @LI-1:L @LI-5:L
+Caesarem Caesar PROPN 3 obl
+cenat ceno VERB 0 root
+
+§ li-02 LI-2
+# note = doublets : un seul lemme
+abs ab ADP 2 case @LI-2:L
+te tu PRON 3 obl
+uenit venio VERB 0 root
+ac atque CCONJ 5 cc @LI-2:L
+abiit abeo VERB 3 conj
+
+§ li-02b LI-2
+nil nihil PRON 2 obj @LI-2:L
+dixit dico VERB 0 root
+nec neque CCONJ 4 cc @LI-2:L
+uenit venio VERB 2 conj
+
+§ li-02c LI-2
+uti ut SCONJ 3 mark @LI-2:L
+ante ante ADV 3 advmod
+dixi dico VERB 0 root
+
+§ li-03 LI-3
+# note = nae « certes » ⇒ ne
+nae ne INTJ 2 discourse @LI-3:L
+stultus stultus ADJ 0 root
+es sum AUX 2 cop
+
+§ li-05 LI-5
+# note = adversum ⇒ adversus
+aduersum adversus ADP 2 case @LI-5:L
+hostes hostis NOUN 3 obl
+pugnat pugno VERB 0 root
+
+§ ls-02 LS-2
+# note = nom à deux genres : lemme publié par le Vocabularium, quel que soit le genre de la forme
+baculus baculum NOUN 3 nsubj Gender=Masc @LS-2:L
+fractus frango VERB 3 xcomp VerbForm=Part|Voice=Pass
+est sum AUX 0 root
+
+§ ls-08 LS-8
+# note = diminutif : son propre lemme
+puella puella NOUN 3 nsubj @LS-8:L
+libellum libellus NOUN 3 obj @LS-8:L
+legit lego VERB 0 root
+
+§ ls-09 LS-9
+# note = flexion grecque : même lemme, Variant=Greek sur la forme
+poesin poesis NOUN 2 obj Variant=Greek @LS-9:LF
+amat amo VERB 0 root
+
+§ ls-10 LS-10
+# note = nom indéclinable : sa forme pour lemme
+fas fas NOUN 0 root @LS-10:L
+est sum AUX 1 cop
+instar instar NOUN 1 nmod @LS-10:L
+
+§ lv-04 LV-4
+# note = fieri ⇒ fio ; factum est ⇒ facio
+fit fio VERB 0 root @LV-4:L
+
+§ lv-04b LV-4
+factum facio VERB 0 root VerbForm=Part|Voice=Pass @LV-4:L
+est sum AUX 1 aux:pass
+
+§ lv-07 LV-7
+# note = venit « il est vendu » ⇒ veneo
+fundus fundus NOUN 2 nsubj
+uenit veneo VERB 0 root @LV-7:L
+magno magnus ADJ 2 obl
+
+§ lv-07b LV-7
+# note = volare ⇒ volo 2 (même LEMMA volo)
+auis avis NOUN 2 nsubj
+uolat volo VERB 0 root @LV-7:L
+
+§ lv-10 LV-10 LG-3
+# note = verbe composé : son propre lemme, préfixe dans la graphie de la vedette
+adficit afficio VERB 0 root @LV-10:L @LG-3:L
+
+§ lv-10b LV-10 LG-3
+conlocat colloco VERB 0 root @LV-10:L @LG-3:L
+
+§ lv-11 LV-11
+# note = fréquentatif, inchoatif : leur propre lemme
+dictitat dictito VERB 0 root @LV-11:L
+
+§ lv-11b LV-11
+calescit calesco VERB 0 root @LV-11:L
+
+§ lp-01 LP-1
+# note = pronom fléchi : masculin nominatif singulier
+neminem nemo PRON 2 obj @LP-1:L
+uidi video VERB 0 root
+
+§ lp-04 LP-4
+# note = particule -ce : lemme du démonstratif ; tot indéclinable
+huiusce hic DET 2 det @LP-4:L
+rei res NOUN 0 root
+
+§ lp-04b LP-4
+tot tot DET 2 det @LP-4:L
+homines homo NOUN 0 root
+
+§ lr-05 LR-5
+# note = noms bibliques : vedette du Vocabularium ; indéclinable garde sa forme
+Iesus Iesus PROPN 2 nsubj @LR-5:L
+intrauit intro VERB 0 root
+Hierusalem Hierusalem PROPN 2 obj @LR-5:L
+Israel Israel PROPN 2 obj @LR-5:L
+
+§ lr-06 LR-6
+# note = nom médiéval absent du Vocabularium : forme de citation reconstruite, Doute
+Hludowicus Hludowicus PROPN 2 nsubj _ Doute=lemme_hors_vocabularium @LR-6:LM
+regnat regno VERB 0 root
+
+§ lr-07 LR-7
+# note = divinité personnifiée qui agit : PROPN majuscule ; nom commun : minuscule
+Fortuna Fortuna PROPN 2 nsubj @LR-7:UL
+fauet faveo VERB 0 root
+fortibus fortis ADJ 2 obl:arg
+
+§ lr-07b LR-7
+mala malus ADJ 2 amod
+fortuna fortuna NOUN 3 nsubj @LR-7:UL
+nocet noceo VERB 0 root
+
+§ seg-03 SEG-3
+# note = prodélision : deux mots, le second lemme sum
+certum certus ADJ 0 root @SEG-3:S
+~st sum AUX 1 cop @SEG-3:SL
+
+§ seg-05 SEG-5
+# note = soudure de l'édition hors Vocabularium : découpée, chaque partie son lemme
+egoipse ego PRON 3 nsubj @SEG-5:SL
+~ipse ipse DET 1 det @SEG-5:SL
+ueni venio VERB 0 root
++ 1-2 egoipse
+
+§ seg-05b SEG-5 SEG-7
+# note = composé du Vocabularium : reste un mot
+quamquam quamquam SCONJ 2 mark @SEG-5:SL
+pluit pluo VERB 4 advcl
+, , PUNCT 2 punct
+uenit venio VERB 0 root
+
+§ ld-01 LD-1 LD-3 LD-8
+# note = adverbe défini dans l'article d'un verbe : son propre lemme
+docte docte ADV 2 advmod @LD-1:L @LD-3:L @LD-8:L
+scribit scribo VERB 0 root
+
+§ ld-02 LD-2
+# note = degré : case du paradigme, pas un lemme
+maior magnus ADJ 0 root Degree=Cmp @LD-2:L
+est sum AUX 1 cop
+
+§ ld-03 LD-3 LA-2
+# note = adverbe dérivé et ses degrés : lemme de l'adverbe au positif
+certe certe ADV 2 advmod @LD-3:L @LA-2:L
+punit punio VERB 0 root
+seuerissime severe ADV 2 advmod Degree=Abs @LD-3:L
+
+§ ld-04 LD-4 LD-8 LJ-5
+# paire = ld-4
+# note = participe-adjectif ADJ « susdit » : son lemme
+praedicta praedictus ADJ 2 amod @LD-4:UL @LD-8:L
+causa causa NOUN 3 nsubj
+ualet valeo VERB 0 root
+
+§ ld-04b LD-4 LD-8
+# paire = ld-4
+# note = même mot en emploi verbal « annoncée » : lemme du verbe
+res res NOUN 2 nsubj:pass
+praedicta praedico VERB 0 root VerbForm=Part|Voice=Pass @LD-4:UL @LD-8:L
+est sum AUX 2 aux:pass
+
+§ ld-05 LD-5 LJ-6
+# note = sous-lemme nom : NOUN sous ce lemme ; emploi occasionnel : lemme de l'adjectif
+summum summus ADJ 2 amod
+bonum bonum NOUN 0 root @LD-5:UL
+est sum AUX 2 cop
+
+§ ld-05b LD-5
+boni bonus ADJ 2 nsubj @LD-5:UL
+laudantur laudo VERB 0 root Voice=Pass
+
+§ ld-06 LD-6 LJ-7
+# note = adjectif tiré d'un nom propre : son lemme, distinct du nom de lieu
+populus populus NOUN 3 nsubj
+Romanus Romanus ADJ 1 amod @LD-6:UL @LJ-7:UL
+uincit vinco VERB 0 root
+
+§ ld-07 LD-7 LJ-5
+# note = doublon sous-lemme / article : le lemme du Vocabularium
+doctus doctus ADJ 0 root @LD-7:UL
+est sum AUX 1 cop
+
+§ ld-09 LD-9
+# note = adverbe fondu dans un nom : lemme construit, Doute ; degrés idem
+occulte occulte ADV 2 advmod _ Doute=lemme_hors_vocabularium @LD-9:LM
+agit ago VERB 0 root
+
+§ ld-09b LD-9 LA-4
+# note = adverbe publié au superlatif : positif multum ; nom multum ⇒ multus
+multum multum ADV 2 advmod @LD-9:L
+potest possum VERB 0 root
+multum multus DET 2 obj @LD-9:L
+
+§ lj-04 LJ-4
+# note = adjectif dérivé : son propre lemme ; féminin substantivé ⇒ masculin
+aureus aureus ADJ 2 amod @LJ-4:L
+anulus anulus NOUN 0 root
+
+§ lj-04b LJ-4
+humana humanus ADJ 2 obj @LJ-4:L
+curat curo VERB 0 root
+
+§ lj-06 LJ-6
+# paire = lj-6
+# note = maiores « ancêtres » : NOUN majores
+maiores majores NOUN 2 nsubj @LJ-6:UL
+dixerunt dico VERB 0 root
+
+§ lj-06b LJ-6
+# paire = lj-6
+# note = maiores « plus grands » : magnus
+maiores magnus ADJ 0 root Degree=Cmp @LJ-6:UL
+sunt sum AUX 1 cop
+
+§ lj-07 LJ-7
+# note = adjectif de nom propre employé comme nom : majuscule, son lemme
+Graeci Graecus PROPN 2 nsubj @LJ-7:L
+uenerunt venio VERB 0 root
+Tulliana Tullianus ADJ 2 obj @LJ-7:L
+
+§ lj-08 LJ-8
+# note = adjectifs pronominaux : masculin singulier
+totius totus DET 2 det @LJ-8:L
+urbis urbs NOUN 0 root
+
+§ lj-08b LJ-8
+nullius nullus DET 2 det @LJ-8:L
+rei res NOUN 0 root
+
+§ la-07 LA-7
+# note = adverbes de négation et d'affirmation
+haud haud PART 2 advmod:neg Polarity=Neg @LA-7:L
+scio scio VERB 0 root
+immo immo ADV 5 advmod @LA-7:LU
+quidem quidem PART 5 advmod:emph @LA-7:LU
+uidi video VERB 2 parataxis
+
+§ ln-07 LN-7
+# note = fractions : noms, lemme du Vocabularium
+dimidium dimidium NOUN 2 obj @LN-7:UL
+dedit do VERB 0 root
+trientem triens NOUN 2 obj @LN-7:UL

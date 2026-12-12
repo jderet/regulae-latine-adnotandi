@@ -1,0 +1,55 @@
+# Benchmark
+
+The [checker](verification.md) tests what can be tested mechanically: tree shape, closed classes, function words. It cannot tell whether `mihi` is `obl:arg` or `obl`, or whether *maxime* is lemmatised *magnopere*. The benchmark answers another question: **does an annotator, human or automatic, apply the standard?** It consists of a gold corpus of minimal sentences and a script that measures conformity rule by rule.
+
+```bash
+python3 scripts/benchmark.py valider                       # check the gold and regenerate the files
+python3 scripts/benchmark.py evaluer system.conllu         # score an annotation
+python3 scripts/benchmark.py evaluer system.conllu --details 3 --regle CO
+python3 scripts/benchmark.py fautes                        # fault bench for the checker and the converter
+python3 scripts/benchmark.py couverture                    # probed, unprobeable and unprobed rules
+```
+
+## Contents
+
+| | |
+|---|---|
+| Sentences | 557, 1 to 10 words, Classical and Late Latin, plus 4 alternative trees |
+| Words | 1,816 excluding punctuation |
+| Probes | 1,164, on 361 of the 369 rules |
+| Contrastive pairs | 18 |
+| Injected faults | 41, on the checker's 27 rules |
+
+Each sentence illustrates one or more rules ([Rules](regulae.md) and [Lemmatisation](lemmatisatio/index.md)). Cases are written in `tests/benchmark/cas/*.txt`, one file per group of phenomena. `valider` derives three files from them:
+
+- `tests/benchmark/or.conllu`: the gold annotation, with the illustrated rules in `# regles` and each word's probes in MISC `Proba=`;
+- `tests/benchmark/or.alt.conllu`: the alternative trees of ambiguous sentences ([AMB-3](phaenomena/ambiguitas.md#rule));
+- `tests/benchmark/entree.conllu`: the same sentences, forms only, as input for the system under test;
+- `tests/benchmark/entree.txt`: the raw text (`id<TAB>text`), for a system that tokenises by itself.
+
+## Probes
+
+A gold sentence does not score everything it contains: only what the rule decides counts. A **probe** `@RULE:FIELDS` bears on one word and on the fields the rule fixes: H head, D relation, U UPOS, L lemma, F features (those of the gold only), M MISC (gold keys only: `Doute=`, `CorrectForm=`…), S segmentation, E enhanced layer (DEPS, [CO-9](phaenomena/coordinatio.md#rule)). Without letters a probe means `HD`. A rule passes when all its probes pass.
+
+Word format: `FORM LEMMA UPOS HEAD RELATION [FEATS] [MISC] [deps=…] [@probes]`. A `~` before a form joins it to the previous word (multiword token); `+ 1-2 form` sets the surface form of a multiword token. A block `§ id~b` is alternative tree `b` of sentence `id`, which carries `# alt = b`; it has its own `# alt_desc` and `# alt_source`. `# paire = x` links two sentences that differ only in the point the rule decides: the pair passes only if both do.
+
+## What `evaluer` reports
+
+1. **Conformity**: share of probes passed, and rules passed in full.
+2. **By phenomenon**: the same measure grouped by rule sheet.
+3. **Contrastive pairs**: does the system tell the two analyses apart?
+4. **Global scores**: UAS, LAS, UPOS and lemma over all non-punctuation words.
+
+An ambiguous sentence has a reference tree and one or more alternative trees ([AMB-6](phaenomena/ambiguitas.md#rule)). The system is scored against the reading it is closest to on the words marked `Doubt=Yes` (head, relation, UPOS, lemma, `Lemme=`), then on its probes; on a tie, the reference. The report names the sentences scored against an alternative.
+
+If the system tokenises differently, words are aligned by character offsets; an unaligned word fails its probes. `--json` writes the details.
+
+Rules the author has not yet validated (VOC-1, VOC-3, INT-5, CO-5, FOC-1) are scored separately and left out of the conformity rate. Eight rules cannot be probed by a single sentence (GEN-1, LX-1, LX-2, LX-4, LX-5, LX-9, LH-5, LE-7: lookup procedures, order of sources); `couverture` gives the reason for each.
+
+## Gold validation
+
+`valider` rejects a gold corpus that does not follow the standard itself. It checks tree shape and inventories; that every probe names an existing rule and every probeable rule has a probe; that `verifier.py` flags nothing (known false positives are declared with `# verifier = RULE`); that `convertir.py` leaves the gold unchanged (known changes: `# convertir = RULE`); that every lemma is in the adnotationes-latinae Vocabularium, carries `Doute=lemme_hors_vocabularium`, is imposed by a rule (*fio*, *multum*, *Pompeius*) or is foreign (`Foreign=Yes`); that no sentence is duplicated; and the form of alternative trees (`# alt =` matches the blocks written, `Doubt=Yes` in the reference, `# alt_desc` and `# alt_source` present, same text, no word changed without `Doubt=Yes` in both trees, no `Doubt=Yes` on a word no reading changes, no alternative identical to the reference: AMB-2 to AMB-4).
+
+## Fault bench
+
+`tests/benchmark/fautes.txt` alters gold sentences, one fault per line, and names the rule the checker must report (`la-07 1 upos=ADV -> NEG-1 conv`). `fautes` checks that each fault is detected under the right rule and, for `conv` lines, that `convertir.py` restores the gold exactly. This measures the recall of both tools; gold validation measures their precision.

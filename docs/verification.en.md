@@ -6,7 +6,7 @@ A univocal standard must be checkable. The script [`scripts/verifier.py`](https:
 python3 scripts/verifier.py corpus.conllu --details 5
 ```
 
-The checker covers tree shape, the relation inventory, closed categories, function words without dependents, and normalised lemmas. It does not judge interpretation: a sentence with no deviation can still be wrongly analysed (an `obl` for an `obl:arg`, for instance). It serves as a first pass before review, and as a regression test for a corpus annotated to the standard.
+The checker covers tree shape, the relation inventory, closed categories, function words without dependents, and normalised lemmas. It does not judge interpretation: a sentence with no deviation can still be wrongly analysed (an `obl` for an `obl:arg`, for instance): the [benchmark](benchmark.md) measures that. It serves as a first pass before review, and as a regression test for a corpus annotated to the standard.
 
 ## Rules checked
 
@@ -21,13 +21,13 @@ The checker covers tree shape, the relation inventory, closed categories, functi
 | [DET-1](phaenomena/determinans.md#rule) | lemma from the determiner list not `DET` |
 | [DET-2](phaenomena/determinans.md#rule) | lemma from the pronoun list not `PRON` |
 | [DET-3](phaenomena/determinans.md#rule) | determiner *qui* not `DET` |
-| [DET-5](phaenomena/determinans.md#rule) | `det` on a non-`DET` word |
+| [DET-5](phaenomena/determinans.md#rule) | `det` on a non-`DET` word, except fixed *nescio* (INT-7) |
 | [EX-8](phaenomena/extra.md#rule) | `dep` on an undamaged word |
 | [FIX-1](phaenomena/fixed.md#rule) | non-contiguous `fixed` |
-| [FOC-2](phaenomena/focus.md#rule) | *et*/*uel* "even" as `CCONJ` |
+| [FOC-2](phaenomena/focus.md#rule) | *et*/*uel* "even" as `CCONJ` (*nec* "not even" `advmod:neg` allowed, NEG-5) |
 | [GER-3](phaenomena/gerundium-gerundivum.md#rule) | preposition as `case` of a gerund |
 | [LEM-5](phaenomena/lemmata.md#rule) | non-normalised lemma (*se*, *ac*, *nec*, *e*, *abs*, *nil*) |
-| [NEG-1](phaenomena/negatio.md#rule) | *non*/*haud* outside `PART` `advmod:neg` |
+| [NEG-1](phaenomena/negatio.md#rule) | *non*/*haud* outside `PART` `advmod:neg`, except a promoted negation (NEG-7: *si non*) |
 | [NP-1](phaenomena/nomina.md#rule) | `flat:name` outside `PROPN` |
 | [NUM-1](phaenomena/numeri.md#rule) | `nummod` on a non-`NUM` word |
 | [OBQ-2](phaenomena/obliqui.md#rule) | `iobj` |
@@ -44,7 +44,7 @@ Deviations per 1,000 words, with the raw count in brackets. These figures measur
 
 | Rule | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **18.3 (532)** | **23.2 (677)** | **87.4 (17968)** | **19.9 (8974)** | **42.3 (10266)** | **22.8 (1266)** |
+| **Total** | **18.3 (532)** | **23.2 (677)** | **87.4 (17966)** | **19.9 (8967)** | **42.3 (10266)** | **22.7 (1263)** |
 | AG-3 | 3.9 (112) | — | 0.2 (34) | 0.1 (35) | — | 1.9 (105) |
 | CIR-1 | 0.2 (7) | 0.8 (24) | 1.0 (207) | 0.1 (64) | 0.1 (19) | 0.2 (12) |
 | CO-2 | — | 0.1 (4) | 0.1 (15) | 2.6 (1164) | 1.0 (234) | 0.1 (3) |
@@ -54,13 +54,13 @@ Deviations per 1,000 words, with the raw count in brackets. These figures measur
 | DET-1 | 1.7 (50) | 8.0 (233) | 57.5 (11821) | 11.0 (4955) | 9.9 (2404) | 5.7 (315) |
 | DET-2 | 0.3 (9) | 1.5 (43) | 0.6 (123) | 0.0 (15) | 0.0 (6) | 0.3 (19) |
 | DET-3 | 0.2 (5) | 0.0 (1) | 0.7 (136) | 0.4 (172) | — | 1.8 (98) |
-| DET-5 | 4.0 (116) | 0.2 (6) | 6.3 (1302) | 0.2 (111) | 23.2 (5622) | 0.6 (34) |
+| DET-5 | 4.0 (116) | 0.2 (6) | 6.3 (1300) | 0.2 (111) | 23.2 (5622) | 0.6 (34) |
 | EX-8 | — | — | 0.2 (48) | — | — | — |
 | FIX-1 | — | — | 0.0 (8) | 0.0 (2) | — | — |
-| FOC-2 | 1.1 (31) | 2.3 (67) | 0.0 (1) | 2.5 (1136) | 2.0 (495) | 1.4 (79) |
+| FOC-2 | 1.1 (31) | 2.3 (67) | 0.0 (1) | 2.5 (1136) | 2.0 (495) | 1.4 (78) |
 | GER-3 | — | — | 1.3 (262) | — | — | — |
 | LEM-5 | 5.1 (147) | — | 4.9 (1012) | 1.8 (812) | 0.2 (50) | 0.8 (47) |
-| NEG-1 | 0.0 (1) | — | 13.3 (2735) | 0.2 (84) | — | 0.5 (27) |
+| NEG-1 | 0.0 (1) | — | 13.3 (2735) | 0.2 (77) | — | 0.5 (25) |
 | NP-1 | 0.0 (1) | — | — | — | — | 0.1 (3) |
 | NUM-1 | — | — | — | — | — | 0.0 (1) |
 | OBQ-2 | 0.3 (8) | 0.1 (4) | — | 0.0 (6) | 0.1 (28) | 0.0 (1) |

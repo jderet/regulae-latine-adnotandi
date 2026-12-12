@@ -1,0 +1,4699 @@
+# sent_id = gen-02
+# text = Caesar < in > Galliam uenit
+# regles = GEN-2, EX-8
+# note = mot ajouté par l'éditeur entre crochets obliques : annoté comme un mot du texte
+1	Caesar	Caesar	PROPN	_	_	6	nsubj	_	_
+2	<	<	PUNCT	_	_	3	punct	_	_
+3	in	in	ADP	_	AdpType=Prep	5	case	_	Proba=GEN-2:HDU
+4	>	>	PUNCT	_	_	3	punct	_	Proba=EX-8:HDU
+5	Galliam	Gallia	PROPN	_	Case=Acc	6	obl:lmod	_	_
+6	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = gen-03
+# text = aio te Aeacida Romanos uincere posse
+# regles = GEN-3, AMB-2
+# note = ambiguïté réelle de l'oracle : la lecture retenue est signalée par Doubt=Yes, l'autre est un arbre alternatif
+# alt = b
+1	aio	aio	VERB	_	_	0	root	_	_
+2	te	tu	PRON	_	Case=Acc	6	nsubj	_	Doubt=Yes|Proba=GEN-3:HDM,AMB-2:HDM
+3	Aeacida	Aeacides	PROPN	_	Case=Voc	1	vocative	_	_
+4	Romanos	Romanus	PROPN	_	Case=Acc	5	obj	_	Doubt=Yes|Proba=AMB-2:HDM
+5	uincere	vinco	VERB	_	VerbForm=Inf	6	xcomp	_	_
+6	posse	possum	VERB	_	VerbForm=Inf	1	ccomp	_	_
+
+# sent_id = gen-04
+# text = credo eum hic manere
+# regles = GEN-4
+# note = circonstant rattachable à la principale ou à l'infinitive sans changer le sens : la tête la plus basse
+1	credo	credo	VERB	_	_	0	root	_	_
+2	eum	is	DET	_	_	4	nsubj	_	_
+3	hic	hic	ADV	_	_	4	advmod:lmod	_	Proba=GEN-4
+4	manere	maneo	VERB	_	VerbForm=Inf	1	ccomp	_	_
+
+# sent_id = gen-04b
+# text = hodie legit et scribit
+# regles = GEN-4, CO-4
+# note = dépendant commun à deux conjoints : CO-4, le premier conjoint
+1	hodie	hodie	ADV	_	_	2	advmod:tmod	_	Proba=GEN-4,CO-4
+2	legit	lego	VERB	_	_	0	root	_	_
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	scribit	scribo	VERB	_	_	2	conj	_	_
+
+# sent_id = gen-05
+# text = cum amicis cenat
+# regles = GEN-5
+# note = complément sans test d'argument positif : circonstant
+1	cum	cum	ADP	_	AdpType=Prep	2	case	_	_
+2	amicis	amicus	NOUN	_	_	3	obl	_	Proba=GEN-5
+3	cenat	ceno	VERB	_	_	0	root	_	_
+
+# sent_id = gen-06
+# text = in hac re errauit
+# regles = GEN-6
+# note = sous-type sans condition remplie (ni lieu propre, ni temps) : relation de base
+1	in	in	ADP	_	_	3	case	_	_
+2	hac	hic	DET	_	_	3	det	_	_
+3	re	res	NOUN	_	_	4	obl	_	Proba=GEN-6
+4	errauit	erro	VERB	_	_	0	root	_	_
+
+# sent_id = gen-07
+# text = nihil est melius quam otium
+# regles = GEN-7, CMP-2, CMP-1
+# note = pas d'ellipse quand la phrase s'analyse sans elle : pas d'orphan, pas de nœud vide
+1	nihil	nihil	PRON	_	_	3	nsubj	_	_
+2	est	sum	AUX	_	_	3	cop	_	_
+3	melius	bonus	ADJ	_	Degree=Cmp	0	root	_	_
+4	quam	quam	SCONJ	_	_	5	mark	_	Proba=CMP-1:HDU
+5	otium	otium	NOUN	_	_	3	obl:cmp	_	Proba=GEN-7,CMP-2
+
+# sent_id = gen-08
+# text = illum uidi
+# regles = GEN-8, DET-1, DET-5
+# note = la catégorie dépend du lemme : ille employé seul reste DET
+1	illum	ille	DET	_	_	2	obj	_	Proba=GEN-8:U,DET-1:U,DET-5
+2	uidi	video	VERB	_	_	0	root	_	_
+
+# sent_id = gen-09
+# text = Caesarem uidi
+# regles = GEN-9, ORD-1
+# paire = ord-1
+# note = l'objet mis en tête garde sa relation : la saillance n'est pas encodée
+1	Caesarem	Caesar	PROPN	_	_	2	obj	_	Proba=GEN-9,ORD-1
+2	uidi	video	VERB	_	_	0	root	_	_
+
+# sent_id = gen-09b
+# text = uidi Caesarem
+# regles = ORD-1
+# paire = ord-1
+1	uidi	video	VERB	_	_	0	root	_	_
+2	Caesarem	Caesar	PROPN	_	_	1	obj	_	Proba=ORD-1
+
+# sent_id = cop-01a
+# text = Caesar consul erat
+# regles = COP-1
+# note = prédicat nominal au nominatif
+1	Caesar	Caesar	PROPN	_	_	2	nsubj	_	Proba=COP-1
+2	consul	consul	NOUN	_	_	0	root	_	Proba=COP-1
+3	erat	sum	AUX	_	Mood=Ind|Tense=Past|Aspect=Imp|VerbForm=Fin	2	cop	_	Proba=COP-1:HDUL
+
+# sent_id = cop-01b
+# text = uita breuis est
+# regles = COP-1
+# note = prédicat adjectival
+1	uita	vita	NOUN	_	_	2	nsubj	_	Proba=COP-1
+2	breuis	brevis	ADJ	_	_	0	root	_	Proba=COP-1
+3	est	sum	AUX	_	_	2	cop	_	Proba=COP-1:HDU
+
+# sent_id = cop-01c
+# text = uita non est breuis
+# regles = COP-1, NEG-2, NEG-1
+# note = la négation de la proposition dépend du prédicat nominal, non de la copule
+1	uita	vita	NOUN	_	_	4	nsubj	_	_
+2	non	non	PART	_	Polarity=Neg	4	advmod:neg	_	Proba=COP-1,NEG-2,NEG-1:HDUF
+3	est	sum	AUX	_	_	4	cop	_	_
+4	breuis	brevis	ADJ	_	_	0	root	_	_
+
+# sent_id = cop-01d
+# text = haec sunt ingenii
+# regles = COP-1
+# note = génitif d'appartenance prédicat
+1	haec	hic	DET	_	_	3	nsubj	_	_
+2	sunt	sum	AUX	_	_	3	cop	_	Proba=COP-1
+3	ingenii	ingenium	NOUN	_	Case=Gen	0	root	_	Proba=COP-1
+
+# sent_id = cop-01e
+# text = id cordi est
+# regles = COP-1
+# note = datif prédicatif
+1	id	is	DET	_	_	2	nsubj	_	_
+2	cordi	cor	NOUN	_	Case=Dat	0	root	_	Proba=COP-1
+3	est	sum	AUX	_	_	2	cop	_	Proba=COP-1
+
+# sent_id = cop-01f
+# text = tam firmo pectore est
+# regles = COP-1
+# note = ablatif de qualité prédicat
+1	tam	tam	ADV	_	_	2	advmod	_	_
+2	firmo	firmus	ADJ	_	_	3	amod	_	_
+3	pectore	pectus	NOUN	_	Case=Abl	0	root	_	Proba=COP-1
+4	est	sum	AUX	_	_	3	cop	_	Proba=COP-1
+
+# sent_id = cop-01g
+# text = bene est
+# regles = COP-1
+# note = adverbe prédicat
+1	bene	bene	ADV	_	_	0	root	_	Proba=COP-1
+2	est	sum	AUX	_	_	1	cop	_	Proba=COP-1
+
+# sent_id = cop-01h
+# text = Romae est
+# regles = COP-1, LT-6
+# note = lieu prédicat : le locatif est la tête, sans relation obl
+1	Romae	Roma	PROPN	_	Case=Loc	0	root	_	Proba=COP-1,LT-6
+2	est	sum	AUX	_	_	1	cop	_	Proba=COP-1
+
+# sent_id = cop-01i
+# text = in conuiuio fuit
+# regles = COP-1, LT-6
+# note = groupe prépositionnel de lieu prédicat
+1	in	in	ADP	_	_	2	case	_	_
+2	conuiuio	convivium	NOUN	_	_	0	root	_	Proba=COP-1,LT-6
+3	fuit	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = cop-01j
+# text = est mihi liber
+# regles = COP-1, OBQ-3
+# note = datif de possession : le datif est le prédicat, le possédé le sujet
+1	est	sum	AUX	_	_	2	cop	_	Proba=COP-1
+2	mihi	ego	PRON	_	Case=Dat	0	root	_	Proba=COP-1,OBQ-3
+3	liber	liber	NOUN	_	_	2	nsubj	_	Proba=COP-1
+
+# sent_id = cop-02a
+# text = fuit olim senex
+# regles = COP-2
+# note = sum existentiel : tête, toujours AUX ; un circonstant de temps n'est pas un prédicat
+1	fuit	sum	AUX	_	_	0	root	_	Proba=COP-2:HDU
+2	olim	olim	ADV	_	_	1	advmod:tmod	_	Proba=COP-2
+3	senex	senex	NOUN	_	_	1	nsubj	_	Proba=COP-2
+
+# sent_id = cop-02b
+# text = sunt qui dicant
+# regles = COP-2, REL-2, REL-3
+# note = sunt qui dicant : sum existentiel, relative sans antécédent sujet
+1	sunt	sum	AUX	_	_	0	root	_	Proba=COP-2:HDU
+2	qui	qui	PRON	_	_	3	nsubj	_	Proba=REL-3:HDU
+3	dicant	dico	VERB	_	Mood=Sub	1	csubj:relcl	_	Proba=REL-2
+
+# sent_id = cop-03a
+# text = urbs capta est
+# regles = COP-3
+1	urbs	urbs	NOUN	_	_	2	nsubj:pass	_	_
+2	capta	capio	VERB	_	VerbForm=Part|Voice=Pass|Aspect=Perf	0	root	_	_
+3	est	sum	AUX	_	_	2	aux:pass	_	Proba=COP-3:HDU
+
+# sent_id = cop-03b
+# text = Cicero locutus est
+# regles = COP-3, LEM-9, MOD-5
+# note = parfait d'un déponent : aux, et non aux:pass
+1	Cicero	Cicero	PROPN	_	_	2	nsubj	_	Proba=MOD-5
+2	locutus	loquor	VERB	_	VerbForm=Part|Voice=Pass|Aspect=Perf	0	root	_	Proba=LEM-9:LF
+3	est	sum	AUX	_	_	2	aux	_	Proba=COP-3
+
+# sent_id = cop-03c
+# text = facturus est
+# regles = COP-3, LEM-8
+# note = futur périphrastique actif : aux
+1	facturus	facio	VERB	_	VerbForm=Part|Voice=Act|Aspect=Prosp	0	root	_	Proba=LEM-8:F
+2	est	sum	AUX	_	_	1	aux	_	Proba=COP-3
+
+# sent_id = cop-04a
+# text = consul fit
+# regles = COP-4, PRD-2
+# note = fio n'est pas copule : verbe plein, attribut xcomp
+1	consul	consul	NOUN	_	_	2	xcomp	_	Proba=COP-4,PRD-2
+2	fit	fio	VERB	_	_	0	root	_	Proba=COP-4:HDUL
+
+# sent_id = cop-04b
+# text = Marcus uidetur sapiens
+# regles = COP-4, PRD-2
+# note = uideor : verbe plein, attribut xcomp
+1	Marcus	Marcus	PROPN	_	_	2	nsubj	_	_
+2	uidetur	video	VERB	_	Voice=Pass	0	root	_	Proba=COP-4:UL
+3	sapiens	sapiens	ADJ	_	_	2	xcomp	_	Proba=COP-4,PRD-2
+
+# sent_id = cop-04c
+# text = animus manet tranquillus
+# regles = COP-4, PRD-2
+1	animus	animus	NOUN	_	_	2	nsubj	_	_
+2	manet	maneo	VERB	_	_	0	root	_	Proba=COP-4:U
+3	tranquillus	tranquillus	ADJ	_	_	2	xcomp	_	Proba=PRD-2
+
+# sent_id = cop-04d
+# text = Romulus appellatur rex
+# regles = COP-4, PRD-2
+# note = appellor : verbe plein, attribut xcomp
+1	Romulus	Romulus	PROPN	_	_	2	nsubj:pass	_	_
+2	appellatur	appello	VERB	_	Voice=Pass	0	root	_	Proba=COP-4:U
+3	rex	rex	NOUN	_	_	2	xcomp	_	Proba=PRD-2
+
+# sent_id = sv-01a
+# text = omnia praeclara rara
+# regles = SV-1
+# note = proposition sans verbe ni copule : le prédicat est tête, sans nœud vide
+1	omnia	omnis	DET	_	_	2	det	_	_
+2	praeclara	praeclarus	ADJ	_	_	3	nsubj	_	Proba=SV-1
+3	rara	rarus	ADJ	_	_	0	root	_	Proba=SV-1
+
+# sent_id = sv-01b
+# text = Caesar in castris
+# regles = SV-1
+# note = prédicat prépositionnel sans copule
+1	Caesar	Caesar	PROPN	_	_	3	nsubj	_	Proba=SV-1
+2	in	in	ADP	_	_	3	case	_	_
+3	castris	castra	NOUN	_	_	0	root	_	Proba=SV-1
+
+# sent_id = sv-01c
+# text = hic Suebiae finis
+# regles = SV-1
+# note = prédicat adverbial sans copule : hic tête, finis sujet
+1	hic	hic	ADV	_	_	0	root	_	Proba=SV-1:HDU
+2	Suebiae	Suevia	PROPN	_	_	3	nmod	_	_
+3	finis	finis	NOUN	_	_	1	nsubj	_	Proba=SV-1
+
+# sent_id = sv-02
+# text = Petrus autem ad eam
+# regles = SV-2, ELL-1, PAR-3
+# note = verbe plein seulement suggéré (« alla ») : ellipse, le sujet est promu
+1	Petrus	Petrus	PROPN	_	_	0	root	_	Proba=SV-2,ELL-1
+2	autem	autem	PART	_	_	1	discourse	_	Proba=PAR-3
+3	ad	ad	ADP	_	_	4	case	_	_
+4	eam	is	DET	_	_	1	orphan	_	Proba=SV-2,ELL-1
+
+# sent_id = sv-03a
+# text = De bello Gallico
+# regles = SV-3
+# note = titre : un seul syntagme, racine avec ses dépendants
+1	De	de	ADP	_	_	2	case	_	_
+2	bello	bellum	NOUN	_	_	0	root	_	Proba=SV-3
+3	Gallico	Gallicus	ADJ	_	_	2	amod	_	_
+
+# sent_id = sv-03b
+# text = me miserum
+# regles = SV-3, MOD-4, VOC-4
+# note = accusatif d'exclamation
+1	me	ego	PRON	_	Case=Acc	0	root	_	Proba=SV-3,MOD-4,VOC-4
+2	miserum	miser	ADJ	_	_	1	amod	_	_
+
+# sent_id = sv-03c
+# text = o tempora
+# regles = SV-3, VOC-3
+# note = exclamation introduite par o ; o dépend du nom qui suit (VOC-3, en attente)
+1	o	o	INTJ	_	_	2	discourse	_	Proba=VOC-3:HDU
+2	tempora	tempus	NOUN	_	_	0	root	_	Proba=SV-3
+
+# sent_id = ell-01a
+# text = Caesar Gallos uicit, Pompeius Hispanos
+# regles = ELL-1, EX-6
+# note = membre elliptique : le sujet est promu, l'objet en dépend en orphan
+1	Caesar	Caesar	PROPN	_	_	3	nsubj	_	_
+2	Gallos	Gallus	PROPN	_	_	3	obj	_	_
+3	uicit	vinco	VERB	_	_	0	root	_	_
+4	,	,	PUNCT	_	_	5	punct	_	Proba=EX-6
+5	Pompeius	Pompeius	PROPN	_	_	3	conj	_	Proba=ELL-1
+6	Hispanos	Hispanus	PROPN	_	_	5	orphan	_	Proba=ELL-1
+
+# sent_id = ell-01b
+# text = librum patri dedi, epistulam matri
+# regles = ELL-1
+# note = sans sujet, l'objet passe avant le datif exigé
+1	librum	liber	NOUN	_	_	3	obj	_	_
+2	patri	pater	NOUN	_	_	3	obl:arg	_	_
+3	dedi	do	VERB	_	_	0	root	_	_
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	epistulam	epistula	NOUN	_	_	3	conj	_	Proba=ELL-1
+6	matri	mater	NOUN	_	_	5	orphan	_	Proba=ELL-1
+
+# sent_id = ell-01c
+# text = Romae diu mansit, Athenis breuiter
+# regles = ELL-1
+# note = l'obl passe avant l'advmod
+1	Romae	Roma	PROPN	_	Case=Loc	3	obl:lmod	_	_
+2	diu	diu	ADV	_	_	3	advmod:tmod	_	_
+3	mansit	maneo	VERB	_	_	0	root	_	_
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	Athenis	Athenae	PROPN	_	_	3	conj	_	Proba=ELL-1
+6	breuiter	breviter	ADV	_	_	5	orphan	_	Proba=ELL-1
+
+# sent_id = ell-01d
+# text = in urbe cenauit, in uilla cum amicis
+# regles = ELL-1
+# note = à rang égal, le reste le plus à gauche est promu
+1	in	in	ADP	_	_	2	case	_	_
+2	urbe	urbs	NOUN	_	_	3	obl:lmod	_	_
+3	cenauit	ceno	VERB	_	_	0	root	_	_
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	in	in	ADP	_	_	6	case	_	_
+6	uilla	villa	NOUN	_	_	3	conj	_	Proba=ELL-1
+7	cum	cum	ADP	_	_	8	case	_	_
+8	amicis	amicus	NOUN	_	_	6	orphan	_	Proba=ELL-1
+
+# sent_id = ell-02
+# text = alii Romam, alii Athenas profecti sunt
+# regles = ELL-2
+# note = le verbe n'est écrit que dans le second membre : le premier membre, sans verbe, est la tête
+1	alii	alius	DET	_	_	0	root	_	Proba=ELL-2
+2	Romam	Roma	PROPN	_	_	1	orphan	_	Proba=ELL-2
+3	,	,	PUNCT	_	_	6	punct	_	_
+4	alii	alius	DET	_	_	6	nsubj	_	_
+5	Athenas	Athenae	PROPN	_	_	6	obl:lmod	_	_
+6	profecti	proficiscor	VERB	_	VerbForm=Part|Voice=Pass	1	conj	_	Proba=ELL-2
+7	sunt	sum	AUX	_	_	6	aux	_	_
+
+# sent_id = ell-03
+# text = fecit sicut pater
+# regles = ELL-3, COR-2, COR-1
+# note = subordonnée de manière sans verbe : ELL-1 hors coordination
+1	fecit	facio	VERB	_	_	0	root	_	_
+2	sicut	sicut	SCONJ	_	_	3	mark	_	Proba=COR-1:HDU
+3	pater	pater	NOUN	_	_	1	advcl:cmp	_	Proba=ELL-3,COR-2
+
+# sent_id = ell-04
+# text = Caesar consul erat, Pompeius praetor
+# regles = ELL-4
+# note = sum absent dans le second membre : proposition sans verbe, pas d'orphan
+1	Caesar	Caesar	PROPN	_	_	2	nsubj	_	_
+2	consul	consul	NOUN	_	_	0	root	_	_
+3	erat	sum	AUX	_	_	2	cop	_	_
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	Pompeius	Pompeius	PROPN	_	_	6	nsubj	_	Proba=ELL-4
+6	praetor	praetor	NOUN	_	_	2	conj	_	Proba=ELL-4
+
+# sent_id = abs-01a
+# text = urbe capta, Caesar ad castra rediit
+# regles = ABS-1, ABS-2, EX-6, LT-1, LS-3
+# note = participe passif : nom nsubj:pass, participe advcl:abs du prédicat principal
+1	urbe	urbs	NOUN	_	Case=Abl	2	nsubj:pass	_	Proba=ABS-2
+2	capta	capio	VERB	_	Case=Abl|VerbForm=Part|Voice=Pass	7	advcl:abs	_	Proba=ABS-1
+3	,	,	PUNCT	_	_	2	punct	_	Proba=EX-6
+4	Caesar	Caesar	PROPN	_	_	7	nsubj	_	_
+5	ad	ad	ADP	_	_	6	case	_	_
+6	castra	castra	NOUN	_	_	7	obl:lmod	_	Proba=LT-1,LS-3:L
+7	rediit	redeo	VERB	_	_	0	root	_	_
+
+# sent_id = abs-01b
+# text = Caesare duce Galli uicti sunt
+# regles = ABS-1, ABS-2
+# note = nom prédicat d'un ablatif absolu : le nom prédicat est tête, l'autre nsubj
+1	Caesare	Caesar	PROPN	_	_	2	nsubj	_	Proba=ABS-2
+2	duce	dux	NOUN	_	_	4	advcl:abs	_	Proba=ABS-1
+3	Galli	Gallus	PROPN	_	_	4	nsubj:pass	_	_
+4	uicti	vinco	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+5	sunt	sum	AUX	_	_	4	aux:pass	_	_
+
+# sent_id = abs-01c
+# text = Hannibale uiuo Romani timebant
+# regles = ABS-1, ABS-2
+# note = adjectif prédicat d'un ablatif absolu
+1	Hannibale	Hannibal	PROPN	_	_	2	nsubj	_	Proba=ABS-2
+2	uiuo	vivus	ADJ	_	_	4	advcl:abs	_	Proba=ABS-1
+3	Romani	Romanus	PROPN	_	_	4	nsubj	_	_
+4	timebant	timeo	VERB	_	_	0	root	_	_
+
+# sent_id = abs-01d
+# text = me consule res floruit
+# regles = ABS-1, ABS-2
+# note = pronom personnel + nom : me consule
+1	me	ego	PRON	_	Case=Abl	2	nsubj	_	Proba=ABS-2
+2	consule	consul	NOUN	_	_	4	advcl:abs	_	Proba=ABS-1
+3	res	res	NOUN	_	_	4	nsubj	_	_
+4	floruit	floreo	VERB	_	_	0	root	_	_
+
+# sent_id = abs-02a
+# text = regnante Augusto natus est
+# regles = ABS-2
+# note = participe présent actif : nom nsubj, non nsubj:pass
+1	regnante	regno	VERB	_	VerbForm=Part|Voice=Act|Aspect=Imp	3	advcl:abs	_	_
+2	Augusto	Augustus	PROPN	_	_	1	nsubj	_	Proba=ABS-2
+3	natus	nascor	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+4	est	sum	AUX	_	_	3	aux	_	_
+
+# sent_id = abs-02b
+# text = duce profecto milites fugerunt
+# regles = ABS-2, ABS-1
+# note = participe parfait d'un déponent : nom nsubj
+1	duce	dux	NOUN	_	_	2	nsubj	_	Proba=ABS-2
+2	profecto	proficiscor	VERB	_	VerbForm=Part|Voice=Pass	4	advcl:abs	_	Proba=ABS-1
+3	milites	miles	NOUN	_	_	4	nsubj	_	_
+4	fugerunt	fugio	VERB	_	_	0	root	_	_
+
+# sent_id = abs-03
+# text = audito eum Romam uenisse, profectus est
+# regles = ABS-3
+# note = participe sans nom : la proposition qui en dépend est son sujet csubj:pass
+1	audito	audio	VERB	_	Case=Abl|VerbForm=Part|Voice=Pass	6	advcl:abs	_	Proba=ABS-3
+2	eum	is	DET	_	_	4	nsubj	_	_
+3	Romam	Roma	PROPN	_	_	4	obl:lmod	_	_
+4	uenisse	venio	VERB	_	VerbForm=Inf	1	csubj:pass	_	Proba=ABS-3
+5	,	,	PUNCT	_	_	1	punct	_	_
+6	profectus	proficiscor	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+7	est	sum	AUX	_	_	6	aux	_	_
+
+# sent_id = abs-04a
+# text = uisa stella, magi gauisi sunt
+# regles = ABS-4, ABS-2
+# note = accusatif absolu (latin tardif)
+1	uisa	video	VERB	_	Case=Acc|VerbForm=Part|Voice=Pass	5	advcl:abs	_	Proba=ABS-4
+2	stella	stella	NOUN	_	_	1	nsubj:pass	_	Proba=ABS-2
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	magi	magus	NOUN	_	_	5	nsubj	_	_
+5	gauisi	gaudeo	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+6	sunt	sum	AUX	_	_	5	aux	_	_
+
+# sent_id = abs-04b
+# text = dicentis eius omnes tacuerunt
+# regles = ABS-4, ABS-2
+# note = génitif absolu
+1	dicentis	dico	VERB	_	Case=Gen|VerbForm=Part|Voice=Act	4	advcl:abs	_	Proba=ABS-4
+2	eius	is	DET	_	_	1	nsubj	_	Proba=ABS-2
+3	omnes	omnis	DET	_	_	4	nsubj	_	_
+4	tacuerunt	taceo	VERB	_	_	0	root	_	_
+
+# sent_id = abs-05
+# text = quibus rebus cognitis Caesar profectus est
+# regles = ABS-5, REL-4, DET-3
+# note = relatif de liaison dans un ablatif absolu : nsubj:pass, la proposition est racine
+1	quibus	qui	DET	_	_	2	det	_	Proba=DET-3:HDU
+2	rebus	res	NOUN	_	_	3	nsubj:pass	_	Proba=ABS-5
+3	cognitis	cognosco	VERB	_	VerbForm=Part|Voice=Pass	5	advcl:abs	_	Proba=ABS-5
+4	Caesar	Caesar	PROPN	_	_	5	nsubj	_	_
+5	profectus	proficiscor	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	Proba=REL-4
+6	est	sum	AUX	_	_	5	aux	_	_
+
+# sent_id = aci-01a
+# text = dico Caesarem uenisse
+# regles = ACI-1
+# note = infinitive objet : infinitif ccomp, accusatif nsubj
+1	dico	dico	VERB	_	_	0	root	_	_
+2	Caesarem	Caesar	PROPN	_	_	3	nsubj	_	Proba=ACI-1
+3	uenisse	venio	VERB	_	VerbForm=Inf	1	ccomp	_	Proba=ACI-1
+
+# sent_id = aci-01b
+# text = scio urbem captam esse
+# regles = ACI-1, COP-3
+# note = infinitif passif : l'accusatif est nsubj:pass
+1	scio	scio	VERB	_	_	0	root	_	_
+2	urbem	urbs	NOUN	_	_	3	nsubj:pass	_	Proba=ACI-1
+3	captam	capio	VERB	_	VerbForm=Part|Voice=Pass	1	ccomp	_	Proba=ACI-1
+4	esse	sum	AUX	_	_	3	aux:pass	_	Proba=COP-3
+
+# sent_id = aci-01c
+# text = necesse est te abire
+# regles = ACI-1, CN-4, IMP-1
+# note = infinitive sujet de necesse est : csubj
+1	necesse	necesse	ADJ	_	_	0	root	_	_
+2	est	sum	AUX	_	_	1	cop	_	_
+3	te	tu	PRON	_	_	4	nsubj	_	_
+4	abire	abeo	VERB	_	VerbForm=Inf	1	csubj	_	Proba=ACI-1,CN-4,IMP-1
+
+# sent_id = aci-01d
+# text = traditur Romulum urbem condidisse
+# regles = ACI-1
+# note = infinitive sujet d'un verbe passif : csubj:pass
+1	traditur	trado	VERB	_	Voice=Pass	0	root	_	_
+2	Romulum	Romulus	PROPN	_	_	4	nsubj	_	Proba=ACI-1
+3	urbem	urbs	NOUN	_	_	4	obj	_	_
+4	condidisse	condo	VERB	_	VerbForm=Inf	1	csubj:pass	_	Proba=ACI-1
+
+# sent_id = aci-02a
+# text = uincere possum
+# regles = ACI-2, LV-2
+# note = infinitif sans sujet propre : xcomp
+1	uincere	vinco	VERB	_	VerbForm=Inf	2	xcomp	_	Proba=ACI-2
+2	possum	possum	VERB	_	_	0	root	_	Proba=LV-2:L
+
+# sent_id = aci-02b
+# text = legere incipit
+# regles = ACI-2
+1	legere	lego	VERB	_	VerbForm=Inf	2	xcomp	_	Proba=ACI-2
+2	incipit	incipio	VERB	_	_	0	root	_	_
+
+# sent_id = aci-02c
+# text = uolo abire
+# regles = ACI-2, LG-2
+# note = uolo sans accusatif : xcomp
+1	uolo	volo	VERB	_	_	0	root	_	Proba=LG-2:L
+2	abire	abeo	VERB	_	VerbForm=Inf	1	xcomp	_	Proba=ACI-2
+
+# sent_id = aci-03a
+# text = iubet eos castra munire
+# regles = ACI-3, LG-2
+# note = iubeo + accusatif + infinitif actif : obj + xcomp
+1	iubet	jubeo	VERB	_	_	0	root	_	Proba=LG-2:L
+2	eos	is	DET	_	_	1	obj	_	Proba=ACI-3
+3	castra	castra	NOUN	_	_	4	obj	_	_
+4	munire	munio	VERB	_	VerbForm=Inf|Voice=Act	1	xcomp	_	Proba=ACI-3
+
+# sent_id = aci-03b
+# text = pontem rescindi iubet
+# regles = ACI-3
+# paire = aci-3
+# note = iubeo + infinitif passif : infinitive ccomp
+1	pontem	pons	NOUN	_	_	2	nsubj:pass	_	Proba=ACI-3
+2	rescindi	rescindo	VERB	_	VerbForm=Inf|Voice=Pass	3	ccomp	_	Proba=ACI-3
+3	iubet	jubeo	VERB	_	_	0	root	_	_
+
+# sent_id = aci-03c
+# text = iubet abire
+# regles = ACI-3
+# paire = aci-3
+# note = iubeo sans accusatif : infinitive ccomp
+1	iubet	jubeo	VERB	_	_	0	root	_	_
+2	abire	abeo	VERB	_	VerbForm=Inf	1	ccomp	_	Proba=ACI-3
+
+# sent_id = aci-03d
+# text = hostes cogit cedere
+# regles = ACI-3
+# note = cogo : toujours obj + xcomp
+1	hostes	hostis	NOUN	_	_	2	obj	_	Proba=ACI-3
+2	cogit	cogo	VERB	_	_	0	root	_	_
+3	cedere	cedo	VERB	_	VerbForm=Inf	2	xcomp	_	Proba=ACI-3
+
+# sent_id = aci-03e
+# text = patior te abire
+# regles = ACI-3
+# note = patior : toujours une infinitive ccomp
+1	patior	patior	VERB	_	_	0	root	_	_
+2	te	tu	PRON	_	_	3	nsubj	_	Proba=ACI-3
+3	abire	abeo	VERB	_	VerbForm=Inf	1	ccomp	_	Proba=ACI-3
+
+# sent_id = aci-03f
+# text = uolo te uenire
+# regles = ACI-3
+# note = uolo + accusatif + infinitif : infinitive ccomp
+1	uolo	volo	VERB	_	_	0	root	_	_
+2	te	tu	PRON	_	_	3	nsubj	_	Proba=ACI-3
+3	uenire	venio	VERB	_	VerbForm=Inf	1	ccomp	_	Proba=ACI-3
+
+# sent_id = aci-04a
+# text = Homerus dicitur caecus fuisse
+# regles = ACI-4
+# note = nominatif + infinitif avec dicitur : nsubj:pass du verbe principal, infinitif xcomp
+1	Homerus	Homerus	PROPN	_	_	2	nsubj:pass	_	Proba=ACI-4
+2	dicitur	dico	VERB	_	Voice=Pass	0	root	_	_
+3	caecus	caecus	ADJ	_	_	2	xcomp	_	Proba=ACI-4
+4	fuisse	sum	AUX	_	VerbForm=Inf	3	cop	_	_
+
+# sent_id = aci-04b
+# text = Marcus uidetur errasse
+# regles = ACI-4
+# note = uidetur + infinitif : nominatif nsubj, infinitif xcomp
+1	Marcus	Marcus	PROPN	_	_	2	nsubj	_	Proba=ACI-4
+2	uidetur	video	VERB	_	Voice=Pass	0	root	_	_
+3	errasse	erro	VERB	_	VerbForm=Inf	2	xcomp	_	Proba=ACI-4
+
+# sent_id = aci-05
+# text = hostes instare
+# regles = ACI-5, MOD-4
+# note = infinitif de narration : racine, le sujet reste nsubj
+1	hostes	hostis	NOUN	_	_	2	nsubj	_	Proba=ACI-5
+2	instare	insto	VERB	_	VerbForm=Inf	0	root	_	Proba=ACI-5,MOD-4
+
+# sent_id = ger-01a
+# text = ad pugnandum uenerunt
+# regles = GER-1, GER-3, GER-4
+# note = gérondif après ad : VERB, VerbForm=Ger, ad mark, groupe advcl
+1	ad	ad	ADP	_	_	2	mark	_	Proba=GER-3
+2	pugnandum	pugno	VERB	_	VerbForm=Ger|Case=Acc	3	advcl	_	Proba=GER-1:ULF,GER-4
+3	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = ger-01b
+# text = cupiditas agros uastandi
+# regles = GER-1, GER-3, GER-4
+# note = gérondif complément de nom avec objet : acl, l'objet reste obj
+1	cupiditas	cupiditas	NOUN	_	_	0	root	_	_
+2	agros	ager	NOUN	_	_	3	obj	_	Proba=GER-3
+3	uastandi	vasto	VERB	_	VerbForm=Ger|Case=Gen	1	acl	_	Proba=GER-1:ULF,GER-4
+
+# sent_id = ger-02a
+# text = ad pacem petendam uenerunt
+# regles = GER-2, GER-3, GER-1, GER-4
+# note = adjectif verbal accordé : tête du groupe, le nom nsubj:pass, ad mark
+1	ad	ad	ADP	_	_	3	mark	_	Proba=GER-3
+2	pacem	pax	NOUN	_	_	3	nsubj:pass	_	Proba=GER-2
+3	petendam	peto	VERB	_	VerbForm=Gdv|Case=Acc|Gender=Fem	4	advcl	_	Proba=GER-2,GER-1:UF,GER-4
+4	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = ger-02b
+# text = pacis petendae causa uenerunt
+# regles = GER-2, PRE-3, GER-4
+# note = génitif + causa : le groupe est acl de causa (GER-4 l'emporte sur le nmod de PRE-3, GEN-1), le nom nsubj:pass
+1	pacis	pax	NOUN	_	_	2	nsubj:pass	_	Proba=GER-2
+2	petendae	peto	VERB	_	VerbForm=Gdv|Case=Gen	3	acl	_	Proba=GER-2,GER-4
+3	causa	causa	NOUN	_	_	4	obl	_	Proba=PRE-3:HDU
+4	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = ger-02c
+# text = decemuiri legibus scribundis
+# regles = GER-2, LS-3
+# note = datif : l'adjectif verbal est tête
+1	decemuiri	decemviri	NOUN	_	_	0	root	_	Proba=LS-3:L
+2	legibus	lex	NOUN	_	_	3	nsubj:pass	_	Proba=GER-2
+3	scribundis	scribo	VERB	_	VerbForm=Gdv|Case=Dat	1	acl	_	Proba=GER-2
+
+# sent_id = ger-04a
+# text = cupidus uidendi
+# regles = GER-4
+# note = gérondif complément d'un adjectif : xcomp
+1	cupidus	cupidus	ADJ	_	_	0	root	_	_
+2	uidendi	video	VERB	_	VerbForm=Ger|Case=Gen	1	xcomp	_	Proba=GER-4
+
+# sent_id = ger-04b
+# text = curat pontem faciendum
+# regles = GER-4
+# note = argument d'un verbe : xcomp, l'objet du verbe en obj
+1	curat	curo	VERB	_	_	0	root	_	_
+2	pontem	pons	NOUN	_	_	1	obj	_	Proba=GER-4
+3	faciendum	facio	VERB	_	VerbForm=Gdv|Case=Acc	1	xcomp	_	Proba=GER-4
+
+# sent_id = ger-04c
+# text = ars dicendi
+# regles = GER-4
+# note = gérondif complément de nom sans objet : acl
+1	ars	ars	NOUN	_	_	0	root	_	_
+2	dicendi	dico	VERB	_	VerbForm=Ger|Case=Gen	1	acl	_	Proba=GER-4
+
+# sent_id = ger-05
+# text = mihi legendus est liber
+# regles = GER-5, AG-2, COP-3
+# note = périphrase obligative : l'adjectif verbal tête, sum aux:pass, datif d'agent obl:agent
+1	mihi	ego	PRON	_	Case=Dat	2	obl:agent	_	Proba=GER-5,AG-2
+2	legendus	lego	VERB	_	VerbForm=Gdv	0	root	_	Proba=GER-5
+3	est	sum	AUX	_	_	2	aux:pass	_	Proba=GER-5,COP-3
+4	liber	liber	NOUN	_	_	2	nsubj:pass	_	_
+
+# sent_id = co-01
+# text = Caesar et Pompeius uenerunt
+# regles = CO-1, CO-2
+1	Caesar	Caesar	PROPN	_	_	4	nsubj	_	Proba=CO-1
+2	et	et	CCONJ	_	_	3	cc	_	Proba=CO-2:HDU
+3	Pompeius	Pompeius	PROPN	_	_	1	conj	_	Proba=CO-1
+4	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = co-02a
+# text = pugnant magnoque animo uincunt
+# regles = CO-2, CO-3, LEM-6, CO-1
+# note = -que dépend de la tête du conjoint qu'il introduit, non de son hôte
+1	pugnant	pugno	VERB	_	_	0	root	_	_
+2-3	magnoque	_	_	_	_	_	_	_	_
+2	magno	magnus	ADJ	_	_	4	amod	_	_
+3	que	que	CCONJ	_	_	5	cc	_	Proba=CO-2:HDU,CO-3:SL,LEM-6:SL
+4	animo	animus	NOUN	_	_	5	obl	_	_
+5	uincunt	vinco	VERB	_	_	1	conj	_	Proba=CO-1
+
+# sent_id = co-02b
+# text = arma uirumque cano
+# regles = CO-2, CO-3, LS-3
+# note = uirumque : -que sur l'hôte même du conjoint
+1	arma	arma	NOUN	_	_	4	obj	_	Proba=LS-3:L
+2-3	uirumque	_	_	_	_	_	_	_	_
+2	uirum	vir	NOUN	_	_	1	conj	_	_
+3	que	que	CCONJ	_	_	2	cc	_	Proba=CO-2,CO-3:S
+4	cano	cano	VERB	_	_	0	root	_	_
+
+# sent_id = co-02c
+# text = et Caesar et Pompeius uenerunt
+# regles = CO-2
+# note = et… et : chaque conjonction dépend de son propre conjoint, la première comprise
+1	et	et	CCONJ	_	_	2	cc	_	Proba=CO-2
+2	Caesar	Caesar	PROPN	_	_	5	nsubj	_	_
+3	et	et	CCONJ	_	_	4	cc	_	Proba=CO-2
+4	Pompeius	Pompeius	PROPN	_	_	2	conj	_	_
+5	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = co-02d
+# text = nec uenit nec scripsit
+# regles = CO-2, CO-3, NEG-5, LEM-5
+# note = nec… nec : chaque nec est cc de son conjoint ; nec n'est pas découpé, lemme neque
+1	nec	neque	CCONJ	_	Polarity=Neg	2	cc	_	Proba=CO-2,CO-3:S,NEG-5:HDUF,LEM-5:L
+2	uenit	venio	VERB	_	_	0	root	_	_
+3	nec	neque	CCONJ	_	Polarity=Neg	4	cc	_	Proba=NEG-5,LEM-5:L
+4	scripsit	scribo	VERB	_	_	2	conj	_	_
+
+# sent_id = co-02e
+# text = pater materue ueniet
+# regles = CO-2, CO-3
+# note = -ue : comme -que
+1	pater	pater	NOUN	_	_	4	nsubj	_	_
+2-3	materue	_	_	_	_	_	_	_	_
+2	mater	mater	NOUN	_	_	1	conj	_	_
+3	ue	ve	CCONJ	_	_	2	cc	_	Proba=CO-2,CO-3:SL
+4	ueniet	venio	VERB	_	_	0	root	_	_
+
+# sent_id = co-03
+# text = senatus ac populus Romanus decreuerunt
+# regles = CO-3, LEM-5
+# note = atque reste un seul mot ; ac a pour lemme atque
+1	senatus	senatus	NOUN	_	_	5	nsubj	_	_
+2	ac	atque	CCONJ	_	_	3	cc	_	Proba=LEM-5:L,CO-3:S
+3	populus	populus	NOUN	_	_	1	conj	_	_
+4	Romanus	Romanus	ADJ	_	_	3	amod	_	_
+5	decreuerunt	decerno	VERB	_	_	0	root	_	_
+
+# sent_id = co-04
+# text = Caesar uenit et uicit
+# regles = CO-4
+# note = sujet commun aux deux conjoints : il dépend du premier
+1	Caesar	Caesar	PROPN	_	_	2	nsubj	_	Proba=CO-4
+2	uenit	venio	VERB	_	_	0	root	_	_
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	uicit	vinco	VERB	_	_	2	conj	_	_
+
+# sent_id = co-04b
+# text = Marcus legit et Gaius scribit
+# regles = CO-4, PRE-8
+# note = dépendant propre au second conjoint : il dépend de ce conjoint
+1	Marcus	Marcus	PROPN	_	_	2	nsubj	_	_
+2	legit	lego	VERB	_	_	0	root	_	_
+3	et	et	CCONJ	_	_	5	cc	_	_
+4	Gaius	Gaius	PROPN	_	_	5	nsubj	_	Proba=CO-4
+5	scribit	scribo	VERB	_	_	2	conj	_	_
+
+# sent_id = co-05a
+# text = ueni, uidi, uici
+# regles = CO-5, EX-6, CO-1
+# note = conjoints juxtaposés sur le même plan : conj (CO-5, en attente)
+1	ueni	venio	VERB	_	_	0	root	_	_
+2	,	,	PUNCT	_	_	3	punct	_	Proba=EX-6
+3	uidi	video	VERB	_	_	1	conj	_	Proba=CO-5
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	uici	vinco	VERB	_	_	1	conj	_	Proba=CO-5,CO-1
+
+# sent_id = co-05b
+# text = nihil timeo: innocens sum
+# regles = CO-5
+# note = proposition juxtaposée explicative : parataxis (CO-5, en attente)
+1	nihil	nihil	PRON	_	_	2	obj	_	_
+2	timeo	timeo	VERB	_	_	0	root	_	_
+3	:	:	PUNCT	_	_	5	punct	_	_
+4	innocens	innocens	ADJ	_	_	2	parataxis	_	Proba=CO-5
+5	sum	sum	AUX	_	_	4	cop	_	_
+
+# sent_id = co-06a
+# text = non solum Romae sed etiam Athenis
+# regles = CO-6, FOC-5, NEG-1, FOC-3, CO-1
+# note = non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.
+1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=CO-6:D,FOC-5:D
+2	solum	solum	ADV	_	_	3	advmod:emph	_	Proba=CO-6:DU,FOC-5:D
+3	Romae	Roma	PROPN	_	Case=Loc	0	root	_	_
+4	sed	sed	CCONJ	_	_	6	cc	_	Proba=CO-6,FOC-5
+5	etiam	etiam	ADV	_	_	6	advmod:emph	_	Proba=CO-6:DU,FOC-5,FOC-3
+6	Athenis	Athenae	PROPN	_	_	3	conj	_	Proba=CO-6,CO-1
+
+# sent_id = co-06b
+# text = cum in pace tum in bello fortis fuit
+# regles = CO-6
+# note = cum… tum : chaque élément est cc de son conjoint
+1	cum	cum	CCONJ	_	_	3	cc	_	Proba=CO-6:HDU
+2	in	in	ADP	_	_	3	case	_	_
+3	pace	pax	NOUN	_	_	7	obl	_	_
+4	tum	tum	CCONJ	_	_	6	cc	_	Proba=CO-6:HDU
+5	in	in	ADP	_	_	6	case	_	_
+6	bello	bellum	NOUN	_	_	3	conj	_	Proba=CO-6
+7	fortis	fortis	ADJ	_	_	0	root	_	_
+8	fuit	sum	AUX	_	_	7	cop	_	_
+
+# sent_id = co-07
+# text = multa euenient, et merito meo
+# regles = CO-7
+# note = coordination épitactique : la précision est conj:expl de ce qu'elle précise, le coordonnant son cc
+1	multa	multus	DET	_	_	2	nsubj	_	_
+2	euenient	evenio	VERB	_	_	0	root	_	_
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	et	et	CCONJ	_	_	5	cc	_	Proba=CO-7
+5	merito	meritum	NOUN	_	_	2	conj:expl	_	Proba=CO-7
+6	meo	meus	DET	_	_	5	det	_	_
+
+# sent_id = co-08a
+# text = iam iam uenit
+# regles = CO-8
+# note = répétition d'insistance sans coordonnant : flat:redup du premier
+1	iam	jam	ADV	_	_	3	advmod:tmod	_	_
+2	iam	jam	ADV	_	_	1	flat:redup	_	Proba=CO-8
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = co-08b
+# text = magis magisque crescit
+# regles = CO-8, LA-4
+# note = répétition avec coordonnant : coordination ordinaire
+1	magis	magnopere	ADV	_	_	4	advmod	_	Proba=LA-4:L
+2-3	magisque	_	_	_	_	_	_	_	_
+2	magis	magnopere	ADV	_	_	1	conj	_	Proba=CO-8
+3	que	que	CCONJ	_	_	2	cc	_	Proba=CO-8
+4	crescit	cresco	VERB	_	_	0	root	_	_
+
+# sent_id = obq-01a
+# text = gladio utitur
+# regles = OBQ-1
+# note = ablatif exigé : obl:arg
+1	gladio	gladius	NOUN	_	Case=Abl	2	obl:arg	_	Proba=OBQ-1
+2	utitur	utor	VERB	_	_	0	root	_	_
+
+# sent_id = obq-01b
+# text = hostibus parcit
+# regles = OBQ-1
+# note = datif exigé : obl:arg
+1	hostibus	hostis	NOUN	_	Case=Dat	2	obl:arg	_	Proba=OBQ-1
+2	parcit	parco	VERB	_	_	0	root	_	_
+
+# sent_id = obq-01c
+# text = iniuriarum obliuiscitur
+# regles = OBQ-1, LG-2
+# note = génitif exigé : obl:arg
+1	iniuriarum	injuria	NOUN	_	Case=Gen	2	obl:arg	_	Proba=OBQ-1,LG-2:L
+2	obliuiscitur	obliviscor	VERB	_	_	0	root	_	_
+
+# sent_id = obq-01d
+# text = exercitui praeest
+# regles = OBQ-1, LV-2
+# note = composé de sum + datif : obl:arg
+1	exercitui	exercitus	NOUN	_	Case=Dat	2	obl:arg	_	Proba=OBQ-1
+2	praeest	praesum	VERB	_	_	0	root	_	Proba=LV-2:L
+
+# sent_id = obq-01e
+# text = librum legit
+# regles = OBQ-1
+# note = seul l'objet à l'accusatif est obj
+1	librum	liber	NOUN	_	Case=Acc	2	obj	_	Proba=OBQ-1
+2	legit	lego	VERB	_	_	0	root	_	_
+
+# sent_id = obq-02
+# text = patri librum dat
+# regles = OBQ-2
+# note = datif du destinataire : obl:arg, jamais iobj
+1	patri	pater	NOUN	_	Case=Dat	3	obl:arg	_	Proba=OBQ-2
+2	librum	liber	NOUN	_	_	3	obj	_	_
+3	dat	do	VERB	_	_	0	root	_	_
+
+# sent_id = obq-03
+# text = non scholae sed uitae discimus
+# regles = OBQ-3, NEG-2
+# note = datif d'intérêt : obl ; négation locale sur le constituant
+1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=NEG-2
+2	scholae	schola	NOUN	_	Case=Dat	5	obl	_	Proba=OBQ-3
+3	sed	sed	CCONJ	_	_	4	cc	_	_
+4	uitae	vita	NOUN	_	_	2	conj	_	_
+5	discimus	disco	VERB	_	_	0	root	_	_
+
+# sent_id = obq-04a
+# text = dignus laude est
+# regles = OBQ-4
+# note = complément exigé par un adjectif : obl:arg
+1	dignus	dignus	ADJ	_	_	0	root	_	_
+2	laude	laus	NOUN	_	_	1	obl:arg	_	Proba=OBQ-4
+3	est	sum	AUX	_	_	1	cop	_	_
+
+# sent_id = obq-04b
+# text = plena timoris erat
+# regles = OBQ-4
+1	plena	plenus	ADJ	_	_	0	root	_	_
+2	timoris	timor	NOUN	_	Case=Gen	1	obl:arg	_	Proba=OBQ-4
+3	erat	sum	AUX	_	_	1	cop	_	_
+
+# sent_id = obq-04c
+# text = filius similis patri est
+# regles = OBQ-4
+1	filius	filius	NOUN	_	_	2	nsubj	_	_
+2	similis	similis	ADJ	_	_	0	root	_	_
+3	patri	pater	NOUN	_	Case=Dat	2	obl:arg	_	Proba=OBQ-4
+4	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = obq-04d
+# text = satis pecuniae habet
+# regles = OBQ-4, NOM-2
+# note = génitif de quantité : nmod du mot de quantité
+1	satis	satis	ADV	_	_	3	obj	_	_
+2	pecuniae	pecunia	NOUN	_	_	1	nmod	_	Proba=OBQ-4,NOM-2
+3	habet	habeo	VERB	_	_	0	root	_	_
+
+# sent_id = obq-05a
+# text = magni aestimo
+# regles = OBQ-5
+# note = prix et valeur : obl:arg
+1	magni	magnus	ADJ	_	Case=Gen	2	obl:arg	_	Proba=OBQ-5
+2	aestimo	aestimo	VERB	_	_	0	root	_	_
+
+# sent_id = obq-05b
+# text = uendo decem denariis
+# regles = OBQ-5, NUM-7
+1	uendo	vendo	VERB	_	_	0	root	_	_
+2	decem	decem	NUM	_	NumType=Card	3	nummod	_	_
+3	denariis	denarius	NOUN	_	_	1	obl:arg	_	Proba=OBQ-5,NUM-7
+
+# sent_id = ag-01
+# text = a Caesare uicti sunt
+# regles = AG-1, LEM-5
+# note = a/ab + ablatif d'un passif désignant le sujet de l'actif : obl:agent
+1	a	ab	ADP	_	_	2	case	_	Proba=AG-1:HDU,LEM-5:L
+2	Caesare	Caesar	PROPN	_	_	3	obl:agent	_	Proba=AG-1
+3	uicti	vinco	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+4	sunt	sum	AUX	_	_	3	aux:pass	_	_
+
+# sent_id = ag-01b
+# text = ab hostibus occisus est
+# regles = AG-1, LEM-5
+# note = ab devant voyelle
+1	ab	ab	ADP	_	_	2	case	_	_
+2	hostibus	hostis	NOUN	_	_	3	obl:agent	_	Proba=AG-1
+3	occisus	occido	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+4	est	sum	AUX	_	_	3	aux:pass	_	_
+
+# sent_id = ag-02
+# text = mihi consilium captum est
+# regles = AG-2
+# note = datif d'agent avec le parfait passif
+1	mihi	ego	PRON	_	Case=Dat	3	obl:agent	_	Proba=AG-2
+2	consilium	consilium	NOUN	_	_	3	nsubj:pass	_	_
+3	captum	capio	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+4	est	sum	AUX	_	_	3	aux:pass	_	_
+
+# sent_id = ag-03a
+# text = uentis agitata est
+# regles = AG-3
+# note = ablatif sans préposition d'une force : obl, même sous un passif
+1	uentis	ventus	NOUN	_	Case=Abl	2	obl	_	Proba=AG-3
+2	agitata	agito	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+3	est	sum	AUX	_	_	2	aux:pass	_	_
+
+# sent_id = ag-03b
+# text = fame interierunt
+# regles = AG-3
+1	fame	fames	NOUN	_	Case=Abl	2	obl	_	Proba=AG-3
+2	interierunt	intereo	VERB	_	_	0	root	_	_
+
+# sent_id = ag-04a
+# text = Ioue natus
+# regles = AG-4, LR-2
+# note = origine après natus : obl
+1	Ioue	Juppiter	PROPN	_	Case=Abl	2	obl	_	Proba=AG-4,LR-2:L
+2	natus	nascor	VERB	_	VerbForm=Part	0	root	_	_
+
+# sent_id = ag-04b
+# text = ab Hercule ortus
+# regles = AG-4
+# note = origine en a/ab après ortus : obl
+1	ab	ab	ADP	_	_	2	case	_	_
+2	Hercule	Hercules	PROPN	_	_	3	obl	_	Proba=AG-4
+3	ortus	orior	VERB	_	VerbForm=Part	0	root	_	_
+
+# sent_id = ag-04c
+# text = a Sarmatis separatur
+# regles = AG-4, LT-1, LS-4
+# note = séparation en a/ab sous un passif : lieu propre, obl:lmod
+1	a	ab	ADP	_	_	2	case	_	_
+2	Sarmatis	Sarmata	PROPN	_	_	3	obl:lmod	_	Proba=AG-4,LS-4:L
+3	separatur	separo	VERB	_	Voice=Pass	0	root	_	_
+
+# sent_id = da-01a
+# text = magister pueros grammaticam docet
+# regles = DA-1
+# note = doceo : personne obj, chose obl:arg
+1	magister	magister	NOUN	_	_	4	nsubj	_	_
+2	pueros	puer	NOUN	_	_	4	obj	_	Proba=DA-1
+3	grammaticam	grammatica	NOUN	_	_	4	obl:arg	_	Proba=DA-1
+4	docet	doceo	VERB	_	_	0	root	_	_
+
+# sent_id = da-01b
+# text = id te rogo
+# regles = DA-1
+# note = rogo + pronom neutre : obl:arg
+1	id	is	DET	_	_	3	obl:arg	_	Proba=DA-1
+2	te	tu	PRON	_	_	3	obj	_	Proba=DA-1
+3	rogo	rogo	VERB	_	_	0	root	_	_
+
+# sent_id = da-02
+# text = hoc te moneo
+# regles = DA-2
+# note = moneo + neutre : personne obj, neutre obl:arg
+1	hoc	hic	DET	_	_	3	obl:arg	_	Proba=DA-2
+2	te	tu	PRON	_	_	3	obj	_	Proba=DA-2
+3	moneo	moneo	VERB	_	_	0	root	_	_
+
+# sent_id = da-03
+# text = milites flumen traducit
+# regles = DA-3, LT-5
+# note = traduco : objet obj, lieu franchi obl:lmod
+1	milites	miles	NOUN	_	_	3	obj	_	Proba=DA-3
+2	flumen	flumen	NOUN	_	_	3	obl:lmod	_	Proba=DA-3,LT-5
+3	traducit	traduco	VERB	_	_	0	root	_	_
+
+# sent_id = da-04a
+# text = rogatus sententiam est
+# regles = DA-4
+# note = passif : l'ancien objet nsubj:pass, l'accusatif conservé garde obl:arg
+1	rogatus	rogo	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+2	sententiam	sententia	NOUN	_	_	1	obl:arg	_	Proba=DA-4
+3	est	sum	AUX	_	_	1	aux:pass	_	_
+
+# sent_id = da-04b
+# text = milites Rhenum traducti sunt
+# regles = DA-4
+1	milites	miles	NOUN	_	_	3	nsubj:pass	_	Proba=DA-4
+2	Rhenum	Rhenus	PROPN	_	_	3	obl:lmod	_	Proba=DA-4
+3	traducti	traduco	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+4	sunt	sum	AUX	_	_	3	aux:pass	_	_
+
+# sent_id = da-05a
+# text = rogo te quid facias
+# regles = DA-5, INT-5, LEM-5, REL-5
+# note = la chose est une interrogative indirecte : ccomp, la personne reste obj
+1	rogo	rogo	VERB	_	_	0	root	_	_
+2	te	tu	PRON	_	_	1	obj	_	Proba=DA-5
+3	quid	quis	PRON	_	_	4	obj	_	Proba=LEM-5:L
+4	facias	facio	VERB	_	Mood=Sub	1	ccomp	_	Proba=DA-5,REL-5
+
+# sent_id = da-05b
+# text = rogo te ut uenias
+# regles = DA-5, UT-1
+1	rogo	rogo	VERB	_	_	0	root	_	_
+2	te	tu	PRON	_	_	1	obj	_	Proba=DA-5
+3	ut	ut	SCONJ	_	_	4	mark	_	Proba=UT-1:HDU
+4	uenias	venio	VERB	_	Mood=Sub	1	ccomp	_	Proba=DA-5,UT-1
+
+# sent_id = da-06
+# text = eum consulem creant
+# regles = DA-6, OC-1
+# note = second accusatif attribut de l'objet : xcomp, pas un double accusatif
+1	eum	is	DET	_	_	3	obj	_	Proba=DA-6
+2	consulem	consul	NOUN	_	_	3	xcomp	_	Proba=DA-6,OC-1
+3	creant	creo	VERB	_	_	0	root	_	_
+
+# sent_id = oc-01a
+# text = te felicem puto
+# regles = OC-1, PRD-3
+1	te	tu	PRON	_	_	3	obj	_	Proba=OC-1
+2	felicem	felix	ADJ	_	_	3	xcomp	_	Proba=OC-1,PRD-3
+3	puto	puto	VERB	_	_	0	root	_	_
+
+# sent_id = oc-01b
+# text = irritum facitis praeceptum
+# regles = OC-1
+1	irritum	irritus	ADJ	_	_	3	xcomp	_	Proba=OC-1
+2	facitis	facio	VERB	_	_	0	root	_	_
+3	praeceptum	praeceptum	NOUN	_	_	2	obj	_	Proba=OC-1
+
+# sent_id = oc-02
+# text = urbem tutam reddidit
+# regles = OC-2
+# note = même avec reddo, l'attribut de l'objet n'est pas advcl:pred
+1	urbem	urbs	NOUN	_	_	3	obj	_	_
+2	tutam	tutus	ADJ	_	_	3	xcomp	_	Proba=OC-2
+3	reddidit	reddo	VERB	_	_	0	root	_	_
+
+# sent_id = oc-03
+# text = Cicero consul creatur
+# regles = OC-3
+# note = passif : ancien objet nsubj:pass, attribut xcomp
+1	Cicero	Cicero	PROPN	_	_	3	nsubj:pass	_	Proba=OC-3
+2	consul	consul	NOUN	_	_	3	xcomp	_	Proba=OC-3
+3	creatur	creo	VERB	_	Voice=Pass	0	root	_	_
+
+# sent_id = oc-04a
+# text = te felicem esse puto
+# regles = OC-4
+# paire = oc-4
+# note = verbe d'opinion avec esse : infinitive, l'adjectif tête et ccomp, esse cop
+1	te	tu	PRON	_	_	2	nsubj	_	Proba=OC-4
+2	felicem	felix	ADJ	_	_	4	ccomp	_	Proba=OC-4
+3	esse	sum	AUX	_	_	2	cop	_	Proba=OC-4
+4	puto	puto	VERB	_	_	0	root	_	_
+
+# sent_id = oc-04b
+# text = urbem captam puto
+# regles = OC-4
+# paire = oc-4
+# note = participe parfait passif sans esse : obj + xcomp
+1	urbem	urbs	NOUN	_	_	3	obj	_	Proba=OC-4
+2	captam	capio	VERB	_	VerbForm=Part|Voice=Pass	3	xcomp	_	Proba=OC-4
+3	puto	puto	VERB	_	_	0	root	_	_
+
+# sent_id = oc-05
+# text = eum pro hoste habuit
+# regles = OC-5, PRE-1
+# note = attribut introduit par pro : xcomp, pro son case
+1	eum	is	DET	_	_	4	obj	_	_
+2	pro	pro	ADP	_	AdpType=Prep	3	case	_	Proba=OC-5,PRE-1:HDUF
+3	hoste	hostis	NOUN	_	_	4	xcomp	_	Proba=OC-5
+4	habuit	habeo	VERB	_	_	0	root	_	_
+
+# sent_id = ptc-01
+# text = res gestae memorabiles sunt
+# regles = PTC-1, PTC-5
+# paire = ptc-1/2
+# note = participe épithète : acl du nom, jamais amod ; VERB sous le lemme du verbe
+1	res	res	NOUN	_	_	3	nsubj	_	_
+2	gestae	gero	VERB	_	VerbForm=Part|Voice=Pass	1	acl	_	Proba=PTC-1,PTC-5:UL
+3	memorabiles	memorabilis	ADJ	_	_	0	root	_	_
+4	sunt	sum	AUX	_	_	3	cop	_	_
+
+# sent_id = ptc-02a
+# text = Marcus flens abiit
+# regles = PTC-2, LEM-8
+# paire = ptc-1/2
+# note = participe prédicatif accordé au sujet exprimé : advcl:pred du verbe, non acl du nom
+1	Marcus	Marcus	PROPN	_	_	3	nsubj	_	_
+2	flens	fleo	VERB	_	VerbForm=Part|Voice=Act|Aspect=Imp	3	advcl:pred	_	Proba=PTC-2,LEM-8:F
+3	abiit	abeo	VERB	_	_	0	root	_	_
+
+# sent_id = ptc-02b
+# text = comminatus eiecit
+# regles = PTC-2, LEM-9
+# note = participe prédicatif sans nom exprimé
+1	comminatus	comminor	VERB	_	VerbForm=Part|Voice=Pass	2	advcl:pred	_	Proba=PTC-2,LEM-9:F
+2	eiecit	eicio	VERB	_	_	0	root	_	_
+
+# sent_id = ptc-02c
+# text = hostem fugientem cepit
+# regles = PTC-2, ORD-2
+# note = participe prédicatif accordé à l'objet, en hyperbate
+1	hostem	hostis	NOUN	_	_	3	obj	_	_
+2	fugientem	fugio	VERB	_	VerbForm=Part	3	advcl:pred	_	Proba=PTC-2
+3	cepit	capio	VERB	_	_	0	root	_	_
+
+# sent_id = ptc-03a
+# text = de urbe capta narrat
+# regles = PTC-3
+# note = participe dominant sous préposition : tête du groupe, nom nsubj:pass, groupe obl
+1	de	de	ADP	_	_	3	case	_	_
+2	urbe	urbs	NOUN	_	_	3	nsubj:pass	_	Proba=PTC-3
+3	capta	capio	VERB	_	VerbForm=Part|Voice=Pass	4	obl	_	Proba=PTC-3
+4	narrat	narro	VERB	_	_	0	root	_	_
+
+# sent_id = ptc-03b
+# text = occisus dictator pulcherrimum uidebatur facinus
+# regles = PTC-3, LJ-3, LEM-4
+# note = participe dominant en fonction de sujet
+1	occisus	occido	VERB	_	VerbForm=Part|Voice=Pass	4	nsubj	_	Proba=PTC-3
+2	dictator	dictator	NOUN	_	_	1	nsubj:pass	_	Proba=PTC-3
+3	pulcherrimum	pulcher	ADJ	_	Degree=Sup	5	amod	_	Proba=LJ-3:L,LEM-4:L
+4	uidebatur	video	VERB	_	Voice=Pass	0	root	_	_
+5	facinus	facinus	NOUN	_	_	4	xcomp	_	_
+
+# sent_id = ptc-04
+# text = amantes amentes sunt
+# regles = PTC-4, SUB-2
+# note = participe substantivé : relation de sa fonction, VERB sous le lemme du verbe
+1	amantes	amo	VERB	_	VerbForm=Part	2	nsubj	_	Proba=PTC-4,SUB-2:ULHD
+2	amentes	amens	ADJ	_	_	0	root	_	_
+3	sunt	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = ptc-05
+# text = uir doctus
+# regles = PTC-5, LJ-5
+# note = participe lexicalisé à article d'adjectif, employé dans ce sens : ADJ sous son propre lemme
+1	uir	vir	NOUN	_	_	0	root	_	_
+2	doctus	doctus	ADJ	_	_	1	amod	_	Proba=PTC-5:UL,LJ-5:UL
+
+# sent_id = rel-01a
+# text = liber quem legi bonus est
+# regles = REL-1, REL-3
+# note = relative à antécédent : acl:relcl ; le relatif garde sa fonction
+1	liber	liber	NOUN	_	_	4	nsubj	_	_
+2	quem	qui	PRON	_	_	3	obj	_	Proba=REL-3:HDUL
+3	legi	lego	VERB	_	_	1	acl:relcl	_	Proba=REL-1
+4	bonus	bonus	ADJ	_	_	0	root	_	_
+5	est	sum	AUX	_	_	4	cop	_	_
+
+# sent_id = rel-01b
+# text = is qui uenit amicus est
+# regles = REL-1, REL-3, SUB-1
+# note = démonstratif corrélatif antécédent
+1	is	is	DET	_	_	4	nsubj	_	_
+2	qui	qui	PRON	_	_	3	nsubj	_	Proba=REL-3
+3	uenit	venio	VERB	_	_	1	acl:relcl	_	Proba=REL-1
+4	amicus	amicus	NOUN	_	_	0	root	_	Proba=SUB-1:UL
+5	est	sum	AUX	_	_	4	cop	_	_
+
+# sent_id = rel-02a
+# text = qui bene amat bene castigat
+# regles = REL-2
+# note = relative autonome sujet : csubj:relcl
+1	qui	qui	PRON	_	_	3	nsubj	_	_
+2	bene	bene	ADV	_	_	3	advmod	_	_
+3	amat	amo	VERB	_	_	5	csubj:relcl	_	Proba=REL-2
+4	bene	bene	ADV	_	_	5	advmod	_	_
+5	castigat	castigo	VERB	_	_	0	root	_	_
+
+# sent_id = rel-02b
+# text = quae mente agitaui audistis
+# regles = REL-2, REL-3
+# note = relative autonome objet : ccomp:relcl
+1	quae	qui	PRON	_	_	3	obj	_	Proba=REL-3:HDU
+2	mente	mens	NOUN	_	_	3	obl	_	_
+3	agitaui	agito	VERB	_	_	4	ccomp:relcl	_	Proba=REL-2
+4	audistis	audio	VERB	_	_	0	root	_	_
+
+# sent_id = rel-02c
+# text = ibo quo uoles
+# regles = REL-2, CIR-3, LV-3
+# note = relative autonome circonstancielle, adverbe relatif de lieu : advcl:relcl
+1	ibo	eo	VERB	_	_	0	root	_	Proba=LV-3:L
+2	quo	quo	ADV	_	_	3	advmod:lmod	_	Proba=CIR-3:HDU
+3	uoles	volo	VERB	_	_	1	advcl:relcl	_	Proba=REL-2,CIR-3
+
+# sent_id = rel-02d
+# text = fio quod es
+# regles = REL-2
+# note = relative autonome attribut d'un verbe copulatif autre que sum : xcomp:relcl
+1	fio	fio	VERB	_	_	0	root	_	_
+2	quod	qui	PRON	_	_	1	xcomp:relcl	_	Proba=REL-2
+3	es	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = rel-03
+# text = diem dicit, qua die conueniant
+# regles = REL-3, DET-3, EX-6, LT-2, REL-1
+# note = relatif déterminant : DET det sous le lemme qui
+1	diem	dies	NOUN	_	_	2	obj	_	_
+2	dicit	dico	VERB	_	_	0	root	_	_
+3	,	,	PUNCT	_	_	6	punct	_	Proba=EX-6
+4	qua	qui	DET	_	_	5	det	_	Proba=REL-3:HDU,DET-3:HDUL
+5	die	dies	NOUN	_	_	6	obl:tmod	_	Proba=LT-2
+6	conueniant	convenio	VERB	_	Mood=Sub	1	acl:relcl	_	Proba=REL-1
+
+# sent_id = rel-04
+# text = quem cum uidisset, fugit
+# regles = REL-4, PAR-3, REL-3
+# note = relatif de liaison en tête de phrase : sa proposition est la racine, il garde sa fonction
+1	quem	qui	PRON	_	_	3	obj	_	Proba=REL-4,REL-3
+2	cum	cum	SCONJ	_	_	3	mark	_	_
+3	uidisset	video	VERB	_	Mood=Sub	5	advcl	_	_
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	fugit	fugio	VERB	_	_	0	root	_	Proba=REL-4
+
+# sent_id = rel-05
+# text = nescio quid dicas
+# regles = REL-5, INT-1, DET-2
+# paire = rel-2/5
+# note = interrogative indirecte : ccomp, pas de :relcl
+1	nescio	nescio	VERB	_	_	0	root	_	_
+2	quid	quis	PRON	_	_	3	obj	_	Proba=INT-1,DET-2:UL
+3	dicas	dico	VERB	_	Mood=Sub	1	ccomp	_	Proba=REL-5
+
+# sent_id = rel-05b
+# text = audio quae dicis
+# regles = REL-2, LEM-5
+# paire = rel-2/5
+# note = relative autonome objet à l'indicatif : ccomp:relcl
+1	audio	audio	VERB	_	_	0	root	_	_
+2	quae	qui	PRON	_	_	3	obj	_	Proba=LEM-5:L
+3	dicis	dico	VERB	_	_	1	ccomp:relcl	_	Proba=REL-2
+
+# sent_id = ut-01a
+# text = timeo ne ueniat
+# regles = UT-1, NEG-3
+# note = crainte : ne SCONJ mark, la proposition ccomp
+1	timeo	timeo	VERB	_	_	0	root	_	_
+2	ne	ne	SCONJ	_	_	3	mark	_	Proba=NEG-3:HDU,UT-1:HDU
+3	ueniat	venio	VERB	_	Mood=Sub	1	ccomp	_	Proba=UT-1
+
+# sent_id = ut-01b
+# text = accidit ut Caesar abesset
+# regles = UT-1, IMP-1
+# note = impersonnel d'événement : csubj
+1	accidit	accido	VERB	_	_	0	root	_	_
+2	ut	ut	SCONJ	_	_	4	mark	_	_
+3	Caesar	Caesar	PROPN	_	_	4	nsubj	_	_
+4	abesset	absum	VERB	_	Mood=Sub	1	csubj	_	Proba=UT-1,IMP-1
+
+# sent_id = ut-01c
+# text = imperatum est ut manerent
+# regles = UT-1, IMP-5
+# note = sujet d'un verbe passif : csubj:pass
+1	imperatum	impero	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+2	est	sum	AUX	_	_	1	aux:pass	_	_
+3	ut	ut	SCONJ	_	_	4	mark	_	_
+4	manerent	maneo	VERB	_	Mood=Sub	1	csubj:pass	_	Proba=UT-1,IMP-5
+
+# sent_id = ut-01d
+# text = impedio quominus abeat
+# regles = UT-1, CIR-2
+# note = empêchement avec quominus : ccomp
+1	impedio	impedio	VERB	_	_	0	root	_	_
+2	quominus	quominus	SCONJ	_	_	3	mark	_	Proba=UT-1:HDU,CIR-2:U
+3	abeat	abeo	VERB	_	Mood=Sub	1	ccomp	_	Proba=UT-1
+
+# sent_id = ut-01e
+# text = efficiam ut intellegas
+# regles = UT-1
+# note = réalisation : facio ut, ccomp
+1	efficiam	efficio	VERB	_	_	0	root	_	_
+2	ut	ut	SCONJ	_	_	3	mark	_	_
+3	intellegas	intellego	VERB	_	Mood=Sub	1	ccomp	_	Proba=UT-1
+
+# sent_id = ut-01f
+# text = efficit ut non timeam
+# regles = UT-1, NEG-2
+# note = ut non : ccomp, non nie le verbe de la complétive
+1	efficit	efficio	VERB	_	_	0	root	_	_
+2	ut	ut	SCONJ	_	_	4	mark	_	_
+3	non	non	PART	_	Polarity=Neg	4	advmod:neg	_	Proba=NEG-2
+4	timeam	timeo	VERB	_	Mood=Sub	1	ccomp	_	Proba=UT-1
+
+# sent_id = ut-02a
+# text = uenit ut uideret
+# regles = UT-2, CIR-1
+# paire = ut-1/2
+# note = finale circonstancielle : advcl
+1	uenit	venio	VERB	_	_	0	root	_	_
+2	ut	ut	SCONJ	_	_	3	mark	_	Proba=CIR-1:HDU
+3	uideret	video	VERB	_	Mood=Sub	1	advcl	_	Proba=UT-2
+
+# sent_id = ut-02b
+# text = tanta uis fuit ut muri omnes caderent
+# regles = UT-2, COR-8, DET-1, LS-1
+# note = consécutive annoncée par un corrélatif : advcl du prédicat principal
+1	tanta	tantus	DET	_	_	2	det	_	Proba=COR-8,DET-1:U
+2	uis	vis	NOUN	_	_	3	nsubj	_	Proba=LS-1:L
+3	fuit	sum	AUX	_	_	0	root	_	_
+4	ut	ut	SCONJ	_	_	7	mark	_	_
+5	muri	murus	NOUN	_	_	7	nsubj	_	_
+6	omnes	omnis	DET	_	_	5	det	_	_
+7	caderent	cado	VERB	_	Mood=Sub	3	advcl	_	Proba=UT-2,COR-8
+
+# sent_id = ut-03
+# text = spem habebat ut hostes cederent
+# regles = UT-3, CN-1
+# note = proposition en ut complément d'un nom : acl
+1	spem	spes	NOUN	_	_	2	obj	_	_
+2	habebat	habeo	VERB	_	_	0	root	_	_
+3	ut	ut	SCONJ	_	_	5	mark	_	_
+4	hostes	hostis	NOUN	_	_	5	nsubj	_	_
+5	cederent	cedo	VERB	_	Mood=Sub	1	acl	_	Proba=UT-3,CN-1
+
+# sent_id = ut-03b
+# text = timor ne ueniret omnes tenebat
+# regles = UT-3, CN-1
+# note = proposition en ne complément d'un nom : acl
+1	timor	timor	NOUN	_	_	5	nsubj	_	_
+2	ne	ne	SCONJ	_	_	5	mark	_	_
+3	ueniret	venio	VERB	_	Mood=Sub	1	acl	_	Proba=UT-3,CN-1
+4	omnes	omnis	DET	_	_	5	obj	_	_
+5	tenebat	teneo	VERB	_	_	0	root	_	_
+
+# sent_id = prd-01a
+# text = laetus uenit
+# regles = PRD-1
+# paire = prd-1/2
+# note = adjectif prédicat secondaire : advcl:pred du verbe
+1	laetus	laetus	ADJ	_	_	2	advcl:pred	_	Proba=PRD-1
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = prd-01b
+# text = puer Romam uenit
+# regles = PRD-1, NOM-4
+# note = nom borné au temps de l'action (« quand il était enfant ») : advcl:pred
+1	puer	puer	NOUN	_	_	3	advcl:pred	_	Proba=PRD-1,NOM-4
+2	Romam	Roma	PROPN	_	_	3	obl:lmod	_	_
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = prd-01c
+# text = abeunt securi domum
+# regles = PRD-1, LT-1, LT-5
+# note = plusieurs prédicats secondaires accordés au sujet non exprimé
+1	abeunt	abeo	VERB	_	_	0	root	_	_
+2	securi	securus	ADJ	_	_	1	advcl:pred	_	Proba=PRD-1
+3	domum	domus	NOUN	_	_	1	obl:lmod	_	Proba=LT-1,LT-5
+
+# sent_id = prd-02
+# text = poeta nascitur
+# regles = PRD-2
+# paire = prd-1/2
+# note = attribut obligatoire d'un verbe copulatif autre que sum : xcomp
+1	poeta	poeta	NOUN	_	_	2	xcomp	_	Proba=PRD-2
+2	nascitur	nascor	VERB	_	_	0	root	_	_
+
+# sent_id = sub-01a
+# text = malum uitat
+# regles = SUB-1, LS-6
+# note = adjectif substantivé à article de nom : NOUN sous le lemme du nom
+1	malum	malum	NOUN	_	_	2	obj	_	Proba=SUB-1:UL,LS-6:UL
+2	uitat	vito	VERB	_	_	0	root	_	_
+
+# sent_id = sub-01b
+# text = amicus uenit
+# regles = SUB-1
+1	amicus	amicus	NOUN	_	_	2	nsubj	_	Proba=SUB-1:UL
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = sub-02
+# text = fortes fortuna adiuuat
+# regles = SUB-2
+# note = adjectif substantivé sans article de nom : garde ADJ et son lemme
+1	fortes	fortis	ADJ	_	_	3	obj	_	Proba=SUB-2:ULHD
+2	fortuna	fortuna	NOUN	_	_	3	nsubj	_	_
+3	adiuuat	adjuvo	VERB	_	_	0	root	_	_
+
+# sent_id = sub-03a
+# text = omnia uidit
+# regles = SUB-3
+# note = pluriel pronominal : DET sous omnis, jamais NOUN
+1	omnia	omnis	DET	_	_	2	obj	_	Proba=SUB-3:UL
+2	uidit	video	VERB	_	_	0	root	_	_
+
+# sent_id = sub-03b
+# text = multa scripsit
+# regles = SUB-3, DET-1
+1	multa	multus	DET	_	_	2	obj	_	Proba=SUB-3:UL
+2	scripsit	scribo	VERB	_	_	0	root	_	_
+
+# sent_id = sub-03c
+# text = ceteri fugerunt
+# regles = SUB-3, LJ-1, LP-7
+# note = ceteri : lemme ceterus
+1	ceteri	ceterus	DET	_	_	2	nsubj	_	Proba=SUB-3:UL,LJ-1:L,LP-7:L
+2	fugerunt	fugio	VERB	_	_	0	root	_	_
+
+# sent_id = pos-01
+# text = pater eius uenit
+# regles = POS-1
+# note = génitif non accordé de is complément d'un nom : nmod, DET
+1	pater	pater	NOUN	_	_	3	nsubj	_	_
+2	eius	is	DET	_	_	1	nmod	_	Proba=POS-1:HDU
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = pos-02
+# text = pater meus uenit
+# regles = POS-2
+1	pater	pater	NOUN	_	_	3	nsubj	_	_
+2	meus	meus	DET	_	Poss=Yes	1	det	_	Proba=POS-2:HDUF
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = pos-03
+# text = huius rei causa uenit
+# regles = POS-3, PRE-3
+# note = démonstratif accordé au génitif avec un nom au génitif : det
+1	huius	hic	DET	_	_	2	det	_	Proba=POS-3
+2	rei	res	NOUN	_	_	3	nmod	_	_
+3	causa	causa	NOUN	_	_	4	obl	_	Proba=PRE-3
+4	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = pos-04
+# text = suos laudat
+# regles = POS-4, LP-3
+# note = possessif employé seul : garde suus et DET, relation de sa fonction
+1	suos	suus	DET	_	Reflex=Yes	2	obj	_	Proba=POS-4:HDUL,LP-3:L
+2	laudat	laudo	VERB	_	_	0	root	_	_
+
+# sent_id = cmp-01
+# text = res aliter euenit ac putabam
+# regles = CMP-1, CMP-5, LEM-5, CMP-3
+# note = ac après un mot de comparaison (aliter) : SCONJ mark, lemme atque
+1	res	res	NOUN	_	_	3	nsubj	_	_
+2	aliter	aliter	ADV	_	_	3	advmod	_	_
+3	euenit	evenio	VERB	_	_	0	root	_	_
+4	ac	atque	SCONJ	_	_	5	mark	_	Proba=CMP-1:HDUL
+5	putabam	puto	VERB	_	_	2	advcl:cmp	_	Proba=CMP-3,CMP-5
+
+# sent_id = cmp-02a
+# text = hic est melior quam ille
+# regles = CMP-2, CMP-1, LJ-3
+# note = second terme nominal sans verbe : obl:cmp, quam mark du terme
+1	hic	hic	DET	_	_	3	nsubj	_	_
+2	est	sum	AUX	_	_	3	cop	_	_
+3	melior	bonus	ADJ	_	Degree=Cmp	0	root	_	Proba=LJ-3:L
+4	quam	quam	SCONJ	_	_	5	mark	_	Proba=CMP-1:HDU
+5	ille	ille	DET	_	Case=Nom	3	obl:cmp	_	Proba=CMP-2
+
+# sent_id = cmp-02b
+# text = libentius Romae quam in agris uiuit
+# regles = CMP-2, LA-4, CMP-5
+# note = second terme prépositionnel sans verbe : obl:cmp, pas d'orphan
+1	libentius	libenter	ADV	_	Degree=Cmp	6	advmod	_	Proba=LA-4:L
+2	Romae	Roma	PROPN	_	Case=Loc	6	obl:lmod	_	_
+3	quam	quam	SCONJ	_	_	5	mark	_	_
+4	in	in	ADP	_	_	5	case	_	_
+5	agris	ager	NOUN	_	_	1	obl:cmp	_	Proba=CMP-2,CMP-5
+6	uiuit	vivo	VERB	_	_	0	root	_	_
+
+# sent_id = cmp-03a
+# text = maior est quam putabam
+# regles = CMP-3, LJ-3
+# paire = cmp-2/3
+# note = second terme avec verbe : advcl:cmp
+1	maior	magnus	ADJ	_	Degree=Cmp	0	root	_	Proba=LJ-3:L
+2	est	sum	AUX	_	_	1	cop	_	_
+3	quam	quam	SCONJ	_	_	4	mark	_	_
+4	putabam	puto	VERB	_	_	1	advcl:cmp	_	Proba=CMP-3
+
+# sent_id = cmp-03b
+# text = plus Caesar Gallis quam Pompeius Hispanis credebat
+# regles = CMP-3, ELL-1, LA-4, CMP-5
+# paire = cmp-2/3
+# note = second terme sans verbe à deux constituants : advcl:cmp, premier reste promu, l'autre orphan
+1	plus	multum	ADV	_	_	7	advmod	_	Proba=LA-4:L
+2	Caesar	Caesar	PROPN	_	_	7	nsubj	_	_
+3	Gallis	Gallus	PROPN	_	Case=Dat	7	obl:arg	_	_
+4	quam	quam	SCONJ	_	_	5	mark	_	_
+5	Pompeius	Pompeius	PROPN	_	_	7	advcl:cmp	_	Proba=CMP-3,CMP-5
+6	Hispanis	Hispanus	PROPN	_	_	5	orphan	_	Proba=CMP-3
+7	credebat	credo	VERB	_	_	0	root	_	_
+
+# sent_id = cmp-04
+# text = luce clarior est
+# regles = CMP-4
+# note = ablatif de comparaison : obl:cmp du comparatif
+1	luce	lux	NOUN	_	Case=Abl	2	obl:cmp	_	Proba=CMP-4
+2	clarior	clarus	ADJ	_	Degree=Cmp	0	root	_	_
+3	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = cmp-05a
+# text = Marcus magis idoneus est quam Gaius
+# regles = CMP-5, LA-4, LEM-4
+# note = avec magis : le terme se rattache au mot que magis modifie
+1	Marcus	Marcus	PROPN	_	_	3	nsubj	_	_
+2	magis	magnopere	ADV	_	_	3	advmod	_	Proba=LA-4:L,LEM-4:L
+3	idoneus	idoneus	ADJ	_	_	0	root	_	_
+4	est	sum	AUX	_	_	3	cop	_	_
+5	quam	quam	SCONJ	_	_	6	mark	_	_
+6	Gaius	Gaius	PROPN	_	_	3	obl:cmp	_	Proba=CMP-5
+
+# sent_id = cmp-05b
+# text = malo mori quam seruire
+# regles = CMP-5, ACI-2, LV-3, CMP-3
+# note = avec malo : le terme se rattache au verbe lui-même
+1	malo	malo	VERB	_	_	0	root	_	Proba=LV-3:L
+2	mori	morior	VERB	_	VerbForm=Inf	1	xcomp	_	_
+3	quam	quam	SCONJ	_	_	4	mark	_	_
+4	seruire	servio	VERB	_	VerbForm=Inf	1	advcl:cmp	_	Proba=CMP-5,CMP-3
+
+# sent_id = cmp-06a
+# text = multo maior est
+# regles = CMP-6
+# note = mesure de la différence : obl du comparatif, non obl:cmp
+1	multo	multus	DET	_	Case=Abl	2	obl	_	Proba=CMP-6
+2	maior	magnus	ADJ	_	Degree=Cmp	0	root	_	_
+3	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = cmp-06b
+# text = paulo ante uenit
+# regles = CMP-6, PRE-4, LA-3
+# note = paulo ante : ante adverbe de temps, paulo obl de ante
+1	paulo	paulo	ADV	_	_	2	obl	_	Proba=CMP-6,LA-3:L
+2	ante	ante	ADV	_	_	3	advmod:tmod	_	Proba=PRE-4:HDU
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = cor-01
+# text = ut sementem feceris, ita metes
+# regles = COR-1, COR-3, CIR-4
+# note = ut… ita : la comparative advcl:cmp du prédicat principal, ita advmod du même prédicat
+1	ut	ut	SCONJ	_	_	3	mark	_	Proba=COR-1:HDU
+2	sementem	sementis	NOUN	_	_	3	obj	_	_
+3	feceris	facio	VERB	_	_	6	advcl:cmp	_	Proba=COR-1,COR-3,CIR-4
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	ita	ita	ADV	_	_	6	advmod	_	Proba=COR-3,CIR-4
+6	metes	meto	VERB	_	_	0	root	_	_
+
+# sent_id = cor-02
+# text = transit uelut umbra
+# regles = COR-2
+# note = comparative de manière sans verbe : reste promu advcl:cmp, jamais obl:cmp
+1	transit	transeo	VERB	_	_	0	root	_	_
+2	uelut	velut	SCONJ	_	_	3	mark	_	_
+3	umbra	umbra	NOUN	_	_	1	advcl:cmp	_	Proba=COR-2
+
+# sent_id = cor-03
+# text = ita fecit ut dixerat
+# regles = COR-3, COR-1
+# note = ita… ut comparatif : la subordonnée dépend du prédicat, non de ita
+1	ita	ita	ADV	_	_	2	advmod	_	Proba=COR-3
+2	fecit	facio	VERB	_	_	0	root	_	_
+3	ut	ut	SCONJ	_	_	4	mark	_	_
+4	dixerat	dico	VERB	_	_	2	advcl:cmp	_	Proba=COR-3,COR-1
+
+# sent_id = cor-04
+# text = tam fortis erat quam Caesar
+# regles = COR-4, CMP-2
+# note = tam… quam : tam advmod du mot gradué, le terme obl:cmp de ce mot
+1	tam	tam	ADV	_	_	2	advmod	_	Proba=COR-4
+2	fortis	fortis	ADJ	_	_	0	root	_	_
+3	erat	sum	AUX	_	_	2	cop	_	_
+4	quam	quam	SCONJ	_	_	5	mark	_	_
+5	Caesar	Caesar	PROPN	_	_	2	obl:cmp	_	Proba=COR-4
+
+# sent_id = cor-05
+# text = tam clerici quam laici uenerunt
+# regles = COR-5, CO-6
+# note = tam… quam « aussi bien… que » : coordination, tam et quam CCONJ cc
+1	tam	tam	CCONJ	_	_	2	cc	_	Proba=COR-5:HDU
+2	clerici	clericus	NOUN	_	_	5	nsubj	_	_
+3	quam	quam	CCONJ	_	_	4	cc	_	Proba=COR-5:HDU
+4	laici	laicus	NOUN	_	_	2	conj	_	Proba=COR-5
+5	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = cor-06a
+# text = talis est qualis semper fuit
+# regles = COR-6
+# note = talis… qualis : la proposition de qualis advcl:cmp du corrélatif
+1	talis	talis	DET	_	_	0	root	_	Proba=COR-6:U
+2	est	sum	AUX	_	_	1	cop	_	_
+3	qualis	qualis	DET	_	_	1	advcl:cmp	_	Proba=COR-6:HDU
+4	semper	semper	ADV	_	_	3	advmod:tmod	_	_
+5	fuit	sum	AUX	_	_	3	cop	_	_
+
+# sent_id = cor-06b
+# text = quantum potest laborat
+# regles = COR-6
+# note = sans corrélatif : advcl:cmp du prédicat
+1	quantum	quantus	DET	_	_	2	obj	_	Proba=COR-6:U
+2	potest	possum	VERB	_	_	3	advcl:cmp	_	Proba=COR-6
+3	laborat	laboro	VERB	_	_	0	root	_	_
+
+# sent_id = cor-07
+# text = quo plura habent, eo plura cupiunt
+# regles = COR-7, CMP-6
+# note = quo… eo : mesures de la différence obl ; la proposition de quo advcl:cmp du prédicat principal
+1	quo	qui	PRON	_	_	2	obl	_	Proba=COR-7
+2	plura	multus	DET	_	Degree=Cmp	3	obj	_	_
+3	habent	habeo	VERB	_	_	7	advcl:cmp	_	Proba=COR-7
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	eo	is	DET	_	_	6	obl	_	Proba=COR-7
+6	plura	multus	DET	_	Degree=Cmp	7	obj	_	_
+7	cupiunt	cupio	VERB	_	_	0	root	_	_
+
+# sent_id = cor-09
+# text = uenerunt quasi decem milites
+# regles = COR-9, NOM-6
+# note = quasi « environ » : ADV advmod du mot modifié
+1	uenerunt	venio	VERB	_	_	0	root	_	_
+2	quasi	quasi	ADV	_	_	3	advmod	_	Proba=COR-9:HDU,NOM-6
+3	decem	decem	NUM	_	_	4	nummod	_	_
+4	milites	miles	NOUN	_	_	1	nsubj	_	_
+
+# sent_id = lt-01a
+# text = in Italia uixit
+# regles = LT-1
+# note = situation : obl:lmod
+1	in	in	ADP	_	_	2	case	_	_
+2	Italia	Italia	PROPN	_	_	3	obl:lmod	_	Proba=LT-1
+3	uixit	vivo	VERB	_	_	0	root	_	_
+
+# sent_id = lt-01b
+# text = Romam it
+# regles = LT-1, LT-5
+# note = direction sans préposition, exigée par le verbe : obl:lmod, jamais obj
+1	Romam	Roma	PROPN	_	Case=Acc	2	obl:lmod	_	Proba=LT-1,LT-5
+2	it	eo	VERB	_	_	0	root	_	_
+
+# sent_id = lt-01c
+# text = domo exiit
+# regles = LT-1
+# note = origine sans préposition
+1	domo	domus	NOUN	_	Case=Abl	2	obl:lmod	_	Proba=LT-1
+2	exiit	exeo	VERB	_	_	0	root	_	_
+
+# sent_id = lt-01d
+# text = per agros errant
+# regles = LT-1
+# note = passage
+1	per	per	ADP	_	_	2	case	_	_
+2	agros	ager	NOUN	_	_	3	obl:lmod	_	Proba=LT-1
+3	errant	erro	VERB	_	_	0	root	_	_
+
+# sent_id = lt-01e
+# text = domi manet
+# regles = LT-1, LT-5
+# note = locatif : obl:lmod avec Case=Loc
+1	domi	domus	NOUN	_	Case=Loc	2	obl:lmod	_	Proba=LT-1:HDF,LT-5
+2	manet	maneo	VERB	_	_	0	root	_	_
+
+# sent_id = lt-01f
+# text = e castris eruperunt
+# regles = LT-1, LEM-5
+# note = ex urbe, e préposition : lemme ex
+1	e	ex	ADP	_	_	2	case	_	Proba=LEM-5:L
+2	castris	castra	NOUN	_	_	3	obl:lmod	_	Proba=LT-1
+3	eruperunt	erumpo	VERB	_	_	0	root	_	_
+
+# sent_id = lt-02a
+# text = eo die uenit
+# regles = LT-2
+# note = date sans préposition
+1	eo	is	DET	_	_	2	det	_	_
+2	die	dies	NOUN	_	_	3	obl:tmod	_	Proba=LT-2
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = lt-02b
+# text = tres annos regnauit
+# regles = LT-2
+# note = durée
+1	tres	tres	NUM	_	NumType=Card	2	nummod	_	_
+2	annos	annus	NOUN	_	_	3	obl:tmod	_	Proba=LT-2
+3	regnauit	regno	VERB	_	_	0	root	_	_
+
+# sent_id = lt-02c
+# text = per triennium pugnauit
+# regles = LT-2
+# note = durée avec préposition
+1	per	per	ADP	_	_	2	case	_	_
+2	triennium	triennium	NOUN	_	_	3	obl:tmod	_	Proba=LT-2
+3	pugnauit	pugno	VERB	_	_	0	root	_	_
+
+# sent_id = lt-02d
+# text = paucis diebus redibit
+# regles = LT-2
+# note = délai
+1	paucis	paucus	DET	_	_	2	det	_	_
+2	diebus	dies	NOUN	_	_	3	obl:tmod	_	Proba=LT-2
+3	redibit	redeo	VERB	_	_	0	root	_	_
+
+# sent_id = lt-03a
+# text = ibi mansit
+# regles = LT-3
+1	ibi	ibi	ADV	_	_	2	advmod:lmod	_	Proba=LT-3
+2	mansit	maneo	VERB	_	_	0	root	_	_
+
+# sent_id = lt-03b
+# text = nunc scribo
+# regles = LT-3
+1	nunc	nunc	ADV	_	_	2	advmod:tmod	_	Proba=LT-3
+2	scribo	scribo	VERB	_	_	0	root	_	_
+
+# sent_id = lt-03c
+# text = cotidie legit
+# regles = LT-3, LA-1
+# note = cotidie : lemme cottidie
+1	cotidie	cottidie	ADV	_	_	2	advmod:tmod	_	Proba=LT-3,LA-1:L
+2	legit	lego	VERB	_	_	0	root	_	_
+
+# sent_id = lt-03d
+# text = inde profectus est
+# regles = LT-3
+1	inde	inde	ADV	_	_	2	advmod:lmod	_	Proba=LT-3
+2	profectus	proficiscor	VERB	_	VerbForm=Part	0	root	_	_
+3	est	sum	AUX	_	_	2	aux	_	_
+
+# sent_id = lt-04
+# text = in eo errore uersatur
+# regles = LT-4, LV-8
+# note = lieu figuré : obl, avec LocFig=Yes
+1	in	in	ADP	_	_	3	case	_	_
+2	eo	is	DET	_	_	3	det	_	_
+3	errore	error	NOUN	_	_	4	obl	_	LocFig=Yes|Proba=LT-4:HDM
+4	uersatur	verso	VERB	_	Voice=Pass	0	root	_	Proba=LV-8:L
+
+# sent_id = lt-05
+# text = Romae habito
+# regles = LT-5
+# note = lieu exigé (habito) : obl:lmod
+1	Romae	Roma	PROPN	_	Case=Loc	2	obl:lmod	_	Proba=LT-5
+2	habito	habito	VERB	_	_	0	root	_	_
+
+# sent_id = det-01a
+# text = hic liber et illa domus placent
+# regles = DET-1, DET-5
+# note = déterminants accordés à un nom : DET det
+1	hic	hic	DET	_	_	2	det	_	Proba=DET-1:U,DET-5
+2	liber	liber	NOUN	_	_	6	nsubj	_	_
+3	et	et	CCONJ	_	_	5	cc	_	_
+4	illa	ille	DET	_	_	5	det	_	Proba=DET-1:U,DET-5
+5	domus	domus	NOUN	_	_	2	conj	_	_
+6	placent	placeo	VERB	_	_	0	root	_	_
+
+# sent_id = det-01i
+# text = istum hominem odi
+# regles = DET-1, LV-6
+1	istum	iste	DET	_	_	2	det	_	Proba=DET-1:U
+2	hominem	homo	NOUN	_	_	3	obj	_	_
+3	odi	odi	VERB	_	_	0	root	_	Proba=LV-6:L
+
+# sent_id = det-01b
+# text = ipse idem dixit
+# regles = DET-1, DET-5
+# note = is, idem, ipse
+1	ipse	ipse	DET	_	_	3	nsubj	_	Proba=DET-1:U,DET-5
+2	idem	idem	DET	_	_	3	obj	_	Proba=DET-1:U,DET-5
+3	dixit	dico	VERB	_	_	0	root	_	_
+
+# sent_id = det-01c
+# text = nullus miles, nulla manus alia restabat
+# regles = DET-1
+# note = adjectifs pronominaux et quantifiants
+1	nullus	nullus	DET	_	_	2	det	_	Proba=DET-1:U
+2	miles	miles	NOUN	_	_	7	nsubj	_	_
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	nulla	nullus	DET	_	_	5	det	_	_
+5	manus	manus	NOUN	_	_	2	conj	_	_
+6	alia	alius	DET	_	_	5	det	_	Proba=DET-1:U
+7	restabat	resto	VERB	_	_	0	root	_	_
+
+# sent_id = det-01d
+# text = quidam homo omnem pecuniam amisit
+# regles = DET-1
+# note = indéfinis employés comme adjectifs, quantifiants
+1	quidam	quidam	DET	_	_	2	det	_	Proba=DET-1:U
+2	homo	homo	NOUN	_	_	5	nsubj	_	_
+3	omnem	omnis	DET	_	_	4	det	_	Proba=DET-1:U
+4	pecuniam	pecunia	NOUN	_	_	5	obj	_	_
+5	amisit	amitto	VERB	_	_	0	root	_	_
+
+# sent_id = det-01e
+# text = uterque fugit cum toto exercitu
+# regles = DET-1, DET-5
+# note = alter, uterque, totus, solus, cunctus, reliquus
+1	uterque	uterque	DET	_	_	2	nsubj	_	Proba=DET-1:U,DET-5
+2	fugit	fugio	VERB	_	_	0	root	_	_
+3	cum	cum	ADP	_	_	5	case	_	_
+4	toto	totus	DET	_	_	5	det	_	Proba=DET-1:U
+5	exercitu	exercitus	NOUN	_	_	2	obl	_	_
+
+# sent_id = det-01f
+# text = cuncti reliquos uicerunt
+# regles = DET-1
+1	cuncti	cunctus	DET	_	_	3	nsubj	_	Proba=DET-1:U
+2	reliquos	reliquus	DET	_	_	3	obj	_	Proba=DET-1:U
+3	uicerunt	vinco	VERB	_	_	0	root	_	_
+
+# sent_id = det-01g
+# text = plerique fugerunt
+# regles = DET-1, LJ-1
+# note = plerique : DET ; lemme plerusque selon LJ-1, alors que la liste de DET-1 cite plerique
+1	plerique	plerusque	DET	_	_	2	nsubj	_	Proba=DET-1:U,LJ-1:L
+2	fugerunt	fugio	VERB	_	_	0	root	_	_
+
+# sent_id = det-01h
+# text = cuique homini aliqua uirtus est
+# regles = DET-1, COP-1, LP-5
+# note = quisque et aliqui accordés : DET ; datif de possession prédicat
+1	cuique	quisque	DET	_	_	2	det	_	Proba=DET-1:U
+2	homini	homo	NOUN	_	Case=Dat	0	root	_	Proba=COP-1
+3	aliqua	aliqui	DET	_	_	4	det	_	Proba=DET-1:U,LP-5:L
+4	uirtus	virtus	NOUN	_	_	2	nsubj	_	_
+5	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = det-02
+# text = ego nemini quicquam credo
+# regles = DET-2, LP-8, LP-6
+# note = pronoms : PRON
+1	ego	ego	PRON	_	_	4	nsubj	_	Proba=DET-2:U
+2	nemini	nemo	PRON	_	Case=Dat	4	obl:arg	_	Proba=DET-2:UL,LP-8:L
+3	quicquam	quisquam	PRON	_	_	4	obj	_	Proba=DET-2:UL,LP-6:L
+4	credo	credo	VERB	_	_	0	root	_	_
+
+# sent_id = det-02b
+# text = nihil uidit
+# regles = DET-2, NEG-6
+# note = nihil et nemo PRON avec PronType=Neg
+1	nihil	nihil	PRON	_	PronType=Neg	2	obj	_	Proba=DET-2:U,NEG-6:UF
+2	uidit	video	VERB	_	_	0	root	_	_
+
+# sent_id = det-02c
+# text = aliquis uenit
+# regles = DET-2, LP-5
+# note = aliquis employé seul : PRON
+1	aliquis	aliquis	PRON	_	_	2	nsubj	_	Proba=DET-2:UL,LP-5:UL
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = det-03
+# text = quae res te mouet?
+# regles = DET-3, INT-1, EX-6
+# note = qui interrogatif accordé à un nom : DET det, lemme qui
+1	quae	qui	DET	_	_	2	det	_	Proba=DET-3:HDUL,INT-1
+2	res	res	NOUN	_	_	4	nsubj	_	_
+3	te	tu	PRON	_	_	4	obj	_	_
+4	mouet	moveo	VERB	_	_	0	root	_	_
+5	?	?	PUNCT	_	_	4	punct	_	Proba=EX-6
+
+# sent_id = det-04
+# text = unus homo uenit
+# regles = DET-4, NUM-1
+# note = unus : NUM, nummod
+1	unus	unus	NUM	_	NumType=Card	2	nummod	_	Proba=DET-4:HDUF
+2	homo	homo	NOUN	_	_	3	nsubj	_	_
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = det-04b
+# text = uni tibi credo
+# regles = DET-4
+# note = unus au sens de « seul » : NUM nummod
+1	uni	unus	NUM	_	NumType=Card	2	nummod	_	Proba=DET-4:HDU
+2	tibi	tu	PRON	_	_	3	obl:arg	_	_
+3	credo	credo	VERB	_	_	0	root	_	_
+
+# sent_id = det-05
+# text = liber meus est
+# regles = DET-5, COP-1
+# note = DET attribut : tête de la proposition
+1	liber	liber	NOUN	_	_	2	nsubj	_	_
+2	meus	meus	DET	_	_	0	root	_	Proba=DET-5
+3	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = or-01a
+# text = uenio, inquit, Romam
+# regles = OR-1, LEM-2
+# note = inquit en incise : le discours dépend de lui en ccomp:reported ; inquit est la racine
+1	uenio	venio	VERB	_	_	3	ccomp:reported	_	Proba=OR-1
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	inquit	inquam	VERB	_	_	0	root	_	Proba=OR-1:HDUL,LEM-2:L
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	Romam	Roma	PROPN	_	_	1	obl:lmod	_	_
+
+# sent_id = or-01b
+# text = Marcus dixit: ueni
+# regles = OR-1, OR-3, EX-6
+# note = verbe de parole avant le discours, deux-points : un seul arbre
+1	Marcus	Marcus	PROPN	_	_	2	nsubj	_	_
+2	dixit	dico	VERB	_	_	0	root	_	Proba=OR-3
+3	:	:	PUNCT	_	_	4	punct	_	Proba=EX-6
+4	ueni	venio	VERB	_	Mood=Imp	2	ccomp:reported	_	Proba=OR-1,OR-3
+
+# sent_id = or-01c
+# text = ueni, ait
+# regles = OR-1, LX-7
+# note = verbe de parole après le discours
+1	ueni	venio	VERB	_	Mood=Imp	3	ccomp:reported	_	Proba=OR-1
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	ait	aio	VERB	_	_	0	root	_	Proba=LX-7:UL
+
+# sent_id = or-02
+# text = dictum est: ama deum
+# regles = OR-2
+# note = verbe de parole passif : csubj:reported
+1	dictum	dico	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+2	est	sum	AUX	_	_	1	aux:pass	_	_
+3	:	:	PUNCT	_	_	4	punct	_	_
+4	ama	amo	VERB	_	Mood=Imp	1	csubj:reported	_	Proba=OR-2
+5	deum	deus	NOUN	_	_	4	obj	_	_
+
+# sent_id = or-04a
+# text = parce, precor, mihi
+# regles = OR-4, EX-5
+# note = verbe de demande en parenthèse : parataxis:reporting
+1	parce	parco	VERB	_	Mood=Imp	0	root	_	_
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	precor	precor	VERB	_	_	1	parataxis:reporting	_	Proba=OR-4,EX-5
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	mihi	ego	PRON	_	_	1	obl:arg	_	_
+
+# sent_id = or-04b
+# text = uenit, credo, Marcus
+# regles = OR-4
+# note = verbe d'opinion en parenthèse
+1	uenit	venio	VERB	_	_	0	root	_	_
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	credo	credo	VERB	_	_	1	parataxis:reporting	_	Proba=OR-4
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	Marcus	Marcus	PROPN	_	_	1	nsubj	_	_
+
+# sent_id = or-05
+# text = sic respondit: nolo
+# regles = OR-5, NEG-9
+# note = mot qui prépare le discours : il garde sa relation, le discours reste ccomp:reported
+1	sic	sic	ADV	_	_	2	advmod	_	Proba=OR-5
+2	respondit	respondeo	VERB	_	_	0	root	_	_
+3	:	:	PUNCT	_	_	4	punct	_	_
+4	nolo	nolo	VERB	_	_	2	ccomp:reported	_	Proba=OR-5,NEG-9:U
+
+# sent_id = or-05b
+# text = hoc dixit: abi
+# regles = OR-5
+1	hoc	hic	DET	_	_	2	obj	_	Proba=OR-5
+2	dixit	dico	VERB	_	_	0	root	_	_
+3	:	:	PUNCT	_	_	4	punct	_	_
+4	abi	abeo	VERB	_	Mood=Imp	2	ccomp:reported	_	Proba=OR-5
+
+# sent_id = or-06a
+# text = se Romam iturum esse
+# regles = OR-6, ACI-5, LEM-5, IMP-7
+# note = discours indirect libre : l'infinitif est racine, l'accusatif nsubj
+1	se	sui	PRON	_	Reflex=Yes	3	nsubj	_	Proba=OR-6,LEM-5:L,IMP-7:ULF
+2	Romam	Roma	PROPN	_	_	3	obl:lmod	_	_
+3	iturum	eo	VERB	_	VerbForm=Part|Aspect=Prosp	0	root	_	Proba=OR-6
+4	esse	sum	AUX	_	_	3	aux	_	_
+
+# sent_id = or-06b
+# text = Caesar in Galliam reuerteretur
+# regles = OR-6, MOD-6
+# note = ordre au subjonctif dans le discours indirect : racine
+1	Caesar	Caesar	PROPN	_	_	4	nsubj	_	_
+2	in	in	ADP	_	_	3	case	_	_
+3	Galliam	Gallia	PROPN	_	_	4	obl:lmod	_	_
+4	reuerteretur	reverto	VERB	_	Mood=Sub	0	root	_	Proba=OR-6,MOD-6:HDF
+
+# sent_id = or-07
+# text = hoc ipsum honeste laudat
+# regles = OR-7
+# note = citation employée comme un nom : relation de sa fonction, hoc son det
+1	hoc	hic	DET	_	_	3	det	_	Proba=OR-7
+2	ipsum	ipse	DET	_	_	3	det	_	_
+3	honeste	honeste	ADV	_	_	4	obj	_	Proba=OR-7
+4	laudat	laudo	VERB	_	_	0	root	_	_
+
+# sent_id = cir-01a
+# text = cum uenisset, abiit
+# regles = CIR-1, CIR-2
+# note = circonstancielle : advcl sans sous-type, subordonnant SCONJ mark
+1	cum	cum	SCONJ	_	_	2	mark	_	Proba=CIR-1:HDU,CIR-2:U
+2	uenisset	venio	VERB	_	Mood=Sub	4	advcl	_	Proba=CIR-1
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	abiit	abeo	VERB	_	_	0	root	_	_
+
+# sent_id = cir-01b
+# text = dixit se abiturum si pluisset
+# regles = CIR-1, CIR-4, CIR-2, IMP-6
+# note = circonstancielle dans une autre subordonnée : advcl du prédicat qu'elle modifie
+1	dixit	dico	VERB	_	_	0	root	_	_
+2	se	sui	PRON	_	_	3	nsubj	_	_
+3	abiturum	abeo	VERB	_	VerbForm=Part	1	ccomp	_	_
+4	si	si	SCONJ	_	_	5	mark	_	Proba=CIR-2:U
+5	pluisset	pluo	VERB	_	Mood=Sub	3	advcl	_	Proba=CIR-1,IMP-6
+
+# sent_id = cir-02
+# text = dum legit, quia fessus, postquam cenauit dormit
+# regles = CIR-2
+# note = subordonnants : SCONJ (dum, quia, quamquam, postquam, licet)
+1	dum	dum	SCONJ	_	_	2	mark	_	Proba=CIR-2:HDU
+2	legit	lego	VERB	_	_	9	advcl	_	_
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	quia	quia	SCONJ	_	_	5	mark	_	Proba=CIR-2:HDU
+5	fessus	fessus	ADJ	_	_	9	advcl	_	_
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	postquam	postquam	SCONJ	_	_	8	mark	_	Proba=CIR-2:HDU
+8	cenauit	ceno	VERB	_	_	9	advcl	_	_
+9	dormit	dormio	VERB	_	_	0	root	_	_
+
+# sent_id = cir-02b
+# text = licet fremant, manebo
+# regles = CIR-2
+# note = licet employé comme conjonction : SCONJ
+1	licet	licet	SCONJ	_	_	2	mark	_	Proba=CIR-2:HDU
+2	fremant	fremo	VERB	_	Mood=Sub	4	advcl	_	_
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	manebo	maneo	VERB	_	_	0	root	_	_
+
+# sent_id = cir-02c
+# text = ubi uenit, dixit
+# regles = CIR-2, CIR-3
+# paire = cir-3
+# note = ubi temporel : SCONJ mark
+1	ubi	ubi	SCONJ	_	_	2	mark	_	Proba=CIR-2:HDU,CIR-3:U
+2	uenit	venio	VERB	_	_	4	advcl	_	_
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	dixit	dico	VERB	_	_	0	root	_	_
+
+# sent_id = cir-03
+# text = locus ubi pugnatum est
+# regles = CIR-3, REL-1, IMP-5
+# paire = cir-3
+# note = ubi de lieu après antécédent : ADV advmod:lmod, proposition acl:relcl
+1	locus	locus	NOUN	_	_	0	root	_	_
+2	ubi	ubi	ADV	_	_	3	advmod:lmod	_	Proba=CIR-3:HDU
+3	pugnatum	pugno	VERB	_	VerbForm=Part|Voice=Pass	1	acl:relcl	_	Proba=CIR-3
+4	est	sum	AUX	_	_	3	aux:pass	_	Proba=IMP-5
+
+# sent_id = cir-04
+# text = cum uenerit, tum loquar
+# regles = CIR-4
+# note = corrélatif tum : advmod:tmod du prédicat principal ; la subordonnée ne s'y rattache pas
+1	cum	cum	SCONJ	_	_	2	mark	_	_
+2	uenerit	venio	VERB	_	_	5	advcl	_	Proba=CIR-4
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	tum	tum	ADV	_	_	5	advmod:tmod	_	Proba=CIR-4
+5	loquar	loquor	VERB	_	_	0	root	_	_
+
+# sent_id = cir-05a
+# text = simul ac uenit, abiit
+# regles = CIR-5, FIX-2, FIX-1
+# note = subordonnant composé contigu : premier mot mark, les suivants fixed
+1	simul	simul	SCONJ	_	_	3	mark	_	Proba=CIR-5:HDU,FIX-2
+2	ac	atque	CCONJ	_	_	1	fixed	_	Proba=CIR-5,FIX-2,FIX-1
+3	uenit	venio	VERB	_	_	5	advcl	_	_
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	abiit	abeo	VERB	_	_	0	root	_	_
+
+# sent_id = cir-05b
+# text = prius abiit quam uenimus
+# regles = CIR-5
+# note = prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée
+1	prius	prius	ADV	_	_	2	advmod	_	Proba=CIR-5
+2	abiit	abeo	VERB	_	_	0	root	_	_
+3	quam	quam	SCONJ	_	_	4	mark	_	Proba=CIR-5
+4	uenimus	venio	VERB	_	_	2	advcl	_	Proba=CIR-5
+
+# sent_id = cir-05c
+# text = pro eo quod fecit, laudatur
+# regles = CIR-5, QQ-3, PRE-7, QQ-6
+# note = pro eo quod : eo obl, la proposition en quod acl de eo
+1	pro	pro	ADP	_	_	2	case	_	Proba=PRE-7
+2	eo	is	DET	_	_	6	obl	_	Proba=CIR-5,QQ-3
+3	quod	quod	SCONJ	_	_	4	mark	_	Proba=QQ-6:U
+4	fecit	facio	VERB	_	_	2	acl	_	Proba=CIR-5,QQ-3
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	laudatur	laudo	VERB	_	Voice=Pass	0	root	_	_
+
+# sent_id = cir-06a
+# text = quamquam fessus pugnauit
+# regles = CIR-6
+# note = subordonnée sans verbe : le reste promu advcl, le subordonnant son mark
+1	quamquam	quamquam	SCONJ	_	_	2	mark	_	Proba=CIR-6
+2	fessus	fessus	ADJ	_	_	3	advcl	_	Proba=CIR-6
+3	pugnauit	pugno	VERB	_	_	0	root	_	_
+
+# sent_id = cir-06b
+# text = nemo nisi Petrus uenit
+# regles = CIR-6
+# note = nisi « sauf » après une négation : advcl, non advcl:cmp (tête non fixée par la norme : relation seule)
+1	nemo	nemo	PRON	_	_	4	nsubj	_	_
+2	nisi	nisi	SCONJ	_	_	3	mark	_	Proba=CIR-6:HDU
+3	Petrus	Petrus	PROPN	_	_	1	advcl	_	Proba=CIR-6:D
+4	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = cir-07
+# text = quamquam quid loquor?
+# regles = CIR-7, INT-1
+# note = quamquam en tête d'une indépendante : mark, la proposition reste racine
+1	quamquam	quamquam	SCONJ	_	_	3	mark	_	Proba=CIR-7:HDU
+2	quid	quis	PRON	_	_	3	obj	_	_
+3	loquor	loquor	VERB	_	_	0	root	_	Proba=CIR-7
+4	?	?	PUNCT	_	_	3	punct	_	_
+
+# sent_id = cir-08a
+# text = si manseris et si abieris, gaudebo
+# regles = CIR-8, CO-1
+# note = deux subordonnées coordonnées, chacune avec son subordonnant : la seconde conj de la première
+1	si	si	SCONJ	_	_	2	mark	_	_
+2	manseris	maneo	VERB	_	_	7	advcl	_	_
+3	et	et	CCONJ	_	_	5	cc	_	_
+4	si	si	SCONJ	_	_	5	mark	_	Proba=CIR-8
+5	abieris	abeo	VERB	_	_	2	conj	_	Proba=CIR-8
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	gaudebo	gaudeo	VERB	_	_	0	root	_	_
+
+# sent_id = cir-08b
+# text = si uenies et manebis, gaudebo
+# regles = CIR-8
+# note = subordonnant non répété : il ne se rattache qu'au premier conjoint
+1	si	si	SCONJ	_	_	2	mark	_	Proba=CIR-8
+2	uenies	venio	VERB	_	_	6	advcl	_	_
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	manebis	maneo	VERB	_	_	2	conj	_	Proba=CIR-8
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	gaudebo	gaudeo	VERB	_	_	0	root	_	_
+
+# sent_id = int-01a
+# text = quis uenit?
+# regles = INT-1
+# note = pronom interrogatif : garde sa fonction ; racine = le prédicat
+1	quis	quis	PRON	_	_	2	nsubj	_	Proba=INT-1:HDUL
+2	uenit	venio	VERB	_	_	0	root	_	Proba=INT-1
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = int-01b
+# text = ubi es?
+# regles = INT-1
+# note = adverbes interrogatifs de lieu, de temps et autres
+1	ubi	ubi	ADV	_	_	2	advmod:lmod	_	Proba=INT-1:HDU
+2	es	sum	AUX	_	_	0	root	_	_
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = int-01c
+# text = quando uenies?
+# regles = INT-1
+1	quando	quando	ADV	_	_	2	advmod:tmod	_	Proba=INT-1:HDU
+2	uenies	venio	VERB	_	_	0	root	_	_
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = int-01d
+# text = quare fugis?
+# regles = INT-1, LA-6, SEG-2
+# note = quare : adverbe simple, non découpé
+1	quare	quare	ADV	_	_	2	advmod	_	Proba=INT-1:HDUS,LA-6:L,SEG-2:SL
+2	fugis	fugio	VERB	_	_	0	root	_	_
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = int-02
+# text = uidesne?
+# regles = INT-2, LEM-6, SEG-1
+# note = -ne enclitique : token séparé, PART discourse du prédicat
+1-2	uidesne	_	_	_	_	_	_	_	_
+1	uides	video	VERB	_	_	0	root	_	_
+2	ne	ne	PART	_	_	1	discourse	_	Proba=INT-2:HDUSL,SEG-1:SL
+3	?	?	PUNCT	_	_	1	punct	_	_
+
+# sent_id = int-02b
+# text = tune uenis?
+# regles = INT-2, ORD-6
+# note = -ne sur un mot qui n'est pas le prédicat : il dépend du prédicat
+1-2	tune	_	_	_	_	_	_	_	_
+1	tu	tu	PRON	_	_	3	nsubj	_	_
+2	ne	ne	PART	_	_	3	discourse	_	Proba=INT-2,ORD-6
+3	uenis	venio	VERB	_	_	0	root	_	_
+4	?	?	PUNCT	_	_	3	punct	_	_
+
+# sent_id = int-03
+# text = num dubitas?
+# regles = INT-3
+# note = num, nonne : PART discourse dans une question directe
+1	num	num	PART	_	_	2	discourse	_	Proba=INT-3:HDU
+2	dubitas	dubito	VERB	_	_	0	root	_	_
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = int-03b
+# text = nonne uides?
+# regles = INT-3
+1	nonne	nonne	PART	_	_	2	discourse	_	Proba=INT-3:HDU
+2	uides	video	VERB	_	_	0	root	_	_
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = int-04a
+# text = utrum uenis an manes?
+# regles = INT-4, INT-3
+# note = utrum… an : le second membre conj du premier, an son cc, utrum discourse du premier
+1	utrum	utrum	PART	_	_	2	discourse	_	Proba=INT-4,INT-3:U
+2	uenis	venio	VERB	_	_	0	root	_	_
+3	an	an	PART	_	_	4	cc	_	Proba=INT-4:HDU
+4	manes	maneo	VERB	_	_	2	conj	_	Proba=INT-4
+5	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = int-04b
+# text = an amas?
+# regles = INT-4
+# note = an seul ouvrant une question simple : discourse
+1	an	an	PART	_	_	2	discourse	_	Proba=INT-4
+2	amas	amo	VERB	_	_	0	root	_	_
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = int-04c
+# text = uenis necne?
+# regles = INT-4
+# note = necne : second membre réduit, conj du premier prédicat
+1	uenis	venio	VERB	_	_	0	root	_	_
+2	necne	necne	CCONJ	_	_	1	conj	_	Proba=INT-4
+3	?	?	PUNCT	_	_	1	punct	_	_
+
+# sent_id = int-05a
+# text = quaero num ueniat
+# regles = INT-5
+# note = question indirecte : ccomp ; la particule mark (INT-5, en attente)
+1	quaero	quaero	VERB	_	_	0	root	_	_
+2	num	num	PART	_	_	3	mark	_	Proba=INT-5:HDU
+3	ueniat	venio	VERB	_	Mood=Sub	1	ccomp	_	Proba=INT-5
+
+# sent_id = int-05b
+# text = incertum est utrum ueniat
+# regles = INT-5
+# note = question indirecte sujet : csubj
+1	incertum	incertus	ADJ	_	_	0	root	_	_
+2	est	sum	AUX	_	_	1	cop	_	_
+3	utrum	utrum	PART	_	_	4	mark	_	Proba=INT-5
+4	ueniat	venio	VERB	_	Mood=Sub	1	csubj	_	Proba=INT-5
+
+# sent_id = int-05c
+# text = quaeritur utrum mundus aeternus sit
+# regles = INT-5
+# note = question indirecte après un passif : csubj:pass
+1	quaeritur	quaero	VERB	_	Voice=Pass	0	root	_	_
+2	utrum	utrum	PART	_	_	3	mark	_	_
+3	mundus	mundus	NOUN	_	_	4	nsubj	_	_
+4	aeternus	aeternus	ADJ	_	_	1	csubj:pass	_	Proba=INT-5
+5	sit	sum	AUX	_	_	4	cop	_	_
+
+# sent_id = int-05d
+# text = scio ubi sit
+# regles = INT-5, REL-5
+# note = l'adverbe interrogatif garde sa fonction : pas de mark
+1	scio	scio	VERB	_	_	0	root	_	_
+2	ubi	ubi	ADV	_	_	3	advmod:lmod	_	Proba=INT-5
+3	sit	sum	AUX	_	Mood=Sub	1	ccomp	_	Proba=INT-5,REL-5
+
+# sent_id = int-06a
+# text = quaero si ueniat
+# regles = INT-6
+# note = si interrogatif : SCONJ mark, la proposition ccomp
+1	quaero	quaero	VERB	_	_	0	root	_	_
+2	si	si	SCONJ	_	_	3	mark	_	Proba=INT-6:HDU
+3	ueniat	venio	VERB	_	Mood=Sub	1	ccomp	_	Proba=INT-6
+
+# sent_id = int-06b
+# text = uide ne cadas
+# regles = INT-6, NEG-3
+# note = uide ne : ne SCONJ mark, ccomp
+1	uide	video	VERB	_	Mood=Imp	0	root	_	_
+2	ne	ne	SCONJ	_	_	3	mark	_	Proba=INT-6:HDU,NEG-3:HDU
+3	cadas	cado	VERB	_	Mood=Sub	1	ccomp	_	Proba=INT-6
+
+# sent_id = int-07
+# text = grande nescio quid parat
+# regles = INT-7, FIX-2
+# note = nescio quid indéfini : nescio tête avec la relation du constituant, quid fixed
+1	grande	grandis	ADJ	_	_	2	amod	_	_
+2	nescio	nescio	VERB	_	_	4	obj	_	Proba=INT-7
+3	quid	quis	PRON	_	_	2	fixed	_	Proba=INT-7,FIX-2
+4	parat	paro	VERB	_	_	0	root	_	_
+
+# sent_id = int-07b
+# text = nescio quid paret
+# regles = INT-7
+# paire = int-7
+# note = l'interrogatif a son propre verbe : interrogative indirecte (INT-5), pas d'expression figée
+1	nescio	nescio	VERB	_	_	0	root	_	_
+2	quid	quis	PRON	_	_	3	obj	_	Proba=INT-7
+3	paret	paro	VERB	_	Mood=Sub	1	ccomp	_	Proba=INT-7
+
+# sent_id = int-07c
+# text = nescio qua dulcedine capitur
+# regles = INT-7
+# paire = int-7
+# note = nescio qui + nom : nescio det du nom
+1	nescio	nescio	VERB	_	_	3	det	_	Proba=INT-7
+2	qua	qui	DET	_	_	1	fixed	_	Proba=INT-7
+3	dulcedine	dulcedo	NOUN	_	_	4	obl	_	_
+4	capitur	capio	VERB	_	Voice=Pass	0	root	_	_
+
+# sent_id = int-08a
+# text = quid tum?
+# regles = INT-8
+# note = question sans verbe : le reste promu est la racine (obj avant advmod)
+1	quid	quis	PRON	_	_	0	root	_	Proba=INT-8:HDU
+2	tum	tum	ADV	_	_	1	orphan	_	Proba=INT-8
+3	?	?	PUNCT	_	_	1	punct	_	_
+
+# sent_id = int-08b
+# text = quid?
+# regles = INT-8
+# note = quid ? seul : PRON racine
+1	quid	quis	PRON	_	_	0	root	_	Proba=INT-8:HDU
+2	?	?	PUNCT	_	_	1	punct	_	_
+
+# sent_id = int-09
+# text = quam magnus est!
+# regles = INT-9
+# note = quam exclamatif : ADV advmod du mot qu'il modifie
+1	quam	quam	ADV	_	_	2	advmod	_	Proba=INT-9:HDU
+2	magnus	magnus	ADJ	_	_	0	root	_	_
+3	est	sum	AUX	_	_	2	cop	_	_
+4	!	!	PUNCT	_	_	2	punct	_	_
+
+# sent_id = neg-01
+# text = non uenit
+# regles = NEG-1, NEG-2
+# note = négation de proposition : PART advmod:neg du verbe, Polarity=Neg
+1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=NEG-1:HDUF,NEG-2
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = neg-01b
+# text = haud scio an ueniat
+# regles = NEG-1, INT-5, NEG-9
+1	haud	haud	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=NEG-1:HDUF
+2	scio	scio	VERB	_	_	0	root	_	_
+3	an	an	PART	_	_	4	mark	_	Proba=INT-5,NEG-9
+4	ueniat	venio	VERB	_	Mood=Sub	2	ccomp	_	Proba=NEG-9
+
+# sent_id = neg-02a
+# text = non magnum modum habet
+# regles = NEG-2
+# note = négation locale : le négateur dépend du constituant nié
+1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=NEG-2
+2	magnum	magnus	ADJ	_	_	3	amod	_	_
+3	modum	modus	NOUN	_	_	4	obj	_	_
+4	habet	habeo	VERB	_	_	0	root	_	_
+
+# sent_id = neg-02b
+# text = non puto esse uenales
+# regles = NEG-2
+# note = la négation reste où elle est écrite, même si elle porte sur l'infinitive
+1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=NEG-2
+2	puto	puto	VERB	_	_	0	root	_	_
+3	esse	sum	AUX	_	_	4	cop	_	_
+4	uenales	venalis	ADJ	_	_	2	ccomp	_	_
+
+# sent_id = neg-02c
+# text = in deo non sunt accidentia
+# regles = NEG-2, COP-2
+# note = exemple de la fiche : in deo non sunt accidentia, non dépend de sunt
+1	in	in	ADP	_	_	2	case	_	_
+2	deo	deus	NOUN	_	_	4	obl	_	_
+3	non	non	PART	_	Polarity=Neg	4	advmod:neg	_	Proba=NEG-2
+4	sunt	sum	AUX	_	_	0	root	_	_
+5	accidentia	accidens	NOUN	_	_	4	nsubj	_	_
+
+# sent_id = neg-03a
+# text = ne timete
+# regles = NEG-3, NEG-1
+# paire = neg-3
+# note = ne prohibitif dans une indépendante : PART advmod:neg
+1	ne	ne	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=NEG-3:HDU,NEG-1:HDUF
+2	timete	timeo	VERB	_	Mood=Imp	0	root	_	_
+
+# sent_id = neg-03b
+# text = cauebat ne caderet
+# regles = NEG-3
+# paire = neg-3
+# note = ne subordonnant : SCONJ mark
+1	cauebat	caveo	VERB	_	_	0	root	_	_
+2	ne	ne	SCONJ	_	_	3	mark	_	Proba=NEG-3:HDU
+3	caderet	cado	VERB	_	Mood=Sub	1	ccomp	_	_
+
+# sent_id = neg-04a
+# text = ne epistulam quidem misit
+# regles = NEG-4, FOC-4
+# note = ne… quidem : tous deux dépendent du mot mis en relief
+1	ne	ne	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=NEG-4:HDU
+2	epistulam	epistula	NOUN	_	_	4	obj	_	_
+3	quidem	quidem	PART	_	_	2	discourse	_	Proba=NEG-4:HDU,FOC-4:DU
+4	misit	mitto	VERB	_	_	0	root	_	_
+
+# sent_id = neg-04b
+# text = ne quidem uenit
+# regles = NEG-4, FIX-2
+# note = ne quidem en contact : quidem fixed de ne
+1	ne	ne	PART	_	Polarity=Neg	3	advmod:neg	_	Proba=NEG-4
+2	quidem	quidem	PART	_	_	1	fixed	_	Proba=NEG-4,FIX-2
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = neg-05
+# text = nec Caesar uenit
+# regles = NEG-5
+# note = nec « pas même », sans conjoint : advmod:neg du mot mis en relief
+1	nec	neque	CCONJ	_	Polarity=Neg	2	advmod:neg	_	Proba=NEG-5:HDUF
+2	Caesar	Caesar	PROPN	_	_	3	nsubj	_	_
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = neg-06a
+# text = numquam uenit
+# regles = NEG-6
+# note = numquam ADV advmod:tmod
+1	numquam	numquam	ADV	_	PronType=Neg	2	advmod:tmod	_	Proba=NEG-6:HDUF
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = neg-06e
+# text = nusquam latet
+# regles = NEG-6
+# note = nusquam ADV advmod:lmod
+1	nusquam	nusquam	ADV	_	PronType=Neg	2	advmod:lmod	_	Proba=NEG-6:HDU
+2	latet	lateo	VERB	_	_	0	root	_	_
+
+# sent_id = neg-06b
+# text = nihil moror
+# regles = NEG-6
+# note = nihil adverbial : obl
+1	nihil	nihil	PRON	_	_	2	obl	_	Proba=NEG-6
+2	moror	moror	VERB	_	_	0	root	_	_
+
+# sent_id = neg-06c
+# text = nulla spes erat
+# regles = NEG-6, DET-1
+# note = nullus DET
+1	nulla	nullus	DET	_	PronType=Neg	2	det	_	Proba=NEG-6:UF
+2	spes	spes	NOUN	_	_	3	nsubj	_	_
+3	erat	sum	AUX	_	_	0	root	_	_
+
+# sent_id = neg-06f
+# text = nequaquam cessit
+# regles = NEG-6
+# note = nequaquam ADV advmod
+1	nequaquam	nequaquam	ADV	_	PronType=Neg	2	advmod	_	Proba=NEG-6:HDU
+2	cessit	cedo	VERB	_	_	0	root	_	_
+
+# sent_id = neg-06d
+# text = nonnulli uenerunt
+# regles = NEG-6
+# note = nonnulli : un seul mot
+1	nonnulli	nonnullus	DET	_	_	2	nsubj	_	Proba=NEG-6:US
+2	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = neg-07a
+# text = uenies an non?
+# regles = NEG-7, INT-4
+# note = négation seule, reste promu : non conj du premier prédicat, an son cc
+1	uenies	venio	VERB	_	_	0	root	_	_
+2	an	an	PART	_	_	3	cc	_	_
+3	non	non	PART	_	Polarity=Neg	1	conj	_	Proba=NEG-7
+4	?	?	PUNCT	_	_	1	punct	_	_
+
+# sent_id = neg-07b
+# text = si non, abibo
+# regles = NEG-7, CIR-6
+# note = si non : non promu prend la relation advcl de la proposition absente
+1	si	si	SCONJ	_	_	2	mark	_	_
+2	non	non	PART	_	Polarity=Neg	4	advcl	_	Proba=NEG-7
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	abibo	abeo	VERB	_	_	0	root	_	_
+
+# sent_id = neg-08a
+# text = nemo non uenit
+# regles = NEG-8, NEG-6
+# note = deux négations : chacune son analyse, aucune fusion
+1	nemo	nemo	PRON	_	PronType=Neg	3	nsubj	_	Proba=NEG-8,NEG-6:U
+2	non	non	PART	_	Polarity=Neg	3	advmod:neg	_	Proba=NEG-8
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = neg-08b
+# text = non nihil profecit
+# regles = NEG-8
+# note = non nihil : non nie nihil (négation locale)
+1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=NEG-8
+2	nihil	nihil	PRON	_	_	3	obl	_	Proba=NEG-8
+3	profecit	proficio	VERB	_	_	0	root	_	_
+
+# sent_id = neg-09a
+# text = noli abire
+# regles = NEG-9, ACI-2
+# note = noli + infinitif : nolo VERB, l'infinitif xcomp
+1	noli	nolo	VERB	_	Mood=Imp	0	root	_	Proba=NEG-9:UL
+2	abire	abeo	VERB	_	VerbForm=Inf	1	xcomp	_	Proba=NEG-9,ACI-2
+
+# sent_id = neg-09b
+# text = caue facias
+# regles = NEG-9, MOD-3
+# note = caue + subjonctif sans subordonnant : ccomp
+1	caue	caveo	VERB	_	Mood=Imp	0	root	_	_
+2	facias	facio	VERB	_	Mood=Sub	1	ccomp	_	Proba=NEG-9,MOD-3
+
+# sent_id = par-01
+# text = sed abiit
+# regles = PAR-1
+# note = coordonnant en tête de phrase : CCONJ cc de la racine
+1	sed	sed	CCONJ	_	_	2	cc	_	Proba=PAR-1:HDU
+2	abiit	abeo	VERB	_	_	0	root	_	_
+
+# sent_id = par-02a
+# text = nam Caesar uenit
+# regles = PAR-2, PAR-3
+# note = connecteurs PART discourse : nam, igitur
+1	nam	nam	PART	_	_	3	discourse	_	Proba=PAR-2:HDU
+2	Caesar	Caesar	PROPN	_	_	3	nsubj	_	_
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = par-02b
+# text = Caesar igitur uenit
+# regles = PAR-2, LI-4
+# note = igitur PART discourse, jamais cc
+1	Caesar	Caesar	PROPN	_	_	3	nsubj	_	_
+2	igitur	igitur	PART	_	_	3	discourse	_	Proba=PAR-2:HDU
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = par-02c
+# text = itaque abiit
+# regles = PAR-2, LI-4, SEG-1
+# note = itaque : PART discourse, un seul mot, lemme itaque
+1	itaque	itaque	PART	_	_	2	discourse	_	Proba=PAR-2:HDUL,LI-4:L,SEG-1:S
+2	abiit	abeo	VERB	_	_	0	root	_	_
+
+# sent_id = par-02d
+# text = ergo uenit
+# regles = PAR-2
+# note = ergo et uero : ADV discourse
+1	ergo	ergo	ADV	_	_	2	discourse	_	Proba=PAR-2:HDU
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = par-02e
+# text = Caesar uero uenit
+# regles = PAR-2
+1	Caesar	Caesar	PROPN	_	_	3	nsubj	_	_
+2	uero	vero	ADV	_	_	3	discourse	_	Proba=PAR-2:HDU
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = par-02f
+# text = hic enim uenit
+# regles = PAR-2
+# note = enim et autem : PART discourse
+1	hic	hic	DET	_	_	3	nsubj	_	_
+2	enim	enim	PART	_	_	3	discourse	_	Proba=PAR-2:HDU
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = par-03a
+# text = cum autem uenisset, abiit
+# regles = PAR-3, ORD-6, PAR-2
+# note = connecteur dans une subordonnée initiale : il dépend du prédicat principal
+1	cum	cum	SCONJ	_	_	3	mark	_	_
+2	autem	autem	PART	_	_	5	discourse	_	Proba=PAR-3,ORD-6,PAR-2:U
+3	uenisset	venio	VERB	_	Mood=Sub	5	advcl	_	_
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	abiit	abeo	VERB	_	_	0	root	_	_
+
+# sent_id = par-03b
+# text = in eo autem anno obiit
+# regles = PAR-3
+# note = connecteur dans un constituant : il dépend du prédicat principal
+1	in	in	ADP	_	_	3	case	_	_
+2	eo	is	DET	_	_	3	det	_	_
+3	autem	autem	PART	_	_	5	discourse	_	Proba=PAR-3
+4	anno	annus	NOUN	_	_	5	obl:tmod	_	_
+5	obiit	obeo	VERB	_	_	0	root	_	_
+
+# sent_id = par-03c
+# text = uenit, nihil dixit; abiit enim
+# regles = PAR-3
+# note = dans une proposition coordonnée : il dépend du prédicat de ce conjoint
+1	uenit	venio	VERB	_	_	0	root	_	_
+2	,	,	PUNCT	_	_	4	punct	_	_
+3	nihil	nihil	PRON	_	_	4	obj	_	_
+4	dixit	dico	VERB	_	_	1	conj	_	_
+5	;	;	PUNCT	_	_	6	punct	_	_
+6	abiit	abeo	VERB	_	_	1	conj	_	_
+7	enim	enim	PART	_	_	6	discourse	_	Proba=PAR-3
+
+# sent_id = par-04
+# text = tamen certe uenit
+# regles = PAR-4
+# note = adverbes de liaison et d'attitude : ADV advmod
+1	tamen	tamen	ADV	_	_	3	advmod	_	Proba=PAR-4:HDU
+2	certe	certe	ADV	_	_	3	advmod	_	Proba=PAR-4:HDU
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = par-05a
+# text = Caesarem, id est ducem, uidi
+# regles = PAR-5, FIX-2, FIX-1
+# note = id est : id tête, est fixed, l'ensemble advmod de la reformulation nominale (appos)
+1	Caesarem	Caesar	PROPN	_	_	7	obj	_	_
+2	,	,	PUNCT	_	_	5	punct	_	_
+3	id	is	DET	_	_	5	advmod	_	Proba=PAR-5:HDU,FIX-2
+4	est	sum	AUX	_	_	3	fixed	_	Proba=PAR-5,FIX-1
+5	ducem	dux	NOUN	_	_	1	appos	_	Proba=PAR-5
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	uidi	video	VERB	_	_	0	root	_	_
+
+# sent_id = par-05b
+# text = Romam, scilicet urbem petiit
+# regles = PAR-5, SEG-4
+# note = scilicet : ADV advmod de la reformulation
+1	Romam	Roma	PROPN	_	_	5	obl:lmod	_	_
+2	,	,	PUNCT	_	_	4	punct	_	_
+3	scilicet	scilicet	ADV	_	_	4	advmod	_	Proba=PAR-5:HDU,SEG-4:SL
+4	urbem	urbs	NOUN	_	_	1	appos	_	Proba=PAR-5
+5	petiit	peto	VERB	_	_	0	root	_	_
+
+# sent_id = par-06
+# text = sed tamen uenit
+# regles = PAR-6
+# note = plusieurs particules : chacune son analyse, toutes du même prédicat
+1	sed	sed	CCONJ	_	_	3	cc	_	Proba=PAR-6
+2	tamen	tamen	ADV	_	_	3	advmod	_	Proba=PAR-6
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = pre-01a
+# text = magna cum laude uicit
+# regles = PRE-1
+# note = préposition antéposée à l'adjectif : case du nom, jamais de l'adjectif
+1	magna	magnus	ADJ	_	_	3	amod	_	_
+2	cum	cum	ADP	_	AdpType=Prep	3	case	_	Proba=PRE-1:HDUF
+3	laude	laus	NOUN	_	_	4	obl	_	_
+4	uicit	vinco	VERB	_	_	0	root	_	_
+
+# sent_id = pre-01b
+# text = qua de causa abiit
+# regles = PRE-1
+# note = qua de causa : de case de causa
+1	qua	qui	DET	_	_	3	det	_	_
+2	de	de	ADP	_	_	3	case	_	Proba=PRE-1
+3	causa	causa	NOUN	_	_	4	obl	_	_
+4	abiit	abeo	VERB	_	_	0	root	_	_
+
+# sent_id = pre-02a
+# text = Tauro tenus regnauit
+# regles = PRE-2
+# note = postposition tenus : AdpType=Post
+1	Tauro	Taurus	PROPN	_	_	3	obl:lmod	_	_
+2	tenus	tenus	ADP	_	AdpType=Post	1	case	_	Proba=PRE-2:HDUF
+3	regnauit	regno	VERB	_	_	0	root	_	_
+
+# sent_id = pre-02b
+# text = mecum uenit
+# regles = PRE-2, SEG-2, LEM-6
+# note = mecum : mot multi-tokens, le pronom porte la relation, cum case (Post)
+1-2	mecum	_	_	_	_	_	_	_	_
+1	me	ego	PRON	_	_	3	obl	_	Proba=PRE-2,SEG-2:SL
+2	cum	cum	ADP	_	AdpType=Post	1	case	_	Proba=PRE-2:HDUFS,SEG-2:SL,LEM-6:SL
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = pre-02c
+# text = quem contra pugnauit
+# regles = PRE-2
+# note = préposition après son régime : case, AdpType=Prep
+1	quem	qui	PRON	_	_	3	obl	_	_
+2	contra	contra	ADP	_	AdpType=Prep	1	case	_	Proba=PRE-2:HDUF
+3	pugnauit	pugno	VERB	_	_	0	root	_	_
+
+# sent_id = pre-03a
+# text = mea causa fecit
+# regles = PRE-3, POS-2
+# note = mea causa : causa NOUN, le possessif det
+1	mea	meus	DET	_	_	2	det	_	Proba=PRE-3,POS-2
+2	causa	causa	NOUN	_	_	3	obl	_	Proba=PRE-3:HDU
+3	fecit	facio	VERB	_	_	0	root	_	_
+
+# sent_id = pre-03b
+# text = honoris causa dixit
+# regles = PRE-3
+# note = honoris causa : le génitif nmod de causa
+1	honoris	honor	NOUN	_	_	2	nmod	_	Proba=PRE-3
+2	causa	causa	NOUN	_	_	3	obl	_	Proba=PRE-3:U
+3	dixit	dico	VERB	_	_	0	root	_	_
+
+# sent_id = pre-03c
+# text = illius ergo uenit
+# regles = PRE-3
+# note = ergo + génitif : ADP case postposé
+1	illius	ille	DET	_	_	3	obl	_	_
+2	ergo	ergo	ADP	_	AdpType=Post	1	case	_	Proba=PRE-3:HDUF
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = pre-04a
+# text = ante lucem surrexit
+# regles = PRE-4, LA-5
+# paire = pre-4
+# note = ante qui régit un cas : ADP case
+1	ante	ante	ADP	_	_	2	case	_	Proba=PRE-4:HDU,LA-5:L
+2	lucem	lux	NOUN	_	_	3	obl:tmod	_	_
+3	surrexit	surgo	VERB	_	_	0	root	_	_
+
+# sent_id = pre-04b
+# text = post uenit
+# regles = PRE-4, LA-5
+# paire = pre-4
+# note = post sans régime au sens de temps : ADV advmod:tmod, même lemme
+1	post	post	ADV	_	_	2	advmod:tmod	_	Proba=PRE-4:HDU,LA-5:L
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = pre-04c
+# text = circa errant
+# regles = PRE-4
+# note = circa adverbe de lieu : advmod:lmod
+1	circa	circa	ADV	_	_	2	advmod:lmod	_	Proba=PRE-4:HDU
+2	errant	erro	VERB	_	_	0	root	_	_
+
+# sent_id = pre-04d
+# text = multis post annis rediit
+# regles = PRE-4
+# note = multis post annis : l'ablatif obl de l'adverbe post, post advmod:tmod du verbe
+1	multis	multus	DET	_	_	3	det	_	_
+2	post	post	ADV	_	_	4	advmod:tmod	_	Proba=PRE-4:HDU
+3	annis	annus	NOUN	_	_	2	obl	_	Proba=PRE-4
+4	rediit	redeo	VERB	_	_	0	root	_	_
+
+# sent_id = pre-04e
+# text = ad quadraginta milites ceciderunt
+# regles = PRE-4, NOM-6
+# note = ad devant un nombre : ADV advmod du nombre
+1	ad	ad	ADV	_	_	2	advmod	_	Proba=PRE-4:HDU
+2	quadraginta	quadraginta	NUM	_	NumType=Card	3	nummod	_	_
+3	milites	miles	NOUN	_	_	4	nsubj	_	_
+4	ceciderunt	cado	VERB	_	_	0	root	_	_
+
+# sent_id = pre-05a
+# text = usque ad mortem pugnauit
+# regles = PRE-5, FIX-3
+# note = usque devant une préposition : ADV advmod du nom régi
+1	usque	usque	ADV	_	_	3	advmod	_	Proba=PRE-5:HDU,FIX-3
+2	ad	ad	ADP	_	_	3	case	_	_
+3	mortem	mors	NOUN	_	_	4	obl:tmod	_	_
+4	pugnauit	pugno	VERB	_	_	0	root	_	_
+
+# sent_id = pre-05b
+# text = usque Romam uenit
+# regles = PRE-5
+# note = usque devant un nom sans préposition : ADP case
+1	usque	usque	ADP	_	_	2	case	_	Proba=PRE-5:HDU
+2	Romam	Roma	PROPN	_	_	3	obl:lmod	_	_
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = pre-06
+# text = de repente uenit
+# regles = PRE-6
+# note = préposition devant un adverbe : case de l'adverbe, le groupe prend la relation de l'adverbe
+1	de	de	ADP	_	_	2	case	_	Proba=PRE-6:HDU
+2	repente	repente	ADV	_	_	3	advmod	_	Proba=PRE-6
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = pre-06b
+# text = postea uenit
+# regles = PRE-6, SEG-2
+# note = adverbe écrit en un mot : pas de découpage
+1	postea	postea	ADV	_	_	2	advmod:tmod	_	Proba=PRE-6:S,SEG-2:S
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = pre-07a
+# text = inter ualere et aegrotare multum interest
+# regles = PRE-7
+# note = préposition qui régit un infinitif : case de l'infinitif, groupe obl
+1	inter	inter	ADP	_	_	2	case	_	Proba=PRE-7
+2	ualere	valeo	VERB	_	VerbForm=Inf	6	obl	_	Proba=PRE-7
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	aegrotare	aegroto	VERB	_	VerbForm=Inf	2	conj	_	_
+5	multum	multum	ADV	_	_	6	advmod	_	_
+6	interest	intersum	VERB	_	_	0	root	_	_
+
+# sent_id = pre-07b
+# text = ante quam uenit, abiit
+# regles = PRE-7, CIR-5
+# note = ante quam écrit en deux mots : subordonnant composé
+1	ante	ante	SCONJ	_	_	3	mark	_	Proba=PRE-7:HDU,CIR-5
+2	quam	quam	SCONJ	_	_	1	fixed	_	Proba=PRE-7,CIR-5
+3	uenit	venio	VERB	_	_	5	advcl	_	_
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	abiit	abeo	VERB	_	_	0	root	_	_
+
+# sent_id = pre-07c
+# text = post urbem conditam regnauit
+# regles = PRE-7, PTC-3
+# note = post + participe de date : case
+1	post	post	ADP	_	_	3	case	_	Proba=PRE-7:HDU
+2	urbem	urbs	NOUN	_	_	3	nsubj:pass	_	_
+3	conditam	condo	VERB	_	VerbForm=Part|Voice=Pass	4	obl:tmod	_	_
+4	regnauit	regno	VERB	_	_	0	root	_	_
+
+# sent_id = pre-08a
+# text = ante et post brumam pluit
+# regles = PRE-8
+# note = deux prépositions coordonnées sur un seul nom : la seconde conj de la première
+1	ante	ante	ADP	_	_	4	case	_	_
+2	et	et	CCONJ	_	_	3	cc	_	Proba=PRE-8
+3	post	post	ADP	_	_	1	conj	_	Proba=PRE-8
+4	brumam	bruma	NOUN	_	_	5	obl:tmod	_	_
+5	pluit	pluo	VERB	_	_	0	root	_	_
+
+# sent_id = pre-08b
+# text = in urbe et agris uiuunt
+# regles = PRE-8, CO-4
+# note = préposition non répétée : elle ne dépend que du premier conjoint
+1	in	in	ADP	_	_	2	case	_	Proba=PRE-8,CO-4
+2	urbe	urbs	NOUN	_	_	5	obl:lmod	_	_
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	agris	ager	NOUN	_	_	2	conj	_	_
+5	uiuunt	vivo	VERB	_	_	0	root	_	_
+
+# sent_id = nom-01a
+# text = amor patriae mouet
+# regles = NOM-1
+# note = génitif complément du nom : nmod, sans sous-type
+1	amor	amor	NOUN	_	_	3	nsubj	_	_
+2	patriae	patria	NOUN	_	Case=Gen	1	nmod	_	Proba=NOM-1
+3	mouet	moveo	VERB	_	_	0	root	_	_
+
+# sent_id = nom-01b
+# text = uir magni ingenii et summa uirtute
+# regles = NOM-1, LJ-3
+# note = génitif de qualité et ablatif de qualité : nmod
+1	uir	vir	NOUN	_	_	0	root	_	_
+2	magni	magnus	ADJ	_	_	3	amod	_	_
+3	ingenii	ingenium	NOUN	_	_	1	nmod	_	Proba=NOM-1
+4	et	et	CCONJ	_	_	6	cc	_	_
+5	summa	superus	ADJ	_	Degree=Sup	6	amod	_	Proba=LJ-3:L
+6	uirtute	virtus	NOUN	_	_	3	conj	_	_
+
+# sent_id = nom-01c
+# text = liber de amicitia
+# regles = NOM-1
+# note = groupe prépositionnel complément du nom : nmod
+1	liber	liber	NOUN	_	_	0	root	_	_
+2	de	de	ADP	_	_	3	case	_	_
+3	amicitia	amicitia	NOUN	_	_	1	nmod	_	Proba=NOM-1
+
+# sent_id = nom-02a
+# text = multi militum ceciderunt
+# regles = NOM-2
+# note = groupe partitif : le mot de quantité est la tête, le génitif nmod
+1	multi	multus	DET	_	_	3	nsubj	_	Proba=NOM-2
+2	militum	miles	NOUN	_	_	1	nmod	_	Proba=NOM-2
+3	ceciderunt	cado	VERB	_	_	0	root	_	_
+
+# sent_id = nom-02b
+# text = unus ex illis uenit
+# regles = NOM-2, DET-4
+# note = unus ex illis : unus tête, le groupe en ex nmod
+1	unus	unus	NUM	_	_	4	nsubj	_	Proba=NOM-2
+2	ex	ex	ADP	_	_	3	case	_	_
+3	illis	ille	DET	_	_	1	nmod	_	Proba=NOM-2
+4	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = nom-02c
+# text = fortissimi omnium sunt Belgae
+# regles = NOM-2, LS-4
+# note = génitif partitif après un superlatif : obl de l'adjectif
+1	fortissimi	fortis	ADJ	_	Degree=Sup	0	root	_	_
+2	omnium	omnis	DET	_	_	1	obl	_	Proba=NOM-2
+3	sunt	sum	AUX	_	_	1	cop	_	_
+4	Belgae	Belga	PROPN	_	_	1	nsubj	_	Proba=LS-4:L
+
+# sent_id = nom-02d
+# text = nihil noui audiui
+# regles = NOM-2
+# note = nihil noui : nihil tête, le génitif nmod
+1	nihil	nihil	PRON	_	_	3	obj	_	Proba=NOM-2
+2	noui	novus	ADJ	_	_	1	nmod	_	Proba=NOM-2
+3	audiui	audio	VERB	_	_	0	root	_	_
+
+# sent_id = nom-03a
+# text = urbs Roma creuit
+# regles = NOM-3
+# note = apposition : le premier nom est la tête, le second appos, quel que soit l'ordre
+1	urbs	urbs	NOUN	_	_	3	nsubj	_	Proba=NOM-3
+2	Roma	Roma	PROPN	_	_	1	appos	_	Proba=NOM-3
+3	creuit	cresco	VERB	_	_	0	root	_	_
+
+# sent_id = nom-03b
+# text = Tarquinius rex regnauit
+# regles = NOM-3, NP-4
+1	Tarquinius	Tarquinius	PROPN	_	_	3	nsubj	_	_
+2	rex	rex	NOUN	_	_	1	appos	_	Proba=NOM-3,NP-4
+3	regnauit	regno	VERB	_	_	0	root	_	_
+
+# sent_id = nom-03c
+# text = Chrysopolim cepere, urbem in Arabia
+# regles = NOM-3, EX-6
+# note = apposition détachée, même à distance
+1	Chrysopolim	Chrysopolis	PROPN	_	_	2	obj	_	_
+2	cepere	capio	VERB	_	_	0	root	_	_
+3	,	,	PUNCT	_	_	4	punct	_	Proba=EX-6
+4	urbem	urbs	NOUN	_	_	1	appos	_	Proba=NOM-3
+5	in	in	ADP	_	_	6	case	_	_
+6	Arabia	Arabia	PROPN	_	_	4	nmod	_	_
+
+# sent_id = nom-03d
+# text = in loco Padule uixit
+# regles = NOM-3
+# note = in loco Padule : le nom de lieu appos
+1	in	in	ADP	_	_	2	case	_	_
+2	loco	locus	NOUN	_	_	4	obl:lmod	_	_
+3	Padule	Padulis	PROPN	_	_	2	appos	_	Doute=lemme_hors_vocabularium|Proba=NOM-3
+4	uixit	vivo	VERB	_	_	0	root	_	_
+
+# sent_id = nom-04
+# text = farinam libras quattuor dedit
+# regles = NOM-4
+# note = nom de mesure au même cas : nmod (apposition partitive)
+1	farinam	farina	NOUN	_	_	4	obj	_	_
+2	libras	libra	NOUN	_	_	1	nmod	_	Proba=NOM-4
+3	quattuor	quattuor	NUM	_	NumType=Card	2	nummod	_	_
+4	dedit	do	VERB	_	_	0	root	_	_
+
+# sent_id = nom-05a
+# text = ego Marcus scribo
+# regles = NOM-5
+# paire = nom-5
+# note = nom qui identifie le pronom : appos du pronom
+1	ego	ego	PRON	_	_	3	nsubj	_	_
+2	Marcus	Marcus	PROPN	_	_	1	appos	_	Proba=NOM-5
+3	scribo	scribo	VERB	_	_	0	root	_	_
+
+# sent_id = nom-05b
+# text = nos consules perferemus
+# regles = NOM-5, PRD-1
+# paire = nom-5
+# note = nom borné au temps de l'action (« en tant que consuls ») : advcl:pred
+1	nos	nos	PRON	_	_	3	nsubj	_	_
+2	consules	consul	NOUN	_	_	3	advcl:pred	_	Proba=NOM-5,PRD-1
+3	perferemus	perfero	VERB	_	_	0	root	_	_
+
+# sent_id = nom-05c
+# text = Themistocles ueni
+# regles = NOM-5
+# note = sujet non exprimé : le nominatif est nsubj
+1	Themistocles	Themistocles	PROPN	_	_	2	nsubj	_	Proba=NOM-5
+2	ueni	venio	VERB	_	_	0	root	_	_
+
+# sent_id = nom-06
+# text = paene omnes fugerunt
+# regles = NOM-6
+# note = adverbe qui modifie un groupe nominal : advmod
+1	paene	paene	ADV	_	_	2	advmod	_	Proba=NOM-6
+2	omnes	omnis	DET	_	_	3	nsubj	_	_
+3	fugerunt	fugio	VERB	_	_	0	root	_	_
+
+# sent_id = nom-06b
+# text = circiter mille homines uenerunt
+# regles = NOM-6
+1	circiter	circiter	ADV	_	_	2	advmod	_	Proba=NOM-6:HDU
+2	mille	mille	NUM	_	NumType=Card	3	nummod	_	_
+3	homines	homo	NOUN	_	_	4	nsubj	_	_
+4	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = nom-07
+# text = Caesar uicit, rem non difficilem
+# regles = NOM-7, EX-6
+# note = apposition de proposition : appos du prédicat de la proposition
+1	Caesar	Caesar	PROPN	_	_	2	nsubj	_	_
+2	uicit	vinco	VERB	_	_	0	root	_	_
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	rem	res	NOUN	_	_	2	appos	_	Proba=NOM-7
+5	non	non	PART	_	Polarity=Neg	6	advmod:neg	_	_
+6	difficilem	difficilis	ADJ	_	_	4	amod	_	_
+
+# sent_id = voc-01a
+# text = Marce, ueni
+# regles = VOC-1, VOC-2, EX-6, LS-5
+# note = apostrophe : vocative du prédicat ; les virgules se rattachent à l'apostrophe
+1	Marce	Marcus	PROPN	_	Case=Voc	3	vocative	_	Proba=VOC-1,VOC-2:F,LS-5:L
+2	,	,	PUNCT	_	_	1	punct	_	Proba=EX-6
+3	ueni	venio	VERB	_	Mood=Imp	0	root	_	_
+
+# sent_id = voc-01b
+# text = si uenies, Marce, gaudebo
+# regles = VOC-1
+# note = apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, en attente)
+1	si	si	SCONJ	_	_	2	mark	_	_
+2	uenies	venio	VERB	_	_	6	advcl	_	_
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	Marce	Marcus	PROPN	_	Case=Voc	6	vocative	_	Proba=VOC-1
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	gaudebo	gaudeo	VERB	_	_	0	root	_	_
+
+# sent_id = voc-01c
+# text = o Romani
+# regles = VOC-1
+# note = apostrophe seule : racine
+1	o	o	INTJ	_	_	2	discourse	_	_
+2	Romani	Romanus	PROPN	_	Case=Voc	0	root	_	Proba=VOC-1
+
+# sent_id = voc-02a
+# text = patres conscripti audite
+# regles = VOC-2
+# note = Case=Voc même quand la forme se confond avec le nominatif
+1	patres	pater	NOUN	_	Case=Voc	3	vocative	_	Proba=VOC-2:HDF
+2	conscripti	conscribo	VERB	_	VerbForm=Part|Voice=Pass	1	acl	_	_
+3	audite	audio	VERB	_	Mood=Imp	0	root	_	_
+
+# sent_id = voc-02b
+# text = mea Ipsitilla, meae deliciae, ueni
+# regles = VOC-2, LS-3
+# note = seconde apostrophe à la même personne : appos de la première
+1	mea	meus	DET	_	_	2	det	_	_
+2	Ipsitilla	Ipsitilla	PROPN	_	Case=Voc	7	vocative	_	Doute=lemme_hors_vocabularium
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	meae	meus	DET	_	_	5	det	_	_
+5	deliciae	deliciae	NOUN	_	Case=Voc	2	appos	_	Proba=VOC-2,LS-3:L
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	ueni	venio	VERB	_	Mood=Imp	0	root	_	_
+
+# sent_id = voc-03
+# text = heu quid agam?
+# regles = VOC-3, LI-6
+# note = interjection : INTJ discourse du prédicat (VOC-3, en attente)
+1	heu	heu	INTJ	_	_	3	discourse	_	Proba=VOC-3:HDU,LI-6:L
+2	quid	quis	PRON	_	_	3	obj	_	_
+3	agam	ago	VERB	_	Mood=Sub	0	root	_	_
+4	?	?	PUNCT	_	_	3	punct	_	_
+
+# sent_id = voc-03b
+# text = hercle uerum est
+# regles = VOC-3
+# note = juron : INTJ discourse
+1	hercle	hercle	INTJ	_	_	2	discourse	_	Proba=VOC-3:HDU
+2	uerum	verus	ADJ	_	_	0	root	_	_
+3	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = voc-04
+# text = ecce homo
+# regles = VOC-4
+# note = ecce + nominatif : phrase sans verbe, le nom racine, ecce discourse
+1	ecce	ecce	INTJ	_	_	2	discourse	_	Proba=VOC-4:HDU
+2	homo	homo	NOUN	_	_	0	root	_	Proba=VOC-4
+
+# sent_id = voc-05
+# text = uae uictis
+# regles = VOC-5, LI-6, PTC-4
+# note = uae + datif : l'interjection racine, le datif obl
+1	uae	vae	INTJ	_	_	0	root	_	Proba=VOC-5:HDU,LI-6:L
+2	uictis	vinco	VERB	_	VerbForm=Part|Voice=Pass|Case=Dat	1	obl	_	Proba=VOC-5,PTC-4
+
+# sent_id = voc-06a
+# text = salue, Marce
+# regles = VOC-6
+# note = salue : impératif racine, l'apostrophe vocative
+1	salue	salveo	VERB	_	Mood=Imp	0	root	_	Proba=VOC-6:HDU
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	Marce	Marcus	PROPN	_	Case=Voc	1	vocative	_	_
+
+# sent_id = voc-06b
+# text = age, dic
+# regles = VOC-6, MOD-2
+# note = age devant un impératif : VERB discourse du verbe suivant
+1	age	ago	VERB	_	Mood=Imp	3	discourse	_	Proba=VOC-6:HDUL,MOD-2:HDUL
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	dic	dico	VERB	_	Mood=Imp	0	root	_	_
+
+# sent_id = voc-06c
+# text = dic, quaeso, quid uelis
+# regles = VOC-6, OR-4
+# note = quaeso en incise : parataxis:reporting
+1	dic	dico	VERB	_	Mood=Imp	0	root	_	_
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	quaeso	quaeso	VERB	_	_	1	parataxis:reporting	_	Proba=VOC-6,OR-4
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	quid	quis	PRON	_	_	6	obj	_	_
+6	uelis	volo	VERB	_	Mood=Sub	1	ccomp	_	_
+
+# sent_id = num-01a
+# text = tres milites uenerunt
+# regles = NUM-1, LN-1
+# note = cardinal avec un nom : NUM nummod
+1	tres	tres	NUM	_	NumType=Card	2	nummod	_	Proba=NUM-1:HDUF,LN-1:L
+2	milites	miles	NOUN	_	_	3	nsubj	_	_
+3	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = num-01b
+# text = tres uenerunt
+# regles = NUM-1
+# note = cardinal seul : relation de sa fonction
+1	tres	tres	NUM	_	NumType=Card	2	nsubj	_	Proba=NUM-1:HDU
+2	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = num-02a
+# text = duo milia passuum abest
+# regles = NUM-2, NUM-7, LN-1
+# note = milia : NUM tête, le multiplicateur nummod, la chose comptée nmod
+1	duo	duo	NUM	_	NumType=Card	2	nummod	_	Proba=NUM-2
+2	milia	mille	NUM	_	NumType=Card	4	obl	_	Proba=NUM-2:HDUL,NUM-7,LN-1:L
+3	passuum	passus	NOUN	_	_	2	nmod	_	Proba=NUM-2
+4	abest	absum	VERB	_	_	0	root	_	_
+
+# sent_id = num-02b
+# text = mille passus ambulauit
+# regles = NUM-2
+# note = mille au singulier : nummod du nom
+1	mille	mille	NUM	_	NumType=Card	2	nummod	_	Proba=NUM-2:HDU
+2	passus	passus	NOUN	_	_	3	obl	_	_
+3	ambulauit	ambulo	VERB	_	_	0	root	_	_
+
+# sent_id = num-03a
+# text = uiginti tres naues uenerunt
+# regles = NUM-3, LN-6
+# note = nombre composé sans conjonction : premier mot tête, les suivants flat
+1	uiginti	viginti	NUM	_	NumType=Card	3	nummod	_	Proba=NUM-3,LN-6:L
+2	tres	tres	NUM	_	NumType=Card	1	flat	_	Proba=NUM-3
+3	naues	navis	NOUN	_	_	4	nsubj	_	_
+4	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = num-03b
+# text = tres et uiginti naues uidit
+# regles = NUM-3
+# note = avec et : coordination
+1	tres	tres	NUM	_	NumType=Card	4	nummod	_	Proba=NUM-3
+2	et	et	CCONJ	_	_	3	cc	_	Proba=NUM-3
+3	uiginti	viginti	NUM	_	NumType=Card	1	conj	_	Proba=NUM-3
+4	naues	navis	NOUN	_	_	5	obj	_	_
+5	uidit	video	VERB	_	_	0	root	_	_
+
+# sent_id = num-04a
+# text = primus dies uenit
+# regles = NUM-4, LN-2
+# note = ordinal : ADJ NumType=Ord, amod
+1	primus	primus	ADJ	_	NumType=Ord	2	amod	_	Proba=NUM-4:HDUF,LN-2:L
+2	dies	dies	NOUN	_	_	3	nsubj	_	_
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = num-04b
+# text = primum dicam
+# regles = NUM-4
+# note = forme adverbiale « premièrement » : ADV advmod
+1	primum	primum	ADV	_	_	2	advmod	_	Proba=NUM-4:HDU
+2	dicam	dico	VERB	_	_	0	root	_	_
+
+# sent_id = num-05a
+# text = legio X uenit
+# regles = NUM-5, LN-5
+# note = chiffre romain ordinal : NUM amod, NumType=Ord, NumForm=Roman, valeur en MISC
+1	legio	legio	NOUN	_	_	3	nsubj	_	_
+2	X	X	NUM	_	NumForm=Roman|NumType=Ord	1	amod	_	NumValue=10|Proba=NUM-5:HDUFM,LN-5:LFM
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = num-05b
+# text = milia passuum XX abest
+# regles = NUM-5
+# note = chiffre romain cardinal : nummod
+1	milia	mille	NUM	_	NumType=Card	4	obl	_	_
+2	passuum	passus	NOUN	_	_	1	nmod	_	_
+3	XX	XX	NUM	_	NumForm=Roman|NumType=Card	1	nummod	_	NumValue=20|Proba=NUM-5:HDUFM
+4	abest	absum	VERB	_	_	0	root	_	_
+
+# sent_id = num-06a
+# text = singulos agros dedit
+# regles = NUM-6, LN-3, LJ-2
+# note = distributif : ADJ NumType=Dist, amod
+1	singulos	singuli	ADJ	_	NumType=Dist	2	amod	_	Proba=NUM-6:HDUF,LN-3:L,LJ-2:L
+2	agros	ager	NOUN	_	_	3	obj	_	_
+3	dedit	do	VERB	_	_	0	root	_	_
+
+# sent_id = num-06b
+# text = bis uenit
+# regles = NUM-6, LN-4
+# note = adverbe multiplicatif : ADV NumType=Mult, advmod
+1	bis	bis	ADV	_	NumType=Mult	2	advmod	_	Proba=NUM-6:HDUF,LN-4:L
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = num-07
+# text = annos natus uiginti
+# regles = NUM-7
+# note = âge : annos obl de natus
+1	annos	annus	NOUN	_	_	2	obl	_	Proba=NUM-7
+2	natus	nascor	VERB	_	VerbForm=Part	0	root	_	_
+3	uiginti	viginti	NUM	_	NumType=Card	1	nummod	_	_
+
+# sent_id = np-01
+# text = Gaius Iulius Caesar uenit
+# regles = NP-1, LR-4, LG-2, LR-1
+# note = nom propre composé : premier mot tête, les suivants flat:name, tous PROPN
+1	Gaius	Gaius	PROPN	_	_	4	nsubj	_	Proba=NP-1:HDU,LR-4:L
+2	Iulius	Julius	PROPN	_	_	1	flat:name	_	Proba=NP-1:HDU,LR-4:L,LG-2:L
+3	Caesar	Caesar	PROPN	_	_	1	flat:name	_	Proba=NP-1:HDU,LR-1:L
+4	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = np-02a
+# text = Hannibal Gisgonis uenit
+# regles = NP-2
+# note = génitif de filiation : nmod, pas flat:name
+1	Hannibal	Hannibal	PROPN	_	_	3	nsubj	_	_
+2	Gisgonis	Gisgo	PROPN	_	_	1	nmod	_	Proba=NP-2
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = np-02b
+# text = Marcus Marci filius uenit
+# regles = NP-2
+# note = Marcus Marci filius : filius appos, le génitif nmod de filius
+1	Marcus	Marcus	PROPN	_	_	4	nsubj	_	_
+2	Marci	Marcus	PROPN	_	_	3	nmod	_	Proba=NP-2
+3	filius	filius	NOUN	_	_	1	appos	_	Proba=NP-2
+4	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = np-03a
+# text = Forum Iulii uenit
+# regles = NP-3
+# note = nom propre à structure interne : Forum Iulii, Iulii nmod
+1	Forum	Forum	PROPN	_	_	3	obl:lmod	_	_
+2	Iulii	Julius	PROPN	_	_	1	nmod	_	Proba=NP-3
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = np-03b
+# text = Scipio Africanus uicit
+# regles = NP-3
+# paire = np-3
+# note = surnom écrit avec une majuscule : PROPN flat:name
+1	Scipio	Scipio	PROPN	_	_	3	nsubj	_	_
+2	Africanus	Africanus	PROPN	_	_	1	flat:name	_	Proba=NP-3:HDU
+3	uicit	vinco	VERB	_	_	0	root	_	_
+
+# sent_id = np-03c
+# text = Alexander magnus uicit
+# regles = NP-3
+# paire = np-3
+# note = adjectif en minuscule : amod
+1	Alexander	Alexander	PROPN	_	_	3	nsubj	_	_
+2	magnus	magnus	ADJ	_	_	1	amod	_	Proba=NP-3:HDU
+3	uicit	vinco	VERB	_	_	0	root	_	_
+
+# sent_id = np-04
+# text = Castorem Pollucemque colunt
+# regles = NP-4
+# note = deux personnes nommées à la suite : conj
+1	Castorem	Castor	PROPN	_	_	4	obj	_	_
+2-3	Pollucemque	_	_	_	_	_	_	_	_
+2	Pollucem	Pollux	PROPN	_	_	1	conj	_	Proba=NP-4
+3	que	que	CCONJ	_	_	2	cc	_	_
+4	colunt	colo	VERB	_	_	0	root	_	_
+
+# sent_id = np-05
+# text = M. Tullius dixit
+# regles = NP-5, LE-3, LEM-6
+# note = abréviation : forme écrite, lemme et traits du mot complet, Abbr=Yes
+1	M.	Marcus	PROPN	_	Abbr=Yes	3	nsubj	_	Proba=NP-5:HDULF,LE-3:LF,LEM-6:L
+2	Tullius	Tullius	PROPN	_	_	1	flat:name	_	_
+3	dixit	dico	VERB	_	_	0	root	_	_
+
+# sent_id = np-06a
+# text = Kalendis Ianuariis uenit
+# regles = NP-6, LS-3
+# note = date : le nom du jour obl:tmod, le mois amod
+1	Kalendis	Kalendae	PROPN	_	_	3	obl:tmod	_	Proba=NP-6,LS-3:L
+2	Ianuariis	Januarius	ADJ	_	_	1	amod	_	Proba=NP-6:HDU
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = np-06b
+# text = M. Messala M. Pisone consulibus uenit
+# regles = NP-6, ABS-1
+# note = date consulaire : ablatif absolu, consulibus tête, les consuls nsubj coordonnés
+1	M.	Marcus	PROPN	_	Abbr=Yes	5	nsubj	_	_
+2	Messala	Messalla	PROPN	_	_	1	flat:name	_	_
+3	M.	Marcus	PROPN	_	Abbr=Yes	1	conj	_	Proba=NP-6
+4	Pisone	Piso	PROPN	_	_	3	flat:name	_	_
+5	consulibus	consul	NOUN	_	_	6	advcl:abs	_	Proba=NP-6,ABS-1
+6	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = np-06c
+# text = a. d. III Kal. Apr. uenit
+# regles = NP-6, NUM-5, LE-3
+# note = a. d. III Kal. Apr. : diem obl:tmod, ante case, III amod, Kalendas nmod, Apriles amod de Kalendas
+1	a.	ante	ADP	_	Abbr=Yes	2	case	_	Proba=NP-6:HDUL
+2	d.	dies	NOUN	_	Abbr=Yes	6	obl:tmod	_	Proba=NP-6:HDUL
+3	III	III	NUM	_	NumForm=Roman|NumType=Ord	2	amod	_	NumValue=3|Proba=NP-6,NUM-5
+4	Kal.	Kalendae	PROPN	_	Abbr=Yes	2	nmod	_	Proba=NP-6
+5	Apr.	Aprilis	ADJ	_	Abbr=Yes	4	amod	_	Proba=NP-6
+6	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = imp-01
+# text = saluos sis licet
+# regles = IMP-1, LV-1
+# note = subjonctif sans subordonnant sujet de licet : csubj
+1	saluos	salvus	ADJ	_	_	2	xcomp	_	_
+2	sis	sum	AUX	_	Mood=Sub	3	csubj	_	Proba=IMP-1
+3	licet	licet	VERB	_	_	0	root	_	Proba=LV-1:L
+
+# sent_id = imp-02a
+# text = te oportet ire
+# regles = IMP-2, LV-1, IMP-1
+# note = te oportet ire : te nsubj de l'infinitif, l'infinitif csubj d'oportet
+1	te	tu	PRON	_	_	3	nsubj	_	Proba=IMP-2
+2	oportet	oportet	VERB	_	_	0	root	_	Proba=LV-1:L
+3	ire	eo	VERB	_	VerbForm=Inf	2	csubj	_	Proba=IMP-2,IMP-1
+
+# sent_id = imp-02b
+# text = licet mihi abire
+# regles = IMP-2, IMP-1
+# note = datif de licet : obl:arg
+1	licet	licet	VERB	_	_	0	root	_	_
+2	mihi	ego	PRON	_	Case=Dat	1	obl:arg	_	Proba=IMP-2
+3	abire	abeo	VERB	_	VerbForm=Inf	1	csubj	_	Proba=IMP-1
+
+# sent_id = imp-03a
+# text = me pudet stultitiae
+# regles = IMP-3, LV-1
+# note = verbe de sentiment : personne obj, cause au génitif obl:arg
+1	me	ego	PRON	_	Case=Acc	2	obj	_	Proba=IMP-3
+2	pudet	pudeo	VERB	_	_	0	root	_	Proba=LV-1:L
+3	stultitiae	stultitia	NOUN	_	Case=Gen	2	obl:arg	_	Proba=IMP-3
+
+# sent_id = imp-03b
+# text = hoc me piget
+# regles = IMP-3, LV-1
+# note = cause pronom neutre : nsubj
+1	hoc	hic	DET	_	_	3	nsubj	_	Proba=IMP-3
+2	me	ego	PRON	_	_	3	obj	_	_
+3	piget	pigeo	VERB	_	_	0	root	_	Proba=LV-1:L
+
+# sent_id = imp-04a
+# text = mea interest te uenire
+# regles = IMP-4
+# note = interest + possessif à l'ablatif féminin : obl:arg, DET
+1	mea	meus	DET	_	Case=Abl	2	obl:arg	_	Proba=IMP-4:HDU
+2	interest	intersum	VERB	_	_	0	root	_	_
+3	te	tu	PRON	_	_	4	nsubj	_	_
+4	uenire	venio	VERB	_	VerbForm=Inf	2	csubj	_	Proba=IMP-4
+
+# sent_id = imp-04b
+# text = aratoris interest
+# regles = IMP-4
+# note = personne au génitif : obl:arg
+1	aratoris	arator	NOUN	_	Case=Gen	2	obl:arg	_	Proba=IMP-4
+2	interest	intersum	VERB	_	_	0	root	_	_
+
+# sent_id = imp-05
+# text = pugnatum est acriter
+# regles = IMP-5
+# note = passif impersonnel : le participe tête, aux:pass, pas de sujet
+1	pugnatum	pugno	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	Proba=IMP-5
+2	est	sum	AUX	_	_	1	aux:pass	_	Proba=IMP-5
+3	acriter	acriter	ADV	_	_	1	advmod	_	_
+
+# sent_id = imp-05b
+# text = in urbem itur
+# regles = IMP-5
+# note = passif impersonnel à forme simple
+1	in	in	ADP	_	_	2	case	_	_
+2	urbem	urbs	NOUN	_	_	3	obl:lmod	_	_
+3	itur	eo	VERB	_	Voice=Pass	0	root	_	Proba=IMP-5
+
+# sent_id = imp-05c
+# text = mihi persuasum est
+# regles = IMP-5, OBQ-1
+# note = mihi persuasum est : le datif obl:arg
+1	mihi	ego	PRON	_	Case=Dat	2	obl:arg	_	Proba=IMP-5
+2	persuasum	persuadeo	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+3	est	sum	AUX	_	_	2	aux:pass	_	_
+
+# sent_id = imp-06
+# text = pluit
+# regles = IMP-6, LV-1
+# note = verbe météorologique : pas de sujet, pas d'expl
+1	pluit	pluo	VERB	_	_	0	root	_	Proba=IMP-6,LV-1:L
+
+# sent_id = imp-07a
+# text = se torquet
+# regles = IMP-7, MOD-5
+# note = réfléchi objet : PRON obj, Reflex=Yes, lemme sui
+1	se	sui	PRON	_	Reflex=Yes	2	obj	_	Proba=IMP-7:HDUFL,MOD-5
+2	torquet	torqueo	VERB	_	_	0	root	_	_
+
+# sent_id = imp-07b
+# text = inter se amant
+# regles = IMP-7
+# note = inter se « mutuellement » : obl
+1	inter	inter	ADP	_	_	2	case	_	_
+2	se	sui	PRON	_	Reflex=Yes	3	obl	_	Proba=IMP-7
+3	amant	amo	VERB	_	_	0	root	_	_
+
+# sent_id = imp-07c
+# text = sibi placet
+# regles = IMP-7, LP-2
+# note = sibi datif exigé : obl:arg
+1	sibi	sui	PRON	_	Case=Dat|Reflex=Yes	2	obl:arg	_	Proba=IMP-7:HDUL,LP-2:L
+2	placet	placeo	VERB	_	_	0	root	_	_
+
+# sent_id = qq-01a
+# text = gaudeo quod uenisti
+# regles = QQ-1, LV-1
+# note = quod après un verbe de sentiment : ccomp, quod SCONJ mark
+1	gaudeo	gaudeo	VERB	_	_	0	root	_	Proba=LV-1:L
+2	quod	quod	SCONJ	_	_	3	mark	_	Proba=QQ-1:HDU
+3	uenisti	venio	VERB	_	_	1	ccomp	_	Proba=QQ-1
+
+# sent_id = qq-01b
+# text = scio quia filius uenit
+# regles = QQ-1
+# note = latin tardif : scio quia, ccomp
+1	scio	scio	VERB	_	_	0	root	_	_
+2	quia	quia	SCONJ	_	_	4	mark	_	Proba=QQ-1:HDU
+3	filius	filius	NOUN	_	_	4	nsubj	_	_
+4	uenit	venio	VERB	_	_	1	ccomp	_	Proba=QQ-1
+
+# sent_id = qq-02a
+# text = accedit quod Caesar abest
+# regles = QQ-2
+# note = proposition en quod sujet : csubj
+1	accedit	accedo	VERB	_	_	0	root	_	_
+2	quod	quod	SCONJ	_	_	4	mark	_	_
+3	Caesar	Caesar	PROPN	_	_	4	nsubj	_	_
+4	abest	absum	VERB	_	_	1	csubj	_	Proba=QQ-2
+
+# sent_id = qq-02b
+# text = dicitur quod uenit
+# regles = QQ-2
+# note = après un verbe passif : csubj:pass
+1	dicitur	dico	VERB	_	Voice=Pass	0	root	_	_
+2	quod	quod	SCONJ	_	_	3	mark	_	_
+3	uenit	venio	VERB	_	_	1	csubj:pass	_	Proba=QQ-2
+
+# sent_id = qq-03
+# text = hoc leue est quod sum nocens
+# regles = QQ-3
+# note = hoc… quod : hoc garde sa fonction, la proposition acl de hoc
+1	hoc	hic	DET	_	_	2	nsubj	_	Proba=QQ-3
+2	leue	levis	ADJ	_	_	0	root	_	_
+3	est	sum	AUX	_	_	2	cop	_	_
+4	quod	quod	SCONJ	_	_	6	mark	_	_
+5	sum	sum	AUX	_	_	6	cop	_	_
+6	nocens	nocens	ADJ	_	_	1	acl	_	Proba=QQ-3
+
+# sent_id = qq-04a
+# text = laudo te quod uenisti
+# regles = QQ-4
+# note = quod causal : advcl
+1	laudo	laudo	VERB	_	_	0	root	_	_
+2	te	tu	PRON	_	_	1	obj	_	_
+3	quod	quod	SCONJ	_	_	4	mark	_	_
+4	uenisti	venio	VERB	_	_	1	advcl	_	Proba=QQ-4
+
+# sent_id = qq-04b
+# text = quod scribis, gaudeo
+# regles = QQ-4
+# note = quod de relation en tête de phrase : advcl du prédicat principal
+1	quod	quod	SCONJ	_	_	2	mark	_	_
+2	scribis	scribo	VERB	_	_	4	advcl	_	Proba=QQ-4
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	gaudeo	gaudeo	VERB	_	_	0	root	_	_
+
+# sent_id = qq-05a
+# text = non dubito quin ueniat
+# regles = QQ-5
+# note = quin après un verbe nié de doute : ccomp
+1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	_
+2	dubito	dubito	VERB	_	_	0	root	_	_
+3	quin	quin	SCONJ	_	_	4	mark	_	Proba=QQ-5:HDU
+4	ueniat	venio	VERB	_	Mood=Sub	2	ccomp	_	Proba=QQ-5
+
+# sent_id = qq-05b
+# text = nemo est quin sciat
+# regles = QQ-5
+# note = quin après un pronom nié : acl du pronom
+1	nemo	nemo	PRON	_	_	2	nsubj	_	_
+2	est	sum	AUX	_	_	0	root	_	_
+3	quin	quin	SCONJ	_	_	4	mark	_	_
+4	sciat	scio	VERB	_	Mood=Sub	1	acl	_	Proba=QQ-5
+
+# sent_id = qq-05c
+# text = numquam exit quin emat
+# regles = QQ-5
+# note = principale niée « sans que » : advcl
+1	numquam	numquam	ADV	_	_	2	advmod:tmod	_	_
+2	exit	exeo	VERB	_	_	0	root	_	_
+3	quin	quin	SCONJ	_	_	4	mark	_	_
+4	emat	emo	VERB	_	Mood=Sub	2	advcl	_	Proba=QQ-5
+
+# sent_id = qq-05d
+# text = quin uenis?
+# regles = QQ-5
+# note = quin « pourquoi ne… pas » : ADV advmod
+1	quin	quin	ADV	_	_	2	advmod	_	Proba=QQ-5:HDU
+2	uenis	venio	VERB	_	_	0	root	_	_
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = qq-06
+# text = librum quod scripsisti
+# regles = QQ-6, REL-3
+# paire = qq-6
+# note = quod avec une fonction dans sa proposition : pronom relatif
+1	librum	liber	NOUN	_	_	0	root	_	_
+2	quod	qui	PRON	_	_	3	obj	_	Proba=QQ-6:HDUL
+3	scripsisti	scribo	VERB	_	_	1	acl:relcl	_	_
+
+# sent_id = ex-01
+# text = cancer ater, is male olet
+# regles = EX-1, EX-6
+# note = thème suspendu repris par un pronom : dislocated, sans sous-type ; le pronom garde sa fonction
+1	cancer	cancer	NOUN	_	_	6	dislocated	_	Proba=EX-1
+2	ater	ater	ADJ	_	_	1	amod	_	_
+3	,	,	PUNCT	_	_	1	punct	_	Proba=EX-6
+4	is	is	DET	_	_	6	nsubj	_	Proba=EX-1
+5	male	male	ADV	_	_	6	advmod	_	_
+6	olet	oleo	VERB	_	_	0	root	_	_
+
+# sent_id = ex-02
+# text = de forma, nihil dico
+# regles = EX-2
+# note = constituant en tête avec préposition : obl, pas un thème
+1	de	de	ADP	_	_	2	case	_	_
+2	forma	forma	NOUN	_	_	5	obl	_	Proba=EX-2
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	nihil	nihil	PRON	_	_	5	obj	_	_
+5	dico	dico	VERB	_	_	0	root	_	_
+
+# sent_id = ex-03a
+# text = qui uenit, is laudem meretur
+# regles = EX-3, REL-1
+# note = relative antéposée reprise par un pronom : acl:relcl du pronom, pas dislocated
+1	qui	qui	PRON	_	_	2	nsubj	_	_
+2	uenit	venio	VERB	_	_	4	acl:relcl	_	Proba=EX-3
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	is	is	DET	_	_	6	nsubj	_	_
+5	laudem	laus	NOUN	_	_	6	obj	_	_
+6	meretur	mereor	VERB	_	_	0	root	_	_
+
+# sent_id = ex-03b
+# text = ubi fuit, ibi manet
+# regles = EX-3, CIR-3
+# note = relative reprise par un adverbe : dépend du prédicat principal, l'adverbe garde sa relation
+1	ubi	ubi	ADV	_	_	2	advmod:lmod	_	_
+2	fuit	sum	AUX	_	_	5	advcl:relcl	_	Proba=EX-3
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	ibi	ibi	ADV	_	_	5	advmod:lmod	_	Proba=EX-3
+5	manet	maneo	VERB	_	_	0	root	_	_
+
+# sent_id = ex-04
+# text = hanc dedi, urnam sacram
+# regles = EX-4
+# note = queue : appos du constituant qu'elle reprend, même pronom, pas dislocated
+1	hanc	hic	DET	_	_	2	obj	_	_
+2	dedi	do	VERB	_	_	0	root	_	_
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	urnam	urna	NOUN	_	_	1	appos	_	Proba=EX-4
+5	sacram	sacer	ADJ	_	_	4	amod	_	_
+
+# sent_id = ex-05
+# text = Caesar (nec quisquam alius affuit) uicit
+# regles = EX-5, EX-6, LG-3
+# note = parenthèse : parataxis du prédicat hôte ; parenthèses appariées sur la tête de la parenthèse
+1	Caesar	Caesar	PROPN	_	_	8	nsubj	_	_
+2	(	(	PUNCT	_	_	6	punct	_	Proba=EX-6
+3	nec	neque	CCONJ	_	_	6	cc	_	_
+4	quisquam	quisquam	PRON	_	_	6	nsubj	_	_
+5	alius	alius	DET	_	_	4	det	_	_
+6	affuit	adsum	VERB	_	_	8	parataxis	_	Proba=EX-5,LG-3:L
+7	)	)	PUNCT	_	_	6	punct	_	Proba=EX-6
+8	uicit	vinco	VERB	_	_	0	root	_	_
+
+# sent_id = ex-06
+# text = Caesar uenit.
+# regles = EX-6
+# note = signe final rattaché à la racine
+1	Caesar	Caesar	PROPN	_	_	2	nsubj	_	_
+2	uenit	venio	VERB	_	_	0	root	_	_
+3	.	.	PUNCT	_	_	2	punct	_	Proba=EX-6:HDUL
+
+# sent_id = ex-07a
+# text = uenit; abiit.
+# regles = EX-7, EX-6
+# note = principales coordonnées : la racine est le premier conjoint ; le point-virgule ne coupe pas la phrase
+1	uenit	venio	VERB	_	_	0	root	_	Proba=EX-7
+2	;	;	PUNCT	_	_	3	punct	_	_
+3	abiit	abeo	VERB	_	_	1	conj	_	Proba=EX-7
+4	.	.	PUNCT	_	_	1	punct	_	Proba=EX-6
+
+# sent_id = ex-08
+# text = Caesar [...]us [--] uenit
+# regles = EX-8, LE-8
+# note = mot mutilé : X en dep du prédicat ; signe de lacune PUNCT punct
+1	Caesar	Caesar	PROPN	_	_	4	nsubj	_	_
+2	[...]us	_	X	_	_	4	dep	_	Doute=lacune|Proba=EX-8:HDU,LE-8:ULM
+3	[--]	[--]	PUNCT	_	_	4	punct	_	Proba=EX-8:HDU
+4	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = ex-09
+# text = uen uenit
+# regles = EX-9
+# note = faux départ conservé par l'édition : reparandum de la forme qui le remplace
+1	uen	venio	VERB	_	_	2	reparandum	_	Proba=EX-9
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = fix-01a
+# text = quam ob rem abiit
+# regles = FIX-1, FIX-2, INT-1
+# note = quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod)
+1	quam	qui	PRON	_	_	4	advmod	_	Proba=FIX-2
+2	ob	ob	ADP	_	_	1	fixed	_	Proba=FIX-1,FIX-2
+3	rem	res	NOUN	_	_	1	fixed	_	Proba=FIX-1,FIX-2
+4	abiit	abeo	VERB	_	_	0	root	_	_
+
+# sent_id = fix-01b
+# text = nihilo minus uenit
+# regles = FIX-2, LP-8
+# note = nihilo minus en deux mots : fixed
+1	nihilo	nihilum	NOUN	_	_	3	advmod	_	Proba=FIX-2,LP-8:L
+2	minus	parum	ADV	_	_	1	fixed	_	Proba=FIX-2
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = fix-01c
+# text = uerbi gratia dico
+# regles = FIX-2
+# note = uerbi gratia : fixed
+1	uerbi	verbum	NOUN	_	_	3	advmod	_	Proba=FIX-2
+2	gratia	gratia	NOUN	_	_	1	fixed	_	Proba=FIX-2
+3	dico	dico	VERB	_	_	0	root	_	_
+
+# sent_id = fix-02
+# text = de sub terra exiit
+# regles = FIX-2
+# note = double préposition tardive : la première tête et case, la seconde fixed
+1	de	de	ADP	_	_	3	case	_	Proba=FIX-2
+2	sub	sub	ADP	_	_	1	fixed	_	Proba=FIX-2
+3	terra	terra	NOUN	_	_	4	obl:lmod	_	_
+4	exiit	exeo	VERB	_	_	0	root	_	_
+
+# sent_id = fix-03a
+# text = res publica floret
+# regles = FIX-3, SEG-7
+# note = res publica : analyse ordinaire, publica amod, deux lemmes
+1	res	res	NOUN	_	_	3	nsubj	_	_
+2	publica	publicus	ADJ	_	_	1	amod	_	Proba=FIX-3,SEG-7:L
+3	floret	floreo	VERB	_	_	0	root	_	_
+
+# sent_id = fix-03b
+# text = ita egit ut omnes laudarent
+# regles = FIX-3, CIR-4
+# note = ita ut : ita advmod du prédicat principal, ut mark de sa proposition
+1	ita	ita	ADV	_	_	2	advmod	_	Proba=FIX-3
+2	egit	ago	VERB	_	_	0	root	_	_
+3	ut	ut	SCONJ	_	_	4	mark	_	Proba=FIX-3
+4	omnes	omnis	DET	_	_	5	nsubj	_	_
+5	laudarent	laudo	VERB	_	Mood=Sub	2	advcl	_	_
+
+# sent_id = fix-03c
+# text = una cum amicis uenit
+# regles = FIX-3, LA-3
+# note = una cum : una ADV advmod du nom régi par cum
+1	una	una	ADV	_	_	3	advmod	_	Proba=FIX-3:HDU,LA-3:L
+2	cum	cum	ADP	_	_	3	case	_	_
+3	amicis	amicus	NOUN	_	_	4	obl	_	_
+4	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = fix-03d
+# text = sicut et nos ita faciunt
+# regles = FIX-3, FOC-2, LP-2
+# note = sicut et : et « aussi » ADV advmod:emph du mot qui suit
+1	sicut	sicut	SCONJ	_	_	3	mark	_	_
+2	et	et	ADV	_	_	3	advmod:emph	_	Proba=FIX-3:HDU,FOC-2:U
+3	nos	nos	PRON	_	_	5	advcl:cmp	_	Proba=LP-2:L
+4	ita	ita	ADV	_	_	5	advmod	_	_
+5	faciunt	facio	VERB	_	_	0	root	_	_
+
+# sent_id = fix-04
+# text = quod si uenerit, gaudebo
+# regles = FIX-4
+# note = quod si en tête de phrase : quod PART discourse du prédicat principal
+1	quod	quod	PART	_	_	5	discourse	_	Proba=FIX-4:HDUL
+2	si	si	SCONJ	_	_	3	mark	_	_
+3	uenerit	venio	VERB	_	_	5	advcl	_	_
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	gaudebo	gaudeo	VERB	_	_	0	root	_	_
+
+# sent_id = fix-05a
+# text = Petrus qui supra subscripsit
+# regles = FIX-5, ELL-1
+# note = qui supra : relative sans verbe, qui tête, supra orphan, le groupe acl:relcl
+1	Petrus	Petrus	PROPN	_	_	4	nsubj	_	_
+2	qui	qui	PRON	_	_	1	acl:relcl	_	Proba=FIX-5
+3	supra	supra	ADV	_	_	2	orphan	_	Proba=FIX-5
+4	subscripsit	subscribo	VERB	_	_	0	root	_	_
+
+# sent_id = fix-05b
+# text = locus supra dictus uenditur
+# regles = FIX-5
+# note = supra dictus : le participe acl du nom, l'adverbe advmod du participe
+1	locus	locus	NOUN	_	_	4	nsubj	_	_
+2	supra	supra	ADV	_	_	3	advmod	_	Proba=FIX-5
+3	dictus	dico	VERB	_	VerbForm=Part|Voice=Pass	1	acl	_	Proba=FIX-5
+4	uenditur	vendo	VERB	_	Voice=Pass	0	root	_	_
+
+# sent_id = sup-01
+# text = salutatum uenit
+# regles = SUP-1, SUP-2, LV-5
+# note = supin en -um après un verbe de mouvement : VERB VerbForm=Sup Case=Acc, advcl
+1	salutatum	saluto	VERB	_	VerbForm=Sup|Case=Acc	2	advcl	_	Proba=SUP-1:ULF,SUP-2,LV-5:L
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = sup-02
+# text = legatos mittunt auxilium rogatum
+# regles = SUP-2, LS-6
+# note = les compléments du supin dépendent de lui
+1	legatos	legatus	NOUN	_	_	2	nsubj	_	Proba=LS-6:UL
+2	mittunt	mitto	VERB	_	_	0	root	_	_
+3	auxilium	auxilium	NOUN	_	_	4	obj	_	Proba=SUP-2
+4	rogatum	rogo	VERB	_	VerbForm=Sup|Case=Acc	2	advcl	_	Proba=SUP-2
+
+# sent_id = sup-03
+# text = facile dictu est
+# regles = SUP-3, SUP-1
+# note = supin en -u d'un adjectif d'évaluation : advcl de l'adjectif
+1	facile	facilis	ADJ	_	_	0	root	_	_
+2	dictu	dico	VERB	_	VerbForm=Sup|Case=Abl	1	advcl	_	Proba=SUP-3,SUP-1:UF
+3	est	sum	AUX	_	_	1	cop	_	_
+
+# sent_id = sup-04
+# text = puto urbem captum iri
+# regles = SUP-4, LV-9
+# note = infinitif futur passif : iri tête VERB, le supin advcl de iri, l'accusatif obj du supin
+1	puto	puto	VERB	_	_	0	root	_	_
+2	urbem	urbs	NOUN	_	_	3	obj	_	Proba=SUP-4
+3	captum	capio	VERB	_	VerbForm=Sup|Case=Acc	4	advcl	_	Proba=SUP-4
+4	iri	eo	VERB	_	VerbForm=Inf|Voice=Pass	1	ccomp	_	Proba=SUP-4:HDUL,LV-9:L
+
+# sent_id = sup-05
+# text = maior natu est
+# regles = SUP-5, LV-5, LS-7
+# note = forme en -u à fonction de nom : NOUN sous son propre lemme
+1	maior	magnus	ADJ	_	Degree=Cmp	0	root	_	_
+2	natu	natus	NOUN	_	_	1	obl	_	Proba=SUP-5:UL,LV-5:UL,LS-7:UL
+3	est	sum	AUX	_	_	1	cop	_	_
+
+# sent_id = foc-01
+# text = etiam pueri uenerunt
+# regles = FOC-1, FOC-3, FOC-2
+# note = etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)
+1	etiam	etiam	ADV	_	_	2	advmod:emph	_	Proba=FOC-1,FOC-3,FOC-2:U
+2	pueri	puer	NOUN	_	_	3	nsubj	_	_
+3	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = foc-01b
+# text = tantum tres uenerunt
+# regles = FOC-1, FOC-3, LA-3
+# note = particule exclusive tantum : advmod:emph (FOC-1, en attente)
+1	tantum	tantum	ADV	_	_	2	advmod:emph	_	Proba=FOC-1,FOC-3,LA-3:L
+2	tres	tres	NUM	_	_	3	nsubj	_	_
+3	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = foc-02
+# text = ego quoque uenio
+# regles = FOC-2, FOC-3, SEG-1, LI-4
+# note = quoque PART, suit sa portée
+1	ego	ego	PRON	_	_	3	nsubj	_	_
+2	quoque	quoque	PART	_	_	1	advmod:emph	_	Proba=FOC-2:HDU,FOC-3,SEG-1:S,LI-4:L
+3	uenio	venio	VERB	_	_	0	root	_	_
+
+# sent_id = foc-03
+# text = etiam si pluet, ueniam
+# regles = FOC-3
+# note = etiam si : la particule dépend du prédicat de la subordonnée
+1	etiam	etiam	ADV	_	_	3	advmod:emph	_	Proba=FOC-3
+2	si	si	SCONJ	_	_	3	mark	_	_
+3	pluet	pluo	VERB	_	_	5	advcl	_	_
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	ueniam	venio	VERB	_	_	0	root	_	_
+
+# sent_id = foc-04a
+# text = modo uenit
+# regles = FOC-4
+# note = modo « tout à l'heure » : advmod:tmod
+1	modo	modo	ADV	_	_	2	advmod:tmod	_	Proba=FOC-4:HDU
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = foc-04b
+# text = hoc modo fecit
+# regles = FOC-4
+# note = modo nom : NOUN obl
+1	hoc	hic	DET	_	_	2	det	_	_
+2	modo	modus	NOUN	_	_	3	obl	_	Proba=FOC-4:HDUL
+3	fecit	facio	VERB	_	_	0	root	_	_
+
+# sent_id = foc-04c
+# text = ueniam modo liceat
+# regles = FOC-4
+# note = modo « pourvu que » : SCONJ mark
+1	ueniam	venio	VERB	_	_	0	root	_	_
+2	modo	modo	SCONJ	_	_	3	mark	_	Proba=FOC-4:HDU
+3	liceat	licet	VERB	_	Mood=Sub	1	advcl	_	_
+
+# sent_id = foc-04d
+# text = tantum pecuniae habet
+# regles = FOC-4, DET-1
+# note = tantum déterminant : DET
+1	tantum	tantus	DET	_	_	3	obj	_	Proba=FOC-4:UL
+2	pecuniae	pecunia	NOUN	_	_	1	nmod	_	_
+3	habet	habeo	VERB	_	_	0	root	_	_
+
+# sent_id = foc-04e
+# text = maxime utilis est
+# regles = FOC-4, LJ-3, LA-4
+# note = maxime adverbe de degré : advmod
+1	maxime	magnopere	ADV	_	_	2	advmod	_	Proba=FOC-4,LA-4:L
+2	utilis	utilis	ADJ	_	_	0	root	_	_
+3	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = foc-04f
+# text = modo ridet, modo flet
+# regles = FOC-4
+# note = modo… modo : chacun advmod:tmod de son prédicat
+1	modo	modo	ADV	_	_	2	advmod:tmod	_	Proba=FOC-4
+2	ridet	rideo	VERB	_	_	0	root	_	_
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	modo	modo	ADV	_	_	5	advmod:tmod	_	Proba=FOC-4
+5	flet	fleo	VERB	_	_	2	conj	_	_
+
+# sent_id = lem-01
+# text = iuuenis uenit Pompeium
+# regles = LEM-1, LX-3, LG-2, LR-1
+# note = lemme : vedette sans quantités, v et j consonantiques, minuscule sauf nom propre
+1	iuuenis	juvenis	NOUN	_	_	2	nsubj	_	Proba=LEM-1:L,LX-3:L,LG-2:L
+2	uenit	venio	VERB	_	_	0	root	_	Proba=LEM-1:L
+3	Pompeium	Pompeius	PROPN	_	_	2	obj	_	Proba=LX-3:L,LR-1:L
+
+# sent_id = lem-03a
+# text = Germani pugnant
+# regles = LEM-3, LS-4, LR-3
+# note = peuple : lemme au singulier
+1	Germani	Germanus	PROPN	_	_	2	nsubj	_	Proba=LEM-3:L,LS-4:L,LR-3:L
+2	pugnant	pugno	VERB	_	_	0	root	_	_
+
+# sent_id = lem-03b
+# text = Didonem amauit Iulia
+# regles = LEM-3, LR-2
+# note = nom propre grec : nominatif de sa propre déclinaison ; nom de femme : son propre lemme
+1	Didonem	Dido	PROPN	_	_	2	obj	_	Proba=LEM-3:L,LR-2:L
+2	amauit	amo	VERB	_	_	0	root	_	_
+3	Iulia	Julia	PROPN	_	_	2	nsubj	_	Proba=LEM-3:L,LR-2:L
+
+# sent_id = lem-07
+# text = rosae florebant
+# regles = LEM-7, LEM-8, LEM-9, LS-1
+# note = traits : inventaire et valeurs de LEM-7 ; temps et aspect selon LEM-8
+1	rosae	rosa	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	2	nsubj	_	Proba=LEM-7:F,LS-1:L
+2	florebant	floreo	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Proba=LEM-7:F,LEM-8:F
+
+# sent_id = lem-08
+# text = uenerat cum uenero
+# regles = LEM-8
+# note = plus-que-parfait et futur antérieur
+1	uenerat	venio	VERB	_	Aspect=Perf|Mood=Ind|Tense=Pqp|VerbForm=Fin	0	root	_	Proba=LEM-8:F
+2	cum	cum	SCONJ	_	_	3	mark	_	_
+3	uenero	venio	VERB	_	Aspect=Perf|Mood=Ind|Tense=Fut|VerbForm=Fin	1	advcl	_	Proba=LEM-8:F
+
+# sent_id = lem-09
+# text = sequens eum sequitur
+# regles = LEM-9, LV-8, LV-1
+# note = déponent : Voice=Pass aux formes passives, Voice=Act au participe présent ; lemme passif
+1	sequens	sequor	VERB	_	VerbForm=Part|Voice=Act|Aspect=Imp	3	advcl:pred	_	Proba=LEM-9:FL,LV-8:L,LV-1:L
+2	eum	is	DET	_	_	3	obj	_	_
+3	sequitur	sequor	VERB	_	Voice=Pass	0	root	_	Proba=LEM-9:FL
+
+# sent_id = cn-01
+# text = nuntius te quaestorem factum uenit
+# regles = CN-1, ACI-1
+# note = infinitive complément d'un nom : acl ; l'accusatif reste nsubj
+1	nuntius	nuntius	NOUN	_	_	5	nsubj	_	_
+2	te	tu	PRON	_	_	4	nsubj	_	Proba=CN-1
+3	quaestorem	quaestor	NOUN	_	_	4	xcomp	_	_
+4	factum	facio	VERB	_	VerbForm=Part|Voice=Pass	1	acl	_	Proba=CN-1
+5	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = cn-02a
+# text = paratus pugnare est
+# regles = CN-2
+# paire = cn-2
+# note = infinitif sans sujet propre d'un adjectif : xcomp
+1	paratus	paratus	ADJ	_	_	0	root	_	_
+2	pugnare	pugno	VERB	_	VerbForm=Inf	1	xcomp	_	Proba=CN-2
+3	est	sum	AUX	_	_	1	cop	_	_
+
+# sent_id = cn-02b
+# text = dignus est ut laudetur
+# regles = CN-2
+# paire = cn-2
+# note = proposition avec subordonnant complément d'un adjectif : ccomp
+1	dignus	dignus	ADJ	_	_	0	root	_	_
+2	est	sum	AUX	_	_	1	cop	_	_
+3	ut	ut	SCONJ	_	_	4	mark	_	_
+4	laudetur	laudo	VERB	_	Mood=Sub|Voice=Pass	1	ccomp	_	Proba=CN-2
+
+# sent_id = cn-03
+# text = dignus est qui imperet
+# regles = CN-3, REL-2
+# note = relative sans antécédent complément d'un adjectif : ccomp:relcl
+1	dignus	dignus	ADJ	_	_	0	root	_	_
+2	est	sum	AUX	_	_	1	cop	_	_
+3	qui	qui	PRON	_	_	4	nsubj	_	Proba=CN-3
+4	imperet	impero	VERB	_	Mood=Sub	1	ccomp:relcl	_	Proba=CN-3,REL-2
+
+# sent_id = cn-04
+# text = tempus est abire
+# regles = CN-4
+# note = nom prédicat de sum, proposition sujet : csubj
+1	tempus	tempus	NOUN	_	_	0	root	_	_
+2	est	sum	AUX	_	_	1	cop	_	_
+3	abire	abeo	VERB	_	VerbForm=Inf	1	csubj	_	Proba=CN-4
+
+# sent_id = cn-05
+# text = satis ad uiuendum habet
+# regles = CN-5
+# note = proposition qui complète un adverbe : advcl
+1	satis	satis	ADV	_	_	4	obj	_	_
+2	ad	ad	ADP	_	_	3	mark	_	_
+3	uiuendum	vivo	VERB	_	VerbForm=Ger	1	advcl	_	Proba=CN-5
+4	habet	habeo	VERB	_	_	0	root	_	_
+
+# sent_id = mod-01a
+# text = utinam ueniat
+# regles = MOD-1
+# note = utinam : ADV advmod du prédicat, la proposition racine
+1	utinam	utinam	ADV	_	_	2	advmod	_	Proba=MOD-1:HDU
+2	ueniat	venio	VERB	_	Mood=Sub	0	root	_	Proba=MOD-1
+
+# sent_id = mod-01b
+# text = o si ueniat
+# regles = MOD-1, CIR-7
+# note = o si + subjonctif : si mark, la proposition reste racine
+1	o	o	INTJ	_	_	3	discourse	_	_
+2	si	si	SCONJ	_	_	3	mark	_	Proba=MOD-1:HDU
+3	ueniat	venio	VERB	_	Mood=Sub	0	root	_	Proba=MOD-1
+
+# sent_id = mod-02
+# text = dic, sodes
+# regles = MOD-2, SEG-4
+# note = sodes formule de politesse : ADV discourse (VOC-6 dit parataxis:reporting : conflit signalé)
+1	dic	dico	VERB	_	Mood=Imp	0	root	_	_
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	sodes	sodes	ADV	_	_	1	discourse	_	Proba=MOD-2:HDUL,SEG-4:SL
+
+# sent_id = mod-03a
+# text = fac uenias
+# regles = MOD-3
+# note = fac + subjonctif sans subordonnant : ccomp
+1	fac	facio	VERB	_	Mood=Imp	0	root	_	_
+2	uenias	venio	VERB	_	Mood=Sub	1	ccomp	_	Proba=MOD-3
+
+# sent_id = mod-03b
+# text = uelim scribas
+# regles = MOD-3
+1	uelim	volo	VERB	_	Mood=Sub	0	root	_	_
+2	scribas	scribo	VERB	_	Mood=Sub	1	ccomp	_	Proba=MOD-3
+
+# sent_id = mod-05a
+# text = puer lauatur
+# regles = MOD-5
+# note = voix moyenne : Voice=Pass, sujet nsubj:pass
+1	puer	puer	NOUN	_	_	2	nsubj:pass	_	Proba=MOD-5
+2	lauatur	lavo	VERB	_	Voice=Pass	0	root	_	Proba=MOD-5:F
+
+# sent_id = mod-05b
+# text = se mouet
+# regles = MOD-5
+# note = verbe actif + se : se obj
+1	se	sui	PRON	_	Reflex=Yes	2	obj	_	Proba=MOD-5
+2	mouet	moveo	VERB	_	_	0	root	_	_
+
+# sent_id = mod-06
+# text = eamus
+# regles = MOD-6
+# note = subjonctif d'exhortation : racine, Mood=Sub
+1	eamus	eo	VERB	_	Mood=Sub	0	root	_	Proba=MOD-6:HDF
+
+# sent_id = ord-02
+# text = magnum nobis attulit dolorem
+# regles = ORD-2, LG-3, LV-6
+# note = hyperbate : le mot dépend de sa tête grammaticale, arbre non projectif
+1	magnum	magnus	ADJ	_	_	4	amod	_	Proba=ORD-2
+2	nobis	nos	PRON	_	_	3	obl	_	_
+3	attulit	affero	VERB	_	_	0	root	_	Proba=LG-3:L,LV-6:L
+4	dolorem	dolor	NOUN	_	_	3	obj	_	_
+
+# sent_id = ord-03
+# text = Gallos uicit et Belgas
+# regles = ORD-3
+# note = conjoint disjoint : conj du premier conjoint, cc du second
+1	Gallos	Gallus	PROPN	_	_	2	obj	_	_
+2	uicit	vinco	VERB	_	_	0	root	_	_
+3	et	et	CCONJ	_	_	4	cc	_	Proba=ORD-3
+4	Belgas	Belga	PROPN	_	_	1	conj	_	Proba=ORD-3
+
+# sent_id = ord-04
+# text = inter enim iecta est
+# regles = ORD-4, SEG-6
+# note = tmèse : le préverbe isolé ADV advmod, lemmatisé sous sa forme ; le verbe garde le lemme de sa forme
+1	inter	inter	ADV	_	_	3	advmod	_	Proba=ORD-4:HDUL,SEG-6:L
+2	enim	enim	PART	_	_	3	discourse	_	_
+3	iecta	jacio	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	Proba=ORD-4:L
+4	est	sum	AUX	_	_	3	aux:pass	_	_
+
+# sent_id = ord-04b
+# text = per mihi gratum est
+# regles = ORD-4, SEG-6
+# note = per intensif séparé : ADV advmod de l'adjectif
+1	per	per	ADV	_	_	3	advmod	_	Proba=ORD-4:HDUL,SEG-6:L
+2	mihi	ego	PRON	_	_	3	obl	_	_
+3	gratum	gratus	ADJ	_	_	0	root	_	_
+4	est	sum	AUX	_	_	3	cop	_	_
+
+# sent_id = ord-05
+# text = quae me cumque uocant
+# regles = ORD-5, SEG-6
+# note = -cumque séparé : PART fixed du pronom, seule exception à la contiguïté
+1	quae	qui	PRON	_	_	4	nsubj	_	_
+2	me	ego	PRON	_	_	4	obj	_	_
+3	cumque	cumque	PART	_	_	1	fixed	_	Proba=ORD-5:HDUL,SEG-6:L
+4	uocant	voco	VERB	_	_	0	root	_	_
+
+# sent_id = co-09a
+# text = bellum indixit aut intulit
+# regles = CO-9, CO-4, LV-3
+# note = argument partagé : arbre de base CO-4, DEPS avec la relation à chaque conjoint
+1	bellum	bellum	NOUN	_	_	2	obj	2:obj|4:obj	Proba=CO-9:HDE,CO-4
+2	indixit	indico	VERB	_	_	0	root	0:root	Proba=CO-9:E
+3	aut	aut	CCONJ	_	_	4	cc	4:cc	_
+4	intulit	infero	VERB	_	_	2	conj	2:conj	Proba=LV-3:L
+
+# sent_id = co-09b
+# text = accepit panem et benedixit
+# regles = CO-9
+# note = partage douteux : pas de propagation, Doute=partage
+1	accepit	accipio	VERB	_	_	0	root	_	_
+2	panem	panis	NOUN	_	_	1	obj	_	Doute=partage|Proba=CO-9:HDM
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	benedixit	benedico	VERB	_	_	1	conj	_	_
+
+# sent_id = co-04c
+# text = nutrit et fouet eam
+# regles = CO-4
+# note = dépendant commun placé après le dernier conjoint : il dépend du premier
+1	nutrit	nutrio	VERB	_	_	0	root	_	_
+2	et	et	CCONJ	_	_	3	cc	_	_
+3	fouet	foveo	VERB	_	_	1	conj	_	_
+4	eam	is	DET	_	_	1	obj	_	Proba=CO-4
+
+# sent_id = lx-06
+# text = tulit
+# regles = LX-6
+# note = un paradigme, un lemme : formes supplétives, archaïques, syncopées
+1	tulit	fero	VERB	_	_	0	root	_	Proba=LX-6:L
+
+# sent_id = lx-06c
+# text = amasti
+# regles = LX-6
+1	amasti	amo	VERB	_	_	0	root	_	Proba=LX-6:L
+
+# sent_id = lx-06b
+# text = utinam saluos siet
+# regles = LX-6
+# note = forme archaïque de sum
+1	utinam	utinam	ADV	_	_	2	advmod	_	_
+2	saluos	salvus	ADJ	_	_	0	root	_	_
+3	siet	sum	AUX	_	Mood=Sub	2	cop	_	Proba=LX-6:L
+
+# sent_id = lx-08
+# text = quidditas quaeritur
+# regles = LX-8, LE-6
+# note = mot nouveau hors Vocabularium : forme de citation reconstruite, Doute=lemme_hors_vocabularium
+1	quidditas	quidditas	NOUN	_	_	2	nsubj	_	Doute=lemme_hors_vocabularium|Proba=LX-8:LM,LE-6:LM
+2	quaeritur	quaero	VERB	_	Voice=Pass	0	root	_	_
+
+# sent_id = lx-08b
+# text = scabini iudicant
+# regles = LX-8, LE-6, LG-2
+# note = nom au pluriel ramené au nominatif singulier reconstruit
+1	scabini	scabinus	NOUN	_	_	2	nsubj	_	Doute=lemme_hors_vocabularium|Proba=LX-8:LM,LE-6:LM
+2	iudicant	judico	VERB	_	_	0	root	_	Proba=LG-2:L
+
+# sent_id = lg-01
+# text = expectat
+# regles = LG-1, LG-4
+# note = graphie hors Vocabularium ramenée à la vedette par une équivalence (exs- / ex-)
+1	expectat	exspecto	VERB	_	_	0	root	_	Proba=LG-1:L,LG-4:L
+
+# sent_id = lg-04b
+# text = exul errat
+# regles = LG-4
+1	exul	exsul	NOUN	_	_	2	nsubj	_	Proba=LG-4:L
+2	errat	erro	VERB	_	_	0	root	_	_
+
+# sent_id = lg-05
+# text = celum intelligo
+# regles = LG-5, LG-7
+# note = e pour ae, i pour e : vedette du Vocabularium
+1	celum	caelum	NOUN	_	_	2	obj	_	Proba=LG-5:L,LG-7:L
+2	intelligo	intellego	VERB	_	_	0	root	_	Proba=LG-5:L
+
+# sent_id = lg-05b
+# text = pena manet
+# regles = LG-5
+# note = oe / e
+1	pena	poena	NOUN	_	_	2	nsubj	_	Proba=LG-5:L
+2	manet	maneo	VERB	_	_	0	root	_	_
+
+# sent_id = lg-06
+# text = litera legit nuncius
+# regles = LG-6
+# note = consonne simple / double ; ci / ti
+1	litera	littera	NOUN	_	_	2	obj	_	Proba=LG-6:L
+2	legit	lego	VERB	_	_	0	root	_	_
+3	nuncius	nuntius	NOUN	_	_	2	nsubj	_	Proba=LG-6:L
+
+# sent_id = lg-07
+# text = da michi panem
+# regles = LG-7, LE-5
+# note = graphie médiévale ch / h
+1	da	do	VERB	_	Mood=Imp	0	root	_	_
+2	michi	ego	PRON	_	Case=Dat	1	obl:arg	_	Proba=LG-7:L,LE-5:L
+3	panem	panis	NOUN	_	_	1	obj	_	_
+
+# sent_id = lg-08
+# text = Puer uenít
+# regles = LG-8
+# note = majuscule d'initiale de phrase et diacritiques ignorés
+1	Puer	puer	NOUN	_	_	2	nsubj	_	Proba=LG-8:L
+2	uenít	venio	VERB	_	_	0	root	_	Proba=LG-8:L
+
+# sent_id = lg-09
+# text = Caesar uenti
+# regles = LG-9
+# note = faute évidente de l'édition : lemme du mot juste, Typo=Yes, CorrectForm=
+1	Caesar	Caesar	PROPN	_	_	2	nsubj	_	_
+2	uenti	venio	VERB	_	Typo=Yes	0	root	_	CorrectForm=uenit|Proba=LG-9:LFM
+
+# sent_id = lg-10
+# text = conditio urbis antiqua est
+# regles = LG-10
+# note = deux graphies que le Vocabularium distingue restent deux lemmes
+1	conditio	conditio	NOUN	_	_	3	nsubj	_	Proba=LG-10:L
+2	urbis	urbs	NOUN	_	_	1	nmod	_	_
+3	antiqua	antiquus	ADJ	_	_	0	root	_	_
+4	est	sum	AUX	_	_	3	cop	_	_
+
+# sent_id = lg-10b
+# text = condicio dura est
+# regles = LG-10
+1	condicio	condicio	NOUN	_	_	3	nsubj	_	Proba=LG-10:L
+2	dura	durus	ADJ	_	_	3	amod	_	_
+3	est	sum	AUX	_	_	0	root	_	_
+
+# sent_id = lg-10c
+# text = ora patet
+# regles = LG-10, LH-1
+# note = ora « rivage » ≠ hora
+1	ora	ora	NOUN	_	_	2	nsubj	_	Proba=LG-10:L,LH-1:L
+2	patet	pateo	VERB	_	_	0	root	_	_
+
+# sent_id = lh-01
+# text = cum amico uenit
+# regles = LH-1, LI-3
+# note = homonymes : LEMMA sans numéro, cum préposition et cum conjonction ont le même lemme
+1	cum	cum	ADP	_	_	2	case	_	Proba=LH-1:L,LI-3:LU
+2	amico	amicus	NOUN	_	_	3	obl	_	_
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = lh-01b
+# text = cum uenisset, discessit
+# regles = LI-3, LH-1
+1	cum	cum	SCONJ	_	_	2	mark	_	Proba=LI-3:LU,LH-1:L
+2	uenisset	venio	VERB	_	Mood=Sub	4	advcl	_	_
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	discessit	discedo	VERB	_	_	0	root	_	_
+
+# sent_id = lh-02
+# text = labitur
+# regles = LH-2
+# note = labor verbe / labor nom : la catégorie départage
+1	labitur	labor	VERB	_	_	0	root	_	Proba=LH-2:LU
+
+# sent_id = lh-02b
+# text = labor uincit
+# regles = LH-2
+1	labor	labor	NOUN	_	_	2	nsubj	_	Proba=LH-2:LU
+2	uincit	vinco	VERB	_	_	0	root	_	_
+
+# sent_id = lh-03
+# text = ossa iacent
+# regles = LH-3
+# note = la flexion départage : ossa ⇒ os, ossis ; ore ⇒ os, oris
+1	ossa	os	NOUN	_	_	2	nsubj	_	Proba=LH-3:L
+2	iacent	jaceo	VERB	_	_	0	root	_	_
+
+# sent_id = lh-03b
+# text = ore loquitur
+# regles = LH-3
+1	ore	os	NOUN	_	_	2	obl	_	Proba=LH-3:L
+2	loquitur	loquor	VERB	_	_	0	root	_	_
+
+# sent_id = lh-04
+# text = puer malum edit
+# regles = LH-4, LV-7
+# note = le sens départage malum « pomme » et malum « mal » ; même LEMMA
+1	puer	puer	NOUN	_	_	3	nsubj	_	_
+2	malum	malum	NOUN	_	_	3	obj	_	Proba=LH-4:LU
+3	edit	edo	VERB	_	_	0	root	_	Proba=LV-7:L
+
+# sent_id = lh-06
+# text = legat
+# regles = LH-6
+# note = fragment indécidable : homonyme de plus bas numéro, Doute=homonyme
+1	legat	lego	VERB	_	_	0	root	_	Doute=homonyme|Proba=LH-6:LM
+
+# sent_id = le-01
+# text = dicitur λόγος
+# regles = LE-1
+# note = mot en alphabet grec : forme pour lemme, X, Foreign=Yes
+1	dicitur	dico	VERB	_	Voice=Pass	0	root	_	_
+2	λόγος	λόγος	X	_	Foreign=Yes	1	nsubj:pass	_	Proba=LE-1:ULF
+
+# sent_id = le-01b
+# text = theos dicitur
+# regles = LE-1
+# note = mot grec translittéré absent du Vocabularium : forme du texte, X, Foreign=Yes
+1	theos	theos	X	_	Foreign=Yes	2	nsubj:pass	_	Proba=LE-1:ULF
+2	dicitur	dico	VERB	_	Voice=Pass	0	root	_	_
+
+# sent_id = le-02
+# text = ly homo currit
+# regles = LE-2
+# note = ly scolastique : DET, lemme ly, Foreign=Yes
+1	ly	ly	DET	_	Foreign=Yes	2	det	_	Proba=LE-2:ULF
+2	homo	homo	NOUN	_	_	3	nsubj	_	_
+3	currit	curro	VERB	_	_	0	root	_	_
+
+# sent_id = le-04
+# text = dni gratia
+# regles = LE-4
+# note = abréviation des manuscrits : lemme du mot complet, Abbr=Yes
+1	dni	dominus	NOUN	_	Abbr=Yes	2	nmod	_	Proba=LE-4:LF
+2	gratia	gratia	NOUN	_	_	0	root	_	_
+
+# sent_id = le-05
+# text = ipsus uenit nichil dixit
+# regles = LE-5, LP-4, LG-7
+# note = forme tardive d'un mot classique : lemme classique
+1	ipsus	ipse	DET	_	_	2	nsubj	_	Proba=LE-5:L,LP-4:L
+2	uenit	venio	VERB	_	_	0	root	_	_
+3	nichil	nihil	PRON	_	_	4	obj	_	Proba=LE-5:L,LG-7:L
+4	dixit	dico	VERB	_	_	2	conj	_	_
+
+# sent_id = li-01
+# text = apud Caesarem cenat
+# regles = LI-1, LI-5
+# note = mot invariable : sa forme pour lemme
+1	apud	apud	ADP	_	_	2	case	_	Proba=LI-1:L,LI-5:L
+2	Caesarem	Caesar	PROPN	_	_	3	obl	_	_
+3	cenat	ceno	VERB	_	_	0	root	_	_
+
+# sent_id = li-02
+# text = abs te uenit ac abiit
+# regles = LI-2
+# note = doublets : un seul lemme
+1	abs	ab	ADP	_	_	2	case	_	Proba=LI-2:L
+2	te	tu	PRON	_	_	3	obl	_	_
+3	uenit	venio	VERB	_	_	0	root	_	_
+4	ac	atque	CCONJ	_	_	5	cc	_	Proba=LI-2:L
+5	abiit	abeo	VERB	_	_	3	conj	_	_
+
+# sent_id = li-02b
+# text = nil dixit nec uenit
+# regles = LI-2
+1	nil	nihil	PRON	_	_	2	obj	_	Proba=LI-2:L
+2	dixit	dico	VERB	_	_	0	root	_	_
+3	nec	neque	CCONJ	_	_	4	cc	_	Proba=LI-2:L
+4	uenit	venio	VERB	_	_	2	conj	_	_
+
+# sent_id = li-02c
+# text = uti ante dixi
+# regles = LI-2
+1	uti	ut	SCONJ	_	_	3	mark	_	Proba=LI-2:L
+2	ante	ante	ADV	_	_	3	advmod	_	_
+3	dixi	dico	VERB	_	_	0	root	_	_
+
+# sent_id = li-03
+# text = nae stultus es
+# regles = LI-3
+# note = nae « certes » ⇒ ne
+1	nae	ne	INTJ	_	_	2	discourse	_	Proba=LI-3:L
+2	stultus	stultus	ADJ	_	_	0	root	_	_
+3	es	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = li-05
+# text = aduersum hostes pugnat
+# regles = LI-5
+# note = adversum ⇒ adversus
+1	aduersum	adversus	ADP	_	_	2	case	_	Proba=LI-5:L
+2	hostes	hostis	NOUN	_	_	3	obl	_	_
+3	pugnat	pugno	VERB	_	_	0	root	_	_
+
+# sent_id = ls-02
+# text = baculus fractus est
+# regles = LS-2
+# note = nom à deux genres : lemme publié par le Vocabularium, quel que soit le genre de la forme
+1	baculus	baculum	NOUN	_	Gender=Masc	3	nsubj	_	Proba=LS-2:L
+2	fractus	frango	VERB	_	VerbForm=Part|Voice=Pass	3	xcomp	_	_
+3	est	sum	AUX	_	_	0	root	_	_
+
+# sent_id = ls-08
+# text = puella libellum legit
+# regles = LS-8
+# note = diminutif : son propre lemme
+1	puella	puella	NOUN	_	_	3	nsubj	_	Proba=LS-8:L
+2	libellum	libellus	NOUN	_	_	3	obj	_	Proba=LS-8:L
+3	legit	lego	VERB	_	_	0	root	_	_
+
+# sent_id = ls-09
+# text = poesin amat
+# regles = LS-9
+# note = flexion grecque : même lemme, Variant=Greek sur la forme
+1	poesin	poesis	NOUN	_	Variant=Greek	2	obj	_	Proba=LS-9:LF
+2	amat	amo	VERB	_	_	0	root	_	_
+
+# sent_id = ls-10
+# text = fas est instar
+# regles = LS-10
+# note = nom indéclinable : sa forme pour lemme
+1	fas	fas	NOUN	_	_	0	root	_	Proba=LS-10:L
+2	est	sum	AUX	_	_	1	cop	_	_
+3	instar	instar	NOUN	_	_	1	nmod	_	Proba=LS-10:L
+
+# sent_id = lv-04
+# text = fit
+# regles = LV-4
+# note = fieri ⇒ fio ; factum est ⇒ facio
+1	fit	fio	VERB	_	_	0	root	_	Proba=LV-4:L
+
+# sent_id = lv-04b
+# text = factum est
+# regles = LV-4
+1	factum	facio	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	Proba=LV-4:L
+2	est	sum	AUX	_	_	1	aux:pass	_	_
+
+# sent_id = lv-07
+# text = fundus uenit magno
+# regles = LV-7
+# note = venit « il est vendu » ⇒ veneo
+1	fundus	fundus	NOUN	_	_	2	nsubj	_	_
+2	uenit	veneo	VERB	_	_	0	root	_	Proba=LV-7:L
+3	magno	magnus	ADJ	_	_	2	obl	_	_
+
+# sent_id = lv-07b
+# text = auis uolat
+# regles = LV-7
+# note = volare ⇒ volo 2 (même LEMMA volo)
+1	auis	avis	NOUN	_	_	2	nsubj	_	_
+2	uolat	volo	VERB	_	_	0	root	_	Proba=LV-7:L
+
+# sent_id = lv-10
+# text = adficit
+# regles = LV-10, LG-3
+# note = verbe composé : son propre lemme, préfixe dans la graphie de la vedette
+1	adficit	afficio	VERB	_	_	0	root	_	Proba=LV-10:L,LG-3:L
+
+# sent_id = lv-10b
+# text = conlocat
+# regles = LV-10, LG-3
+1	conlocat	colloco	VERB	_	_	0	root	_	Proba=LV-10:L,LG-3:L
+
+# sent_id = lv-11
+# text = dictitat
+# regles = LV-11
+# note = fréquentatif, inchoatif : leur propre lemme
+1	dictitat	dictito	VERB	_	_	0	root	_	Proba=LV-11:L
+
+# sent_id = lv-11b
+# text = calescit
+# regles = LV-11
+1	calescit	calesco	VERB	_	_	0	root	_	Proba=LV-11:L
+
+# sent_id = lp-01
+# text = neminem uidi
+# regles = LP-1
+# note = pronom fléchi : masculin nominatif singulier
+1	neminem	nemo	PRON	_	_	2	obj	_	Proba=LP-1:L
+2	uidi	video	VERB	_	_	0	root	_	_
+
+# sent_id = lp-04
+# text = huiusce rei
+# regles = LP-4
+# note = particule -ce : lemme du démonstratif ; tot indéclinable
+1	huiusce	hic	DET	_	_	2	det	_	Proba=LP-4:L
+2	rei	res	NOUN	_	_	0	root	_	_
+
+# sent_id = lp-04b
+# text = tot homines
+# regles = LP-4
+1	tot	tot	DET	_	_	2	det	_	Proba=LP-4:L
+2	homines	homo	NOUN	_	_	0	root	_	_
+
+# sent_id = lr-05
+# text = Iesus intrauit Hierusalem Israel
+# regles = LR-5
+# note = noms bibliques : vedette du Vocabularium ; indéclinable garde sa forme
+1	Iesus	Iesus	PROPN	_	_	2	nsubj	_	Proba=LR-5:L
+2	intrauit	intro	VERB	_	_	0	root	_	_
+3	Hierusalem	Hierusalem	PROPN	_	_	2	obj	_	Proba=LR-5:L
+4	Israel	Israel	PROPN	_	_	2	obj	_	Proba=LR-5:L
+
+# sent_id = lr-06
+# text = Hludowicus regnat
+# regles = LR-6
+# note = nom médiéval absent du Vocabularium : forme de citation reconstruite, Doute
+1	Hludowicus	Hludowicus	PROPN	_	_	2	nsubj	_	Doute=lemme_hors_vocabularium|Proba=LR-6:LM
+2	regnat	regno	VERB	_	_	0	root	_	_
+
+# sent_id = lr-07
+# text = Fortuna fauet fortibus
+# regles = LR-7
+# note = divinité personnifiée qui agit : PROPN majuscule ; nom commun : minuscule
+1	Fortuna	Fortuna	PROPN	_	_	2	nsubj	_	Proba=LR-7:UL
+2	fauet	faveo	VERB	_	_	0	root	_	_
+3	fortibus	fortis	ADJ	_	_	2	obl:arg	_	_
+
+# sent_id = lr-07b
+# text = mala fortuna nocet
+# regles = LR-7
+1	mala	malus	ADJ	_	_	2	amod	_	_
+2	fortuna	fortuna	NOUN	_	_	3	nsubj	_	Proba=LR-7:UL
+3	nocet	noceo	VERB	_	_	0	root	_	_
+
+# sent_id = seg-03
+# text = certumst
+# regles = SEG-3
+# note = prodélision : deux mots, le second lemme sum
+1-2	certumst	_	_	_	_	_	_	_	_
+1	certum	certus	ADJ	_	_	0	root	_	Proba=SEG-3:S
+2	st	sum	AUX	_	_	1	cop	_	Proba=SEG-3:SL
+
+# sent_id = seg-05
+# text = egoipse ueni
+# regles = SEG-5
+# note = soudure de l'édition hors Vocabularium : découpée, chaque partie son lemme
+1-2	egoipse	_	_	_	_	_	_	_	_
+1	egoipse	ego	PRON	_	_	3	nsubj	_	Proba=SEG-5:SL
+2	ipse	ipse	DET	_	_	1	det	_	Proba=SEG-5:SL
+3	ueni	venio	VERB	_	_	0	root	_	_
+
+# sent_id = seg-05b
+# text = quamquam pluit, uenit
+# regles = SEG-5, SEG-7
+# note = composé du Vocabularium : reste un mot
+1	quamquam	quamquam	SCONJ	_	_	2	mark	_	Proba=SEG-5:SL
+2	pluit	pluo	VERB	_	_	4	advcl	_	_
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = ld-01
+# text = docte scribit
+# regles = LD-1, LD-3, LD-8
+# note = adverbe défini dans l'article d'un verbe : son propre lemme
+1	docte	docte	ADV	_	_	2	advmod	_	Proba=LD-1:L,LD-3:L,LD-8:L
+2	scribit	scribo	VERB	_	_	0	root	_	_
+
+# sent_id = ld-02
+# text = maior est
+# regles = LD-2
+# note = degré : case du paradigme, pas un lemme
+1	maior	magnus	ADJ	_	Degree=Cmp	0	root	_	Proba=LD-2:L
+2	est	sum	AUX	_	_	1	cop	_	_
+
+# sent_id = ld-03
+# text = certe punit seuerissime
+# regles = LD-3, LA-2
+# note = adverbe dérivé et ses degrés : lemme de l'adverbe au positif
+1	certe	certe	ADV	_	_	2	advmod	_	Proba=LD-3:L,LA-2:L
+2	punit	punio	VERB	_	_	0	root	_	_
+3	seuerissime	severe	ADV	_	Degree=Abs	2	advmod	_	Proba=LD-3:L
+
+# sent_id = ld-04
+# text = praedicta causa ualet
+# regles = LD-4, LD-8, LJ-5
+# paire = ld-4
+# note = participe-adjectif ADJ « susdit » : son lemme
+1	praedicta	praedictus	ADJ	_	_	2	amod	_	Proba=LD-4:UL,LD-8:L
+2	causa	causa	NOUN	_	_	3	nsubj	_	_
+3	ualet	valeo	VERB	_	_	0	root	_	_
+
+# sent_id = ld-04b
+# text = res praedicta est
+# regles = LD-4, LD-8
+# paire = ld-4
+# note = même mot en emploi verbal « annoncée » : lemme du verbe
+1	res	res	NOUN	_	_	2	nsubj:pass	_	_
+2	praedicta	praedico	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	Proba=LD-4:UL,LD-8:L
+3	est	sum	AUX	_	_	2	aux:pass	_	_
+
+# sent_id = ld-05
+# text = summum bonum est
+# regles = LD-5, LJ-6
+# note = sous-lemme nom : NOUN sous ce lemme ; emploi occasionnel : lemme de l'adjectif
+1	summum	summus	ADJ	_	_	2	amod	_	_
+2	bonum	bonum	NOUN	_	_	0	root	_	Proba=LD-5:UL
+3	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = ld-05b
+# text = boni laudantur
+# regles = LD-5
+1	boni	bonus	ADJ	_	_	2	nsubj	_	Proba=LD-5:UL
+2	laudantur	laudo	VERB	_	Voice=Pass	0	root	_	_
+
+# sent_id = ld-06
+# text = populus Romanus uincit
+# regles = LD-6, LJ-7
+# note = adjectif tiré d'un nom propre : son lemme, distinct du nom de lieu
+1	populus	populus	NOUN	_	_	3	nsubj	_	_
+2	Romanus	Romanus	ADJ	_	_	1	amod	_	Proba=LD-6:UL,LJ-7:UL
+3	uincit	vinco	VERB	_	_	0	root	_	_
+
+# sent_id = ld-07
+# text = doctus est
+# regles = LD-7, LJ-5
+# note = doublon sous-lemme / article : le lemme du Vocabularium
+1	doctus	doctus	ADJ	_	_	0	root	_	Proba=LD-7:UL
+2	est	sum	AUX	_	_	1	cop	_	_
+
+# sent_id = ld-09
+# text = occulte agit
+# regles = LD-9
+# note = adverbe fondu dans un nom : lemme construit, Doute ; degrés idem
+1	occulte	occulte	ADV	_	_	2	advmod	_	Doute=lemme_hors_vocabularium|Proba=LD-9:LM
+2	agit	ago	VERB	_	_	0	root	_	_
+
+# sent_id = ld-09b
+# text = multum potest multum
+# regles = LD-9, LA-4
+# note = adverbe publié au superlatif : positif multum ; nom multum ⇒ multus
+1	multum	multum	ADV	_	_	2	advmod	_	Proba=LD-9:L
+2	potest	possum	VERB	_	_	0	root	_	_
+3	multum	multus	DET	_	_	2	obj	_	Proba=LD-9:L
+
+# sent_id = lj-04
+# text = aureus anulus
+# regles = LJ-4
+# note = adjectif dérivé : son propre lemme ; féminin substantivé ⇒ masculin
+1	aureus	aureus	ADJ	_	_	2	amod	_	Proba=LJ-4:L
+2	anulus	anulus	NOUN	_	_	0	root	_	_
+
+# sent_id = lj-04b
+# text = humana curat
+# regles = LJ-4
+1	humana	humanus	ADJ	_	_	2	obj	_	Proba=LJ-4:L
+2	curat	curo	VERB	_	_	0	root	_	_
+
+# sent_id = lj-06
+# text = maiores dixerunt
+# regles = LJ-6
+# paire = lj-6
+# note = maiores « ancêtres » : NOUN majores
+1	maiores	majores	NOUN	_	_	2	nsubj	_	Proba=LJ-6:UL
+2	dixerunt	dico	VERB	_	_	0	root	_	_
+
+# sent_id = lj-06b
+# text = maiores sunt
+# regles = LJ-6
+# paire = lj-6
+# note = maiores « plus grands » : magnus
+1	maiores	magnus	ADJ	_	Degree=Cmp	0	root	_	Proba=LJ-6:UL
+2	sunt	sum	AUX	_	_	1	cop	_	_
+
+# sent_id = lj-07
+# text = Graeci uenerunt Tulliana
+# regles = LJ-7
+# note = adjectif de nom propre employé comme nom : majuscule, son lemme
+1	Graeci	Graecus	PROPN	_	_	2	nsubj	_	Proba=LJ-7:L
+2	uenerunt	venio	VERB	_	_	0	root	_	_
+3	Tulliana	Tullianus	ADJ	_	_	2	obj	_	Proba=LJ-7:L
+
+# sent_id = lj-08
+# text = totius urbis
+# regles = LJ-8
+# note = adjectifs pronominaux : masculin singulier
+1	totius	totus	DET	_	_	2	det	_	Proba=LJ-8:L
+2	urbis	urbs	NOUN	_	_	0	root	_	_
+
+# sent_id = lj-08b
+# text = nullius rei
+# regles = LJ-8
+1	nullius	nullus	DET	_	_	2	det	_	Proba=LJ-8:L
+2	rei	res	NOUN	_	_	0	root	_	_
+
+# sent_id = la-07
+# text = haud scio immo quidem uidi
+# regles = LA-7
+# note = adverbes de négation et d'affirmation
+1	haud	haud	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=LA-7:L
+2	scio	scio	VERB	_	_	0	root	_	_
+3	immo	immo	ADV	_	_	5	advmod	_	Proba=LA-7:LU
+4	quidem	quidem	PART	_	_	5	advmod:emph	_	Proba=LA-7:LU
+5	uidi	video	VERB	_	_	2	parataxis	_	_
+
+# sent_id = ln-07
+# text = dimidium dedit trientem
+# regles = LN-7
+# note = fractions : noms, lemme du Vocabularium
+1	dimidium	dimidium	NOUN	_	_	2	obj	_	Proba=LN-7:UL
+2	dedit	do	VERB	_	_	0	root	_	_
+3	trientem	triens	NOUN	_	_	2	obj	_	Proba=LN-7:UL
+
+# sent_id = amb-01
+# text = hic puer currit
+# regles = AMB-2, AMB-5, AMB-6, LH-2
+# note = hic déterminant (référence, défaut de LH-4) ou adverbe de lieu (alternative ouverte par AMB-5) ; pas de lecture pronom, faute de ponctuation d'apposition
+# alt = b
+1	hic	hic	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	2	det	_	Lemme=L032208|Doubt=Yes|Proba=AMB-2:HDUM,AMB-6:HDU,AMB-5:U
+2	puer	puer	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	currit	curro	VERB	_	_	0	root	_	_
+
+# sent_id = amb-02
+# text = hic et illic pugnant
+# regles = AMB-1, AMB-5
+# note = corrélatif de lieu : un test formel impose l'adverbe, le déterminant n'est pas ouvert (pas de # alt, pas de Doubt)
+1	hic	hic	ADV	_	PronType=Dem	4	advmod:lmod	_	Lemme=L032209|Proba=AMB-1:HDUM,AMB-5:HDU
+2	et	et	CCONJ	_	_	3	cc	_	_
+3	illic	illic	ADV	_	_	1	conj	_	_
+4	pugnant	pugno	VERB	_	_	0	root	_	_
+
+# sent_id = amb-03
+# text = populus alta est
+# regles = AMB-1, AMB-7
+# note = l'accord (alta, féminin) départage peuple et peuplier : hésitation tranchée par la forme, pas d'alternative
+1	populus	populus	NOUN	_	Gender=Fem	2	nsubj	_	Lemme=L055272|Proba=AMB-1:LM,AMB-7:LM
+2	alta	altus	ADJ	_	Gender=Fem	0	root	_	_
+3	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = amb-04
+# text = hic puer populum uidet
+# regles = AMB-4, AMB-7, AMB-2, AMB-6
+# note = deux ambiguïtés indépendantes (hic ; populum peuple ou peuplier) : deux arbres, ~b et ~c, et non quatre
+# alt = b c
+1	hic	hic	DET	_	PronType=Dem	2	det	_	Lemme=L032208|Doubt=Yes|Proba=AMB-2:HDUM,AMB-6:HDU
+2	puer	puer	NOUN	_	_	4	nsubj	_	_
+3	populum	populus	NOUN	_	_	4	obj	_	Lemme=L055271|Doubt=Yes|Proba=AMB-7:LM,AMB-2:M
+4	uidet	video	VERB	_	_	0	root	_	_
+
+# sent_id = amb-05
+# text = populum
+# regles = AMB-7, LH-6
+# note = fragment : sens indécidable, pas d'alternative ; plus bas numéro et Doute=homonyme
+1	populum	populus	NOUN	_	_	0	root	_	Lemme=L055271|Doute=homonyme|Proba=AMB-7:LM,LH-6:LM

@@ -6,7 +6,7 @@ Une norme univoque doit pouvoir être contrôlée. Le script [`scripts/verifier.
 python3 scripts/verifier.py corpus.conllu --details 5
 ```
 
-Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les catégories fermées, les mots-outils sans dépendants et les lemmes normalisés. Il ne juge pas l'interprétation : une phrase sans écart peut encore être mal analysée (un `obl` pour un `obl:arg`, par exemple). Il sert de première passe avant la relecture, et de test de non-régression pour un corpus annoté selon la norme.
+Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les catégories fermées, les mots-outils sans dépendants et les lemmes normalisés. Il ne juge pas l'interprétation : une phrase sans écart peut encore être mal analysée (un `obl` pour un `obl:arg`, par exemple) : c'est ce que mesure le [banc d'essai](benchmark.md). Il sert de première passe avant la relecture, et de test de non-régression pour un corpus annoté selon la norme.
 
 ## Règles contrôlées
 
@@ -21,13 +21,13 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 | [DET-1](phaenomena/determinans.md#regle) | lemme de la liste des déterminants non `DET` |
 | [DET-2](phaenomena/determinans.md#regle) | lemme de la liste des pronoms non `PRON` |
 | [DET-3](phaenomena/determinans.md#regle) | *qui* déterminant non `DET` |
-| [DET-5](phaenomena/determinans.md#regle) | `det` sur un mot non `DET` |
+| [DET-5](phaenomena/determinans.md#regle) | `det` sur un mot non `DET`, sauf *nescio* figé (INT-7) |
 | [EX-8](phaenomena/extra.md#regle) | `dep` sur un mot non endommagé |
 | [FIX-1](phaenomena/fixed.md#regle) | `fixed` non contigu |
-| [FOC-2](phaenomena/focus.md#regle) | *et*/*uel* « même » en `CCONJ` |
+| [FOC-2](phaenomena/focus.md#regle) | *et*/*uel* « même » en `CCONJ` (*nec* « pas même » `advmod:neg` admis, NEG-5) |
 | [GER-3](phaenomena/gerundium-gerundivum.md#regle) | préposition `case` d'un gérondif |
 | [LEM-5](phaenomena/lemmata.md#regle) | lemme non normalisé (*se*, *ac*, *nec*, *e*, *abs*, *nil*) |
-| [NEG-1](phaenomena/negatio.md#regle) | *non*/*haud* hors de `PART` `advmod:neg` |
+| [NEG-1](phaenomena/negatio.md#regle) | *non*/*haud* hors de `PART` `advmod:neg`, sauf négation promue (NEG-7 : *si non*) |
 | [NP-1](phaenomena/nomina.md#regle) | `flat:name` hors de `PROPN` |
 | [NUM-1](phaenomena/numeri.md#regle) | `nummod` sur un mot non `NUM` |
 | [OBQ-2](phaenomena/obliqui.md#regle) | `iobj` |
@@ -44,7 +44,7 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 
 | Règle | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **18,3 (532)** | **23,2 (677)** | **87,4 (17968)** | **19,9 (8974)** | **42,3 (10266)** | **22,8 (1266)** |
+| **Total** | **18,3 (532)** | **23,2 (677)** | **87,4 (17966)** | **19,9 (8967)** | **42,3 (10266)** | **22,7 (1263)** |
 | AG-3 | 3,9 (112) | — | 0,2 (34) | 0,1 (35) | — | 1,9 (105) |
 | CIR-1 | 0,2 (7) | 0,8 (24) | 1,0 (207) | 0,1 (64) | 0,1 (19) | 0,2 (12) |
 | CO-2 | — | 0,1 (4) | 0,1 (15) | 2,6 (1164) | 1,0 (234) | 0,1 (3) |
@@ -54,13 +54,13 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 | DET-1 | 1,7 (50) | 8,0 (233) | 57,5 (11821) | 11,0 (4955) | 9,9 (2404) | 5,7 (315) |
 | DET-2 | 0,3 (9) | 1,5 (43) | 0,6 (123) | 0,0 (15) | 0,0 (6) | 0,3 (19) |
 | DET-3 | 0,2 (5) | 0,0 (1) | 0,7 (136) | 0,4 (172) | — | 1,8 (98) |
-| DET-5 | 4,0 (116) | 0,2 (6) | 6,3 (1302) | 0,2 (111) | 23,2 (5622) | 0,6 (34) |
+| DET-5 | 4,0 (116) | 0,2 (6) | 6,3 (1300) | 0,2 (111) | 23,2 (5622) | 0,6 (34) |
 | EX-8 | — | — | 0,2 (48) | — | — | — |
 | FIX-1 | — | — | 0,0 (8) | 0,0 (2) | — | — |
-| FOC-2 | 1,1 (31) | 2,3 (67) | 0,0 (1) | 2,5 (1136) | 2,0 (495) | 1,4 (79) |
+| FOC-2 | 1,1 (31) | 2,3 (67) | 0,0 (1) | 2,5 (1136) | 2,0 (495) | 1,4 (78) |
 | GER-3 | — | — | 1,3 (262) | — | — | — |
 | LEM-5 | 5,1 (147) | — | 4,9 (1012) | 1,8 (812) | 0,2 (50) | 0,8 (47) |
-| NEG-1 | 0,0 (1) | — | 13,3 (2735) | 0,2 (84) | — | 0,5 (27) |
+| NEG-1 | 0,0 (1) | — | 13,3 (2735) | 0,2 (77) | — | 0,5 (25) |
 | NP-1 | 0,0 (1) | — | — | — | — | 0,1 (3) |
 | NUM-1 | — | — | — | — | — | 0,0 (1) |
 | OBQ-2 | 0,3 (8) | 0,1 (4) | — | 0,0 (6) | 0,1 (28) | 0,0 (1) |

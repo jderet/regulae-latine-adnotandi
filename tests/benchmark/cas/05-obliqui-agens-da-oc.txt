@@ -1,0 +1,221 @@
+// Compléments régis (OBQ), agent (AG), double accusatif (DA), attribut de l'objet (OC).
+
+§ obq-01a OBQ-1
+# note = ablatif exigé : obl:arg
+gladio gladius NOUN 2 obl:arg Case=Abl @OBQ-1
+utitur utor VERB 0 root
+
+§ obq-01b OBQ-1
+# note = datif exigé : obl:arg
+hostibus hostis NOUN 2 obl:arg Case=Dat @OBQ-1
+parcit parco VERB 0 root
+
+§ obq-01c OBQ-1
+# note = génitif exigé : obl:arg
+iniuriarum injuria NOUN 2 obl:arg Case=Gen @OBQ-1 @LG-2:L
+obliuiscitur obliviscor VERB 0 root
+
+§ obq-01d OBQ-1
+# note = composé de sum + datif : obl:arg
+exercitui exercitus NOUN 2 obl:arg Case=Dat @OBQ-1
+praeest praesum VERB 0 root @LV-2:L
+
+§ obq-01e OBQ-1
+# note = seul l'objet à l'accusatif est obj
+librum liber NOUN 2 obj Case=Acc @OBQ-1
+legit lego VERB 0 root
+
+§ obq-02 OBQ-2
+# note = datif du destinataire : obl:arg, jamais iobj
+patri pater NOUN 3 obl:arg Case=Dat @OBQ-2
+librum liber NOUN 3 obj
+dat do VERB 0 root
+
+§ obq-03 OBQ-3 NEG-2
+# note = datif d'intérêt : obl ; négation locale sur le constituant
+non non PART 2 advmod:neg Polarity=Neg @NEG-2
+scholae schola NOUN 5 obl Case=Dat @OBQ-3
+sed sed CCONJ 4 cc
+uitae vita NOUN 2 conj
+discimus disco VERB 0 root
+
+§ obq-04a OBQ-4
+# note = complément exigé par un adjectif : obl:arg
+dignus dignus ADJ 0 root
+laude laus NOUN 1 obl:arg @OBQ-4
+est sum AUX 1 cop
+
+§ obq-04b OBQ-4
+plena plenus ADJ 0 root
+timoris timor NOUN 1 obl:arg Case=Gen @OBQ-4
+erat sum AUX 1 cop
+
+§ obq-04c OBQ-4
+filius filius NOUN 2 nsubj
+similis similis ADJ 0 root
+patri pater NOUN 2 obl:arg Case=Dat @OBQ-4
+est sum AUX 2 cop
+
+§ obq-04d OBQ-4 NOM-2
+# note = génitif de quantité : nmod du mot de quantité
+satis satis ADV 3 obj
+pecuniae pecunia NOUN 1 nmod @OBQ-4 @NOM-2
+habet habeo VERB 0 root
+
+§ obq-05a OBQ-5
+# note = prix et valeur : obl:arg
+magni magnus ADJ 2 obl:arg Case=Gen @OBQ-5
+aestimo aestimo VERB 0 root
+
+§ obq-05b OBQ-5 NUM-7
+uendo vendo VERB 0 root
+decem decem NUM 3 nummod NumType=Card
+denariis denarius NOUN 1 obl:arg @OBQ-5 @NUM-7
+
+§ ag-01 AG-1
+# note = a/ab + ablatif d'un passif désignant le sujet de l'actif : obl:agent
+a ab ADP 2 case @AG-1:HDU @LEM-5:L
+Caesare Caesar PROPN 3 obl:agent @AG-1
+uicti vinco VERB 0 root VerbForm=Part|Voice=Pass
+sunt sum AUX 3 aux:pass
+
+§ ag-01b AG-1 LEM-5
+# note = ab devant voyelle
+ab ab ADP 2 case
+hostibus hostis NOUN 3 obl:agent @AG-1
+occisus occido VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 3 aux:pass
+
+§ ag-02 AG-2
+# note = datif d'agent avec le parfait passif
+mihi ego PRON 3 obl:agent Case=Dat @AG-2
+consilium consilium NOUN 3 nsubj:pass
+captum capio VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 3 aux:pass
+
+§ ag-03a AG-3
+# note = ablatif sans préposition d'une force : obl, même sous un passif
+uentis ventus NOUN 2 obl Case=Abl @AG-3
+agitata agito VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 2 aux:pass
+
+§ ag-03b AG-3
+fame fames NOUN 2 obl Case=Abl @AG-3
+interierunt intereo VERB 0 root
+
+§ ag-04a AG-4
+# note = origine après natus : obl
+Ioue Juppiter PROPN 2 obl Case=Abl @AG-4 @LR-2:L
+natus nascor VERB 0 root VerbForm=Part
+
+§ ag-04b AG-4
+# note = origine en a/ab après ortus : obl
+ab ab ADP 2 case
+Hercule Hercules PROPN 3 obl @AG-4
+ortus orior VERB 0 root VerbForm=Part
+
+§ ag-04c AG-4 LT-1
+# note = séparation en a/ab sous un passif : lieu propre, obl:lmod
+a ab ADP 2 case
+Sarmatis Sarmata PROPN 3 obl:lmod @AG-4 @LS-4:L
+separatur separo VERB 0 root Voice=Pass
+
+§ da-01a DA-1
+# note = doceo : personne obj, chose obl:arg
+magister magister NOUN 4 nsubj
+pueros puer NOUN 4 obj @DA-1
+grammaticam grammatica NOUN 4 obl:arg @DA-1
+docet doceo VERB 0 root
+
+§ da-01b DA-1
+# note = rogo + pronom neutre : obl:arg
+id is DET 3 obl:arg @DA-1
+te tu PRON 3 obj @DA-1
+rogo rogo VERB 0 root
+
+§ da-02 DA-2
+# note = moneo + neutre : personne obj, neutre obl:arg
+hoc hic DET 3 obl:arg @DA-2
+te tu PRON 3 obj @DA-2
+moneo moneo VERB 0 root
+
+§ da-03 DA-3 LT-5
+# note = traduco : objet obj, lieu franchi obl:lmod
+milites miles NOUN 3 obj @DA-3
+flumen flumen NOUN 3 obl:lmod @DA-3 @LT-5
+traducit traduco VERB 0 root
+
+§ da-04a DA-4
+# note = passif : l'ancien objet nsubj:pass, l'accusatif conservé garde obl:arg
+rogatus rogo VERB 0 root VerbForm=Part|Voice=Pass
+sententiam sententia NOUN 1 obl:arg @DA-4
+est sum AUX 1 aux:pass
+
+§ da-04b DA-4
+milites miles NOUN 3 nsubj:pass @DA-4
+Rhenum Rhenus PROPN 3 obl:lmod @DA-4
+traducti traduco VERB 0 root VerbForm=Part|Voice=Pass
+sunt sum AUX 3 aux:pass
+
+§ da-05a DA-5 INT-5
+# note = la chose est une interrogative indirecte : ccomp, la personne reste obj
+rogo rogo VERB 0 root
+te tu PRON 1 obj @DA-5
+quid quis PRON 4 obj @LEM-5:L
+facias facio VERB 1 ccomp Mood=Sub @DA-5 @REL-5
+
+§ da-05b DA-5 UT-1
+rogo rogo VERB 0 root
+te tu PRON 1 obj @DA-5
+ut ut SCONJ 4 mark @UT-1:HDU
+uenias venio VERB 1 ccomp Mood=Sub @DA-5 @UT-1
+
+§ da-06 DA-6 OC-1
+# note = second accusatif attribut de l'objet : xcomp, pas un double accusatif
+eum is DET 3 obj @DA-6
+consulem consul NOUN 3 xcomp @DA-6 @OC-1
+creant creo VERB 0 root
+
+§ oc-01a OC-1 PRD-3
+te tu PRON 3 obj @OC-1
+felicem felix ADJ 3 xcomp @OC-1 @PRD-3
+puto puto VERB 0 root
+
+§ oc-01b OC-1
+irritum irritus ADJ 3 xcomp @OC-1
+facitis facio VERB 0 root
+praeceptum praeceptum NOUN 2 obj @OC-1
+
+§ oc-02 OC-2
+# note = même avec reddo, l'attribut de l'objet n'est pas advcl:pred
+urbem urbs NOUN 3 obj
+tutam tutus ADJ 3 xcomp @OC-2
+reddidit reddo VERB 0 root
+
+§ oc-03 OC-3
+# note = passif : ancien objet nsubj:pass, attribut xcomp
+Cicero Cicero PROPN 3 nsubj:pass @OC-3
+consul consul NOUN 3 xcomp @OC-3
+creatur creo VERB 0 root Voice=Pass
+
+§ oc-04a OC-4
+# paire = oc-4
+# note = verbe d'opinion avec esse : infinitive, l'adjectif tête et ccomp, esse cop
+te tu PRON 2 nsubj @OC-4
+felicem felix ADJ 4 ccomp @OC-4
+esse sum AUX 2 cop @OC-4
+puto puto VERB 0 root
+
+§ oc-04b OC-4
+# paire = oc-4
+# note = participe parfait passif sans esse : obj + xcomp
+urbem urbs NOUN 3 obj @OC-4
+captam capio VERB 3 xcomp VerbForm=Part|Voice=Pass @OC-4
+puto puto VERB 0 root
+
+§ oc-05 OC-5 PRE-1
+# note = attribut introduit par pro : xcomp, pro son case
+eum is DET 4 obj
+pro pro ADP 3 case @OC-5 @PRE-1:HDUF AdpType=Prep
+hoste hostis NOUN 4 xcomp @OC-5
+habuit habeo VERB 0 root

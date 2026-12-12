@@ -1,0 +1,342 @@
+// Comparaison (CMP), corrélatives (COR), lieu et temps (LT), déterminants (DET).
+
+§ cmp-01 CMP-1 CMP-5 LEM-5
+# note = ac après un mot de comparaison (aliter) : SCONJ mark, lemme atque
+res res NOUN 3 nsubj
+aliter aliter ADV 3 advmod
+euenit evenio VERB 0 root
+ac atque SCONJ 5 mark @CMP-1:HDUL
+putabam puto VERB 2 advcl:cmp @CMP-3 @CMP-5
+
+§ cmp-02a CMP-2 CMP-1
+# note = second terme nominal sans verbe : obl:cmp, quam mark du terme
+hic hic DET 3 nsubj
+est sum AUX 3 cop
+melior bonus ADJ 0 root Degree=Cmp @LJ-3:L
+quam quam SCONJ 5 mark @CMP-1:HDU
+ille ille DET 3 obl:cmp Case=Nom @CMP-2
+
+§ cmp-02b CMP-2
+# note = second terme prépositionnel sans verbe : obl:cmp, pas d'orphan
+libentius libenter ADV 6 advmod Degree=Cmp @LA-4:L
+Romae Roma PROPN 6 obl:lmod Case=Loc
+quam quam SCONJ 5 mark
+in in ADP 5 case
+agris ager NOUN 1 obl:cmp @CMP-2 @CMP-5
+uiuit vivo VERB 0 root
+
+§ cmp-03a CMP-3
+# paire = cmp-2/3
+# note = second terme avec verbe : advcl:cmp
+maior magnus ADJ 0 root Degree=Cmp @LJ-3:L
+est sum AUX 1 cop
+quam quam SCONJ 4 mark
+putabam puto VERB 1 advcl:cmp @CMP-3
+
+§ cmp-03b CMP-3 ELL-1
+# paire = cmp-2/3
+# note = second terme sans verbe à deux constituants : advcl:cmp, premier reste promu, l'autre orphan
+plus multum ADV 7 advmod @LA-4:L
+Caesar Caesar PROPN 7 nsubj
+Gallis Gallus PROPN 7 obl:arg Case=Dat
+quam quam SCONJ 5 mark
+Pompeius Pompeius PROPN 7 advcl:cmp @CMP-3 @CMP-5
+Hispanis Hispanus PROPN 5 orphan @CMP-3
+credebat credo VERB 0 root
+
+§ cmp-04 CMP-4
+# note = ablatif de comparaison : obl:cmp du comparatif
+luce lux NOUN 2 obl:cmp Case=Abl @CMP-4
+clarior clarus ADJ 0 root Degree=Cmp
+est sum AUX 2 cop
+
+§ cmp-05a CMP-5
+# note = avec magis : le terme se rattache au mot que magis modifie
+Marcus Marcus PROPN 3 nsubj
+magis magnopere ADV 3 advmod @LA-4:L @LEM-4:L
+idoneus idoneus ADJ 0 root
+est sum AUX 3 cop
+quam quam SCONJ 6 mark
+Gaius Gaius PROPN 3 obl:cmp @CMP-5
+
+§ cmp-05b CMP-5 ACI-2
+# note = avec malo : le terme se rattache au verbe lui-même
+malo malo VERB 0 root @LV-3:L
+mori morior VERB 1 xcomp VerbForm=Inf
+quam quam SCONJ 4 mark
+seruire servio VERB 1 advcl:cmp VerbForm=Inf @CMP-5 @CMP-3
+
+§ cmp-06a CMP-6
+# note = mesure de la différence : obl du comparatif, non obl:cmp
+multo multus DET 2 obl Case=Abl @CMP-6
+maior magnus ADJ 0 root Degree=Cmp
+est sum AUX 2 cop
+
+§ cmp-06b CMP-6 PRE-4
+# note = paulo ante : ante adverbe de temps, paulo obl de ante
+paulo paulo ADV 2 obl @CMP-6 @LA-3:L
+ante ante ADV 3 advmod:tmod @PRE-4:HDU
+uenit venio VERB 0 root
+
+§ cor-01 COR-1 COR-3 CIR-4
+# note = ut… ita : la comparative advcl:cmp du prédicat principal, ita advmod du même prédicat
+ut ut SCONJ 3 mark @COR-1:HDU
+sementem sementis NOUN 3 obj
+feceris facio VERB 6 advcl:cmp @COR-1 @COR-3 @CIR-4
+, , PUNCT 3 punct
+ita ita ADV 6 advmod @COR-3 @CIR-4
+metes meto VERB 0 root
+
+§ cor-02 COR-2
+# note = comparative de manière sans verbe : reste promu advcl:cmp, jamais obl:cmp
+transit transeo VERB 0 root
+uelut velut SCONJ 3 mark
+umbra umbra NOUN 1 advcl:cmp @COR-2
+
+§ cor-03 COR-3
+# note = ita… ut comparatif : la subordonnée dépend du prédicat, non de ita
+ita ita ADV 2 advmod @COR-3
+fecit facio VERB 0 root
+ut ut SCONJ 4 mark
+dixerat dico VERB 2 advcl:cmp @COR-3 @COR-1
+
+§ cor-04 COR-4 CMP-2
+# note = tam… quam : tam advmod du mot gradué, le terme obl:cmp de ce mot
+tam tam ADV 2 advmod @COR-4
+fortis fortis ADJ 0 root
+erat sum AUX 2 cop
+quam quam SCONJ 5 mark
+Caesar Caesar PROPN 2 obl:cmp @COR-4
+
+§ cor-05 COR-5 CO-6
+# note = tam… quam « aussi bien… que » : coordination, tam et quam CCONJ cc
+tam tam CCONJ 2 cc @COR-5:HDU
+clerici clericus NOUN 5 nsubj
+quam quam CCONJ 4 cc @COR-5:HDU
+laici laicus NOUN 2 conj @COR-5
+uenerunt venio VERB 0 root
+
+§ cor-06a COR-6
+# note = talis… qualis : la proposition de qualis advcl:cmp du corrélatif
+talis talis DET 0 root @COR-6:U
+est sum AUX 1 cop
+qualis qualis DET 1 advcl:cmp @COR-6:HDU
+semper semper ADV 3 advmod:tmod
+fuit sum AUX 3 cop
+
+§ cor-06b COR-6
+# note = sans corrélatif : advcl:cmp du prédicat
+quantum quantus DET 2 obj @COR-6:U
+potest possum VERB 3 advcl:cmp @COR-6
+laborat laboro VERB 0 root
+
+§ cor-07 COR-7 CMP-6
+# note = quo… eo : mesures de la différence obl ; la proposition de quo advcl:cmp du prédicat principal
+quo qui PRON 2 obl @COR-7
+plura multus DET 3 obj Degree=Cmp
+habent habeo VERB 7 advcl:cmp @COR-7
+, , PUNCT 3 punct
+eo is DET 6 obl @COR-7
+plura multus DET 7 obj Degree=Cmp
+cupiunt cupio VERB 0 root
+
+§ cor-09 COR-9 NOM-6
+# note = quasi « environ » : ADV advmod du mot modifié
+uenerunt venio VERB 0 root
+quasi quasi ADV 3 advmod @COR-9:HDU @NOM-6
+decem decem NUM 4 nummod
+milites miles NOUN 1 nsubj
+
+§ lt-01a LT-1
+# note = situation : obl:lmod
+in in ADP 2 case
+Italia Italia PROPN 3 obl:lmod @LT-1
+uixit vivo VERB 0 root
+
+§ lt-01b LT-1 LT-5
+# note = direction sans préposition, exigée par le verbe : obl:lmod, jamais obj
+Romam Roma PROPN 2 obl:lmod Case=Acc @LT-1 @LT-5
+it eo VERB 0 root
+
+§ lt-01c LT-1
+# note = origine sans préposition
+domo domus NOUN 2 obl:lmod Case=Abl @LT-1
+exiit exeo VERB 0 root
+
+§ lt-01d LT-1
+# note = passage
+per per ADP 2 case
+agros ager NOUN 3 obl:lmod @LT-1
+errant erro VERB 0 root
+
+§ lt-01e LT-1 LT-5
+# note = locatif : obl:lmod avec Case=Loc
+domi domus NOUN 2 obl:lmod Case=Loc @LT-1:HDF @LT-5
+manet maneo VERB 0 root
+
+§ lt-01f LT-1
+# note = ex urbe, e préposition : lemme ex
+e ex ADP 2 case @LEM-5:L
+castris castra NOUN 3 obl:lmod @LT-1
+eruperunt erumpo VERB 0 root
+
+§ lt-02a LT-2
+# note = date sans préposition
+eo is DET 2 det
+die dies NOUN 3 obl:tmod @LT-2
+uenit venio VERB 0 root
+
+§ lt-02b LT-2
+# note = durée
+tres tres NUM 2 nummod NumType=Card
+annos annus NOUN 3 obl:tmod @LT-2
+regnauit regno VERB 0 root
+
+§ lt-02c LT-2
+# note = durée avec préposition
+per per ADP 2 case
+triennium triennium NOUN 3 obl:tmod @LT-2
+pugnauit pugno VERB 0 root
+
+§ lt-02d LT-2
+# note = délai
+paucis paucus DET 2 det
+diebus dies NOUN 3 obl:tmod @LT-2
+redibit redeo VERB 0 root
+
+§ lt-03a LT-3
+ibi ibi ADV 2 advmod:lmod @LT-3
+mansit maneo VERB 0 root
+
+§ lt-03b LT-3
+nunc nunc ADV 2 advmod:tmod @LT-3
+scribo scribo VERB 0 root
+
+§ lt-03c LT-3 LA-1
+# note = cotidie : lemme cottidie
+cotidie cottidie ADV 2 advmod:tmod @LT-3 @LA-1:L
+legit lego VERB 0 root
+
+§ lt-03d LT-3
+inde inde ADV 2 advmod:lmod @LT-3
+profectus proficiscor VERB 0 root VerbForm=Part
+est sum AUX 2 aux
+
+§ lt-04 LT-4
+# note = lieu figuré : obl, avec LocFig=Yes
+in in ADP 3 case
+eo is DET 3 det
+errore error NOUN 4 obl _ LocFig=Yes @LT-4:HDM
+uersatur verso VERB 0 root Voice=Pass @LV-8:L
+
+§ lt-05 LT-5
+# note = lieu exigé (habito) : obl:lmod
+Romae Roma PROPN 2 obl:lmod Case=Loc @LT-5
+habito habito VERB 0 root
+
+§ det-01a DET-1 DET-5
+# note = déterminants accordés à un nom : DET det
+hic hic DET 2 det @DET-1:U @DET-5
+liber liber NOUN 6 nsubj
+et et CCONJ 5 cc
+illa ille DET 5 det @DET-1:U @DET-5
+domus domus NOUN 2 conj
+placent placeo VERB 0 root
+
+§ det-01i DET-1
+istum iste DET 2 det @DET-1:U
+hominem homo NOUN 3 obj
+odi odi VERB 0 root @LV-6:L
+
+§ det-01b DET-1 DET-5
+# note = is, idem, ipse
+ipse ipse DET 3 nsubj @DET-1:U @DET-5
+idem idem DET 3 obj @DET-1:U @DET-5
+dixit dico VERB 0 root
+
+§ det-01c DET-1
+# note = adjectifs pronominaux et quantifiants
+nullus nullus DET 2 det @DET-1:U
+miles miles NOUN 7 nsubj
+, , PUNCT 5 punct
+nulla nullus DET 5 det
+manus manus NOUN 2 conj
+alia alius DET 5 det @DET-1:U
+restabat resto VERB 0 root
+
+§ det-01d DET-1
+# note = indéfinis employés comme adjectifs, quantifiants
+quidam quidam DET 2 det @DET-1:U
+homo homo NOUN 5 nsubj
+omnem omnis DET 4 det @DET-1:U
+pecuniam pecunia NOUN 5 obj
+amisit amitto VERB 0 root
+
+§ det-01e DET-1 DET-5
+# note = alter, uterque, totus, solus, cunctus, reliquus
+uterque uterque DET 2 nsubj @DET-1:U @DET-5
+fugit fugio VERB 0 root
+cum cum ADP 5 case
+toto totus DET 5 det @DET-1:U
+exercitu exercitus NOUN 2 obl
+
+§ det-01f DET-1
+cuncti cunctus DET 3 nsubj @DET-1:U
+reliquos reliquus DET 3 obj @DET-1:U
+uicerunt vinco VERB 0 root
+
+§ det-01g DET-1 LJ-1
+# note = plerique : DET ; lemme plerusque selon LJ-1, alors que la liste de DET-1 cite plerique
+plerique plerusque DET 2 nsubj @DET-1:U @LJ-1:L
+fugerunt fugio VERB 0 root
+
+§ det-01h DET-1 COP-1
+# note = quisque et aliqui accordés : DET ; datif de possession prédicat
+cuique quisque DET 2 det @DET-1:U
+homini homo NOUN 0 root Case=Dat @COP-1
+aliqua aliqui DET 4 det @DET-1:U @LP-5:L
+uirtus virtus NOUN 2 nsubj
+est sum AUX 2 cop
+
+§ det-02 DET-2
+# note = pronoms : PRON
+ego ego PRON 4 nsubj @DET-2:U
+nemini nemo PRON 4 obl:arg Case=Dat @DET-2:UL @LP-8:L
+quicquam quisquam PRON 4 obj @DET-2:UL @LP-6:L
+credo credo VERB 0 root
+
+§ det-02b DET-2 NEG-6
+# note = nihil et nemo PRON avec PronType=Neg
+nihil nihil PRON 2 obj PronType=Neg @DET-2:U @NEG-6:UF
+uidit video VERB 0 root
+
+§ det-02c DET-2 LP-5
+# note = aliquis employé seul : PRON
+aliquis aliquis PRON 2 nsubj @DET-2:UL @LP-5:UL
+uenit venio VERB 0 root
+
+§ det-03 DET-3 INT-1
+# note = qui interrogatif accordé à un nom : DET det, lemme qui
+quae qui DET 2 det @DET-3:HDUL @INT-1
+res res NOUN 4 nsubj
+te tu PRON 4 obj
+mouet moveo VERB 0 root
+? ? PUNCT 4 punct @EX-6
+
+§ det-04 DET-4 NUM-1
+# note = unus : NUM, nummod
+unus unus NUM 2 nummod NumType=Card @DET-4:HDUF
+homo homo NOUN 3 nsubj
+uenit venio VERB 0 root
+
+§ det-04b DET-4
+# note = unus au sens de « seul » : NUM nummod
+uni unus NUM 2 nummod NumType=Card @DET-4:HDU
+tibi tu PRON 3 obl:arg
+credo credo VERB 0 root
+
+§ det-05 DET-5 COP-1
+# note = DET attribut : tête de la proposition
+liber liber NOUN 2 nsubj
+meus meus DET 0 root @DET-5
+est sum AUX 2 cop

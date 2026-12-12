@@ -1,0 +1,47 @@
+# sent_id = gen-03~b
+# alt_of = gen-03
+# text = aio te Aeacida Romanos uincere posse
+# regles = AMB-3, AMB-4, GEN-3, AMB-2
+# alt_desc = Romanos sujet, te objet : « je dis que les Romains peuvent te vaincre, Éacide »
+# alt_source = Cicéron, De diuinatione II, 116
+# note = une seule ambiguïté (sujet / objet de l'infinitive) : te et Romanos changent ensemble, le reste est identique
+1	aio	aio	VERB	_	_	0	root	_	Proba=AMB-4
+2	te	tu	PRON	_	Case=Acc	5	obj	_	Doubt=Yes|Proba=AMB-3:HDM,GEN-3:HDM,AMB-2:HDM
+3	Aeacida	Aeacides	PROPN	_	Case=Voc	1	vocative	_	Proba=AMB-4
+4	Romanos	Romanus	PROPN	_	Case=Acc	6	nsubj	_	Doubt=Yes|Proba=AMB-3:HDM,AMB-2:HDM
+5	uincere	vinco	VERB	_	VerbForm=Inf	6	xcomp	_	Proba=AMB-4
+6	posse	possum	VERB	_	VerbForm=Inf	1	ccomp	_	Proba=AMB-4
+
+# sent_id = amb-01~b
+# alt_of = amb-01
+# text = hic puer currit
+# regles = AMB-3, AMB-4, AMB-6, AMB-2, AMB-5
+# alt_desc = hic adverbe de lieu : « ici, le garçon court »
+# alt_source = forme
+1	hic	hic	ADV	_	PronType=Dem	3	advmod:lmod	_	Lemme=L032209|Doubt=Yes|Proba=AMB-3:HDUM,AMB-2:HDUM,AMB-6:HDU,AMB-5:U
+2	puer	puer	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Proba=AMB-4
+3	currit	curro	VERB	_	_	0	root	_	Proba=AMB-4
+
+# sent_id = amb-04~b
+# alt_of = amb-04
+# text = hic puer populum uidet
+# regles = AMB-4, AMB-2, AMB-6, AMB-7
+# alt_desc = hic adverbe de lieu : « ici, le garçon voit le peuple »
+# alt_source = forme
+# note = seule l'ambiguïté de hic change ; populum garde la lecture de référence
+1	hic	hic	ADV	_	PronType=Dem	4	advmod:lmod	_	Lemme=L032209|Doubt=Yes|Proba=AMB-2:HDUM,AMB-6:HDU
+2	puer	puer	NOUN	_	_	4	nsubj	_	_
+3	populum	populus	NOUN	_	_	4	obj	_	Lemme=L055271|Doubt=Yes|Proba=AMB-4:LM,AMB-7:LM,AMB-2:M
+4	uidet	video	VERB	_	_	0	root	_	_
+
+# sent_id = amb-04~c
+# alt_of = amb-04
+# text = hic puer populum uidet
+# regles = AMB-4, AMB-7, AMB-2, AMB-6
+# alt_desc = populum « peuplier » : « ce garçon voit le peuplier »
+# alt_source = forme
+# note = ambiguïté de lemme seul : même LEMMA, l'arbre ne diffère que par Lemme= en MISC
+1	hic	hic	DET	_	PronType=Dem	2	det	_	Lemme=L032208|Doubt=Yes|Proba=AMB-4:HDUM,AMB-2:HDUM,AMB-6:HDU
+2	puer	puer	NOUN	_	_	4	nsubj	_	_
+3	populum	populus	NOUN	_	_	4	obj	_	Lemme=L055272|Doubt=Yes|Proba=AMB-7:LM,AMB-2:M
+4	uidet	video	VERB	_	_	0	root	_	_

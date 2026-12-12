@@ -1,0 +1,215 @@
+// Copule (COP), proposition sans verbe (SV), ellipse (ELL).
+
+§ cop-01a COP-1
+# note = prédicat nominal au nominatif
+Caesar Caesar PROPN 2 nsubj @COP-1
+consul consul NOUN 0 root @COP-1
+erat sum AUX 2 cop Mood=Ind|Tense=Past|Aspect=Imp|VerbForm=Fin @COP-1:HDUL
+
+§ cop-01b COP-1
+# note = prédicat adjectival
+uita vita NOUN 2 nsubj @COP-1
+breuis brevis ADJ 0 root @COP-1
+est sum AUX 2 cop @COP-1:HDU
+
+§ cop-01c COP-1 NEG-2
+# note = la négation de la proposition dépend du prédicat nominal, non de la copule
+uita vita NOUN 4 nsubj
+non non PART 4 advmod:neg Polarity=Neg @COP-1 @NEG-2 @NEG-1:HDUF
+est sum AUX 4 cop
+breuis brevis ADJ 0 root
+
+§ cop-01d COP-1
+# note = génitif d'appartenance prédicat
+haec hic DET 3 nsubj
+sunt sum AUX 3 cop @COP-1
+ingenii ingenium NOUN 0 root Case=Gen @COP-1
+
+§ cop-01e COP-1
+# note = datif prédicatif
+id is DET 2 nsubj
+cordi cor NOUN 0 root Case=Dat @COP-1
+est sum AUX 2 cop @COP-1
+
+§ cop-01f COP-1
+# note = ablatif de qualité prédicat
+tam tam ADV 2 advmod
+firmo firmus ADJ 3 amod
+pectore pectus NOUN 0 root Case=Abl @COP-1
+est sum AUX 3 cop @COP-1
+
+§ cop-01g COP-1
+# note = adverbe prédicat
+bene bene ADV 0 root @COP-1
+est sum AUX 1 cop @COP-1
+
+§ cop-01h COP-1 LT-6
+# note = lieu prédicat : le locatif est la tête, sans relation obl
+Romae Roma PROPN 0 root Case=Loc @COP-1 @LT-6
+est sum AUX 1 cop @COP-1
+
+§ cop-01i COP-1 LT-6
+# note = groupe prépositionnel de lieu prédicat
+in in ADP 2 case
+conuiuio convivium NOUN 0 root @COP-1 @LT-6
+fuit sum AUX 2 cop
+
+§ cop-01j COP-1 OBQ-3
+# note = datif de possession : le datif est le prédicat, le possédé le sujet
+est sum AUX 2 cop @COP-1
+mihi ego PRON 0 root Case=Dat @COP-1 @OBQ-3
+liber liber NOUN 2 nsubj @COP-1
+
+§ cop-02a COP-2
+# note = sum existentiel : tête, toujours AUX ; un circonstant de temps n'est pas un prédicat
+fuit sum AUX 0 root @COP-2:HDU
+olim olim ADV 1 advmod:tmod @COP-2
+senex senex NOUN 1 nsubj @COP-2
+
+§ cop-02b COP-2 REL-2
+# note = sunt qui dicant : sum existentiel, relative sans antécédent sujet
+sunt sum AUX 0 root @COP-2:HDU
+qui qui PRON 3 nsubj @REL-3:HDU
+dicant dico VERB 1 csubj:relcl Mood=Sub @REL-2
+
+§ cop-03a COP-3
+urbs urbs NOUN 2 nsubj:pass
+capta capio VERB 0 root VerbForm=Part|Voice=Pass|Aspect=Perf
+est sum AUX 2 aux:pass @COP-3:HDU
+
+§ cop-03b COP-3 LEM-9 MOD-5
+# note = parfait d'un déponent : aux, et non aux:pass
+Cicero Cicero PROPN 2 nsubj @MOD-5
+locutus loquor VERB 0 root VerbForm=Part|Voice=Pass|Aspect=Perf @LEM-9:LF
+est sum AUX 2 aux @COP-3
+
+§ cop-03c COP-3 LEM-8
+# note = futur périphrastique actif : aux
+facturus facio VERB 0 root VerbForm=Part|Voice=Act|Aspect=Prosp @LEM-8:F
+est sum AUX 1 aux @COP-3
+
+§ cop-04a COP-4 PRD-2
+# note = fio n'est pas copule : verbe plein, attribut xcomp
+consul consul NOUN 2 xcomp @COP-4 @PRD-2
+fit fio VERB 0 root @COP-4:HDUL
+
+§ cop-04b COP-4 PRD-2
+# note = uideor : verbe plein, attribut xcomp
+Marcus Marcus PROPN 2 nsubj
+uidetur video VERB 0 root Voice=Pass @COP-4:UL
+sapiens sapiens ADJ 2 xcomp @COP-4 @PRD-2
+
+§ cop-04c COP-4 PRD-2
+animus animus NOUN 2 nsubj
+manet maneo VERB 0 root @COP-4:U
+tranquillus tranquillus ADJ 2 xcomp @PRD-2
+
+§ cop-04d COP-4 PRD-2
+# note = appellor : verbe plein, attribut xcomp
+Romulus Romulus PROPN 2 nsubj:pass
+appellatur appello VERB 0 root Voice=Pass @COP-4:U
+rex rex NOUN 2 xcomp @PRD-2
+
+§ sv-01a SV-1
+# note = proposition sans verbe ni copule : le prédicat est tête, sans nœud vide
+omnia omnis DET 2 det
+praeclara praeclarus ADJ 3 nsubj @SV-1
+rara rarus ADJ 0 root @SV-1
+
+§ sv-01b SV-1
+# note = prédicat prépositionnel sans copule
+Caesar Caesar PROPN 3 nsubj @SV-1
+in in ADP 3 case
+castris castra NOUN 0 root @SV-1
+
+§ sv-01c SV-1
+# note = prédicat adverbial sans copule : hic tête, finis sujet
+hic hic ADV 0 root @SV-1:HDU
+Suebiae Suevia PROPN 3 nmod
+finis finis NOUN 1 nsubj @SV-1
+
+§ sv-02 SV-2 ELL-1 PAR-3
+# note = verbe plein seulement suggéré (« alla ») : ellipse, le sujet est promu
+Petrus Petrus PROPN 0 root @SV-2 @ELL-1
+autem autem PART 1 discourse @PAR-3
+ad ad ADP 4 case
+eam is DET 1 orphan @SV-2 @ELL-1
+
+§ sv-03a SV-3
+# note = titre : un seul syntagme, racine avec ses dépendants
+De de ADP 2 case
+bello bellum NOUN 0 root @SV-3
+Gallico Gallicus ADJ 2 amod
+
+§ sv-03b SV-3 MOD-4 VOC-4
+# note = accusatif d'exclamation
+me ego PRON 0 root Case=Acc @SV-3 @MOD-4 @VOC-4
+miserum miser ADJ 1 amod
+
+§ sv-03c SV-3 VOC-3
+# note = exclamation introduite par o ; o dépend du nom qui suit (VOC-3, en attente)
+o o INTJ 2 discourse @VOC-3:HDU
+tempora tempus NOUN 0 root @SV-3
+
+§ ell-01a ELL-1 EX-6
+# note = membre elliptique : le sujet est promu, l'objet en dépend en orphan
+Caesar Caesar PROPN 3 nsubj
+Gallos Gallus PROPN 3 obj
+uicit vinco VERB 0 root
+, , PUNCT 5 punct @EX-6
+Pompeius Pompeius PROPN 3 conj @ELL-1
+Hispanos Hispanus PROPN 5 orphan @ELL-1
+
+§ ell-01b ELL-1
+# note = sans sujet, l'objet passe avant le datif exigé
+librum liber NOUN 3 obj
+patri pater NOUN 3 obl:arg
+dedi do VERB 0 root
+, , PUNCT 5 punct
+epistulam epistula NOUN 3 conj @ELL-1
+matri mater NOUN 5 orphan @ELL-1
+
+§ ell-01c ELL-1
+# note = l'obl passe avant l'advmod
+Romae Roma PROPN 3 obl:lmod Case=Loc
+diu diu ADV 3 advmod:tmod
+mansit maneo VERB 0 root
+, , PUNCT 5 punct
+Athenis Athenae PROPN 3 conj @ELL-1
+breuiter breviter ADV 5 orphan @ELL-1
+
+§ ell-01d ELL-1
+# note = à rang égal, le reste le plus à gauche est promu
+in in ADP 2 case
+urbe urbs NOUN 3 obl:lmod
+cenauit ceno VERB 0 root
+, , PUNCT 6 punct
+in in ADP 6 case
+uilla villa NOUN 3 conj @ELL-1
+cum cum ADP 8 case
+amicis amicus NOUN 6 orphan @ELL-1
+
+§ ell-02 ELL-2
+# note = le verbe n'est écrit que dans le second membre : le premier membre, sans verbe, est la tête
+alii alius DET 0 root @ELL-2
+Romam Roma PROPN 1 orphan @ELL-2
+, , PUNCT 6 punct
+alii alius DET 6 nsubj
+Athenas Athenae PROPN 6 obl:lmod
+profecti proficiscor VERB 1 conj VerbForm=Part|Voice=Pass @ELL-2
+sunt sum AUX 6 aux
+
+§ ell-03 ELL-3 COR-2
+# note = subordonnée de manière sans verbe : ELL-1 hors coordination
+fecit facio VERB 0 root
+sicut sicut SCONJ 3 mark @COR-1:HDU
+pater pater NOUN 1 advcl:cmp @ELL-3 @COR-2
+
+§ ell-04 ELL-4
+# note = sum absent dans le second membre : proposition sans verbe, pas d'orphan
+Caesar Caesar PROPN 2 nsubj
+consul consul NOUN 0 root
+erat sum AUX 2 cop
+, , PUNCT 6 punct
+Pompeius Pompeius PROPN 6 nsubj @ELL-4
+praetor praetor NOUN 2 conj @ELL-4

@@ -1,0 +1,350 @@
+// Impersonnels et réfléchi (IMP), quod et quin (QQ), marges de la phrase (EX), expressions figées (FIX), supin (SUP).
+
+§ imp-01 IMP-1
+# note = subjonctif sans subordonnant sujet de licet : csubj
+saluos salvus ADJ 2 xcomp
+sis sum AUX 3 csubj Mood=Sub @IMP-1
+licet licet VERB 0 root @LV-1:L
+
+§ imp-02a IMP-2
+# note = te oportet ire : te nsubj de l'infinitif, l'infinitif csubj d'oportet
+te tu PRON 3 nsubj @IMP-2
+oportet oportet VERB 0 root @LV-1:L
+ire eo VERB 2 csubj VerbForm=Inf @IMP-2 @IMP-1
+
+§ imp-02b IMP-2
+# note = datif de licet : obl:arg
+licet licet VERB 0 root
+mihi ego PRON 1 obl:arg Case=Dat @IMP-2
+abire abeo VERB 1 csubj VerbForm=Inf @IMP-1
+
+§ imp-03a IMP-3
+# note = verbe de sentiment : personne obj, cause au génitif obl:arg
+me ego PRON 2 obj Case=Acc @IMP-3
+pudet pudeo VERB 0 root @LV-1:L
+stultitiae stultitia NOUN 2 obl:arg Case=Gen @IMP-3
+
+§ imp-03b IMP-3
+# note = cause pronom neutre : nsubj
+hoc hic DET 3 nsubj @IMP-3
+me ego PRON 3 obj
+piget pigeo VERB 0 root @LV-1:L
+
+§ imp-04a IMP-4
+# note = interest + possessif à l'ablatif féminin : obl:arg, DET
+mea meus DET 2 obl:arg Case=Abl @IMP-4:HDU
+interest intersum VERB 0 root
+te tu PRON 4 nsubj
+uenire venio VERB 2 csubj VerbForm=Inf @IMP-4
+
+§ imp-04b IMP-4
+# note = personne au génitif : obl:arg
+aratoris arator NOUN 2 obl:arg Case=Gen @IMP-4
+interest intersum VERB 0 root
+
+§ imp-05 IMP-5
+# note = passif impersonnel : le participe tête, aux:pass, pas de sujet
+pugnatum pugno VERB 0 root VerbForm=Part|Voice=Pass @IMP-5
+est sum AUX 1 aux:pass @IMP-5
+acriter acriter ADV 1 advmod
+
+§ imp-05b IMP-5
+# note = passif impersonnel à forme simple
+in in ADP 2 case
+urbem urbs NOUN 3 obl:lmod
+itur eo VERB 0 root Voice=Pass @IMP-5
+
+§ imp-05c IMP-5 OBQ-1
+# note = mihi persuasum est : le datif obl:arg
+mihi ego PRON 2 obl:arg Case=Dat @IMP-5
+persuasum persuadeo VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 2 aux:pass
+
+§ imp-06 IMP-6
+# note = verbe météorologique : pas de sujet, pas d'expl
+pluit pluo VERB 0 root @IMP-6 @LV-1:L
+
+§ imp-07a IMP-7
+# note = réfléchi objet : PRON obj, Reflex=Yes, lemme sui
+se sui PRON 2 obj Reflex=Yes @IMP-7:HDUFL @MOD-5
+torquet torqueo VERB 0 root
+
+§ imp-07b IMP-7
+# note = inter se « mutuellement » : obl
+inter inter ADP 2 case
+se sui PRON 3 obl Reflex=Yes @IMP-7
+amant amo VERB 0 root
+
+§ imp-07c IMP-7
+# note = sibi datif exigé : obl:arg
+sibi sui PRON 2 obl:arg Case=Dat|Reflex=Yes @IMP-7:HDUL @LP-2:L
+placet placeo VERB 0 root
+
+§ qq-01a QQ-1
+# note = quod après un verbe de sentiment : ccomp, quod SCONJ mark
+gaudeo gaudeo VERB 0 root @LV-1:L
+quod quod SCONJ 3 mark @QQ-1:HDU
+uenisti venio VERB 1 ccomp @QQ-1
+
+§ qq-01b QQ-1
+# note = latin tardif : scio quia, ccomp
+scio scio VERB 0 root
+quia quia SCONJ 4 mark @QQ-1:HDU
+filius filius NOUN 4 nsubj
+uenit venio VERB 1 ccomp @QQ-1
+
+§ qq-02a QQ-2
+# note = proposition en quod sujet : csubj
+accedit accedo VERB 0 root
+quod quod SCONJ 4 mark
+Caesar Caesar PROPN 4 nsubj
+abest absum VERB 1 csubj @QQ-2
+
+§ qq-02b QQ-2
+# note = après un verbe passif : csubj:pass
+dicitur dico VERB 0 root Voice=Pass
+quod quod SCONJ 3 mark
+uenit venio VERB 1 csubj:pass @QQ-2
+
+§ qq-03 QQ-3
+# note = hoc… quod : hoc garde sa fonction, la proposition acl de hoc
+hoc hic DET 2 nsubj @QQ-3
+leue levis ADJ 0 root
+est sum AUX 2 cop
+quod quod SCONJ 6 mark
+sum sum AUX 6 cop
+nocens nocens ADJ 1 acl @QQ-3
+
+§ qq-04a QQ-4
+# note = quod causal : advcl
+laudo laudo VERB 0 root
+te tu PRON 1 obj
+quod quod SCONJ 4 mark
+uenisti venio VERB 1 advcl @QQ-4
+
+§ qq-04b QQ-4
+# note = quod de relation en tête de phrase : advcl du prédicat principal
+quod quod SCONJ 2 mark
+scribis scribo VERB 4 advcl @QQ-4
+, , PUNCT 2 punct
+gaudeo gaudeo VERB 0 root
+
+§ qq-05a QQ-5
+# note = quin après un verbe nié de doute : ccomp
+non non PART 2 advmod:neg Polarity=Neg
+dubito dubito VERB 0 root
+quin quin SCONJ 4 mark @QQ-5:HDU
+ueniat venio VERB 2 ccomp Mood=Sub @QQ-5
+
+§ qq-05b QQ-5
+# note = quin après un pronom nié : acl du pronom
+nemo nemo PRON 2 nsubj
+est sum AUX 0 root
+quin quin SCONJ 4 mark
+sciat scio VERB 1 acl Mood=Sub @QQ-5
+
+§ qq-05c QQ-5
+# note = principale niée « sans que » : advcl
+numquam numquam ADV 2 advmod:tmod
+exit exeo VERB 0 root
+quin quin SCONJ 4 mark
+emat emo VERB 2 advcl Mood=Sub @QQ-5
+
+§ qq-05d QQ-5
+# note = quin « pourquoi ne… pas » : ADV advmod
+quin quin ADV 2 advmod @QQ-5:HDU
+uenis venio VERB 0 root
+? ? PUNCT 2 punct
+
+§ qq-06 QQ-6 REL-3
+# paire = qq-6
+# note = quod avec une fonction dans sa proposition : pronom relatif
+librum liber NOUN 0 root
+quod qui PRON 3 obj @QQ-6:HDUL
+scripsisti scribo VERB 1 acl:relcl
+
+§ ex-01 EX-1 EX-6
+# note = thème suspendu repris par un pronom : dislocated, sans sous-type ; le pronom garde sa fonction
+cancer cancer NOUN 6 dislocated @EX-1
+ater ater ADJ 1 amod
+, , PUNCT 1 punct @EX-6
+is is DET 6 nsubj @EX-1
+male male ADV 6 advmod
+olet oleo VERB 0 root
+
+§ ex-02 EX-2
+# note = constituant en tête avec préposition : obl, pas un thème
+de de ADP 2 case
+forma forma NOUN 5 obl @EX-2
+, , PUNCT 2 punct
+nihil nihil PRON 5 obj
+dico dico VERB 0 root
+
+§ ex-03a EX-3 REL-1
+# note = relative antéposée reprise par un pronom : acl:relcl du pronom, pas dislocated
+qui qui PRON 2 nsubj
+uenit venio VERB 4 acl:relcl @EX-3
+, , PUNCT 2 punct
+is is DET 6 nsubj
+laudem laus NOUN 6 obj
+meretur mereor VERB 0 root
+
+§ ex-03b EX-3 CIR-3
+# note = relative reprise par un adverbe : dépend du prédicat principal, l'adverbe garde sa relation
+ubi ubi ADV 2 advmod:lmod
+fuit sum AUX 5 advcl:relcl @EX-3
+, , PUNCT 2 punct
+ibi ibi ADV 5 advmod:lmod @EX-3
+manet maneo VERB 0 root
+
+§ ex-04 EX-4
+# note = queue : appos du constituant qu'elle reprend, même pronom, pas dislocated
+hanc hic DET 2 obj
+dedi do VERB 0 root
+, , PUNCT 4 punct
+urnam urna NOUN 1 appos @EX-4
+sacram sacer ADJ 4 amod
+
+§ ex-05 EX-5 EX-6
+# note = parenthèse : parataxis du prédicat hôte ; parenthèses appariées sur la tête de la parenthèse
+Caesar Caesar PROPN 8 nsubj
+( ( PUNCT 6 punct @EX-6
+nec neque CCONJ 6 cc
+quisquam quisquam PRON 6 nsubj
+alius alius DET 4 det
+affuit adsum VERB 8 parataxis @EX-5 @LG-3:L
+) ) PUNCT 6 punct @EX-6
+uicit vinco VERB 0 root
+
+§ ex-06 EX-6
+# note = signe final rattaché à la racine
+Caesar Caesar PROPN 2 nsubj
+uenit venio VERB 0 root
+. . PUNCT 2 punct @EX-6:HDUL
+
+§ ex-07a EX-7
+# note = principales coordonnées : la racine est le premier conjoint ; le point-virgule ne coupe pas la phrase
+uenit venio VERB 0 root @EX-7
+; ; PUNCT 3 punct
+abiit abeo VERB 1 conj @EX-7
+. . PUNCT 1 punct @EX-6
+
+§ ex-08 EX-8
+# note = mot mutilé : X en dep du prédicat ; signe de lacune PUNCT punct
+Caesar Caesar PROPN 4 nsubj
+[...]us _ X 4 dep _ Doute=lacune @EX-8:HDU @LE-8:ULM
+[--] [--] PUNCT 4 punct @EX-8:HDU
+uenit venio VERB 0 root
+
+§ ex-09 EX-9
+# note = faux départ conservé par l'édition : reparandum de la forme qui le remplace
+uen venio VERB 2 reparandum @EX-9
+uenit venio VERB 0 root
+
+§ fix-01a FIX-1 FIX-2 INT-1
+# note = quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod)
+quam qui PRON 4 advmod @FIX-2
+ob ob ADP 1 fixed @FIX-1 @FIX-2
+rem res NOUN 1 fixed @FIX-1 @FIX-2
+abiit abeo VERB 0 root
+
+§ fix-01b FIX-2
+# note = nihilo minus en deux mots : fixed
+nihilo nihilum NOUN 3 advmod @FIX-2 @LP-8:L
+minus parum ADV 1 fixed @FIX-2
+uenit venio VERB 0 root
+
+§ fix-01c FIX-2
+# note = uerbi gratia : fixed
+uerbi verbum NOUN 3 advmod @FIX-2
+gratia gratia NOUN 1 fixed @FIX-2
+dico dico VERB 0 root
+
+§ fix-02 FIX-2
+# note = double préposition tardive : la première tête et case, la seconde fixed
+de de ADP 3 case @FIX-2
+sub sub ADP 1 fixed @FIX-2
+terra terra NOUN 4 obl:lmod
+exiit exeo VERB 0 root
+
+§ fix-03a FIX-3 SEG-7
+# note = res publica : analyse ordinaire, publica amod, deux lemmes
+res res NOUN 3 nsubj
+publica publicus ADJ 1 amod @FIX-3 @SEG-7:L
+floret floreo VERB 0 root
+
+§ fix-03b FIX-3 CIR-4
+# note = ita ut : ita advmod du prédicat principal, ut mark de sa proposition
+ita ita ADV 2 advmod @FIX-3
+egit ago VERB 0 root
+ut ut SCONJ 4 mark @FIX-3
+omnes omnis DET 5 nsubj
+laudarent laudo VERB 2 advcl Mood=Sub
+
+§ fix-03c FIX-3 LA-3
+# note = una cum : una ADV advmod du nom régi par cum
+una una ADV 3 advmod @FIX-3:HDU @LA-3:L
+cum cum ADP 3 case
+amicis amicus NOUN 4 obl
+uenit venio VERB 0 root
+
+§ fix-03d FIX-3 FOC-2
+# note = sicut et : et « aussi » ADV advmod:emph du mot qui suit
+sicut sicut SCONJ 3 mark
+et et ADV 3 advmod:emph @FIX-3:HDU @FOC-2:U
+nos nos PRON 5 advcl:cmp @LP-2:L
+ita ita ADV 5 advmod
+faciunt facio VERB 0 root
+
+§ fix-04 FIX-4
+# note = quod si en tête de phrase : quod PART discourse du prédicat principal
+quod quod PART 5 discourse @FIX-4:HDUL
+si si SCONJ 3 mark
+uenerit venio VERB 5 advcl
+, , PUNCT 3 punct
+gaudebo gaudeo VERB 0 root
+
+§ fix-05a FIX-5 ELL-1
+# note = qui supra : relative sans verbe, qui tête, supra orphan, le groupe acl:relcl
+Petrus Petrus PROPN 4 nsubj
+qui qui PRON 1 acl:relcl @FIX-5
+supra supra ADV 2 orphan @FIX-5
+subscripsit subscribo VERB 0 root
+
+§ fix-05b FIX-5
+# note = supra dictus : le participe acl du nom, l'adverbe advmod du participe
+locus locus NOUN 4 nsubj
+supra supra ADV 3 advmod @FIX-5
+dictus dico VERB 1 acl VerbForm=Part|Voice=Pass @FIX-5
+uenditur vendo VERB 0 root Voice=Pass
+
+§ sup-01 SUP-1 SUP-2 LV-5
+# note = supin en -um après un verbe de mouvement : VERB VerbForm=Sup Case=Acc, advcl
+salutatum saluto VERB 2 advcl VerbForm=Sup|Case=Acc @SUP-1:ULF @SUP-2 @LV-5:L
+uenit venio VERB 0 root
+
+§ sup-02 SUP-2
+# note = les compléments du supin dépendent de lui
+legatos legatus NOUN 2 nsubj @LS-6:UL
+mittunt mitto VERB 0 root
+auxilium auxilium NOUN 4 obj @SUP-2
+rogatum rogo VERB 2 advcl VerbForm=Sup|Case=Acc @SUP-2
+
+§ sup-03 SUP-3
+# note = supin en -u d'un adjectif d'évaluation : advcl de l'adjectif
+facile facilis ADJ 0 root
+dictu dico VERB 1 advcl VerbForm=Sup|Case=Abl @SUP-3 @SUP-1:UF
+est sum AUX 1 cop
+
+§ sup-04 SUP-4
+# note = infinitif futur passif : iri tête VERB, le supin advcl de iri, l'accusatif obj du supin
+puto puto VERB 0 root
+urbem urbs NOUN 3 obj @SUP-4
+captum capio VERB 4 advcl VerbForm=Sup|Case=Acc @SUP-4
+iri eo VERB 1 ccomp VerbForm=Inf|Voice=Pass @SUP-4:HDUL @LV-9:L
+
+§ sup-05 SUP-5 LV-5
+# note = forme en -u à fonction de nom : NOUN sous son propre lemme
+maior magnus ADJ 0 root Degree=Cmp
+natu natus NOUN 1 obl @SUP-5:UL @LV-5:UL @LS-7:UL
+est sum AUX 1 cop

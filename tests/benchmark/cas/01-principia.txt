@@ -1,0 +1,82 @@
+// Principes de décision (GEN-2 à GEN-9). GEN-1 n'a pas d'effet propre sur un mot.
+
+§ gen-02 GEN-2 EX-8
+# note = mot ajouté par l'éditeur entre crochets obliques : annoté comme un mot du texte
+Caesar Caesar PROPN 6 nsubj
+< < PUNCT 3 punct
+in in ADP 5 case AdpType=Prep @GEN-2:HDU
+> > PUNCT 3 punct @EX-8:HDU
+Galliam Gallia PROPN 6 obl:lmod Case=Acc
+uenit venio VERB 0 root
+
+§ gen-03 GEN-3 AMB-2
+# note = ambiguïté réelle de l'oracle : la lecture retenue est signalée par Doubt=Yes, l'autre est un arbre alternatif
+# alt = b
+aio aio VERB 0 root
+te tu PRON 6 nsubj Case=Acc Doubt=Yes @GEN-3:HDM @AMB-2:HDM
+Aeacida Aeacides PROPN 1 vocative Case=Voc
+Romanos Romanus PROPN 5 obj Case=Acc Doubt=Yes @AMB-2:HDM
+uincere vinco VERB 6 xcomp VerbForm=Inf
+posse possum VERB 1 ccomp VerbForm=Inf
+
+§ gen-03~b AMB-3 AMB-4
+# alt_desc = Romanos sujet, te objet : « je dis que les Romains peuvent te vaincre, Éacide »
+# alt_source = Cicéron, De diuinatione II, 116
+# note = une seule ambiguïté (sujet / objet de l'infinitive) : te et Romanos changent ensemble, le reste est identique
+aio aio VERB 0 root @AMB-4
+te tu PRON 5 obj Case=Acc Doubt=Yes @AMB-3:HDM @GEN-3:HDM @AMB-2:HDM
+Aeacida Aeacides PROPN 1 vocative Case=Voc @AMB-4
+Romanos Romanus PROPN 6 nsubj Case=Acc Doubt=Yes @AMB-3:HDM @AMB-2:HDM
+uincere vinco VERB 6 xcomp VerbForm=Inf @AMB-4
+posse possum VERB 1 ccomp VerbForm=Inf @AMB-4
+
+§ gen-04 GEN-4
+# note = circonstant rattachable à la principale ou à l'infinitive sans changer le sens : la tête la plus basse
+credo credo VERB 0 root
+eum is DET 4 nsubj
+hic hic ADV 4 advmod:lmod @GEN-4
+manere maneo VERB 1 ccomp VerbForm=Inf
+
+§ gen-04b GEN-4 CO-4
+# note = dépendant commun à deux conjoints : CO-4, le premier conjoint
+hodie hodie ADV 2 advmod:tmod @GEN-4 @CO-4
+legit lego VERB 0 root
+et et CCONJ 4 cc
+scribit scribo VERB 2 conj
+
+§ gen-05 GEN-5
+# note = complément sans test d'argument positif : circonstant
+cum cum ADP 2 case AdpType=Prep
+amicis amicus NOUN 3 obl @GEN-5
+cenat ceno VERB 0 root
+
+§ gen-06 GEN-6
+# note = sous-type sans condition remplie (ni lieu propre, ni temps) : relation de base
+in in ADP 3 case
+hac hic DET 3 det
+re res NOUN 4 obl @GEN-6
+errauit erro VERB 0 root
+
+§ gen-07 GEN-7 CMP-2
+# note = pas d'ellipse quand la phrase s'analyse sans elle : pas d'orphan, pas de nœud vide
+nihil nihil PRON 3 nsubj
+est sum AUX 3 cop
+melius bonus ADJ 0 root Degree=Cmp
+quam quam SCONJ 5 mark @CMP-1:HDU
+otium otium NOUN 3 obl:cmp @GEN-7 @CMP-2
+
+§ gen-08 GEN-8 DET-1 DET-5
+# note = la catégorie dépend du lemme : ille employé seul reste DET
+illum ille DET 2 obj @GEN-8:U @DET-1:U @DET-5
+uidi video VERB 0 root
+
+§ gen-09 GEN-9 ORD-1
+# paire = ord-1
+# note = l'objet mis en tête garde sa relation : la saillance n'est pas encodée
+Caesarem Caesar PROPN 2 obj @GEN-9 @ORD-1
+uidi video VERB 0 root
+
+§ gen-09b ORD-1
+# paire = ord-1
+uidi video VERB 0 root
+Caesarem Caesar PROPN 1 obj @ORD-1

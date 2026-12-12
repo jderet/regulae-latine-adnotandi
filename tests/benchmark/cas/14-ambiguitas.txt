@@ -1,0 +1,59 @@
+// Ambiguïté du texte : arbre de référence, arbres alternatifs (AMB-1 à AMB-7).
+// Un bloc « § id~b » est un arbre alternatif de la phrase id ; il va dans or.alt.conllu.
+
+§ amb-01 AMB-2 AMB-5 AMB-6 LH-2
+# note = hic déterminant (référence, défaut de LH-4) ou adverbe de lieu (alternative ouverte par AMB-5) ; pas de lecture pronom, faute de ponctuation d'apposition
+# alt = b
+hic hic DET 2 det Case=Nom|Gender=Masc|Number=Sing|PronType=Dem Lemme=L032208|Doubt=Yes @AMB-2:HDUM @AMB-6:HDU @AMB-5:U
+puer puer NOUN 3 nsubj Case=Nom|Gender=Masc|Number=Sing
+currit curro VERB 0 root
+
+§ amb-01~b AMB-3 AMB-4 AMB-6
+# alt_desc = hic adverbe de lieu : « ici, le garçon court »
+# alt_source = forme
+hic hic ADV 3 advmod:lmod PronType=Dem Lemme=L032209|Doubt=Yes @AMB-3:HDUM @AMB-2:HDUM @AMB-6:HDU @AMB-5:U
+puer puer NOUN 3 nsubj Case=Nom|Gender=Masc|Number=Sing @AMB-4
+currit curro VERB 0 root @AMB-4
+
+§ amb-02 AMB-1 AMB-5
+# note = corrélatif de lieu : un test formel impose l'adverbe, le déterminant n'est pas ouvert (pas de # alt, pas de Doubt)
+hic hic ADV 4 advmod:lmod PronType=Dem Lemme=L032209 @AMB-1:HDUM @AMB-5:HDU
+et et CCONJ 3 cc
+illic illic ADV 1 conj
+pugnant pugno VERB 0 root
+
+§ amb-03 AMB-1 AMB-7
+# note = l'accord (alta, féminin) départage peuple et peuplier : hésitation tranchée par la forme, pas d'alternative
+populus populus NOUN 2 nsubj Gender=Fem Lemme=L055272 @AMB-1:LM @AMB-7:LM
+alta altus ADJ 0 root Gender=Fem
+est sum AUX 2 cop
+
+§ amb-04 AMB-4 AMB-7 AMB-2
+# note = deux ambiguïtés indépendantes (hic ; populum peuple ou peuplier) : deux arbres, ~b et ~c, et non quatre
+# alt = b c
+hic hic DET 2 det PronType=Dem Lemme=L032208|Doubt=Yes @AMB-2:HDUM @AMB-6:HDU
+puer puer NOUN 4 nsubj
+populum populus NOUN 4 obj _ Lemme=L055271|Doubt=Yes @AMB-7:LM @AMB-2:M
+uidet video VERB 0 root
+
+§ amb-04~b AMB-4
+# alt_desc = hic adverbe de lieu : « ici, le garçon voit le peuple »
+# alt_source = forme
+# note = seule l'ambiguïté de hic change ; populum garde la lecture de référence
+hic hic ADV 4 advmod:lmod PronType=Dem Lemme=L032209|Doubt=Yes @AMB-2:HDUM @AMB-6:HDU
+puer puer NOUN 4 nsubj
+populum populus NOUN 4 obj _ Lemme=L055271|Doubt=Yes @AMB-4:LM @AMB-7:LM @AMB-2:M
+uidet video VERB 0 root
+
+§ amb-04~c AMB-4 AMB-7
+# alt_desc = populum « peuplier » : « ce garçon voit le peuplier »
+# alt_source = forme
+# note = ambiguïté de lemme seul : même LEMMA, l'arbre ne diffère que par Lemme= en MISC
+hic hic DET 2 det PronType=Dem Lemme=L032208|Doubt=Yes @AMB-4:HDUM @AMB-2:HDUM @AMB-6:HDU
+puer puer NOUN 4 nsubj
+populum populus NOUN 4 obj _ Lemme=L055272|Doubt=Yes @AMB-7:LM @AMB-2:M
+uidet video VERB 0 root
+
+§ amb-05 AMB-7 LH-6
+# note = fragment : sens indécidable, pas d'alternative ; plus bas numéro et Doute=homonyme
+populum populus NOUN 0 root _ Lemme=L055271|Doute=homonyme @AMB-7:LM @LH-6:LM

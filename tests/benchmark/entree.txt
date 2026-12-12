@@ -1,0 +1,557 @@
+gen-02	Caesar < in > Galliam uenit
+gen-03	aio te Aeacida Romanos uincere posse
+gen-04	credo eum hic manere
+gen-04b	hodie legit et scribit
+gen-05	cum amicis cenat
+gen-06	in hac re errauit
+gen-07	nihil est melius quam otium
+gen-08	illum uidi
+gen-09	Caesarem uidi
+gen-09b	uidi Caesarem
+cop-01a	Caesar consul erat
+cop-01b	uita breuis est
+cop-01c	uita non est breuis
+cop-01d	haec sunt ingenii
+cop-01e	id cordi est
+cop-01f	tam firmo pectore est
+cop-01g	bene est
+cop-01h	Romae est
+cop-01i	in conuiuio fuit
+cop-01j	est mihi liber
+cop-02a	fuit olim senex
+cop-02b	sunt qui dicant
+cop-03a	urbs capta est
+cop-03b	Cicero locutus est
+cop-03c	facturus est
+cop-04a	consul fit
+cop-04b	Marcus uidetur sapiens
+cop-04c	animus manet tranquillus
+cop-04d	Romulus appellatur rex
+sv-01a	omnia praeclara rara
+sv-01b	Caesar in castris
+sv-01c	hic Suebiae finis
+sv-02	Petrus autem ad eam
+sv-03a	De bello Gallico
+sv-03b	me miserum
+sv-03c	o tempora
+ell-01a	Caesar Gallos uicit, Pompeius Hispanos
+ell-01b	librum patri dedi, epistulam matri
+ell-01c	Romae diu mansit, Athenis breuiter
+ell-01d	in urbe cenauit, in uilla cum amicis
+ell-02	alii Romam, alii Athenas profecti sunt
+ell-03	fecit sicut pater
+ell-04	Caesar consul erat, Pompeius praetor
+abs-01a	urbe capta, Caesar ad castra rediit
+abs-01b	Caesare duce Galli uicti sunt
+abs-01c	Hannibale uiuo Romani timebant
+abs-01d	me consule res floruit
+abs-02a	regnante Augusto natus est
+abs-02b	duce profecto milites fugerunt
+abs-03	audito eum Romam uenisse, profectus est
+abs-04a	uisa stella, magi gauisi sunt
+abs-04b	dicentis eius omnes tacuerunt
+abs-05	quibus rebus cognitis Caesar profectus est
+aci-01a	dico Caesarem uenisse
+aci-01b	scio urbem captam esse
+aci-01c	necesse est te abire
+aci-01d	traditur Romulum urbem condidisse
+aci-02a	uincere possum
+aci-02b	legere incipit
+aci-02c	uolo abire
+aci-03a	iubet eos castra munire
+aci-03b	pontem rescindi iubet
+aci-03c	iubet abire
+aci-03d	hostes cogit cedere
+aci-03e	patior te abire
+aci-03f	uolo te uenire
+aci-04a	Homerus dicitur caecus fuisse
+aci-04b	Marcus uidetur errasse
+aci-05	hostes instare
+ger-01a	ad pugnandum uenerunt
+ger-01b	cupiditas agros uastandi
+ger-02a	ad pacem petendam uenerunt
+ger-02b	pacis petendae causa uenerunt
+ger-02c	decemuiri legibus scribundis
+ger-04a	cupidus uidendi
+ger-04b	curat pontem faciendum
+ger-04c	ars dicendi
+ger-05	mihi legendus est liber
+co-01	Caesar et Pompeius uenerunt
+co-02a	pugnant magnoque animo uincunt
+co-02b	arma uirumque cano
+co-02c	et Caesar et Pompeius uenerunt
+co-02d	nec uenit nec scripsit
+co-02e	pater materue ueniet
+co-03	senatus ac populus Romanus decreuerunt
+co-04	Caesar uenit et uicit
+co-04b	Marcus legit et Gaius scribit
+co-05a	ueni, uidi, uici
+co-05b	nihil timeo: innocens sum
+co-06a	non solum Romae sed etiam Athenis
+co-06b	cum in pace tum in bello fortis fuit
+co-07	multa euenient, et merito meo
+co-08a	iam iam uenit
+co-08b	magis magisque crescit
+obq-01a	gladio utitur
+obq-01b	hostibus parcit
+obq-01c	iniuriarum obliuiscitur
+obq-01d	exercitui praeest
+obq-01e	librum legit
+obq-02	patri librum dat
+obq-03	non scholae sed uitae discimus
+obq-04a	dignus laude est
+obq-04b	plena timoris erat
+obq-04c	filius similis patri est
+obq-04d	satis pecuniae habet
+obq-05a	magni aestimo
+obq-05b	uendo decem denariis
+ag-01	a Caesare uicti sunt
+ag-01b	ab hostibus occisus est
+ag-02	mihi consilium captum est
+ag-03a	uentis agitata est
+ag-03b	fame interierunt
+ag-04a	Ioue natus
+ag-04b	ab Hercule ortus
+ag-04c	a Sarmatis separatur
+da-01a	magister pueros grammaticam docet
+da-01b	id te rogo
+da-02	hoc te moneo
+da-03	milites flumen traducit
+da-04a	rogatus sententiam est
+da-04b	milites Rhenum traducti sunt
+da-05a	rogo te quid facias
+da-05b	rogo te ut uenias
+da-06	eum consulem creant
+oc-01a	te felicem puto
+oc-01b	irritum facitis praeceptum
+oc-02	urbem tutam reddidit
+oc-03	Cicero consul creatur
+oc-04a	te felicem esse puto
+oc-04b	urbem captam puto
+oc-05	eum pro hoste habuit
+ptc-01	res gestae memorabiles sunt
+ptc-02a	Marcus flens abiit
+ptc-02b	comminatus eiecit
+ptc-02c	hostem fugientem cepit
+ptc-03a	de urbe capta narrat
+ptc-03b	occisus dictator pulcherrimum uidebatur facinus
+ptc-04	amantes amentes sunt
+ptc-05	uir doctus
+rel-01a	liber quem legi bonus est
+rel-01b	is qui uenit amicus est
+rel-02a	qui bene amat bene castigat
+rel-02b	quae mente agitaui audistis
+rel-02c	ibo quo uoles
+rel-02d	fio quod es
+rel-03	diem dicit, qua die conueniant
+rel-04	quem cum uidisset, fugit
+rel-05	nescio quid dicas
+rel-05b	audio quae dicis
+ut-01a	timeo ne ueniat
+ut-01b	accidit ut Caesar abesset
+ut-01c	imperatum est ut manerent
+ut-01d	impedio quominus abeat
+ut-01e	efficiam ut intellegas
+ut-01f	efficit ut non timeam
+ut-02a	uenit ut uideret
+ut-02b	tanta uis fuit ut muri omnes caderent
+ut-03	spem habebat ut hostes cederent
+ut-03b	timor ne ueniret omnes tenebat
+prd-01a	laetus uenit
+prd-01b	puer Romam uenit
+prd-01c	abeunt securi domum
+prd-02	poeta nascitur
+sub-01a	malum uitat
+sub-01b	amicus uenit
+sub-02	fortes fortuna adiuuat
+sub-03a	omnia uidit
+sub-03b	multa scripsit
+sub-03c	ceteri fugerunt
+pos-01	pater eius uenit
+pos-02	pater meus uenit
+pos-03	huius rei causa uenit
+pos-04	suos laudat
+cmp-01	res aliter euenit ac putabam
+cmp-02a	hic est melior quam ille
+cmp-02b	libentius Romae quam in agris uiuit
+cmp-03a	maior est quam putabam
+cmp-03b	plus Caesar Gallis quam Pompeius Hispanis credebat
+cmp-04	luce clarior est
+cmp-05a	Marcus magis idoneus est quam Gaius
+cmp-05b	malo mori quam seruire
+cmp-06a	multo maior est
+cmp-06b	paulo ante uenit
+cor-01	ut sementem feceris, ita metes
+cor-02	transit uelut umbra
+cor-03	ita fecit ut dixerat
+cor-04	tam fortis erat quam Caesar
+cor-05	tam clerici quam laici uenerunt
+cor-06a	talis est qualis semper fuit
+cor-06b	quantum potest laborat
+cor-07	quo plura habent, eo plura cupiunt
+cor-09	uenerunt quasi decem milites
+lt-01a	in Italia uixit
+lt-01b	Romam it
+lt-01c	domo exiit
+lt-01d	per agros errant
+lt-01e	domi manet
+lt-01f	e castris eruperunt
+lt-02a	eo die uenit
+lt-02b	tres annos regnauit
+lt-02c	per triennium pugnauit
+lt-02d	paucis diebus redibit
+lt-03a	ibi mansit
+lt-03b	nunc scribo
+lt-03c	cotidie legit
+lt-03d	inde profectus est
+lt-04	in eo errore uersatur
+lt-05	Romae habito
+det-01a	hic liber et illa domus placent
+det-01i	istum hominem odi
+det-01b	ipse idem dixit
+det-01c	nullus miles, nulla manus alia restabat
+det-01d	quidam homo omnem pecuniam amisit
+det-01e	uterque fugit cum toto exercitu
+det-01f	cuncti reliquos uicerunt
+det-01g	plerique fugerunt
+det-01h	cuique homini aliqua uirtus est
+det-02	ego nemini quicquam credo
+det-02b	nihil uidit
+det-02c	aliquis uenit
+det-03	quae res te mouet?
+det-04	unus homo uenit
+det-04b	uni tibi credo
+det-05	liber meus est
+or-01a	uenio, inquit, Romam
+or-01b	Marcus dixit: ueni
+or-01c	ueni, ait
+or-02	dictum est: ama deum
+or-04a	parce, precor, mihi
+or-04b	uenit, credo, Marcus
+or-05	sic respondit: nolo
+or-05b	hoc dixit: abi
+or-06a	se Romam iturum esse
+or-06b	Caesar in Galliam reuerteretur
+or-07	hoc ipsum honeste laudat
+cir-01a	cum uenisset, abiit
+cir-01b	dixit se abiturum si pluisset
+cir-02	dum legit, quia fessus, postquam cenauit dormit
+cir-02b	licet fremant, manebo
+cir-02c	ubi uenit, dixit
+cir-03	locus ubi pugnatum est
+cir-04	cum uenerit, tum loquar
+cir-05a	simul ac uenit, abiit
+cir-05b	prius abiit quam uenimus
+cir-05c	pro eo quod fecit, laudatur
+cir-06a	quamquam fessus pugnauit
+cir-06b	nemo nisi Petrus uenit
+cir-07	quamquam quid loquor?
+cir-08a	si manseris et si abieris, gaudebo
+cir-08b	si uenies et manebis, gaudebo
+int-01a	quis uenit?
+int-01b	ubi es?
+int-01c	quando uenies?
+int-01d	quare fugis?
+int-02	uidesne?
+int-02b	tune uenis?
+int-03	num dubitas?
+int-03b	nonne uides?
+int-04a	utrum uenis an manes?
+int-04b	an amas?
+int-04c	uenis necne?
+int-05a	quaero num ueniat
+int-05b	incertum est utrum ueniat
+int-05c	quaeritur utrum mundus aeternus sit
+int-05d	scio ubi sit
+int-06a	quaero si ueniat
+int-06b	uide ne cadas
+int-07	grande nescio quid parat
+int-07b	nescio quid paret
+int-07c	nescio qua dulcedine capitur
+int-08a	quid tum?
+int-08b	quid?
+int-09	quam magnus est!
+neg-01	non uenit
+neg-01b	haud scio an ueniat
+neg-02a	non magnum modum habet
+neg-02b	non puto esse uenales
+neg-02c	in deo non sunt accidentia
+neg-03a	ne timete
+neg-03b	cauebat ne caderet
+neg-04a	ne epistulam quidem misit
+neg-04b	ne quidem uenit
+neg-05	nec Caesar uenit
+neg-06a	numquam uenit
+neg-06e	nusquam latet
+neg-06b	nihil moror
+neg-06c	nulla spes erat
+neg-06f	nequaquam cessit
+neg-06d	nonnulli uenerunt
+neg-07a	uenies an non?
+neg-07b	si non, abibo
+neg-08a	nemo non uenit
+neg-08b	non nihil profecit
+neg-09a	noli abire
+neg-09b	caue facias
+par-01	sed abiit
+par-02a	nam Caesar uenit
+par-02b	Caesar igitur uenit
+par-02c	itaque abiit
+par-02d	ergo uenit
+par-02e	Caesar uero uenit
+par-02f	hic enim uenit
+par-03a	cum autem uenisset, abiit
+par-03b	in eo autem anno obiit
+par-03c	uenit, nihil dixit; abiit enim
+par-04	tamen certe uenit
+par-05a	Caesarem, id est ducem, uidi
+par-05b	Romam, scilicet urbem petiit
+par-06	sed tamen uenit
+pre-01a	magna cum laude uicit
+pre-01b	qua de causa abiit
+pre-02a	Tauro tenus regnauit
+pre-02b	mecum uenit
+pre-02c	quem contra pugnauit
+pre-03a	mea causa fecit
+pre-03b	honoris causa dixit
+pre-03c	illius ergo uenit
+pre-04a	ante lucem surrexit
+pre-04b	post uenit
+pre-04c	circa errant
+pre-04d	multis post annis rediit
+pre-04e	ad quadraginta milites ceciderunt
+pre-05a	usque ad mortem pugnauit
+pre-05b	usque Romam uenit
+pre-06	de repente uenit
+pre-06b	postea uenit
+pre-07a	inter ualere et aegrotare multum interest
+pre-07b	ante quam uenit, abiit
+pre-07c	post urbem conditam regnauit
+pre-08a	ante et post brumam pluit
+pre-08b	in urbe et agris uiuunt
+nom-01a	amor patriae mouet
+nom-01b	uir magni ingenii et summa uirtute
+nom-01c	liber de amicitia
+nom-02a	multi militum ceciderunt
+nom-02b	unus ex illis uenit
+nom-02c	fortissimi omnium sunt Belgae
+nom-02d	nihil noui audiui
+nom-03a	urbs Roma creuit
+nom-03b	Tarquinius rex regnauit
+nom-03c	Chrysopolim cepere, urbem in Arabia
+nom-03d	in loco Padule uixit
+nom-04	farinam libras quattuor dedit
+nom-05a	ego Marcus scribo
+nom-05b	nos consules perferemus
+nom-05c	Themistocles ueni
+nom-06	paene omnes fugerunt
+nom-06b	circiter mille homines uenerunt
+nom-07	Caesar uicit, rem non difficilem
+voc-01a	Marce, ueni
+voc-01b	si uenies, Marce, gaudebo
+voc-01c	o Romani
+voc-02a	patres conscripti audite
+voc-02b	mea Ipsitilla, meae deliciae, ueni
+voc-03	heu quid agam?
+voc-03b	hercle uerum est
+voc-04	ecce homo
+voc-05	uae uictis
+voc-06a	salue, Marce
+voc-06b	age, dic
+voc-06c	dic, quaeso, quid uelis
+num-01a	tres milites uenerunt
+num-01b	tres uenerunt
+num-02a	duo milia passuum abest
+num-02b	mille passus ambulauit
+num-03a	uiginti tres naues uenerunt
+num-03b	tres et uiginti naues uidit
+num-04a	primus dies uenit
+num-04b	primum dicam
+num-05a	legio X uenit
+num-05b	milia passuum XX abest
+num-06a	singulos agros dedit
+num-06b	bis uenit
+num-07	annos natus uiginti
+np-01	Gaius Iulius Caesar uenit
+np-02a	Hannibal Gisgonis uenit
+np-02b	Marcus Marci filius uenit
+np-03a	Forum Iulii uenit
+np-03b	Scipio Africanus uicit
+np-03c	Alexander magnus uicit
+np-04	Castorem Pollucemque colunt
+np-05	M. Tullius dixit
+np-06a	Kalendis Ianuariis uenit
+np-06b	M. Messala M. Pisone consulibus uenit
+np-06c	a. d. III Kal. Apr. uenit
+imp-01	saluos sis licet
+imp-02a	te oportet ire
+imp-02b	licet mihi abire
+imp-03a	me pudet stultitiae
+imp-03b	hoc me piget
+imp-04a	mea interest te uenire
+imp-04b	aratoris interest
+imp-05	pugnatum est acriter
+imp-05b	in urbem itur
+imp-05c	mihi persuasum est
+imp-06	pluit
+imp-07a	se torquet
+imp-07b	inter se amant
+imp-07c	sibi placet
+qq-01a	gaudeo quod uenisti
+qq-01b	scio quia filius uenit
+qq-02a	accedit quod Caesar abest
+qq-02b	dicitur quod uenit
+qq-03	hoc leue est quod sum nocens
+qq-04a	laudo te quod uenisti
+qq-04b	quod scribis, gaudeo
+qq-05a	non dubito quin ueniat
+qq-05b	nemo est quin sciat
+qq-05c	numquam exit quin emat
+qq-05d	quin uenis?
+qq-06	librum quod scripsisti
+ex-01	cancer ater, is male olet
+ex-02	de forma, nihil dico
+ex-03a	qui uenit, is laudem meretur
+ex-03b	ubi fuit, ibi manet
+ex-04	hanc dedi, urnam sacram
+ex-05	Caesar (nec quisquam alius affuit) uicit
+ex-06	Caesar uenit.
+ex-07a	uenit; abiit.
+ex-08	Caesar [...]us [--] uenit
+ex-09	uen uenit
+fix-01a	quam ob rem abiit
+fix-01b	nihilo minus uenit
+fix-01c	uerbi gratia dico
+fix-02	de sub terra exiit
+fix-03a	res publica floret
+fix-03b	ita egit ut omnes laudarent
+fix-03c	una cum amicis uenit
+fix-03d	sicut et nos ita faciunt
+fix-04	quod si uenerit, gaudebo
+fix-05a	Petrus qui supra subscripsit
+fix-05b	locus supra dictus uenditur
+sup-01	salutatum uenit
+sup-02	legatos mittunt auxilium rogatum
+sup-03	facile dictu est
+sup-04	puto urbem captum iri
+sup-05	maior natu est
+foc-01	etiam pueri uenerunt
+foc-01b	tantum tres uenerunt
+foc-02	ego quoque uenio
+foc-03	etiam si pluet, ueniam
+foc-04a	modo uenit
+foc-04b	hoc modo fecit
+foc-04c	ueniam modo liceat
+foc-04d	tantum pecuniae habet
+foc-04e	maxime utilis est
+foc-04f	modo ridet, modo flet
+lem-01	iuuenis uenit Pompeium
+lem-03a	Germani pugnant
+lem-03b	Didonem amauit Iulia
+lem-07	rosae florebant
+lem-08	uenerat cum uenero
+lem-09	sequens eum sequitur
+cn-01	nuntius te quaestorem factum uenit
+cn-02a	paratus pugnare est
+cn-02b	dignus est ut laudetur
+cn-03	dignus est qui imperet
+cn-04	tempus est abire
+cn-05	satis ad uiuendum habet
+mod-01a	utinam ueniat
+mod-01b	o si ueniat
+mod-02	dic, sodes
+mod-03a	fac uenias
+mod-03b	uelim scribas
+mod-05a	puer lauatur
+mod-05b	se mouet
+mod-06	eamus
+ord-02	magnum nobis attulit dolorem
+ord-03	Gallos uicit et Belgas
+ord-04	inter enim iecta est
+ord-04b	per mihi gratum est
+ord-05	quae me cumque uocant
+co-09a	bellum indixit aut intulit
+co-09b	accepit panem et benedixit
+co-04c	nutrit et fouet eam
+lx-06	tulit
+lx-06c	amasti
+lx-06b	utinam saluos siet
+lx-08	quidditas quaeritur
+lx-08b	scabini iudicant
+lg-01	expectat
+lg-04b	exul errat
+lg-05	celum intelligo
+lg-05b	pena manet
+lg-06	litera legit nuncius
+lg-07	da michi panem
+lg-08	Puer uenít
+lg-09	Caesar uenti
+lg-10	conditio urbis antiqua est
+lg-10b	condicio dura est
+lg-10c	ora patet
+lh-01	cum amico uenit
+lh-01b	cum uenisset, discessit
+lh-02	labitur
+lh-02b	labor uincit
+lh-03	ossa iacent
+lh-03b	ore loquitur
+lh-04	puer malum edit
+lh-06	legat
+le-01	dicitur λόγος
+le-01b	theos dicitur
+le-02	ly homo currit
+le-04	dni gratia
+le-05	ipsus uenit nichil dixit
+li-01	apud Caesarem cenat
+li-02	abs te uenit ac abiit
+li-02b	nil dixit nec uenit
+li-02c	uti ante dixi
+li-03	nae stultus es
+li-05	aduersum hostes pugnat
+ls-02	baculus fractus est
+ls-08	puella libellum legit
+ls-09	poesin amat
+ls-10	fas est instar
+lv-04	fit
+lv-04b	factum est
+lv-07	fundus uenit magno
+lv-07b	auis uolat
+lv-10	adficit
+lv-10b	conlocat
+lv-11	dictitat
+lv-11b	calescit
+lp-01	neminem uidi
+lp-04	huiusce rei
+lp-04b	tot homines
+lr-05	Iesus intrauit Hierusalem Israel
+lr-06	Hludowicus regnat
+lr-07	Fortuna fauet fortibus
+lr-07b	mala fortuna nocet
+seg-03	certumst
+seg-05	egoipse ueni
+seg-05b	quamquam pluit, uenit
+ld-01	docte scribit
+ld-02	maior est
+ld-03	certe punit seuerissime
+ld-04	praedicta causa ualet
+ld-04b	res praedicta est
+ld-05	summum bonum est
+ld-05b	boni laudantur
+ld-06	populus Romanus uincit
+ld-07	doctus est
+ld-09	occulte agit
+ld-09b	multum potest multum
+lj-04	aureus anulus
+lj-04b	humana curat
+lj-06	maiores dixerunt
+lj-06b	maiores sunt
+lj-07	Graeci uenerunt Tulliana
+lj-08	totius urbis
+lj-08b	nullius rei
+la-07	haud scio immo quidem uidi
+ln-07	dimidium dedit trientem
+amb-01	hic puer currit
+amb-02	hic et illic pugnant
+amb-03	populus alta est
+amb-04	hic puer populum uidet
+amb-05	populum

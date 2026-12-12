@@ -50,7 +50,7 @@ def corriger(mots):
             fixer("upos", "PART", "NEG-1")
             if r.startswith("advmod") or r == "discourse":
                 fixer("rel", "advmod:neg", "NEG-1")
-        if m["upos"] == "CCONJ" and r.startswith("advmod"):
+        if m["upos"] == "CCONJ" and r.startswith("advmod") and not (r == "advmod:neg" and lem in ("neque", "neue")):
             fixer("upos", "ADV", "FOC-2")
             fixer("rel", "advmod:emph", "FOC-2")
         if m["upos"] == "CCONJ" and r == "mark" and lem not in CONNECTEURS:

@@ -1,0 +1,373 @@
+// Négation (NEG), particules et connecteurs (PAR), prépositions (PRE).
+
+§ neg-01 NEG-1 NEG-2
+# note = négation de proposition : PART advmod:neg du verbe, Polarity=Neg
+non non PART 2 advmod:neg Polarity=Neg @NEG-1:HDUF @NEG-2
+uenit venio VERB 0 root
+
+§ neg-01b NEG-1
+haud haud PART 2 advmod:neg Polarity=Neg @NEG-1:HDUF
+scio scio VERB 0 root
+an an PART 4 mark @INT-5 @NEG-9
+ueniat venio VERB 2 ccomp Mood=Sub @NEG-9
+
+§ neg-02a NEG-2
+# note = négation locale : le négateur dépend du constituant nié
+non non PART 2 advmod:neg Polarity=Neg @NEG-2
+magnum magnus ADJ 3 amod
+modum modus NOUN 4 obj
+habet habeo VERB 0 root
+
+§ neg-02b NEG-2
+# note = la négation reste où elle est écrite, même si elle porte sur l'infinitive
+non non PART 2 advmod:neg Polarity=Neg @NEG-2
+puto puto VERB 0 root
+esse sum AUX 4 cop
+uenales venalis ADJ 2 ccomp
+
+§ neg-02c NEG-2 COP-2
+# note = exemple de la fiche : in deo non sunt accidentia, non dépend de sunt
+in in ADP 2 case
+deo deus NOUN 4 obl
+non non PART 4 advmod:neg Polarity=Neg @NEG-2
+sunt sum AUX 0 root
+accidentia accidens NOUN 4 nsubj
+
+§ neg-03a NEG-3
+# paire = neg-3
+# note = ne prohibitif dans une indépendante : PART advmod:neg
+ne ne PART 2 advmod:neg Polarity=Neg @NEG-3:HDU @NEG-1:HDUF
+timete timeo VERB 0 root Mood=Imp
+
+§ neg-03b NEG-3
+# paire = neg-3
+# note = ne subordonnant : SCONJ mark
+cauebat caveo VERB 0 root
+ne ne SCONJ 3 mark @NEG-3:HDU
+caderet cado VERB 1 ccomp Mood=Sub
+
+§ neg-04a NEG-4
+# note = ne… quidem : tous deux dépendent du mot mis en relief
+ne ne PART 2 advmod:neg Polarity=Neg @NEG-4:HDU
+epistulam epistula NOUN 4 obj
+quidem quidem PART 2 discourse @NEG-4:HDU @FOC-4:DU
+misit mitto VERB 0 root
+
+§ neg-04b NEG-4 FIX-2
+# note = ne quidem en contact : quidem fixed de ne
+ne ne PART 3 advmod:neg Polarity=Neg @NEG-4
+quidem quidem PART 1 fixed @NEG-4 @FIX-2
+uenit venio VERB 0 root
+
+§ neg-05 NEG-5
+# note = nec « pas même », sans conjoint : advmod:neg du mot mis en relief
+nec neque CCONJ 2 advmod:neg Polarity=Neg @NEG-5:HDUF
+Caesar Caesar PROPN 3 nsubj
+uenit venio VERB 0 root
+
+§ neg-06a NEG-6
+# note = numquam ADV advmod:tmod
+numquam numquam ADV 2 advmod:tmod PronType=Neg @NEG-6:HDUF
+uenit venio VERB 0 root
+
+§ neg-06e NEG-6
+# note = nusquam ADV advmod:lmod
+nusquam nusquam ADV 2 advmod:lmod PronType=Neg @NEG-6:HDU
+latet lateo VERB 0 root
+
+§ neg-06b NEG-6
+# note = nihil adverbial : obl
+nihil nihil PRON 2 obl @NEG-6
+moror moror VERB 0 root
+
+§ neg-06c NEG-6 DET-1
+# note = nullus DET
+nulla nullus DET 2 det PronType=Neg @NEG-6:UF
+spes spes NOUN 3 nsubj
+erat sum AUX 0 root
+
+§ neg-06f NEG-6
+# note = nequaquam ADV advmod
+nequaquam nequaquam ADV 2 advmod PronType=Neg @NEG-6:HDU
+cessit cedo VERB 0 root
+
+§ neg-06d NEG-6
+# note = nonnulli : un seul mot
+nonnulli nonnullus DET 2 nsubj @NEG-6:US
+uenerunt venio VERB 0 root
+
+§ neg-07a NEG-7 INT-4
+# note = négation seule, reste promu : non conj du premier prédicat, an son cc
+uenies venio VERB 0 root
+an an PART 3 cc
+non non PART 1 conj Polarity=Neg @NEG-7
+? ? PUNCT 1 punct
+
+§ neg-07b NEG-7 CIR-6
+# note = si non : non promu prend la relation advcl de la proposition absente
+si si SCONJ 2 mark
+non non PART 4 advcl Polarity=Neg @NEG-7
+, , PUNCT 2 punct
+abibo abeo VERB 0 root
+
+§ neg-08a NEG-8
+# note = deux négations : chacune son analyse, aucune fusion
+nemo nemo PRON 3 nsubj PronType=Neg @NEG-8 @NEG-6:U
+non non PART 3 advmod:neg Polarity=Neg @NEG-8
+uenit venio VERB 0 root
+
+§ neg-08b NEG-8
+# note = non nihil : non nie nihil (négation locale)
+non non PART 2 advmod:neg Polarity=Neg @NEG-8
+nihil nihil PRON 3 obl @NEG-8
+profecit proficio VERB 0 root
+
+§ neg-09a NEG-9 ACI-2
+# note = noli + infinitif : nolo VERB, l'infinitif xcomp
+noli nolo VERB 0 root Mood=Imp @NEG-9:UL
+abire abeo VERB 1 xcomp VerbForm=Inf @NEG-9 @ACI-2
+
+§ neg-09b NEG-9 MOD-3
+# note = caue + subjonctif sans subordonnant : ccomp
+caue caveo VERB 0 root Mood=Imp
+facias facio VERB 1 ccomp Mood=Sub @NEG-9 @MOD-3
+
+§ par-01 PAR-1
+# note = coordonnant en tête de phrase : CCONJ cc de la racine
+sed sed CCONJ 2 cc @PAR-1:HDU
+abiit abeo VERB 0 root
+
+§ par-02a PAR-2 PAR-3
+# note = connecteurs PART discourse : nam, igitur
+nam nam PART 3 discourse @PAR-2:HDU
+Caesar Caesar PROPN 3 nsubj
+uenit venio VERB 0 root
+
+§ par-02b PAR-2 LI-4
+# note = igitur PART discourse, jamais cc
+Caesar Caesar PROPN 3 nsubj
+igitur igitur PART 3 discourse @PAR-2:HDU
+uenit venio VERB 0 root
+
+§ par-02c PAR-2 LI-4 SEG-1
+# note = itaque : PART discourse, un seul mot, lemme itaque
+itaque itaque PART 2 discourse @PAR-2:HDUL @LI-4:L @SEG-1:S
+abiit abeo VERB 0 root
+
+§ par-02d PAR-2
+# note = ergo et uero : ADV discourse
+ergo ergo ADV 2 discourse @PAR-2:HDU
+uenit venio VERB 0 root
+
+§ par-02e PAR-2
+Caesar Caesar PROPN 3 nsubj
+uero vero ADV 3 discourse @PAR-2:HDU
+uenit venio VERB 0 root
+
+§ par-02f PAR-2
+# note = enim et autem : PART discourse
+hic hic DET 3 nsubj
+enim enim PART 3 discourse @PAR-2:HDU
+uenit venio VERB 0 root
+
+§ par-03a PAR-3
+# note = connecteur dans une subordonnée initiale : il dépend du prédicat principal
+cum cum SCONJ 3 mark
+autem autem PART 5 discourse @PAR-3 @ORD-6 @PAR-2:U
+uenisset venio VERB 5 advcl Mood=Sub
+, , PUNCT 3 punct
+abiit abeo VERB 0 root
+
+§ par-03b PAR-3
+# note = connecteur dans un constituant : il dépend du prédicat principal
+in in ADP 3 case
+eo is DET 3 det
+autem autem PART 5 discourse @PAR-3
+anno annus NOUN 5 obl:tmod
+obiit obeo VERB 0 root
+
+§ par-03c PAR-3
+# note = dans une proposition coordonnée : il dépend du prédicat de ce conjoint
+uenit venio VERB 0 root
+, , PUNCT 4 punct
+nihil nihil PRON 4 obj
+dixit dico VERB 1 conj
+; ; PUNCT 6 punct
+abiit abeo VERB 1 conj
+enim enim PART 6 discourse @PAR-3
+
+§ par-04 PAR-4
+# note = adverbes de liaison et d'attitude : ADV advmod
+tamen tamen ADV 3 advmod @PAR-4:HDU
+certe certe ADV 3 advmod @PAR-4:HDU
+uenit venio VERB 0 root
+
+§ par-05a PAR-5 FIX-2
+# note = id est : id tête, est fixed, l'ensemble advmod de la reformulation nominale (appos)
+Caesarem Caesar PROPN 7 obj
+, , PUNCT 5 punct
+id is DET 5 advmod @PAR-5:HDU @FIX-2
+est sum AUX 3 fixed @PAR-5 @FIX-1
+ducem dux NOUN 1 appos @PAR-5
+, , PUNCT 5 punct
+uidi video VERB 0 root
+
+§ par-05b PAR-5
+# note = scilicet : ADV advmod de la reformulation
+Romam Roma PROPN 5 obl:lmod
+, , PUNCT 4 punct
+scilicet scilicet ADV 4 advmod @PAR-5:HDU @SEG-4:SL
+urbem urbs NOUN 1 appos @PAR-5
+petiit peto VERB 0 root
+
+§ par-06 PAR-6
+# note = plusieurs particules : chacune son analyse, toutes du même prédicat
+sed sed CCONJ 3 cc @PAR-6
+tamen tamen ADV 3 advmod @PAR-6
+uenit venio VERB 0 root
+
+§ pre-01a PRE-1
+# note = préposition antéposée à l'adjectif : case du nom, jamais de l'adjectif
+magna magnus ADJ 3 amod
+cum cum ADP 3 case AdpType=Prep @PRE-1:HDUF
+laude laus NOUN 4 obl
+uicit vinco VERB 0 root
+
+§ pre-01b PRE-1
+# note = qua de causa : de case de causa
+qua qui DET 3 det
+de de ADP 3 case @PRE-1
+causa causa NOUN 4 obl
+abiit abeo VERB 0 root
+
+§ pre-02a PRE-2
+# note = postposition tenus : AdpType=Post
+Tauro Taurus PROPN 3 obl:lmod
+tenus tenus ADP 1 case AdpType=Post @PRE-2:HDUF
+regnauit regno VERB 0 root
+
+§ pre-02b PRE-2 SEG-2 LEM-6
+# note = mecum : mot multi-tokens, le pronom porte la relation, cum case (Post)
+me ego PRON 3 obl @PRE-2 @SEG-2:SL
+~cum cum ADP 1 case AdpType=Post @PRE-2:HDUFS @SEG-2:SL @LEM-6:SL
+uenit venio VERB 0 root
+
+§ pre-02c PRE-2
+# note = préposition après son régime : case, AdpType=Prep
+quem qui PRON 3 obl
+contra contra ADP 1 case AdpType=Prep @PRE-2:HDUF
+pugnauit pugno VERB 0 root
+
+§ pre-03a PRE-3 POS-2
+# note = mea causa : causa NOUN, le possessif det
+mea meus DET 2 det @PRE-3 @POS-2
+causa causa NOUN 3 obl @PRE-3:HDU
+fecit facio VERB 0 root
+
+§ pre-03b PRE-3
+# note = honoris causa : le génitif nmod de causa
+honoris honor NOUN 2 nmod @PRE-3
+causa causa NOUN 3 obl @PRE-3:U
+dixit dico VERB 0 root
+
+§ pre-03c PRE-3
+# note = ergo + génitif : ADP case postposé
+illius ille DET 3 obl
+ergo ergo ADP 1 case AdpType=Post @PRE-3:HDUF
+uenit venio VERB 0 root
+
+§ pre-04a PRE-4
+# paire = pre-4
+# note = ante qui régit un cas : ADP case
+ante ante ADP 2 case @PRE-4:HDU @LA-5:L
+lucem lux NOUN 3 obl:tmod
+surrexit surgo VERB 0 root
+
+§ pre-04b PRE-4 LA-5
+# paire = pre-4
+# note = post sans régime au sens de temps : ADV advmod:tmod, même lemme
+post post ADV 2 advmod:tmod @PRE-4:HDU @LA-5:L
+uenit venio VERB 0 root
+
+§ pre-04c PRE-4
+# note = circa adverbe de lieu : advmod:lmod
+circa circa ADV 2 advmod:lmod @PRE-4:HDU
+errant erro VERB 0 root
+
+§ pre-04d PRE-4
+# note = multis post annis : l'ablatif obl de l'adverbe post, post advmod:tmod du verbe
+multis multus DET 3 det
+post post ADV 4 advmod:tmod @PRE-4:HDU
+annis annus NOUN 2 obl @PRE-4
+rediit redeo VERB 0 root
+
+§ pre-04e PRE-4 NOM-6
+# note = ad devant un nombre : ADV advmod du nombre
+ad ad ADV 2 advmod @PRE-4:HDU
+quadraginta quadraginta NUM 3 nummod NumType=Card
+milites miles NOUN 4 nsubj
+ceciderunt cado VERB 0 root
+
+§ pre-05a PRE-5 FIX-3
+# note = usque devant une préposition : ADV advmod du nom régi
+usque usque ADV 3 advmod @PRE-5:HDU @FIX-3
+ad ad ADP 3 case
+mortem mors NOUN 4 obl:tmod
+pugnauit pugno VERB 0 root
+
+§ pre-05b PRE-5
+# note = usque devant un nom sans préposition : ADP case
+usque usque ADP 2 case @PRE-5:HDU
+Romam Roma PROPN 3 obl:lmod
+uenit venio VERB 0 root
+
+§ pre-06 PRE-6
+# note = préposition devant un adverbe : case de l'adverbe, le groupe prend la relation de l'adverbe
+de de ADP 2 case @PRE-6:HDU
+repente repente ADV 3 advmod @PRE-6
+uenit venio VERB 0 root
+
+§ pre-06b PRE-6
+# note = adverbe écrit en un mot : pas de découpage
+postea postea ADV 2 advmod:tmod @PRE-6:S @SEG-2:S
+uenit venio VERB 0 root
+
+§ pre-07a PRE-7
+# note = préposition qui régit un infinitif : case de l'infinitif, groupe obl
+inter inter ADP 2 case @PRE-7
+ualere valeo VERB 6 obl VerbForm=Inf @PRE-7
+et et CCONJ 4 cc
+aegrotare aegroto VERB 2 conj VerbForm=Inf
+multum multum ADV 6 advmod
+interest intersum VERB 0 root
+
+§ pre-07b PRE-7 CIR-5
+# note = ante quam écrit en deux mots : subordonnant composé
+ante ante SCONJ 3 mark @PRE-7:HDU @CIR-5
+quam quam SCONJ 1 fixed @PRE-7 @CIR-5
+uenit venio VERB 5 advcl
+, , PUNCT 3 punct
+abiit abeo VERB 0 root
+
+§ pre-07c PRE-7 PTC-3
+# note = post + participe de date : case
+post post ADP 3 case @PRE-7:HDU
+urbem urbs NOUN 3 nsubj:pass
+conditam condo VERB 4 obl:tmod VerbForm=Part|Voice=Pass
+regnauit regno VERB 0 root
+
+§ pre-08a PRE-8
+# note = deux prépositions coordonnées sur un seul nom : la seconde conj de la première
+ante ante ADP 4 case
+et et CCONJ 3 cc @PRE-8
+post post ADP 1 conj @PRE-8
+brumam bruma NOUN 5 obl:tmod
+pluit pluo VERB 0 root
+
+§ pre-08b PRE-8 CO-4
+# note = préposition non répétée : elle ne dépend que du premier conjoint
+in in ADP 2 case @PRE-8 @CO-4
+urbe urbs NOUN 5 obl:lmod
+et et CCONJ 4 cc
+agris ager NOUN 2 conj
+uiuunt vivo VERB 0 root

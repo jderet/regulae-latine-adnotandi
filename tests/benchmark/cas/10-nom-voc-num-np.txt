@@ -1,0 +1,359 @@
+// Groupe nominal (NOM), vocatif et interjections (VOC), nombres (NUM), noms propres (NP).
+
+§ nom-01a NOM-1
+# note = génitif complément du nom : nmod, sans sous-type
+amor amor NOUN 3 nsubj
+patriae patria NOUN 1 nmod Case=Gen @NOM-1
+mouet moveo VERB 0 root
+
+§ nom-01b NOM-1
+# note = génitif de qualité et ablatif de qualité : nmod
+uir vir NOUN 0 root
+magni magnus ADJ 3 amod
+ingenii ingenium NOUN 1 nmod @NOM-1
+et et CCONJ 6 cc
+summa superus ADJ 6 amod Degree=Sup @LJ-3:L
+uirtute virtus NOUN 3 conj
+
+§ nom-01c NOM-1
+# note = groupe prépositionnel complément du nom : nmod
+liber liber NOUN 0 root
+de de ADP 3 case
+amicitia amicitia NOUN 1 nmod @NOM-1
+
+§ nom-02a NOM-2
+# note = groupe partitif : le mot de quantité est la tête, le génitif nmod
+multi multus DET 3 nsubj @NOM-2
+militum miles NOUN 1 nmod @NOM-2
+ceciderunt cado VERB 0 root
+
+§ nom-02b NOM-2 DET-4
+# note = unus ex illis : unus tête, le groupe en ex nmod
+unus unus NUM 4 nsubj @NOM-2
+ex ex ADP 3 case
+illis ille DET 1 nmod @NOM-2
+uenit venio VERB 0 root
+
+§ nom-02c NOM-2
+# note = génitif partitif après un superlatif : obl de l'adjectif
+fortissimi fortis ADJ 0 root Degree=Sup
+omnium omnis DET 1 obl @NOM-2
+sunt sum AUX 1 cop
+Belgae Belga PROPN 1 nsubj @LS-4:L
+
+§ nom-02d NOM-2
+# note = nihil noui : nihil tête, le génitif nmod
+nihil nihil PRON 3 obj @NOM-2
+noui novus ADJ 1 nmod @NOM-2
+audiui audio VERB 0 root
+
+§ nom-03a NOM-3
+# note = apposition : le premier nom est la tête, le second appos, quel que soit l'ordre
+urbs urbs NOUN 3 nsubj @NOM-3
+Roma Roma PROPN 1 appos @NOM-3
+creuit cresco VERB 0 root
+
+§ nom-03b NOM-3 NP-4
+Tarquinius Tarquinius PROPN 3 nsubj
+rex rex NOUN 1 appos @NOM-3 @NP-4
+regnauit regno VERB 0 root
+
+§ nom-03c NOM-3 EX-6
+# note = apposition détachée, même à distance
+Chrysopolim Chrysopolis PROPN 2 obj
+cepere capio VERB 0 root
+, , PUNCT 4 punct @EX-6
+urbem urbs NOUN 1 appos @NOM-3
+in in ADP 6 case
+Arabia Arabia PROPN 4 nmod
+
+§ nom-03d NOM-3
+# note = in loco Padule : le nom de lieu appos
+in in ADP 2 case
+loco locus NOUN 4 obl:lmod
+Padule Padulis PROPN 2 appos @NOM-3 _ Doute=lemme_hors_vocabularium
+uixit vivo VERB 0 root
+
+§ nom-04 NOM-4
+# note = nom de mesure au même cas : nmod (apposition partitive)
+farinam farina NOUN 4 obj
+libras libra NOUN 1 nmod @NOM-4
+quattuor quattuor NUM 2 nummod NumType=Card
+dedit do VERB 0 root
+
+§ nom-05a NOM-5
+# paire = nom-5
+# note = nom qui identifie le pronom : appos du pronom
+ego ego PRON 3 nsubj
+Marcus Marcus PROPN 1 appos @NOM-5
+scribo scribo VERB 0 root
+
+§ nom-05b NOM-5 PRD-1
+# paire = nom-5
+# note = nom borné au temps de l'action (« en tant que consuls ») : advcl:pred
+nos nos PRON 3 nsubj
+consules consul NOUN 3 advcl:pred @NOM-5 @PRD-1
+perferemus perfero VERB 0 root
+
+§ nom-05c NOM-5
+# note = sujet non exprimé : le nominatif est nsubj
+Themistocles Themistocles PROPN 2 nsubj @NOM-5
+ueni venio VERB 0 root
+
+§ nom-06 NOM-6
+# note = adverbe qui modifie un groupe nominal : advmod
+paene paene ADV 2 advmod @NOM-6
+omnes omnis DET 3 nsubj
+fugerunt fugio VERB 0 root
+
+§ nom-06b NOM-6
+circiter circiter ADV 2 advmod @NOM-6:HDU
+mille mille NUM 3 nummod NumType=Card
+homines homo NOUN 4 nsubj
+uenerunt venio VERB 0 root
+
+§ nom-07 NOM-7 EX-6
+# note = apposition de proposition : appos du prédicat de la proposition
+Caesar Caesar PROPN 2 nsubj
+uicit vinco VERB 0 root
+, , PUNCT 4 punct
+rem res NOUN 2 appos @NOM-7
+non non PART 6 advmod:neg Polarity=Neg
+difficilem difficilis ADJ 4 amod
+
+§ voc-01a VOC-1 VOC-2 EX-6
+# note = apostrophe : vocative du prédicat ; les virgules se rattachent à l'apostrophe
+Marce Marcus PROPN 3 vocative Case=Voc @VOC-1 @VOC-2:F @LS-5:L
+, , PUNCT 1 punct @EX-6
+ueni venio VERB 0 root Mood=Imp
+
+§ voc-01b VOC-1
+# note = apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, en attente)
+si si SCONJ 2 mark
+uenies venio VERB 6 advcl
+, , PUNCT 4 punct
+Marce Marcus PROPN 6 vocative Case=Voc @VOC-1
+, , PUNCT 4 punct
+gaudebo gaudeo VERB 0 root
+
+§ voc-01c VOC-1
+# note = apostrophe seule : racine
+o o INTJ 2 discourse
+Romani Romanus PROPN 0 root Case=Voc @VOC-1
+
+§ voc-02a VOC-2
+# note = Case=Voc même quand la forme se confond avec le nominatif
+patres pater NOUN 3 vocative Case=Voc @VOC-2:HDF
+conscripti conscribo VERB 1 acl VerbForm=Part|Voice=Pass
+audite audio VERB 0 root Mood=Imp
+
+§ voc-02b VOC-2
+# note = seconde apostrophe à la même personne : appos de la première
+mea meus DET 2 det
+Ipsitilla Ipsitilla PROPN 7 vocative Case=Voc Doute=lemme_hors_vocabularium
+, , PUNCT 5 punct
+meae meus DET 5 det
+deliciae deliciae NOUN 2 appos Case=Voc @VOC-2 @LS-3:L
+, , PUNCT 5 punct
+ueni venio VERB 0 root Mood=Imp
+
+§ voc-03 VOC-3
+# note = interjection : INTJ discourse du prédicat (VOC-3, en attente)
+heu heu INTJ 3 discourse @VOC-3:HDU @LI-6:L
+quid quis PRON 3 obj
+agam ago VERB 0 root Mood=Sub
+? ? PUNCT 3 punct
+
+§ voc-03b VOC-3
+# note = juron : INTJ discourse
+hercle hercle INTJ 2 discourse @VOC-3:HDU
+uerum verus ADJ 0 root
+est sum AUX 2 cop
+
+§ voc-04 VOC-4
+# note = ecce + nominatif : phrase sans verbe, le nom racine, ecce discourse
+ecce ecce INTJ 2 discourse @VOC-4:HDU
+homo homo NOUN 0 root @VOC-4
+
+§ voc-05 VOC-5
+# note = uae + datif : l'interjection racine, le datif obl
+uae vae INTJ 0 root @VOC-5:HDU @LI-6:L
+uictis vinco VERB 1 obl VerbForm=Part|Voice=Pass|Case=Dat @VOC-5 @PTC-4
+
+§ voc-06a VOC-6
+# note = salue : impératif racine, l'apostrophe vocative
+salue salveo VERB 0 root Mood=Imp @VOC-6:HDU
+, , PUNCT 3 punct
+Marce Marcus PROPN 1 vocative Case=Voc
+
+§ voc-06b VOC-6 MOD-2
+# note = age devant un impératif : VERB discourse du verbe suivant
+age ago VERB 3 discourse Mood=Imp @VOC-6:HDUL @MOD-2:HDUL
+, , PUNCT 1 punct
+dic dico VERB 0 root Mood=Imp
+
+§ voc-06c VOC-6 OR-4
+# note = quaeso en incise : parataxis:reporting
+dic dico VERB 0 root Mood=Imp
+, , PUNCT 3 punct
+quaeso quaeso VERB 1 parataxis:reporting @VOC-6 @OR-4
+, , PUNCT 3 punct
+quid quis PRON 6 obj
+uelis volo VERB 1 ccomp Mood=Sub
+
+§ num-01a NUM-1
+# note = cardinal avec un nom : NUM nummod
+tres tres NUM 2 nummod NumType=Card @NUM-1:HDUF @LN-1:L
+milites miles NOUN 3 nsubj
+uenerunt venio VERB 0 root
+
+§ num-01b NUM-1
+# note = cardinal seul : relation de sa fonction
+tres tres NUM 2 nsubj NumType=Card @NUM-1:HDU
+uenerunt venio VERB 0 root
+
+§ num-02a NUM-2 NUM-7
+# note = milia : NUM tête, le multiplicateur nummod, la chose comptée nmod
+duo duo NUM 2 nummod NumType=Card @NUM-2
+milia mille NUM 4 obl NumType=Card @NUM-2:HDUL @NUM-7 @LN-1:L
+passuum passus NOUN 2 nmod @NUM-2
+abest absum VERB 0 root
+
+§ num-02b NUM-2
+# note = mille au singulier : nummod du nom
+mille mille NUM 2 nummod NumType=Card @NUM-2:HDU
+passus passus NOUN 3 obl
+ambulauit ambulo VERB 0 root
+
+§ num-03a NUM-3 LN-6
+# note = nombre composé sans conjonction : premier mot tête, les suivants flat
+uiginti viginti NUM 3 nummod NumType=Card @NUM-3 @LN-6:L
+tres tres NUM 1 flat NumType=Card @NUM-3
+naues navis NOUN 4 nsubj
+uenerunt venio VERB 0 root
+
+§ num-03b NUM-3
+# note = avec et : coordination
+tres tres NUM 4 nummod NumType=Card @NUM-3
+et et CCONJ 3 cc @NUM-3
+uiginti viginti NUM 1 conj NumType=Card @NUM-3
+naues navis NOUN 5 obj
+uidit video VERB 0 root
+
+§ num-04a NUM-4 LN-2
+# note = ordinal : ADJ NumType=Ord, amod
+primus primus ADJ 2 amod NumType=Ord @NUM-4:HDUF @LN-2:L
+dies dies NOUN 3 nsubj
+uenit venio VERB 0 root
+
+§ num-04b NUM-4
+# note = forme adverbiale « premièrement » : ADV advmod
+primum primum ADV 2 advmod @NUM-4:HDU
+dicam dico VERB 0 root
+
+§ num-05a NUM-5 LN-5
+# note = chiffre romain ordinal : NUM amod, NumType=Ord, NumForm=Roman, valeur en MISC
+legio legio NOUN 3 nsubj
+X X NUM 1 amod NumForm=Roman|NumType=Ord NumValue=10 @NUM-5:HDUFM @LN-5:LFM
+uenit venio VERB 0 root
+
+§ num-05b NUM-5
+# note = chiffre romain cardinal : nummod
+milia mille NUM 4 obl NumType=Card
+passuum passus NOUN 1 nmod
+XX XX NUM 1 nummod NumForm=Roman|NumType=Card NumValue=20 @NUM-5:HDUFM
+abest absum VERB 0 root
+
+§ num-06a NUM-6 LN-3
+# note = distributif : ADJ NumType=Dist, amod
+singulos singuli ADJ 2 amod NumType=Dist @NUM-6:HDUF @LN-3:L @LJ-2:L
+agros ager NOUN 3 obj
+dedit do VERB 0 root
+
+§ num-06b NUM-6 LN-4
+# note = adverbe multiplicatif : ADV NumType=Mult, advmod
+bis bis ADV 2 advmod NumType=Mult @NUM-6:HDUF @LN-4:L
+uenit venio VERB 0 root
+
+§ num-07 NUM-7
+# note = âge : annos obl de natus
+annos annus NOUN 2 obl @NUM-7
+natus nascor VERB 0 root VerbForm=Part
+uiginti viginti NUM 1 nummod NumType=Card
+
+§ np-01 NP-1 LR-4
+# note = nom propre composé : premier mot tête, les suivants flat:name, tous PROPN
+Gaius Gaius PROPN 4 nsubj @NP-1:HDU @LR-4:L
+Iulius Julius PROPN 1 flat:name @NP-1:HDU @LR-4:L @LG-2:L
+Caesar Caesar PROPN 1 flat:name @NP-1:HDU @LR-1:L
+uenit venio VERB 0 root
+
+§ np-02a NP-2
+# note = génitif de filiation : nmod, pas flat:name
+Hannibal Hannibal PROPN 3 nsubj
+Gisgonis Gisgo PROPN 1 nmod @NP-2
+uenit venio VERB 0 root
+
+§ np-02b NP-2
+# note = Marcus Marci filius : filius appos, le génitif nmod de filius
+Marcus Marcus PROPN 4 nsubj
+Marci Marcus PROPN 3 nmod @NP-2
+filius filius NOUN 1 appos @NP-2
+uenit venio VERB 0 root
+
+§ np-03a NP-3
+# note = nom propre à structure interne : Forum Iulii, Iulii nmod
+Forum Forum PROPN 3 obl:lmod
+Iulii Julius PROPN 1 nmod @NP-3
+uenit venio VERB 0 root
+
+§ np-03b NP-3
+# paire = np-3
+# note = surnom écrit avec une majuscule : PROPN flat:name
+Scipio Scipio PROPN 3 nsubj
+Africanus Africanus PROPN 1 flat:name @NP-3:HDU
+uicit vinco VERB 0 root
+
+§ np-03c NP-3
+# paire = np-3
+# note = adjectif en minuscule : amod
+Alexander Alexander PROPN 3 nsubj
+magnus magnus ADJ 1 amod @NP-3:HDU
+uicit vinco VERB 0 root
+
+§ np-04 NP-4
+# note = deux personnes nommées à la suite : conj
+Castorem Castor PROPN 4 obj
+Pollucem Pollux PROPN 1 conj @NP-4
+~que que CCONJ 2 cc
+colunt colo VERB 0 root
+
+§ np-05 NP-5 LE-3
+# note = abréviation : forme écrite, lemme et traits du mot complet, Abbr=Yes
+M. Marcus PROPN 3 nsubj Abbr=Yes @NP-5:HDULF @LE-3:LF @LEM-6:L
+Tullius Tullius PROPN 1 flat:name
+dixit dico VERB 0 root
+
+§ np-06a NP-6
+# note = date : le nom du jour obl:tmod, le mois amod
+Kalendis Kalendae PROPN 3 obl:tmod @NP-6 @LS-3:L
+Ianuariis Januarius ADJ 1 amod @NP-6:HDU
+uenit venio VERB 0 root
+
+§ np-06b NP-6 ABS-1
+# note = date consulaire : ablatif absolu, consulibus tête, les consuls nsubj coordonnés
+M. Marcus PROPN 5 nsubj Abbr=Yes
+Messala Messalla PROPN 1 flat:name
+M. Marcus PROPN 1 conj Abbr=Yes @NP-6
+Pisone Piso PROPN 3 flat:name
+consulibus consul NOUN 6 advcl:abs @NP-6 @ABS-1
+uenit venio VERB 0 root
+
+§ np-06c NP-6 NUM-5 LE-3
+# note = a. d. III Kal. Apr. : diem obl:tmod, ante case, III amod, Kalendas nmod, Apriles amod de Kalendas
+a. ante ADP 2 case Abbr=Yes @NP-6:HDUL
+d. dies NOUN 6 obl:tmod Abbr=Yes @NP-6:HDUL
+III III NUM 2 amod NumForm=Roman|NumType=Ord NumValue=3 @NP-6 @NUM-5
+Kal. Kalendae PROPN 2 nmod Abbr=Yes @NP-6
+Apr. Aprilis ADJ 4 amod Abbr=Yes @NP-6
+uenit venio VERB 0 root

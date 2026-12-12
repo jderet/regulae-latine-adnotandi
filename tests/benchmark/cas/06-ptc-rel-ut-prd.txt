@@ -1,0 +1,275 @@
+// Participe (PTC), relative (REL), complétive en ut (UT), prédicatif (PRD), substantivé (SUB), possessif (POS).
+
+§ ptc-01 PTC-1 PTC-5
+# paire = ptc-1/2
+# note = participe épithète : acl du nom, jamais amod ; VERB sous le lemme du verbe
+res res NOUN 3 nsubj
+gestae gero VERB 1 acl VerbForm=Part|Voice=Pass @PTC-1 @PTC-5:UL
+memorabiles memorabilis ADJ 0 root
+sunt sum AUX 3 cop
+
+§ ptc-02a PTC-2
+# paire = ptc-1/2
+# note = participe prédicatif accordé au sujet exprimé : advcl:pred du verbe, non acl du nom
+Marcus Marcus PROPN 3 nsubj
+flens fleo VERB 3 advcl:pred VerbForm=Part|Voice=Act|Aspect=Imp @PTC-2 @LEM-8:F
+abiit abeo VERB 0 root
+
+§ ptc-02b PTC-2
+# note = participe prédicatif sans nom exprimé
+comminatus comminor VERB 2 advcl:pred VerbForm=Part|Voice=Pass @PTC-2 @LEM-9:F
+eiecit eicio VERB 0 root
+
+§ ptc-02c PTC-2 ORD-2
+# note = participe prédicatif accordé à l'objet, en hyperbate
+hostem hostis NOUN 3 obj
+fugientem fugio VERB 3 advcl:pred VerbForm=Part @PTC-2
+cepit capio VERB 0 root
+
+§ ptc-03a PTC-3
+# note = participe dominant sous préposition : tête du groupe, nom nsubj:pass, groupe obl
+de de ADP 3 case
+urbe urbs NOUN 3 nsubj:pass @PTC-3
+capta capio VERB 4 obl VerbForm=Part|Voice=Pass @PTC-3
+narrat narro VERB 0 root
+
+§ ptc-03b PTC-3
+# note = participe dominant en fonction de sujet
+occisus occido VERB 4 nsubj VerbForm=Part|Voice=Pass @PTC-3
+dictator dictator NOUN 1 nsubj:pass @PTC-3
+pulcherrimum pulcher ADJ 5 amod Degree=Sup @LJ-3:L @LEM-4:L
+uidebatur video VERB 0 root Voice=Pass
+facinus facinus NOUN 4 xcomp
+
+§ ptc-04 PTC-4 SUB-2
+# note = participe substantivé : relation de sa fonction, VERB sous le lemme du verbe
+amantes amo VERB 2 nsubj VerbForm=Part @PTC-4 @SUB-2:ULHD
+amentes amens ADJ 0 root
+sunt sum AUX 2 cop
+
+§ ptc-05 PTC-5 LJ-5
+# note = participe lexicalisé à article d'adjectif, employé dans ce sens : ADJ sous son propre lemme
+uir vir NOUN 0 root
+doctus doctus ADJ 1 amod @PTC-5:UL @LJ-5:UL
+
+§ rel-01a REL-1 REL-3
+# note = relative à antécédent : acl:relcl ; le relatif garde sa fonction
+liber liber NOUN 4 nsubj
+quem qui PRON 3 obj @REL-3:HDUL
+legi lego VERB 1 acl:relcl @REL-1
+bonus bonus ADJ 0 root
+est sum AUX 4 cop
+
+§ rel-01b REL-1
+# note = démonstratif corrélatif antécédent
+is is DET 4 nsubj
+qui qui PRON 3 nsubj @REL-3
+uenit venio VERB 1 acl:relcl @REL-1
+amicus amicus NOUN 0 root @SUB-1:UL
+est sum AUX 4 cop
+
+§ rel-02a REL-2
+# note = relative autonome sujet : csubj:relcl
+qui qui PRON 3 nsubj
+bene bene ADV 3 advmod
+amat amo VERB 5 csubj:relcl @REL-2
+bene bene ADV 5 advmod
+castigat castigo VERB 0 root
+
+§ rel-02b REL-2
+# note = relative autonome objet : ccomp:relcl
+quae qui PRON 3 obj @REL-3:HDU
+mente mens NOUN 3 obl
+agitaui agito VERB 4 ccomp:relcl @REL-2
+audistis audio VERB 0 root
+
+§ rel-02c REL-2 CIR-3
+# note = relative autonome circonstancielle, adverbe relatif de lieu : advcl:relcl
+ibo eo VERB 0 root @LV-3:L
+quo quo ADV 3 advmod:lmod @CIR-3:HDU
+uoles volo VERB 1 advcl:relcl @REL-2 @CIR-3
+
+§ rel-02d REL-2
+# note = relative autonome attribut d'un verbe copulatif autre que sum : xcomp:relcl
+fio fio VERB 0 root
+quod qui PRON 1 xcomp:relcl @REL-2
+es sum AUX 2 cop
+
+§ rel-03 REL-3 DET-3 EX-6
+# note = relatif déterminant : DET det sous le lemme qui
+diem dies NOUN 2 obj
+dicit dico VERB 0 root
+, , PUNCT 6 punct @EX-6
+qua qui DET 5 det @REL-3:HDU @DET-3:HDUL
+die dies NOUN 6 obl:tmod @LT-2
+conueniant convenio VERB 1 acl:relcl Mood=Sub @REL-1
+
+§ rel-04 REL-4 PAR-3
+# note = relatif de liaison en tête de phrase : sa proposition est la racine, il garde sa fonction
+quem qui PRON 3 obj @REL-4 @REL-3
+cum cum SCONJ 3 mark
+uidisset video VERB 5 advcl Mood=Sub
+, , PUNCT 3 punct
+fugit fugio VERB 0 root @REL-4
+
+§ rel-05 REL-5 INT-1
+# paire = rel-2/5
+# note = interrogative indirecte : ccomp, pas de :relcl
+nescio nescio VERB 0 root
+quid quis PRON 3 obj @INT-1 @DET-2:UL
+dicas dico VERB 1 ccomp Mood=Sub @REL-5
+
+§ rel-05b REL-2
+# paire = rel-2/5
+# note = relative autonome objet à l'indicatif : ccomp:relcl
+audio audio VERB 0 root
+quae qui PRON 3 obj @LEM-5:L
+dicis dico VERB 1 ccomp:relcl @REL-2
+
+§ ut-01a UT-1 NEG-3
+# note = crainte : ne SCONJ mark, la proposition ccomp
+timeo timeo VERB 0 root
+ne ne SCONJ 3 mark @NEG-3:HDU @UT-1:HDU
+ueniat venio VERB 1 ccomp Mood=Sub @UT-1
+
+§ ut-01b UT-1
+# note = impersonnel d'événement : csubj
+accidit accido VERB 0 root
+ut ut SCONJ 4 mark
+Caesar Caesar PROPN 4 nsubj
+abesset absum VERB 1 csubj Mood=Sub @UT-1 @IMP-1
+
+§ ut-01c UT-1
+# note = sujet d'un verbe passif : csubj:pass
+imperatum impero VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 1 aux:pass
+ut ut SCONJ 4 mark
+manerent maneo VERB 1 csubj:pass Mood=Sub @UT-1 @IMP-5
+
+§ ut-01d UT-1 CIR-2
+# note = empêchement avec quominus : ccomp
+impedio impedio VERB 0 root
+quominus quominus SCONJ 3 mark @UT-1:HDU @CIR-2:U
+abeat abeo VERB 1 ccomp Mood=Sub @UT-1
+
+§ ut-01e UT-1
+# note = réalisation : facio ut, ccomp
+efficiam efficio VERB 0 root
+ut ut SCONJ 3 mark
+intellegas intellego VERB 1 ccomp Mood=Sub @UT-1
+
+§ ut-01f UT-1
+# note = ut non : ccomp, non nie le verbe de la complétive
+efficit efficio VERB 0 root
+ut ut SCONJ 4 mark
+non non PART 4 advmod:neg Polarity=Neg @NEG-2
+timeam timeo VERB 1 ccomp Mood=Sub @UT-1
+
+§ ut-02a UT-2
+# paire = ut-1/2
+# note = finale circonstancielle : advcl
+uenit venio VERB 0 root
+ut ut SCONJ 3 mark @CIR-1:HDU
+uideret video VERB 1 advcl Mood=Sub @UT-2
+
+§ ut-02b UT-2 COR-8
+# note = consécutive annoncée par un corrélatif : advcl du prédicat principal
+tanta tantus DET 2 det @COR-8 @DET-1:U
+uis vis NOUN 3 nsubj @LS-1:L
+fuit sum AUX 0 root
+ut ut SCONJ 7 mark
+muri murus NOUN 7 nsubj
+omnes omnis DET 5 det
+caderent cado VERB 3 advcl Mood=Sub @UT-2 @COR-8
+
+§ ut-03 UT-3 CN-1
+# note = proposition en ut complément d'un nom : acl
+spem spes NOUN 2 obj
+habebat habeo VERB 0 root
+ut ut SCONJ 5 mark
+hostes hostis NOUN 5 nsubj
+cederent cedo VERB 1 acl Mood=Sub @UT-3 @CN-1
+
+§ ut-03b UT-3 CN-1
+# note = proposition en ne complément d'un nom : acl
+timor timor NOUN 5 nsubj
+ne ne SCONJ 5 mark
+ueniret venio VERB 1 acl Mood=Sub @UT-3 @CN-1
+omnes omnis DET 5 obj
+tenebat teneo VERB 0 root
+
+§ prd-01a PRD-1
+# paire = prd-1/2
+# note = adjectif prédicat secondaire : advcl:pred du verbe
+laetus laetus ADJ 2 advcl:pred @PRD-1
+uenit venio VERB 0 root
+
+§ prd-01b PRD-1 NOM-4
+# note = nom borné au temps de l'action (« quand il était enfant ») : advcl:pred
+puer puer NOUN 3 advcl:pred @PRD-1 @NOM-4
+Romam Roma PROPN 3 obl:lmod
+uenit venio VERB 0 root
+
+§ prd-01c PRD-1
+# note = plusieurs prédicats secondaires accordés au sujet non exprimé
+abeunt abeo VERB 0 root
+securi securus ADJ 1 advcl:pred @PRD-1
+domum domus NOUN 1 obl:lmod @LT-1 @LT-5
+
+§ prd-02 PRD-2
+# paire = prd-1/2
+# note = attribut obligatoire d'un verbe copulatif autre que sum : xcomp
+poeta poeta NOUN 2 xcomp @PRD-2
+nascitur nascor VERB 0 root
+
+§ sub-01a SUB-1
+# note = adjectif substantivé à article de nom : NOUN sous le lemme du nom
+malum malum NOUN 2 obj @SUB-1:UL @LS-6:UL
+uitat vito VERB 0 root
+
+§ sub-01b SUB-1
+amicus amicus NOUN 2 nsubj @SUB-1:UL
+uenit venio VERB 0 root
+
+§ sub-02 SUB-2
+# note = adjectif substantivé sans article de nom : garde ADJ et son lemme
+fortes fortis ADJ 3 obj @SUB-2:ULHD
+fortuna fortuna NOUN 3 nsubj
+adiuuat adjuvo VERB 0 root
+
+§ sub-03a SUB-3
+# note = pluriel pronominal : DET sous omnis, jamais NOUN
+omnia omnis DET 2 obj @SUB-3:UL
+uidit video VERB 0 root
+
+§ sub-03b SUB-3 DET-1
+multa multus DET 2 obj @SUB-3:UL
+scripsit scribo VERB 0 root
+
+§ sub-03c SUB-3 LJ-1 LP-7
+# note = ceteri : lemme ceterus
+ceteri ceterus DET 2 nsubj @SUB-3:UL @LJ-1:L @LP-7:L
+fugerunt fugio VERB 0 root
+
+§ pos-01 POS-1
+# note = génitif non accordé de is complément d'un nom : nmod, DET
+pater pater NOUN 3 nsubj
+eius is DET 1 nmod @POS-1:HDU
+uenit venio VERB 0 root
+
+§ pos-02 POS-2
+pater pater NOUN 3 nsubj
+meus meus DET 1 det Poss=Yes @POS-2:HDUF
+uenit venio VERB 0 root
+
+§ pos-03 POS-3
+# note = démonstratif accordé au génitif avec un nom au génitif : det
+huius hic DET 2 det @POS-3
+rei res NOUN 3 nmod
+causa causa NOUN 4 obl @PRE-3
+uenit venio VERB 0 root
+
+§ pos-04 POS-4 LP-3
+# note = possessif employé seul : garde suus et DET, relation de sa fonction
+suos suus DET 2 obj Reflex=Yes @POS-4:HDUL @LP-3:L
+laudat laudo VERB 0 root

@@ -1,0 +1,237 @@
+// Focalisants (FOC), lemmes et traits (LEM), compléments de nom et d'adjectif (CN), modes (MOD), ordre (ORD), DEPS (CO-9).
+
+§ foc-01 FOC-1 FOC-3
+# note = etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)
+etiam etiam ADV 2 advmod:emph @FOC-1 @FOC-3 @FOC-2:U
+pueri puer NOUN 3 nsubj
+uenerunt venio VERB 0 root
+
+§ foc-01b FOC-1
+# note = particule exclusive tantum : advmod:emph (FOC-1, en attente)
+tantum tantum ADV 2 advmod:emph @FOC-1 @FOC-3 @LA-3:L
+tres tres NUM 3 nsubj
+uenerunt venio VERB 0 root
+
+§ foc-02 FOC-2 FOC-3
+# note = quoque PART, suit sa portée
+ego ego PRON 3 nsubj
+quoque quoque PART 1 advmod:emph @FOC-2:HDU @FOC-3 @SEG-1:S @LI-4:L
+uenio venio VERB 0 root
+
+§ foc-03 FOC-3
+# note = etiam si : la particule dépend du prédicat de la subordonnée
+etiam etiam ADV 3 advmod:emph @FOC-3
+si si SCONJ 3 mark
+pluet pluo VERB 5 advcl
+, , PUNCT 3 punct
+ueniam venio VERB 0 root
+
+§ foc-04a FOC-4
+# note = modo « tout à l'heure » : advmod:tmod
+modo modo ADV 2 advmod:tmod @FOC-4:HDU
+uenit venio VERB 0 root
+
+§ foc-04b FOC-4
+# note = modo nom : NOUN obl
+hoc hic DET 2 det
+modo modus NOUN 3 obl @FOC-4:HDUL
+fecit facio VERB 0 root
+
+§ foc-04c FOC-4
+# note = modo « pourvu que » : SCONJ mark
+ueniam venio VERB 0 root
+modo modo SCONJ 3 mark @FOC-4:HDU
+liceat licet VERB 1 advcl Mood=Sub
+
+§ foc-04d FOC-4 DET-1
+# note = tantum déterminant : DET
+tantum tantus DET 3 obj @FOC-4:UL
+pecuniae pecunia NOUN 1 nmod
+habet habeo VERB 0 root
+
+§ foc-04e FOC-4 LJ-3
+# note = maxime adverbe de degré : advmod
+maxime magnopere ADV 2 advmod @FOC-4 @LA-4:L
+utilis utilis ADJ 0 root
+est sum AUX 2 cop
+
+§ foc-04f FOC-4
+# note = modo… modo : chacun advmod:tmod de son prédicat
+modo modo ADV 2 advmod:tmod @FOC-4
+ridet rideo VERB 0 root
+, , PUNCT 5 punct
+modo modo ADV 5 advmod:tmod @FOC-4
+flet fleo VERB 2 conj
+
+§ lem-01 LEM-1 LX-3 LG-2
+# note = lemme : vedette sans quantités, v et j consonantiques, minuscule sauf nom propre
+iuuenis juvenis NOUN 2 nsubj @LEM-1:L @LX-3:L @LG-2:L
+uenit venio VERB 0 root @LEM-1:L
+Pompeium Pompeius PROPN 2 obj @LX-3:L @LR-1:L
+
+§ lem-03a LEM-3 LS-4
+# note = peuple : lemme au singulier
+Germani Germanus PROPN 2 nsubj @LEM-3:L @LS-4:L @LR-3:L
+pugnant pugno VERB 0 root
+
+§ lem-03b LEM-3 LR-2
+# note = nom propre grec : nominatif de sa propre déclinaison ; nom de femme : son propre lemme
+Didonem Dido PROPN 2 obj @LEM-3:L @LR-2:L
+amauit amo VERB 0 root
+Iulia Julia PROPN 2 nsubj @LEM-3:L @LR-2:L
+
+§ lem-07 LEM-7 LEM-8 LEM-9
+# note = traits : inventaire et valeurs de LEM-7 ; temps et aspect selon LEM-8
+rosae rosa NOUN 2 nsubj Case=Nom|Gender=Fem|Number=Plur @LEM-7:F @LS-1:L
+florebant floreo VERB 0 root Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act @LEM-7:F @LEM-8:F
+
+§ lem-08 LEM-8
+# note = plus-que-parfait et futur antérieur
+uenerat venio VERB 0 root Aspect=Perf|Mood=Ind|Tense=Pqp|VerbForm=Fin @LEM-8:F
+cum cum SCONJ 3 mark
+uenero venio VERB 1 advcl Aspect=Perf|Mood=Ind|Tense=Fut|VerbForm=Fin @LEM-8:F
+
+§ lem-09 LEM-9 LV-8
+# note = déponent : Voice=Pass aux formes passives, Voice=Act au participe présent ; lemme passif
+sequens sequor VERB 3 advcl:pred VerbForm=Part|Voice=Act|Aspect=Imp @LEM-9:FL @LV-8:L @LV-1:L
+eum is DET 3 obj
+sequitur sequor VERB 0 root Voice=Pass @LEM-9:FL
+
+§ cn-01 CN-1 ACI-1
+# note = infinitive complément d'un nom : acl ; l'accusatif reste nsubj
+nuntius nuntius NOUN 5 nsubj
+te tu PRON 4 nsubj @CN-1
+quaestorem quaestor NOUN 4 xcomp
+factum facio VERB 1 acl VerbForm=Part|Voice=Pass @CN-1
+uenit venio VERB 0 root
+
+§ cn-02a CN-2
+# paire = cn-2
+# note = infinitif sans sujet propre d'un adjectif : xcomp
+paratus paratus ADJ 0 root
+pugnare pugno VERB 1 xcomp VerbForm=Inf @CN-2
+est sum AUX 1 cop
+
+§ cn-02b CN-2
+# paire = cn-2
+# note = proposition avec subordonnant complément d'un adjectif : ccomp
+dignus dignus ADJ 0 root
+est sum AUX 1 cop
+ut ut SCONJ 4 mark
+laudetur laudo VERB 1 ccomp Mood=Sub|Voice=Pass @CN-2
+
+§ cn-03 CN-3 REL-2
+# note = relative sans antécédent complément d'un adjectif : ccomp:relcl
+dignus dignus ADJ 0 root
+est sum AUX 1 cop
+qui qui PRON 4 nsubj @CN-3
+imperet impero VERB 1 ccomp:relcl Mood=Sub @CN-3 @REL-2
+
+§ cn-04 CN-4
+# note = nom prédicat de sum, proposition sujet : csubj
+tempus tempus NOUN 0 root
+est sum AUX 1 cop
+abire abeo VERB 1 csubj VerbForm=Inf @CN-4
+
+§ cn-05 CN-5
+# note = proposition qui complète un adverbe : advcl
+satis satis ADV 4 obj
+ad ad ADP 3 mark
+uiuendum vivo VERB 1 advcl VerbForm=Ger @CN-5
+habet habeo VERB 0 root
+
+§ mod-01a MOD-1
+# note = utinam : ADV advmod du prédicat, la proposition racine
+utinam utinam ADV 2 advmod @MOD-1:HDU
+ueniat venio VERB 0 root Mood=Sub @MOD-1
+
+§ mod-01b MOD-1 CIR-7
+# note = o si + subjonctif : si mark, la proposition reste racine
+o o INTJ 3 discourse
+si si SCONJ 3 mark @MOD-1:HDU
+ueniat venio VERB 0 root Mood=Sub @MOD-1
+
+§ mod-02 MOD-2 SEG-4
+# note = sodes formule de politesse : ADV discourse (VOC-6 dit parataxis:reporting : conflit signalé)
+dic dico VERB 0 root Mood=Imp
+, , PUNCT 3 punct
+sodes sodes ADV 1 discourse @MOD-2:HDUL @SEG-4:SL
+
+§ mod-03a MOD-3
+# note = fac + subjonctif sans subordonnant : ccomp
+fac facio VERB 0 root Mood=Imp
+uenias venio VERB 1 ccomp Mood=Sub @MOD-3
+
+§ mod-03b MOD-3
+uelim volo VERB 0 root Mood=Sub
+scribas scribo VERB 1 ccomp Mood=Sub @MOD-3
+
+§ mod-05a MOD-5
+# note = voix moyenne : Voice=Pass, sujet nsubj:pass
+puer puer NOUN 2 nsubj:pass @MOD-5
+lauatur lavo VERB 0 root Voice=Pass @MOD-5:F
+
+§ mod-05b MOD-5
+# note = verbe actif + se : se obj
+se sui PRON 2 obj Reflex=Yes @MOD-5
+mouet moveo VERB 0 root
+
+§ mod-06 MOD-6
+# note = subjonctif d'exhortation : racine, Mood=Sub
+eamus eo VERB 0 root Mood=Sub @MOD-6:HDF
+
+§ ord-02 ORD-2
+# note = hyperbate : le mot dépend de sa tête grammaticale, arbre non projectif
+magnum magnus ADJ 4 amod @ORD-2
+nobis nos PRON 3 obl
+attulit affero VERB 0 root @LG-3:L @LV-6:L
+dolorem dolor NOUN 3 obj
+
+§ ord-03 ORD-3
+# note = conjoint disjoint : conj du premier conjoint, cc du second
+Gallos Gallus PROPN 2 obj
+uicit vinco VERB 0 root
+et et CCONJ 4 cc @ORD-3
+Belgas Belga PROPN 1 conj @ORD-3
+
+§ ord-04 ORD-4 SEG-6
+# note = tmèse : le préverbe isolé ADV advmod, lemmatisé sous sa forme ; le verbe garde le lemme de sa forme
+inter inter ADV 3 advmod @ORD-4:HDUL @SEG-6:L
+enim enim PART 3 discourse
+iecta jacio VERB 0 root VerbForm=Part|Voice=Pass @ORD-4:L
+est sum AUX 3 aux:pass
+
+§ ord-04b ORD-4 SEG-6
+# note = per intensif séparé : ADV advmod de l'adjectif
+per per ADV 3 advmod @ORD-4:HDUL @SEG-6:L
+mihi ego PRON 3 obl
+gratum gratus ADJ 0 root
+est sum AUX 3 cop
+
+§ ord-05 ORD-5 SEG-6
+# note = -cumque séparé : PART fixed du pronom, seule exception à la contiguïté
+quae qui PRON 4 nsubj
+me ego PRON 4 obj
+cumque cumque PART 1 fixed @ORD-5:HDUL @SEG-6:L
+uocant voco VERB 0 root
+
+§ co-09a CO-9 CO-4
+# note = argument partagé : arbre de base CO-4, DEPS avec la relation à chaque conjoint
+bellum bellum NOUN 2 obj deps=2:obj|4:obj @CO-9:HDE @CO-4
+indixit indico VERB 0 root deps=0:root @CO-9:E
+aut aut CCONJ 4 cc deps=4:cc
+intulit infero VERB 2 conj deps=2:conj @LV-3:L
+
+§ co-09b CO-9
+# note = partage douteux : pas de propagation, Doute=partage
+accepit accipio VERB 0 root
+panem panis NOUN 1 obj _ Doute=partage @CO-9:HDM
+et et CCONJ 4 cc
+benedixit benedico VERB 1 conj
+
+§ co-04c CO-4
+# note = dépendant commun placé après le dernier conjoint : il dépend du premier
+nutrit nutrio VERB 0 root
+et et CCONJ 3 cc
+fouet foveo VERB 1 conj
+eam is DET 1 obj @CO-4

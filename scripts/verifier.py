@@ -30,6 +30,8 @@ PRON = {"ego", "tu", "nos", "uos", "sui", "aliquis", "quisquam", "nemo", "nihil"
 LEMMES = {"se": "sui", "sibi": "sui", "sese": "sui", "ac": "atque", "nec": "neque", "e": "ex", "abs": "ab",
           "nil": "nihil"}
 CONNECTEURS = {"igitur", "ergo", "itaque"}
+# NEG-7 : dépendants possibles d'une négation promue (si non, an non ?, non ego)
+RESTES_NEG = {"mark", "cc", "orphan", "discourse", "punct"}
 
 
 def u_i(s):
@@ -98,7 +100,7 @@ def verifier(mots):
             E.append(("DET-1", m["id"], f"{lem} {up}"))
         if lem in PRON and up != "PRON" and r != "fixed":
             E.append(("DET-2", m["id"], f"{lem} {up}"))
-        if r == "det" and up != "DET":
+        if r == "det" and up != "DET" and not (lem == "nescio" and any(e["rel"] == "fixed" for e in enfants[m["id"]])):
             E.append(("DET-3" if lem == "qui" else "DET-5", m["id"], f"{lem} det {up}"))
         if r == "nummod" and up != "NUM":
             E.append(("NUM-1", m["id"], f"nummod {up}"))
@@ -108,7 +110,9 @@ def verifier(mots):
             E.append(("CO-2", m["id"], f"{forme} {r}"))
         if lem in CONNECTEURS and r == "cc":
             E.append(("PAR-2", m["id"], f"{lem} cc"))
-        if lem in ("non", "haud") and (up != "PART" or r not in ("advmod:neg", "fixed", "conj")):
+        # NEG-7 : la négation promue (si non, an non, non ego) porte des dépendants et la relation de la proposition absente
+        promue = enfants[m["id"]] and all(e["rel"].split(":")[0] in RESTES_NEG for e in enfants[m["id"]])
+        if lem in ("non", "haud") and (up != "PART" or (r not in ("advmod:neg", "fixed", "conj") and not promue)):
             E.append(("NEG-1", m["id"], f"{lem} {up} {r}"))
         if forme in LEMMES and lem != LEMMES[forme] and not (forme == "e" and up != "ADP"):
             E.append(("LEM-5", m["id"], f"{forme} lemmatisé {lem}"))
@@ -118,7 +122,8 @@ def verifier(mots):
             E.append(("GER-3", m["id"], "préposition case d'un gérondif"))
         if up == "SCONJ" and r not in ("mark", "fixed", "conj"):
             E.append(("CIR-1", m["id"], f"SCONJ {r}"))
-        if up == "CCONJ" and r not in ("cc", "fixed", "conj"):
+        # NEG-5 : nec « pas même », sans conjoint, est CCONJ advmod:neg
+        if up == "CCONJ" and r not in ("cc", "fixed", "conj") and not (r == "advmod:neg" and lem in ("neque", "neue")):
             E.append(("FOC-2" if r.startswith("advmod") else "CO-2", m["id"], f"{lem} CCONJ {r}"))
         if r == "case" and up != "ADP":
             E.append(("PRE-1", m["id"], f"case {up}"))

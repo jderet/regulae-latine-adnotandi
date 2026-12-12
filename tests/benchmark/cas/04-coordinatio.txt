@@ -1,0 +1,125 @@
+// Coordination (CO).
+
+§ co-01 CO-1 CO-2
+Caesar Caesar PROPN 4 nsubj @CO-1
+et et CCONJ 3 cc @CO-2:HDU
+Pompeius Pompeius PROPN 1 conj @CO-1
+uenerunt venio VERB 0 root
+
+§ co-02a CO-2 CO-3 LEM-6
+# note = -que dépend de la tête du conjoint qu'il introduit, non de son hôte
+pugnant pugno VERB 0 root
+magno magnus ADJ 4 amod
+~que que CCONJ 5 cc @CO-2:HDU @CO-3:SL @LEM-6:SL
+animo animus NOUN 5 obl
+uincunt vinco VERB 1 conj @CO-1
+
+§ co-02b CO-2 CO-3
+# note = uirumque : -que sur l'hôte même du conjoint
+arma arma NOUN 4 obj @LS-3:L
+uirum vir NOUN 1 conj
+~que que CCONJ 2 cc @CO-2 @CO-3:S
+cano cano VERB 0 root
+
+§ co-02c CO-2
+# note = et… et : chaque conjonction dépend de son propre conjoint, la première comprise
+et et CCONJ 2 cc @CO-2
+Caesar Caesar PROPN 5 nsubj
+et et CCONJ 4 cc @CO-2
+Pompeius Pompeius PROPN 2 conj
+uenerunt venio VERB 0 root
+
+§ co-02d CO-2 CO-3 NEG-5 LEM-5
+# note = nec… nec : chaque nec est cc de son conjoint ; nec n'est pas découpé, lemme neque
+nec neque CCONJ 2 cc Polarity=Neg @CO-2 @CO-3:S @NEG-5:HDUF @LEM-5:L
+uenit venio VERB 0 root
+nec neque CCONJ 4 cc Polarity=Neg @NEG-5 @LEM-5:L
+scripsit scribo VERB 2 conj
+
+§ co-02e CO-2 CO-3
+# note = -ue : comme -que
+pater pater NOUN 4 nsubj
+mater mater NOUN 1 conj
+~ue ve CCONJ 2 cc @CO-2 @CO-3:SL
+ueniet venio VERB 0 root
+
+§ co-03 CO-3 LEM-5
+# note = atque reste un seul mot ; ac a pour lemme atque
+senatus senatus NOUN 5 nsubj
+ac atque CCONJ 3 cc @LEM-5:L @CO-3:S
+populus populus NOUN 1 conj
+Romanus Romanus ADJ 3 amod
+decreuerunt decerno VERB 0 root
+
+§ co-04 CO-4
+# note = sujet commun aux deux conjoints : il dépend du premier
+Caesar Caesar PROPN 2 nsubj @CO-4
+uenit venio VERB 0 root
+et et CCONJ 4 cc
+uicit vinco VERB 2 conj
+
+§ co-04b CO-4 PRE-8
+# note = dépendant propre au second conjoint : il dépend de ce conjoint
+Marcus Marcus PROPN 2 nsubj
+legit lego VERB 0 root
+et et CCONJ 5 cc
+Gaius Gaius PROPN 5 nsubj @CO-4
+scribit scribo VERB 2 conj
+
+§ co-05a CO-5 EX-6
+# note = conjoints juxtaposés sur le même plan : conj (CO-5, en attente)
+ueni venio VERB 0 root
+, , PUNCT 3 punct @EX-6
+uidi video VERB 1 conj @CO-5
+, , PUNCT 5 punct
+uici vinco VERB 1 conj @CO-5 @CO-1
+
+§ co-05b CO-5
+# note = proposition juxtaposée explicative : parataxis (CO-5, en attente)
+nihil nihil PRON 2 obj
+timeo timeo VERB 0 root
+: : PUNCT 5 punct
+innocens innocens ADJ 2 parataxis @CO-5
+sum sum AUX 4 cop
+
+§ co-06a CO-6 FOC-5 NEG-1
+# note = non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.
+non non PART 2 advmod:neg Polarity=Neg @CO-6:D @FOC-5:D
+solum solum ADV 3 advmod:emph @CO-6:DU @FOC-5:D
+Romae Roma PROPN 0 root Case=Loc
+sed sed CCONJ 6 cc @CO-6 @FOC-5
+etiam etiam ADV 6 advmod:emph @CO-6:DU @FOC-5 @FOC-3
+Athenis Athenae PROPN 3 conj @CO-6 @CO-1
+
+§ co-06b CO-6
+# note = cum… tum : chaque élément est cc de son conjoint
+cum cum CCONJ 3 cc @CO-6:HDU
+in in ADP 3 case
+pace pax NOUN 7 obl
+tum tum CCONJ 6 cc @CO-6:HDU
+in in ADP 6 case
+bello bellum NOUN 3 conj @CO-6
+fortis fortis ADJ 0 root
+fuit sum AUX 7 cop
+
+§ co-07 CO-7
+# note = coordination épitactique : la précision est conj:expl de ce qu'elle précise, le coordonnant son cc
+multa multus DET 2 nsubj
+euenient evenio VERB 0 root
+, , PUNCT 5 punct
+et et CCONJ 5 cc @CO-7
+merito meritum NOUN 2 conj:expl @CO-7
+meo meus DET 5 det
+
+§ co-08a CO-8
+# note = répétition d'insistance sans coordonnant : flat:redup du premier
+iam jam ADV 3 advmod:tmod
+iam jam ADV 1 flat:redup @CO-8
+uenit venio VERB 0 root
+
+§ co-08b CO-8 LA-4
+# note = répétition avec coordonnant : coordination ordinaire
+magis magnopere ADV 4 advmod @LA-4:L
+magis magnopere ADV 1 conj @CO-8
+~que que CCONJ 2 cc @CO-8
+crescit cresco VERB 0 root
