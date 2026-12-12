@@ -208,3 +208,13 @@ svg.arbre .marque { fill: var(--cible-fond); stroke: var(--cible); }
   .phrase { font-size: 1.2rem; }
   #bandeau nav a { margin-left: .7rem; }
 }
+
+/* Relation : menu déroulant + saisie au clavier. */
+table.annot td.col-rel { white-space: nowrap; }
+table.annot td.col-rel select { margin-right: .3rem; }
+table.annot input.saisie-rel { font-family: var(--mono, ui-monospace, monospace); font-size: .95rem; min-width: 0; width: 9rem; padding: .4rem .5rem; }
+input.saisie-rel.inconnu { border-color: var(--faux); }
+@media (max-width: 640px) {
+  table.annot td.col-rel { white-space: normal; }
+  table.annot td.col-rel select, table.annot input.saisie-rel { display: block; width: 100%; margin: .15rem 0; }
+}

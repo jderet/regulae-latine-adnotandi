@@ -53,6 +53,16 @@ const RELS = [
 ];
 const GLOSE = {};
 RELS.forEach(([, g]) => Object.assign(GLOSE, g));
+const RELSET = new Set(Object.keys(GLOSE));
+/* Liste d'auto-complétion des relations, créée une fois pour toute la page. */
+function listeRels() {
+  let d = document.getElementById('liste-rels');
+  if (!d) {
+    d = el('datalist', { id: 'liste-rels' }, ...Object.keys(GLOSE).map(r => el('option', { value: r }, GLOSE[r])));
+    document.body.append(d);
+  }
+  return d;
+}
 
 const FEATVALS = {
   Case: ['Nom', 'Gen', 'Dat', 'Acc', 'Abl', 'Voc', 'Loc'], Gender: ['Masc', 'Fem', 'Neut'], Number: ['Sing', 'Plur'],
@@ -489,12 +499,26 @@ const RENDUS = {
       const h = el('select', null, el('option', { value: '' }, '—'), el('option', { value: '0' }, '0 · racine'),
         ...toks.filter(o => o.id !== t.id).map(o => el('option', { value: o.id }, `${o.id} · ${o.form}`)));
       const r = relOpts();
+      /* Saisie au clavier de la relation, synchronisée avec le menu. */
+      const ri = el('input', { type: 'text', class: 'saisie-rel', list: listeRels().id, placeholder: 'ou tape…', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false' });
       const u = it.avecUpos ? el('select', null, el('option', { value: '' }, '—'), ...Object.keys(UPOS).map(x => el('option', { value: x }, x))) : null;
-      if (t.upos === 'PUNCT') { h.value = t.head; r.value = t.rel; h.disabled = r.disabled = true; if (u) { u.value = 'PUNCT'; u.disabled = true; } }
-      if (r) r.addEventListener('change', () => { if (r.value === 'root') h.value = '0'; });
-      if (h) h.addEventListener('change', () => { if (h.value === '0') r.value = 'root'; });
+      if (t.upos === 'PUNCT') { h.value = t.head; r.value = t.rel; ri.value = t.rel; h.disabled = r.disabled = ri.disabled = true; if (u) { u.value = 'PUNCT'; u.disabled = true; } }
+      r.addEventListener('change', () => { ri.value = r.value; ri.classList.remove('inconnu'); if (r.value === 'root') h.value = '0'; });
+      ri.addEventListener('input', () => {
+        const v = ri.value.trim().toLowerCase();
+        const connu = RELSET.has(v);
+        r.value = connu ? v : '';
+        ri.classList.toggle('inconnu', v !== '' && !connu);
+        if (v === 'root') h.value = '0';
+      });
+      ri.addEventListener('keydown', ev => {
+        if (ev.key !== 'Enter' || !RELSET.has(ri.value.trim().toLowerCase())) return;
+        const suivants = lignes.slice(lignes.findIndex(l => l.ri === ri) + 1).filter(l => !l.ri.disabled);
+        if (suivants.length) { ev.preventDefault(); ev.stopPropagation(); (suivants[0].u || suivants[0].h).focus(); }
+      });
+      if (h) h.addEventListener('change', () => { if (h.value === '0') { r.value = 'root'; ri.value = 'root'; ri.classList.remove('inconnu'); } });
       const att = el('td', { class: 'attendu' });
-      return { t, h, r, u, att, tr: el('tr', null, el('td', { class: 'idx' }, t.id), el('td', { class: 'forme' }, (t.colle ? '‑' : '') + t.form), u ? el('td', null, u) : null, el('td', null, h), el('td', null, r), att) };
+      return { t, h, r, ri, u, att, tr: el('tr', null, el('td', { class: 'idx' }, t.id), el('td', { class: 'forme' }, (t.colle ? '‑' : '') + t.form), u ? el('td', null, u) : null, el('td', null, h), el('td', { class: 'col-rel' }, r, ri), att) };
     });
     const table = el('table', { class: 'annot' },
       el('tr', null, el('th', null, '#'), el('th', null, 'Mot'), it.avecUpos ? el('th', null, 'UPOS') : null, el('th', null, 'Tête'), el('th', null, 'Relation'), el('th', null, '')),
@@ -514,8 +538,8 @@ const RENDUS = {
           if (t.upos === 'PUNCT') continue;
           n++;
           const bh = +l.h.value === t.head, br = l.r.value === t.rel, bu = !l.u || l.u.value === t.upos;
-          l.h.classList.add(bh ? 'juste' : 'faux'); l.r.classList.add(br ? 'juste' : 'faux'); if (l.u) l.u.classList.add(bu ? 'juste' : 'faux');
-          [l.h, l.r, l.u].forEach(s => s && (s.disabled = true));
+          l.h.classList.add(bh ? 'juste' : 'faux'); l.r.classList.add(br ? 'juste' : 'faux'); l.ri.classList.add(br ? 'juste' : 'faux'); if (l.u) l.u.classList.add(bu ? 'juste' : 'faux');
+          [l.h, l.r, l.ri, l.u].forEach(s => s && (s.disabled = true));
           if (bh && br && bu) j++;
           else {
             ok = false; faux.add(t.id);
