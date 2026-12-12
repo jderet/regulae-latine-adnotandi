@@ -23,7 +23,7 @@ Elle repose sur trois choses :
 | [Nombres](numeralia.md) | LN-1 à LN-7 | cardinaux, ordinaux, chiffres |
 | [Noms propres](propria.md) | LR-1 à LR-7 | casse, déclinaison, noms bibliques, noms absents |
 | [Graphie](graphia.md) | LG-1 à LG-10 | équivalences graphiques, latin médiéval |
-| [Segmentation](segmentatio.md) | LT-1 à LT-7 | enclitiques, prodélision, soudures, tmèse |
+| [Segmentation](segmentatio.md) | LT-1 à LT-8 | enclitiques, prodélision, soudures, tmèse, mots collés par erreur |
 | [Homonymes](homonyma.md) | LH-1 à LH-6 | catégorie, flexion, sens |
 | [Hors lexique](extra.md) | LE-1 à LE-8 | grec, abréviations, latin tardif, Du Cange |
 | [Lemmes traités dans l'article d'un autre](subordinata.md) | LD-1 à LD-9 | sous-lemmes des dictionnaires : adverbes, participes, substantivés, dérivés de noms propres |

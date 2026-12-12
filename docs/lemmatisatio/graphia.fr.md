@@ -42,6 +42,6 @@ Le lemme a toujours la graphie du Vocabularium (LX-3). Ce chapitre dit comment r
 
     **LG-8. Casse et diacritiques.** Majuscules, quantités, trémas et accents de l'édition sont ignorés pour la recherche. La casse du lemme suit LX-3.
 
-    **LG-9. Fautes du texte.** Une faute évidente de l'édition (*mitarentur*) prend le lemme du mot juste, `Typo=Yes` sur la forme, et la forme juste en MISC (`CorrectForm=`), selon UD.
+    **LG-9. Fautes du texte.** Une faute évidente de l'édition (*mitarentur*) prend le lemme du mot juste, `Typo=Yes` sur la forme, et la forme juste en MISC (`CorrectForm=`), selon UD. Des mots collés par erreur ne sont pas une faute de forme : ils sont séparés en tokens ([LT-8](segmentatio.md#regles)).
 
     **LG-10. Graphies qui sont des mots distincts.** Deux graphies proches que le Vocabularium traite comme deux lemmes restent deux lemmes, même si une équivalence LG-2 à LG-6 les rapprocherait : *condicio* « condition » ≠ *conditio* « fondation », *ora* ≠ *hora*, *ostium* ≠ *hostium* (de *hostis*), *os, oris* ≠ *os, ossis*, *aes* ≠ *es*. L'équivalence ne s'applique que si le résultat est un lemme et que la forme du texte n'est pas déjà une forme d'un autre lemme (LH).

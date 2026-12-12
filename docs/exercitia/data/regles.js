@@ -10,7 +10,7 @@ EXERCITIA.regles = {
  },
  "GEN-3": {
   "f": "Principes de décision",
-  "t": "Lecture. Quand le texte admet plusieurs analyses de sens différent (ambiguïté réelle, et non hésitation de l'annotateur), on suit la traduction de référence du corpus. S'il n'y en a pas, on choisit la lecture que donnent les commentaires usuels. Sinon, on applique GEN-4 à GEN-7. On signale le cas par `Doubt=Yes` dans MISC (la `NOTE doute` d'adnotationes-latinae)."
+  "t": "Lecture. Quand le texte admet plusieurs analyses de sens différent (ambiguïté réelle, et non hésitation de l'annotateur), on suit la traduction de référence du corpus. S'il n'y en a pas, on choisit la lecture que donnent les commentaires usuels. Sinon, on applique GEN-4 à GEN-7. On signale le cas par `Doubt=Yes` dans MISC (la `NOTE doute` d'adnotationes-latinae). L'arbre ainsi choisi est l'arbre de référence, et chaque autre lecture est gardée comme arbre alternatif dans un fichier compagnon (AMB-1 à AMB-7)."
  },
  "GEN-4": {
   "f": "Principes de décision",
@@ -35,6 +35,34 @@ EXERCITIA.regles = {
  "GEN-9": {
   "f": "Principes de décision",
   "t": "Structure informationnelle. Thème, focus et topique ne sont annotés que par `dislocated` (EX-1) et `advmod:emph` (FOC-1). L'ordre des mots n'est pas encodé (ORD-1). Aucune autre relation ni aucun trait ne marque la saillance."
+ },
+ "AMB-1": {
+  "f": "Ambiguïté du texte : arbres alternatifs",
+  "t": "Ambiguïté ou hésitation. On distingue deux cas."
+ },
+ "AMB-2": {
+  "f": "Ambiguïté du texte : arbres alternatifs",
+  "t": "Arbre de référence. Le fichier principal contient exactement un arbre par phrase. En cas d'ambiguïté, c'est l'arbre de la lecture que choisit GEN-3 : la traduction de référence, puis les commentaires usuels, puis le choix par défaut de la fiche ou du lemme concernés. Les mots dont l'analyse change d'une lecture à l'autre portent `Doubt=Yes` dans MISC. La phrase porte en commentaire la liste de ses alternatives : `# alt = b`, ou `# alt = b c` s'il y en a plusieurs."
+ },
+ "AMB-3": {
+  "f": "Ambiguïté du texte : arbres alternatifs",
+  "t": "Arbre alternatif. Chaque autre lecture est un arbre complet et valide en UD. Il a les mêmes mots, sauf si l'ambiguïté porte sur le découpage lui-même (*quin* ou *qui ne*). Il porte toutes les colonnes, et il est écrit dans un fichier compagnon qui a le même nom que le fichier principal, avec l'extension `.alt.conllu`. Ses commentaires :"
+ },
+ "AMB-4": {
+  "f": "Ambiguïté du texte : arbres alternatifs",
+  "t": "Un arbre par ambiguïté. Un arbre alternatif diffère de la référence sur une seule ambiguïté. Tout le reste est identique, au mot près. Deux ambiguïtés indépendantes dans une phrase donnent deux arbres (`~b`, `~c`), et non les quatre combinaisons. Celles-ci se calculent par script si l'on en a besoin. Si les ambiguïtés dépendent l'une de l'autre, parce que le choix de l'une change l'analyse de l'autre, on écrit un arbre par combinaison possible."
+ },
+ "AMB-5": {
+  "f": "Ambiguïté du texte : arbres alternatifs",
+  "t": "Seuil d'ouverture. On ouvre une lecture alternative si elle remplit l'une de ces conditions :"
+ },
+ "AMB-6": {
+  "f": "Ambiguïté du texte : arbres alternatifs",
+  "t": "Usage. Les comptages, les fréquences et les entraînements se font sur les arbres de référence seuls, et la phrase compte une fois. On évalue un analyseur ou un annotateur contre la meilleure des analyses de la phrase. Son analyse est comparée à la référence et à chacun des arbres alternatifs, et l'on retient le score le plus haut. Une recherche dans le corpus peut porter sur les deux fichiers."
+ },
+ "AMB-7": {
+  "f": "Ambiguïté du texte : arbres alternatifs",
+  "t": "Lemme seul. Une ambiguïté qui ne porte que sur le lemme, à catégorie et à syntaxe égales (*malum* « mal » ou « pomme », *populus* « peuple » ou « peuplier » sans accord), suit la même règle. L'arbre alternatif ne diffère alors que par LEMMA et par l'identifiant `Lemme=` en MISC. Si le sens reste indécidable faute de contexte (fragment, texte corrompu), on n'ouvre pas d'alternative, et LH-6 s'applique : le plus bas numéro, avec `Doute=homonyme`."
  },
  "COP-1": {
   "f": "Copule : sum",
@@ -126,7 +154,7 @@ EXERCITIA.regles = {
  },
  "CO-4": {
   "f": "Coordination par -que",
-  "t": "Un dépendant commun à tous les conjoints dépend du premier conjoint. Un dépendant propre à un conjoint dépend de ce conjoint."
+  "t": "Un dépendant commun à tous les conjoints dépend du premier conjoint, quelle que soit sa place, même s'il suit le dernier conjoint (*nutrit et fouet eam* : *eam* → *nutrit*). Un dépendant propre à un conjoint dépend de ce conjoint. Le partage est noté selon CO-9."
  },
  "CO-6": {
   "f": "Coordination par -que",
@@ -139,6 +167,10 @@ EXERCITIA.regles = {
  "CO-8": {
   "f": "Coordination par -que",
   "t": "Un mot répété à la suite sans coordonnant pour l'insistance (*iam iam*, *ego ego*, *i i*) : la répétition dépend du premier mot en `flat:redup`. Avec un coordonnant (*iam iamque*, *magis magisque*, *etiam atque etiam*), c'est une coordination ordinaire (CO-1, CO-2)."
+ },
+ "CO-9": {
+  "f": "Coordination par -que",
+  "t": "Un argument partagé par des prédicats coordonnés est noté dans la couche enrichie (colonne `DEPS`). Cela concerne `nsubj`, `nsubj:pass`, `csubj`, `obj`, `iobj`, `ccomp`, `xcomp` et `obl:arg`. L'arbre de base reste celui de CO-4. Dans `DEPS`, l'argument reçoit sa relation à chacun des conjoints qui le partagent (*bellum indixit aut intulit* : *bellum* a `obj` vers *indixit* et `obj` vers *intulit*). Un dépendant sans cette propagation est propre au premier conjoint. Dans une phrase où l'on propage, la colonne `DEPS` de chaque mot reprend sa tête et sa relation de base (`HEAD:DEPREL`), et les relations propagées s'y ajoutent. Dans les autres phrases, `DEPS` vaut `_`. Si le partage dépend de l'interprétation (*accepit panem et benedixit* : bénir le pain, ou bénir Dieu), on ne propage pas et on note `Doute=partage` dans MISC. Les circonstants (`obl`, `advmod`, `advcl`) ne sont pas propagés."
  },
  "SV-1": {
   "f": "Proposition sans verbe",
@@ -206,7 +238,7 @@ EXERCITIA.regles = {
  },
  "PTC-5": {
   "f": "Participe",
-  "t": "Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé qui a un article d'adjectif dans le Lewis & Short (*doctus*, *notus*, *tacitus*) et qui est employé dans ce sens. Il est alors `ADJ`, sous son propre lemme."
+  "t": "Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé qui a un article d'adjectif dans le Lewis & Short (*doctus*, *notus*, *tacitus*) et qui est employé dans ce sens. Il est alors `ADJ`, sous son propre lemme. Le choix entre `VERB` et `ADJ` suit les sept tests formels de LD-4, qui se terminent par une liste fermée tirée de l'usage du LASLA."
  },
  "REL-1": {
   "f": "Proposition relative",
@@ -1010,7 +1042,7 @@ EXERCITIA.regles = {
  },
  "LA-2": {
   "f": "Lemmatisation · Adverbes",
-  "t": "Adverbes dérivés. Un adverbe dérivé d'un adjectif, d'un nom ou d'un pronom a son propre lemme (décision 47, UD) : *bene*, *male*, *fortiter*, *facile*, *certe*, *vere*, *longe*, *recte*, *sane*, *valde*, *similiter*, *praecipue*, *subito*, *forte*, *statim*, *partim*, *ibi*, *hinc*, *huc*, *inde*, *unde*, *ubi*, *quo*, *qua*, *quomodo*. On ne le rattache jamais à l'adjectif (Perseus : *similiter* ⇒ *similis*,…"
+  "t": "Adverbes dérivés. Un adverbe dérivé d'un adjectif, d'un nom ou d'un pronom a son propre lemme (décision 47, UD ; Pinkster 1972, ch. 5, qui conclut à la dérivation) : *bene*, *male*, *fortiter*, *facile*, *certe*, *vere*, *longe*, *recte*, *sane*, *valde*, *similiter*, *praecipue*, *subito*, *forte*, *statim*, *partim*, *ibi*, *hinc*, *huc*, *inde*, *unde*, *ubi*, *quo*, *qua*, *quomodo*. On ne le rattache jamais…"
  },
  "LA-3": {
   "f": "Lemmatisation · Adverbes",
@@ -1018,7 +1050,7 @@ EXERCITIA.regles = {
  },
  "LA-4": {
   "f": "Lemmatisation · Adverbes",
-  "t": "Degrés des adverbes. Le comparatif et le superlatif d'un adverbe ont le lemme de l'adverbe au positif (LEM-4). Liste fermée :"
+  "t": "Degrés des adverbes. Le comparatif et le superlatif d'un adverbe ont le lemme de l'adverbe au positif (LEM-4). Pinkster (1972, p. 70) rattache plutôt *prudentissime* au superlatif *prudentissimus*. La norme suit UD, qui fait du degré une flexion (`Degree`), comme pour l'adjectif (voir LD-2). Liste fermée :"
  },
  "LA-5": {
   "f": "Lemmatisation · Adverbes",
@@ -1098,7 +1130,7 @@ EXERCITIA.regles = {
  },
  "LG-9": {
   "f": "Lemmatisation · Graphie",
-  "t": "Fautes du texte. Une faute évidente de l'édition (*mitarentur*) prend le lemme du mot juste, `Typo=Yes` sur la forme, et la forme juste en MISC (`CorrectForm=`), selon UD."
+  "t": "Fautes du texte. Une faute évidente de l'édition (*mitarentur*) prend le lemme du mot juste, `Typo=Yes` sur la forme, et la forme juste en MISC (`CorrectForm=`), selon UD. Des mots collés par erreur ne sont pas une faute de forme : ils sont séparés en tokens (LT-8)."
  },
  "LG-10": {
   "f": "Lemmatisation · Graphie",
@@ -1126,7 +1158,7 @@ EXERCITIA.regles = {
  },
  "LH-6": {
   "f": "Lemmatisation · Homonymes",
-  "t": "Indécidable. Si le sens reste indécidable après LH-2 à LH-5 (fragment, texte corrompu), on choisit l'homonyme de plus bas numéro (l'ordre du Lewis & Short, puis du Gaffiot et du Georges, tel que le Vocabularium le numérote), et on ajoute `Doute=homonyme`. Le choix reste donc unique ; `Doute=` signale seulement qu'il ne repose pas sur le texte."
+  "t": "Indécidable. Si le sens reste indécidable après LH-2 à LH-5 (fragment, texte corrompu), on choisit l'homonyme de plus bas numéro (l'ordre du Lewis & Short, puis du Gaffiot et du Georges, tel que le Vocabularium le numérote), et on ajoute `Doute=homonyme`. Le choix reste donc unique ; `Doute=` signale seulement qu'il ne repose pas sur le texte. Quand le contexte permet deux lectures réelles, on n'applique pas LH-6…"
  },
  "LI-1": {
   "f": "Lemmatisation · Prépositions, conjonctions, particules, interjections",
@@ -1303,6 +1335,46 @@ EXERCITIA.regles = {
  "SEG-7": {
   "f": "Lemmatisation · Segmentation",
   "t": "(LT-7 du chapitre Segmentation) *res publica*, *jus jurandum*. Écrits en deux mots, deux lemmes (*res* + *publicus*, *jus* + *juro*). Écrits en un mot (*respublica*, *jusjurandum*) : un mot, lemme *respublica* (entrée du Vocabularium) ; *jusjurandum* ⇒ vedette du Vocabularium, sinon découpé."
+ },
+ "SEG-8": {
+  "f": "Lemmatisation · Segmentation",
+  "t": "(LT-8 du chapitre Segmentation) Mots collés par erreur. Quand l'édition ou sa numérisation écrit ensemble, sans espace, des mots qui ne forment pas un mot (*iamveterem*, *tamengenio*, *etfiliisconcubinarum*), on les sépare en autant de tokens qu'il y a de mots. Chacun reçoit son lemme, sa catégorie, ses traits, sa tête et sa relation, comme si l'espace était écrite. Ce n'est pas un mot multi-tokens : il n'y a pas de ligne de plage, car cette…"
+ },
+ "LD-1": {
+  "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
+  "t": "La place dans le dictionnaire ne compte pas. Un mot est un lemme s'il a son entrée dans le Vocabularium, qu'un dictionnaire le définisse dans son propre article, dans l'article d'un autre mot (sous-lemme) ou par un renvoi (*abstruse*, v. *abstrudo*). Son identifiant est le sien (`Lemme=L000400`), et `LS=` donne l'unité où le Lewis & Short le définit, sous-lemme compris (`docte` : `n14602.4`). Un mot n'est jamais…"
+ },
+ "LD-2": {
+  "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
+  "t": "Critère : un autre mot, ou une forme du même mot. Un mot défini dans l'article d'un autre est un lemme s'il remplit une des conditions suivantes :"
+ },
+ "LD-3": {
+  "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
+  "t": "Adverbes dérivés. Un adverbe a toujours son propre lemme (LA-2), même :"
+ },
+ "LD-4": {
+  "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
+  "t": "Participes-adjectifs. Un sous-lemme participe-adjectif (*abditus*, *praedictus*, *doctus*) est un lemme du lexique, mais un mot du texte ne le prend que s'il est `ADJ` selon LJ-5. En emploi verbal, le même mot prend le lemme du verbe (LV-5). La catégorie décide, jamais la place dans le dictionnaire : *praedicta* `ADJ` « susdite » ⇒ *praedictus* ; *praedicta* `VERB` « annoncée » ⇒ *praedico*."
+ },
+ "LD-5": {
+  "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
+  "t": "Noms tirés d'un adjectif ou d'un participe. Un sous-lemme nom (*bonum*, *acceptum*, *subjectum*, *abortivum*) est le lemme d'un mot `NOUN` employé dans ce sens (LS-6). Un emploi substantivé occasionnel, sans entrée de nom, garde le lemme de l'adjectif (*boni viri* ⇒ *bonus* ; *bona* « les biens » ⇒ *bonum*)."
+ },
+ "LD-6": {
+  "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
+  "t": "Dérivés de noms propres. L'adjectif (*Romanus*, `ADJ`), le nom d'habitants (*Abellani* ⇒ *Abellanus*, au singulier, LS-4) et le patronyme (*Abantiades*) ont chacun leur lemme, distinct du nom de lieu ou de personne de l'article (*Roma*, *Abella*, *Abas*). Quand l'adjectif et le nom de peuple ont la même graphie, le Vocabularium les distingue par l'identifiant (*Romanus* `ADJ` L061481, *Romanus* `PROPN` L061482)."
+ },
+ "LD-7": {
+  "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
+  "t": "Doublons. Un mot défini à la fois en sous-lemme et en article (*doctus*, *incitatus*) n'a qu'un lemme, celui du Vocabularium. L'autre vedette est un renvoi `doublon`. `LS=` donne la vedette principale."
+ },
+ "LD-8": {
+  "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
+  "t": "Correspondance avec LiLa. Un hypolemme de LiLa correspond à un lemme de la norme dans deux cas : un adverbe dérivé, et un participe-adjectif employé `ADJ`. Pour un participe en emploi verbal, la norme prend le lemme dont l'hypolemme dépend (`lila:isHypolemma`). `LiLa=` donne toujours le nœud qui correspond au lemme normatif."
+ },
+ "LD-9": {
+  "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
+  "t": "Défauts du Vocabularium. Quand le Vocabularium fond un adverbe dérivé dans une autre entrée, l'adverbe garde sa propre forme de citation. Deux cas se présentent."
  },
  "LS-1": {
   "f": "Lemmatisation · Noms communs",

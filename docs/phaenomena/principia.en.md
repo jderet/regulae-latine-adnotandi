@@ -7,7 +7,7 @@ The pages settle each construction. What remains are cases where two rules seem 
 !!! abstract "Standard"
     **GEN-1.** Rule priority. A rule specific to a construction overrides a general rule. A rule on the construction's own page overrides a cross-reference from another page. If two pages still conflict, the rule about the more specific word (a lemma named in the rule) overrides the one about a class.
 
-    **GEN-2.** Text. The edition's text is annotated as it stands, with its punctuation and sentence division ([EX-7](extra.md#rule)), without correction or completion. A word added by the editor in angle brackets is annotated like any word of the text. A lacuna or a damaged word falls under [EX-8](extra.md#rule).
+    **GEN-2.** Text. The edition's text is annotated as it stands, with its punctuation and sentence division ([EX-7](extra.md#rule)), without correction or completion. A word added by the editor in angle brackets is annotated like any word of the text. A lacuna or a damaged word falls under [EX-8](extra.md#rule). Words wrongly run together are split into tokens, without changing the text ([LT-8](../lemmatisatio/segmentatio.md#regles)).
 
     **GEN-3.** Reading. When the text allows several analyses with different meanings (genuine ambiguity, not the annotator's hesitation), follow the corpus's reference translation. If there is none, choose the reading given by the standard commentaries. Otherwise apply GEN-4 to GEN-7. Mark the case with `Doubt=Yes` in MISC (adnotationes-latinae's `NOTE doute`). The tree so chosen is the reference tree, and each other reading is kept as an alternative tree in a companion file ([AMB-1 to AMB-7](ambiguitas.md#rule)).
 
