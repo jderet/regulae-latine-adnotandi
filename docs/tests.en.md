@@ -61,13 +61,13 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Principes et procédure](#lemmatisation-principes-et-procedure) | 9 | 7 | 8 |
 | [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 12 | 13 |
 | [Lemmatisation · Noms propres](#lemmatisation-noms-propres) | 7 | 10 | 14 |
-| [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 7 | 15 | 18 |
+| [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 16 | 20 |
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 11 | 17 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 18 | 20 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 27 | 28 |
-| **Total** | **369** | **562** | **1164** |
+| **Total** | **370** | **563** | **1166** |
 
-Sentences count the 558 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 559 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -4746,6 +4746,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `fix-03a` *res publica floret*
     - *publica* : lemma *publicus*
     - *res publica : analyse ordinaire, publica amod, deux lemmes*
+
+#### SEG-8
+
+[SEG-8](lemmatisatio/segmentatio.md#regles): Mots collés par erreur
+
+- `seg-08` *iamueterem amicum uidi*
+    - *iam* : lemma *jam*, MISC `SpaceAfter=No|CorrectSpaceAfter=Yes`, not split
+    - *ueterem* : lemma *vetus*, not split
+    - *mots collés par l'édition : deux tokens sans ligne de plage, SpaceAfter=No|CorrectSpaceAfter=Yes sur le premier ; # text garde iamueterem*
 
 ### Lemmatisation · Lemmes traités dans l'article d'un autre
 

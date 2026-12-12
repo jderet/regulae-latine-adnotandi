@@ -16,9 +16,9 @@ The [list of tests](tests.md) describes every sentence, probe and injected fault
 
 | | |
 |---|---|
-| Sentences | 558, 1 to 10 words, Classical and Late Latin, plus 4 alternative trees |
-| Words | 1,817 excluding punctuation |
-| Probes | 1,164, on 361 of the 369 rules |
+| Sentences | 559, 1 to 10 words, Classical and Late Latin, plus 4 alternative trees |
+| Words | 1,821 excluding punctuation |
+| Probes | 1,166, on 362 of the 370 rules |
 | Contrastive pairs | 18 |
 | Injected faults | 41, on the checker's 27 rules |
 

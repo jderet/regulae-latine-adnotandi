@@ -411,3 +411,10 @@ uidi video VERB 2 parataxis
 dimidium dimidium NOUN 2 obj @LN-7:UL
 dedit do VERB 0 root
 trientem triens NOUN 2 obj @LN-7:UL
+
+§ seg-08 SEG-8 GEN-2
+# note = mots collés par l'édition : deux tokens sans ligne de plage, SpaceAfter=No|CorrectSpaceAfter=Yes sur le premier ; # text garde iamueterem
+iam jam ADV 3 advmod:tmod _ SpaceAfter=No|CorrectSpaceAfter=Yes @SEG-8:SLM
+ueterem vetus ADJ 3 amod @SEG-8:SL
+amicum amicus NOUN 4 obj
+uidi video VERB 0 root

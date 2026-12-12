@@ -4662,6 +4662,15 @@
 2	dedit	do	VERB	_	_	0	root	_	_
 3	trientem	triens	NOUN	_	_	2	obj	_	Proba=LN-7:UL
 
+# sent_id = seg-08
+# text = iamueterem amicum uidi
+# regles = SEG-8, GEN-2
+# note = mots collés par l'édition : deux tokens sans ligne de plage, SpaceAfter=No|CorrectSpaceAfter=Yes sur le premier ; # text garde iamueterem
+1	iam	jam	ADV	_	_	3	advmod:tmod	_	SpaceAfter=No|CorrectSpaceAfter=Yes|Proba=SEG-8:SLM
+2	ueterem	vetus	ADJ	_	_	3	amod	_	Proba=SEG-8:SL
+3	amicum	amicus	NOUN	_	_	4	obj	_	_
+4	uidi	video	VERB	_	_	0	root	_	_
+
 # sent_id = amb-01
 # text = hic puer currit
 # regles = AMB-2, AMB-5, AMB-6, LH-2

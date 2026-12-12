@@ -16,9 +16,9 @@ La [liste des tests](tests.md) décrit chaque phrase, chaque sonde et chaque fau
 
 | | |
 |---|---|
-| Phrases | 558, de 1 à 10 mots, classiques et tardives, et 4 arbres alternatifs |
-| Mots | 1 817 hors ponctuation |
-| Sondes | 1 164, sur 361 des 369 règles |
+| Phrases | 559, de 1 à 10 mots, classiques et tardives, et 4 arbres alternatifs |
+| Mots | 1 821 hors ponctuation |
+| Sondes | 1 166, sur 362 des 370 règles |
 | Paires contrastives | 18 |
 | Fautes injectées | 41, sur les 27 règles du vérificateur |
 

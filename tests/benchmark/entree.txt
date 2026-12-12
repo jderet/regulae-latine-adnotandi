@@ -551,6 +551,7 @@ lj-08	totius urbis
 lj-08b	nullius rei
 la-07	haud scio immo quidem uidi
 ln-07	dimidium dedit trientem
+seg-08	iamueterem amicum uidi
 amb-01	hic puer currit
 amb-02	hic et illic pugnant
 amb-03	populus alta est

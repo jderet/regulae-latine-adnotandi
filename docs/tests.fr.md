@@ -59,13 +59,13 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Principes et procédure](#lemmatisation-principes-et-procedure) | 9 | 7 | 8 |
 | [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 12 | 13 |
 | [Lemmatisation · Noms propres](#lemmatisation-noms-propres) | 7 | 10 | 14 |
-| [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 7 | 15 | 18 |
+| [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 16 | 20 |
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 11 | 17 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 18 | 20 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 27 | 28 |
-| **Total** | **369** | **562** | **1164** |
+| **Total** | **370** | **563** | **1166** |
 
-Les phrases comptent les 558 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 559 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -4744,6 +4744,15 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `fix-03a` *res publica floret*
     - *publica* : lemme *publicus*
     - *res publica : analyse ordinaire, publica amod, deux lemmes*
+
+#### SEG-8
+
+[SEG-8](lemmatisatio/segmentatio.md#regles) : Mots collés par erreur
+
+- `seg-08` *iamueterem amicum uidi*
+    - *iam* : lemme *jam*, MISC `SpaceAfter=No|CorrectSpaceAfter=Yes`, non découpé
+    - *ueterem* : lemme *vetus*, non découpé
+    - *mots collés par l'édition : deux tokens sans ligne de plage, SpaceAfter=No|CorrectSpaceAfter=Yes sur le premier ; # text garde iamueterem*
 
 ### Lemmatisation · Lemmes traités dans l'article d'un autre
 

@@ -193,18 +193,21 @@ def lire_bloc(bloc, chemin, debut):
 
 
 def texte(p):
-    morceaux, i = [], 1
+    morceaux, i, colle = [], 1, False
     while i <= len(p["mots"]):
         if i in p["mwt"]:
             fin, forme = p["mwt"][i]
+            dernier = p["mots"][fin - 1]
             i = fin + 1
         else:
-            forme = p["mots"][i - 1]["forme"]
+            dernier = p["mots"][i - 1]
+            forme = dernier["forme"]
             i += 1
-        if morceaux and (forme in PONCT_COLLEE or morceaux[-1] in ("(", "«", "“")):
+        if morceaux and (colle or forme in PONCT_COLLEE or morceaux[-1] in ("(", "«", "“")):
             morceaux[-1] += forme
         else:
             morceaux.append(forme)
+        colle = dico(dernier["misc"]).get("SpaceAfter") == "No"   # SEG-8 : mots collés par erreur
     return " ".join(morceaux)
 
 
@@ -222,7 +225,8 @@ def conllu(p, vide=False):
             fin, forme = p["mwt"][m["id"]]
             lignes.append(f"{m['id']}-{fin}\t{forme}\t_\t_\t_\t_\t_\t_\t_\t_")
         if vide:
-            c = [m["id"], m["forme"], "_", "_", "_", "_", "_", "_", "_", "_"]
+            espace = "SpaceAfter=No" if dico(m["misc"]).get("SpaceAfter") == "No" else "_"
+            c = [m["id"], m["forme"], "_", "_", "_", "_", "_", "_", "_", espace]
         else:
             misc = m["misc"]
             if m["sondes"]:
