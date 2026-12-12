@@ -11,11 +11,13 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 
 | Fiche | Ce qui diverge |
 |---|---|
+| [Ambiguïté du texte : arbres alternatifs](ambiguitas.md) | une phrase à deux lectures (*hic puer currit*) : arbre de référence et arbres alternatifs dans un fichier compagnon |
 | [Copule : *sum*](copula.md) | qui est tête, *sum* ou l'attribut ; *sum* dans la périphrase obligative |
 | [Ablatif absolu](ablativus-absolutus.md) | `advcl:abs` ou `advcl` ; formules de datation |
 | [Proposition infinitive](accusativus-cum-infinitivo.md) | `ccomp` ou `csubj` ; `xcomp` ou `ccomp` après *iubeo*, *sino* |
 | [Gérondif et adjectif verbal](gerundium-gerundivum.md) | distinction morphologique ; préposition `case` ou `mark` |
 | [Coordination par *-que*](coordinatio.md) | découpage ; rattachement à l'hôte ou à la tête du conjoint ; *neque* |
+| [Dépendants partagés par des conjoints](coordinatio-communia.md) | objet commun à deux verbes ; perte d'information de l'arbre de base ; couche enrichie (CO-9) |
 | [Proposition sans verbe](sine-verbo.md) | tête quand l'attribut est au datif, au génitif ou adverbe ; nœud vide de PROIEL, `ExD` du LDT |
 | [Ellipse du verbe](ellipsis.md) | `orphan` ou nœud vide ; verbe absent du premier membre ; ellipse hors coordination |
 | [Compléments régis](obliqui.md) | `obl:arg`, `obl` ou `obj` pour l'ablatif, le génitif et le datif régis ; `iobj` |

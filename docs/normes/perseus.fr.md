@@ -13,6 +13,7 @@
 
 - **Héritier du LDT** : l'XPOS est l'étiquette LDT à 9 positions (`v3spia---`), et MISC garde l'identifiant de lemme LDT avec son numéro d'homonyme (`LId=mando1`). Chaque `sent_id` donne le fichier et le numéro de phrase du LDT (`phi0690.phi003.perseus-lat1.tb.xml@43`). On retrouve ainsi l'analyse d'origine, comme le font les fiches de ce site.
 - **Lemmes en v**, noms propres en majuscule.
+- **Dépendants partagés perdus** : le LDT rattachait le dépendant partagé par des conjoints au nœud de la conjonction. La conversion le remonte au premier conjoint, où il se confond avec ses dépendants propres, et la colonne `DEPS` reste vide. Pourtant l'information pourrait la remplir sans nouvelle annotation : 412 sujets et 69 objets partagés sur 1 885 coordinations de verbes (voir [Dépendants partagés](../phaenomena/coordinatio-communia.md)).
 - **Moins de sous-types** que CIRCSE : pas d'`obl:agent`, ni d'`obl:lmod` / `obl:tmod`, ni de relatives sans antécédent en `:relcl`.
 - **Gérondif et adjectif verbal** : la conversion les rend par `VerbForm=Part` avec `Aspect=Prosp`, alors que le LDT les distinguait par le mode (`g` adjectif verbal, `d` gérondif).
 - La coordination, tête de la structure dans le LDT (`COORD`), est reconstruite selon UD : premier conjoint tête, `cc` sur le conjoint suivant.

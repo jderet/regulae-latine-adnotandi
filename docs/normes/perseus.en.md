@@ -13,6 +13,7 @@
 
 - **It inherits from the LDT**: XPOS is the 9-position LDT tag (`v3spia---`), and MISC keeps the LDT lemma identifier with its homograph number (`LId=mando1`). Each `sent_id` gives the LDT file and sentence number (`phi0690.phi003.perseus-lat1.tb.xml@43`), so the original analysis can be recovered, as the pages of this site do.
 - **Lemmas are spelled with v**, and proper nouns are capitalised.
+- **Shared dependents are lost**: the LDT attached a dependent shared by conjuncts to the conjunction node. The conversion moves it up to the first conjunct, where it merges with that conjunct's own dependents, and the `DEPS` column stays empty. Yet the information would fill it with no new annotation: 412 subjects and 69 objects shared across 1,885 verb coordinations (see [Shared dependents](../phaenomena/coordinatio-communia.md)).
 - **It has fewer subtypes** than CIRCSE: no `obl:agent`, no `obl:lmod` / `obl:tmod`, and no free relatives as `:relcl`.
 - **Gerund and gerundive**: the conversion renders them as `VerbForm=Part` with `Aspect=Prosp`, whereas the LDT distinguished them by mood (`g` gerundive, `d` gerund).
 - Coordination, headed by the conjunction in the LDT (`COORD`), is rebuilt the UD way: the first conjunct is the head, and `cc` attaches to the following conjunct.

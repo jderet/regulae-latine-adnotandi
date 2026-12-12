@@ -15,5 +15,5 @@
 - **Enclitics are separate tokens**: *-que* is a word of its own, with no range line (*quae que imperasset*), and *neque* is split into *ne* + *que*.
 - **Gerund and gerundive are distinguished** (`VerbForm=Ger`, `VerbForm=Gdv`). In the obligative periphrasis (*seruandum est*), *sum* is `cop`, not `aux:pass` as in CIRCSE.
 - **Lemmas are spelled with v**, and proper nouns are capitalised. XPOS is the two-letter PROIEL category (`Nb` common noun, `Ne` proper noun, `V-` verb, `Df` adverb).
-- **What the conversion loses**: PROIEL's empty nodes (elided verb, asyndetic coordination) disappear, and ellipsis is handled with `orphan`. Secondary edges (shared subject, control) are not carried into the basic tree.
+- **What the conversion loses**: PROIEL's empty nodes (elided verb, asyndetic coordination) disappear, and ellipsis is handled with `orphan`. Secondary edges (shared subject, control) are not carried into the basic tree. Nor are they carried into the `DEPS` column, which stays empty, although they would fill it with no new annotation: 243 objects and 1,490 subjects shared between conjuncts in Latin PROIEL (see [Shared dependents](../phaenomena/coordinatio-communia.md)).
 - MISC gives the passage reference (`Ref=MARK_6.27`), and `sent_id` is the sentence identifier in PROIEL. The pages of this site use it to show the original analysis.

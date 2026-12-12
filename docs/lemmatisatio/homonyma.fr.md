@@ -35,7 +35,8 @@ Le Vocabularium compte 2 598 groupes d'homonymes : des lemmes de même graphie, 
     | *maris* | *mare*, *mas* | sens ; défaut *mare* |
     | *generis* | *genus*, *gener* | sens ; *gener* seulement « gendre » |
     | *modo* | *modo* adverbe, *modus* | catégorie (LA-3) |
+    | *hic* | *hic* 1 (DET, PRON), *hic* 2 adverbe de lieu | catégorie, lue d'après la syntaxe : adverbe s'il y a un corrélatif de lieu (*illic*, *ibi*, *alibi*), une ponctuation qui sépare *hic* du nom, un nom qui ne peut s'accorder, ou la quantité *hīc* dans l'édition ; défaut DET. Si l'autre lecture reste plausible, arbre alternatif ([AMB-5](../phaenomena/ambiguitas.md#regle)) |
 
     **LH-5. Gloses.** Le sens se lit dans la colonne `glose_fr` du Vocabularium, qui donne le sens de base de chaque homonyme. Le sens du passage doit correspondre à cette glose ou à un sens dérivé de l'article du dictionnaire auquel l'entrée renvoie (`LS=`).
 
-    **LH-6. Indécidable.** Si le sens reste indécidable après LH-2 à LH-5 (fragment, texte corrompu), on choisit l'homonyme de plus bas numéro (l'ordre du Lewis & Short, puis du Gaffiot et du Georges, tel que le Vocabularium le numérote), et on ajoute `Doute=homonyme`. Le choix reste donc unique ; `Doute=` signale seulement qu'il ne repose pas sur le texte.
+    **LH-6. Indécidable.** Si le sens reste indécidable après LH-2 à LH-5 (fragment, texte corrompu), on choisit l'homonyme de plus bas numéro (l'ordre du Lewis & Short, puis du Gaffiot et du Georges, tel que le Vocabularium le numérote), et on ajoute `Doute=homonyme`. Le choix reste donc unique ; `Doute=` signale seulement qu'il ne repose pas sur le texte. Quand le contexte permet deux lectures réelles, on n'applique pas LH-6 : la référence suit [GEN-3](../phaenomena/principia.md#regle), et l'autre lecture devient un arbre alternatif ([AMB-7](../phaenomena/ambiguitas.md#regle)).

@@ -9,7 +9,7 @@ The pages settle each construction. What remains are cases where two rules seem 
 
     **GEN-2.** Text. The edition's text is annotated as it stands, with its punctuation and sentence division ([EX-7](extra.md#rule)), without correction or completion. A word added by the editor in angle brackets is annotated like any word of the text. A lacuna or a damaged word falls under [EX-8](extra.md#rule).
 
-    **GEN-3.** Reading. When the text allows several analyses with different meanings (genuine ambiguity, not the annotator's hesitation), follow the corpus's reference translation. If there is none, choose the reading given by the standard commentaries. Otherwise apply GEN-4 to GEN-7. Mark the case with `Doubt=Yes` in MISC (adnotationes-latinae's `NOTE doute`).
+    **GEN-3.** Reading. When the text allows several analyses with different meanings (genuine ambiguity, not the annotator's hesitation), follow the corpus's reference translation. If there is none, choose the reading given by the standard commentaries. Otherwise apply GEN-4 to GEN-7. Mark the case with `Doubt=Yes` in MISC (adnotationes-latinae's `NOTE doute`). The tree so chosen is the reference tree, and each other reading is kept as an alternative tree in a companion file ([AMB-1 to AMB-7](ambiguitas.md#rule)).
 
     **GEN-4.** Attachment. When a dependent can attach to two heads without changing the meaning (for instance an adjunct between a main clause and an infinitive), attach it to the lower head in the tree, i.e. the subordinate verb. For a dependent shared by conjuncts, [CO-4](coordinatio.md#rule) applies. Between two heads at the same level, take the nearer in linear order; if they are equally near, the one on the left.
 

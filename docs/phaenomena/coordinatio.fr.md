@@ -11,7 +11,7 @@
 
     **CO-3.** *-que*, *-ue* et *-ne* forment avec leur hôte un mot multi-token (`4-5 uirumque` → `uirum` + `que`). *neque*, *nec* et *atque* restent un seul mot.
 
-    **CO-4.** Un dépendant commun à tous les conjoints dépend du premier conjoint. Un dépendant propre à un conjoint dépend de ce conjoint.
+    **CO-4.** Un dépendant commun à tous les conjoints dépend du premier conjoint, quelle que soit sa place, même s'il suit le dernier conjoint (*nutrit et fouet eam* : *eam* → *nutrit*). Un dépendant propre à un conjoint dépend de ce conjoint. Le partage est noté selon CO-9.
 
     **CO-5.** Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction et d'être sur le même plan (*ueni, uidi, uici*). Deux propositions indépendantes juxtaposées sans rapport de série sont `parataxis` : incise, explication, discours direct introduit sans verbe.
 
@@ -21,13 +21,19 @@
 
     **CO-8.** Un mot répété à la suite sans coordonnant pour l'insistance (*iam iam*, *ego ego*, *i i*) : la répétition dépend du premier mot en `flat:redup`. Avec un coordonnant (*iam iamque*, *magis magisque*, *etiam atque etiam*), c'est une coordination ordinaire (CO-1, CO-2).
 
-**Tests.** Juxtaposition sans conjonction : si on peut ajouter *et* entre les deux sans changer le sens, on applique CO-5 (`conj`). Sinon, c'est une `parataxis`.
+    **CO-9.** Un argument partagé par des prédicats coordonnés est noté dans la couche enrichie (colonne `DEPS`). Cela concerne `nsubj`, `nsubj:pass`, `csubj`, `obj`, `iobj`, `ccomp`, `xcomp` et `obl:arg`. L'arbre de base reste celui de CO-4. Dans `DEPS`, l'argument reçoit sa relation à chacun des conjoints qui le partagent (*bellum indixit aut intulit* : *bellum* a `obj` vers *indixit* et `obj` vers *intulit*). Un dépendant sans cette propagation est propre au premier conjoint. Dans une phrase où l'on propage, la colonne `DEPS` de chaque mot reprend sa tête et sa relation de base (`HEAD:DEPREL`), et les relations propagées s'y ajoutent. Dans les autres phrases, `DEPS` vaut `_`. Si le partage dépend de l'interprétation (*accepit panem et benedixit* : bénir le pain, ou bénir Dieu), on ne propage pas et on note `Doute=partage` dans MISC. Les circonstants (`obl`, `advmod`, `advcl`) ne sont pas propagés.
+
+**Tests.** Juxtaposition sans conjonction : si on peut ajouter *et* entre les deux sans changer le sens, on applique CO-5 (`conj`). Sinon, c'est une `parataxis`. Partage (CO-9) : on répète l'argument auprès du second conjoint (*bellum indixit aut bellum intulit*). Si la phrase garde son sens et que le cas convient à la construction du second verbe, on propage. Si le second verbe s'entend aussi bien sans complément (*Da veniam fassae; non patienter amo*), on ne propage pas. Si les deux lectures sont plausibles, on applique `Doute=partage`.
 
 **Fondements.** Pinkster (II, ch. 19) distingue la coordination avec conjonction (§ 19.2) et sans conjonction (§ 19.14), les conjonctions copulatives et disjonctives (§ 19.23, § 19.43), l'adversative (§ 19.61) et les quasi-coordinations (§ 19.71). UD analyse la coordination en mettant le premier conjoint en tête et en rattachant la conjonction au conjoint qui la suit. C'est sa règle générale. Elle est appliquée par CIRCSE, PROIEL, ITTB, LLCT et UDante (de 0 à 7 % d'écarts). Perseus est le seul à rattacher la conjonction à son hôte, dans 65 % des cas. Cela vient de la conversion du LDT.
 
+L'arbre de base ne distingue pas un dépendant partagé par tous les conjoints d'un dépendant propre au premier (CO-4). Les guides UD le reconnaissent, et la couche enrichie est faite pour rétablir la distinction. La page [Dépendants partagés par des conjoints](coordinatio-communia.md) mesure cette perte et fait l'état de l'art.
+
+CO-9 applique la propagation des dépendances sortantes d'UD enrichi, réservée aux arguments centraux comme dans le système à règles de Nivre et al. (2018). C'est la méthode du finnois TDT, du suédois Talbanken et de l'italien ISDT. Le LDT (dépendant partagé rattaché à la conjonction) et PROIEL (arêtes secondaires) notaient déjà le partage, et la conversion vers UD l'a perdu. Voir [Dépendants partagés par des conjoints](coordinatio-communia.md).
+
 La coordination épitactique (§ 19.67), qui ajoute une précision sans conjoint correspondant, justifie le sous-type `conj:expl` (CO-7).
 
-**Par rapport à adnotationes-latinae.** La norme est la même pour les conjoints (CO-1 à CO-4), pour `conj:expl` (CO-7) et pour `flat:redup` (CO-8) et pour l'asyndète en série (*ueni, uidi, uici* : `conj`). **Écart proposé, à valider** : la norme réserve `parataxis` à la parenthèse et à la proposition insérée, et fait `conj` de toutes les propositions principales juxtaposées. CO-5 met aussi en `parataxis` la proposition juxtaposée qui explique ou justifie la précédente sans être sur le même plan. Pinkster distingue la coordination asyndétique (§ 19.14) de la simple juxtaposition de phrases, et UD réserve `conj` aux éléments de même rang.
+**Par rapport à adnotationes-latinae.** **Écart validé** : adnotationes-latinae laisse la colonne `DEPS` vide, alors que CO-9 y note les arguments partagés. La norme est la même pour les conjoints (CO-1 à CO-4), pour `conj:expl` (CO-7) et pour `flat:redup` (CO-8) et pour l'asyndète en série (*ueni, uidi, uici* : `conj`). **Écart proposé, à valider** : la norme réserve `parataxis` à la parenthèse et à la proposition insérée, et fait `conj` de toutes les propositions principales juxtaposées. CO-5 met aussi en `parataxis` la proposition juxtaposée qui explique ou justifie la précédente sans être sur le même plan. Pinkster distingue la coordination asyndétique (§ 19.14) de la simple juxtaposition de phrases, et UD réserve `conj` aux éléments de même rang.
 
 ## En bref
 

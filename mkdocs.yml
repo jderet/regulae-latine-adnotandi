@@ -110,11 +110,13 @@ nav:
   - Phénomènes:
       - phaenomena/index.md
       - phaenomena/principia.md
+      - phaenomena/ambiguitas.md
       - phaenomena/copula.md
       - phaenomena/ablativus-absolutus.md
       - phaenomena/accusativus-cum-infinitivo.md
       - phaenomena/gerundium-gerundivum.md
       - phaenomena/coordinatio.md
+      - phaenomena/coordinatio-communia.md
       - phaenomena/sine-verbo.md
       - phaenomena/ellipsis.md
       - phaenomena/obliqui.md

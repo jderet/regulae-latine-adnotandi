@@ -11,7 +11,7 @@
 
     **CO-3.** *-que*, *-ue* and *-ne* form a multiword token with their host (`4-5 uirumque` → `uirum` + `que`). *neque*, *nec* and *atque* stay single words.
 
-    **CO-4.** A dependent shared by all conjuncts depends on the first conjunct. A dependent of one conjunct only depends on that conjunct.
+    **CO-4.** A dependent shared by all conjuncts depends on the first conjunct, wherever it stands, even after the last conjunct (*nutrit et fouet eam*: *eam* → *nutrit*). A dependent of one conjunct only depends on that conjunct. Sharing is recorded under CO-9.
 
     **CO-5.** Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*). Two juxtaposed independent clauses that do not form a series are `parataxis`: a parenthesis, an explanation, or direct speech without a verb of saying.
 
@@ -21,7 +21,9 @@
 
     **CO-8.** A word repeated in sequence without a coordinator for emphasis (*iam iam*, *ego ego*, *i i*): the repetition depends on the first word as `flat:redup`. With a coordinator (*iam iamque*, *magis magisque*, *etiam atque etiam*), it is ordinary coordination (CO-1, CO-2).
 
-**Tests.** For juxtaposition without a conjunction, try inserting *et*. If the meaning is unchanged, apply CO-5 (`conj`). Otherwise use `parataxis`.
+    **CO-9.** An argument shared by coordinated predicates is recorded in the enhanced layer (the `DEPS` column). This covers `nsubj`, `nsubj:pass`, `csubj`, `obj`, `iobj`, `ccomp`, `xcomp` and `obl:arg`. The basic tree stays as CO-4 has it. In `DEPS`, the argument gets its relation to each conjunct that shares it (*bellum indixit aut intulit*: *bellum* has `obj` to *indixit* and `obj` to *intulit*). A dependent without this propagation belongs to the first conjunct only. In a sentence where something is propagated, the `DEPS` column of every word repeats its basic head and relation (`HEAD:DEPREL`), and the propagated relations are added to it. In other sentences, `DEPS` is `_`. If the sharing depends on interpretation (*accepit panem et benedixit*: blessing the bread, or blessing God), do not propagate, and put `Doute=partage` in MISC. Adjuncts (`obl`, `advmod`, `advcl`) are not propagated.
+
+**Tests.** For juxtaposition without a conjunction, try inserting *et*. If the meaning is unchanged, apply CO-5 (`conj`). Otherwise use `parataxis`. Sharing (CO-9): repeat the argument with the second conjunct (*bellum indixit aut bellum intulit*). If the sentence keeps its meaning and the case fits the second verb's construction, propagate. If the second verb reads just as well with no complement (*Da veniam fassae; non patienter amo*), do not. If both readings are plausible, use `Doute=partage`.
 
 **Grounds.**
 
@@ -30,11 +32,12 @@
     - conjunctive and disjunctive coordinators (§ 19.23, § 19.43);
     - adversative coordination (§ 19.61);
     - quasi-coordinators (§ 19.71).
+- CO-9 applies the propagation of outgoing dependencies of enhanced UD, limited to core arguments as in the rule-based system of Nivre et al. (2018). This is how Finnish TDT, Swedish Talbanken and Italian ISDT do it. The LDT (shared dependent attached to the conjunction) and PROIEL (secondary edges) already recorded sharing, and the conversion to UD lost it. See the French page [Dépendants partagés par des conjoints](coordinatio-communia.md).
 - Epitactic coordination (§ 19.67), which adds a specification with no corresponding conjunct, justifies the `conj:expl` subtype (CO-7).
 - UD's general rule puts the first conjunct at the head and attaches the conjunction to the conjunct that follows it.
 - CIRCSE, PROIEL, ITTB, LLCT and UDante apply this rule (0 to 7 % deviations). Perseus alone attaches the conjunction to its host, in 65 % of cases. This comes from the conversion of the LDT.
 
-**Compared with adnotationes-latinae.** The rule is the same for conjuncts (CO-1 to CO-4), for `conj:expl` (CO-7) and for `flat:redup` (CO-8) and for serial asyndeton (*ueni, uidi, uici*: `conj`). **Proposed departure, awaiting validation**: that standard keeps `parataxis` for parentheses and inserted clauses, and makes every juxtaposed main clause `conj`. CO-5 also uses `parataxis` for a juxtaposed clause that explains or justifies the previous one without being on the same level. Pinkster distinguishes asyndetic coordination (§ 19.14) from mere juxtaposition of sentences, and UD keeps `conj` for items of equal rank.
+**Compared with adnotationes-latinae.** **Validated departure**: adnotationes-latinae leaves the `DEPS` column empty, whereas CO-9 records shared arguments there. The rule is the same for conjuncts (CO-1 to CO-4), for `conj:expl` (CO-7) and for `flat:redup` (CO-8) and for serial asyndeton (*ueni, uidi, uici*: `conj`). **Proposed departure, awaiting validation**: that standard keeps `parataxis` for parentheses and inserted clauses, and makes every juxtaposed main clause `conj`. CO-5 also uses `parataxis` for a juxtaposed clause that explains or justifies the previous one without being on the same level. Pinkster distinguishes asyndetic coordination (§ 19.14) from mere juxtaposition of sentences, and UD keeps `conj` for items of equal rank.
 
 ## Summary
 

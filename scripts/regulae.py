@@ -129,7 +129,11 @@ def main():
     for langue, t in TEXTES.items():
         sortie = [t["entete"]]
         for slug in fiches():
-            titre, lignes = regles(DOCS / "phaenomena" / f"{slug}.{langue}.md", t["section"])
+            chemin = DOCS / "phaenomena" / f"{slug}.{langue}.md"
+            # Une page d'étude (sans section « Règle », parfois sans traduction) n'entre pas dans le relevé.
+            if not chemin.exists() or "\n" + t["section"] + "\n" not in chemin.read_text(encoding="utf-8"):
+                continue
+            titre, lignes = regles(chemin, t["section"])
             lien = f"phaenomena/{slug}.md#{t['ancre']}"
             sortie.append(f"### [{titre}]({lien})\n")
             sortie.append(t["colonnes"])

@@ -11,6 +11,7 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 
 | Page | What diverges |
 |---|---|
+| [Textual ambiguity: alternative trees](ambiguitas.md) | a sentence with two readings (*hic puer currit*): reference tree and alternative trees in a companion file |
 | [Copula: *sum*](copula.md) | which word is the head, *sum* or the predicate; *sum* in the obligative periphrasis |
 | [Ablative absolute](ablativus-absolutus.md) | `advcl:abs` or `advcl`; dating formulae |
 | [Accusative and infinitive](accusativus-cum-infinitivo.md) | `ccomp` or `csubj`; `xcomp` or `ccomp` after *iubeo*, *sino* |
