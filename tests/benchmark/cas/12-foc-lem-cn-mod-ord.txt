@@ -67,7 +67,7 @@ flet fleo VERB 2 conj
 # note = lemme : vedette sans quantités, v et j consonantiques, minuscule sauf nom propre
 iuuenis juvenis NOUN 2 nsubj @LEM-1:L @LX-3:L @LG-2:L
 uenit venio VERB 0 root @LEM-1:L
-Pompeium Pompeius PROPN 2 obj @LX-3:L @LR-1:L
+Pompeium Pompejus PROPN 2 obj @LX-3:L @LR-1:L
 
 § lem-03a LEM-3 LS-4
 # note = peuple : lemme au singulier

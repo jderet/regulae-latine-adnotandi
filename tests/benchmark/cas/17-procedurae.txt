@@ -1,0 +1,95 @@
+// Règles de procédure, sondées par leur effet sur un mot : priorité (GEN-1, LX-2), référence (LX-1), recherche (LX-4),
+// choix entre candidats (LX-5), unicité (LX-9), gloses (LH-5), Du Cange (LE-7).
+
+§ gen-01a GEN-1 GER-4 PRE-3
+# note = règle de la construction contre règle générale : GER-4 (acl de causa) l'emporte sur le nmod de PRE-3
+auxilii auxilium NOUN 2 nsubj:pass
+petendi peto VERB 3 acl VerbForm=Gdv|Case=Gen @GEN-1 @GER-4
+causa causa NOUN 4 obl
+uenerunt venio VERB 0 root
+
+§ gen-01b GEN-1 LA-7
+# note = règle qui nomme le lemme contre règle de classe : quidem est PART (LA-7), non ADV comme les adverbes
+ille ille DET 3 nsubj
+quidem quidem PART 3 advmod:emph @GEN-1:U
+uenit venio VERB 0 root
+
+§ lx-01a LX-1 LG-5
+# note = le lemme est la colonne lemme du Vocabularium, Lemme= son identifiant
+intelligit intellego VERB 0 root _ Lemme=L036992 @LX-1:LM
+
+§ lx-02a LX-2 LA-4
+# note = une liste fermée l'emporte sur le Vocabularium : maxime a une entrée (degré de magnus), mais le lemme est magnopere
+maxime magnopere ADV 2 advmod _ Lemme=L041961 @LX-2:LM
+gaudeo gaudeo VERB 0 root
+
+§ lx-04a LX-4
+# note = renvoi de type forme : coepi ⇒ coepio
+coepit coepio VERB 0 root _ Lemme=L014973 @LX-4:LM
+loqui loquor VERB 1 xcomp VerbForm=Inf
+
+§ lx-04b LX-4 LA-1
+# note = renvoi de type graphie : cotidie ⇒ cottidie
+quotidie cottidie ADV 2 advmod:tmod _ Lemme=L018478 @LX-4:LM
+orat oro VERB 0 root
+
+§ lx-05a LX-5 LH-2
+# paire = lx-5
+# note = hic ADV : l'entrée dont la nature convient à la catégorie (hīc 2 adverbe)
+hic hic ADV 2 advmod:lmod PronType=Dem Lemme=L032209 @LX-5:ULM
+manet maneo VERB 0 root
+
+§ lx-05b LX-5 LH-2
+# paire = lx-5
+# note = hic DET : hīc 1
+hic hic DET 2 det PronType=Dem Lemme=L032208 @LX-5:ULM
+uir vir NOUN 3 nsubj
+manet maneo VERB 0 root
+
+§ lx-09a LX-9 LG-5
+# paire = lx-9
+# note = unicité : même mot, même emploi, même lemme et même Lemme=, quelle que soit la graphie
+intellegit intellego VERB 0 root _ Lemme=L036992 @LX-9:LM
+rem res NOUN 1 obj
+
+§ lx-09b LX-9 LG-5
+# paire = lx-9
+intelligit intellego VERB 0 root _ Lemme=L036992 @LX-9:LM
+causam causa NOUN 1 obj
+
+§ lh-05a LH-5 LH-1
+# paire = lh-5
+# note = ora « côte » : glose de ora 1
+ora ora NOUN 3 obl:lmod _ Lemme=L049274 @LH-5:LM
+maritima maritimus ADJ 1 amod
+nauigat navigo VERB 0 root
+
+§ lh-05b LH-5 LH-1
+# paire = lh-5
+# note = oram soluere « larguer l'amarre » : glose de ora 2
+oram ora NOUN 2 obj _ Lemme=L049275 @LH-5:LM
+soluit solvo VERB 0 root
+
+§ le-07a LE-7
+# note = nom hors Vocabularium attesté par le Du Cange : lemme reconstruit, DuCange=, pas de Doute
+petiam petia NOUN 2 obj _ DuCange=PETIA @LE-7:LM
+dedit do VERB 0 root
+
+§ le-07b LE-7 LX-8
+# note = verbe : le Du Cange donne l'infinitif (CAUSARE), le lemme reste la première personne causo
+causat causo VERB 0 root _ DuCange=CAUSARE @LE-7:LM
+
+§ le-07c LE-7 LX-8
+# note = mot absent des deux lexiques : Doute=lemme_hors_vocabularium, pas de DuCange
+suprascriptus suprascriptus ADJ 2 amod _ Doute=lemme_hors_vocabularium @LE-7:LM @LX-8:LM
+locus locus NOUN 0 root
+
+§ lx-01b LX-1 LG-5
+# note = référence : lemme et identifiant du Vocabularium, quelle que soit la graphie du texte
+negligit neglego VERB 0 root _ Lemme=L046308 @LX-1:LM
+rem res NOUN 1 obj
+
+§ lx-02b LX-2 LA-4
+# note = liste fermée avant le Vocabularium : minime ⇒ parum
+minime parum ADV 2 advmod _ Lemme=L050996 @LX-2:LM
+placet placeo VERB 0 root

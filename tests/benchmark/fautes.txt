@@ -26,6 +26,16 @@ lj-08 1 upos=ADJ                       -> DET-1 conv
 ld-09b 3 upos=ADJ                      -> DET-1 conv
 lp-01 1 upos=DET                       -> DET-2 conv
 abs-05 1 upos=PRON                     -> DET-3 conv
+det-03b 1 upos=PRON                    -> DET-3 conv
+det-01h 3 lemme=aliqui                 -> DET-3 conv
+det-03d 1 upos=DET                     -> DET-3
+sub-03d 1 lemme=pauci,upos=NOUN        -> SUB-3 conv
+sub-03e 1 lemme=omnes,upos=NOUN        -> SUB-3 conv
+par-02d 1 upos=ADV                      -> PAR-2 conv
+par-02h 1 upos=ADV,rel=advmod           -> PAR-2 conv
+par-01c 1 upos=ADV,rel=advmod           -> PAR-1 conv
+int-04a 3 upos=PART                     -> INT-4 conv
+par-02g 2 rel=discourse                  -> PAR-2
 le-02 1 upos=PRON                      -> DET-5
 lp-04b 1 rel=nummod                    -> NUM-1
 lr-05 1 rel=flat:name                  -> NP-1
@@ -58,3 +68,6 @@ neg-07b 1 rel=nsubj                    -> NEG-1
 neg-05 1 rel=advmod                    -> FOC-2
 neg-05 1 lemme=et,traits=_             -> FOC-2
 int-07c 2 rel=obj,tete=4               -> DET-5
+
+// Borne de l'exemption reparandum (EX-9) : un coordonnant hors de cc, fixed, conj et reparandum reste signalé
+ex-09b 1 rel=obj                       -> CO-2

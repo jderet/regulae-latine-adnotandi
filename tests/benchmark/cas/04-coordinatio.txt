@@ -3,7 +3,7 @@
 § co-01 CO-1 CO-2
 Caesar Caesar PROPN 4 nsubj @CO-1
 et et CCONJ 3 cc @CO-2:HDU
-Pompeius Pompeius PROPN 1 conj @CO-1
+Pompeius Pompejus PROPN 1 conj @CO-1
 uenerunt venio VERB 0 root
 
 § co-02a CO-2 CO-3 LEM-6
@@ -26,7 +26,7 @@ cano cano VERB 0 root
 et et CCONJ 2 cc @CO-2
 Caesar Caesar PROPN 5 nsubj
 et et CCONJ 4 cc @CO-2
-Pompeius Pompeius PROPN 2 conj
+Pompeius Pompejus PROPN 2 conj
 uenerunt venio VERB 0 root
 
 § co-02d CO-2 CO-3 NEG-5 LEM-5

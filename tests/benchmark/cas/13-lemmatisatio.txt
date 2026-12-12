@@ -13,9 +13,9 @@ utinam utinam ADV 2 advmod
 saluos salvus ADJ 0 root
 siet sum AUX 2 cop Mood=Sub @LX-6:L
 
-§ lx-08 LX-8 LE-6
-# note = mot nouveau hors Vocabularium : forme de citation reconstruite, Doute=lemme_hors_vocabularium
-quidditas quidditas NOUN 2 nsubj _ Doute=lemme_hors_vocabularium @LX-8:LM @LE-6:LM
+§ lx-08 LE-6 LE-7
+# note = mot scolastique hors Vocabularium mais attesté par le Du Cange : forme de citation reconstruite, DuCange=, pas de Doute (LE-6, LE-7)
+quidditas quidditas NOUN 2 nsubj _ DuCange=QUIDDITAS @LE-6:LM @LE-7:LM
 quaeritur quaero VERB 0 root Voice=Pass
 
 § lx-08b LX-8 LE-6

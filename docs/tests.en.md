@@ -8,66 +8,66 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 
 | Rule sheet | Rules | Sentences | Probes |
 |---|---:|---:|---:|
-| [Decision principles](#decision-principles) | 9 | 10 | 10 |
+| [Decision principles](#decision-principles) | 9 | 19 | 19 |
 | [Textual ambiguity: alternative trees](#textual-ambiguity-alternative-trees) | 7 | 10 | 38 |
 | [Copula: *sum*](#copula-sum) | 4 | 22 | 37 |
-| [Ablative absolute](#ablative-absolute) | 5 | 11 | 20 |
-| [Accusative and infinitive](#accusative-and-infinitive) | 5 | 17 | 28 |
-| [Gerund and gerundive](#gerund-and-gerundive) | 5 | 9 | 23 |
-| [Coordination with *-que*](#coordination-with-que) | 9 | 21 | 42 |
-| [Verbless clauses](#verbless-clauses) | 3 | 7 | 11 |
-| [Verb ellipsis](#verb-ellipsis) | 4 | 8 | 16 |
-| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 5 | 14 | 14 |
-| [Participles](#participles) | 5 | 9 | 12 |
+| [Ablative absolute](#ablative-absolute) | 5 | 13 | 25 |
+| [Accusative and infinitive](#accusative-and-infinitive) | 5 | 18 | 30 |
+| [Gerund and gerundive](#gerund-and-gerundive) | 5 | 11 | 26 |
+| [Coordination with *-que*](#coordination-with-que) | 9 | 22 | 44 |
+| [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
+| [Verb ellipsis](#verb-ellipsis) | 4 | 12 | 23 |
+| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 5 | 16 | 16 |
+| [Participles](#participles) | 5 | 10 | 13 |
 | [Relative clauses](#relative-clauses) | 5 | 15 | 22 |
 | [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 3 | 11 | 14 |
-| [Predicative adjectives](#predicative-adjectives) | 3 | 10 | 10 |
-| [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 8 | 8 |
-| [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 5 | 5 |
+| [Predicative adjectives](#predicative-adjectives) | 3 | 11 | 11 |
+| [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 10 | 10 |
+| [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 10 | 11 |
 | [Agent complement](#agent-complement) | 4 | 9 | 10 |
-| [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 6 | 11 | 19 |
-| [Object complement](#object-complement) | 5 | 8 | 15 |
-| [Place and time](#place-and-time) | 6 | 22 | 25 |
-| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 21 | 36 |
-| [Reported speech](#reported-speech) | 7 | 12 | 19 |
-| [Adverbial clauses](#adverbial-clauses) | 8 | 20 | 40 |
-| [Questions](#questions) | 9 | 26 | 39 |
+| [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 6 | 13 | 21 |
+| [Object complement](#object-complement) | 5 | 13 | 21 |
+| [Place and time](#place-and-time) | 6 | 24 | 27 |
+| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 25 | 40 |
+| [Reported speech](#reported-speech) | 7 | 15 | 22 |
+| [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
+| [Questions](#questions) | 9 | 28 | 42 |
 | [Negation](#negation) | 9 | 30 | 42 |
-| [Particles and connectives](#particles-and-connectives) | 6 | 15 | 21 |
-| [Prepositions](#prepositions) | 8 | 27 | 35 |
-| [The noun phrase](#the-noun-phrase) | 7 | 21 | 25 |
-| [Vocatives and interjections](#vocatives-and-interjections) | 6 | 14 | 17 |
+| [Particles and connectives](#particles-and-connectives) | 7 | 21 | 30 |
+| [Prepositions](#prepositions) | 8 | 28 | 36 |
+| [The noun phrase](#the-noun-phrase) | 7 | 22 | 26 |
+| [Vocatives and interjections](#vocatives-and-interjections) | 6 | 15 | 19 |
 | [Numbers](#numbers) | 7 | 15 | 21 |
-| [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 12 | 21 |
+| [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 7 | 20 | 26 |
-| [The double accusative](#the-double-accusative) | 6 | 9 | 17 |
+| [The double accusative](#the-double-accusative) | 6 | 12 | 22 |
 | [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 13 | 19 |
-| [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 11 | 25 |
-| [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 20 | 28 |
-| [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 16 | 29 |
-| [The supine](#the-supine) | 5 | 5 | 10 |
-| [Focus adverbs](#focus-adverbs) | 5 | 13 | 22 |
-| [Lemmas and morphological features](#lemmas-and-morphological-features) | 9 | 23 | 30 |
-| [Noun and adjective complement clauses](#noun-and-adjective-complement-clauses) | 5 | 9 | 11 |
+| [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 17 | 38 |
+| [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 26 | 35 |
+| [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 17 | 30 |
+| [The supine](#the-supine) | 5 | 9 | 17 |
+| [Focus adverbs](#focus-adverbs) | 5 | 14 | 26 |
+| [Lemmas and morphological features](#lemmas-and-morphological-features) | 9 | 27 | 35 |
+| [Noun and adjective complement clauses](#noun-and-adjective-complement-clauses) | 5 | 11 | 13 |
 | [Wishes, injunctions and the middle voice](#wishes-injunctions-and-the-middle-voice) | 6 | 15 | 18 |
-| [Word order, hyperbaton and tmesis](#word-order-hyperbaton-and-tmesis) | 6 | 9 | 11 |
-| [Lemmatisation · Adjectifs et participes](#lemmatisation-adjectifs-et-participes) | 8 | 16 | 17 |
-| [Lemmatisation · Adverbes](#lemmatisation-adverbes) | 7 | 14 | 16 |
-| [Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif](#lemmatisation-hors-lexique-mots-etrangers-abreviations-latin-tardif) | 8 | 10 | 11 |
-| [Lemmatisation · Graphie](#lemmatisation-graphie) | 10 | 22 | 27 |
-| [Lemmatisation · Homonymes](#lemmatisation-homonymes) | 6 | 10 | 10 |
-| [Lemmatisation · Prépositions, conjonctions, particules, interjections](#lemmatisation-prepositions-conjonctions-particules-interjections) | 6 | 12 | 15 |
-| [Lemmatisation · Nombres](#lemmatisation-nombres) | 7 | 8 | 9 |
-| [Lemmatisation · Principes et procédure](#lemmatisation-principes-et-procedure) | 9 | 7 | 8 |
-| [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 12 | 13 |
-| [Lemmatisation · Noms propres](#lemmatisation-noms-propres) | 7 | 10 | 14 |
-| [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 16 | 20 |
-| [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 11 | 17 |
-| [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 18 | 20 |
-| [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 27 | 28 |
-| **Total** | **370** | **563** | **1166** |
+| [Word order, hyperbaton and tmesis](#word-order-hyperbaton-and-tmesis) | 6 | 12 | 15 |
+| [Lemmatisation · Adjectifs et participes](#lemmatisation-adjectifs-et-participes) | 8 | 18 | 20 |
+| [Lemmatisation · Adverbes](#lemmatisation-adverbes) | 7 | 21 | 25 |
+| [Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif](#lemmatisation-hors-lexique-mots-etrangers-abreviations-latin-tardif) | 8 | 17 | 19 |
+| [Lemmatisation · Graphie](#lemmatisation-graphie) | 10 | 28 | 35 |
+| [Lemmatisation · Homonymes](#lemmatisation-homonymes) | 6 | 13 | 13 |
+| [Lemmatisation · Prépositions, conjonctions, particules, interjections](#lemmatisation-prepositions-conjonctions-particules-interjections) | 6 | 14 | 17 |
+| [Lemmatisation · Nombres](#lemmatisation-nombres) | 7 | 15 | 17 |
+| [Lemmatisation · Principes et procédure](#lemmatisation-principes-et-procedure) | 9 | 21 | 22 |
+| [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 20 | 23 |
+| [Lemmatisation · Noms propres](#lemmatisation-noms-propres) | 7 | 15 | 21 |
+| [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 20 | 27 |
+| [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
+| [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
+| [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
+| **Total** | **371** | **711** | **1394** |
 
-Sentences count the 559 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 707 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -83,7 +83,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [GEN-1](phaenomena/principia.md#rule): Rule priority.
 
-*cannot be probed by an isolated sentence* : ordre de priorité entre règles, sans effet propre sur un mot.
+- `gen-01a` *auxilii petendi causa uenerunt*
+    - *petendi* : head *causa*, `acl`
+    - *règle de la construction contre règle générale : GER-4 (acl de causa) l'emporte sur le nmod de PRE-3*
+- `gen-01b` *ille quidem uenit*
+    - *quidem* : `PART`
+    - *règle qui nomme le lemme contre règle de classe : quidem est PART (LA-7), non ADV comme les adverbes*
 
 #### GEN-2
 
@@ -92,6 +97,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `gen-02` *Caesar < in > Galliam uenit*
     - *in* : head *Galliam*, `case`, `ADP`
     - *mot ajouté par l'éditeur entre crochets obliques : annoté comme un mot du texte*
+- `gen-02b` *pater < meus > uenit*
+    - *meus* : head *pater*, `det`, `DET`
+    - *mot ajouté par l'éditeur entre crochets obliques : annoté comme un mot du texte, crochets punct du mot ajouté*
 
 #### GEN-3
 
@@ -122,6 +130,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `gen-05` *cum amicis cenat*
     - *amicis* : head *cenat*, `obl`
     - *complément sans test d'argument positif : circonstant*
+- `gen-05b` *gladio pugnat*
+    - *gladio* : head *pugnat*, `obl`
+    - *instrument : le test d'argument (OBQ-1) est négatif, donc circonstant obl*
+- `gen-05c` *hasta utitur*
+    - *hasta* : head *utitur*, `obl:arg`
+    - *utor régit l'ablatif : argument obl:arg*
 
 #### GEN-6
 
@@ -130,6 +144,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `gen-06` *in hac re errauit*
     - *re* : head *errauit*, `obl`
     - *sous-type sans condition remplie (ni lieu propre, ni temps) : relation de base*
+- `gen-06b` *magna cum cura scripsit*
+    - *cura* : head *scripsit*, `obl`
+    - *complément de manière : aucune condition de sous-type, relation de base obl*
 
 #### GEN-7
 
@@ -138,6 +155,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `gen-07` *nihil est melius quam otium*
     - *otium* : head *melius*, `obl:cmp`
     - *pas d'ellipse quand la phrase s'analyse sans elle : pas d'orphan, pas de nœud vide*
+- `gen-07b` *pater est maior quam filius*
+    - *filius* : head *maior*, `obl:cmp`
+    - *comparaison à un seul terme : pas de verbe restitué, le terme est obl:cmp du comparatif*
 
 #### GEN-8
 
@@ -146,6 +166,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `gen-08` *illum uidi*
     - *illum* : `DET`
     - *la catégorie dépend du lemme : ille employé seul reste DET*
+- `gen-08b` *ante uenit*
+    - *ante* : head *uenit*, `advmod:tmod`, `ADV`
+    - *préposition ou adverbe selon l'emploi : ante sans régime est ADV*
 
 #### GEN-9
 
@@ -154,6 +177,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `gen-09` *Caesarem uidi*
     - *Caesarem* : head *uidi*, `obj`
     - *l'objet mis en tête garde sa relation : la saillance n'est pas encodée*
+- `gen-09c` *librum Marcus legit*
+    - *librum* : head *legit*, `obj`
+    - *objet focalisé en tête : l'ordre n'est pas encodé, obj ordinaire*
 
 ### Textual ambiguity: alternative trees
 
@@ -334,7 +360,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *datif de possession : le datif est le prédicat, le possédé le sujet*
 - `det-01h` *cuique homini aliqua uirtus est*
     - *homini* : root
-    - *quisque et aliqui accordés : DET ; datif de possession prédicat*
+    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
 
 #### COP-2
 
@@ -450,6 +476,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *audito* : head *profectus*, `advcl:abs`
     - *uenisse* : head *audito*, `csubj:pass`
     - *participe sans nom : la proposition qui en dépend est son sujet csubj:pass*
+- `abs-03b` *cognito quod aberat, redierunt*
+    - *cognito* : head *redierunt*, `advcl:abs`
+    - *aberat* : head *cognito*, `csubj:pass`
+    - *cognito quod : participe à l'ablatif sans nom, advcl:abs ; la proposition en quod est son csubj:pass*
 
 #### ABS-4
 
@@ -470,6 +500,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *rebus* : head *cognitis*, `nsubj:pass`
     - *cognitis* : head *profectus*, `advcl:abs`
     - *relatif de liaison dans un ablatif absolu : nsubj:pass, la proposition est racine*
+- `abs-05b` *qua re audita fugerunt*
+    - *re* : head *audita*, `nsubj:pass`
+    - *audita* : head *fugerunt*, `advcl:abs`
+    - *fugerunt* : root
+    - *relatif de liaison au singulier dans un ablatif absolu*
 
 ### Accusative and infinitive
 
@@ -560,6 +595,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *hostes* : head *instare*, `nsubj`
     - *instare* : root
     - *infinitif de narration : racine, le sujet reste nsubj*
+- `aci-05b` *ego illum sequi*
+    - *ego* : head *illum*, `nsubj`
+    - *sequi* : root
+    - *infinitif de narration : racine, sujet au nominatif nsubj*
 
 ### Gerund and gerundive
 
@@ -636,6 +675,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ger-04c` *ars dicendi*
     - *dicendi* : head *ars*, `acl`
     - *gérondif complément de nom sans objet : acl*
+- `gen-01a` *auxilii petendi causa uenerunt*
+    - *petendi* : head *causa*, `acl`
+    - *règle de la construction contre règle générale : GER-4 (acl de causa) l'emporte sur le nmod de PRE-3*
 
 #### GER-5
 
@@ -646,6 +688,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *legendus* : root
     - *est* : head *legendus*, `aux:pass`
     - *périphrase obligative : l'adjectif verbal tête, sum aux:pass, datif d'agent obl:agent*
+- `ger-05b` *eundum est*
+    - *eundum* : root, `VERB`
+    - *est* : head *eundum*, `aux:pass`
+    - *périphrase obligative impersonnelle : l'adjectif verbal tête, sum aux:pass, pas de sujet*
 
 ### Coordination with *-que*
 
@@ -773,6 +819,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *et* : head *merito*, `cc`
     - *merito* : head *euenient*, `conj:expl`
     - *coordination épitactique : la précision est conj:expl de ce qu'elle précise, le coordonnant son cc*
+- `co-07b` *ueteranos tueri debeo, sed eos quibus sanitas est*
+    - *sed* : head *eos*, `cc`
+    - *eos* : head *ueteranos*, `conj:expl`
+    - *précision sans verbe introduite par sed : conj:expl de la tête précisée*
 
 #### CO-8
 
@@ -827,6 +877,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *Petrus* : root
     - *eam* : head *Petrus*, `orphan`
     - *verbe plein seulement suggéré (« alla ») : ellipse, le sujet est promu*
+- `sv-02b` *Marcus uenit, Petrus Romam*
+    - *Petrus* : head *uenit*, `conj`
+    - *Romam* : head *Petrus*, `orphan`
+    - *verbe plein écrit dans le membre voisin : le reste promu est conj du premier verbe*
 
 #### SV-3
 
@@ -870,6 +924,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *uilla* : head *cenauit*, `conj`
     - *amicis* : head *uilla*, `orphan`
     - *à rang égal, le reste le plus à gauche est promu*
+- `sv-02b` *Marcus uenit, Petrus Romam*
+    - *Petrus* : head *uenit*, `conj`
+    - *verbe plein écrit dans le membre voisin : le reste promu est conj du premier verbe*
 
 #### ELL-2
 
@@ -880,6 +937,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *Romam* : head *alii*, `orphan`
     - *profecti* : head *alii*, `conj`
     - *le verbe n'est écrit que dans le second membre : le premier membre, sans verbe, est la tête*
+- `ell-02b` *alii Romam profecti sunt, alii Athenas*
+    - *profecti* : root
+    - *alii* : head *profecti*, `conj`
+    - *Athenas* : head *alii*, `orphan`
+    - *verbe dans le premier membre seulement : ordre ordinaire, le second membre est conj*
 
 #### ELL-3
 
@@ -888,6 +950,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ell-03` *fecit sicut pater*
     - *pater* : head *fecit*, `advcl:cmp`
     - *subordonnée de manière sans verbe : ELL-1 hors coordination*
+- `ell-03b` *Romam*
+    - *Romam* : root, `PROPN`
+    - *réponse sans verbe : le reste est la racine*
 
 #### ELL-4
 
@@ -897,6 +962,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *Pompeius* : head *praetor*, `nsubj`
     - *praetor* : head *consul*, `conj`
     - *sum absent dans le second membre : proposition sans verbe, pas d'orphan*
+- `ell-04b` *Caesar consul, Pompeius praetor*
+    - *consul* : root
+    - *praetor* : head *consul*, `conj`
+    - *sum absent dans les deux membres : proposition sans verbe, le second prédicat conj du premier*
 
 ### Governed ablative, genitive and dative
 
@@ -921,6 +990,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `obq-01e` *librum legit*
     - *librum* : head *legit*, `obj`
     - *seul l'objet à l'accusatif est obj*
+- `gen-05c` *hasta utitur*
+    - *hasta* : head *utitur*, `obl:arg`
+    - *utor régit l'ablatif : argument obl:arg*
 
 #### OBQ-2
 
@@ -929,6 +1001,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `obq-02` *patri librum dat*
     - *patri* : head *dat*, `obl:arg`
     - *datif du destinataire : obl:arg, jamais iobj*
+- `obq-02b` *litteras amico misit*
+    - *amico* : head *misit*, `obl:arg`
+    - *datif du destinataire de mitto : obl:arg, jamais iobj*
 
 #### OBQ-3
 
@@ -977,6 +1052,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ptc-01` *res gestae memorabiles sunt*
     - *gestae* : head *res*, `acl`
     - *participe épithète : acl du nom, jamais amod ; VERB sous le lemme du verbe*
+- `ptc-01b` *mulier flens abiit*
+    - *flens* : head *mulier*, `acl`, `VERB`
+    - *participe présent épithète : acl, jamais amod*
 
 #### PTC-2
 
@@ -1220,6 +1298,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 - `oc-01a` *te felicem puto*
     - *felicem* : head *puto*, `xcomp`
+- `prd-03b` *eum sapientem iudico*
+    - *sapientem* : head *iudico*, `xcomp`
+    - *attribut de l'objet avec un verbe de jugement : xcomp*
 
 ### Adjectives and participles used as nouns
 
@@ -1251,7 +1332,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### SUB-3
 
-[SUB-3](phaenomena/substantiuum.md#rule): Pronominal plurals (*omnia*, *omnes*, *multa*, *pauca*, *cetera*) fall under SUB-2.
+[SUB-3](phaenomena/substantiuum.md#rule): Substantival plurals of the quantifiers of [DET-1](phaenomena/determinans.md#rule) are `DET`, under the lemma of the singular, even when Lewis & Short or the Vocabularium gives them a noun entry (an exception to SUB-1 and to [LS-3](lemmatisatio/substantiua.md)): *omnes*, *omnia* ⇒ *omnis*; *cuncti*, *cuncta* ⇒ *cunctus*; *multi*, *multa* ⇒ *multus*; *pauci*, *pauca* ⇒ *paucus*; *ceteri*, *cetera* ⇒ *ceterus*; *reliqui* ⇒ *reliquus*; *plerique* ⇒ *plerusque*; *nonnulli* ⇒ *nonnullus*.
 
 - `sub-03a` *omnia uidit*
     - *omnia* : `DET`, lemma *omnis*
@@ -1261,6 +1342,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `sub-03c` *ceteri fugerunt*
     - *ceteri* : `DET`, lemma *ceterus*
     - *ceteri : lemme ceterus*
+- `sub-03d` *pauci restiterunt*
+    - *pauci* : `DET`, lemma *paucus*
+    - *pauci « le petit nombre » : DET sous paucus, malgré l'entrée de nom du Vocabularium*
+- `sub-03e` *omnes uenerunt*
+    - *omnes* : `DET`, lemma *omnis*
+    - *omnes « tout le monde » : DET sous omnis, malgré l'entrée de nom du Vocabularium*
 
 ### Possessive genitive: *eius*, *illius*
 
@@ -1273,6 +1360,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `pos-01` *pater eius uenit*
     - *eius* : head *pater*, `nmod`, `DET`
     - *génitif non accordé de is complément d'un nom : nmod, DET*
+- `pos-01b` *patrimonium illius*
+    - *illius* : head *patrimonium*, `nmod`, `DET`
+    - *génitif de ille complément d'un nom : nmod, DET*
+- `pos-03c` *causa eius patet*
+    - *eius* : head *causa*, `nmod`, `DET`
+    - *génitif non accordé : nmod*
 
 #### POS-2
 
@@ -1291,6 +1384,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `pos-03` *huius rei causa uenit*
     - *huius* : head *rei*, `det`
     - *démonstratif accordé au génitif avec un nom au génitif : det*
+- `pos-03b` *eius belli causa patet*
+    - *eius* : head *belli*, `det`, `DET`
+    - *démonstratif accordé au génitif : det*
+- `pos-03c` *causa eius patet*
+    - *eius* : head *causa*, `nmod`, `DET`
+    - *génitif non accordé : nmod*
 
 #### POS-4
 
@@ -1299,6 +1398,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `pos-04` *suos laudat*
     - *suos* : head *laudat*, `obj`, `DET`, lemma *suus*
     - *possessif employé seul : garde suus et DET, relation de sa fonction*
+- `pos-04b` *meis placet*
+    - *meis* : head *placet*, `obl:arg`, `DET`, lemma *meus*
+    - *possessif employé seul « les miens » : lemme meus, DET, relation de sa fonction*
+- `lp-03c` *nostri uenerunt*
+    - *nostri* : lemma *noster*
+    - *nostri nominatif pluriel de l'adjectif : noster*
 
 ### Agent complement
 
@@ -1382,6 +1487,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cmp-02b` *libentius Romae quam in agris uiuit*
     - *agris* : head *libentius*, `obl:cmp`
     - *second terme prépositionnel sans verbe : obl:cmp, pas d'orphan*
+- `gen-07b` *pater est maior quam filius*
+    - *filius* : head *maior*, `obl:cmp`
+    - *comparaison à un seul terme : pas de verbe restitué, le terme est obl:cmp du comparatif*
 
 #### CMP-3
 
@@ -1408,6 +1516,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cmp-04` *luce clarior est*
     - *luce* : head *clarior*, `obl:cmp`
     - *ablatif de comparaison : obl:cmp du comparatif*
+- `cmp-04b` *luce clarius lucet*
+    - *luce* : head *clarius*, `obl:cmp`
+    - *ablatif de comparaison d'un adverbe comparatif*
 
 #### CMP-5
 
@@ -1457,6 +1568,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `oc-01b` *irritum facitis praeceptum*
     - *irritum* : head *praeceptum*, `xcomp`
     - *praeceptum* : head *facitis*, `obj`
+- `prd-03b` *eum sapientem iudico*
+    - *sapientem* : head *iudico*, `xcomp`
+    - *attribut de l'objet avec un verbe de jugement : xcomp*
 
 #### OC-2
 
@@ -1465,6 +1579,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `oc-02` *urbem tutam reddidit*
     - *tutam* : head *reddidit*, `xcomp`
     - *même avec reddo, l'attribut de l'objet n'est pas advcl:pred*
+- `oc-02b` *se fortem praestitit*
+    - *fortem* : head *praestitit*, `xcomp`
+    - *attribut de l'objet avec praesto : xcomp, jamais advcl:pred*
+- `oc-02c` *eum uiuum cepit*
+    - *uiuum* : head *cepit*, `advcl:pred`
+    - *prédicat secondaire de l'objet, effaçable : advcl:pred*
 
 #### OC-3
 
@@ -1474,6 +1594,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *Cicero* : head *creatur*, `nsubj:pass`
     - *consul* : head *creatur*, `xcomp`
     - *passif : ancien objet nsubj:pass, attribut xcomp*
+- `oc-03b` *deus optimus dicitur*
+    - *deus* : head *dicitur*, `nsubj:pass`
+    - *optimus* : head *dicitur*, `xcomp`
+    - *passif d'un verbe de jugement : nsubj:pass, attribut xcomp*
 
 #### OC-4
 
@@ -1497,6 +1621,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *pro* : head *hoste*, `case`
     - *hoste* : head *habuit*, `xcomp`
     - *attribut introduit par pro : xcomp, pro son case*
+- `oc-05b` *eum tamquam patrem colit*
+    - *patrem* : head *colit*, `xcomp`
+    - *tamquam devant l'attribut : xcomp, tamquam mark*
 
 ### Place and time
 
@@ -1572,6 +1699,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lt-04` *in eo errore uersatur*
     - *errore* : head *uersatur*, `obl`, MISC `LocFig=Yes`
     - *lieu figuré : obl, avec LocFig=Yes*
+- `lt-04b` *ex eo factum est*
+    - *eo* : head *factum*, `obl`, MISC `LocFig=Yes`
+    - *ex eo « par suite » : lieu figuré obl, LocFig=Yes*
+- `lt-04c` *ex urbe exiit*
+    - *urbe* : head *exiit*, `obl:lmod`
+    - *lieu réel : obl:lmod, sans LocFig*
 
 #### LT-5
 
@@ -1648,16 +1781,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *plerique : DET ; lemme plerusque selon LJ-1, alors que la liste de DET-1 cite plerique*
 - `det-01h` *cuique homini aliqua uirtus est*
     - *cuique* : `DET`
-    - *aliqua* : `DET`
-    - *quisque et aliqui accordés : DET ; datif de possession prédicat*
+    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
+- `lj-02b` *singulos denarios dedit paucis*
+    - *paucis* : `DET`
+    - *distributif publié au pluriel ; paucus au singulier, quantifiant DET (DET-1, LX-7)*
 
 #### DET-2
 
-[DET-2](phaenomena/determinans.md#rule): Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *quis* / *quid* (interrogative and indefinite), *aliquis* / *aliquid*, *quisquam* / *quicquam*, *nemo*, *nihil*, *quispiam*.
+[DET-2](phaenomena/determinans.md#rule): Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *quisquam* / *quicquam* (its determiner is *ullus*), *nemo*, *nihil*.
 
-- `rel-05` *nescio quid dicas*
-    - *quid* : `PRON`, lemma *quis*
-    - *interrogative indirecte : ccomp, pas de :relcl*
 - `det-02` *ego nemini quicquam credo*
     - *ego* : `PRON`
     - *nemini* : `PRON`, lemma *nemo*
@@ -1666,13 +1798,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-02b` *nihil uidit*
     - *nihil* : `PRON`
     - *nihil et nemo PRON avec PronType=Neg*
-- `det-02c` *aliquis uenit*
-    - *aliquis* : `PRON`, lemma *aliquis*
-    - *aliquis employé seul : PRON*
 
 #### DET-3
 
-[DET-3](phaenomena/determinans.md#rule): *qui* is `PRON` as a relative pronoun.
+[DET-3](phaenomena/determinans.md#rule): The interrogative, the *qu-* indefinites and the relative.
 
 - `abs-05` *quibus rebus cognitis Caesar profectus est*
     - *quibus* : head *rebus*, `det`, `DET`
@@ -1680,9 +1809,27 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `rel-03` *diem dicit, qua die conueniant*
     - *qua* : head *die*, `det`, `DET`, lemma *qui*
     - *relatif déterminant : DET det sous le lemme qui*
+- `rel-05` *nescio quid dicas*
+    - *quid* : `PRON`, lemma *quis*
+    - *interrogative indirecte : ccomp, pas de :relcl*
+- `det-01h` *cuique homini aliqua uirtus est*
+    - *aliqua* : `DET`, lemma *aliquis*
+    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
+- `det-02c` *aliquis uenit*
+    - *aliquis* : `PRON`, lemma *aliquis*
+    - *aliquis employé seul : PRON*
 - `det-03` *quae res te mouet?*
-    - *quae* : head *res*, `det`, `DET`, lemma *qui*
-    - *qui interrogatif accordé à un nom : DET det, lemme qui*
+    - *quae* : head *res*, `det`, `DET`, lemma *quis*
+    - *interrogatif accordé à un nom : DET det, lemme quis*
+- `det-03b` *quis homo uenit?*
+    - *quis* : head *homo*, `det`, `DET`, lemma *quis*
+    - *quis accordé à un nom : même analyse que qui uir (DET, lemme quis)*
+- `det-03c` *qui uir uenit?*
+    - *qui* : head *uir*, `det`, `DET`, lemma *quis*
+    - *qui interrogatif accordé à un nom : DET, lemme quis*
+- `det-03d` *qui uocat?*
+    - *qui* : head *uocat*, `nsubj`, `PRON`, lemma *quis*
+    - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
 
 #### DET-4
 
@@ -1743,6 +1890,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `or-02` *dictum est: ama deum*
     - *ama* : head *dictum*, `csubj:reported`
     - *verbe de parole passif : csubj:reported*
+- `or-02b` *legitur: diligite*
+    - *diligite* : head *legitur*, `csubj:reported`
+    - *verbe de parole passif simple : discours direct csubj:reported*
 
 #### OR-3
 
@@ -1752,6 +1902,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *dixit* : root
     - *ueni* : head *dixit*, `ccomp:reported`
     - *verbe de parole avant le discours, deux-points : un seul arbre*
+- `or-03b` *respondit: nolo*
+    - *nolo* : head *respondit*, `ccomp:reported`
+    - *deux-points : le verbe de parole et la première phrase du discours forment un seul arbre*
 
 #### OR-4
 
@@ -1799,6 +1952,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *hoc* : head *honeste*, `det`
     - *honeste* : head *laudat*, `obj`
     - *citation employée comme un nom : relation de sa fonction, hoc son det*
+- `or-07b` *illud «caue» placet*
+    - *caue* : head *placet*, `nsubj`
+    - *citation employée comme sujet : nsubj*
 
 ### Adverbial clauses
 
@@ -1916,6 +2072,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *quamquam* : head *loquor*, `mark`, `SCONJ`
     - *loquor* : root
     - *quamquam en tête d'une indépendante : mark, la proposition reste racine*
+- `cir-07b` *etsi quid dicam*
+    - *etsi* : head *dicam*, `mark`, `SCONJ`
+    - *dicam* : root
+    - *etsi « et pourtant » en tête de phrase : SCONJ mark, sa proposition racine*
 
 #### CIR-8
 
@@ -1943,7 +2103,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *interrogative indirecte : ccomp, pas de :relcl*
 - `det-03` *quae res te mouet?*
     - *quae* : head *res*, `det`
-    - *qui interrogatif accordé à un nom : DET det, lemme qui*
+    - *interrogatif accordé à un nom : DET det, lemme quis*
 - `int-01a` *quis uenit?*
     - *quis* : head *uenit*, `nsubj`, `PRON`, lemma *quis*
     - *uenit* : root
@@ -1970,7 +2130,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### INT-3
 
-[INT-3](phaenomena/interrogatio.md#rule): The question particles *num*, *nonne*, *numquid*, *ecquid*, *utrum* and *an* are `PART`, whatever their use.
+[INT-3](phaenomena/interrogatio.md#rule): The question particles *num*, *nonne*, *numquid*, *ecquid*, *utrum* and *an* are `PART`.
 
 - `int-03` *num dubitas?*
     - *num* : head *dubitas*, `discourse`, `PART`
@@ -1979,23 +2139,29 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *nonne* : head *uides*, `discourse`, `PART`
 - `int-04a` *utrum uenis an manes?*
     - *utrum* : `PART`
-    - *utrum… an : le second membre conj du premier, an son cc, utrum discourse du premier*
+    - *utrum… an : le second membre conj du premier, an son coordonnant CCONJ cc, utrum discourse du premier*
+- `int-04s` *an amas?*
+    - *an* : head *amas*, `discourse`, `PART`
+    - *an ouvrant une question simple : PART discourse*
 
 #### INT-4
 
-[INT-4](phaenomena/interrogatio.md#rule): In an alternative question (*utrum… an…*, *-ne… an…*, *… an…*), the second member is `conj` of the first ([CO-1](phaenomena/coordinatio.md#rule)), and *an* is its `cc`.
+[INT-4](phaenomena/interrogatio.md#rule): In an alternative question (*utrum… an…*, *-ne… an…*, *… an…*), the second member is `conj` of the first ([CO-1](phaenomena/coordinatio.md#rule)), and *an* is its coordinator, `CCONJ` `cc`.
 
 - `int-04a` *utrum uenis an manes?*
     - *utrum* : head *uenis*, `discourse`
-    - *an* : head *manes*, `cc`, `PART`
+    - *an* : head *manes*, `cc`, `CCONJ`
     - *manes* : head *uenis*, `conj`
-    - *utrum… an : le second membre conj du premier, an son cc, utrum discourse du premier*
+    - *utrum… an : le second membre conj du premier, an son coordonnant CCONJ cc, utrum discourse du premier*
 - `int-04b` *an amas?*
     - *an* : head *amas*, `discourse`
     - *an seul ouvrant une question simple : discourse*
 - `int-04c` *uenis necne?*
     - *necne* : head *uenis*, `conj`
     - *necne : second membre réduit, conj du premier prédicat*
+- `int-04s` *an amas?*
+    - *an* : `PART`
+    - *an ouvrant une question simple : PART discourse*
 
 #### INT-5
 
@@ -2070,6 +2236,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `int-09` *quam magnus est!*
     - *quam* : head *magnus*, `advmod`, `ADV`
     - *quam exclamatif : ADV advmod du mot qu'il modifie*
+- `int-09b` *ut fallit!*
+    - *ut* : head *fallit*, `advmod`, `ADV`
+    - *ut exclamatif : ADV advmod du mot modifié*
 
 ### Negation
 
@@ -2236,15 +2405,21 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### PAR-1
 
-[PAR-1](phaenomena/particulae.md#rule): Coordinators keep their analysis when they link two sentences: *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* ("but").
+[PAR-1](phaenomena/particulae.md#rule): Coordinators keep their analysis when they link two sentences: *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* and *ceterum* ("but", "for the rest").
 
 - `par-01` *sed abiit*
     - *sed* : head *abiit*, `cc`, `CCONJ`
     - *coordonnant en tête de phrase : CCONJ cc de la racine*
+- `par-01c` *ceterum uos considerate*
+    - *ceterum* : head *considerate*, `cc`, `CCONJ`
+    - *ceterum « mais » : coordonnant CCONJ cc, comme sed*
+- `par-01b` *at ille negat*
+    - *at* : head *negat*, `cc`, `CCONJ`
+    - *at en tête de phrase : CCONJ cc de la racine*
 
 #### PAR-2
 
-[PAR-2](phaenomena/particulae.md#rule): Connectives and interactional particles depend as `discourse` (PAR-3):
+[PAR-2](phaenomena/particulae.md#rule): Connectives and interactional particles are `PART` and depend as `discourse` (PAR-3): *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, and connective *uero*.
 
 - `par-02a` *nam Caesar uenit*
     - *nam* : head *uenit*, `discourse`, `PART`
@@ -2256,10 +2431,17 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *itaque* : head *abiit*, `discourse`, `PART`, lemma *itaque*
     - *itaque : PART discourse, un seul mot, lemme itaque*
 - `par-02d` *ergo uenit*
-    - *ergo* : head *uenit*, `discourse`, `ADV`
-    - *ergo et uero : ADV discourse*
+    - *ergo* : head *uenit*, `discourse`, `PART`
+    - *ergo : particule d'interaction, PART discourse comme igitur*
 - `par-02e` *Caesar uero uenit*
-    - *uero* : head *uenit*, `discourse`, `ADV`
+    - *uero* : head *uenit*, `discourse`, `PART`
+    - *uero postposé, seul connecteur : PART discourse*
+- `par-02g` *sed uero Caesar uenit*
+    - *uero* : head *uenit*, `advmod`, `ADV`
+    - *uero après un coordonnant : adverbe « vraiment », ADV advmod*
+- `par-02h` *quippe omnes didicimus*
+    - *quippe* : head *didicimus*, `discourse`, `PART`
+    - *quippe connecteur : PART discourse*
 - `par-02f` *hic enim uenit*
     - *enim* : head *uenit*, `discourse`, `PART`
     - *enim et autem : PART discourse*
@@ -2286,12 +2468,16 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### PAR-4
 
-[PAR-4](phaenomena/particulae.md#rule): Linking adverbs are `ADV` `advmod` of the predicate: *tamen*, *ceterum*, *contra*, *nihilominus*, *porro*, *praeterea*, *proinde*, *item*, *itidem*, *ideo*, *idcirco*, *propterea*, *ita*, *sic*.
+[PAR-4](phaenomena/particulae.md#rule): Linking adverbs are `ADV` `advmod` of the predicate: *tamen*, *contra*, *nihilominus*, *porro*, *praeterea*, *proinde*, *item*, *itidem*, *ideo*, *idcirco*, *propterea*, *ita*, *sic*.
 
 - `par-04` *tamen certe uenit*
     - *tamen* : head *uenit*, `advmod`, `ADV`
     - *certe* : head *uenit*, `advmod`, `ADV`
     - *adverbes de liaison et d'attitude : ADV advmod*
+- `par-04b` *praeterea deinde uenit*
+    - *praeterea* : head *uenit*, `advmod`, `ADV`
+    - *deinde* : head *uenit*, `advmod:tmod`, `ADV`
+    - *adverbe de liaison ADV advmod ; adverbe de temps advmod:tmod*
 
 #### PAR-5
 
@@ -2315,6 +2501,18 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *sed* : head *uenit*, `cc`
     - *tamen* : head *uenit*, `advmod`
     - *plusieurs particules : chacune son analyse, toutes du même prédicat*
+- `par-06b` *at enim uenit*
+    - *at* : head *uenit*
+    - *enim* : head *uenit*
+    - *at enim : chaque particule dépend du prédicat, non l'une de l'autre*
+
+#### PAR-7
+
+[PAR-7](phaenomena/particulae.md#rule): Particles (`PART`).
+
+- `par-02d` *ergo uenit*
+    - *ergo* : `PART`
+    - *ergo : particule d'interaction, PART discourse comme igitur*
 
 ### Prepositions
 
@@ -2394,6 +2592,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `pre-04e` *ad quadraginta milites ceciderunt*
     - *ad* : head *quadraginta*, `advmod`, `ADV`
     - *ad devant un nombre : ADV advmod du nombre*
+- `gen-08b` *ante uenit*
+    - *ante* : head *uenit*, `advmod:tmod`, `ADV`
+    - *préposition ou adverbe selon l'emploi : ante sans régime est ADV*
 
 #### PRE-5
 
@@ -2552,6 +2753,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `nom-07` *Caesar uicit, rem non difficilem*
     - *rem* : head *uicit*, `appos`
     - *apposition de proposition : appos du prédicat de la proposition*
+- `nom-07b` *uicit, id quod decuit*
+    - *id* : head *uicit*, `appos`
+    - *id quod… en apposition de proposition : appos du prédicat*
 
 ### Vocatives and interjections
 
@@ -2623,6 +2827,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *uae* : root, `INTJ`
     - *uictis* : head *uae*, `obl`
     - *uae + datif : l'interjection racine, le datif obl*
+- `voc-05b` *uae mihi pereo*
+    - *uae* : head *pereo*, `discourse`, `INTJ`
+    - *mihi* : head *pereo*, `obl`
+    - *interjection avec un verbe : discourse du verbe, le datif obl du verbe*
 
 #### VOC-6
 
@@ -2742,6 +2950,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *Iulius* : head *Gaius*, `flat:name`, `PROPN`
     - *Caesar* : head *Gaius*, `flat:name`, `PROPN`
     - *nom propre composé : premier mot tête, les suivants flat:name, tous PROPN*
+- `np-01b` *Simon Petrus uenit*
+    - *Simon* : head *uenit*, `nsubj`
+    - *Petrus* : head *Simon*, `flat:name`, `PROPN`
+    - *nom et surnom : premier mot tête, flat:name*
 
 #### NP-2
 
@@ -2786,6 +2998,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `np-05` *M. Tullius dixit*
     - *M.* : head *dixit*, `nsubj`, `PROPN`, lemma *Marcus*, features `Abbr=Yes`
     - *abréviation : forme écrite, lemme et traits du mot complet, Abbr=Yes*
+- `np-05b` *ante Kal. uenit*
+    - *Kal.* : `PROPN`, lemma *Kalendae*, features `Abbr=Yes`
+    - *abréviation de date : forme écrite, lemme du mot complet, Abbr=Yes*
+- `le-03b` *C. Iulius dixit*
+    - *C.* : `PROPN`, lemma *Gaius*
+    - *prénom abrégé : lemme du prénom, Abbr=Yes*
 
 #### NP-6
 
@@ -2941,6 +3159,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *hoc* : head *moneo*, `obl:arg`
     - *te* : head *moneo*, `obj`
     - *moneo + neutre : personne obj, neutre obl:arg*
+- `da-02b` *id nos cogit*
+    - *id* : head *cogit*, `obl:arg`
+    - *nos* : head *cogit*, `obj`
+    - *neutre avec cogo : obl:arg, la personne obj*
 
 #### DA-3
 
@@ -2950,6 +3172,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *milites* : head *traducit*, `obj`
     - *flumen* : head *traducit*, `obl:lmod`
     - *traduco : objet obj, lieu franchi obl:lmod*
+- `da-03b` *exercitum urbem circumduxit*
+    - *exercitum* : head *circumduxit*, `obj`
+    - *urbem* : head *circumduxit*, `obl:lmod`
+    - *composé de circum : objet déplacé obj, lieu contourné obl:lmod*
 
 #### DA-4
 
@@ -2981,6 +3207,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `da-06` *eum consulem creant*
     - *eum* : head *creant*, `obj`
     - *consulem* : head *creant*, `xcomp`
+    - *second accusatif attribut de l'objet : xcomp, pas un double accusatif*
+- `da-06b` *me miserum facis*
+    - *miserum* : head *facis*, `xcomp`
     - *second accusatif attribut de l'objet : xcomp, pas un double accusatif*
 
 ### *quod* and *quin* complement clauses
@@ -3115,6 +3344,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *tam* : head *fortis*, `advmod`
     - *Caesar* : head *fortis*, `obl:cmp`
     - *tam… quam : tam advmod du mot gradué, le terme obl:cmp de ce mot*
+- `cor-04b` *tam celeriter cucurrit quam potuit*
+    - *tam* : head *celeriter*, `advmod`
+    - *potuit* : head *celeriter*, `advcl:cmp`
+    - *égalité avec un verbe dans le second terme : advcl:cmp du mot gradué*
+- `cor-05c` *tam doctus est quam frater*
+    - *tam* : head *doctus*, `advmod`, `ADV`
+    - *frater* : head *doctus*, `obl:cmp`
+    - *avec un mot gradué : comparaison d'égalité, tam advmod*
 
 #### COR-5
 
@@ -3125,6 +3362,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *quam* : head *laici*, `cc`, `CCONJ`
     - *laici* : head *clerici*, `conj`
     - *tam… quam « aussi bien… que » : coordination, tam et quam CCONJ cc*
+- `cor-05b` *tam de casis quam de rebus nos loquimur*
+    - *tam* : head *casis*, `cc`, `CCONJ`
+    - *quam* : head *rebus*, `cc`, `CCONJ`
+    - *rebus* : head *casis*, `conj`
+    - *tam… quam entre deux groupes prépositionnels de même fonction : coordination*
 
 #### COR-6
 
@@ -3148,6 +3390,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *habent* : head *cupiunt*, `advcl:cmp`
     - *eo* : head *plura*, `obl`
     - *quo… eo : mesures de la différence obl ; la proposition de quo advcl:cmp du prédicat principal*
+- `cor-07b` *quanto diutius manet, tanto magis timet*
+    - *quanto* : head *manet*, `obl`
+    - *manet* : head *timet*, `advcl:cmp`
+    - *tanto* : head *magis*, `obl`
+    - *quanto… tanto : quanto obl de sa proposition advcl:cmp, tanto obl du comparatif*
 
 #### COR-8
 
@@ -3157,6 +3404,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *tanta* : head *uis*, `det`
     - *caderent* : head *fuit*, `advcl`
     - *consécutive annoncée par un corrélatif : advcl du prédicat principal*
+- `cor-08b` *ita pugnauit ut uinceret*
+    - *ita* : head *pugnauit*, `advmod`
+    - *uinceret* : head *pugnauit*, `advcl`
+    - *ita… ut consécutif : advcl, ita advmod*
 
 #### COR-9
 
@@ -3165,6 +3416,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cor-09` *uenerunt quasi decem milites*
     - *quasi* : head *decem*, `advmod`, `ADV`
     - *quasi « environ » : ADV advmod du mot modifié*
+- `cor-09b` *quasi quidam uenit*
+    - *quasi* : head *quidam*, `advmod`, `ADV`
+    - *quasi « pour ainsi dire » : ADV advmod du mot modifié*
 
 ### Dislocation, parenthesis, punctuation and root
 
@@ -3178,6 +3432,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *cancer* : head *olet*, `dislocated`
     - *is* : head *olet*, `nsubj`
     - *thème suspendu repris par un pronom : dislocated, sans sous-type ; le pronom garde sa fonction*
+- `ex-01b` *Marcus, eum uidi*
+    - *Marcus* : head *uidi*, `dislocated`
+    - *eum* : head *uidi*, `obj`
+    - *nominatif suspendu repris par un pronom objet : dislocated*
 
 #### EX-2
 
@@ -3186,6 +3444,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ex-02` *de forma, nihil dico*
     - *forma* : head *dico*, `obl`
     - *constituant en tête avec préposition : obl, pas un thème*
+- `ex-02b` *quod ad me attinet, consentio*
+    - *attinet* : head *consentio*, `advcl`
+    - *quod ad me attinet en tête : advcl, non dislocated*
 
 #### EX-3
 
@@ -3206,6 +3467,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ex-04` *hanc dedi, urnam sacram*
     - *urnam* : head *hanc*, `appos`
     - *queue : appos du constituant qu'elle reprend, même pronom, pas dislocated*
+- `ex-04b` *pretium recepi, denarios decem*
+    - *denarios* : head *pretium*, `appos`
+    - *queue après la proposition, référent d'un nom : appos*
 
 #### EX-5
 
@@ -3236,7 +3500,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *relatif déterminant : DET det sous le lemme qui*
 - `det-03` *quae res te mouet?*
     - *?* : head *mouet*, `punct`
-    - *qui interrogatif accordé à un nom : DET det, lemme qui*
+    - *interrogatif accordé à un nom : DET det, lemme quis*
 - `or-01b` *Marcus dixit: ueni*
     - *:* : head *ueni*, `punct`
     - *verbe de parole avant le discours, deux-points : un seul arbre*
@@ -3268,6 +3532,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *uenit* : root
     - *abiit* : head *uenit*, `conj`
     - *principales coordonnées : la racine est le premier conjoint ; le point-virgule ne coupe pas la phrase*
+- `ex-07b` *uenit: uicit.*
+    - *uenit* : root
+    - *deux-points : ne coupe pas la phrase ; un seul arbre, la racine est la première principale*
 
 #### EX-8
 
@@ -3280,6 +3547,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *[...]us* : head *uenit*, `dep`, `X`
     - *[--]* : head *uenit*, `punct`, `PUNCT`
     - *mot mutilé : X en dep du prédicat ; signe de lacune PUNCT punct*
+- `le-08b` *Romam [...]it uenit*
+    - *[...]it* : head *uenit*, `dep`, `X`
+    - *mot illisible : lemme _, X, Doute=lacune, dep du prédicat*
 
 #### EX-9
 
@@ -3288,6 +3558,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ex-09` *uen uenit*
     - *uen* : head *uenit*, `reparandum`
     - *faux départ conservé par l'édition : reparandum de la forme qui le remplace*
+- `ex-09b` *et et Marcus uenit*
+    - *et* : head *et*, `reparandum`, `CCONJ`
+    - *dittographie : le premier mot est reparandum du second, garde sa catégorie*
 
 ### Fixed expressions and compound subordinators
 
@@ -3371,6 +3644,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `fix-04` *quod si uenerit, gaudebo*
     - *quod* : head *gaudebo*, `discourse`, `PART`, lemma *quod*
     - *quod si en tête de phrase : quod PART discourse du prédicat principal*
+- `fix-04b` *quod ubi uidit abiit*
+    - *quod* : head *abiit*, `discourse`, `PART`, lemma *quod*
+    - *quod ubi en tête de phrase : quod PART discourse*
 
 #### FIX-5
 
@@ -3399,6 +3675,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `sup-03` *facile dictu est*
     - *dictu* : `VERB`, features `VerbForm=Sup|Case=Abl`
     - *supin en -u d'un adjectif d'évaluation : advcl de l'adjectif*
+- `sup-05c` *auditum uenit*
+    - *auditum* : `VERB`, lemma *audio*
+    - *supin en -um après un verbe de mouvement : VERB, lemme du verbe*
 
 #### SUP-2
 
@@ -3419,6 +3698,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `sup-03` *facile dictu est*
     - *dictu* : head *facile*, `advcl`
     - *supin en -u d'un adjectif d'évaluation : advcl de l'adjectif*
+- `sup-03b` *nefas est dictu*
+    - *dictu* : head *nefas*, `advcl`
+    - *supin en -u d'une expression d'évaluation : advcl du nom prédicat*
 
 #### SUP-4
 
@@ -3429,6 +3711,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *captum* : head *iri*, `advcl`
     - *iri* : head *puto*, `ccomp`, `VERB`, lemma *eo*
     - *infinitif futur passif : iri tête VERB, le supin advcl de iri, l'accusatif obj du supin*
+- `sup-04b` *dixit se occisum iri*
+    - *se* : head *occisum*, `obj`
+    - *occisum* : head *iri*, `advcl`
+    - *iri* : head *dixit*, `ccomp`, `VERB`
+    - *se occisum iri : se obj du supin, iri tête ccomp*
 
 #### SUP-5
 
@@ -3437,6 +3724,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `sup-05` *maior natu est*
     - *natu* : `NOUN`, lemma *natus*
     - *forme en -u à fonction de nom : NOUN sous son propre lemme*
+- `sup-05b` *auditu percipit*
+    - *auditu* : `NOUN`, lemma *auditus*
+    - *forme en -u avec un sens de nom : NOUN sous son propre lemme*
+- `sup-05c` *auditum uenit*
+    - *auditum* : `VERB`, lemma *audio*
+    - *supin en -um après un verbe de mouvement : VERB, lemme du verbe*
 
 ### Focus adverbs
 
@@ -3526,6 +3819,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *sed* : head *Athenis*, `cc`
     - *etiam* : head *Athenis*, `advmod:emph`
     - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
+- `foc-05b` *non modo pueri sed etiam senes uenerunt*
+    - *non* : `advmod:neg`, `PART`
+    - *modo* : `advmod:emph`, `ADV`
+    - *sed* : head *senes*, `cc`, `CCONJ`
+    - *etiam* : `advmod:emph`, `ADV`
+    - *non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc*
 
 ### Lemmas and morphological features
 
@@ -3539,6 +3838,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *iuuenis* : lemma *juvenis*
     - *uenit* : lemma *venio*
     - *lemme : vedette sans quantités, v et j consonantiques, minuscule sauf nom propre*
+- `lem-01c` *iam uenit*
+    - *iam* : lemma *jam*
+    - *adverbe : vedette avec j consonantique*
 
 #### LEM-2
 
@@ -3547,6 +3849,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `or-01a` *uenio, inquit, Romam*
     - *inquit* : lemma *inquam*
     - *inquit en incise : le discours dépend de lui en ccomp:reported ; inquit est la racine*
+- `lem-02b` *hortatur nos*
+    - *hortatur* : lemma *hortor*
+    - *verbe : première personne du présent ; déponent sous sa forme passive*
+- `lem-02c` *fert onus*
+    - *fert* : lemma *fero*
+    - *verbe irrégulier : fero*
 
 #### LEM-3
 
@@ -3620,6 +3928,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *rosae* : features `Case=Nom|Gender=Fem|Number=Plur`
     - *florebant* : features `Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act`
     - *traits : inventaire et valeurs de LEM-7 ; temps et aspect selon LEM-8*
+- `lem-07b` *fortior est*
+    - *fortior* : features `Case=Nom|Degree=Cmp|Gender=Masc|Number=Sing`
+    - *est* : features `Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin`
+    - *adjectif au comparatif : Case, Gender, Number, Degree*
 
 #### LEM-8
 
@@ -3692,6 +4004,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *qui* : head *imperet*, `nsubj`
     - *imperet* : head *dignus*, `ccomp:relcl`
     - *relative sans antécédent complément d'un adjectif : ccomp:relcl*
+- `cn-03b` *idoneus est qui doceat*
+    - *doceat* : head *idoneus*, `ccomp:relcl`
+    - *relative sans antécédent complément d'un adjectif : ccomp:relcl*
 
 #### CN-4
 
@@ -3711,6 +4026,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cn-05` *satis ad uiuendum habet*
     - *uiuendum* : head *satis*, `advcl`
     - *proposition qui complète un adverbe : advcl*
+- `cn-05b` *apte ad dicendum loquitur*
+    - *dicendum* : head *apte*, `advcl`
+    - *proposition qui complète un adverbe : advcl de l'adverbe*
 
 ### Wishes, injunctions and the middle voice
 
@@ -3814,6 +4132,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ord-02` *magnum nobis attulit dolorem*
     - *magnum* : head *dolorem*, `amod`
     - *hyperbate : le mot dépend de sa tête grammaticale, arbre non projectif*
+- `ord-02b` *summam ille habet gloriam*
+    - *summam* : head *gloriam*, `amod`
+    - *hyperbate de l'adjectif : amod de son nom malgré la distance*
 
 #### ORD-3
 
@@ -3823,6 +4144,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *et* : head *Belgas*, `cc`
     - *Belgas* : head *Gallos*, `conj`
     - *conjoint disjoint : conj du premier conjoint, cc du second*
+- `ord-03b` *pater uenit et mater*
+    - *et* : head *mater*, `cc`
+    - *mater* : head *pater*, `conj`
+    - *conjoint disjoint sujet après le verbe*
 
 #### ORD-4
 
@@ -3843,6 +4168,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ord-05` *quae me cumque uocant*
     - *cumque* : head *quae*, `fixed`, `PART`, lemma *cumque*
     - *-cumque séparé : PART fixed du pronom, seule exception à la contiguïté*
+- `ord-05b` *ubi me cumque uidebis, saluta*
+    - *cumque* : head *ubi*, `fixed`, `PART`, lemma *cumque*
+    - *-cumque séparé d'un adverbe : PART fixed de l'adverbe*
 
 #### ORD-6
 
@@ -3877,6 +4205,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `num-06a` *singulos agros dedit*
     - *singulos* : lemma *singuli*
     - *distributif : ADJ NumType=Dist, amod*
+- `lj-02b` *singulos denarios dedit paucis*
+    - *singulos* : lemma *singuli*
+    - *paucis* : lemma *paucus*
+    - *distributif publié au pluriel ; paucus au singulier, quantifiant DET (DET-1, LX-7)*
 
 #### LJ-3
 
@@ -3912,6 +4244,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ptc-05` *uir doctus*
     - *doctus* : `ADJ`, lemma *doctus*
     - *participe lexicalisé à article d'adjectif, employé dans ce sens : ADJ sous son propre lemme*
+- `lj-05b` *homo doctissimus*
+    - *doctissimus* : `ADJ`, lemma *doctus*
+    - *participe au superlatif : ADJ sous son propre lemme*
 
 #### LJ-6
 
@@ -3957,6 +4292,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lt-03c` *cotidie legit*
     - *cotidie* : lemma *cottidie*
     - *cotidie : lemme cottidie*
+- `la-01b` *cotidie uenit*
+    - *cotidie* : lemma *cottidie*
+    - *adverbe : forme du positif dans la graphie du Vocabularium*
+- `la-01c` *setius fit*
+    - *setius* : lemma *secus*
 
 #### LA-2
 
@@ -3965,6 +4305,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ld-03` *certe punit seuerissime*
     - *certe* : lemma *certe*
     - *adverbe dérivé et ses degrés : lemme de l'adverbe au positif*
+- `la-02c` *ualde fortiter pugnat*
+    - *ualde* : lemma *valde*
+    - *fortiter* : lemma *fortiter*
+    - *adverbes dérivés : leur propre lemme*
 
 #### LA-3
 
@@ -3999,6 +4343,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `foc-04e` *maxime utilis est*
     - *maxime* : lemma *magnopere*
     - *maxime adverbe de degré : advmod*
+- `cmp-04b` *luce clarius lucet*
+    - *clarius* : lemma *clare*
+    - *ablatif de comparaison d'un adverbe comparatif*
 
 #### LA-5
 
@@ -4018,6 +4365,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `int-01d` *quare fugis?*
     - *quare* : lemma *quare*
     - *quare : adverbe simple, non découpé*
+- `la-06b` *quare uenis?*
+    - *quare* : lemma *quare*
+    - *interrogatifs : quare un mot, lemme quare ; quomodo*
+- `la-06c` *quomodo uales?*
+    - *quomodo* : lemma *quomodo*
 
 #### LA-7
 
@@ -4028,6 +4380,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *immo* : `ADV`, lemma *immo*
     - *quidem* : `PART`, lemma *quidem*
     - *adverbes de négation et d'affirmation*
+- `la-07b` *minime placet nequaquam uenit*
+    - *minime* : lemma *parum*
+    - *nequaquam* : lemma *nequaquam*
+    - *minime ⇒ parum ; nequaquam*
 
 ### Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif
 
@@ -4051,6 +4407,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `le-02` *ly homo currit*
     - *ly* : `DET`, lemma *ly*, features `Foreign=Yes`
     - *ly scolastique : DET, lemme ly, Foreign=Yes*
+- `le-02b` *alleluia cantant*
+    - *alleluia* : `INTJ`, lemma *alleluja*
+    - *mot hébreu présent dans le Vocabularium : mot latin, lemme alleluja*
 
 #### LE-3
 
@@ -4059,6 +4418,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `np-05` *M. Tullius dixit*
     - *M.* : lemma *Marcus*, features `Abbr=Yes`
     - *abréviation : forme écrite, lemme et traits du mot complet, Abbr=Yes*
+- `le-03b` *C. Iulius dixit*
+    - *C.* : lemma *Gaius*, features `Abbr=Yes`
+    - *prénom abrégé : lemme du prénom, Abbr=Yes*
 
 #### LE-4
 
@@ -4067,6 +4429,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `le-04` *dni gratia*
     - *dni* : lemma *dominus*, features `Abbr=Yes`
     - *abréviation des manuscrits : lemme du mot complet, Abbr=Yes*
+- `le-04b` *scs Petrus uenit*
+    - *scs* : lemma *sanctus*, features `Abbr=Yes`
+    - *abréviation de manuscrit : scs ⇒ sanctus*
 
 #### LE-5
 
@@ -4085,8 +4450,8 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 [LE-6](lemmatisatio/extra.md#regles): Mots nouveaux
 
 - `lx-08` *quidditas quaeritur*
-    - *quidditas* : lemma *quidditas*, MISC `Doute=lemme_hors_vocabularium`
-    - *mot nouveau hors Vocabularium : forme de citation reconstruite, Doute=lemme_hors_vocabularium*
+    - *quidditas* : lemma *quidditas*, MISC `DuCange=QUIDDITAS`
+    - *mot scolastique hors Vocabularium mais attesté par le Du Cange : forme de citation reconstruite, DuCange=, pas de Doute (LE-6, LE-7)*
 - `lx-08b` *scabini iudicant*
     - *scabini* : lemma *scabinus*, MISC `Doute=lemme_hors_vocabularium`
     - *nom au pluriel ramené au nominatif singulier reconstruit*
@@ -4095,7 +4460,18 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [LE-7](lemmatisatio/extra.md#regles): Du Cange
 
-*cannot be probed by an isolated sentence* : recherche dans le Du Cange, base locale.
+- `lx-08` *quidditas quaeritur*
+    - *quidditas* : lemma *quidditas*, MISC `DuCange=QUIDDITAS`
+    - *mot scolastique hors Vocabularium mais attesté par le Du Cange : forme de citation reconstruite, DuCange=, pas de Doute (LE-6, LE-7)*
+- `le-07a` *petiam dedit*
+    - *petiam* : lemma *petia*, MISC `DuCange=PETIA`
+    - *nom hors Vocabularium attesté par le Du Cange : lemme reconstruit, DuCange=, pas de Doute*
+- `le-07b` *causat*
+    - *causat* : lemma *causo*, MISC `DuCange=CAUSARE`
+    - *verbe : le Du Cange donne l'infinitif (CAUSARE), le lemme reste la première personne causo*
+- `le-07c` *suprascriptus locus*
+    - *suprascriptus* : lemma *suprascriptus*, MISC `Doute=lemme_hors_vocabularium`
+    - *mot absent des deux lexiques : Doute=lemme_hors_vocabularium, pas de DuCange*
 
 #### LE-8
 
@@ -4104,6 +4480,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ex-08` *Caesar [...]us [--] uenit*
     - *[...]us* : `X`, lemma *_*, MISC `Doute=lacune`
     - *mot mutilé : X en dep du prédicat ; signe de lacune PUNCT punct*
+- `le-08b` *Romam [...]it uenit*
+    - *[...]it* : `X`, lemma *_*, MISC `Doute=lacune`
+    - *mot illisible : lemme _, X, Doute=lacune, dep du prédicat*
 
 ### Lemmatisation · Graphie
 
@@ -4116,6 +4495,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lg-01` *expectat*
     - *expectat* : lemma *exspecto*
     - *graphie hors Vocabularium ramenée à la vedette par une équivalence (exs- / ex-)*
+- `lg-01b` *adtulit munera*
+    - *adtulit* : lemma *affero*
+    - *graphie hors vedette : équivalence de préfixe ad- / af-*
 
 #### LG-2
 
@@ -4139,6 +4521,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lx-08b` *scabini iudicant*
     - *iudicant* : lemma *judico*
     - *nom au pluriel ramené au nominatif singulier reconstruit*
+- `lx-03b` *iustus est*
+    - *iustus* : lemma *justus*
+    - *i consonne initial devant voyelle ⇒ j*
 
 #### LG-3
 
@@ -4155,6 +4540,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *verbe composé : son propre lemme, préfixe dans la graphie de la vedette*
 - `lv-10b` *conlocat*
     - *conlocat* : lemma *colloco*
+- `lg-01b` *adtulit munera*
+    - *adtulit* : lemma *affero*
+    - *graphie hors vedette : équivalence de préfixe ad- / af-*
 
 #### LG-4
 
@@ -4186,6 +4574,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *litera* : lemma *littera*
     - *nuncius* : lemma *nuntius*
     - *consonne simple / double ; ci / ti*
+- `la-01b` *cotidie uenit*
+    - *cotidie* : lemma *cottidie*
+    - *adverbe : forme du positif dans la graphie du Vocabularium*
+- `lg-06c` *gracia manet*
+    - *gracia* : lemma *gratia*
+    - *ci / ti devant voyelle*
 
 #### LG-7
 
@@ -4209,6 +4603,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *Puer* : lemma *puer*
     - *uenít* : lemma *venio*
     - *majuscule d'initiale de phrase et diacritiques ignorés*
+- `lg-08b` *Rōmam uēnit*
+    - *Rōmam* : lemma *Roma*
+    - *uēnit* : lemma *venio*
+    - *quantités de l'édition ignorées*
 
 #### LG-9
 
@@ -4217,6 +4615,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lg-09` *Caesar uenti*
     - *uenti* : lemma *venio*, features `Typo=Yes`, MISC `CorrectForm=uenit`
     - *faute évidente de l'édition : lemme du mot juste, Typo=Yes, CorrectForm=*
+- `lg-09b` *amicuss uenit*
+    - *amicuss* : lemma *amicus*, features `Typo=Yes`, MISC `CorrectForm=amicus`
+    - *faute évidente : lemme du mot juste, Typo=Yes, CorrectForm=*
 
 #### LG-10
 
@@ -4275,12 +4676,20 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lh-04` *puer malum edit*
     - *malum* : `NOUN`, lemma *malum*
     - *le sens départage malum « pomme » et malum « mal » ; même LEMMA*
+- `lh-04b` *malum fugit*
+    - *malum* : `NOUN`, lemma *malum*
+    - *malum « mal » : même LEMMA que « pomme », le sens choisit l'entrée*
 
 #### LH-5
 
 [LH-5](lemmatisatio/homonyma.md#regles): Gloses
 
-*cannot be probed by an isolated sentence* : procédure de lecture des gloses.
+- `lh-05a` *ora maritima nauigat*
+    - *ora* : lemma *ora*, MISC `Lemme=L049274`
+    - *ora « côte » : glose de ora 1*
+- `lh-05b` *oram soluit*
+    - *oram* : lemma *ora*, MISC `Lemme=L049275`
+    - *oram soluere « larguer l'amarre » : glose de ora 2*
 
 #### LH-6
 
@@ -4304,6 +4713,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `li-01` *apud Caesarem cenat*
     - *apud* : lemma *apud*
     - *mot invariable : sa forme pour lemme*
+- `li-01b` *erga patrem pius*
+    - *erga* : lemma *erga*
+    - *préposition invariable : sa forme*
 
 #### LI-2
 
@@ -4364,6 +4776,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `voc-05` *uae uictis*
     - *uae* : lemma *vae*
     - *uae + datif : l'interjection racine, le datif obl*
+- `le-02b` *alleluia cantant*
+    - *alleluia* : lemma *alleluja*
+    - *mot hébreu présent dans le Vocabularium : mot latin, lemme alleluja*
 
 ### Lemmatisation · Nombres
 
@@ -4387,6 +4802,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `num-04a` *primus dies uenit*
     - *primus* : lemma *primus*
     - *ordinal : ADJ NumType=Ord, amod*
+- `ln-02b` *secundo die uenit*
+    - *secundo* : lemma *secundus*
+    - *ordinal : son propre lemme au masculin*
 
 #### LN-3
 
@@ -4395,6 +4813,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `num-06a` *singulos agros dedit*
     - *singulos* : lemma *singuli*
     - *distributif : ADJ NumType=Dist, amod*
+- `lj-02b` *singulos denarios dedit paucis*
+    - *singulos* : lemma *singuli*
+    - *distributif publié au pluriel ; paucus au singulier, quantifiant DET (DET-1, LX-7)*
 
 #### LN-4
 
@@ -4403,6 +4824,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `num-06b` *bis uenit*
     - *bis* : lemma *bis*
     - *adverbe multiplicatif : ADV NumType=Mult, advmod*
+- `ln-04b` *ter uenit*
+    - *ter* : `ADV`, lemma *ter*, features `NumType=Mult`
+    - *adverbe multiplicatif : lemme = forme, ADV, NumType=Mult*
 
 #### LN-5
 
@@ -4411,6 +4835,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `num-05a` *legio X uenit*
     - *X* : lemma *X*, features `NumForm=Roman|NumType=Ord`, MISC `NumValue=10`
     - *chiffre romain ordinal : NUM amod, NumType=Ord, NumForm=Roman, valeur en MISC*
+- `ln-05b` *XII milites uenerunt*
+    - *XII* : `NUM`, lemma *XII*, features `NumForm=Roman`, MISC `NumValue=12`
+    - *chiffres romains : forme pour lemme, NumForm=Roman, NumValue=*
 
 #### LN-6
 
@@ -4419,6 +4846,13 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `num-03a` *uiginti tres naues uenerunt*
     - *uiginti* : lemma *viginti*
     - *nombre composé sans conjonction : premier mot tête, les suivants flat*
+- `ln-06b` *duodeuiginti naues uidit*
+    - *duodeuiginti* : lemma *duodeviginti*
+    - *nombre composé en un mot : vedette du Vocabularium*
+- `ln-06c` *uiginti quinque anni transierunt*
+    - *uiginti* : lemma *viginti*
+    - *quinque* : lemma *quinque*
+    - *nombre composé en deux mots : chaque mot son lemme*
 
 #### LN-7
 
@@ -4428,6 +4862,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *dimidium* : `NOUN`, lemma *dimidium*
     - *trientem* : `NOUN`, lemma *triens*
     - *fractions : noms, lemme du Vocabularium*
+- `ln-07b` *quadrantem soluit*
+    - *quadrantem* : `NOUN`, lemma *quadrans*
+    - *fraction : nom, lemme du Vocabularium*
 
 ### Lemmatisation · Principes et procédure
 
@@ -4437,13 +4874,23 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [LX-1](lemmatisatio/principia.md#regles): Référence
 
-*cannot be probed by an isolated sentence* : choix du lexique de référence.
+- `lx-01a` *intelligit*
+    - *intelligit* : lemma *intellego*, MISC `Lemme=L036992`
+    - *le lemme est la colonne lemme du Vocabularium, Lemme= son identifiant*
+- `lx-01b` *negligit rem*
+    - *negligit* : lemma *neglego*, MISC `Lemme=L046308`
+    - *référence : lemme et identifiant du Vocabularium, quelle que soit la graphie du texte*
 
 #### LX-2
 
 [LX-2](lemmatisatio/principia.md#regles): Priorité
 
-*cannot be probed by an isolated sentence* : ordre d'application des règles de lemmatisation.
+- `lx-02a` *maxime gaudeo*
+    - *maxime* : lemma *magnopere*, MISC `Lemme=L041961`
+    - *une liste fermée l'emporte sur le Vocabularium : maxime a une entrée (degré de magnus), mais le lemme est magnopere*
+- `lx-02b` *minime placet*
+    - *minime* : lemma *parum*, MISC `Lemme=L050996`
+    - *liste fermée avant le Vocabularium : minime ⇒ parum*
 
 #### LX-3
 
@@ -4451,20 +4898,36 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 - `lem-01` *iuuenis uenit Pompeium*
     - *iuuenis* : lemma *juvenis*
-    - *Pompeium* : lemma *Pompeius*
+    - *Pompeium* : lemma *Pompejus*
     - *lemme : vedette sans quantités, v et j consonantiques, minuscule sauf nom propre*
+- `lem-01c` *iam uenit*
+    - *iam* : lemma *jam*
+    - *adverbe : vedette avec j consonantique*
+- `lx-03b` *iustus est*
+    - *iustus* : lemma *justus*
+    - *i consonne initial devant voyelle ⇒ j*
 
 #### LX-4
 
 [LX-4](lemmatisatio/principia.md#regles): Recherche
 
-*cannot be probed by an isolated sentence* : procédure de recherche dans le Vocabularium.
+- `lx-04a` *coepit loqui*
+    - *coepit* : lemma *coepio*, MISC `Lemme=L014973`
+    - *renvoi de type forme : coepi ⇒ coepio*
+- `lx-04b` *quotidie orat*
+    - *quotidie* : lemma *cottidie*, MISC `Lemme=L018478`
+    - *renvoi de type graphie : cotidie ⇒ cottidie*
 
 #### LX-5
 
 [LX-5](lemmatisatio/principia.md#regles): Choix entre candidats
 
-*cannot be probed by an isolated sentence* : procédure de choix entre candidats.
+- `lx-05a` *hic manet*
+    - *hic* : `ADV`, lemma *hic*, MISC `Lemme=L032209`
+    - *hic ADV : l'entrée dont la nature convient à la catégorie (hīc 2 adverbe)*
+- `lx-05b` *hic uir manet*
+    - *hic* : `DET`, lemma *hic*, MISC `Lemme=L032208`
+    - *hic DET : hīc 1*
 
 #### LX-6
 
@@ -4486,23 +4949,33 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `or-01c` *ueni, ait*
     - *ait* : `VERB`, lemma *aio*
     - *verbe de parole après le discours*
+- `lx-07b` *nemo uenit*
+    - *nemo* : `PRON`, lemma *nemo*
+    - *nemo : lemme du Vocabularium (noté nom), UPOS PRON imposée par la fiche*
+- `lx-07c` *aiunt*
+    - *aiunt* : `VERB`, lemma *aio*
+    - *aio : noté participe-adjectif, VERB*
 
 #### LX-8
 
 [LX-8](lemmatisatio/principia.md#regles): Mots hors lexique
 
-- `lx-08` *quidditas quaeritur*
-    - *quidditas* : lemma *quidditas*, MISC `Doute=lemme_hors_vocabularium`
-    - *mot nouveau hors Vocabularium : forme de citation reconstruite, Doute=lemme_hors_vocabularium*
 - `lx-08b` *scabini iudicant*
     - *scabini* : lemma *scabinus*, MISC `Doute=lemme_hors_vocabularium`
     - *nom au pluriel ramené au nominatif singulier reconstruit*
+- `le-07c` *suprascriptus locus*
+    - *suprascriptus* : lemma *suprascriptus*, MISC `Doute=lemme_hors_vocabularium`
+    - *mot absent des deux lexiques : Doute=lemme_hors_vocabularium, pas de DuCange*
 
 #### LX-9
 
 [LX-9](lemmatisatio/principia.md#regles): Unicité
 
-*cannot be probed by an isolated sentence* : exigence d'unicité, mesurée par la cohérence des sondes de lemme.
+- `lx-09a` *intellegit rem*
+    - *intellegit* : lemma *intellego*, MISC `Lemme=L036992`
+    - *unicité : même mot, même emploi, même lemme et même Lemme=, quelle que soit la graphie*
+- `lx-09b` *intelligit causam*
+    - *intelligit* : lemma *intellego*, MISC `Lemme=L036992`
 
 ### Lemmatisation · Pronoms et déterminants
 
@@ -4515,6 +4988,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lp-01` *neminem uidi*
     - *neminem* : lemma *nemo*
     - *pronom fléchi : masculin nominatif singulier*
+- `lp-01c` *quorum pater uenit*
+    - *quorum* : lemma *qui*
+    - *relatif au génitif pluriel : qui*
 
 #### LP-2
 
@@ -4534,6 +5010,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `pos-04` *suos laudat*
     - *suos* : lemma *suus*
     - *possessif employé seul : garde suus et DET, relation de sa fonction*
+- `lp-03b` *memor nostri est*
+    - *nostri* : `PRON`, lemma *nos*
+    - *nostri génitif du pronom « de nous » : nos*
+- `lp-03c` *nostri uenerunt*
+    - *nostri* : `DET`, lemma *noster*
+    - *nostri nominatif pluriel de l'adjectif : noster*
 
 #### LP-4
 
@@ -4550,14 +5032,23 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### LP-5
 
-[LP-5](lemmatisatio/pronomina.md#regles): Relatifs, interrogatifs, indéfinis : pronom ou déterminant
+[LP-5](lemmatisatio/pronomina.md#regles): Interrogatif, indéfinis en *qu-*, relatif : un mot, un lemme
 
 - `det-01h` *cuique homini aliqua uirtus est*
-    - *aliqua* : lemma *aliqui*
-    - *quisque et aliqui accordés : DET ; datif de possession prédicat*
+    - *aliqua* : lemma *aliquis*
+    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
 - `det-02c` *aliquis uenit*
     - *aliquis* : `PRON`, lemma *aliquis*
     - *aliquis employé seul : PRON*
+- `det-03b` *quis homo uenit?*
+    - *quis* : lemma *quis*
+    - *quis accordé à un nom : même analyse que qui uir (DET, lemme quis)*
+- `det-03c` *qui uir uenit?*
+    - *qui* : lemma *quis*
+    - *qui interrogatif accordé à un nom : DET, lemme quis*
+- `det-03d` *qui uocat?*
+    - *qui* : lemma *quis*
+    - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
 
 #### LP-6
 
@@ -4566,6 +5057,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-02` *ego nemini quicquam credo*
     - *quicquam* : lemma *quisquam*
     - *pronoms : PRON*
+- `lp-06b` *quicquid dicit nec quicquam facit*
+    - *quicquid* : lemma *quisquis*
+    - *quicquam* : lemma *quisquam*
+    - *quicquid ⇒ quisquis ; quicquam ⇒ quisquam*
 
 #### LP-7
 
@@ -4574,6 +5069,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `sub-03c` *ceteri fugerunt*
     - *ceteri* : lemma *ceterus*
     - *ceteri : lemme ceterus*
+- `lp-07b` *ceteri abierunt ambo manserunt*
+    - *ceteri* : lemma *ceterus*
+    - *ambo* : lemma *ambo*
+    - *ceteri ⇒ ceterus ; ambo numéral*
 
 #### LP-8
 
@@ -4598,7 +5097,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *Caesar* : lemma *Caesar*
     - *nom propre composé : premier mot tête, les suivants flat:name, tous PROPN*
 - `lem-01` *iuuenis uenit Pompeium*
-    - *Pompeium* : lemma *Pompeius*
+    - *Pompeium* : lemma *Pompejus*
     - *lemme : vedette sans quantités, v et j consonantiques, minuscule sauf nom propre*
 
 #### LR-2
@@ -4620,6 +5119,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lem-03a` *Germani pugnant*
     - *Germani* : lemma *Germanus*
     - *peuple : lemme au singulier*
+- `lr-03b` *Gallicum bellum gessit*
+    - *Gallicum* : `ADJ`, lemma *Gallicus*
+    - *adjectif de nom propre : majuscule, son lemme, ADJ*
+- `lr-03c` *Romani uicerunt*
+    - *Romani* : `PROPN`, lemma *Romanus*
+    - *Romani employé comme nom : entrée PROPN Romanus du Vocabularium*
 
 #### LR-4
 
@@ -4629,6 +5134,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *Gaius* : lemma *Gaius*
     - *Iulius* : lemma *Julius*
     - *nom propre composé : premier mot tête, les suivants flat:name, tous PROPN*
+- `le-03b` *C. Iulius dixit*
+    - *Iulius* : lemma *Julius*
+    - *prénom abrégé : lemme du prénom, Abbr=Yes*
+- `lr-04b` *Marcus Tullius Cicero dixit*
+    - *Marcus* : lemma *Marcus*
+    - *Tullius* : lemma *Tullius*
+    - *Cicero* : lemma *Cicero*
+    - *nom à trois éléments : chaque mot son lemme*
 
 #### LR-5
 
@@ -4649,6 +5162,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lr-06` *Hludowicus regnat*
     - *Hludowicus* : lemma *Hludowicus*, MISC `Doute=lemme_hors_vocabularium`
     - *nom médiéval absent du Vocabularium : forme de citation reconstruite, Doute*
+- `lr-06b` *Adalpertus dedit*
+    - *Adalpertus* : lemma *Adalpertus*, MISC `Doute=lemme_hors_vocabularium`
+    - *nom germanique absent du Vocabularium : forme de citation reconstruite, Doute*
 
 #### LR-7
 
@@ -4701,6 +5217,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *certum* : split in *certumst*
     - *st* : lemma *sum*, split in *certumst*
     - *prodélision : deux mots, le second lemme sum*
+- `seg-03b` *necessest*
+    - *necesse* : split in *necessest*
+    - *st* : lemma *sum*, split in *necessest*
+    - *prodélision necessest : necesse + st (sum)*
 
 #### SEG-4
 
@@ -4746,6 +5266,13 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `fix-03a` *res publica floret*
     - *publica* : lemma *publicus*
     - *res publica : analyse ordinaire, publica amod, deux lemmes*
+- `seg-07b` *respublica floret*
+    - *respublica* : lemma *respublica*, not split
+    - *respublica en un mot : un mot, lemme respublica*
+- `seg-07c` *ius iurandum seruauit*
+    - *ius* : lemma *jus*, not split
+    - *iurandum* : lemma *juro*, not split
+    - *ius iurandum en deux mots : jus + juro*
 
 #### SEG-8
 
@@ -4755,6 +5282,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *iam* : lemma *jam*, MISC `SpaceAfter=No|CorrectSpaceAfter=Yes`, not split
     - *ueterem* : lemma *vetus*, not split
     - *mots collés par l'édition : deux tokens sans ligne de plage, SpaceAfter=No|CorrectSpaceAfter=Yes sur le premier ; # text garde iamueterem*
+- `seg-08b` *Petrus etfilii uenerunt*
+    - *et* : lemma *et*, MISC `SpaceAfter=No|CorrectSpaceAfter=Yes`, not split
+    - *filii* : lemma *filius*, not split
+    - *et collé au mot suivant : deux tokens, SpaceAfter=No sur et*
 
 ### Lemmatisation · Lemmes traités dans l'article d'un autre
 
@@ -4767,6 +5298,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ld-01` *docte scribit*
     - *docte* : lemma *docte*
     - *adverbe défini dans l'article d'un verbe : son propre lemme*
+- `ld-01b` *absolute loquitur*
+    - *absolute* : lemma *absolute*
+    - *adverbe défini dans l'article du participe : son propre lemme*
 
 #### LD-2
 
@@ -4775,6 +5309,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ld-02` *maior est*
     - *maior* : lemma *magnus*
     - *degré : case du paradigme, pas un lemme*
+- `ld-02b` *optimus est*
+    - *optimus* : lemma *bonus*
+    - *superlatif supplétif : lemme du positif*
 
 #### LD-3
 
@@ -4798,6 +5335,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ld-04b` *res praedicta est*
     - *praedicta* : `VERB`, lemma *praedico*
     - *même mot en emploi verbal « annoncée » : lemme du verbe*
+- `lj-05b` *homo doctissimus*
+    - *doctissimus* : `ADJ`, lemma *doctus*
+    - *participe au superlatif : ADJ sous son propre lemme*
 
 #### LD-5
 
@@ -4816,6 +5356,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ld-06` *populus Romanus uincit*
     - *Romanus* : `ADJ`, lemma *Romanus*
     - *adjectif tiré d'un nom propre : son lemme, distinct du nom de lieu*
+- `lr-03b` *Gallicum bellum gessit*
+    - *Gallicum* : `ADJ`, lemma *Gallicus*
+    - *adjectif de nom propre : majuscule, son lemme, ADJ*
 
 #### LD-7
 
@@ -4824,6 +5367,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ld-07` *doctus est*
     - *doctus* : `ADJ`, lemma *doctus*
     - *doublon sous-lemme / article : le lemme du Vocabularium*
+- `ld-07b` *equus incitatus currit*
+    - *incitatus* : `ADJ`, lemma *incitatus*
+    - *doublon sous-lemme / article : incitatus ADJ*
 
 #### LD-8
 
@@ -4873,6 +5419,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ls-02` *baculus fractus est*
     - *baculus* : lemma *baculum*
     - *nom à deux genres : lemme publié par le Vocabularium, quel que soit le genre de la forme*
+- `ls-02b` *crocus floret*
+    - *crocus* : lemma *crocum*
+    - *forme masculine d'un nom à deux genres : lemme publié crocum*
 
 #### LS-3
 
@@ -4887,6 +5436,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `co-02b` *arma uirumque cano*
     - *arma* : lemma *arma*
     - *uirumque : -que sur l'hôte même du conjoint*
+- `sub-03d` *pauci restiterunt*
+    - *pauci* : lemma *paucus*
+    - *pauci « le petit nombre » : DET sous paucus, malgré l'entrée de nom du Vocabularium*
 - `voc-02b` *mea Ipsitilla, meae deliciae, ueni*
     - *deliciae* : lemma *deliciae*
     - *seconde apostrophe à la même personne : appos de la première*
@@ -4915,6 +5467,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `voc-01a` *Marce, ueni*
     - *Marce* : lemma *Marcus*
     - *apostrophe : vocative du prédicat ; les virgules se rattachent à l'apostrophe*
+- `ls-05b` *fili, audi consili*
+    - *fili* : lemma *filius*
+    - *consili* : lemma *consilium*
+    - *génitif et vocatif en -i : lemme en -ius / -ium*
 
 #### LS-6
 
@@ -4923,6 +5479,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `sub-01a` *malum uitat*
     - *malum* : `NOUN`, lemma *malum*
     - *adjectif substantivé à article de nom : NOUN sous le lemme du nom*
+- `sub-03e` *omnes uenerunt*
+    - *omnes* : lemma *omnis*
+    - *omnes « tout le monde » : DET sous omnis, malgré l'entrée de nom du Vocabularium*
 - `sup-02` *legatos mittunt auxilium rogatum*
     - *legatos* : `NOUN`, lemma *legatus*
     - *les compléments du supin dépendent de lui*
@@ -4934,6 +5493,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `sup-05` *maior natu est*
     - *natu* : `NOUN`, lemma *natus*
     - *forme en -u à fonction de nom : NOUN sous son propre lemme*
+- `ls-07b` *lectio cursum impedit*
+    - *lectio* : `NOUN`, lemma *lectio*
+    - *cursum* : `NOUN`, lemma *cursus*
+    - *noms d'action : leur propre lemme*
 
 #### LS-8
 
@@ -4943,6 +5506,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *puella* : lemma *puella*
     - *libellum* : lemma *libellus*
     - *diminutif : son propre lemme*
+- `ls-08b` *ocellos claudit*
+    - *ocellos* : lemma *ocellus*
+    - *diminutif : ocellus ≠ oculus*
 
 #### LS-9
 
@@ -4951,6 +5517,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ls-09` *poesin amat*
     - *poesin* : lemma *poesis*, features `Variant=Greek`
     - *flexion grecque : même lemme, Variant=Greek sur la forme*
+- `ls-09b` *Aenean uidit*
+    - *Aenean* : lemma *Aeneas*, features `Variant=Greek`
+    - *accusatif grec : même lemme, Variant=Greek*
 
 #### LS-10
 
@@ -4960,6 +5529,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *fas* : lemma *fas*
     - *instar* : lemma *instar*
     - *nom indéclinable : sa forme pour lemme*
+- `ls-10b` *mane uenit*
+    - *mane* : lemma *mane*
+    - *nom indéclinable : mane*
 
 ### Lemmatisation · Verbes
 
@@ -5071,6 +5643,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lem-09` *sequens eum sequitur*
     - *sequens* : lemma *sequor*
     - *déponent : Voice=Pass aux formes passives, Voice=Act au participe présent ; lemme passif*
+- `lem-02b` *hortatur nos*
+    - *hortatur* : lemma *hortor*
+    - *verbe : première personne du présent ; déponent sous sa forme passive*
 
 #### LV-9
 
@@ -5079,6 +5654,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `sup-04` *puto urbem captum iri*
     - *iri* : lemma *eo*
     - *infinitif futur passif : iri tête VERB, le supin advcl de iri, l'accusatif obj du supin*
+- `lv-09b` *amaturus sum*
+    - *amaturus* : lemma *amo*
+    - *sum* : lemma *sum*
+    - *périphrase : chaque mot garde son lemme*
+- `lv-09c` *opus est abire*
+    - *opus* : lemma *opus*
+    - *est* : lemma *sum*
+    - *opus est : opus + sum*
 
 #### LV-10
 
@@ -5137,6 +5720,16 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `ld-09b` *multum potest multum* | 3 *multum* | upos DET → ADJ | DET-1 | ✓ |
 | `lp-01` *neminem uidi* | 1 *neminem* | upos PRON → DET | DET-2 | ✓ |
 | `abs-05` *quibus rebus cognitis Caesar profectus est* | 1 *quibus* | upos DET → PRON | DET-3 | ✓ |
+| `det-03b` *quis homo uenit?* | 1 *quis* | upos DET → PRON | DET-3 | ✓ |
+| `det-01h` *cuique homini aliqua uirtus est* | 3 *aliqua* | lemme aliquis → aliqui | DET-3 | ✓ |
+| `det-03d` *qui uocat?* | 1 *qui* | upos PRON → DET | DET-3 |  |
+| `sub-03d` *pauci restiterunt* | 1 *pauci* | lemme paucus → pauci, upos DET → NOUN | SUB-3 | ✓ |
+| `sub-03e` *omnes uenerunt* | 1 *omnes* | lemme omnis → omnes, upos DET → NOUN | SUB-3 | ✓ |
+| `par-02d` *ergo uenit* | 1 *ergo* | upos PART → ADV | PAR-2 | ✓ |
+| `par-02h` *quippe omnes didicimus* | 1 *quippe* | upos PART → ADV, rel discourse → advmod | PAR-2 | ✓ |
+| `par-01c` *ceterum uos considerate* | 1 *ceterum* | upos CCONJ → ADV, rel cc → advmod | PAR-1 | ✓ |
+| `int-04a` *utrum uenis an manes?* | 3 *an* | upos CCONJ → PART | INT-4 | ✓ |
+| `par-02g` *sed uero Caesar uenit* | 2 *uero* | rel advmod → discourse | PAR-2 |  |
 | `le-02` *ly homo currit* | 1 *ly* | upos DET → PRON | DET-5 |  |
 | `lp-04b` *tot homines* | 1 *tot* | rel det → nummod | NUM-1 |  |
 | `lr-05` *Iesus intrauit Hierusalem* | 1 *Iesus* | rel nsubj → flat:name | NP-1 |  |
@@ -5161,6 +5754,7 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `neg-05` *nec Caesar uenit* | 1 *nec* | rel advmod:neg → advmod | FOC-2 |  |
 | `neg-05` *nec Caesar uenit* | 1 *nec* | lemme neque → et, traits Polarity=Neg → _ | FOC-2 |  |
 | `int-07c` *nescio qua dulcedine capitur* | 2 *qua* | rel fixed → obj, tete 1 → 4 | DET-5 |  |
+| `ex-09b` *et et Marcus uenit* | 1 *et* | rel reparandum → obj | CO-2 |  |
 
 ## Checks on the gold corpus
 

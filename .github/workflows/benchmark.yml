@@ -1,0 +1,26 @@
+name: Banc d'essai
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Le Vocabularium (dépôt adnotationes-latinae) et le Du Cange sont absents ici : lemmes et LE-7 non contrôlés en CI.
+      - run: python3 -m unittest -v tests/test_benchmark.py
+      - run: python3 scripts/benchmark.py valider
+      - run: python3 scripts/benchmark.py fautes
+      - run: python3 scripts/benchmark.py mutations
+      - name: Les fichiers générés sont à jour
+        run: git diff --exit-code tests/benchmark docs/tests.fr.md docs/tests.en.md

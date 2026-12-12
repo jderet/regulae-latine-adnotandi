@@ -248,10 +248,10 @@ uides video VERB 0 root
 ? ? PUNCT 2 punct
 
 § int-04a INT-4
-# note = utrum… an : le second membre conj du premier, an son cc, utrum discourse du premier
+# note = utrum… an : le second membre conj du premier, an son coordonnant CCONJ cc, utrum discourse du premier
 utrum utrum PART 2 discourse @INT-4 @INT-3:U
 uenis venio VERB 0 root
-an an PART 4 cc @INT-4:HDU
+an an CCONJ 4 cc @INT-4:HDU
 manes maneo VERB 2 conj @INT-4
 ? ? PUNCT 2 punct
 
@@ -324,7 +324,7 @@ paret paro VERB 1 ccomp Mood=Sub @INT-7
 # paire = int-7
 # note = nescio qui + nom : nescio det du nom
 nescio nescio VERB 3 det @INT-7
-qua qui DET 1 fixed @INT-7
+qua quis DET 1 fixed @INT-7
 dulcedine dulcedo NOUN 4 obl
 capitur capio VERB 0 root Voice=Pass
 

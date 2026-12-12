@@ -31,17 +31,21 @@ La norme cherche à donner **une seule analyse** à chaque construction, sans la
 
 ## Écarts avec la norme adnotationes-latinae
 
-La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur neuf points, validés : cinq pour suivre Pinkster, un pour suivre la page latine d'UD et CIRCSE, un pour suivre Pinkster et la majorité des treebanks, et les deux derniers (validés le 11 décembre 2026) pour suivre Pinkster :
+La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur treize points, validés : cinq pour suivre Pinkster, un pour suivre la page latine d'UD et CIRCSE, un pour suivre Pinkster et la majorité des treebanks, deux (validés le 11 décembre 2026) pour suivre Pinkster, et les quatre derniers (validés le 12 décembre 2026) pour suivre Pinkster (*On Latin Adverbs*, 1972 ; *Oxford Latin Syntax*, § 3.22–3.27 et § 24.15) :
 
 - **Participe apposé** ([PTC-2](phaenomena/participium.md#regle)) : rattaché au verbe en `advcl:pred`, et non au nom en `acl`.
 - **Ablatif sans préposition d'une force** et origine après *natus* ([AG-3, AG-4](phaenomena/agens.md#regle)) : `obl`, et non `obl:agent`.
 - **Complément d'un adjectif** (*dignus*, *plenus*, *cupidus*) ([OBQ-4](phaenomena/obliqui.md#regle)) : `obl:arg`.
-- ***qui* déterminant** ([DET-3](phaenomena/determinans.md#regle)) : `DET`, et non `PRON`.
+- **Interrogatif, indéfini et relatif accordés à un nom** ([DET-3](phaenomena/determinans.md#regle)) : `DET`, et non `PRON` (*qui uir?*, *quis homo?*, *aliqua res*, *quo die*). Le lemme suit le mot, comme dans la norme : *quis*, *aliquis*, relatif *qui*.
 - **Attribut de l'objet** ([OC-2](phaenomena/complementum-obiecti.md#regle)) : jamais `advcl:pred`.
 - **Discours direct avec *inquit* en incise** ([OR-1](phaenomena/oratio.md#regle)) : le discours dépend du verbe en `ccomp:reported`, quelle que soit la place du verbe.
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#regle)) : connecteurs `discourse`, et non `CCONJ` `cc` (décisions 15 et 38), pour suivre Pinkster et tous les treebanks hors CIRCSE.
 - **Nom accordé avec un pronom ou un sujet non exprimé** ([NOM-5](phaenomena/nomen.md#regle), [PRD-1](phaenomena/praedicatiuum.md#regle)) : `advcl:pred` ou `appos`, et non `xcomp`.
 - **Participe dominant** ([PTC-3](phaenomena/participium.md#regle), [GER-2](phaenomena/gerundium-gerundivum.md#regle)) : le participe est la tête, et le nom son `nsubj:pass`, au lieu du participe `acl` du nom.
+- ***ergo*, *quippe*** ([PAR-2](phaenomena/particulae.md#regle)) : `PART` `discourse`, et non `ADV`.
+- ***uero*** ([PAR-2](phaenomena/particulae.md#regle)) : connecteur `PART` `discourse`, adverbe `ADV` `advmod` (réponse, *sed uero*).
+- ***ceterum* « mais »** ([PAR-1](phaenomena/particulae.md#regle)) : `CCONJ` `cc`, et non `ADV` `advmod`.
+- ***an* coordonnant** ([INT-4](phaenomena/interrogatio.md#regle)) : `CCONJ` `cc`, et non `PART`.
 
 ### Écarts proposés, en attente de validation
 
@@ -75,17 +79,21 @@ The standard aims to give **a single analysis** to every construction, leaving t
 
 ## Departures from the adnotationes-latinae norm
 
-Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on nine validated points: five to follow Pinkster, one to follow UD's Latin page and CIRCSE, one to follow Pinkster and most treebanks, and the last two (validated on 11 December 2026) to follow Pinkster:
+Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on thirteen validated points: five to follow Pinkster, one to follow UD's Latin page and CIRCSE, one to follow Pinkster and most treebanks, two (validated on 11 December 2026) to follow Pinkster, and the last four (validated on 12 December 2026) to follow Pinkster (*On Latin Adverbs*, 1972; *Oxford Latin Syntax*, § 3.22–3.27 and § 24.15):
 
 - **Appositive participle** ([PTC-2](phaenomena/participium.md#rule)): attached to the verb as `advcl:pred`, not to the noun as `acl`.
 - **Bare ablative of a force** and origin after *natus* ([AG-3, AG-4](phaenomena/agens.md#rule)): `obl`, not `obl:agent`.
 - **Complement of an adjective** (*dignus*, *plenus*, *cupidus*) ([OBQ-4](phaenomena/obliqui.md#rule)): `obl:arg`.
-- **Determiner *qui*** ([DET-3](phaenomena/determinans.md#rule)): `DET`, not `PRON`.
+- **Interrogative, indefinite and relative agreeing with a noun** ([DET-3](phaenomena/determinans.md#rule)): `DET`, not `PRON` (*qui uir?*, *quis homo?*, *aliqua res*, *quo die*). The lemma follows the word, as in that standard: *quis*, *aliquis*, relative *qui*.
 - **Object complement** ([OC-2](phaenomena/complementum-obiecti.md#rule)): never `advcl:pred`.
 - **Direct speech with inserted *inquit*** ([OR-1](phaenomena/oratio.md#rule)): the speech depends on the verb as `ccomp:reported`, wherever the verb stands.
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#rule)): `discourse` connectives, not `CCONJ` `cc` (decisions 15 and 38), to follow Pinkster and every treebank but CIRCSE.
 - **Noun agreeing with a pronoun or an unexpressed subject** ([NOM-5](phaenomena/nomen.md#rule), [PRD-1](phaenomena/praedicatiuum.md#rule)): `advcl:pred` or `appos`, not `xcomp`.
 - **Dominant participle** ([PTC-3](phaenomena/participium.md#rule), [GER-2](phaenomena/gerundium-gerundivum.md#rule)): the participle is the head and the noun its `nsubj:pass`, instead of the participle as `acl` of the noun.
+- ***ergo*, *quippe*** ([PAR-2](phaenomena/particulae.md#rule)): `PART` `discourse`, not `ADV`.
+- ***uero*** ([PAR-2](phaenomena/particulae.md#rule)): connective `PART` `discourse`, adverb `ADV` `advmod` (answers, *sed uero*).
+- ***ceterum* "but"** ([PAR-1](phaenomena/particulae.md#rule)): `CCONJ` `cc`, not `ADV` `advmod`.
+- ***an* as a coordinator** ([INT-4](phaenomena/interrogatio.md#rule)): `CCONJ` `cc`, not `PART`.
 
 ### Proposed departures, awaiting validation
 

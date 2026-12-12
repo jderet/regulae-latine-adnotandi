@@ -167,6 +167,8 @@ sub-02	fortes fortuna adiuuat
 sub-03a	omnia uidit
 sub-03b	multa scripsit
 sub-03c	ceteri fugerunt
+sub-03d	pauci restiterunt
+sub-03e	omnes uenerunt
 pos-01	pater eius uenit
 pos-02	pater meus uenit
 pos-03	huius rei causa uenit
@@ -219,6 +221,9 @@ det-02	ego nemini quicquam credo
 det-02b	nihil uidit
 det-02c	aliquis uenit
 det-03	quae res te mouet?
+det-03b	quis homo uenit?
+det-03c	qui uir uenit?
+det-03d	qui uocat?
 det-04	unus homo uenit
 det-04b	uni tibi credo
 det-05	liber meus est
@@ -299,6 +304,10 @@ par-02b	Caesar igitur uenit
 par-02c	itaque abiit
 par-02d	ergo uenit
 par-02e	Caesar uero uenit
+par-02g	sed uero Caesar uenit
+par-02h	quippe omnes didicimus
+par-01c	ceterum uos considerate
+int-04s	an amas?
 par-02f	hic enim uenit
 par-03a	cum autem uenisset, abiit
 par-03b	in eo autem anno obiit
@@ -557,3 +566,142 @@ amb-02	hic et illic pugnant
 amb-03	populus alta est
 amb-04	hic puer populum uidet
 amb-05	populum
+gen-02b	pater < meus > uenit
+gen-05b	gladio pugnat
+gen-05c	hasta utitur
+gen-06b	magna cum cura scripsit
+gen-07b	pater est maior quam filius
+gen-08b	ante uenit
+gen-09c	librum Marcus legit
+abs-03b	cognito quod aberat, redierunt
+abs-05b	qua re audita fugerunt
+aci-05b	ego illum sequi
+ger-05b	eundum est
+co-07b	ueteranos tueri debeo, sed eos quibus sanitas est
+sv-02b	Marcus uenit, Petrus Romam
+ell-02b	alii Romam profecti sunt, alii Athenas
+ell-03b	Romam
+ell-04b	Caesar consul, Pompeius praetor
+obq-02b	litteras amico misit
+ptc-01b	mulier flens abiit
+prd-03b	eum sapientem iudico
+pos-01b	patrimonium illius
+pos-03b	eius belli causa patet
+pos-03c	causa eius patet
+pos-04b	meis placet
+cmp-04b	luce clarius lucet
+oc-02b	se fortem praestitit
+oc-02c	eum uiuum cepit
+oc-03b	deus optimus dicitur
+oc-05b	eum tamquam patrem colit
+lt-04b	ex eo factum est
+lt-04c	ex urbe exiit
+or-02b	legitur: diligite
+or-03b	respondit: nolo
+or-07b	illud «caue» placet
+cir-07b	etsi quid dicam
+int-09b	ut fallit!
+par-01b	at ille negat
+par-04b	praeterea deinde uenit
+par-06b	at enim uenit
+nom-07b	uicit, id quod decuit
+voc-05b	uae mihi pereo
+np-01b	Simon Petrus uenit
+np-05b	ante Kal. uenit
+da-02b	id nos cogit
+da-03b	exercitum urbem circumduxit
+da-06b	me miserum facis
+cor-04b	tam celeriter cucurrit quam potuit
+cor-05b	tam de casis quam de rebus nos loquimur
+cor-05c	tam doctus est quam frater
+cor-07b	quanto diutius manet, tanto magis timet
+cor-08b	ita pugnauit ut uinceret
+cor-09b	quasi quidam uenit
+ex-01b	Marcus, eum uidi
+ex-02b	quod ad me attinet, consentio
+ex-04b	pretium recepi, denarios decem
+ex-07b	uenit: uicit.
+ex-09b	et et Marcus uenit
+fix-04b	quod ubi uidit abiit
+sup-03b	nefas est dictu
+sup-04b	dixit se occisum iri
+sup-05b	auditu percipit
+sup-05c	auditum uenit
+foc-05b	non modo pueri sed etiam senes uenerunt
+cn-03b	idoneus est qui doceat
+cn-05b	apte ad dicendum loquitur
+ord-02b	summam ille habet gloriam
+ord-03b	pater uenit et mater
+ord-05b	ubi me cumque uidebis, saluta
+lem-01c	iam uenit
+lx-03b	iustus est
+lem-02b	hortatur nos
+lem-02c	fert onus
+lem-07b	fortior est
+lj-02b	singulos denarios dedit paucis
+lj-05b	homo doctissimus
+la-01b	cotidie uenit
+la-01c	setius fit
+la-02c	ualde fortiter pugnat
+la-06b	quare uenis?
+la-06c	quomodo uales?
+la-07b	minime placet nequaquam uenit
+le-02b	alleluia cantant
+le-03b	C. Iulius dixit
+le-04b	scs Petrus uenit
+le-08b	Romam [...]it uenit
+lg-01b	adtulit munera
+lg-06c	gracia manet
+lg-08b	Rōmam uēnit
+lg-09b	amicuss uenit
+lh-04b	malum fugit
+li-01b	erga patrem pius
+ln-02b	secundo die uenit
+ln-04b	ter uenit
+ln-05b	XII milites uenerunt
+ln-06b	duodeuiginti naues uidit
+ln-06c	uiginti quinque anni transierunt
+ln-07b	quadrantem soluit
+lx-07b	nemo uenit
+lx-07c	aiunt
+lp-01c	quorum pater uenit
+lp-03b	memor nostri est
+lp-03c	nostri uenerunt
+lp-06b	quicquid dicit nec quicquam facit
+lp-07b	ceteri abierunt ambo manserunt
+lr-03b	Gallicum bellum gessit
+lr-03c	Romani uicerunt
+lr-04b	Marcus Tullius Cicero dixit
+lr-06b	Adalpertus dedit
+seg-03b	necessest
+seg-07b	respublica floret
+seg-07c	ius iurandum seruauit
+seg-08b	Petrus etfilii uenerunt
+ld-01b	absolute loquitur
+ld-02b	optimus est
+ld-07b	equus incitatus currit
+ls-02b	crocus floret
+ls-05b	fili, audi consili
+ls-07b	lectio cursum impedit
+ls-08b	ocellos claudit
+ls-09b	Aenean uidit
+ls-10b	mane uenit
+lv-09b	amaturus sum
+lv-09c	opus est abire
+gen-01a	auxilii petendi causa uenerunt
+gen-01b	ille quidem uenit
+lx-01a	intelligit
+lx-02a	maxime gaudeo
+lx-04a	coepit loqui
+lx-04b	quotidie orat
+lx-05a	hic manet
+lx-05b	hic uir manet
+lx-09a	intellegit rem
+lx-09b	intelligit causam
+lh-05a	ora maritima nauigat
+lh-05b	oram soluit
+le-07a	petiam dedit
+le-07b	causat
+le-07c	suprascriptus locus
+lx-01b	negligit rem
+lx-02b	minime placet

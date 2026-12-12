@@ -6,7 +6,7 @@ EXERCITIA.regles = {
  },
  "GEN-2": {
   "f": "Principes de décision",
-  "t": "Texte. On annote le texte de l'édition tel qu'il est, avec sa ponctuation et sa division en phrases (EX-7), sans corriger ni compléter. Un mot ajouté par l'éditeur entre crochets obliques est annoté comme un mot du texte. Une lacune et un mot endommagé relèvent d'EX-8."
+  "t": "Texte. On annote le texte de l'édition tel qu'il est, avec sa ponctuation et sa division en phrases (EX-7), sans corriger ni compléter. Un mot ajouté par l'éditeur entre crochets obliques est annoté comme un mot du texte. Une lacune et un mot endommagé relèvent d'EX-8. Des mots collés par erreur sont séparés en tokens, sans changer le texte (LT-8)."
  },
  "GEN-3": {
   "f": "Principes de décision",
@@ -294,7 +294,7 @@ EXERCITIA.regles = {
  },
  "SUB-3": {
   "f": "Adjectif et participe substantivés",
-  "t": "Les pluriels pronominaux (*omnia*, *omnes*, *multa*, *pauca*, *cetera*) relèvent de SUB-2. Ils sont `DET`, sous *omnis*, *multus*, *paucus*, *ceterus* (DET-1), et ne sont jamais `NOUN`."
+  "t": "Les pluriels substantivés des quantifiants de DET-1 sont `DET`, sous le lemme du singulier, même quand le Lewis & Short ou le Vocabularium leur donne une entrée de nom (exception à SUB-1 et à LS-3) : *omnes*, *omnia* ⇒ *omnis* ; *cuncti*, *cuncta* ⇒ *cunctus* ; *multi*, *multa* ⇒ *multus* ; *pauci*, *pauca* ⇒ *paucus* ; *ceteri*, *cetera* ⇒ *ceterus* ; *reliqui* ⇒ *reliquus* ; *plerique* ⇒ *plerusque* ; *nonnulli* ⇒ *nonnullus*. Ils ne sont jamais `NOUN`. Les homographes sans rapport de sens gardent leur entrée : *multa* « amende » (`NOUN`), *ceterum* « du reste » (`ADV`)."
  },
  "POS-1": {
   "f": "Génitif possessif : eius, illius",
@@ -402,11 +402,11 @@ EXERCITIA.regles = {
  },
  "DET-2": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
-  "t": "Les pronoms qui ne s'emploient que seuls sont `PRON` : *ego*, *tu*, *nos*, *uos*, *sui*, *quis* / *quid* (interrogatif et indéfini), *aliquis* / *aliquid*, *quisquam* / *quicquam*, *nemo*, *nihil*, *quispiam*."
+  "t": "Les pronoms qui ne s'emploient que seuls sont `PRON` : *ego*, *tu*, *nos*, *uos*, *sui*, *quisquam* / *quicquam* (son déterminant est *ullus*), *nemo*, *nihil*."
  },
  "DET-3": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
-  "t": "*qui* est `PRON` comme pronom relatif. Il est `DET` comme déterminant relatif ou interrogatif accordé à un nom (*quae res*, *quo die*, *qui uir?*, *quod facinus?*), sous le lemme *qui*."
+  "t": "Interrogatif, indéfinis en *qu-* et relatif. Le paradigme de ces mots oppose une forme autonome à une forme déterminative : *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*. On les annote ainsi :"
  },
  "DET-4": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
@@ -486,11 +486,11 @@ EXERCITIA.regles = {
  },
  "INT-3": {
   "f": "Interrogation",
-  "t": "Les particules interrogatives *num*, *nonne*, *numquid*, *ecquid*, *utrum* et *an* sont `PART`, quel que soit leur emploi. Elles dépendent du prédicat de la proposition qu'elles mettent en question :"
+  "t": "Les particules interrogatives *num*, *nonne*, *numquid*, *ecquid*, *utrum* et *an* sont `PART`. Seul *an* qui relie deux membres est un coordonnant `CCONJ` (INT-4). Elles dépendent du prédicat de la proposition qu'elles mettent en question :"
  },
  "INT-4": {
   "f": "Interrogation",
-  "t": "Question double (*utrum… an…*, *-ne… an…*, *… an…*) : le second membre est `conj` du premier (CO-1), et *an* en est le `cc`. *utrum* ou *-ne* du premier membre restent `discourse` ou `mark` de ce membre. *an* est `discourse` (ou `mark`) seulement quand il ouvre une question simple, sans premier membre dans la même phrase (*an amas ?*). *necne* « ou non » est le second membre réduit : il est `conj` du premier prédicat, selon ELL-1. *anne* et *annon* sont traités comme *an*, avec *-ne* et *non* séparés."
+  "t": "Question double (*utrum… an…*, *-ne… an…*, *… an…*) : le second membre est `conj` du premier (CO-1), et *an* en est le coordonnant `CCONJ` `cc`. Il en va de même de *an* « ou » entre deux termes hors question (*duobus an tribus mensibus*). *utrum* ou *-ne* du premier membre restent `discourse` ou `mark` de ce membre. *an* est la particule `PART` `discourse` (ou `mark`) seulement quand il ouvre une question simple, sans premier membre dans la même phrase (*an amas ?*). *necne* « ou non » est le second membre réduit : il est `conj` du premier prédicat, selon ELL-1. *anne* et *annon* sont traités comme *an*, avec *-ne* et *non* séparés."
  },
  "INT-6": {
   "f": "Interrogation",
@@ -546,11 +546,11 @@ EXERCITIA.regles = {
  },
  "PAR-1": {
   "f": "Particules et connecteurs",
-  "t": "Les coordonnants gardent leur analyse quand ils relient deux phrases : *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* (« mais »). Ils sont `CCONJ` et dépendent en `cc` du prédicat de la proposition qu'ils introduisent (CO-2). En tête de phrase, ce prédicat est la racine."
+  "t": "Les coordonnants gardent leur analyse quand ils relient deux phrases : *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* et *ceterum* (« mais », « du reste »). Ils sont `CCONJ` et dépendent en `cc` du prédicat de la proposition qu'ils introduisent (CO-2). En tête de phrase, ce prédicat est la racine."
  },
  "PAR-2": {
   "f": "Particules et connecteurs",
-  "t": "Les connecteurs et les particules d'interaction dépendent en `discourse` (PAR-3) :"
+  "t": "Les connecteurs et les particules d'interaction sont `PART` et dépendent en `discourse` (PAR-3) : *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, et *uero* connecteur. Ils ne sont jamais `cc` ni `advmod`. *uerum* « mais » est un coordonnant (PAR-1). Trois mots ont aussi un autre emploi :"
  },
  "PAR-3": {
   "f": "Particules et connecteurs",
@@ -558,15 +558,19 @@ EXERCITIA.regles = {
  },
  "PAR-4": {
   "f": "Particules et connecteurs",
-  "t": "Les adverbes de liaison sont `ADV` `advmod` du prédicat : *tamen*, *ceterum*, *contra*, *nihilominus*, *porro*, *praeterea*, *proinde*, *item*, *itidem*, *ideo*, *idcirco*, *propterea*, *ita*, *sic*. Il en va de même des adverbes d'attitude : *certe*, *profecto*, *sane*, *scilicet* « naturellement », *uidelicet*, *fortasse*, *forsitan*, *immo*. Les adverbes de temps et de lieu suivent LT-3 (*tum*, *deinde*, *postea* : `advmod:tmod`)."
+  "t": "Les adverbes de liaison sont `ADV` `advmod` du prédicat : *tamen*, *contra*, *nihilominus*, *porro*, *praeterea*, *proinde*, *item*, *itidem*, *ideo*, *idcirco*, *propterea*, *ita*, *sic*. Il en va de même des adverbes d'attitude : *certe*, *profecto*, *sane*, *scilicet* « naturellement », *uidelicet*, *fortasse*, *forsitan*, *immo*. Les adverbes de temps et de lieu suivent LT-3 (*tum*, *deinde*, *postea* : `advmod:tmod`)."
  },
  "PAR-5": {
   "f": "Particules et connecteurs",
-  "t": "Une reformulation introduite par *id est*, *hoc est*, *scilicet*, *uidelicet* ou *nempe* (« c'est-à-dire », « à savoir ») dépend de ce qu'elle reformule : en `appos` si elle est nominale, en `parataxis` si c'est une proposition. Le marqueur dépend de la reformulation. *scilicet*, *uidelicet* et *nempe* y sont `ADV` `advmod`. *id est* et *hoc est* forment une expression figée : *id* (ou *hoc*) en est la tête, *est* en dépend en `fixed`, et l'ensemble est `advmod`."
+  "t": "Une reformulation introduite par *id est*, *hoc est*, *scilicet*, *uidelicet* ou *nempe* (« c'est-à-dire », « à savoir ») dépend de ce qu'elle reformule : en `appos` si elle est nominale, en `parataxis` si c'est une proposition. Le marqueur dépend de la reformulation. *scilicet* et *uidelicet* y sont `ADV` `advmod` ; *nempe* y est `PART` `discourse` (PAR-2). *id est* et *hoc est* forment une expression figée : *id* (ou *hoc*) en est la tête, *est* en dépend en `fixed`, et l'ensemble est `advmod`."
  },
  "PAR-6": {
   "f": "Particules et connecteurs",
   "t": "Plusieurs particules dans une même phrase (*sed tamen*, *at enim*, *et quidem*, *nam et*) reçoivent chacune leur analyse et dépendent toutes du même prédicat. Elles ne dépendent pas les unes des autres."
+ },
+ "PAR-7": {
+  "f": "Particules et connecteurs",
+  "t": "Particules (`PART`). Un mot invariable qui n'est ni préposition (`ADP`), ni coordonnant (`CCONJ`), ni subordonnant (`SCONJ`), ni interjection (`INTJ`) est `PART` s'il n'appartient pas au contenu de sa proposition : il a une place fixe (en tête, en deuxième position ou juste après sa portée), il ne porte jamais d'enclitique (*-ne*, *-que*), il ne forme jamais seul une réponse, et il ne peut être ni nié ni mis en question. Sinon il est `ADV` (*tamen*, *contra*, *ideo*, *certe*, *profecto*, *etiam*, *solum*). Cette règle n'ajoute aucun mot au-delà des listes fermées des fiches, qui sont, pour toute la norme :"
  },
  "PRE-1": {
   "f": "Prépositions",
@@ -1010,7 +1014,7 @@ EXERCITIA.regles = {
  },
  "LJ-2": {
   "f": "Lemmatisation · Adjectifs et participes",
-  "t": "Adjectifs pluriels. Les distributifs et les adjectifs à sens pluriel ont le lemme publié par le Vocabularium, au pluriel s'il est publié au pluriel : *singulos* ⇒ *singuli*, *binos* ⇒ *bini*, *paucis* ⇒ *paucus* (`ADJ`) ; *pauci* `NOUN` ⇒ *pauci* (LS-3). La table du lexique tranche chaque mot."
+  "t": "Adjectifs pluriels. Les distributifs et les adjectifs à sens pluriel ont le lemme publié par le Vocabularium, au pluriel s'il est publié au pluriel : *singulos* ⇒ *singuli*, *binos* ⇒ *bini*, *paucis* ⇒ *paucus*, même substantivé (*pauci* « le petit nombre », SUB-3). Comme pour tout mot, la catégorie relève des fiches (LX-7) : *paucus* est un quantifiant, `DET` (DET-1), comme *multus*. La table du lexique tranche…"
  },
  "LJ-3": {
   "f": "Lemmatisation · Adjectifs et participes",
@@ -1086,7 +1090,7 @@ EXERCITIA.regles = {
  },
  "LE-6": {
   "f": "Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif",
-  "t": "Mots nouveaux. Un mot médiéval ou scolastique absent du Vocabularium (*petia*, *scabinus*, *curtis*, *intelligibilis*, *causo*, *sensitivus*, *quidditas*, *haecceitas*) : forme de citation reconstruite selon LX-8, graphie normalisée par LG-2 (v/j), sans `Lemme=`, `Doute=lemme_hors_vocabularium`."
+  "t": "Mots nouveaux. Un mot médiéval ou scolastique absent du Vocabularium (*petia*, *scabinus*, *curtis*, *intelligibilis*, *causo*, *sensitivus*, *quidditas*, *haecceitas*) : forme de citation reconstruite selon LX-8, graphie normalisée par LG-2 (v/j), sans `Lemme=`. S'il est attesté par le Du Cange (*petia*, *curtis*, *intelligibilis*, *causo*, *quidditas*), il porte `DuCange=` et pas de `Doute=` (LE-7, qui suit…"
  },
  "LE-7": {
   "f": "Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif",
@@ -1266,7 +1270,7 @@ EXERCITIA.regles = {
  },
  "LP-5": {
   "f": "Lemmatisation · Pronoms et déterminants",
-  "t": "Relatifs, interrogatifs, indéfinis : pronom ou déterminant. Le lemme dépend de l'emploi pronominal (`PRON`) ou adjectival (`DET`), selon les entrées distinctes du Vocabularium. C'est l'usage majoritaire des treebanks (*aliqua* `DET` : *aliqui* dans Perseus, ITTB, LLCT et UDante, *aliquis* dans PROIEL seul) :"
+  "t": "Interrogatif, indéfinis en *qu-*, relatif : un mot, un lemme. Le lemme est celui du mot, et non de l'emploi ni de la forme (DET-3). La catégorie, elle, suit l'emploi : `PRON` seul, `DET` accordé à un nom."
  },
  "LP-6": {
   "f": "Lemmatisation · Pronoms et déterminants",

@@ -12,7 +12,7 @@ import sys
 from collections import defaultdict
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
-from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, u_i  # noqa: E402
+from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, PARTICULES, PLURIELS_Q, QU, u_i  # noqa: E402
 
 SOUS_TYPES = {"expl": None}
 
@@ -35,6 +35,10 @@ def corriger(mots):
         if forme in LEMMES and not (forme == "e" and m["upos"] != "ADP") and lem != LEMMES[forme]:
             fixer("lemme", LEMMES[forme], "LEM-5")
             lem = LEMMES[forme]
+        if lem in PLURIELS_Q:
+            fixer("lemme", PLURIELS_Q[lem], "SUB-3")
+            fixer("upos", "DET", "SUB-3")
+            lem = PLURIELS_Q[lem]
         if lem == "sum":
             fixer("upos", "AUX", "COP-1")
         elif m["upos"] == "AUX":
@@ -56,13 +60,36 @@ def corriger(mots):
         if m["upos"] == "CCONJ" and r == "mark" and lem not in CONNECTEURS:
             fixer("rel", "cc", "CO-2")
         if lem in CONNECTEURS and r == "cc":
-            fixer("upos", "ADV" if lem == "ergo" else "PART", "PAR-2")
+            fixer("upos", "PART", "PAR-2")
             fixer("rel", "discourse", "PAR-2")
+        if lem in PARTICULES and m["upos"] != "PART" and not (lem == "ergo" and m["rel"] in ("case", "fixed")):
+            fixer("upos", "PART", "PAR-2")
+            if m["rel"] in ("advmod", "cc", "mark"):
+                fixer("rel", "discourse", "PAR-2")
+        if lem == "uero" and m["upos"] == "ADV" and m["rel"] == "discourse":
+            # PAR-2 : après un coordonnant ou un connecteur de la même proposition, adverbe ; sinon connecteur
+            avant = [e for e in enfants[m["tete"]] if e["id"] < m["id"] and e is not m]
+            if any(e["upos"] == "CCONJ" or u_i(e["lemme"]) in PARTICULES for e in avant):
+                fixer("rel", "advmod", "PAR-2")
+            else:
+                fixer("upos", "PART", "PAR-2")
+        if lem in QU and m["upos"] == "DET" and m["rel"] not in ("det", "fixed", "conj", "reparandum"):
+            fixer("upos", "PRON", "DET-3")
+        if lem == "ceterum" and m["rel"] in ("advmod", "discourse", "cc"):
+            fixer("upos", "CCONJ", "PAR-1")
+            fixer("rel", "cc", "PAR-1")
+        if lem == "an" and m["rel"] == "cc":
+            fixer("upos", "CCONJ", "INT-4")
         if m["rel"] == "case" and h and h["feats"].get("VerbForm") in ("Ger", "Gdv"):
             fixer("rel", "mark", "GER-3")
-        if m["upos"] == "PRON" and m["rel"] == "det" and lem in ("quis", "aliquis"):
-            fixer("lemme", {"quis": "qui", "aliquis": "aliqui"}[lem], "DET-3" if lem == "quis" else "DET-1")
-            fixer("upos", "DET", "DET-3" if lem == "quis" else "DET-1")
+        if lem == "aliqui":
+            fixer("lemme", "aliquis", "DET-3")
+            lem = "aliquis"
+        if lem == "qui" and m["feats"].get("PronType") in ("Int", "Ind"):
+            fixer("lemme", "quis", "DET-3")
+            lem = "quis"
+        if m["upos"] == "PRON" and m["rel"] == "det" and lem in ("qui", "quis", "aliquis", "quispiam"):
+            fixer("upos", "DET", "DET-3")
         if m["rel"] == "det" and m["upos"] == "ADV" and lem == "iam":
             fixer("rel", "advmod:tmod", "LT-3")
         if m["rel"] == "case" and m["upos"] == "ADV":

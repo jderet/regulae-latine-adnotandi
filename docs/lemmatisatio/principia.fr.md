@@ -8,7 +8,7 @@ La norme donne à chaque mot syntaxique d'un texte latin un lemme et un seul. El
 - **MISC `Lemme=`** : l'identifiant du lemme dans le Vocabularium (`L041964`), qui départage les homonymes ;
 - **MISC `LS=`, `Gaffiot=`, `LiLa=`** : les liens vers les dictionnaires et vers LiLa, quand ils existent ([LEM-1](../phaenomena/lemmata.md#regle)).
 
-La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md). Le lemme ne dépend de la catégorie que là où la norme le dit : pronom ou déterminant (LP-5), préposition ou adverbe ([PRE-4](../phaenomena/praepositiones.md#regle)), participe lexicalisé (LJ-5), adjectif substantivé (LJ-6).
+La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md). Le lemme ne dépend de la catégorie que là où la norme le dit : préposition ou adverbe ([PRE-4](../phaenomena/praepositiones.md#regle)), participe lexicalisé (LJ-5), adjectif substantivé (LJ-6).
 
 ## Règles
 
@@ -28,7 +28,7 @@ La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md
 
     - pas de quantités ni de tréma ;
     - *v* et *j* consonantiques comme le Lewis & Short (*venio*, *jam*, *juvenis*, *volvo*), mais *i* et *u* voyelles dans les mots grecs (*Iason*, *iambus*, *Euander*) ;
-    - *J* à l'initiale des noms hébreux (*Joseph*), et *-eius* dans les gentilices (*Pompeius*) ;
+    - *J* à l'initiale des noms hébreux (*Joseph*) et des noms propres latins que le Vocabularium écrit ainsi (*Julius*), et *-ejus* dans les gentilices (*Pompejus*) : pour un nom propre aussi, c'est la graphie du Vocabularium qui fait foi (LX-1) ;
     - la casse du Vocabularium : majuscule initiale pour un nom propre, un adjectif de nom propre et les quelques noms que le Lewis & Short écrit avec majuscule (*Roma*, *Romanus*, *Kalendae*, *Nonae*, *Idus*, *Superi*), minuscules sinon ;
     - préfixes assimilés ou non selon la vedette de référence du Lewis & Short (*affero*, *adsum*, *impono*, *inlustris* ⇒ voir [Graphie](graphia.md)).
 
@@ -114,4 +114,4 @@ Pour chaque mot syntaxique, après la tokenisation ([Segmentation](segmentatio.m
 | Degrés | positif, listes fermées | idem (décision 6) | variable |
 | Hors lexique | forme de citation, `Doute=` | idem (décision 104) | lemme du treebank |
 
-La norme reprend les décisions de lemme d'adnotationes-latinae. Elle s'en écarte sur un point : elle ajoute des listes fermées (degrés d'adverbes, LA-4 ; pronoms et déterminants, LP-5) qui tranchent des cas que la chaîne d'adnotationes laisse au modèle.
+La norme reprend les décisions de lemme d'adnotationes-latinae. Elle s'en écarte sur un point : elle ajoute des listes fermées (degrés d'adverbes, LA-4 ; pronoms en *qu-*, LP-5) qui tranchent des cas que la chaîne d'adnotationes laisse au modèle. LP-5 applique la décision d'adnotationes (« *quid*, *quis* interrogatifs → *quis* ; relatif → *qui* ») à toutes les formes et l'étend à *aliquis*.

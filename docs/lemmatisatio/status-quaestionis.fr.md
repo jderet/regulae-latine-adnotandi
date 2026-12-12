@@ -250,7 +250,7 @@ L'article ajoute à LiLa la hiérarchie des dérivations de WFL. Les règles son
 
 **Fantoli, M., Passarotti, M., Mambrini, F., Moretti, G. et Ruffolo, P. (2022). « Linking the LASLA Corpus in the LiLa Knowledge Base ». LDL 2022, p. 26–34** [lu en entier].
 Le lemme du LASLA suit le Forcellini. Ses indices d'homonymes (*populus1*, *populus2*, *N*, *A*) ont dû être levés à la main (2 118 lemmes). Les peuples sont `PROPN` au LASLA et `ADJ` dans LiLa. La frontière entre pronom et déterminant est floue : le LASLA a une seule catégorie « pronom », LiLa met `DET` quand les deux emplois sont possibles (*is*), `PRON` sinon (*aliquis*).
-*Apport* : il confirme le choix *aliquis* / *aliqui* (LP-5) et la nécessité d'identifiants plutôt que d'indices dans le lemme (LH-1).
+*Apport* : le LASLA lemmatise *aliqua*, *aliquod* sous *aliquis* et les *qui*, *quae*, *quod* interrogatifs sous *quis*, ce qui fonde LP-5 (un mot, un lemme) et la nécessité d'identifiants plutôt que d'indices dans le lemme (LH-1).
 
 **Fantoli, M., Passarotti, M. et Longrée, D. (2024). « Lemmas in Dialogue: Linking the L.A.S.L.A. Corpus to the LiLa Knowledge Base ». *Recent Trends and Findings in Latin Linguistics* II, De Gruyter, p. 297–314** [non lu : accès payant].
 Version longue du précédent. Les données qu'il décrit sont publiques et ont été dépouillées (entrée suivante).

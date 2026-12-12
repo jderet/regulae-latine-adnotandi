@@ -15,14 +15,13 @@ UD gives `cc` to coordinators, `discourse` to particles that play no role in the
 ## Rule
 
 !!! abstract "Standard"
-    **PAR-1.** Coordinators keep their analysis when they link two sentences: *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* ("but"). They are `CCONJ` and depend as `cc` on the predicate of the clause they introduce ([CO-2](coordinatio.md#rule)). At the start of a sentence, that predicate is the root.
+    **PAR-1.** Coordinators keep their analysis when they link two sentences: *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* and *ceterum* ("but", "for the rest"). They are `CCONJ` and depend as `cc` on the predicate of the clause they introduce ([CO-2](coordinatio.md#rule)). At the start of a sentence, that predicate is the root.
 
-    **PAR-2.** Connectives and interactional particles depend as `discourse` (PAR-3):
+    **PAR-2.** Connectives and interactional particles are `PART` and depend as `discourse` (PAR-3): *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, and connective *uero*. They are never `cc` or `advmod`. *uerum* "but" is a coordinator (PAR-1). Three words also have another use:
 
-    - `PART`: *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *quidem*, *equidem*, *nempe*;
-    - `ADV`: *ergo*, *uero*, *quippe*, which also have a use as an adverb or a postposition (*uero* "truly", *illius ergo*).
-
-    They are never `cc` or `advmod`. *uerum* "but" is a coordinator (PAR-1); *uero* is a connective.
+    - *uero* is the adverb `ADV` `advmod` "truly" when it is not a connective: when it forms an answer or an affirmation on its own, with or without *immo*, *ita*, *hercle* (*uero*, *immo uero*, *ita uero*), and whenever it follows a coordinator or a connective in the same clause (*sed uero*, *at uero*, *et uero*, *an uero*). Elsewhere, postposed, it is the connective `PART` `discourse`;
+    - *ergo* + genitive "because of" (*illius ergo*) is the postposition `ADP` `case` of the genitive;
+    - *quippe* before *qui* or *cum* (*quippe qui*, *quippe cum*) stays `PART` `discourse` and depends on the predicate of the subordinate clause it precedes (PAR-3).
 
     **PAR-3.** A sentence connective depends on the predicate of the sentence it links to the previous one, that is, the main predicate. This holds even when it is written in second position inside an initial subordinate clause or inside a constituent (*cum autem uenisset*, *si enim*, *in eo autem*). Other placements:
 
@@ -30,20 +29,32 @@ UD gives `cc` to coordinators, `discourse` to particles that play no role in the
     - in a subordinate clause placed after its main clause, it depends on the subordinate predicate;
     - in a verbless clause, it depends on the promoted head ([ELL-1](ellipsis.md#rule)).
 
-    **PAR-4.** Linking adverbs are `ADV` `advmod` of the predicate: *tamen*, *ceterum*, *contra*, *nihilominus*, *porro*, *praeterea*, *proinde*, *item*, *itidem*, *ideo*, *idcirco*, *propterea*, *ita*, *sic*. So are adverbs of attitude: *certe*, *profecto*, *sane*, *scilicet* "naturally", *uidelicet*, *fortasse*, *forsitan*, *immo*. Adverbs of time and place follow [LT-3](loca-tempora.md#rule) (*tum*, *deinde*, *postea*: `advmod:tmod`).
+    **PAR-4.** Linking adverbs are `ADV` `advmod` of the predicate: *tamen*, *contra*, *nihilominus*, *porro*, *praeterea*, *proinde*, *item*, *itidem*, *ideo*, *idcirco*, *propterea*, *ita*, *sic*. So are adverbs of attitude: *certe*, *profecto*, *sane*, *scilicet* "naturally", *uidelicet*, *fortasse*, *forsitan*, *immo*. Adverbs of time and place follow [LT-3](loca-tempora.md#rule) (*tum*, *deinde*, *postea*: `advmod:tmod`).
 
     **PAR-5.** A restatement introduced by *id est*, *hoc est*, *scilicet*, *uidelicet* or *nempe* ("that is", "namely") depends on what it restates: as `appos` if it is nominal, as `parataxis` if it is a clause. The marker depends on the restatement:
 
-    - *scilicet*, *uidelicet* and *nempe* are `ADV` `advmod`;
+    - *scilicet* and *uidelicet* are `ADV` `advmod`; *nempe* is `PART` `discourse` (PAR-2);
     - *id est* and *hoc est* are fixed expressions: *id* (or *hoc*) is the head, *est* depends on it as `fixed`, and the whole is `advmod`.
 
     **PAR-6.** When a sentence has several particles (*sed tamen*, *at enim*, *et quidem*, *nam et*), each gets its own analysis, and all depend on the same predicate. They do not depend on one another.
+
+    **PAR-7.** Particles (`PART`). An invariable word that is neither a preposition (`ADP`), nor a coordinator (`CCONJ`), nor a subordinator (`SCONJ`), nor an interjection (`INTJ`) is `PART` if it is not part of the content of its clause: it has a fixed place (first, second, or right after its scope), it never hosts an enclitic (*-ne*, *-que*), it never forms an answer on its own, and it can be neither negated nor questioned. Otherwise it is `ADV` (*tamen*, *contra*, *ideo*, *certe*, *profecto*, *etiam*, *solum*). This rule adds no word beyond the closed lists of the pages, which are, for the whole standard:
+
+    - negation: *non*, *haud*, adverbial *ne* ([NEG-1](negatio.md#rule));
+    - questions: *-ne* ([INT-2](interrogatio.md#rule)), *num*, *nonne*, *numquid*, *ecquid*, *utrum*, and *an* when it opens a simple question ([INT-3](interrogatio.md#rule));
+    - connectives and interactional particles: the list in PAR-2;
+    - emphasis: *quoque* ([FOC-2](focus.md#rule));
+    - connective *quod* (*quod si*, [FIX-4](fixed.md#rule));
+    - *cumque*, *libet*, *uis* split off by tmesis ([ORD-5](ordo.md#rule)).
+
+    Negators are `PART` by UD convention (`Polarity=Neg`), although *non* can form an answer.
 
 **Tests.**
 
 1. Coordinator or connective? A coordinator opens its clause. A connective either comes second, after the first constituent (*autem*, *enim*, *igitur*, *uero*, *quidem*), or can follow a coordinator in the same clause (*sed autem*, *et enim*, *at uero*). A word that passes either test is not `cc`.
 2. `discourse` or `advmod`? Check whether the word can be negated or questioned along with the rest of the clause. *tamen* can (*non tamen*), hence `advmod`. *autem*, *enim* and *igitur* cannot, hence `discourse`.
-3. Restatement or coordination? If the second element refers to the same thing as the first, more precisely, it is a restatement (PAR-5). If it adds something else, it is a coordination ([CO-1](coordinatio.md#rule)).
+3. `PART` or `ADV`? Try attaching *-ne* to the word (*tamenne*), moving it to the end of the clause, or putting another connective before it (*sed tamen*, *itaque ideo*). If any of these is possible, it is an adverb (PAR-4). A word that accepts none of them is a particle (PAR-2, PAR-7).
+4. Restatement or coordination? If the second element refers to the same thing as the first, more precisely, it is a restatement (PAR-5). If it adds something else, it is a coordination ([CO-1](coordinatio.md#rule)).
 
 **Grounds.**
 
@@ -55,6 +66,14 @@ UD gives `cc` to coordinators, `discourse` to particles that play no role in the
 - *autem* can follow *sed* in the same clause (§ 24.26).
 - A connective's scope is the whole sentence, hence PAR-3.
 - Epexegetic additions, which specify a word without a corresponding conjunct, are described in § 19.67.
+- The boundary between `PART` and `ADV` (PAR-2, PAR-4, PAR-7) follows Pinkster's criteria:
+    - **Adverb and particle.** Pinkster (I, § 3.22) keeps the name "particles" for invariables other than adverbs. Adverbs have "sentence valence": they can answer a question on their own. They also have a free position. Connectors (§ 3.25), interactional particles (§ 3.26: *enim*, *ergo*, *nempe*) and focus particles (§ 3.27) have neither. In *On Latin Adverbs* (1972, ch. 8) he shows that *nam* and *enim* never form a sentence on their own, any more than *quidem*, *equidem*, *haud* and *ne* (pp. 137, 141). Question particles (*num*, *nonne*, *-ne*, *utrum*, *an*) "share no characteristics with most other words" of the adverb class (p. 138, n. 9).
+    - **Four criteria.** In § 24.15 Pinkster separates linking adverbs from connectors and interactional particles by four criteria. An adverb is part of its clause and adds its lexical meaning to it. It can host an enclitic. It is mobile. It can occur in a subordinate clause that follows the main clause, and combine with a connector. Hence test 3, and PAR-4 for *tamen* (*tamenne*, *sed tamen*, final position: § 24.22), *contra* and *nihilominus*.
+    - ***ergo*, *igitur*, *itaque*.** *On Latin Adverbs* (ch. 10) devotes a five-criterion demonstration to them. Together they contrast with the causal adverbs *eo*, *ideo*, *idcirco*, *propterea*: no correlative, use in *cur* questions, co-occurrence with *ideo*, absence from postposed subordinate clauses and from the second member of a coordination (pp. 155–161). Pinkster keeps this classification: *igitur* and *itaque* are connectors (§ 24.43–24.44), *ergo* an interactional particle like *enim* (§ 3.26, § 24.45). Making *igitur* `PART` and *ergo* `ADV`, as the treebanks do, separates two words the demonstration groups together. Hence *ergo* `PART`.
+    - ***quippe*** is a connector close to *nam* (§ 3.25, § 24.39), hence `PART`.
+    - ***ceterum*.** As a connector it takes first position, combines with no other connector, and "lacks the characteristic properties of adverbs", although dictionaries call it an adverb (§ 24.27). It also serves as an adversative coordinator, like *sed* and *uerum* (§ 19.61). Hence PAR-1.
+    - ***uero*** has two uses (§ 24.33, "The adverb/connector vero"). The adverb asserts the truth of the content ("truly"): it is common in answers (*vero, inquam, Brute*, Cic. Brut. 300, cited in *On Latin Adverbs*, p. 140) and with *immo* and *hercle*. Alongside it there is a postposed adversative connector. The former has sentence valence and combines with *sed* (*sed vero*, § 24.33, ex. c; § 24.22, ex. b): it is an adverb. Hence the two cases of PAR-2.
+    - ***nempe*** is an interactional particle (§ 3.26, § 24.41), hence `PART` in restatements too (PAR-5).
 - UD defines `discourse` for words that play no syntactic role in the clause, and `cc` for coordinators.
 - The treebanks use `discourse` for *nam*, *enim*, *autem* and *igitur* (95 % to 100 % of cases, CIRCSE aside).
 - When the connective follows an initial subordinator, they attach it to the main predicate (PROIEL 188 vs 21, ITTB 1,238 vs 63, UDante 47 vs 19).
@@ -67,6 +86,12 @@ UD gives `cc` to coordinators, `discourse` to particles that play no role in the
 - They come second in their clause (test 1).
 - CIRCSE has only ten of them, split evenly.
 - All the other treebanks use `discourse` (ITTB: 3,304 *igitur* out of 3,384).
+
+**Validated departures** (12 December 2026). That standard names neither *ergo* `ADV`, nor *quippe*, *uero* or *ceterum*. But the adnotationes pipeline and every treebank make these four words `ADV`. So did this page until now, for *ergo*, *uero* and *quippe* (PAR-2) and for *ceterum* (PAR-4). The changes:
+
+- *ergo* and *quippe* become `PART` (PAR-2). The first goes against every treebank (*ergo* `ADV`: ITTB 1,053, PROIEL 419, UDante 157). The second goes against ITTB, PROIEL, Perseus and UDante. The reason is Pinkster's demonstration (1972, ch. 10; § 24.39, § 24.45).
+- *uero* is `PART` as a connective, `ADV` as an adverb (PAR-2). The treebanks make it `ADV` in every case.
+- *ceterum* "but" becomes `CCONJ` `cc` (PAR-1). The treebanks make it `ADV` `advmod` (CIRCSE 7, Perseus 6, ITTB 1).
 
 ## Summary
 

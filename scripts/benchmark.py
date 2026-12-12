@@ -19,6 +19,7 @@ Usage :
     python3 scripts/benchmark.py evaluer SYSTEME.conllu [--details N] [--json FICHIER] [--regle PREFIXE]
     python3 scripts/benchmark.py fautes               banc du vérificateur et du convertisseur
     python3 scripts/benchmark.py couverture           liste des règles et nombre de sondes
+    python3 scripts/benchmark.py mutations            vérifie que chaque sonde échoue sur un champ faux
     python3 scripts/benchmark.py page                 écrit la page de référence docs/tests.{fr,en}.md
 
 Format des cas (une phrase par bloc, séparés par une ligne vide) :
@@ -41,6 +42,7 @@ Arbres alternatifs (AMB-2 à AMB-6) : une phrase ambiguë porte `# alt = b` ; ch
 retient, pour chaque phrase, la lecture (référence ou alternative) la mieux réussie par le système.
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -66,20 +68,12 @@ from convertir import corriger  # noqa: E402
 EN_ATTENTE = {"VOC-1", "VOC-3", "INT-5", "CO-5", "FOC-1"}
 # Règles qu'on ne peut pas sonder sur une phrase isolée (procédure, choix d'une source, ordre de priorité).
 # Elles sont exclues du contrôle de couverture, avec la raison.
-NON_SONDABLES = {
-    "GEN-1": "ordre de priorité entre règles, sans effet propre sur un mot",
-    "LX-1": "choix du lexique de référence",
-    "LX-2": "ordre d'application des règles de lemmatisation",
-    "LX-4": "procédure de recherche dans le Vocabularium",
-    "LX-5": "procédure de choix entre candidats",
-    "LX-9": "exigence d'unicité, mesurée par la cohérence des sondes de lemme",
-    "LH-5": "procédure de lecture des gloses",
-    "LE-7": "recherche dans le Du Cange, base locale",
-}
+# Règles qu'aucune phrase isolée ne peut vérifier, avec la raison. Toutes les règles de procédure (GEN-1, LX-1,
+# LX-2, LX-4, LX-5, LX-9, LH-5, LE-7) sont sondées par leur effet sur un mot : elle est vide.
+NON_SONDABLES = {}
 # Lemmes imposés par une règle alors que le Vocabularium n'a pas d'entrée de ce nom : fio (LV-4, LEM-2),
-# multum (LA-3, LA-4 : plus, plurimum ⇒ multum, que le Vocabularium traite en renvoi vers multus), Pompeius
-# (LX-3 : « -eius dans les gentilices (Pompeius) », alors que le Vocabularium publie Pompejus).
-LEMMES_IMPOSES = {"fio", "multum", "Pompeius"}
+# multum (LA-3, LA-4 : plus, plurimum ⇒ multum, que le Vocabularium traite en renvoi vers multus).
+LEMMES_IMPOSES = {"fio", "multum"}
 UPOS = set("NOUN PROPN PRON DET ADJ NUM VERB AUX ADV ADP SCONJ CCONJ PART INTJ PUNCT X".split())
 CHAMPS = {"H": "tête", "D": "relation", "U": "catégorie", "L": "lemme", "F": "traits", "M": "MISC",
           "S": "segmentation", "E": "DEPS"}
@@ -241,7 +235,7 @@ def conllu(p, vide=False):
 
 def lire_conllu(chemin):
     phrases, meta, mots, mwt = [], {}, [], {}
-    for l in list(open(chemin, encoding="utf-8")) + [""]:
+    for l in Path(chemin).read_text(encoding="utf-8").split("\n") + [""]:
         l = l.rstrip("\n")
         if not l.strip():
             if mots:
@@ -340,6 +334,18 @@ def vocabulaire():
     return v
 
 
+DUCANGE = Path(os.environ.get("DUCANGE")
+               or "~/Documents/dictionnaires/DuCange_-_Glossarium_mediae_et_infimae_latinitatis_2.fdb").expanduser()
+
+
+def du_cange():
+    """Vedettes du Du Cange (LE-7), par scripts/lemmatisatio.py ; None si la base est absente."""
+    if not DUCANGE.exists():
+        return None
+    from lemmatisatio import DuCange
+    return DuCange(str(DUCANGE))
+
+
 def valider():
     try:
         phrases = lire_cas()
@@ -392,7 +398,8 @@ def valider():
                 if "M" in ch and m["misc"] == "_":
                     pb.append(f"{q} : sonde M sans MISC dans l'or")
             if vocab is not None and m["upos"] not in ("PUNCT", "X", "NUM") and m["lemme"] not in vocab and m["lemme"] not in LEMMES_IMPOSES \
-                    and "Doute=" not in m["misc"] and "Foreign=Yes" not in m["traits"]:
+                    and "Doute=" not in m["misc"] and "DuCange=" not in m["misc"] \
+                    and "Foreign=Yes" not in m["traits"]:
                 absents[m["lemme"]].append(p["id"])
         regles_sondees = {r for m in mots for r, _ in m["sondes"]}
         for r in p["regles"]:
@@ -434,6 +441,21 @@ def valider():
     print(f"{sum(sondes.values())} sondes ; règles les moins sondées : "
           + ", ".join(f"{r} ({sondes[r]})" for r in sorted(norme, key=lambda r: sondes[r])
                       if r in sondes)[:400])
+    # LE-7 : un lemme hors Vocabularium attesté par le Du Cange porte DuCange=, non Doute=lemme_hors_vocabularium
+    dc = du_cange()
+    if dc is not None:
+        for p in phrases:
+            for m in p["mots"]:
+                misc = dico(m["misc"])
+                vedette = dc.chercher(m["lemme"], m["upos"]) if m["lemme"] not in (vocab or ()) else None
+                if misc.get("Doute") == "lemme_hors_vocabularium" and vedette:
+                    pb.append(f"{p['id']} #{m['id']} {m['forme']} : lemme attesté par le Du Cange ({vedette}) : "
+                              f"DuCange= au lieu de Doute= (LE-7)")
+                if "DuCange" in misc and misc["DuCange"] != (vedette or "").replace(" ", ""):
+                    pb.append(f"{p['id']} #{m['id']} {m['forme']} : DuCange={misc['DuCange']} au lieu de "
+                              f"{(vedette or 'aucune vedette').replace(' ', '')} (LE-7)")
+    else:
+        avert.append(f"Du Cange introuvable ({DUCANGE}) : LE-7 non contrôlée")
     if vocab is None:
         avert.append(f"Vocabularium introuvable ({VOCAB}) : lemmes non contrôlés")
     elif absents:
@@ -1009,6 +1031,78 @@ def page(bavard=True):
     return 0
 
 
+# ---------------------------------------------------------------- banc de mutations : chaque sonde a-t-elle des dents ?
+
+def muter(p, m, champ):
+    """Copie de la phrase p (comme sortie de système) où le mot m est faux sur le champ indiqué ; None si impossible."""
+    mots = [dict(x) for x in p["mots"]]
+    cible = mots[m["id"] - 1]
+    mwt = dict(p["mwt"])
+    if champ == "H":
+        if m["tete"] != 0:
+            cible["tete"] = 0                 # le système en fait une racine
+        else:
+            autres = [x["id"] for x in mots if x["id"] != m["id"]]
+            if not autres:
+                return None
+            cible["tete"] = autres[0]
+    elif champ == "D":
+        cible["rel"] = "dep" if m["rel"] != "dep" else "obj"
+    elif champ == "U":
+        cible["upos"] = "X" if m["upos"] != "X" else "NOUN"
+    elif champ == "L":
+        cible["lemme"] = m["lemme"] + "x"
+    elif champ == "F":
+        cible["traits"] = "_"
+    elif champ == "M":
+        cible["misc"] = "_"
+    elif champ == "E":
+        cible["deps"] = "_"
+    elif champ == "S":
+        groupe = next(((d, f) for d, (f, _) in mwt.items() if d <= m["id"] <= f), None)
+        if groupe:                       # le système ne découpe pas : un seul mot pour le groupe
+            d, f = groupe
+            forme = mwt.pop(d)[1]
+            fusion = dict(mots[d - 1], forme=forme)
+            mots = mots[:d - 1] + [fusion] + mots[f:]
+        else:                            # le système découpe à tort : le mot est coupé en deux
+            if len(m["forme"]) < 2:
+                return None
+            a, b = dict(cible, forme=m["forme"][:1]), dict(cible, forme=m["forme"][1:])
+            i = m["id"] - 1
+            mots = mots[:i] + [a, b] + mots[i + 1:]
+            mwt = {}
+        for k, x in enumerate(mots, 1):
+            x["id"] = k
+    return {"meta": {"sent_id": p["id"]}, "mots": mots, "mwt": mwt}
+
+
+def mutations(bavard=True):
+    """Pour chaque sonde et chaque champ sondé, un système faux sur ce seul champ doit faire échouer la sonde."""
+    phrases = lire_cas()
+    tot, sans_dents = Counter(), []
+    for p in phrases:
+        for m in p["mots"]:
+            for regle, ch in m["sondes"]:
+                for c in ch:
+                    ps = muter(p, m, c)
+                    if ps is None:
+                        continue
+                    tot[c] += 1
+                    sondes_p, _ = noter(p, ps)
+                    vise = [x for x in sondes_p if x[0] == regle and x[2].startswith(f"{p['id']} #{m['id']} ")]
+                    if not vise or not any(x[3] for x in vise):
+                        sans_dents.append(f"{p['id']} #{m['id']} {m['forme']} @{regle}:{ch} : un {CHAMPS[c]} faux "
+                                          f"n'est pas détecté")
+    if bavard:
+        print(f"{sum(tot.values())} mutations ({', '.join(f'{CHAMPS[c]} {k}' for c, k in tot.most_common())})")
+        if sans_dents:
+            print(f"\n{len(sans_dents)} sonde(s) sans effet\n  " + "\n  ".join(sans_dents))
+        else:
+            print("Chaque sonde échoue quand le système se trompe sur le champ qu'elle vérifie.")
+    return 1 if sans_dents else 0
+
+
 def main():
     a = sys.argv[1:]
     if not a or a[0] in ("-h", "--help"):
@@ -1028,6 +1122,8 @@ def main():
             return fautes()
         if cmd == "page":
             return page()
+        if cmd == "mutations":
+            return mutations()
         if cmd == "evaluer":
             opt = lambda n, d=None: a[a.index(n) + 1] if n in a else d  # noqa: E731
             fichiers = [x for i, x in enumerate(a[1:], 1) if not x.startswith("--")

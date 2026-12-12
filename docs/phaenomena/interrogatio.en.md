@@ -23,14 +23,14 @@ UD gives question particles no relation of their own, and the Latin treebanks tr
 
     **INT-2.** The enclitic *-ne* is a token separate from its host, within a multiword token (*potesne* → *potes* + *ne*), like *-que* ([CO-3](coordinatio.md#rule)). Its lemma is *ne*, it is `PART`, and it depends on the predicate of its clause, not on its host. It is `discourse` in a direct question and `mark` in an indirect question (INT-5).
 
-    **INT-3.** The question particles *num*, *nonne*, *numquid*, *ecquid*, *utrum* and *an* are `PART`, whatever their use. They depend on the predicate of the clause they question:
+    **INT-3.** The question particles *num*, *nonne*, *numquid*, *ecquid*, *utrum* and *an* are `PART`. Only *an* linking two members is a coordinator, `CCONJ` (INT-4). They depend on the predicate of the clause they question:
 
     - in a direct question: `discourse`;
     - in an indirect question: `mark` (INT-5).
 
     *numquid* and *ecquid* are not split. *ecquis*, *ecqui* and *numquis* are interrogative indefinite pronouns (`PRON` or `DET` by [DET-1](determinans.md#rule)) and keep their function.
 
-    **INT-4.** In an alternative question (*utrum… an…*, *-ne… an…*, *… an…*), the second member is `conj` of the first ([CO-1](coordinatio.md#rule)), and *an* is its `cc`. *utrum* or *-ne* in the first member stays `discourse` or `mark` of that member. *an* is `discourse` (or `mark`) only when it opens a simple question, with no first member in the same sentence (*an amas?*).
+    **INT-4.** In an alternative question (*utrum… an…*, *-ne… an…*, *… an…*), the second member is `conj` of the first ([CO-1](coordinatio.md#rule)), and *an* is its coordinator, `CCONJ` `cc`. The same holds for *an* "or" between two terms outside a question (*duobus an tribus mensibus*). *utrum* or *-ne* in the first member stays `discourse` or `mark` of that member. *an* is the particle `PART` `discourse` (or `mark`) only when it opens a simple question, with no first member in the same sentence (*an amas?*).
 
     *necne* "or not" is the reduced second member: it is `conj` of the first predicate, by [ELL-1](ellipsis.md#rule). *anne* and *annon* are treated like *an*, with *-ne* and *non* split off.
 
@@ -71,12 +71,12 @@ UD gives question particles no relation of their own, and the Latin treebanks tr
 - In indirect questions (II, § 15.45–15.60), the same particles introduce an argument clause (§ 15.51–15.56), which is a subordinator's role. Hence `mark`.
 - Interrogative *si* has this role too (§ 6.17, § 15.57), as does non-enclitic *ne* (§ 15.58).
 - In indirect constituent questions, the interrogatives have a function in their clause (§ 15.60), like relatives.
-- In alternative questions, Pinkster describes *an* as linking the second member to the first (§ 6.20). Hence `cc`.
+- In alternative questions, Pinkster describes *an* as linking the second member to the first (§ 6.20). He also lists it among the disjunctive coordinators (II, § 19.43), used "albeit rarely" in the sense of *aut* from Cicero onwards (*duobus an tribus mensibus*, Cic. Fam. 13.29.4). In this role *an* is a coordinator, hence `CCONJ` `cc`, as in LLCT and PROIEL. When it opens a simple question, it is a particle that changes the force of the sentence (§ 6.14), hence `PART`.
 - Elliptical questions are described in § 6.25, exclamations in § 6.35.
 - UD reserves `mark` for words that introduce a subordinate clause, and `discourse` for particles that play no syntactic role in the clause. The general guidelines make question particles in an indirect question (such as English *whether* and *if*) `mark`.
 - Enclitics are split into multiword tokens in the [adnotationes-latinae](../normes/adnotationes.md) standard.
 
-**Compared with adnotationes-latinae.** That standard makes interrogative *-ne* and *num* `PART` `discourse` and splits enclitics, like INT-2 and INT-3. **Proposed departure, awaiting validation**: in an indirect question, INT-5 makes the particle (*-ne*, *num*, *utrum*, *an*) the `mark` of the clause, whereas that standard keeps `discourse` in every use. Pinkster treats these particles as the markers of indirect questions (§ 15.51–15.56), just like interrogative *si*, which is `SCONJ` `mark`.
+**Compared with adnotationes-latinae.** That standard makes interrogative *-ne* and *num* `PART` `discourse` and splits enclitics, like INT-2 and INT-3. **Validated departure** (12 December 2026): the adnotationes pipeline makes *an* `PART` in every case, whereas INT-4 makes it `CCONJ` when it is `cc`. **Proposed departure, awaiting validation**: in an indirect question, INT-5 makes the particle (*-ne*, *num*, *utrum*, *an*) the `mark` of the clause, whereas that standard keeps `discourse` in every use. Pinkster treats these particles as the markers of indirect questions (§ 15.51–15.56), just like interrogative *si*, which is `SCONJ` `mark`.
 
 ## Summary
 

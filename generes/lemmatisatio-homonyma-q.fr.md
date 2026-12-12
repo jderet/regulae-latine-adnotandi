@@ -32,7 +32,7 @@
 | **quartum** | 2 | `L059068` | ADV | adverbe | quartum | pour la quatrième fois |
 | **quassus** | 1 | `L059084` | ADJ | participe adj. 1re cl. | quassus, a, um | secoué ; brisé |
 | **quassus** | 2 | `L059085` | NOUN | nom m. 4e décl. | quassus, ūs, m. | secousse |
-| **qui** | 1 | `L059160` | PRON | pronom | qui, quae, quod | qui ; lequel ; que |
+| **qui** | 1 | `L059160` | PRON | pronom | qui, quae, quod | qui, que, lequel (relatif) |
 | **qui** | 2 | `L059161` | ADV | adverbe | quī | comment ; pourquoi ; par lequel |
 | **quies** | 1 | `L059183` | NOUN | nom f. 3e décl. | quies, ētis, f. | repos ; tranquillité |
 | **quies** | 2 | `L059184` | ADJ | adjectif 2e cl. | quies, ētis | tranquille ; paisible |
@@ -54,7 +54,7 @@
 | **Quirinalis** | 2 | `L059345` | PROPN | nom propre m. 3e décl. | Quirīnālis, is, m. | Clodius Quirinalis, rhéteur |
 | **Quirinus** | 1 | `L059349` | PROPN | nom propre m. 2e décl. | Quirīnus, ī, m. | Quirinus, Romulus divinisé |
 | **Quirinus** | 2 | `L059350` | ADJ | adjectif (nom propre) 1re cl. | Quirīnus, a, um | de Quirinus |
-| **quis** | 1 | `L059360` | PRON | pronom | quis, quid | qui ? quoi ? |
+| **quis** | 1 | `L059360` | PRON | pronom | quis, quid | qui ? quoi ? quel ? |
 | **quis** | 2 | `L059361` | PRON | pronom | quis, quid | quelqu'un ; quelque chose |
 | **quod** | 1 | `L059382` | SCONJ | conjonction | quod | que ; parce que |
 | **quod** | 2 | `L059383` | ADJ | adjectif | quod | autant que (= quot) |

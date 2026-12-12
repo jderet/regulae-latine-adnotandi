@@ -99,7 +99,7 @@ uenerunt venio VERB 0 root
 § neg-07a NEG-7 INT-4
 # note = négation seule, reste promu : non conj du premier prédicat, an son cc
 uenies venio VERB 0 root
-an an PART 3 cc
+an an CCONJ 3 cc
 non non PART 1 conj Polarity=Neg @NEG-7
 ? ? PUNCT 1 punct
 
@@ -154,15 +154,43 @@ uenit venio VERB 0 root
 itaque itaque PART 2 discourse @PAR-2:HDUL @LI-4:L @SEG-1:S
 abiit abeo VERB 0 root
 
-§ par-02d PAR-2
-# note = ergo et uero : ADV discourse
-ergo ergo ADV 2 discourse @PAR-2:HDU
+§ par-02d PAR-2 PAR-7
+# note = ergo : particule d'interaction, PART discourse comme igitur
+ergo ergo PART 2 discourse @PAR-2:HDU @PAR-7:U
 uenit venio VERB 0 root
 
 § par-02e PAR-2
+# paire = par-2-uero
+# note = uero postposé, seul connecteur : PART discourse
 Caesar Caesar PROPN 3 nsubj
-uero vero ADV 3 discourse @PAR-2:HDU
+uero vero PART 3 discourse @PAR-2:HDU
 uenit venio VERB 0 root
+
+§ par-02g PAR-2 PAR-6
+# paire = par-2-uero
+# note = uero après un coordonnant : adverbe « vraiment », ADV advmod
+sed sed CCONJ 4 cc
+uero vero ADV 4 advmod @PAR-2:HDU
+Caesar Caesar PROPN 4 nsubj
+uenit venio VERB 0 root
+
+§ par-02h PAR-2
+# note = quippe connecteur : PART discourse
+quippe quippe PART 3 discourse @PAR-2:HDU
+omnes omnis DET 3 nsubj
+didicimus disco VERB 0 root
+
+§ par-01c PAR-1
+# note = ceterum « mais » : coordonnant CCONJ cc, comme sed
+ceterum ceterum CCONJ 3 cc @PAR-1:HDU
+uos vos PRON 3 nsubj
+considerate considero VERB 0 root
+
+§ int-04s INT-3 INT-4
+# note = an ouvrant une question simple : PART discourse
+an an PART 2 discourse @INT-3:HDU @INT-4:U
+amas amo VERB 0 root
+? ? PUNCT 2 punct
 
 § par-02f PAR-2
 # note = enim et autem : PART discourse

@@ -36,7 +36,7 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Subordonnées circonstancielles](circumstantiales.md) | *ubi* et *quando* `SCONJ` ou adverbes ; *nisi* « sauf » en `advcl:cmp` (PROIEL) ou `CCONJ` (LLCT) |
 | [Interrogation](interrogatio.md) | *-ne* découpé ou soudé ; particules `PART` `discourse` ou `ADV` `advmod` ; *an* `cc`, `mark` ou `discourse` |
 | [Négation](negatio.md) | `PART` `advmod:neg` ou `ADV` `advmod` ; négation locale ; *ne* prohibitif ; *nec* « pas même » |
-| [Particules et connecteurs](particulae.md) | *igitur*, *ergo* `discourse` ou `cc` ; *tamen*, *at* ; rattachement après un subordonnant |
+| [Particules et connecteurs](particulae.md) | *igitur*, *ergo* `PART` `discourse` ; *uero* connecteur ou adverbe ; *tamen*, *at* ; rattachement après un subordonnant |
 | [Prépositions](praepositiones.md) | *mecum* soudé ou découpé ; prépositions sans régime ; *usque ad* ; *causa* |
 | [Groupe nominal](nomen.md) | apposition `appos`, `nmod` ou `flat` ; génitif des pronoms ; partitif |
 | [Vocatif et interjections](uocatiuus.md) | *o* `PART` `advmod:emph` ou `INTJ` `discourse` ; *ecce* ; *uae* + datif |

@@ -7,7 +7,8 @@ python3 scripts/benchmark.py valider                       # contrôle l'or et r
 python3 scripts/benchmark.py evaluer systeme.conllu        # note une annotation
 python3 scripts/benchmark.py evaluer systeme.conllu --details 3 --regle CO
 python3 scripts/benchmark.py fautes                        # banc de fautes du vérificateur et du convertisseur
-python3 scripts/benchmark.py couverture                    # règles sondées, non sondables, sans sonde
+python3 scripts/benchmark.py couverture                    # règles sondées et sans sonde
+python3 scripts/benchmark.py mutations                     # chaque sonde échoue-t-elle sur un champ faux ?
 ```
 
 La [liste des tests](tests.md) décrit chaque phrase, chaque sonde et chaque faute injectée, règle par règle.
@@ -16,11 +17,12 @@ La [liste des tests](tests.md) décrit chaque phrase, chaque sonde et chaque fau
 
 | | |
 |---|---|
-| Phrases | 559, de 1 à 10 mots, classiques et tardives, et 4 arbres alternatifs |
-| Mots | 1 821 hors ponctuation |
-| Sondes | 1 166, sur 362 des 370 règles |
-| Paires contrastives | 18 |
-| Fautes injectées | 41, sur les 27 règles du vérificateur |
+| Phrases | 698, de 1 à 10 mots, classiques et tardives, et 4 arbres alternatifs |
+| Mots | 2 233 hors ponctuation |
+| Sondes | 1 377, sur les 370 règles, chacune vérifiée par au moins deux phrases |
+| Paires contrastives | 30 |
+| Fautes injectées | 42, sur les 27 règles du vérificateur |
+| Mutations | 2 756 : chaque sonde, faussée sur chacun de ses champs, doit échouer |
 
 Chaque phrase illustre une ou plusieurs règles de la norme ([Règles](regulae.md) et [Lemmatisation](lemmatisatio/index.md)). Les cas sont rédigés dans `tests/benchmark/cas/*.txt`, un fichier par groupe de fiches. `valider` en tire trois fichiers :
 
@@ -67,7 +69,7 @@ Une phrase ambiguë a un arbre de référence et un ou plusieurs arbres alternat
 
 Si le système segmente autrement que l'or, les mots sont alignés par position de caractères ; un mot non aligné fait échouer ses sondes. `--json` écrit le détail pour un traitement ultérieur.
 
-Les règles que l'auteur n'a pas encore validées (VOC-1, VOC-3, INT-5, CO-5, FOC-1) sont notées à part et n'entrent pas dans le taux de conformité. Huit règles ne sont pas sondables par une phrase isolée (GEN-1, LX-1, LX-2, LX-4, LX-5, LX-9, LH-5, LE-7 : procédures de recherche, ordre des sources) ; `couverture` donne la raison de chacune.
+Les règles que l'auteur n'a pas encore validées (VOC-1, VOC-3, INT-5, CO-5, FOC-1) sont notées à part et n'entrent pas dans le taux de conformité. Les règles de procédure (GEN-1, LX-1, LX-2, LX-4, LX-5, LX-9, LH-5, LE-7 : priorités, recherche dans le Vocabularium et le Du Cange, choix entre homonymes) sont sondées par leur effet sur un mot : le lemme et l'identifiant `Lemme=` retenus, la vedette `DuCange=`, l'analyse qu'impose la règle prioritaire. LX-9 (unicité) est une paire : deux graphies du même mot doivent recevoir le même lemme.
 
 ## Validation de l'or
 
@@ -77,7 +79,7 @@ Les règles que l'auteur n'a pas encore validées (VOC-1, VOC-3, INT-5, CO-5, FO
 - que chaque sonde vise une règle existante et que chaque règle sondable a au moins une sonde ;
 - que `verifier.py` ne signale rien sur l'or. Un écart connu du vérificateur est déclaré dans le cas (`# verifier = RÈGLE`) et listé comme faux positif ;
 - que `convertir.py` laisse l'or inchangé. Une modification connue est déclarée (`# convertir = RÈGLE`) ;
-- que chaque lemme est dans le Vocabularium d'adnotationes-latinae, ou porte `Doute=lemme_hors_vocabularium`, ou est imposé par une règle (*fio*, *multum*, *Pompeius*), ou est un mot étranger (`Foreign=Yes`, [LE-1](lemmatisatio/extra.md)) ;
+- que chaque lemme est dans le Vocabularium d'adnotationes-latinae, ou porte `Doute=lemme_hors_vocabularium` ou `DuCange=` (vérifié contre le Du Cange : [LE-7](lemmatisatio/extra.md)), ou est imposé par une règle (*fio*, *multum*), ou est un mot étranger (`Foreign=Yes`, [LE-1](lemmatisatio/extra.md)) ;
 - qu'aucune phrase n'est en double ;
 - la forme des arbres alternatifs : `# alt =` conforme aux blocs écrits, `Doubt=Yes` dans la référence, `# alt_desc` et `# alt_source` présents, même texte, aucun mot changé sans `Doubt=Yes` dans les deux arbres, aucun `Doubt=Yes` sur un mot qu'aucune lecture ne change, aucune alternative identique à la référence (AMB-2 à AMB-4).
 
@@ -92,6 +94,18 @@ fix-01a 2 rel=case,tete=3   -> FIX-1
 ```
 
 `fautes` vérifie que chaque faute est détectée sous la bonne règle et, pour les lignes `conv`, que `convertir.py` rend l'or à l'identique. Il mesure ainsi le rappel des deux outils ; la validation de l'or en mesure la précision.
+
+## Tests de l'outil
+
+`tests/test_benchmark.py` vérifie que le banc note juste : l'or est valide et noté 100 %, un système vide échoue, une faute fait échouer sa règle et sa paire, une lecture alternative est acceptée, un mot collé fait échouer SEG-8, et le format des cas est lu comme prévu. Le contrôle continu (`.github/workflows/benchmark.yml`) lance ces tests, `valider` et `fautes` à chaque envoi, et vérifie que les fichiers générés sont à jour.
+
+```bash
+python3 -m unittest -v tests/test_benchmark.py
+```
+
+## Banc de mutations
+
+`mutations` vérifie que chaque sonde a des dents : pour chaque sonde et chaque champ qu'elle vérifie, il fabrique un système faux sur ce seul champ (tête rattachée ailleurs, relation `dep`, UPOS `X`, lemme altéré, traits ou MISC vides, mot fusionné ou coupé, DEPS vide) et contrôle que la sonde échoue. Le banc de fautes mesure le vérificateur ; le banc de mutations mesure le banc d'essai lui-même.
 
 ## Ajouter un cas
 

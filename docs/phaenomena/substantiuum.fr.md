@@ -9,13 +9,19 @@
 
     **SUB-2.** Sinon, il garde la catégorie (`ADJ`, `VERB` ou `DET`) et le lemme de l'adjectif ou du verbe. Il prend la relation de sa fonction (`nsubj`, `obj`, `obl`…) : *fortes fortuna adiuuat*, *mortales*, *omnia*.
 
-    **SUB-3.** Les pluriels pronominaux (*omnia*, *omnes*, *multa*, *pauca*, *cetera*) relèvent de SUB-2. Ils sont `DET`, sous *omnis*, *multus*, *paucus*, *ceterus* ([DET-1](determinans.md#regle)), et ne sont jamais `NOUN`.
+    **SUB-3.** Les pluriels substantivés des quantifiants de [DET-1](determinans.md#regle) sont `DET`, sous le lemme du singulier, même quand le Lewis & Short ou le Vocabularium leur donne une entrée de nom (exception à SUB-1 et à [LS-3](../lemmatisatio/substantiua.md)) : *omnes*, *omnia* ⇒ *omnis* ; *cuncti*, *cuncta* ⇒ *cunctus* ; *multi*, *multa* ⇒ *multus* ; *pauci*, *pauca* ⇒ *paucus* ; *ceteri*, *cetera* ⇒ *ceterus* ; *reliqui* ⇒ *reliquus* ; *plerique* ⇒ *plerusque* ; *nonnulli* ⇒ *nonnullus*. Ils ne sont jamais `NOUN`. Les homographes sans rapport de sens gardent leur entrée : *multa* « amende » (`NOUN`), *ceterum* « du reste » (`ADV`).
 
 **Tests.** On ouvre l'article du Lewis & Short. Si une entrée de nom correspond au sens du passage, on applique SUB-1. S'il n'y a que l'adjectif, ou si le sens du passage n'est pas celui de l'entrée de nom (*mala* « les mauvaises (choses) » quand l'entrée *malum* signifie « le malheur »), on applique SUB-2.
 
 **Fondements.** Pinkster (I, § 3.5) décrit l'adjectif « employé substantivement », dont le nombre et le cas ne dépendent plus d'un accord, et dont le genre renvoie au sexe ou à la valeur générique. C'est un emploi de l'adjectif, qui reste adjectif (*vicinus* dans son exemple (b) est cependant un nom lexicalisé). La norme sépare ces deux cas par un critère extérieur et vérifiable : l'article du dictionnaire. Le nom lexicalisé est `NOUN`, l'emploi occasionnel reste `ADJ`. CIRCSE, ITTB et LLCT suivent le dictionnaire (86 à 94 % de `NOUN`). La règle ne s'en écarte que pour l'emploi occasionnel, qu'elle laisse à la catégorie de l'adjectif, comme Perseus et PROIEL.
 
-**Par rapport à adnotationes-latinae.** La norme est la même (décision 11). Elle ajoute la condition de sens (le sens du passage doit être celui de l'entrée de nom) et le cas des pluriels pronominaux.
+SUB-3 fait exception au critère du dictionnaire pour les quantifiants :
+
+- **Pinkster les tient pour des quantifiants, non pour des noms.** Au § 11.11 (*Substantival use of quantifiers*), *multi*, *pauci*, *plerique* employés comme tête d'un groupe nominal restent des quantifiants. Un déterminant peut d'ailleurs les modifier : *ex illis paucis* (Fron. Str. 4.6.1). Au § 11.157, il traite de même *omnes*, *omnia*, *cuncti*, *cuncta* comme l'emploi substantival des « pronoms quantifiants » *omnis* et *cunctus*.
+- **Leur entrée de nom ne marque pas un autre mot.** Le sens qu'elle donne (« le petit nombre », « toutes choses », « la foule ») est celui de l'emploi substantival lui-même. Le critère de SUB-1 vise au contraire un changement de lexème (*bonum* « le bien », *natus* « fils »).
+- **Les treebanks sont presque unanimes.** Ces formes substantivées sont `DET` (`ADJ` ou `PRON` dans PROIEL) sous le singulier : *omnia* l'est 1 407 fois. `NOUN` n'apparaît que dans quelques dizaines de cas de Perseus (*omnia* 10, *omnes* 7, *multa* 4) et une fois dans CIRCSE (*multi*).
+
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 11). Elle ajoute la condition de sens (le sens du passage doit être celui de l'entrée de nom) et le cas des pluriels des quantifiants, que la décision 16 range déjà parmi les `DET`.
 
 ## En bref
 

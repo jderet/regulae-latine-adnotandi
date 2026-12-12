@@ -14,17 +14,17 @@
 | *sibi* | PRON | 667 | *sui* | *sui* | *se* | *sui* | *sui* | *sui* | **sui** `L068232` (LP-2) |
 | *quantum* | ADV | 664 | *quantum* | *quantus* | *quantum* | *quantum* | *quantum* | *quantum* | **quantum** `L059029` (LX-4) |
 | *una* | ADV | 630 | *una* | *unus* | *una* |  | *una* | *una* | **una** `L075497` (LX-4) |
-| *aliqua* | DET | 572 |  | *aliqui* | *aliquis* | *aliqui* | *aliqui* | *aliqui* | **aliqui** `L003077` (LX-4) |
+| *aliqua* | DET | 572 |  | *aliqui* | *aliquis* | *aliqui* | *aliqui* | *aliqui* | **aliquis** `L003084` (LP-5) |
 | *amplius* | ADV | 545 | *ample* | *ample* | *ample* | *ample* | *amplius* | *ample* | **ample** `L003874` (LA-4) |
 | *ibi* | ADV | 515 | *ibi* | *ibi* | *ibi* | *ibi* | *ubi* | *ibi* | **ibi** `L033337` (LX-4) |
 | *singulos* | ADJ | 514 | *singulus* | *singuli* | *singulus* | *singulus* | *singulus* |  | **singuli** `L065438` (LX-4) |
 | *similiter* | ADV | 480 |  | *similis* | *similiter* | *similiter* | *similiter* | *similiter* | **similiter** `L065316` (LX-4) |
 | *cui* | PRON | 456 | *quis* | *qui* | *qui* | *qui* | *qui* | *qui* | **qui** `L059160` (LX-4) |
-| *aliquam* | DET | 377 |  | *aliqui* | *aliquis* | *aliqui* | *aliqui* | *aliqui* | **aliqui** `L003077` (LX-4) |
+| *aliquam* | DET | 377 |  | *aliqui* | *aliquis* | *aliqui* | *aliqui* | *aliqui* | **aliquis** `L003084` (LP-5) |
 | *intelligere* | VERB | 344 |  |  |  | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
 | *maxime* | ADV | 342 | *magis* | *magnus* | *magis* | *magne* |  | *magis* | **magnopere** `L041961` (LA-4) |
 | *germani* | NOUN | 324 | *germanus* |  | *germani* |  | *germanus* |  | **germanus** `L030392` (LX-4) |
-| *aliquod* | DET | 320 |  | *aliqui* | *aliquis* | *aliqui* | *aliqui* | *aliqui* | **aliqui** `L003077` (LX-4) |
+| *aliquod* | DET | 320 |  | *aliqui* | *aliquis* | *aliqui* | *aliqui* | *aliqui* | **aliquis** `L003084` (LP-5) |
 | *modo* | ADV | 320 | *modo* | *modo* | *modo* | *modus* | *modo* | *modo* | **modo** `L044575` (LX-4) |
 | *superius* | ADV | 313 |  |  | *superus* | *supra* | *superius* | *supra* | **supra** `L068885` (LA-4) |
 | *humana* | ADJ | 309 | *humana* | *humanus* | *humanus* | *humanus* |  | *humanus* | **humanus** `L032846` (LX-4) |
@@ -34,8 +34,8 @@
 | *hinc* | ADV | 250 | *hinc* | *hinc* | *hinc* | *hinc* | *hic* | *hinc* | **hinc** `L032318` (LX-4) |
 | *prius* | ADV | 237 | *prius* | *prior* | *prius* | *prius* |  | *prius* | **prius** `L056933` (LA-4) |
 | *intelligit* | VERB | 234 |  |  |  | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
-| *alicuius* | DET | 228 |  |  | *aliquis* | *aliqui* |  | *aliqui* | **aliqui** `L003077` (LX-4) |
-| *aliquo* | DET | 215 |  |  | *aliquis* | *aliqui* |  | *aliqui* | **aliqui** `L003077` (LX-4) |
+| *alicuius* | DET | 228 |  |  | *aliquis* | *aliqui* |  | *aliqui* | **aliquis** `L003084` (LP-5) |
+| *aliquo* | DET | 215 |  |  | *aliquis* | *aliqui* |  | *aliqui* | **aliquis** `L003084` (LP-5) |
 | *quanto* | ADV | 211 | *quanto* | *quanto* | *quanto* | *quanto* | *quantum* |  | **quanto** `L059018` (LX-4) |
 | *mundi* | NOUN | 191 | *mundus* | *mundum* | *mundus* | *mundus* | *mundus* | *mundus* | **mundus** `L045334` (LX-4) |
 | *e* | ADP | 190 | *ex* | *ex* | *ex* | *ex* |  | *e* | **ex** `L026295` (LI-2) |
@@ -61,7 +61,7 @@
 | *intelligi* | VERB | 116 |  |  | *intellego* | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
 | *fines* | NOUN | 113 |  | *finis* | *finis* | *finis* |  | *fines* | **finis** `L028481` (LX-4) |
 | *superioribus* | ADJ | 109 |  |  | *superus* | *superior* |  | *superior* | **superus** `L068781` (LJ-3) |
-| *aliquem* | DET | 108 |  |  | *aliquis* | *aliqui* | *aliqui* | *aliqui* | **aliqui** `L003077` (LX-4) |
+| *aliquem* | DET | 108 |  |  | *aliquis* | *aliqui* | *aliqui* | *aliqui* | **aliquis** `L003084` (LP-5) |
 | *litteras* | NOUN | 108 |  | *littera* | *littera* | *littera* |  | *litterae* | **littera** `L040774` (LX-4) |
 | *quid* | ADV | 106 | *quis* | *quid* |  |  |  | *quid* | **quis** `L059360` (LP-5) |
 | *existens* | VERB | 104 |  |  |  | *exsisto* |  | *existo* | **exsisto** `L027201` (LX-4) |
@@ -74,7 +74,7 @@
 | *praecipue* | ADV | 95 | *praecipue* | *praecipuus* | *praecipue* | *praecipue* |  |  | **praecipue** `L055725` (LX-4) |
 | *male* | ADV | 94 | *male* | *malus* | *male* | *male* |  | *male* | **male** `L042028` (LX-4) |
 | *recte* | ADV | 92 |  | *rectus* | *recte* | *recte* | *recte* | *recte* | **recte** `L059942` (LX-4) |
-| *aliquis* | DET | 90 |  |  | *aliquis* | *aliqui* |  |  | **aliqui** `L003077` (LP-5) |
+| *aliquis* | DET | 90 |  |  | *aliquis* | *aliqui* |  |  | **aliquis** `L003084` (LP-5) |
 | *intelligens* | VERB | 88 |  |  |  | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
 | *luminaria* | NOUN | 85 |  |  | *luminarium* | *luminare* | *luminare* | *luminare* | **luminare** `L041278` (LX-4) |
 | *longe* | ADV | 84 | *longe* | *longus* | *longe* | *longe* | *longe* | *longe* | **longe** `L040944` (LX-4) |
@@ -108,7 +108,7 @@
 | *malis* | NOUN | 54 | *malum* | *malum* | *malum* | *malus* |  |  | **malum** `L042150` (LX-4) |
 | *sane* | ADV | 54 | *sane* | *sanus* | *sane* | *sane* |  | *sane* | **sane** `L062579` (LX-4) |
 | *certe* | ADV | 53 | *certe* | *certus* | *certe* |  | *certe* | *certe* | **certe** `L012982` (LX-4) |
-| *aliquae* | DET | 52 |  | *aliqui* | *aliquis* | *aliqui* |  |  | **aliqui** `L003077` (LX-4) |
+| *aliquae* | DET | 52 |  | *aliqui* | *aliquis* | *aliqui* |  |  | **aliquis** `L003084` (LP-5) |
 | *iacobus* | PROPN | 52 |  |  | *iacob* | *iacob* | *iacobus* |  | **Jacob** `L033190` (LX-4) |
 | *intelligimus* | VERB | 52 |  |  |  | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
 | *existentes* | VERB | 49 |  |  |  | *exsisto* |  | *existo* | **exsisto** `L027201` (LX-4) |
@@ -184,7 +184,7 @@
 | *superiorem* | ADJ | 25 |  | *superus* | *superus* | *superior* |  | *superior* | **superus** `L068781` (LJ-3) |
 | *tenebrae* | NOUN | 25 | *tenebrae* |  | *tenebrae* | *tenebra* |  |  | **tenebrae** `L070150` (LX-4) |
 | *aequaliter* | ADV | 24 |  | *aequalis* | *aequaliter* | *aequaliter* |  |  | **aequaliter** `L001997` (LX-4) |
-| *aliquid* | DET | 24 |  |  | *aliquis* | *aliqui* |  |  | **aliqui** `L003077` (LX-4) |
+| *aliquid* | DET | 24 |  |  | *aliquis* | *aliqui* |  |  | **aliquis** `L003084` (LP-5) |
 | *exteriora* | ADJ | 24 |  |  |  | *exterior* |  | *extra* | **exter** `L027346` (LJ-3) |
 | *germanos* | NOUN | 24 | *germanus* |  | *germani* |  | *germanus* |  | **germanus** `L030392` (LX-4) |
 | *iacobum* | PROPN | 24 |  |  | *iacob* |  | *iacobus* |  | **Jacob** `L033190` (LX-4) |
@@ -214,7 +214,7 @@
 | *infima* | ADJ | 21 |  |  | *infimus* | *inferus* |  |  | **inferus** `L035882` (LX-4) |
 | *intelliguntur* | VERB | 21 |  |  |  | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
 | *perpetuo* | ADV | 21 |  | *perpetuus* |  | *perpetuo* |  | *perpetuo* | **perpetuo** `L052762` (LX-4) |
-| *quis* | DET | 21 |  | *qui* | *quis* |  |  |  | **qui** `L059160` (LP-5) |
+| *quis* | DET | 21 |  | *qui* | *quis* |  |  |  | **quis** `L059360` (LP-5) |
 | *existat* | VERB | 20 |  |  |  | *exsisto* | *exsisto* | *existo* | **exsisto** `L027201` (LX-4) |
 | *fortiter* | ADV | 20 | *fortiter* | *fortis* | *fortiter* | *fortiter* |  |  | **fortiter** `L029075` (LX-4) |
 | *quaeso* | VERB | 20 | *quaeso* | *quaeso* | *quaeso* | *quaero* |  |  | **quaeso** `L058947` (LX-4) |
@@ -308,7 +308,7 @@
 | *posterius* | ADV | 13 |  |  | *post* | *postere* |  | *postere* | **post** `L055431` (LA-4) |
 | *potissima* | ADJ | 13 |  |  |  | *potior* |  | *potis* | **potis** `L055594` (LX-4) |
 | *profectum* | VERB | 13 |  | *proficiscor* | *proficiscor* |  | *proficio* | *proficio* | **proficiscor** `L057222` (LX-4) |
-| *quid* | DET | 13 |  |  | *quis* | *quidam* | *qui* |  | **qui** `L059160` (LP-5) |
+| *quid* | DET | 13 |  |  | *quis* | *quidam* | *qui* |  | **quis** `L059360` (LP-5) |
 | *quod* | DET | 13 |  | *qui* | *quis* |  | *qui* |  | **qui** `L059160` (LX-4) |
 | *reditus* | NOUN | 13 | *reditus* |  | *reditus* | *redditus* |  |  | **reditus** `L060041` (LX-4) |
 | *superius* | ADJ | 13 |  |  | *superus* | *superior* |  |  | **superus** `L068781` (LJ-3) |
@@ -392,7 +392,7 @@
 | *ouis* | NOUN | 9 |  | *ouis* | *ouum* | *ouis* |  | *ouis* | **ovis** `L049850` (LX-4) |
 | *parent* | VERB | 9 | *paro* | *pareo* | *pareo* |  |  |  | **pareo** `L050758` (LX-4) |
 | *propior* | ADJ | 9 | *propior* | *propior* | *prope* |  |  |  | **propinquus** `L057578` (LJ-3) |
-| *quem* | DET | 9 |  | *qui* | *quis* |  |  |  | **qui** `L059160` (LP-5) |
+| *quem* | DET | 9 |  | *qui* | *quis* |  |  |  | **quis** `L059360` (LP-5) |
 | *quinto* | ADV | 9 |  |  | *calendar* | *quinto* |  | *quinto* | **quinto** `L059328` (LX-4) |
 | *reuertar* | VERB | 9 | *reuertor* |  | *reuertor* |  | *reuorto* |  | **reverto** `L061062` (LX-4) |
 | *uicta* | VERB | 9 | *uinco* | *uiuo* |  |  |  |  | **vinco** `L074926` (LX-4) |

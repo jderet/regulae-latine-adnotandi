@@ -735,7 +735,7 @@
 | **aliquantus** | DET | `L003075` | 29 |  |  |  | aliquantus 1 | aliquantus 28 |  |
 | **aliquatenus** | ADV | `L003076` | 3 |  |  | aliquatenus 3 |  |  |  |
 | **aliqui** | ADV | `L003078` | 9 |  |  |  | aliqui 9 |  |  |
-| **aliqui** | DET | `L003077` | 2211 |  | aliqui 5 | aliquis 78, aliqui 1 | aliqui 2052 | aliqui 16 | aliqui 59 |
+| **aliquis** | DET | `L003084` | 2211 |  | aliqui 5 | aliquis 78, aliqui 1 | aliqui 2052 | aliqui 16 | aliqui 59 |
 | **aliquis** | PRON | `L003084` | 2356 | aliquis 29 | aliquis 12 | aliquis 169 | aliquis 1975 | aliquis 106 | aliquis 65 |
 | **aliquot** | ADJ | `L003090` | 1 |  | aliquot 1 |  |  |  |  |
 | **aliquot** | DET | `L003090` | 16 |  | aliquot 3 | aliquot 13 |  |  |  |

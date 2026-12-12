@@ -5,7 +5,7 @@
 !!! abstract "Norme"
     **LJ-1. Forme de citation.** Le lemme d'un adjectif est le masculin nominatif singulier du positif : *bona*, *bonis* ⇒ *bonus* ; *acris*, *acre* ⇒ *acer* ; *felicia* ⇒ *felix* ; *veteris* ⇒ *vetus*. Un adjectif sans masculin singulier attesté garde la forme que publie le Vocabularium (*singuli*, *bini*, *complures* ⇒ eux-mêmes ; mais *ceteri* ⇒ *ceterus*, *plerique* ⇒ *plerusque*, *pauci* ⇒ *paucus*, car le Vocabularium publie ces trois-là au singulier).
 
-    **LJ-2. Adjectifs pluriels.** Les distributifs et les adjectifs à sens pluriel ont le lemme publié par le Vocabularium, au pluriel s'il est publié au pluriel : *singulos* ⇒ *singuli*, *binos* ⇒ *bini*, *paucis* ⇒ *paucus* (`ADJ`) ; *pauci* `NOUN` ⇒ *pauci* (LS-3). La table du [lexique](lexicon/index.md) tranche chaque mot.
+    **LJ-2. Adjectifs pluriels.** Les distributifs et les adjectifs à sens pluriel ont le lemme publié par le Vocabularium, au pluriel s'il est publié au pluriel : *singulos* ⇒ *singuli*, *binos* ⇒ *bini*, *paucis* ⇒ *paucus*, même substantivé (*pauci* « le petit nombre », [SUB-3](../phaenomena/substantiuum.md#regle)). Comme pour tout mot, la catégorie relève des fiches (LX-7) : *paucus* est un quantifiant, `DET` ([DET-1](../phaenomena/determinans.md#regle)), comme *multus*. La table du [lexique](lexicon/index.md) tranche chaque mot.
 
     **LJ-3. Degrés.** Le comparatif et le superlatif ont le lemme du positif ([LEM-4](../phaenomena/lemmata.md#regle)), régulier ou supplétif. Liste fermée des supplétifs et des degrés à positif rare :
 

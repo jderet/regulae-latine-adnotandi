@@ -11,7 +11,7 @@
 
     - par exemple *arma*, *castra*, *divitiae*, *indutiae*, *insidiae*, *liberi* « enfants », *moenia*, *nuptiae*, *tenebrae*, *inferi*, *posteri*, *majores* « ancêtres » (LJ-6) ; avec majuscule, selon le Vocabularium : *Kalendae*, *Nonae*, *Idus*, *Superi* ;
     - *epulae* ⇒ *epulum* : le Vocabularium en fait une forme de genre-nombre d'*epulum*, et non une entrée propre ;
-    - *litterae* « lettre, missive ; lettres » ⇒ *littera* : le Vocabularium n'a qu'une entrée *littera*, donc *littera*. *castra* ⇒ *castra* (entrée propre), *castrum* « fort » est un autre lemme. *copiae* « troupes » ⇒ *copia* (une entrée). *aedes* « maison » ⇒ *aedes* (même entrée). *fines* « territoire » ⇒ *finis*. *pauci* « le petit nombre » ⇒ *pauci* (entrée de nom) quand il est `NOUN`, *paucus* quand il est `ADJ` ou `DET`. *opera* « travail » f. sg. ⇒ *opera* ; *opera* n. pl. ⇒ *opus* 1 (LH).
+    - *litterae* « lettre, missive ; lettres » ⇒ *littera* : le Vocabularium n'a qu'une entrée *littera*, donc *littera*. *castra* ⇒ *castra* (entrée propre), *castrum* « fort » est un autre lemme. *copiae* « troupes » ⇒ *copia* (une entrée). *aedes* « maison » ⇒ *aedes* (même entrée). *fines* « territoire » ⇒ *finis*. *pauci* « le petit nombre » ⇒ *paucus* `DET`, malgré l'entrée de nom du Vocabularium, comme tous les pluriels des quantifiants ([SUB-3](../phaenomena/substantiuum.md#regle)). *opera* « travail » f. sg. ⇒ *opera* ; *opera* n. pl. ⇒ *opus* 1 (LH).
 
     Le critère est mécanique : le pluriel est le lemme **si et seulement si** le Vocabularium le publie au pluriel. Les tables du [lexique](lexicon/index.md) le disent pour chaque mot.
 
@@ -19,7 +19,7 @@
 
     **LS-5. Noms en *-ius*, *-ium*.** Le génitif en *-i* (*consili*, *ingeni*) et le vocatif en *-i* (*fili*) ont le lemme en *-ius* / *-ium*.
 
-    **LS-6. Noms issus d'adjectifs ou de participes.** Un adjectif ou un participe employé comme nom est `NOUN` sous un lemme de nom **si et seulement si** le Vocabularium a pour ce sens une entrée de nom ([SUB-1](../phaenomena/substantiuum.md#regle)) : *amicus*, *inimicus*, *vicinus*, *socius*, *familiaris*, *dextera*, *sinistra*, *bonum*, *malum*, *verum*, *factum*, *dictum*, *mandatum*, *legatus*, *praefectus*, *natus* « fils » (*natus* 2), *fera*, *Superi*, *mortalis* 2, *juvenis* 2, *complures* 2. Sinon le mot garde la catégorie et le lemme de l'adjectif ou du verbe (*fortes*, *miseri*, *omnia*, *Romani* ⇒ LR-3).
+    **LS-6. Noms issus d'adjectifs ou de participes.** Un adjectif ou un participe employé comme nom est `NOUN` sous un lemme de nom **si et seulement si** le Vocabularium a pour ce sens une entrée de nom ([SUB-1](../phaenomena/substantiuum.md#regle)) : *amicus*, *inimicus*, *vicinus*, *socius*, *familiaris*, *dextera*, *sinistra*, *bonum*, *malum*, *verum*, *factum*, *dictum*, *mandatum*, *legatus*, *praefectus*, *natus* « fils » (*natus* 2), *fera*, *Superi*, *mortalis* 2, *juvenis* 2, *complures* 2. Sinon le mot garde la catégorie et le lemme de l'adjectif ou du verbe (*fortes*, *miseri*, *Romani* ⇒ LR-3). Les pluriels des quantifiants font exception : *omnes*, *omnia*, *multi*, *pauci*, *pauca*, *nonnulli* ont une entrée de nom, mais sont `DET` sous le singulier ([SUB-3](../phaenomena/substantiuum.md#regle)).
 
     **LS-7. Noms verbaux.** Les noms d'action ou d'agent ont leur propre lemme (*lectio*, *lector*, *auditus*, *cursus*, *motus*). Une forme en *-u* / *-um* est le supin `VERB` sauf dans les cas de [SUP-5](../phaenomena/supinum.md#regle).
 

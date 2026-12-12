@@ -1375,12 +1375,12 @@
 | *aliquam plures* | **aliquam multi** | `L003061` | adjectif pl. 1re cl. | forme (gaffiot) |
 | *aliquandiu* | **aliquamdiu** | `L003064` | adverbe | graphie (gaffiot), graphie (georges) |
 | *aliquavis* | **aliquisvis** | `L003087` | pronom | graphie (georges) |
-| *aliques* | **aliquis** | `L003084` | adjectif | genre-nombre (gaffiot) |
+| *aliques* | **aliquis** | `L003084` | pronom | genre-nombre (gaffiot) |
 | *aliqui* | **aliqui** | `L003077` | adjectif | doublon (ls) |
 | *aliquidquam* | **aliquisquam** | `L003086` | pronom | graphie (ls) |
 | *aliquidvis* | **aliquisvis** | `L003087` | pronom | graphie (georges) |
 | *aliquobi* | **alicubi** | `L003005` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *aliquoi* | **aliquis** | `L003084` | adjectif | forme (gaffiot) |
+| *aliquoi* | **aliquis** | `L003084` | pronom | forme (gaffiot) |
 | *aliquoi* | **aliquo** | `L003088` | adverbe | forme (georges) |
 | *aliquonde* | **alicunde** | `L003008` | adverbe | graphie (gaffiot), graphie (georges) |
 | *aliquotiens* | **aliquoties** | `L003092` | adverbe | graphie (georges) |

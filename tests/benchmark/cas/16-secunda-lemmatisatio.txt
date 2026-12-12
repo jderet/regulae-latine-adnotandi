@@ -1,0 +1,311 @@
+// Seconds cas des règles de lemmatisation qui n'avaient qu'une phrase.
+
+§ lem-01c LEM-1 LX-3
+# note = adverbe : vedette avec j consonantique
+iam jam ADV 2 advmod:tmod @LEM-1:L @LX-3:L
+uenit venio VERB 0 root
+
+§ lx-03b LX-3 LG-2
+# note = i consonne initial devant voyelle ⇒ j
+iustus justus ADJ 0 root @LX-3:L @LG-2:L
+est sum AUX 1 cop
+
+§ lem-02b LEM-2 LV-8
+# note = verbe : première personne du présent ; déponent sous sa forme passive
+hortatur hortor VERB 0 root Voice=Pass @LEM-2:L @LV-8:L
+nos nos PRON 1 obj
+
+§ lem-02c LEM-2 LV-3
+# note = verbe irrégulier : fero
+fert fero VERB 0 root @LEM-2:L
+onus onus NOUN 1 obj
+
+§ lem-07b LEM-7
+# note = adjectif au comparatif : Case, Gender, Number, Degree
+fortior fortis ADJ 0 root Case=Nom|Degree=Cmp|Gender=Masc|Number=Sing @LEM-7:F
+est sum AUX 1 cop Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin @LEM-7:F
+
+§ lj-02b LJ-2 LN-3
+# note = distributif publié au pluriel ; paucus au singulier, quantifiant DET (DET-1, LX-7)
+singulos singuli ADJ 3 amod @LJ-2:L @LN-3:L
+denarios denarius NOUN 4 obj
+dedit do VERB 0 root
+paucis paucus DET 3 obl:arg Case=Dat @LJ-2:L @DET-1:U
+
+§ lj-05b LJ-5 LD-4
+# note = participe au superlatif : ADJ sous son propre lemme
+homo homo NOUN 0 root
+doctissimus doctus ADJ 1 amod Degree=Sup @LJ-5:UL @LD-4:UL
+
+§ la-01b LA-1 LG-6
+# note = adverbe : forme du positif dans la graphie du Vocabularium
+cotidie cottidie ADV 2 advmod:tmod @LA-1:L @LG-6:L
+uenit venio VERB 0 root
+
+§ la-01c LA-1
+setius secus ADV 2 advmod @LA-1:L
+fit fio VERB 0 root
+
+§ la-02c LA-2
+# note = adverbes dérivés : leur propre lemme
+ualde valde ADV 2 advmod @LA-2:L
+fortiter fortiter ADV 3 advmod @LA-2:L
+pugnat pugno VERB 0 root
+
+§ la-06b LA-6
+# note = interrogatifs : quare un mot, lemme quare ; quomodo
+quare quare ADV 2 advmod @LA-6:L
+uenis venio VERB 0 root
+? ? PUNCT 2 punct
+
+§ la-06c LA-6
+quomodo quomodo ADV 2 advmod @LA-6:L
+uales valeo VERB 0 root
+? ? PUNCT 2 punct
+
+§ la-07b LA-7 LA-4
+# note = minime ⇒ parum ; nequaquam
+minime parum ADV 2 advmod @LA-7:L
+placet placeo VERB 0 root
+nequaquam nequaquam ADV 4 advmod @LA-7:L
+uenit venio VERB 2 conj
+
+§ le-02b LE-2 LI-6
+# note = mot hébreu présent dans le Vocabularium : mot latin, lemme alleluja
+alleluia alleluja INTJ 2 discourse @LE-2:UL @LI-6:L
+cantant canto VERB 0 root
+
+§ le-03b LE-3 NP-5
+# note = prénom abrégé : lemme du prénom, Abbr=Yes
+C. Gaius PROPN 3 nsubj Abbr=Yes @LE-3:LF @NP-5:UL
+Iulius Julius PROPN 1 flat:name @LR-4:L
+dixit dico VERB 0 root
+
+§ le-04b LE-4
+# note = abréviation de manuscrit : scs ⇒ sanctus
+scs sanctus ADJ 2 amod Abbr=Yes @LE-4:LF
+Petrus Petrus PROPN 3 nsubj
+uenit venio VERB 0 root
+
+§ le-08b LE-8 EX-8
+# note = mot illisible : lemme _, X, Doute=lacune, dep du prédicat
+Romam Roma PROPN 3 obl:lmod
+[...]it _ X 3 dep _ Doute=lacune @LE-8:ULM @EX-8:HDU
+uenit venio VERB 0 root
+
+§ lg-01b LG-1 LG-3
+# note = graphie hors vedette : équivalence de préfixe ad- / af-
+adtulit affero VERB 0 root @LG-1:L @LG-3:L
+munera munus NOUN 1 obj
+
+§ lg-06c LG-6
+# note = ci / ti devant voyelle
+gracia gratia NOUN 2 nsubj @LG-6:L
+manet maneo VERB 0 root
+
+§ lg-08b LG-8
+# note = quantités de l'édition ignorées
+Rōmam Roma PROPN 2 obl:lmod @LG-8:L
+uēnit venio VERB 0 root @LG-8:L
+
+§ lg-09b LG-9
+# note = faute évidente : lemme du mot juste, Typo=Yes, CorrectForm=
+amicuss amicus NOUN 2 nsubj Typo=Yes CorrectForm=amicus @LG-9:LFM
+uenit venio VERB 0 root
+
+§ lh-04b LH-4
+# note = malum « mal » : même LEMMA que « pomme », le sens choisit l'entrée
+malum malum NOUN 2 obj @LH-4:LU
+fugit fugio VERB 0 root
+
+§ li-01b LI-1
+# note = préposition invariable : sa forme
+erga erga ADP 2 case @LI-1:L
+patrem pater NOUN 3 obl
+pius pius ADJ 0 root
+
+§ ln-02b LN-2
+# note = ordinal : son propre lemme au masculin
+secundo secundus ADJ 2 amod @LN-2:L
+die dies NOUN 3 obl:tmod
+uenit venio VERB 0 root
+
+§ ln-04b LN-4
+# note = adverbe multiplicatif : lemme = forme, ADV, NumType=Mult
+ter ter ADV 2 advmod NumType=Mult @LN-4:ULF
+uenit venio VERB 0 root
+
+§ ln-05b LN-5 NUM-3
+# note = chiffres romains : forme pour lemme, NumForm=Roman, NumValue=
+XII XII NUM 2 nummod NumForm=Roman NumValue=12 @LN-5:ULFM
+milites miles NOUN 3 nsubj
+uenerunt venio VERB 0 root
+
+§ ln-06b LN-6
+# note = nombre composé en un mot : vedette du Vocabularium
+duodeuiginti duodeviginti NUM 2 nummod @LN-6:L
+naues navis NOUN 3 obj
+uidit video VERB 0 root
+
+§ ln-06c LN-6
+# note = nombre composé en deux mots : chaque mot son lemme
+uiginti viginti NUM 3 nummod @LN-6:L
+quinque quinque NUM 1 conj @LN-6:L
+anni annus NOUN 4 nsubj
+transierunt transeo VERB 0 root
+
+§ ln-07b LN-7
+# note = fraction : nom, lemme du Vocabularium
+quadrantem quadrans NOUN 2 obj @LN-7:UL
+soluit solvo VERB 0 root
+
+§ lx-07b LX-7 DET-2
+# note = nemo : lemme du Vocabularium (noté nom), UPOS PRON imposée par la fiche
+nemo nemo PRON 2 nsubj @LX-7:UL
+uenit venio VERB 0 root
+
+§ lx-07c LX-7
+# note = aio : noté participe-adjectif, VERB
+aiunt aio VERB 0 root @LX-7:UL
+
+§ lp-01c LP-1
+# note = relatif au génitif pluriel : qui
+quorum qui PRON 2 nmod @LP-1:L
+pater pater NOUN 3 nsubj
+uenit venio VERB 0 root
+
+§ lp-03b LP-3
+# paire = lp-3
+# note = nostri génitif du pronom « de nous » : nos
+memor memor ADJ 0 root
+nostri nos PRON 1 nmod @LP-3:UL
+est sum AUX 1 cop
+
+§ lp-03c LP-3
+# paire = lp-3
+# note = nostri nominatif pluriel de l'adjectif : noster
+nostri noster DET 2 nsubj @LP-3:UL @POS-4:L
+uenerunt venio VERB 0 root
+
+§ lp-06b LP-6
+# note = quicquid ⇒ quisquis ; quicquam ⇒ quisquam
+quicquid quisquis PRON 2 obj @LP-6:L
+dicit dico VERB 0 root
+nec neque CCONJ 5 cc
+quicquam quisquam PRON 5 obj @LP-6:L
+facit facio VERB 2 conj
+
+§ lp-07b LP-7
+# note = ceteri ⇒ ceterus ; ambo numéral
+ceteri ceterus DET 2 nsubj @LP-7:L
+abierunt abeo VERB 0 root
+ambo ambo NUM 4 nsubj @LP-7:L
+manserunt maneo VERB 2 conj
+
+§ lr-03b LR-3 LD-6
+# note = adjectif de nom propre : majuscule, son lemme, ADJ
+Gallicum Gallicus ADJ 2 amod @LR-3:UL @LD-6:UL
+bellum bellum NOUN 3 obj
+gessit gero VERB 0 root
+
+§ lr-03c LR-3
+# note = Romani employé comme nom : entrée PROPN Romanus du Vocabularium
+Romani Romanus PROPN 2 nsubj @LR-3:UL
+uicerunt vinco VERB 0 root
+
+§ lr-04b LR-4 NP-1
+# note = nom à trois éléments : chaque mot son lemme
+Marcus Marcus PROPN 4 nsubj @LR-4:L
+Tullius Tullius PROPN 1 flat:name @LR-4:L
+Cicero Cicero PROPN 1 flat:name @LR-4:L
+dixit dico VERB 0 root
+
+§ lr-06b LR-6
+# note = nom germanique absent du Vocabularium : forme de citation reconstruite, Doute
+Adalpertus Adalpertus PROPN 2 nsubj _ Doute=lemme_hors_vocabularium @LR-6:LM
+dedit do VERB 0 root
+
+§ seg-03b SEG-3
+# note = prodélision necessest : necesse + st (sum)
+necesse necesse NOUN 0 root @SEG-3:S
+~st sum AUX 1 cop @SEG-3:SL
+
+§ seg-07b SEG-7
+# paire = seg-7
+# note = respublica en un mot : un mot, lemme respublica
+respublica respublica NOUN 2 nsubj @SEG-7:SL
+floret floreo VERB 0 root
+
+§ seg-07c SEG-7
+# paire = seg-7
+# note = ius iurandum en deux mots : jus + juro
+ius jus NOUN 3 obj @SEG-7:SL
+iurandum juro VERB 1 acl VerbForm=Gdv @SEG-7:SL
+seruauit servo VERB 0 root
+
+§ seg-08b SEG-8
+# note = et collé au mot suivant : deux tokens, SpaceAfter=No sur et
+Petrus Petrus PROPN 4 nsubj
+et et CCONJ 3 cc _ SpaceAfter=No|CorrectSpaceAfter=Yes @SEG-8:SLM
+filii filius NOUN 1 conj @SEG-8:SL
+uenerunt venio VERB 0 root
+
+§ ld-01b LD-1 LA-2
+# note = adverbe défini dans l'article du participe : son propre lemme
+absolute absolute ADV 2 advmod @LD-1:L
+loquitur loquor VERB 0 root
+
+§ ld-02b LD-2 LJ-3
+# note = superlatif supplétif : lemme du positif
+optimus bonus ADJ 0 root Degree=Sup @LD-2:L
+est sum AUX 1 cop
+
+§ ld-07b LD-7
+# note = doublon sous-lemme / article : incitatus ADJ
+equus equus NOUN 3 nsubj
+incitatus incitatus ADJ 3 xcomp @LD-7:UL
+currit curro VERB 0 root
+
+§ ls-02b LS-2
+# note = forme masculine d'un nom à deux genres : lemme publié crocum
+crocus crocum NOUN 2 nsubj Gender=Masc @LS-2:L
+floret floreo VERB 0 root
+
+§ ls-05b LS-5
+# note = génitif et vocatif en -i : lemme en -ius / -ium
+fili filius NOUN 3 vocative Case=Voc @LS-5:L
+, , PUNCT 1 punct
+audi audio VERB 0 root Mood=Imp
+consili consilium NOUN 3 obj Case=Gen @LS-5:L
+
+§ ls-07b LS-7
+# note = noms d'action : leur propre lemme
+lectio lectio NOUN 3 nsubj @LS-7:UL
+cursum cursus NOUN 3 obj @LS-7:UL
+impedit impedio VERB 0 root
+
+§ ls-08b LS-8
+# note = diminutif : ocellus ≠ oculus
+ocellos ocellus NOUN 2 obj @LS-8:L
+claudit claudo VERB 0 root
+
+§ ls-09b LS-9 LR-2
+# note = accusatif grec : même lemme, Variant=Greek
+Aenean Aeneas PROPN 2 obj Variant=Greek @LS-9:LF
+uidit video VERB 0 root
+
+§ ls-10b LS-10
+# note = nom indéclinable : mane
+mane mane NOUN 2 obl:tmod @LS-10:L
+uenit venio VERB 0 root
+
+§ lv-09b LV-9
+# note = périphrase : chaque mot garde son lemme
+amaturus amo VERB 0 root VerbForm=Part @LV-9:L
+sum sum AUX 1 aux @LV-9:L
+
+§ lv-09c LV-9 IMP-1
+# note = opus est : opus + sum
+opus opus NOUN 0 root @LV-9:L
+est sum AUX 1 cop @LV-9:L
+abire abeo VERB 1 csubj VerbForm=Inf

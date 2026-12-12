@@ -23,22 +23,24 @@ Le lemme des pronoms et des déterminants est fixé par des listes fermées (LX-
 
     **LP-4. Démonstratifs, anaphoriques, identité.** *hic* (*hice*, *haec*, *hoc*, *huiusce*), *iste*, *ille* (*olle*), *is*, *idem*, *ipse* (*ipsus*, *ipsissimus*), *talis*, *tantus*, *tot* (indéclinable : lemme *tot*), *totidem*. Les formes à particule *-ce*, *-c*, *-met* gardent le lemme du démonstratif : *huiusce* ⇒ *hic*, *eccum*, *eccam*, *eccillum* ⇒ *ecce* (un mot ; le Vocabularium en fait des formes d'*ecce*). Les composés scolastiques écrits en un mot (*egoipse*, *seipsum*, *nosmetipsi*) sont découpés (LT-5) : *se* + *ipse*.
 
-    **LP-5. Relatifs, interrogatifs, indéfinis : pronom ou déterminant.** Le lemme dépend de l'emploi pronominal (`PRON`) ou adjectival (`DET`), selon les entrées distinctes du Vocabularium. C'est l'usage majoritaire des treebanks (*aliqua* `DET` : *aliqui* dans Perseus, ITTB, LLCT et UDante, *aliquis* dans PROIEL seul) :
+    **LP-5. Interrogatif, indéfinis en *qu-*, relatif : un mot, un lemme.** Le lemme est celui du mot, et non de l'emploi ni de la forme ([DET-3](../phaenomena/determinans.md#regle)). La catégorie, elle, suit l'emploi : `PRON` seul, `DET` accordé à un nom.
 
-    | Emploi | `PRON` (seul) | `DET` (avec un nom) |
-    |---|---|---|
-    | relatif | *qui* | *qui* |
-    | interrogatif | *quis* (*quid*) | *qui* (*qui vir?*, *quod facinus?*) |
-    | indéfini après *si*, *nisi*, *ne*, *num* | *quis* (*si quis*, *ne quid*) | *qui* (*si qua res*) |
-    | indéfini | *aliquis* (*aliquid*) | *aliqui* (*aliqua res*, *aliquod tempus*) |
-    | « quelqu'un » | *quisquam*, *quispiam* | *ullus*, *quispiam* |
-    | « chacun » | *quisque* | *quisque* (*unusquisque* ⇒ *unusquisque*) |
-    | « un certain » | *quidam* | *quidam* |
-    | « quiconque » | *quicumque*, *quisquis* | *quicumque* |
-    | « n'importe lequel » | *quivis*, *quilibet* | *quivis*, *quilibet* |
-    | « lequel des deux » | *uter* | *uter* |
+    | Mot | Lemme | `PRON` (seul) | `DET` (avec un nom) |
+    |---|---|---|---|
+    | relatif | *qui* | *qui venit*, *quod dixi* | *quae res*, *quo die* |
+    | interrogatif | *quis* | *quis venit?*, *quid vis?*, *qui vocat?*, *qui sunt?* | *quis homo?*, *qui vir?*, *quod facinus?*, *quae mater?* |
+    | indéfini après *si*, *nisi*, *ne*, *num* | *quis* | *si quis*, *ne quid* | *si qua res*, *ne quis tumultus* |
+    | indéfini « quelque, quelqu'un » | *aliquis* | *aliquis*, *aliquid* | *aliqua res*, *aliquod tempus* |
+    | « quelqu'un » | *quisquam*, *quispiam* | *quisquam*, *quispiam* | *ullus*, *quispiam* (*quodpiam*) |
+    | « chacun » | *quisque* | *quisque* | *quisque* (*unusquisque* ⇒ *unusquisque*) |
+    | « un certain » | *quidam* | *quidam* | *quidam* |
+    | « quiconque » | *quicumque*, *quisquis* | *quisquis* | *quicumque* |
+    | « n'importe lequel » | *quivis*, *quilibet* | *quivis*, *quilibet* | *quivis*, *quilibet* |
+    | « lequel des deux » | *uter* | *uter* | *uter* |
 
-    Les formes communes (*quae*, *quod*, *quo*, *cui*, *quem*…) suivent l'emploi. *quid* adverbe « pourquoi » (`ADV`) ⇒ *quis*. *quod* conjonction (`SCONJ`) et *quod* connecteur (`PART`, *quod si*, [FIX-4](../phaenomena/fixed.md#regle)) ⇒ *quod* 1 (entrée de conjonction). *quo*, *qua*, *quam* adverbes ou conjonctions ont leur propre entrée (LI-3).
+    Les formes communes (*quae*, *quod*, *quo*, *cui*, *quem*…) prennent le lemme du mot : *quis* si elles posent une question ou forment l'indéfini après *si*, *qui* si elles sont relatives. Le trait `PronType` (`Int`, `Ind`, `Rel`) note ce choix. *quid* adverbe « pourquoi » (`ADV`) ⇒ *quis*. *qui* adverbe « comment » (`ADV`, *qui fit ut*) ⇒ *qui* 2. *quod* conjonction (`SCONJ`) et *quod* connecteur (`PART`, *quod si*, [FIX-4](../phaenomena/fixed.md#regle)) ⇒ *quod* 1 (entrée de conjonction). *quo*, *qua*, *quam* adverbes ou conjonctions ont leur propre entrée (LI-3).
+
+    *Fondements.* Pinkster (I, § 3.8) range *quis* et *qui* (*vir*) sous les mêmes pronoms interrogatifs. Il les présente, avec *quid* / *quod* (*facinus*), comme les seules formes qui distinguent l'emploi autonome de l'emploi déterminatif d'un même mot, et il présente de même *aliquis* / *aliqui*. Le choix entre *quis* et *qui* au nominatif masculin est d'ailleurs « en pratique mal distingué » (§ 11.28 : *quis orator* ; § 11.160 : *qui vocat?*). Un lemme par forme dépendrait de cette alternance, un lemme par emploi couperait le mot en deux et le confondrait avec le relatif, que Pinkster traite à part (§ 3.8, ch. 18). Le LASLA, lemmatisé d'après le Forcellini, fait ce choix : *aliqua*, *aliquod* ⇒ *aliquis* (614 occurrences), *qui*, *quae*, *quod* interrogatifs ou indéfinis ⇒ *quis* (2 043), relatifs ⇒ *qui*. C'est aussi la décision d'adnotationes-latinae (« *quid*, *quis* interrogatifs → *quis* ; relatif → *qui* ») et l'usage de CIRCSE.
 
     **LP-6. Formes archaïques et tardives.** *quoi*, *quoius* ⇒ *qui* ; *queis*, *quis* (dat./abl. pl.) ⇒ *qui* ; *quoiquoi* ⇒ *quisquis* ; *quicquid*, *quidquid* ⇒ *quisquis* ; *quicquam*, *quidquam* ⇒ *quisquam* ; *hisce*, *hice* ⇒ *hic* ; *eapse* ⇒ *ipse* (*ea* + *pse*) ; *ollus* ⇒ *ille*.
 
@@ -53,6 +55,6 @@ Le lemme des pronoms et des déterminants est fixé par des listes fermées (LX-
 | *se* | *sui* | *sui* | *se* | *sui* | *sui* | *sui* | *sui* |
 | *nos* | *nos* | *nos* | *nos* | *nos* | *nos* | *ego* | *nos* |
 | *vobis* | *uos* | *tu* | *vos* | *uos* | *uos* | *tu* | *vos* |
-| *aliqua* (DET) | — | *aliqui* | *aliquis* | *aliqui* | *aliqui* | *aliqui* | *aliqui* |
-| *qui* (DET) | — | — | *quis* | — | *qui* | — | *qui* |
+| *aliqua* (DET) | — | *aliqui* | *aliquis* | *aliqui* | *aliqui* | *aliqui* | *aliquis* |
+| *qui* (DET) | — | — | *quis* | — | *qui* | — | *qui* (relatif), *quis* (interrogatif) |
 | *cui* (PRON) | *quis* | *qui* | *qui* | *qui* | *qui* | *qui* | *qui* (relatif), *quis* (interrogatif) |

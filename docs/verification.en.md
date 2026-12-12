@@ -20,7 +20,7 @@ The checker covers tree shape, the relation inventory, closed categories, functi
 | [COP-4](phaenomena/copula.md#rule) | copula or `AUX` other than *sum* |
 | [DET-1](phaenomena/determinans.md#rule) | lemma from the determiner list not `DET` |
 | [DET-2](phaenomena/determinans.md#rule) | lemma from the pronoun list not `PRON` |
-| [DET-3](phaenomena/determinans.md#rule) | determiner *qui* not `DET` |
+| [DET-3](phaenomena/determinans.md#rule) | *qui*, *quis*, *aliquis*: `DET` with no noun, or agreeing with a noun but not `DET`; lemma *aliqui*; interrogative or indefinite *qui* |
 | [DET-5](phaenomena/determinans.md#rule) | `det` on a non-`DET` word, except fixed *nescio* (INT-7) |
 | [EX-8](phaenomena/extra.md#rule) | `dep` on an undamaged word |
 | [FIX-1](phaenomena/fixed.md#rule) | non-contiguous `fixed` |
@@ -31,7 +31,10 @@ The checker covers tree shape, the relation inventory, closed categories, functi
 | [NP-1](phaenomena/nomina.md#rule) | `flat:name` outside `PROPN` |
 | [NUM-1](phaenomena/numeri.md#rule) | `nummod` on a non-`NUM` word |
 | [OBQ-2](phaenomena/obliqui.md#rule) | `iobj` |
-| [PAR-2](phaenomena/particulae.md#rule) | *igitur*, *ergo*, *itaque* as `cc` |
+| [PAR-1](phaenomena/particulae.md#rule) | *ceterum* other than `CCONJ` `cc` |
+| [PAR-2](phaenomena/particulae.md#rule) | *igitur*, *ergo*, *itaque* as `cc`; listed connective not `PART`; *uero* neither `PART` `discourse` nor `ADV` `advmod` |
+| [INT-4](phaenomena/interrogatio.md#rule) | *an* as `cc` but not `CCONJ`, or `CCONJ` outside `cc` |
+| [SUB-3](phaenomena/substantiuum.md#rule) | plural of a quantifier lemmatised as a plural (*omnes*, *pauci*…) |
 | [PRE-1](phaenomena/praepositiones.md#rule) | `ADP` outside `case`, or `case` on a non-`ADP` word |
 | [PTC-1](phaenomena/participium.md#rule) | participle as `amod` |
 | inventory | relation not in the standard (`nsubj:outer`, `flat:gov`, `dislocated:csubj`…) |
@@ -44,31 +47,34 @@ Deviations per 1,000 words, with the raw count in brackets. These figures measur
 
 | Rule | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **18.3 (532)** | **23.2 (677)** | **87.4 (17966)** | **19.9 (8967)** | **42.3 (10266)** | **22.7 (1263)** |
+| **Total** | **20.3 (589)** | **28.2 (824)** | **112.0 (23025)** | **28.4 (12794)** | **48.3 (11700)** | **29.1 (1615)** |
 | AG-3 | 3.9 (112) | — | 0.2 (34) | 0.1 (35) | — | 1.9 (105) |
-| CIR-1 | 0.2 (7) | 0.8 (24) | 1.0 (207) | 0.1 (64) | 0.1 (19) | 0.2 (12) |
-| CO-2 | — | 0.1 (4) | 0.1 (15) | 2.6 (1164) | 1.0 (234) | 0.1 (3) |
+| CIR-1 | 0.2 (7) | 0.8 (24) | 1.0 (207) | 0.1 (32) | 0.0 (9) | 0.2 (11) |
+| CO-2 | — | 0.1 (4) | 0.1 (15) | 2.6 (1164) | 0.7 (163) | 0.1 (3) |
 | COP-1 | — | 0.0 (1) | — | — | — | — |
 | COP-3 | — | — | 0.1 (12) | — | 0.1 (14) | — |
 | COP-4 | — | — | 0.1 (12) | — | 0.1 (14) | — |
-| DET-1 | 1.7 (50) | 8.0 (233) | 57.5 (11821) | 11.0 (4955) | 9.9 (2404) | 5.7 (315) |
-| DET-2 | 0.3 (9) | 1.5 (43) | 0.6 (123) | 0.0 (15) | 0.0 (6) | 0.3 (19) |
-| DET-3 | 0.2 (5) | 0.0 (1) | 0.7 (136) | 0.4 (172) | — | 1.8 (98) |
-| DET-5 | 4.0 (116) | 0.2 (6) | 6.3 (1300) | 0.2 (111) | 23.2 (5622) | 0.6 (34) |
+| DET-1 | 1.7 (50) | 8.0 (233) | 57.6 (11847) | 11.0 (4946) | 9.9 (2404) | 5.7 (315) |
+| DET-2 | 0.3 (9) | 1.4 (42) | 0.2 (44) | 0.0 (15) | 0.0 (6) | 0.3 (18) |
+| DET-3 | 3.3 (97) | 2.3 (66) | 1.9 (388) | 5.0 (2265) | 5.3 (1296) | 3.2 (179) |
+| DET-5 | 0.8 (24) | 0.1 (2) | 6.2 (1270) | 0.2 (86) | 23.2 (5622) | 0.3 (15) |
 | EX-8 | — | — | 0.2 (48) | — | — | — |
 | FIX-1 | — | — | 0.0 (8) | 0.0 (2) | — | — |
 | FOC-2 | 1.1 (31) | 2.3 (67) | 0.0 (1) | 2.5 (1136) | 2.0 (495) | 1.4 (78) |
 | GER-3 | — | — | 1.3 (262) | — | — | — |
+| INT-4 | 1.1 (31) | 0.2 (7) | — | — | — | — |
 | LEM-5 | 5.1 (147) | — | 4.9 (1012) | 1.8 (812) | 0.2 (50) | 0.8 (47) |
 | NEG-1 | 0.0 (1) | — | 13.3 (2735) | 0.2 (77) | — | 0.5 (25) |
 | NP-1 | 0.0 (1) | — | — | — | — | 0.1 (3) |
 | NUM-1 | — | — | — | — | — | 0.0 (1) |
 | OBQ-2 | 0.3 (8) | 0.1 (4) | — | 0.0 (6) | 0.1 (28) | 0.0 (1) |
-| PAR-2 | 0.2 (5) | — | — | 0.1 (27) | — | — |
-| PRE-1 | 0.2 (5) | 0.5 (14) | 0.4 (77) | 0.3 (119) | 2.4 (586) | 0.2 (12) |
+| PAR-1 | 0.2 (7) | 0.3 (9) | — | 0.0 (1) | — | — |
+| PAR-2 | 0.5 (15) | 1.6 (46) | 23.8 (4890) | 4.1 (1826) | 0.9 (227) | 5.2 (291) |
+| PRE-1 | 0.2 (5) | 0.5 (14) | 0.4 (77) | 0.3 (119) | 2.4 (578) | 0.2 (12) |
 | PTC-1 | 0.4 (12) | 7.4 (215) | 0.0 (7) | — | — | — |
-| inventory | 0.7 (20) | 0.2 (5) | 0.7 (153) | 0.6 (255) | 3.3 (792) | 8.6 (476) |
-| function words | 0.1 (3) | 2.1 (60) | 0.0 (3) | 0.0 (17) | 0.0 (2) | 0.6 (34) |
+| SUB-3 | 0.3 (9) | 0.9 (25) | — | — | — | 0.0 (1) |
+| mots-outils | 0.1 (3) | 2.1 (60) | 0.0 (3) | 0.0 (17) | 0.0 (2) | 0.6 (34) |
+| inventaire | 0.7 (20) | 0.2 (5) | 0.7 (153) | 0.6 (255) | 3.3 (792) | 8.6 (476) |
 
 The largest items come from category choices (DET-1: PROIEL and ITTB make *is*, *ille*, *hic* `PRON`) and from relations specific to one treebank (`nsubj:outer`, `flat:gov`). To convert a treebank to the standard, these are the first corrections to automate.
 
@@ -97,7 +103,9 @@ The script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adn
 - an agent without *a/ab*;
 - non-standard subtypes reduced to the base relation;
 - a coordinator as `mark`;
-- determiner *quis*/*aliquis* (`DET` *qui*/*aliqui*);
+- *quis*/*aliquis* by use (`DET` with a noun, `PRON` alone) and *aliqui* ⇒ *aliquis* (DET-3);
+- plurals of quantifiers (SUB-3);
+- *ergo*, *quippe*, *uero*, *ceterum* and coordinating *an* (PAR-1, PAR-2, INT-4);
 - *iam* as `det`;
 - *una*/*simul cum* and *usque* ([FIX-3](phaenomena/fixed.md#rule), [PRE-5](phaenomena/praepositiones.md#rule)).
 
@@ -111,12 +119,12 @@ python3 scripts/convertir.py input.conllu > output.conllu
 
 | Treebank | words corrected | deviations before | deviations after | reduction |
 |---|---|---|---|---|
-| [CIRCSE](normes/circse.md) | 519 | 532 | 19 | 96 % |
-| [Perseus](normes/perseus.md) | 578 | 677 | 99 | 85 % |
-| [PROIEL](normes/proiel-ud.md) | 16426 | 17968 | 468 | 97 % |
-| [ITTB](normes/ittb.md) | 8338 | 8974 | 251 | 97 % |
-| [LLCT](normes/llct.md) | 14914 | 10266 | 144 | 99 % |
-| [UDante](normes/udante.md) | 1156 | 1266 | 98 | 92 % |
+| [CIRCSE](normes/circse.md) | 576 | 589 | 19 | 97 % |
+| [Perseus](normes/perseus.md) | 721 | 824 | 97 | 88 % |
+| [PROIEL](normes/proiel-ud.md) | 21346 | 23025 | 464 | 98 % |
+| [ITTB](normes/ittb.md) | 12050 | 12794 | 478 | 96 % |
+| [LLCT](normes/llct.md) | 16272 | 11700 | 72 | 99 % |
+| [UDante](normes/udante.md) | 1508 | 1615 | 102 | 94 % |
 
 The remaining deviations need review, because fixing them changes the tree structure. They are mainly:
 

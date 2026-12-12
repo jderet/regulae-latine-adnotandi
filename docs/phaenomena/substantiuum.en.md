@@ -9,7 +9,7 @@
 
     **SUB-2.** Otherwise it keeps the category (`ADJ`, `VERB` or `DET`) and the lemma of the adjective or verb. It takes the relation of its function (`nsubj`, `obj`, `obl`…): *fortes fortuna adiuuat*, *mortales*, *omnia*.
 
-    **SUB-3.** Pronominal plurals (*omnia*, *omnes*, *multa*, *pauca*, *cetera*) fall under SUB-2. They are `DET`, under *omnis*, *multus*, *paucus*, *ceterus* ([DET-1](determinans.md#rule)), and never `NOUN`.
+    **SUB-3.** Substantival plurals of the quantifiers of [DET-1](determinans.md#rule) are `DET`, under the lemma of the singular, even when Lewis & Short or the Vocabularium gives them a noun entry (an exception to SUB-1 and to [LS-3](../lemmatisatio/substantiua.md)): *omnes*, *omnia* ⇒ *omnis*; *cuncti*, *cuncta* ⇒ *cunctus*; *multi*, *multa* ⇒ *multus*; *pauci*, *pauca* ⇒ *paucus*; *ceteri*, *cetera* ⇒ *ceterus*; *reliqui* ⇒ *reliquus*; *plerique* ⇒ *plerusque*; *nonnulli* ⇒ *nonnullus*. They are never `NOUN`. Homographs with an unrelated sense keep their own entry: *multa* "fine" (`NOUN`), *ceterum* "besides" (`ADV`).
 
 **Tests.** Open the Lewis & Short article. If a noun entry matches the sense of the passage, apply SUB-1. If there is only the adjective, or if the passage does not have the sense of the noun entry, apply SUB-2. For example, *mala* "bad things" does not match the entry *malum* "misfortune".
 
@@ -18,8 +18,12 @@
 - Pinkster (I, § 3.5) describes the "substantively used" adjective. Its number and case no longer depend on agreement, and its gender refers to sex or to generic reference. It is a use of the adjective, which remains an adjective (although *vicinus* in his example (b) is a lexicalized noun).
 - The standard separates the two cases with an external, checkable criterion: the dictionary entry. A lexicalized noun is `NOUN`; an occasional use stays `ADJ`.
 - CIRCSE, ITTB and LLCT follow the dictionary (86 to 94 % `NOUN`). The rule departs from them only for occasional uses, which it leaves in the adjective's category, as Perseus and PROIEL do.
+- SUB-3 makes an exception to the dictionary criterion for quantifiers:
+    - **Pinkster treats them as quantifiers, not nouns.** In § 11.11 (*Substantival use of quantifiers*), *multi*, *pauci*, *plerique* used as the head of a noun phrase remain quantifiers, and a determiner can modify them: *ex illis paucis* (Fron. Str. 4.6.1). In § 11.157 he treats *omnes*, *omnia*, *cuncti*, *cuncta* likewise, as the substantival use of the "quantifying pronouns" *omnis* and *cunctus*.
+    - **Their noun entry does not mark another word.** The sense it gives ("the few", "all things", "the many") is that of the substantival use itself. SUB-1's criterion aims instead at a change of lexeme (*bonum* "the good", *natus* "son").
+    - **The treebanks are almost unanimous.** These substantival forms are `DET` (`ADJ` or `PRON` in PROIEL) under the singular: *omnia* 1,407 times. `NOUN` appears only in a few dozen Perseus cases (*omnia* 10, *omnes* 7, *multa* 4) and once in CIRCSE (*multi*).
 
-**Compared with adnotationes-latinae.** The rule is the same (decision 11). It adds the sense condition (the passage must have the sense of the noun entry) and the case of pronominal plurals.
+**Compared with adnotationes-latinae.** The rule is the same (decision 11). It adds the sense condition (the passage must have the sense of the noun entry) and the case of the plurals of quantifiers, which decision 16 already classes as `DET`.
 
 ## At a glance
 

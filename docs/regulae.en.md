@@ -13,17 +13,21 @@ The standard aims to give **a single analysis** to every construction, leaving t
 
 ## Departures from the adnotationes-latinae norm
 
-Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on nine validated points: five to follow Pinkster, one to follow UD's Latin page and CIRCSE, one to follow Pinkster and most treebanks, and the last two (validated on 11 December 2026) to follow Pinkster:
+Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on thirteen validated points: five to follow Pinkster, one to follow UD's Latin page and CIRCSE, one to follow Pinkster and most treebanks, two (validated on 11 December 2026) to follow Pinkster, and the last four (validated on 12 December 2026) to follow Pinkster (*On Latin Adverbs*, 1972; *Oxford Latin Syntax*, § 3.22–3.27 and § 24.15):
 
 - **Appositive participle** ([PTC-2](phaenomena/participium.md#rule)): attached to the verb as `advcl:pred`, not to the noun as `acl`.
 - **Bare ablative of a force** and origin after *natus* ([AG-3, AG-4](phaenomena/agens.md#rule)): `obl`, not `obl:agent`.
 - **Complement of an adjective** (*dignus*, *plenus*, *cupidus*) ([OBQ-4](phaenomena/obliqui.md#rule)): `obl:arg`.
-- **Determiner *qui*** ([DET-3](phaenomena/determinans.md#rule)): `DET`, not `PRON`.
+- **Interrogative, indefinite and relative agreeing with a noun** ([DET-3](phaenomena/determinans.md#rule)): `DET`, not `PRON` (*qui uir?*, *quis homo?*, *aliqua res*, *quo die*). The lemma follows the word, as in that standard: *quis*, *aliquis*, relative *qui*.
 - **Object complement** ([OC-2](phaenomena/complementum-obiecti.md#rule)): never `advcl:pred`.
 - **Direct speech with inserted *inquit*** ([OR-1](phaenomena/oratio.md#rule)): the speech depends on the verb as `ccomp:reported`, wherever the verb stands.
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#rule)): `discourse` connectives, not `CCONJ` `cc` (decisions 15 and 38), to follow Pinkster and every treebank but CIRCSE.
 - **Noun agreeing with a pronoun or an unexpressed subject** ([NOM-5](phaenomena/nomen.md#rule), [PRD-1](phaenomena/praedicatiuum.md#rule)): `advcl:pred` or `appos`, not `xcomp`.
 - **Dominant participle** ([PTC-3](phaenomena/participium.md#rule), [GER-2](phaenomena/gerundium-gerundivum.md#rule)): the participle is the head and the noun its `nsubj:pass`, instead of the participle as `acl` of the noun.
+- ***ergo*, *quippe*** ([PAR-2](phaenomena/particulae.md#rule)): `PART` `discourse`, not `ADV`.
+- ***uero*** ([PAR-2](phaenomena/particulae.md#rule)): connective `PART` `discourse`, adverb `ADV` `advmod` (answers, *sed uero*).
+- ***ceterum* "but"** ([PAR-1](phaenomena/particulae.md#rule)): `CCONJ` `cc`, not `ADV` `advmod`.
+- ***an* as a coordinator** ([INT-4](phaenomena/interrogatio.md#rule)): `CCONJ` `cc`, not `PART`.
 
 ### Proposed departures, awaiting validation
 
@@ -42,7 +46,7 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 | Rule | Statement |
 |---|---|
 | [GEN-1](phaenomena/principia.md#rule) | Rule priority. A rule specific to a construction overrides a general rule. A rule on the construction's own page overrides a cross-reference from another page. If two pages still conflict, the rule about the more specific word (a lemma named in the rule) overrides the one about a class. |
-| [GEN-2](phaenomena/principia.md#rule) | Text. The edition's text is annotated as it stands, with its punctuation and sentence division ([EX-7](phaenomena/extra.md#rule)), without correction or completion. A word added by the editor in angle brackets is annotated like any word of the text. A lacuna or a damaged word falls under [EX-8](phaenomena/extra.md#rule). |
+| [GEN-2](phaenomena/principia.md#rule) | Text. The edition's text is annotated as it stands, with its punctuation and sentence division ([EX-7](phaenomena/extra.md#rule)), without correction or completion. A word added by the editor in angle brackets is annotated like any word of the text. A lacuna or a damaged word falls under [EX-8](phaenomena/extra.md#rule). Words wrongly run together are split into tokens, without changing the text ([LT-8](lemmatisatio/segmentatio.md#regles)). |
 | [GEN-3](phaenomena/principia.md#rule) | Reading. When the text allows several analyses with different meanings (genuine ambiguity, not the annotator's hesitation), follow the corpus's reference translation. If there is none, choose the reading given by the standard commentaries. Otherwise apply GEN-4 to GEN-7. Mark the case with `Doubt=Yes` in MISC (adnotationes-latinae's `NOTE doute`). The tree so chosen is the reference tree, and each other reading is kept as an alternative tree in a companion file ([AMB-1 to AMB-7](phaenomena/ambiguitas.md#rule)). |
 | [GEN-4](phaenomena/principia.md#rule) | Attachment. When a dependent can attach to two heads without changing the meaning (for instance an adjunct between a main clause and an infinitive), attach it to the lower head in the tree, i.e. the subordinate verb. For a dependent shared by conjuncts, [CO-4](phaenomena/coordinatio.md#rule) applies. Between two heads at the same level, take the nearer in linear order; if they are equally near, the one on the left. |
 | [GEN-5](phaenomena/principia.md#rule) | Argument or adjunct. A complement is an argument (`obj`, `obl:arg`, `ccomp`, `xcomp`) only if the test of the relevant page is positive ([OBQ-1](phaenomena/obliqui.md#rule), [UT-1](phaenomena/ut-completiva.md#rule), [ACI-2](phaenomena/accusativus-cum-infinitivo.md#rule)). In case of doubt, it is an adjunct: `obl`, `advcl`, `advmod`. |
@@ -185,7 +189,7 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 |---|---|
 | [SUB-1](phaenomena/substantiuum.md#rule) | An adjective or participle used as a noun is `NOUN`, under the noun's lemma, if Lewis & Short has a noun entry for that sense. A bare cross-reference is enough (*mălum, i, v. malus*). Examples: *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* "son", *amicus*, *uicinus*, *superi*. |
 | [SUB-2](phaenomena/substantiuum.md#rule) | Otherwise it keeps the category (`ADJ`, `VERB` or `DET`) and the lemma of the adjective or verb. It takes the relation of its function (`nsubj`, `obj`, `obl`…): *fortes fortuna adiuuat*, *mortales*, *omnia*. |
-| [SUB-3](phaenomena/substantiuum.md#rule) | Pronominal plurals (*omnia*, *omnes*, *multa*, *pauca*, *cetera*) fall under SUB-2. They are `DET`, under *omnis*, *multus*, *paucus*, *ceterus* ([DET-1](phaenomena/determinans.md#rule)), and never `NOUN`. |
+| [SUB-3](phaenomena/substantiuum.md#rule) | Substantival plurals of the quantifiers of [DET-1](phaenomena/determinans.md#rule) are `DET`, under the lemma of the singular, even when Lewis & Short or the Vocabularium gives them a noun entry (an exception to SUB-1 and to [LS-3](lemmatisatio/substantiua.md)): *omnes*, *omnia* ⇒ *omnis*; *cuncti*, *cuncta* ⇒ *cunctus*; *multi*, *multa* ⇒ *multus*; *pauci*, *pauca* ⇒ *paucus*; *ceteri*, *cetera* ⇒ *ceterus*; *reliqui* ⇒ *reliquus*; *plerique* ⇒ *plerusque*; *nonnulli* ⇒ *nonnullus*. They are never `NOUN`. Homographs with an unrelated sense keep their own entry: *multa* "fine" (`NOUN`), *ceterum* "besides" (`ADV`). |
 
 ### [Possessive genitive: *eius*, *illius*](phaenomena/possessiuus.md#rule)
 
@@ -242,8 +246,8 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 | Rule | Statement |
 |---|---|
 | [DET-1](phaenomena/determinans.md#rule) | The category depends on the lemma, not on the use. Lexemes that can stand alone or go with a noun are `DET` in both uses: |
-| [DET-2](phaenomena/determinans.md#rule) | Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *quis* / *quid* (interrogative and indefinite), *aliquis* / *aliquid*, *quisquam* / *quicquam*, *nemo*, *nihil*, *quispiam*. |
-| [DET-3](phaenomena/determinans.md#rule) | *qui* is `PRON` as a relative pronoun. It is `DET` as a relative or interrogative determiner agreeing with a noun (*quae res*, *quo die*, *qui uir?*, *quod facinus?*), under the lemma *qui*. |
+| [DET-2](phaenomena/determinans.md#rule) | Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *quisquam* / *quicquam* (its determiner is *ullus*), *nemo*, *nihil*. |
+| [DET-3](phaenomena/determinans.md#rule) | The interrogative, the *qu-* indefinites and the relative. The paradigm of these words contrasts an independent form with a determiner form: *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*. They are annotated as follows: |
 | [DET-4](phaenomena/determinans.md#rule) | *unus* is `NUM` (`NumType=Card`), and `nummod` with a noun, whatever its sense ("one", "alone"). |
 | [DET-5](phaenomena/determinans.md#rule) | Relations: |
 
@@ -278,8 +282,8 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 |---|---|
 | [INT-1](phaenomena/interrogatio.md#rule) | A direct question has no structure of its own. Its root is the predicate, as in a declarative sentence. An interrogative pronoun or determiner (*quis*, *quid*, *qui*, *uter*, *qualis*, *quantus*, *quot*) keeps its function in the sentence: `nsubj`, `obj`, `obl`, `det`, `nmod`… An interrogative adverb is `ADV`: |
 | [INT-2](phaenomena/interrogatio.md#rule) | The enclitic *-ne* is a token separate from its host, within a multiword token (*potesne* → *potes* + *ne*), like *-que* ([CO-3](phaenomena/coordinatio.md#rule)). Its lemma is *ne*, it is `PART`, and it depends on the predicate of its clause, not on its host. It is `discourse` in a direct question and `mark` in an indirect question (INT-5). |
-| [INT-3](phaenomena/interrogatio.md#rule) | The question particles *num*, *nonne*, *numquid*, *ecquid*, *utrum* and *an* are `PART`, whatever their use. They depend on the predicate of the clause they question: |
-| [INT-4](phaenomena/interrogatio.md#rule) | In an alternative question (*utrum… an…*, *-ne… an…*, *… an…*), the second member is `conj` of the first ([CO-1](phaenomena/coordinatio.md#rule)), and *an* is its `cc`. *utrum* or *-ne* in the first member stays `discourse` or `mark` of that member. *an* is `discourse` (or `mark`) only when it opens a simple question, with no first member in the same sentence (*an amas?*). |
+| [INT-3](phaenomena/interrogatio.md#rule) | The question particles *num*, *nonne*, *numquid*, *ecquid*, *utrum* and *an* are `PART`. Only *an* linking two members is a coordinator, `CCONJ` (INT-4). They depend on the predicate of the clause they question: |
+| [INT-4](phaenomena/interrogatio.md#rule) | In an alternative question (*utrum… an…*, *-ne… an…*, *… an…*), the second member is `conj` of the first ([CO-1](phaenomena/coordinatio.md#rule)), and *an* is its coordinator, `CCONJ` `cc`. The same holds for *an* "or" between two terms outside a question (*duobus an tribus mensibus*). *utrum* or *-ne* in the first member stays `discourse` or `mark` of that member. *an* is the particle `PART` `discourse` (or `mark`) only when it opens a simple question, with no first member in the same sentence (*an amas?*). |
 | [INT-5](phaenomena/interrogatio.md#rule) | An indirect question is `ccomp` of the verb that governs it. It is `csubj` when it is the subject (*incertum est utrum…*), and `csubj:pass` after a passive verb (*quaeritur utrum…*). |
 | [INT-6](phaenomena/interrogatio.md#rule) | Interrogative *si* (*quaero si*, *exspecto si*, *uide si*) and the non-enclitic *ne* of "pseudo-questions" (*uide ne*) are `SCONJ` `mark`, as elsewhere. Only the relation of their clause changes: `ccomp`, not `advcl`. |
 | [INT-7](phaenomena/interrogatio.md#rule) | Some expressions are used as indefinites: *nescio quis*, *nescio quid*, *nescio qui* + noun, *nescio quomodo*, *nescio an*. When such an expression is a constituent of another clause and has no verb of its own (*grande nescio quid parat*, *nescio qua dulcedine*), it is fixed. |
@@ -304,12 +308,13 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 
 | Rule | Statement |
 |---|---|
-| [PAR-1](phaenomena/particulae.md#rule) | Coordinators keep their analysis when they link two sentences: *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* ("but"). They are `CCONJ` and depend as `cc` on the predicate of the clause they introduce ([CO-2](phaenomena/coordinatio.md#rule)). At the start of a sentence, that predicate is the root. |
-| [PAR-2](phaenomena/particulae.md#rule) | Connectives and interactional particles depend as `discourse` (PAR-3): |
+| [PAR-1](phaenomena/particulae.md#rule) | Coordinators keep their analysis when they link two sentences: *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* and *ceterum* ("but", "for the rest"). They are `CCONJ` and depend as `cc` on the predicate of the clause they introduce ([CO-2](phaenomena/coordinatio.md#rule)). At the start of a sentence, that predicate is the root. |
+| [PAR-2](phaenomena/particulae.md#rule) | Connectives and interactional particles are `PART` and depend as `discourse` (PAR-3): *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, and connective *uero*. They are never `cc` or `advmod`. *uerum* "but" is a coordinator (PAR-1). Three words also have another use: |
 | [PAR-3](phaenomena/particulae.md#rule) | A sentence connective depends on the predicate of the sentence it links to the previous one, that is, the main predicate. This holds even when it is written in second position inside an initial subordinate clause or inside a constituent (*cum autem uenisset*, *si enim*, *in eo autem*). Other placements: |
-| [PAR-4](phaenomena/particulae.md#rule) | Linking adverbs are `ADV` `advmod` of the predicate: *tamen*, *ceterum*, *contra*, *nihilominus*, *porro*, *praeterea*, *proinde*, *item*, *itidem*, *ideo*, *idcirco*, *propterea*, *ita*, *sic*. So are adverbs of attitude: *certe*, *profecto*, *sane*, *scilicet* "naturally", *uidelicet*, *fortasse*, *forsitan*, *immo*. Adverbs of time and place follow [LT-3](phaenomena/loca-tempora.md#rule) (*tum*, *deinde*, *postea*: `advmod:tmod`). |
+| [PAR-4](phaenomena/particulae.md#rule) | Linking adverbs are `ADV` `advmod` of the predicate: *tamen*, *contra*, *nihilominus*, *porro*, *praeterea*, *proinde*, *item*, *itidem*, *ideo*, *idcirco*, *propterea*, *ita*, *sic*. So are adverbs of attitude: *certe*, *profecto*, *sane*, *scilicet* "naturally", *uidelicet*, *fortasse*, *forsitan*, *immo*. Adverbs of time and place follow [LT-3](phaenomena/loca-tempora.md#rule) (*tum*, *deinde*, *postea*: `advmod:tmod`). |
 | [PAR-5](phaenomena/particulae.md#rule) | A restatement introduced by *id est*, *hoc est*, *scilicet*, *uidelicet* or *nempe* ("that is", "namely") depends on what it restates: as `appos` if it is nominal, as `parataxis` if it is a clause. The marker depends on the restatement: |
 | [PAR-6](phaenomena/particulae.md#rule) | When a sentence has several particles (*sed tamen*, *at enim*, *et quidem*, *nam et*), each gets its own analysis, and all depend on the same predicate. They do not depend on one another. |
+| [PAR-7](phaenomena/particulae.md#rule) | Particles (`PART`). An invariable word that is neither a preposition (`ADP`), nor a coordinator (`CCONJ`), nor a subordinator (`SCONJ`), nor an interjection (`INTJ`) is `PART` if it is not part of the content of its clause: it has a fixed place (first, second, or right after its scope), it never hosts an enclitic (*-ne*, *-que*), it never forms an answer on its own, and it can be neither negated nor questioned. Otherwise it is `ADV` (*tamen*, *contra*, *ideo*, *certe*, *profecto*, *etiam*, *solum*). This rule adds no word beyond the closed lists of the pages, which are, for the whole standard: |
 
 ### [Prepositions](phaenomena/praepositiones.md#rule)
 

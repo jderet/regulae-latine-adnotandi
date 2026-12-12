@@ -131,11 +131,11 @@ FERMES = {  # LP, LI : lemmes normalisés (clé → lemme publié)
     "ego": "ego", "nos": "nos", "tu": "tu", "uos": "vos",
     "namque": "namque", "itaque": "itaque", "etenim": "etenim",
 }
-PRONOMS_DET = {  # LP-5 : déterminant → lemme adjectival ; pronom → lemme pronominal
-    ("aliquis", "DET"): "aliqui", ("aliqui", "PRON"): "aliquis",
+PRONOMS_DET = {  # LP-5 : un mot, un lemme (aliqua, aliquod ⇒ aliquis ; quid adverbe ⇒ quis)
+    ("aliqui", "DET"): "aliquis", ("aliqui", "PRON"): "aliquis", ("aliquis", "DET"): "aliquis",
     ("nostri", "PRON"): "nos", ("vestri", "PRON"): "vos", ("uestri", "PRON"): "vos",
     ("milia", "NUM"): "mille", ("millia", "NUM"): "mille", ("milia", "NOUN"): "mille",
-    ("quis", "DET"): "qui", ("quid", "ADV"): "quis", ("quis", "ADV"): "quis",
+    ("quis", "DET"): "quis", ("quid", "ADV"): "quis", ("quis", "ADV"): "quis",
 }
 GROUPES = {
     "NOUN": "N", "PROPN": "N",
@@ -328,7 +328,7 @@ def normatif(V, lemme, forme, upos, genre=None):
         return forme, "", "LN-5"
     if (k, upos) in PRONOMS_DET or (kf, upos) in PRONOMS_DET:
         lem = PRONOMS_DET.get((kf, upos)) or PRONOMS_DET[(k, upos)]
-        i = V.chercher(lem, "ADJ" if upos == "DET" else "PRON")
+        i = V.chercher(lem, "PRON" if lem in ("aliquis", "quis") else ("ADJ" if upos == "DET" else "PRON"))
         return lem, i or "", "LP-5"
     if g == "I" and (kf in DEGRES_ADV or k in DEGRES_ADV):
         lem = DEGRES_ADV.get(kf) or DEGRES_ADV[k]

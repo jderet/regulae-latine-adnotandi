@@ -1,4 +1,4 @@
-251 entrées.
+252 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -139,7 +139,7 @@
 | **questus** | NOUN | `L059158` | 6 | questus 5 | questus 1 |  |  |  |  |
 | **qui** | ADJ | `L059160` | 1 |  | qui 1 |  |  |  |  |
 | **qui** | ADV | `L059161` | 8 |  | qui 3 | qui 2 | qui 3 |  |  |
-| **qui** | DET | `L059160` | 1246 | quis 2 | qui 56 | quis 59, qui 10 |  | qui 1116 | qui 3 |
+| **qui** | DET | `L059160` | 1171 |  | qui 42 | qui 10 |  | qui 1116 | qui 3 |
 | **qui** | PRON | `L059160` | 23317 | qui 367 | qui 442 | qui 5949 | qui 11976 | qui 3059 | qui 1524 |
 | **qui** | SCONJ | `L059161` | 7 |  | qui 1 |  | qui 6 |  |  |
 | **quia** | ADP | `L059162` | 1 |  |  |  | quia 1 |  |  |
@@ -196,6 +196,7 @@
 | **Quiricus** (LX-8, hors Vocabularium) | PROPN | — | 35 |  |  |  |  | Quiricus 35 |  |
 | **Quiris** | PROPN | `L059351` | 2 |  | Quiris 2 |  |  |  |  |
 | **quis** | ADV | `L059360,L059361` | 106 | quis 59, quid 5 | quid 8, Quid 5 |  |  |  | quid 29 |
+| **quis** | DET | `L059360,L059361` | 75 | quis 2 | qui 14 | quis 59 |  |  |  |
 | **quis** | PRON | `L059360,L059361` | 1880 | quis 197 | quis 99 | quis 1054 | quis 366 | quis 57 | quis 107 |
 | **quisnam** | PRON | `L059363` | 20 |  | quisnam 3 | quisnam 17 |  |  |  |
 | **quispiam** | DET | `L059364` | 2 |  |  | quispiam 1 |  |  | quispiam 1 |

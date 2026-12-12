@@ -90,7 +90,7 @@ Dans ces exercices, **tape le lemme** : la graphie compte. Le texte des phrases 
     {
       titre: 'Pronoms, adverbes, mots invariables',
       lecon: `- **Personnels** (LP-2) : *mihi*, *me* → *ego* ; *tibi*, *te* → *tu* ; *nobis* → ***nos*** ; *uobis* → ***vos*** (lemmes distincts de *ego* et *tu*) ; *se*, *sibi*, *sese* → ***sui***.
-- **Relatif** → *qui* ; **interrogatif** seul → *quis* ; avec un nom → *qui* ; indéfini seul *aliquis*, avec un nom *aliqui* (LP-5). *quicquam* → *quisquam*, *quidquid* → *quisquis* (LP-6).
+- **Relatif** → *qui* ; **interrogatif** et indéfini après *si* → *quis*, seul ou avec un nom (*quis homo ?*, *qui uir ?*) ; indéfini *aliquis*, seul ou avec un nom (*aliqua res*) (LP-5). *quicquam* → *quisquam*, *quidquid* → *quisquis* (LP-6).
 - *nil* → *nihil* ; *ac* → *atque* ; *nec* → *neque* ; *e* → *ex* ; *a*, *abs* → *ab* ; *seu* → *sive* (LEM-5, LI-2).
 - **Adverbes** : un adverbe dérivé a son lemme, jamais celui de l'adjectif (*fortiter*, *bene*) (LA-2). Ses degrés ont le lemme de l'adverbe au positif : *magis*, *maxime* → *magnopere* ; *melius*, *optime* → *bene* ; *minus*, *minime* → *parum* ; *diutius* → *diu* ; *fortius* → *fortiter* (LA-4). Gardent le leur : *potius*, *prius*.
 - *itaque*, *namque*, *quoque* sont un seul mot, avec leur lemme (LI-4).`,

@@ -1,4 +1,4 @@
-526 lemmes.
+524 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -184,8 +184,6 @@
 | **alienus** | 2 | `L003025` | NOUN | nom m. 2e décl. | aliēnus, ī, m. | étranger |
 | **alimentarius** | 1 | `L003032` | ADJ | adjectif 1re cl. | alimentārius, a, um | relatif aux aliments ; alimentaire |
 | **alimentarius** | 2 | `L003033` | NOUN | nom m. 2e décl. | alimentārius, ī, m. | bénéficiaire d'une pension alimentaire par testament |
-| **aliqui** | 1 | `L003077` | ADJ | adjectif | aliquī, aliqua, aliquod | quelque ; quelconque |
-| **aliqui** | 2 | `L003078` | ADV | adverbe | aliqui | de quelque façon |
 | **allapsus** | 1 | `L003122` | ADJ | participe adj. 1re cl. | allapsus, a, um | venu en glissant |
 | **allapsus** | 2 | `L003123` | NOUN | nom m. 4e décl. | allapsus, ūs, m. | approche en glissant ; arrivée |
 | **allector** | 1 | `L003133` | NOUN | nom m. 3e décl. | allector, ōris, m. | séducteur ; appât |

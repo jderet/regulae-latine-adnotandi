@@ -40,7 +40,7 @@ plus multum ADV 7 advmod @LA-4:L
 Caesar Caesar PROPN 7 nsubj
 Gallis Gallus PROPN 7 obl:arg Case=Dat
 quam quam SCONJ 5 mark
-Pompeius Pompeius PROPN 7 advcl:cmp @CMP-3 @CMP-5
+Pompeius Pompejus PROPN 7 advcl:cmp @CMP-3 @CMP-5
 Hispanis Hispanus PROPN 5 orphan @CMP-3
 credebat credo VERB 0 root
 
@@ -290,11 +290,11 @@ uicerunt vinco VERB 0 root
 plerique plerusque DET 2 nsubj @DET-1:U @LJ-1:L
 fugerunt fugio VERB 0 root
 
-§ det-01h DET-1 COP-1
-# note = quisque et aliqui accordés : DET ; datif de possession prédicat
+§ det-01h DET-1 DET-3 COP-1
+# note = quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat
 cuique quisque DET 2 det @DET-1:U
 homini homo NOUN 0 root Case=Dat @COP-1
-aliqua aliqui DET 4 det @DET-1:U @LP-5:L
+aliqua aliquis DET 4 det @DET-3:UL @LP-5:L
 uirtus virtus NOUN 2 nsubj
 est sum AUX 2 cop
 
@@ -310,18 +310,40 @@ credo credo VERB 0 root
 nihil nihil PRON 2 obj PronType=Neg @DET-2:U @NEG-6:UF
 uidit video VERB 0 root
 
-§ det-02c DET-2 LP-5
+§ det-02c DET-3 LP-5
 # note = aliquis employé seul : PRON
-aliquis aliquis PRON 2 nsubj @DET-2:UL @LP-5:UL
+aliquis aliquis PRON 2 nsubj @DET-3:UL @LP-5:UL
 uenit venio VERB 0 root
 
 § det-03 DET-3 INT-1
-# note = qui interrogatif accordé à un nom : DET det, lemme qui
-quae qui DET 2 det @DET-3:HDUL @INT-1
+# note = interrogatif accordé à un nom : DET det, lemme quis
+quae quis DET 2 det @DET-3:HDUL @INT-1
 res res NOUN 4 nsubj
 te tu PRON 4 obj
 mouet moveo VERB 0 root
 ? ? PUNCT 4 punct @EX-6
+
+§ det-03b DET-3 LP-5
+# paire = det-3-quis
+# note = quis accordé à un nom : même analyse que qui uir (DET, lemme quis)
+quis quis DET 2 det @DET-3:HDUL @LP-5:L
+homo homo NOUN 3 nsubj
+uenit venio VERB 0 root
+? ? PUNCT 3 punct
+
+§ det-03c DET-3 LP-5
+# paire = det-3-quis
+# note = qui interrogatif accordé à un nom : DET, lemme quis
+qui quis DET 2 det @DET-3:HDUL @LP-5:L
+uir vir NOUN 3 nsubj
+uenit venio VERB 0 root
+? ? PUNCT 3 punct
+
+§ det-03d DET-3 LP-5
+# note = qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis
+qui quis PRON 2 nsubj @DET-3:HDUL @LP-5:L
+uocat voco VERB 0 root
+? ? PUNCT 2 punct
 
 § det-04 DET-4 NUM-1
 # note = unus : NUM, nummod

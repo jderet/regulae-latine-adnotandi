@@ -86,6 +86,7 @@ plugins:
             Liste des tests: List of tests
             État de l'art: State of the art
             Lemmatisation: Lemmatisation
+            Pistes supplémentaires: Further directions
 
 nav:
   - Accueil: index.md
@@ -181,4 +182,5 @@ nav:
       - benchmark.md
       - Liste des tests: tests.md
   - État de l'art: status-quaestionis.md
+  - Pistes supplémentaires: pistes.md
   - Méthode: methode.md

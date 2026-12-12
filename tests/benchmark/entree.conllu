@@ -1115,6 +1115,16 @@
 1	ceteri	_	_	_	_	_	_	_	_
 2	fugerunt	_	_	_	_	_	_	_	_
 
+# sent_id = sub-03d
+# text = pauci restiterunt
+1	pauci	_	_	_	_	_	_	_	_
+2	restiterunt	_	_	_	_	_	_	_	_
+
+# sent_id = sub-03e
+# text = omnes uenerunt
+1	omnes	_	_	_	_	_	_	_	_
+2	uenerunt	_	_	_	_	_	_	_	_
+
 # sent_id = pos-01
 # text = pater eius uenit
 1	pater	_	_	_	_	_	_	_	_
@@ -1464,6 +1474,26 @@
 3	te	_	_	_	_	_	_	_	_
 4	mouet	_	_	_	_	_	_	_	_
 5	?	_	_	_	_	_	_	_	_
+
+# sent_id = det-03b
+# text = quis homo uenit?
+1	quis	_	_	_	_	_	_	_	_
+2	homo	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+4	?	_	_	_	_	_	_	_	_
+
+# sent_id = det-03c
+# text = qui uir uenit?
+1	qui	_	_	_	_	_	_	_	_
+2	uir	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+4	?	_	_	_	_	_	_	_	_
+
+# sent_id = det-03d
+# text = qui uocat?
+1	qui	_	_	_	_	_	_	_	_
+2	uocat	_	_	_	_	_	_	_	_
+3	?	_	_	_	_	_	_	_	_
 
 # sent_id = det-04
 # text = unus homo uenit
@@ -1993,6 +2023,31 @@
 1	Caesar	_	_	_	_	_	_	_	_
 2	uero	_	_	_	_	_	_	_	_
 3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = par-02g
+# text = sed uero Caesar uenit
+1	sed	_	_	_	_	_	_	_	_
+2	uero	_	_	_	_	_	_	_	_
+3	Caesar	_	_	_	_	_	_	_	_
+4	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = par-02h
+# text = quippe omnes didicimus
+1	quippe	_	_	_	_	_	_	_	_
+2	omnes	_	_	_	_	_	_	_	_
+3	didicimus	_	_	_	_	_	_	_	_
+
+# sent_id = par-01c
+# text = ceterum uos considerate
+1	ceterum	_	_	_	_	_	_	_	_
+2	uos	_	_	_	_	_	_	_	_
+3	considerate	_	_	_	_	_	_	_	_
+
+# sent_id = int-04s
+# text = an amas?
+1	an	_	_	_	_	_	_	_	_
+2	amas	_	_	_	_	_	_	_	_
+3	?	_	_	_	_	_	_	_	_
 
 # sent_id = par-02f
 # text = hic enim uenit
@@ -3602,3 +3657,856 @@
 # sent_id = amb-05
 # text = populum
 1	populum	_	_	_	_	_	_	_	_
+
+# sent_id = gen-02b
+# text = pater < meus > uenit
+1	pater	_	_	_	_	_	_	_	_
+2	<	_	_	_	_	_	_	_	_
+3	meus	_	_	_	_	_	_	_	_
+4	>	_	_	_	_	_	_	_	_
+5	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = gen-05b
+# text = gladio pugnat
+1	gladio	_	_	_	_	_	_	_	_
+2	pugnat	_	_	_	_	_	_	_	_
+
+# sent_id = gen-05c
+# text = hasta utitur
+1	hasta	_	_	_	_	_	_	_	_
+2	utitur	_	_	_	_	_	_	_	_
+
+# sent_id = gen-06b
+# text = magna cum cura scripsit
+1	magna	_	_	_	_	_	_	_	_
+2	cum	_	_	_	_	_	_	_	_
+3	cura	_	_	_	_	_	_	_	_
+4	scripsit	_	_	_	_	_	_	_	_
+
+# sent_id = gen-07b
+# text = pater est maior quam filius
+1	pater	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+3	maior	_	_	_	_	_	_	_	_
+4	quam	_	_	_	_	_	_	_	_
+5	filius	_	_	_	_	_	_	_	_
+
+# sent_id = gen-08b
+# text = ante uenit
+1	ante	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = gen-09c
+# text = librum Marcus legit
+1	librum	_	_	_	_	_	_	_	_
+2	Marcus	_	_	_	_	_	_	_	_
+3	legit	_	_	_	_	_	_	_	_
+
+# sent_id = abs-03b
+# text = cognito quod aberat, redierunt
+1	cognito	_	_	_	_	_	_	_	_
+2	quod	_	_	_	_	_	_	_	_
+3	aberat	_	_	_	_	_	_	_	_
+4	,	_	_	_	_	_	_	_	_
+5	redierunt	_	_	_	_	_	_	_	_
+
+# sent_id = abs-05b
+# text = qua re audita fugerunt
+1	qua	_	_	_	_	_	_	_	_
+2	re	_	_	_	_	_	_	_	_
+3	audita	_	_	_	_	_	_	_	_
+4	fugerunt	_	_	_	_	_	_	_	_
+
+# sent_id = aci-05b
+# text = ego illum sequi
+1	ego	_	_	_	_	_	_	_	_
+2	illum	_	_	_	_	_	_	_	_
+3	sequi	_	_	_	_	_	_	_	_
+
+# sent_id = ger-05b
+# text = eundum est
+1	eundum	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+
+# sent_id = co-07b
+# text = ueteranos tueri debeo, sed eos quibus sanitas est
+1	ueteranos	_	_	_	_	_	_	_	_
+2	tueri	_	_	_	_	_	_	_	_
+3	debeo	_	_	_	_	_	_	_	_
+4	,	_	_	_	_	_	_	_	_
+5	sed	_	_	_	_	_	_	_	_
+6	eos	_	_	_	_	_	_	_	_
+7	quibus	_	_	_	_	_	_	_	_
+8	sanitas	_	_	_	_	_	_	_	_
+9	est	_	_	_	_	_	_	_	_
+
+# sent_id = sv-02b
+# text = Marcus uenit, Petrus Romam
+1	Marcus	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+3	,	_	_	_	_	_	_	_	_
+4	Petrus	_	_	_	_	_	_	_	_
+5	Romam	_	_	_	_	_	_	_	_
+
+# sent_id = ell-02b
+# text = alii Romam profecti sunt, alii Athenas
+1	alii	_	_	_	_	_	_	_	_
+2	Romam	_	_	_	_	_	_	_	_
+3	profecti	_	_	_	_	_	_	_	_
+4	sunt	_	_	_	_	_	_	_	_
+5	,	_	_	_	_	_	_	_	_
+6	alii	_	_	_	_	_	_	_	_
+7	Athenas	_	_	_	_	_	_	_	_
+
+# sent_id = ell-03b
+# text = Romam
+1	Romam	_	_	_	_	_	_	_	_
+
+# sent_id = ell-04b
+# text = Caesar consul, Pompeius praetor
+1	Caesar	_	_	_	_	_	_	_	_
+2	consul	_	_	_	_	_	_	_	_
+3	,	_	_	_	_	_	_	_	_
+4	Pompeius	_	_	_	_	_	_	_	_
+5	praetor	_	_	_	_	_	_	_	_
+
+# sent_id = obq-02b
+# text = litteras amico misit
+1	litteras	_	_	_	_	_	_	_	_
+2	amico	_	_	_	_	_	_	_	_
+3	misit	_	_	_	_	_	_	_	_
+
+# sent_id = ptc-01b
+# text = mulier flens abiit
+1	mulier	_	_	_	_	_	_	_	_
+2	flens	_	_	_	_	_	_	_	_
+3	abiit	_	_	_	_	_	_	_	_
+
+# sent_id = prd-03b
+# text = eum sapientem iudico
+1	eum	_	_	_	_	_	_	_	_
+2	sapientem	_	_	_	_	_	_	_	_
+3	iudico	_	_	_	_	_	_	_	_
+
+# sent_id = pos-01b
+# text = patrimonium illius
+1	patrimonium	_	_	_	_	_	_	_	_
+2	illius	_	_	_	_	_	_	_	_
+
+# sent_id = pos-03b
+# text = eius belli causa patet
+1	eius	_	_	_	_	_	_	_	_
+2	belli	_	_	_	_	_	_	_	_
+3	causa	_	_	_	_	_	_	_	_
+4	patet	_	_	_	_	_	_	_	_
+
+# sent_id = pos-03c
+# text = causa eius patet
+1	causa	_	_	_	_	_	_	_	_
+2	eius	_	_	_	_	_	_	_	_
+3	patet	_	_	_	_	_	_	_	_
+
+# sent_id = pos-04b
+# text = meis placet
+1	meis	_	_	_	_	_	_	_	_
+2	placet	_	_	_	_	_	_	_	_
+
+# sent_id = cmp-04b
+# text = luce clarius lucet
+1	luce	_	_	_	_	_	_	_	_
+2	clarius	_	_	_	_	_	_	_	_
+3	lucet	_	_	_	_	_	_	_	_
+
+# sent_id = oc-02b
+# text = se fortem praestitit
+1	se	_	_	_	_	_	_	_	_
+2	fortem	_	_	_	_	_	_	_	_
+3	praestitit	_	_	_	_	_	_	_	_
+
+# sent_id = oc-02c
+# text = eum uiuum cepit
+1	eum	_	_	_	_	_	_	_	_
+2	uiuum	_	_	_	_	_	_	_	_
+3	cepit	_	_	_	_	_	_	_	_
+
+# sent_id = oc-03b
+# text = deus optimus dicitur
+1	deus	_	_	_	_	_	_	_	_
+2	optimus	_	_	_	_	_	_	_	_
+3	dicitur	_	_	_	_	_	_	_	_
+
+# sent_id = oc-05b
+# text = eum tamquam patrem colit
+1	eum	_	_	_	_	_	_	_	_
+2	tamquam	_	_	_	_	_	_	_	_
+3	patrem	_	_	_	_	_	_	_	_
+4	colit	_	_	_	_	_	_	_	_
+
+# sent_id = lt-04b
+# text = ex eo factum est
+1	ex	_	_	_	_	_	_	_	_
+2	eo	_	_	_	_	_	_	_	_
+3	factum	_	_	_	_	_	_	_	_
+4	est	_	_	_	_	_	_	_	_
+
+# sent_id = lt-04c
+# text = ex urbe exiit
+1	ex	_	_	_	_	_	_	_	_
+2	urbe	_	_	_	_	_	_	_	_
+3	exiit	_	_	_	_	_	_	_	_
+
+# sent_id = or-02b
+# text = legitur: diligite
+1	legitur	_	_	_	_	_	_	_	_
+2	:	_	_	_	_	_	_	_	_
+3	diligite	_	_	_	_	_	_	_	_
+
+# sent_id = or-03b
+# text = respondit: nolo
+1	respondit	_	_	_	_	_	_	_	_
+2	:	_	_	_	_	_	_	_	_
+3	nolo	_	_	_	_	_	_	_	_
+
+# sent_id = or-07b
+# text = illud «caue» placet
+1	illud	_	_	_	_	_	_	_	_
+2	«	_	_	_	_	_	_	_	_
+3	caue	_	_	_	_	_	_	_	_
+4	»	_	_	_	_	_	_	_	_
+5	placet	_	_	_	_	_	_	_	_
+
+# sent_id = cir-07b
+# text = etsi quid dicam
+1	etsi	_	_	_	_	_	_	_	_
+2	quid	_	_	_	_	_	_	_	_
+3	dicam	_	_	_	_	_	_	_	_
+
+# sent_id = int-09b
+# text = ut fallit!
+1	ut	_	_	_	_	_	_	_	_
+2	fallit	_	_	_	_	_	_	_	_
+3	!	_	_	_	_	_	_	_	_
+
+# sent_id = par-01b
+# text = at ille negat
+1	at	_	_	_	_	_	_	_	_
+2	ille	_	_	_	_	_	_	_	_
+3	negat	_	_	_	_	_	_	_	_
+
+# sent_id = par-04b
+# text = praeterea deinde uenit
+1	praeterea	_	_	_	_	_	_	_	_
+2	deinde	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = par-06b
+# text = at enim uenit
+1	at	_	_	_	_	_	_	_	_
+2	enim	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = nom-07b
+# text = uicit, id quod decuit
+1	uicit	_	_	_	_	_	_	_	_
+2	,	_	_	_	_	_	_	_	_
+3	id	_	_	_	_	_	_	_	_
+4	quod	_	_	_	_	_	_	_	_
+5	decuit	_	_	_	_	_	_	_	_
+
+# sent_id = voc-05b
+# text = uae mihi pereo
+1	uae	_	_	_	_	_	_	_	_
+2	mihi	_	_	_	_	_	_	_	_
+3	pereo	_	_	_	_	_	_	_	_
+
+# sent_id = np-01b
+# text = Simon Petrus uenit
+1	Simon	_	_	_	_	_	_	_	_
+2	Petrus	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = np-05b
+# text = ante Kal. uenit
+1	ante	_	_	_	_	_	_	_	_
+2	Kal.	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = da-02b
+# text = id nos cogit
+1	id	_	_	_	_	_	_	_	_
+2	nos	_	_	_	_	_	_	_	_
+3	cogit	_	_	_	_	_	_	_	_
+
+# sent_id = da-03b
+# text = exercitum urbem circumduxit
+1	exercitum	_	_	_	_	_	_	_	_
+2	urbem	_	_	_	_	_	_	_	_
+3	circumduxit	_	_	_	_	_	_	_	_
+
+# sent_id = da-06b
+# text = me miserum facis
+1	me	_	_	_	_	_	_	_	_
+2	miserum	_	_	_	_	_	_	_	_
+3	facis	_	_	_	_	_	_	_	_
+
+# sent_id = cor-04b
+# text = tam celeriter cucurrit quam potuit
+1	tam	_	_	_	_	_	_	_	_
+2	celeriter	_	_	_	_	_	_	_	_
+3	cucurrit	_	_	_	_	_	_	_	_
+4	quam	_	_	_	_	_	_	_	_
+5	potuit	_	_	_	_	_	_	_	_
+
+# sent_id = cor-05b
+# text = tam de casis quam de rebus nos loquimur
+1	tam	_	_	_	_	_	_	_	_
+2	de	_	_	_	_	_	_	_	_
+3	casis	_	_	_	_	_	_	_	_
+4	quam	_	_	_	_	_	_	_	_
+5	de	_	_	_	_	_	_	_	_
+6	rebus	_	_	_	_	_	_	_	_
+7	nos	_	_	_	_	_	_	_	_
+8	loquimur	_	_	_	_	_	_	_	_
+
+# sent_id = cor-05c
+# text = tam doctus est quam frater
+1	tam	_	_	_	_	_	_	_	_
+2	doctus	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
+4	quam	_	_	_	_	_	_	_	_
+5	frater	_	_	_	_	_	_	_	_
+
+# sent_id = cor-07b
+# text = quanto diutius manet, tanto magis timet
+1	quanto	_	_	_	_	_	_	_	_
+2	diutius	_	_	_	_	_	_	_	_
+3	manet	_	_	_	_	_	_	_	_
+4	,	_	_	_	_	_	_	_	_
+5	tanto	_	_	_	_	_	_	_	_
+6	magis	_	_	_	_	_	_	_	_
+7	timet	_	_	_	_	_	_	_	_
+
+# sent_id = cor-08b
+# text = ita pugnauit ut uinceret
+1	ita	_	_	_	_	_	_	_	_
+2	pugnauit	_	_	_	_	_	_	_	_
+3	ut	_	_	_	_	_	_	_	_
+4	uinceret	_	_	_	_	_	_	_	_
+
+# sent_id = cor-09b
+# text = quasi quidam uenit
+1	quasi	_	_	_	_	_	_	_	_
+2	quidam	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = ex-01b
+# text = Marcus, eum uidi
+1	Marcus	_	_	_	_	_	_	_	_
+2	,	_	_	_	_	_	_	_	_
+3	eum	_	_	_	_	_	_	_	_
+4	uidi	_	_	_	_	_	_	_	_
+
+# sent_id = ex-02b
+# text = quod ad me attinet, consentio
+1	quod	_	_	_	_	_	_	_	_
+2	ad	_	_	_	_	_	_	_	_
+3	me	_	_	_	_	_	_	_	_
+4	attinet	_	_	_	_	_	_	_	_
+5	,	_	_	_	_	_	_	_	_
+6	consentio	_	_	_	_	_	_	_	_
+
+# sent_id = ex-04b
+# text = pretium recepi, denarios decem
+1	pretium	_	_	_	_	_	_	_	_
+2	recepi	_	_	_	_	_	_	_	_
+3	,	_	_	_	_	_	_	_	_
+4	denarios	_	_	_	_	_	_	_	_
+5	decem	_	_	_	_	_	_	_	_
+
+# sent_id = ex-07b
+# text = uenit: uicit.
+1	uenit	_	_	_	_	_	_	_	_
+2	:	_	_	_	_	_	_	_	_
+3	uicit	_	_	_	_	_	_	_	_
+4	.	_	_	_	_	_	_	_	_
+
+# sent_id = ex-09b
+# text = et et Marcus uenit
+1	et	_	_	_	_	_	_	_	_
+2	et	_	_	_	_	_	_	_	_
+3	Marcus	_	_	_	_	_	_	_	_
+4	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = fix-04b
+# text = quod ubi uidit abiit
+1	quod	_	_	_	_	_	_	_	_
+2	ubi	_	_	_	_	_	_	_	_
+3	uidit	_	_	_	_	_	_	_	_
+4	abiit	_	_	_	_	_	_	_	_
+
+# sent_id = sup-03b
+# text = nefas est dictu
+1	nefas	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+3	dictu	_	_	_	_	_	_	_	_
+
+# sent_id = sup-04b
+# text = dixit se occisum iri
+1	dixit	_	_	_	_	_	_	_	_
+2	se	_	_	_	_	_	_	_	_
+3	occisum	_	_	_	_	_	_	_	_
+4	iri	_	_	_	_	_	_	_	_
+
+# sent_id = sup-05b
+# text = auditu percipit
+1	auditu	_	_	_	_	_	_	_	_
+2	percipit	_	_	_	_	_	_	_	_
+
+# sent_id = sup-05c
+# text = auditum uenit
+1	auditum	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = foc-05b
+# text = non modo pueri sed etiam senes uenerunt
+1	non	_	_	_	_	_	_	_	_
+2	modo	_	_	_	_	_	_	_	_
+3	pueri	_	_	_	_	_	_	_	_
+4	sed	_	_	_	_	_	_	_	_
+5	etiam	_	_	_	_	_	_	_	_
+6	senes	_	_	_	_	_	_	_	_
+7	uenerunt	_	_	_	_	_	_	_	_
+
+# sent_id = cn-03b
+# text = idoneus est qui doceat
+1	idoneus	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+3	qui	_	_	_	_	_	_	_	_
+4	doceat	_	_	_	_	_	_	_	_
+
+# sent_id = cn-05b
+# text = apte ad dicendum loquitur
+1	apte	_	_	_	_	_	_	_	_
+2	ad	_	_	_	_	_	_	_	_
+3	dicendum	_	_	_	_	_	_	_	_
+4	loquitur	_	_	_	_	_	_	_	_
+
+# sent_id = ord-02b
+# text = summam ille habet gloriam
+1	summam	_	_	_	_	_	_	_	_
+2	ille	_	_	_	_	_	_	_	_
+3	habet	_	_	_	_	_	_	_	_
+4	gloriam	_	_	_	_	_	_	_	_
+
+# sent_id = ord-03b
+# text = pater uenit et mater
+1	pater	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+3	et	_	_	_	_	_	_	_	_
+4	mater	_	_	_	_	_	_	_	_
+
+# sent_id = ord-05b
+# text = ubi me cumque uidebis, saluta
+1	ubi	_	_	_	_	_	_	_	_
+2	me	_	_	_	_	_	_	_	_
+3	cumque	_	_	_	_	_	_	_	_
+4	uidebis	_	_	_	_	_	_	_	_
+5	,	_	_	_	_	_	_	_	_
+6	saluta	_	_	_	_	_	_	_	_
+
+# sent_id = lem-01c
+# text = iam uenit
+1	iam	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = lx-03b
+# text = iustus est
+1	iustus	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+
+# sent_id = lem-02b
+# text = hortatur nos
+1	hortatur	_	_	_	_	_	_	_	_
+2	nos	_	_	_	_	_	_	_	_
+
+# sent_id = lem-02c
+# text = fert onus
+1	fert	_	_	_	_	_	_	_	_
+2	onus	_	_	_	_	_	_	_	_
+
+# sent_id = lem-07b
+# text = fortior est
+1	fortior	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+
+# sent_id = lj-02b
+# text = singulos denarios dedit paucis
+1	singulos	_	_	_	_	_	_	_	_
+2	denarios	_	_	_	_	_	_	_	_
+3	dedit	_	_	_	_	_	_	_	_
+4	paucis	_	_	_	_	_	_	_	_
+
+# sent_id = lj-05b
+# text = homo doctissimus
+1	homo	_	_	_	_	_	_	_	_
+2	doctissimus	_	_	_	_	_	_	_	_
+
+# sent_id = la-01b
+# text = cotidie uenit
+1	cotidie	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = la-01c
+# text = setius fit
+1	setius	_	_	_	_	_	_	_	_
+2	fit	_	_	_	_	_	_	_	_
+
+# sent_id = la-02c
+# text = ualde fortiter pugnat
+1	ualde	_	_	_	_	_	_	_	_
+2	fortiter	_	_	_	_	_	_	_	_
+3	pugnat	_	_	_	_	_	_	_	_
+
+# sent_id = la-06b
+# text = quare uenis?
+1	quare	_	_	_	_	_	_	_	_
+2	uenis	_	_	_	_	_	_	_	_
+3	?	_	_	_	_	_	_	_	_
+
+# sent_id = la-06c
+# text = quomodo uales?
+1	quomodo	_	_	_	_	_	_	_	_
+2	uales	_	_	_	_	_	_	_	_
+3	?	_	_	_	_	_	_	_	_
+
+# sent_id = la-07b
+# text = minime placet nequaquam uenit
+1	minime	_	_	_	_	_	_	_	_
+2	placet	_	_	_	_	_	_	_	_
+3	nequaquam	_	_	_	_	_	_	_	_
+4	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = le-02b
+# text = alleluia cantant
+1	alleluia	_	_	_	_	_	_	_	_
+2	cantant	_	_	_	_	_	_	_	_
+
+# sent_id = le-03b
+# text = C. Iulius dixit
+1	C.	_	_	_	_	_	_	_	_
+2	Iulius	_	_	_	_	_	_	_	_
+3	dixit	_	_	_	_	_	_	_	_
+
+# sent_id = le-04b
+# text = scs Petrus uenit
+1	scs	_	_	_	_	_	_	_	_
+2	Petrus	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = le-08b
+# text = Romam [...]it uenit
+1	Romam	_	_	_	_	_	_	_	_
+2	[...]it	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = lg-01b
+# text = adtulit munera
+1	adtulit	_	_	_	_	_	_	_	_
+2	munera	_	_	_	_	_	_	_	_
+
+# sent_id = lg-06c
+# text = gracia manet
+1	gracia	_	_	_	_	_	_	_	_
+2	manet	_	_	_	_	_	_	_	_
+
+# sent_id = lg-08b
+# text = Rōmam uēnit
+1	Rōmam	_	_	_	_	_	_	_	_
+2	uēnit	_	_	_	_	_	_	_	_
+
+# sent_id = lg-09b
+# text = amicuss uenit
+1	amicuss	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = lh-04b
+# text = malum fugit
+1	malum	_	_	_	_	_	_	_	_
+2	fugit	_	_	_	_	_	_	_	_
+
+# sent_id = li-01b
+# text = erga patrem pius
+1	erga	_	_	_	_	_	_	_	_
+2	patrem	_	_	_	_	_	_	_	_
+3	pius	_	_	_	_	_	_	_	_
+
+# sent_id = ln-02b
+# text = secundo die uenit
+1	secundo	_	_	_	_	_	_	_	_
+2	die	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = ln-04b
+# text = ter uenit
+1	ter	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = ln-05b
+# text = XII milites uenerunt
+1	XII	_	_	_	_	_	_	_	_
+2	milites	_	_	_	_	_	_	_	_
+3	uenerunt	_	_	_	_	_	_	_	_
+
+# sent_id = ln-06b
+# text = duodeuiginti naues uidit
+1	duodeuiginti	_	_	_	_	_	_	_	_
+2	naues	_	_	_	_	_	_	_	_
+3	uidit	_	_	_	_	_	_	_	_
+
+# sent_id = ln-06c
+# text = uiginti quinque anni transierunt
+1	uiginti	_	_	_	_	_	_	_	_
+2	quinque	_	_	_	_	_	_	_	_
+3	anni	_	_	_	_	_	_	_	_
+4	transierunt	_	_	_	_	_	_	_	_
+
+# sent_id = ln-07b
+# text = quadrantem soluit
+1	quadrantem	_	_	_	_	_	_	_	_
+2	soluit	_	_	_	_	_	_	_	_
+
+# sent_id = lx-07b
+# text = nemo uenit
+1	nemo	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = lx-07c
+# text = aiunt
+1	aiunt	_	_	_	_	_	_	_	_
+
+# sent_id = lp-01c
+# text = quorum pater uenit
+1	quorum	_	_	_	_	_	_	_	_
+2	pater	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = lp-03b
+# text = memor nostri est
+1	memor	_	_	_	_	_	_	_	_
+2	nostri	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
+
+# sent_id = lp-03c
+# text = nostri uenerunt
+1	nostri	_	_	_	_	_	_	_	_
+2	uenerunt	_	_	_	_	_	_	_	_
+
+# sent_id = lp-06b
+# text = quicquid dicit nec quicquam facit
+1	quicquid	_	_	_	_	_	_	_	_
+2	dicit	_	_	_	_	_	_	_	_
+3	nec	_	_	_	_	_	_	_	_
+4	quicquam	_	_	_	_	_	_	_	_
+5	facit	_	_	_	_	_	_	_	_
+
+# sent_id = lp-07b
+# text = ceteri abierunt ambo manserunt
+1	ceteri	_	_	_	_	_	_	_	_
+2	abierunt	_	_	_	_	_	_	_	_
+3	ambo	_	_	_	_	_	_	_	_
+4	manserunt	_	_	_	_	_	_	_	_
+
+# sent_id = lr-03b
+# text = Gallicum bellum gessit
+1	Gallicum	_	_	_	_	_	_	_	_
+2	bellum	_	_	_	_	_	_	_	_
+3	gessit	_	_	_	_	_	_	_	_
+
+# sent_id = lr-03c
+# text = Romani uicerunt
+1	Romani	_	_	_	_	_	_	_	_
+2	uicerunt	_	_	_	_	_	_	_	_
+
+# sent_id = lr-04b
+# text = Marcus Tullius Cicero dixit
+1	Marcus	_	_	_	_	_	_	_	_
+2	Tullius	_	_	_	_	_	_	_	_
+3	Cicero	_	_	_	_	_	_	_	_
+4	dixit	_	_	_	_	_	_	_	_
+
+# sent_id = lr-06b
+# text = Adalpertus dedit
+1	Adalpertus	_	_	_	_	_	_	_	_
+2	dedit	_	_	_	_	_	_	_	_
+
+# sent_id = seg-03b
+# text = necessest
+1-2	necessest	_	_	_	_	_	_	_	_
+1	necesse	_	_	_	_	_	_	_	_
+2	st	_	_	_	_	_	_	_	_
+
+# sent_id = seg-07b
+# text = respublica floret
+1	respublica	_	_	_	_	_	_	_	_
+2	floret	_	_	_	_	_	_	_	_
+
+# sent_id = seg-07c
+# text = ius iurandum seruauit
+1	ius	_	_	_	_	_	_	_	_
+2	iurandum	_	_	_	_	_	_	_	_
+3	seruauit	_	_	_	_	_	_	_	_
+
+# sent_id = seg-08b
+# text = Petrus etfilii uenerunt
+1	Petrus	_	_	_	_	_	_	_	_
+2	et	_	_	_	_	_	_	_	SpaceAfter=No
+3	filii	_	_	_	_	_	_	_	_
+4	uenerunt	_	_	_	_	_	_	_	_
+
+# sent_id = ld-01b
+# text = absolute loquitur
+1	absolute	_	_	_	_	_	_	_	_
+2	loquitur	_	_	_	_	_	_	_	_
+
+# sent_id = ld-02b
+# text = optimus est
+1	optimus	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+
+# sent_id = ld-07b
+# text = equus incitatus currit
+1	equus	_	_	_	_	_	_	_	_
+2	incitatus	_	_	_	_	_	_	_	_
+3	currit	_	_	_	_	_	_	_	_
+
+# sent_id = ls-02b
+# text = crocus floret
+1	crocus	_	_	_	_	_	_	_	_
+2	floret	_	_	_	_	_	_	_	_
+
+# sent_id = ls-05b
+# text = fili, audi consili
+1	fili	_	_	_	_	_	_	_	_
+2	,	_	_	_	_	_	_	_	_
+3	audi	_	_	_	_	_	_	_	_
+4	consili	_	_	_	_	_	_	_	_
+
+# sent_id = ls-07b
+# text = lectio cursum impedit
+1	lectio	_	_	_	_	_	_	_	_
+2	cursum	_	_	_	_	_	_	_	_
+3	impedit	_	_	_	_	_	_	_	_
+
+# sent_id = ls-08b
+# text = ocellos claudit
+1	ocellos	_	_	_	_	_	_	_	_
+2	claudit	_	_	_	_	_	_	_	_
+
+# sent_id = ls-09b
+# text = Aenean uidit
+1	Aenean	_	_	_	_	_	_	_	_
+2	uidit	_	_	_	_	_	_	_	_
+
+# sent_id = ls-10b
+# text = mane uenit
+1	mane	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = lv-09b
+# text = amaturus sum
+1	amaturus	_	_	_	_	_	_	_	_
+2	sum	_	_	_	_	_	_	_	_
+
+# sent_id = lv-09c
+# text = opus est abire
+1	opus	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+3	abire	_	_	_	_	_	_	_	_
+
+# sent_id = gen-01a
+# text = auxilii petendi causa uenerunt
+1	auxilii	_	_	_	_	_	_	_	_
+2	petendi	_	_	_	_	_	_	_	_
+3	causa	_	_	_	_	_	_	_	_
+4	uenerunt	_	_	_	_	_	_	_	_
+
+# sent_id = gen-01b
+# text = ille quidem uenit
+1	ille	_	_	_	_	_	_	_	_
+2	quidem	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = lx-01a
+# text = intelligit
+1	intelligit	_	_	_	_	_	_	_	_
+
+# sent_id = lx-02a
+# text = maxime gaudeo
+1	maxime	_	_	_	_	_	_	_	_
+2	gaudeo	_	_	_	_	_	_	_	_
+
+# sent_id = lx-04a
+# text = coepit loqui
+1	coepit	_	_	_	_	_	_	_	_
+2	loqui	_	_	_	_	_	_	_	_
+
+# sent_id = lx-04b
+# text = quotidie orat
+1	quotidie	_	_	_	_	_	_	_	_
+2	orat	_	_	_	_	_	_	_	_
+
+# sent_id = lx-05a
+# text = hic manet
+1	hic	_	_	_	_	_	_	_	_
+2	manet	_	_	_	_	_	_	_	_
+
+# sent_id = lx-05b
+# text = hic uir manet
+1	hic	_	_	_	_	_	_	_	_
+2	uir	_	_	_	_	_	_	_	_
+3	manet	_	_	_	_	_	_	_	_
+
+# sent_id = lx-09a
+# text = intellegit rem
+1	intellegit	_	_	_	_	_	_	_	_
+2	rem	_	_	_	_	_	_	_	_
+
+# sent_id = lx-09b
+# text = intelligit causam
+1	intelligit	_	_	_	_	_	_	_	_
+2	causam	_	_	_	_	_	_	_	_
+
+# sent_id = lh-05a
+# text = ora maritima nauigat
+1	ora	_	_	_	_	_	_	_	_
+2	maritima	_	_	_	_	_	_	_	_
+3	nauigat	_	_	_	_	_	_	_	_
+
+# sent_id = lh-05b
+# text = oram soluit
+1	oram	_	_	_	_	_	_	_	_
+2	soluit	_	_	_	_	_	_	_	_
+
+# sent_id = le-07a
+# text = petiam dedit
+1	petiam	_	_	_	_	_	_	_	_
+2	dedit	_	_	_	_	_	_	_	_
+
+# sent_id = le-07b
+# text = causat
+1	causat	_	_	_	_	_	_	_	_
+
+# sent_id = le-07c
+# text = suprascriptus locus
+1	suprascriptus	_	_	_	_	_	_	_	_
+2	locus	_	_	_	_	_	_	_	_
+
+# sent_id = lx-01b
+# text = negligit rem
+1	negligit	_	_	_	_	_	_	_	_
+2	rem	_	_	_	_	_	_	_	_
+
+# sent_id = lx-02b
+# text = minime placet
+1	minime	_	_	_	_	_	_	_	_
+2	placet	_	_	_	_	_	_	_	_

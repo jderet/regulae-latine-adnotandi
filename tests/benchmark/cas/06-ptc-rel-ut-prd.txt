@@ -116,7 +116,7 @@ fugit fugio VERB 0 root @REL-4
 # paire = rel-2/5
 # note = interrogative indirecte : ccomp, pas de :relcl
 nescio nescio VERB 0 root
-quid quis PRON 3 obj @INT-1 @DET-2:UL
+quid quis PRON 3 obj @INT-1 @DET-3:UL
 dicas dico VERB 1 ccomp Mood=Sub @REL-5
 
 § rel-05b REL-2
@@ -250,6 +250,16 @@ scripsit scribo VERB 0 root
 # note = ceteri : lemme ceterus
 ceteri ceterus DET 2 nsubj @SUB-3:UL @LJ-1:L @LP-7:L
 fugerunt fugio VERB 0 root
+
+§ sub-03d SUB-3 LS-3
+# note = pauci « le petit nombre » : DET sous paucus, malgré l'entrée de nom du Vocabularium
+pauci paucus DET 2 nsubj @SUB-3:UL @LS-3:L
+restiterunt resto VERB 0 root
+
+§ sub-03e SUB-3 LS-6
+# note = omnes « tout le monde » : DET sous omnis, malgré l'entrée de nom du Vocabularium
+omnes omnis DET 2 nsubj @SUB-3:UL @LS-6:L
+uenerunt venio VERB 0 root
 
 § pos-01 POS-1
 # note = génitif non accordé de is complément d'un nom : nmod, DET

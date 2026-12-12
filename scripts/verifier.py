@@ -21,15 +21,25 @@ RELATIONS = {
     "parataxis:reporting", "orphan", "reparandum", "punct", "dep",
 }
 FEUILLES = {"case", "mark", "cc", "cop", "aux", "aux:pass", "punct"}
-DEP_FEUILLES = {"fixed", "conj", "punct"}
+# reparandum : une forme abandonnée dépend de celle qui la remplace, même d'un mot-outil (EX-9)
+DEP_FEUILLES = {"fixed", "conj", "punct", "reparandum"}
 DET = {"hic", "ille", "iste", "ipse", "idem", "is", "omnis", "totus", "cunctus", "solus", "alius", "alter",
        "ceterus", "reliquus", "nullus", "ullus", "uterque", "neuter", "quisque", "quidam", "quicumque",
        "multus", "paucus", "tantus", "talis", "quantus", "qualis", "tot", "quot", "meus", "tuus", "suus",
-       "noster", "uester", "aliqui", "quilibet", "quiuis", "unusquisque", "plerique"}
-PRON = {"ego", "tu", "nos", "uos", "sui", "aliquis", "quisquam", "nemo", "nihil", "quispiam"}
+       "noster", "uester", "nonnullus", "quilibet", "quiuis", "unusquisque", "plerique"}
+PRON = {"ego", "tu", "nos", "uos", "sui", "quisquam", "nemo", "nihil"}
+# DET-3 : un mot, un lemme ; PRON seul, DET avec un nom
+QU = {"qui", "quis", "aliquis", "quispiam"}
+LEMMES_QU = {"aliqui": "aliquis"}
+# SUB-3 : pluriels substantivés des quantifiants, sous le singulier
+PLURIELS_Q = {"omnes": "omnis", "omnia": "omnis", "cuncti": "cunctus", "cuncta": "cunctus", "multi": "multus",
+              "pauci": "paucus", "pauca": "paucus", "ceteri": "ceterus", "reliqui": "reliquus", "nonnulli": "nonnullus"}
 LEMMES = {"se": "sui", "sibi": "sui", "sese": "sui", "ac": "atque", "nec": "neque", "e": "ex", "abs": "ab",
           "nil": "nihil"}
 CONNECTEURS = {"igitur", "ergo", "itaque"}
+# PAR-2, PAR-7 : connecteurs et particules d'interaction, toujours PART
+PARTICULES = {"nam", "namque", "enim", "etenim", "autem", "igitur", "itaque", "ergo", "quippe", "nempe", "quidem",
+              "equidem"}
 # NEG-7 : dépendants possibles d'une négation promue (si non, an non ?, non ego)
 RESTES_NEG = {"mark", "cc", "orphan", "discourse", "punct"}
 
@@ -100,8 +110,16 @@ def verifier(mots):
             E.append(("DET-1", m["id"], f"{lem} {up}"))
         if lem in PRON and up != "PRON" and r != "fixed":
             E.append(("DET-2", m["id"], f"{lem} {up}"))
+        if lem in PLURIELS_Q:
+            E.append(("SUB-3", m["id"], f"lemme {lem} ⇒ {PLURIELS_Q[lem]}"))
+        if lem in LEMMES_QU:
+            E.append(("DET-3", m["id"], f"lemme {lem} ⇒ {LEMMES_QU[lem]}"))
+        if lem in QU and up == "DET" and r != "det" and r != "fixed":
+            E.append(("DET-3", m["id"], f"{lem} DET sans nom ({r})"))
+        if lem == "qui" and m["feats"].get("PronType") in ("Int", "Ind"):
+            E.append(("DET-3", m["id"], "qui interrogatif ou indéfini ⇒ quis"))
         if r == "det" and up != "DET" and not (lem == "nescio" and any(e["rel"] == "fixed" for e in enfants[m["id"]])):
-            E.append(("DET-3" if lem == "qui" else "DET-5", m["id"], f"{lem} det {up}"))
+            E.append(("DET-3" if lem in QU else "DET-5", m["id"], f"{lem} det {up}"))
         if r == "nummod" and up != "NUM":
             E.append(("NUM-1", m["id"], f"nummod {up}"))
         if r == "flat:name" and (up != "PROPN" or (h and h["upos"] != "PROPN")):
@@ -110,20 +128,28 @@ def verifier(mots):
             E.append(("CO-2", m["id"], f"{forme} {r}"))
         if lem in CONNECTEURS and r == "cc":
             E.append(("PAR-2", m["id"], f"{lem} cc"))
+        elif lem in PARTICULES and up != "PART" and not (lem == "ergo" and up == "ADP" and r == "case"):
+            E.append(("PAR-2", m["id"], f"{lem} {up}"))
+        if lem == "uero" and (up, r) not in (("PART", "discourse"), ("ADV", "advmod"), ("ADV", "root")) and r != "fixed":
+            E.append(("PAR-2", m["id"], f"uero {up} {r}"))
+        if lem == "ceterum" and (up != "CCONJ" or r != "cc") and r not in ("fixed", "conj"):
+            E.append(("PAR-1", m["id"], f"ceterum {up} {r}"))
+        if lem == "an" and (r == "cc") != (up == "CCONJ"):
+            E.append(("INT-4", m["id"], f"an {up} {r}"))
         # NEG-7 : la négation promue (si non, an non, non ego) porte des dépendants et la relation de la proposition absente
         promue = enfants[m["id"]] and all(e["rel"].split(":")[0] in RESTES_NEG for e in enfants[m["id"]])
         if lem in ("non", "haud") and (up != "PART" or (r not in ("advmod:neg", "fixed", "conj") and not promue)):
             E.append(("NEG-1", m["id"], f"{lem} {up} {r}"))
         if forme in LEMMES and lem != LEMMES[forme] and not (forme == "e" and up != "ADP"):
             E.append(("LEM-5", m["id"], f"{forme} lemmatisé {lem}"))
-        if up == "ADP" and r not in ("case", "mark", "fixed", "conj"):
+        if up == "ADP" and r not in ("case", "mark", "fixed", "conj", "reparandum"):
             E.append(("PRE-1", m["id"], f"ADP {r}"))
         if up == "ADP" and r == "case" and h and h["feats"].get("VerbForm") in ("Ger", "Gdv"):
             E.append(("GER-3", m["id"], "préposition case d'un gérondif"))
-        if up == "SCONJ" and r not in ("mark", "fixed", "conj"):
+        if up == "SCONJ" and r not in ("mark", "fixed", "conj", "reparandum"):
             E.append(("CIR-1", m["id"], f"SCONJ {r}"))
         # NEG-5 : nec « pas même », sans conjoint, est CCONJ advmod:neg
-        if up == "CCONJ" and r not in ("cc", "fixed", "conj") and not (r == "advmod:neg" and lem in ("neque", "neue")):
+        if up == "CCONJ" and r not in ("cc", "fixed", "conj", "reparandum") and not (r == "advmod:neg" and lem in ("neque", "neue")):
             E.append(("FOC-2" if r.startswith("advmod") else "CO-2", m["id"], f"{lem} CCONJ {r}"))
         if r == "case" and up != "ADP":
             E.append(("PRE-1", m["id"], f"case {up}"))

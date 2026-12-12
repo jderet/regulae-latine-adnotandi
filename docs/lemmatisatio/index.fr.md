@@ -47,7 +47,7 @@ Le script lit `lemmes.tsv`, `vedettes.tsv` et `renvois.tsv` d'adnotationes-latin
 Points que les décisions d'adnotationes-latinae ne tranchaient pas, arrêtés pour cette norme :
 
 1. **Degrés des adverbes** : liste fermée étendue (LA-4), validée par Jules Deret.
-2. **Pronom ou déterminant** : *aliqui* et *qui* avec un nom, *aliquis* et *quis* seuls (LP-5), selon l'usage majoritaire des treebanks.
+2. **Pronom ou déterminant** : un mot, un lemme (LP-5). L'interrogatif et l'indéfini sont *quis*, *aliquis* et le relatif *qui*, qu'ils soient employés seuls ou avec un nom (*quis homo?*, *qui vir?* ⇒ *quis* ; *aliqua res* ⇒ *aliquis*). Le choix du 11 décembre (*aliqui* et *qui* avec un nom, selon l'usage majoritaire des treebanks) a été remplacé le 12 décembre 2026, à la demande de Jules Deret, pour suivre Pinkster (I, § 3.8 ; § 11.28 ; § 11.160) et le LASLA.
 3. **Du Cange** : consulté pour les mots absents du Vocabularium (LE-7), à la demande de Jules Deret ; il atteste le mot (`DuCange=`) sans changer la forme de citation.
 4. **Homonymes indécidables** : plus bas numéro du Vocabularium, avec `Doute=homonyme` (LH-6).
 5. ***nos*, *vos*** : lemmes distincts de *ego* et *tu* (LP-2), tranché selon l'état de l'art : cinq treebanks sur six et le Vocabularium, contre UDante seul. Le Lewis & Short a un article *nos*, mais traite *vos* dans l'article *tu* (« v. tu »). *vos* est un lemme par LD-1, comme tout mot défini dans l'article d'un autre.

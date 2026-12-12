@@ -157,7 +157,7 @@ Caesar Caesar PROPN 3 nsubj
 Gallos Gallus PROPN 3 obj
 uicit vinco VERB 0 root
 , , PUNCT 5 punct @EX-6
-Pompeius Pompeius PROPN 3 conj @ELL-1
+Pompeius Pompejus PROPN 3 conj @ELL-1
 Hispanos Hispanus PROPN 5 orphan @ELL-1
 
 § ell-01b ELL-1
@@ -211,5 +211,5 @@ Caesar Caesar PROPN 2 nsubj
 consul consul NOUN 0 root
 erat sum AUX 2 cop
 , , PUNCT 6 punct
-Pompeius Pompeius PROPN 6 nsubj @ELL-4
+Pompeius Pompejus PROPN 6 nsubj @ELL-4
 praetor praetor NOUN 2 conj @ELL-4
