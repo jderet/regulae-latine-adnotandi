@@ -87,12 +87,12 @@ Le LASLA lemmatise « selon le dictionnaire », et son dictionnaire est le Force
 
 **Ce que dit le Forcellini.** La préface de Furlanetto, reprise par Corradini, annonce que les participes et les degrés des noms et des adverbes sont indiqués dans l'article du mot de base, et répétés « à la fin du mot » (*in calce vocabuli*). Ce ne sont donc pas des vedettes. L'article ABDO se termine ainsi par « *Abditus, a, um, est etiam adject.* », suivi de son comparatif et de son superlatif. *Abundans* n'a qu'un renvoi : « *v. abundo* ». Les adverbes dérivés, au contraire, ont presque toujours leur article : « DOCTE, *adverb.* », « ABSURDE, *adverb.* (*absurdus*) », « ACERBE, *adverb.* (*acerbus*) ». C'est l'inverse du Lewis & Short, qui met *docte* dans *doceo* et *absurde* dans *absurdus*.
 
-On a relevé les vedettes de l'océrisation (29 491 vedettes lisibles, de A à S). On a ensuite cherché parmi elles les sous-lemmes du Lewis & Short. La lecture automatique ne retrouve qu'environ une vedette sur deux, quelle que soit la catégorie : c'est le témoin de la dernière ligne. Il faut donc lire les taux relativement à ce témoin.
+On a relevé les vedettes de l'océrisation (29 491 vedettes lisibles, de A à S). On a ensuite cherché parmi elles les sous-lemmes du Lewis & Short. La lecture automatique ne retrouve qu'environ une vedette sur deux, quelle que soit la catégorie : c'est le témoin de la dernière ligne. Il faut donc lire les taux relativement à ce témoin. Pour les adverbes, une seconde passe cherche aussi, dans tout le texte, les débuts de ligne « *x*, *adverb.* » que la casse de l'océrisation avait cachés. Elle ajoute 37 vedettes, et 32 au témoin. Le reste des vedettes est illisible dans l'océrisation (*ACUTE 2 )*, notes mêlées au texte). Seule une relecture des pages imprimées le retrouverait. La comparaison au témoin ne dépend pas de ce reste.
 
 | Sous-lemmes du Lewis & Short (A à S, hors noms propres) | Vedettes du Forcellini retrouvées | Témoin : articles du L&S de même catégorie |
 |---|---:|---:|
-| adverbe tiré d'un adjectif (*absurde*, *acerbe*) | 48 % | 45 % (adverbes) |
-| adverbe tiré d'un participe (*abjecte*, *abundanter*) | 60 % | 45 % (adverbes) |
+| adverbe tiré d'un adjectif (*absurde*, *acerbe*) | 51 % | 48 % (adverbes) |
+| adverbe tiré d'un participe (*abjecte*, *abundanter*) | 61 % | 48 % (adverbes) |
 | participe-adjectif (*absconditus*, *abstinens*) | 66 % | 53 % (adjectifs) |
 | participe substantivé (*acceptum*, *acta*) | 42 % | 51 % (noms) |
 | adjectif substantivé (*adversarius*, *aequus*) | 39 % | 51 % (noms) |
