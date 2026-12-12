@@ -265,7 +265,7 @@ function dessinerArbre(tokens, opts = {}) {
   const maxLvl = arcs.reduce((m, a) => Math.max(m, a.lvl), 0);
   const H = 26, base = (maxLvl + 1) * H + 22;
   const hauteur = base + (opts.upos !== false ? 44 : 30);
-  const s = svg('svg', { class: 'arbre', width: largeurTot, height: hauteur, viewBox: `0 0 ${largeurTot} ${hauteur}` });
+  const s = svg('svg', { class: 'arbre' + (opts.interactif ? ' interactif' : ''), width: largeurTot, height: hauteur, viewBox: `0 0 ${largeurTot} ${hauteur}` });
   const arcCls = i => faux.has(i + 1) ? 'faux' : (opts.cible === i + 1 ? 'cible' : '');
   for (const a of arcs) {
     const y = base - a.lvl * H;
@@ -289,6 +289,8 @@ function dessinerArbre(tokens, opts = {}) {
       s.append(svg('text', { class: 'etiq ' + c, x: xs[i], y: y + 3, 'text-anchor': 'middle' }, rels[i] === 'root' ? 'root' : rels[i]));
     }
     if (opts.marque && opts.marque.has(i + 1)) s.append(svg('rect', { class: 'marque', x: xs[i] - ws[i] / 2 - 4, y: base + 1, width: ws[i] + 8, height: 22, rx: 4 }));
+    // Zone de saisie à la souris (arbre complet) : un rectangle par mot, porteur de son id.
+    if (opts.interactif) s.append(svg('rect', { class: 'zone-mot' + (opts.choisi === i + 1 ? ' choisi' : '') + (opts.figes && opts.figes.has(i + 1) ? ' fige' : ''), 'data-id': i + 1, x: xs[i] - ws[i] / 2 - 6, y: base + 1, width: ws[i] + 12, height: 24, rx: 5 }));
     s.append(svg('text', { class: 'forme', x: xs[i], y: base + 17, 'text-anchor': 'middle' }, t.form));
     if (opts.upos !== false) s.append(svg('text', { class: 'upos', x: xs[i], y: base + 33, 'text-anchor': 'middle' }, t.upos));
   });
@@ -523,9 +525,78 @@ const RENDUS = {
     const table = el('table', { class: 'annot' },
       el('tr', null, el('th', null, '#'), el('th', null, 'Mot'), it.avecUpos ? el('th', null, 'UPOS') : null, el('th', null, 'Tête'), el('th', null, 'Relation'), el('th', null, '')),
       ...lignes.map(l => l.tr));
+    /* Arbre dessiné en direct, que l'on peut construire à la souris :
+     * glisser un mot vers sa tête, ou cliquer le mot puis sa tête. */
+    let choisi = null, fini = false, fauxSaisie = new Set(), glisse = null;
+    const figes = new Set(toks.filter(t => t.upos === 'PUNCT').map(t => t.id));
+    const zone = el('div', { class: 'arbre-boite arbre-saisie' });
+    const bRacine = el('button', { type: 'button', class: 'bouton-racine', 'data-racine': '1', title: 'Rattacher le mot choisi à la racine' }, '⊤ racine');
+    const aide = el('p', { class: 'doux petit aide-souris' }, 'À la souris : glisse chaque mot vers sa tête, ou clique le mot puis sa tête. Pour la racine, glisse le mot sur « ⊤ racine », ou clique-le puis clique ce bouton. Les menus se remplissent tout seuls.');
+    const dessiner = () => {
+      const heads = lignes.map(l => l.h.value === '' ? null : +l.h.value);
+      const rels = lignes.map(l => l.r.value || '?');
+      zone.replaceChildren(dessinerArbre(toks, { heads, rels, upos: false, interactif: !fini, choisi, figes, faux: fauxSaisie }));
+      bRacine.disabled = fini;
+      bRacine.classList.toggle('pret', choisi !== null);
+    };
+    const relier = (dep, tete) => {
+      if (fini || figes.has(dep) || dep === tete) return;
+      const l = lignes[dep - 1];
+      if (tete !== 0 && l.r.value === 'root') { l.r.value = ''; l.ri.value = ''; }
+      l.h.value = String(tete);
+      l.h.dispatchEvent(new Event('change'));
+      choisi = null; dessiner();
+    };
+    // Cible sous le pointeur : un mot (son id), la racine (0) ou rien (null).
+    const cibleSous = (x, y) => {
+      const c = document.elementFromPoint(x, y);
+      if (!c) return null;
+      if (c.closest('[data-racine]')) return 0;
+      const z = c.closest('.zone-mot');
+      return z ? +z.getAttribute('data-id') : null;
+    };
+    zone.addEventListener('pointerdown', ev => {
+      const z = ev.target.closest('.zone-mot');
+      if (!z || fini || ev.button > 0) return;
+      ev.preventDefault();
+      zone.setPointerCapture(ev.pointerId);
+      glisse = { dep: +z.getAttribute('data-id'), x0: ev.clientX, y0: ev.clientY, bouge: false, trait: null };
+    });
+    zone.addEventListener('pointermove', ev => {
+      if (!glisse) return;
+      if (!glisse.bouge && Math.hypot(ev.clientX - glisse.x0, ev.clientY - glisse.y0) < 6) return;
+      if (figes.has(glisse.dep)) return;
+      glisse.bouge = true;
+      const s = zone.querySelector('svg'), r = s.getBoundingClientRect();
+      const z = s.querySelector(`.zone-mot[data-id="${glisse.dep}"]`);
+      const x1 = +z.getAttribute('x') + +z.getAttribute('width') / 2, y1 = +z.getAttribute('y');
+      if (!glisse.trait) { glisse.trait = svg('line', { class: 'trait-souris' }); s.append(glisse.trait); }
+      Object.entries({ x1, y1, x2: ev.clientX - r.left, y2: ev.clientY - r.top }).forEach(([k, v]) => glisse.trait.setAttribute(k, v));
+      s.querySelectorAll('.zone-mot.survol').forEach(n => n.classList.remove('survol'));
+      const c = cibleSous(ev.clientX, ev.clientY);
+      bRacine.classList.toggle('survol', c === 0);
+      if (c) s.querySelector(`.zone-mot[data-id="${c}"]`)?.classList.add('survol');
+    });
+    const finGlisse = ev => {
+      if (!glisse) return;
+      const { dep, bouge } = glisse; glisse = null;
+      bRacine.classList.remove('survol');
+      if (bouge) {
+        const c = cibleSous(ev.clientX, ev.clientY);
+        if (c !== null && c !== dep) relier(dep, c); else dessiner();
+      } else if (choisi === null) { if (!figes.has(dep)) { choisi = dep; dessiner(); } }
+      else if (choisi === dep) { choisi = null; dessiner(); }
+      else relier(choisi, dep);
+    };
+    zone.addEventListener('pointerup', finGlisse);
+    zone.addEventListener('pointercancel', () => { glisse = null; dessiner(); });
+    bRacine.addEventListener('click', () => { if (choisi !== null) relier(choisi, 0); });
+    lignes.forEach(l => { [l.h, l.r].forEach(x => x.addEventListener('change', dessiner)); l.ri.addEventListener('input', dessiner); });
+    dessiner();
     const e = el('div', null,
       el('p', { class: 'consigne' }, it.avecUpos ? 'Annote toute la phrase : catégorie, tête et relation de chaque mot.' : 'Annote toute la phrase : pour chaque mot, sa tête et sa relation.'),
-      el('div', { class: 'phrase' }, texte(toks)), traductionEl(it.fr), table);
+      el('div', { class: 'phrase' }, texte(toks)), traductionEl(it.fr),
+      el('div', { class: 'saisie-souris' }, aide, bRacine, zone), table);
     return {
       el: e,
       verifier() {
@@ -550,6 +621,8 @@ const RENDUS = {
             l.att.textContent = '→ ' + parts.join(', ');
           }
         }
+        // L'arbre saisi se fige et montre en rouge les mots mal analysés.
+        fini = true; choisi = null; fauxSaisie = faux; dessiner();
         return {
           ok, detail: ok ? 'Toute la phrase est juste.' : `${j} mot(s) sur ${n} entièrement justes. En rouge dans l'arbre ci-dessous : les mots que tu avais mal analysés.`,
           arbreOpts: { faux }, score: j / n
