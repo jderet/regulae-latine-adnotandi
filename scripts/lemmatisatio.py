@@ -10,6 +10,7 @@ du Gaffiot et du Georges) et les six treebanks UD latins de .cache/ud, puis écr
   lemmatisatio-graphiae-X.fr.md      graphies et formes de renvoi du Vocabularium → lemme (une page par lettre)
   lemmatisatio-homonyma-X.fr.md      groupes d'homonymes du Vocabularium (une page par lettre)
   lemmatisatio-subordinata-*.fr.md   mots définis dans l'article d'un autre (chapitre LD)
+  lemmatisatio-categoriae-*.fr.md    UPOS des connecteurs, particules et interrogatifs, et de ne selon l'emploi
 
 Le chapitre LD ajoute une ligne pour le corpus du LASLA relié à LiLa, s'il est présent dans .cache/lasla
 (ou la variable LASLA) : fichiers conllup/*.conllup de https://zenodo.org/records/8370759 (CC BY-NC-SA).
@@ -716,6 +717,9 @@ def main():
     # 7. Lemmes traités dans l'article d'un autre (sous-lemmes du Lewis & Short).
     subordinata(V, data, tbs, cache)
 
+    # 8. Catégorie des mots invariables (docs/lemmatisatio/categoriae.fr.md).
+    categoriae(tbs)
+
     print(f"Du Cange : {DC.n} vedettes")
     print(f"Vocabularium : {len(V.L)} lemmes, {len(V.renvois)} renvois, {n_groupes} groupes d'homonymes")
     print("Règles appliquées :", dict(regles.most_common()))
@@ -870,6 +874,91 @@ def subordinata(V, data, tbs, cache):
         out.append(f"| {tb} | {nb(m['mots'])} | {nb(m['sub'])} ({100*m['sub']/m['mots']:.1f} %) | {nb(m['sub_tete'])} | "
                    f"{nb(m['adv_propre'])} | {nb(m['adv_base'])} | {nb(m['part_verbe'])} | {nb(m['part_propre'])} |")
     ecrire("lemmatisatio-subordinata-treebanks.fr.md", "\n".join(out))
+
+
+# Catégorie des mots invariables : lemmes suivis, dans l'ordre des tableaux de docs/lemmatisatio/categoriae.fr.md.
+CAT_PARTICULAE = ["ergo", "igitur", "itaque", "quippe", "uero", "autem", "enim", "etenim", "nam", "namque", "ceterum",
+                  "tamen", "at", "atqui", "sed", "immo", "quidem", "quoque", "etiam", "ue", "nempe", "scilicet",
+                  "uidelicet", "nimirum", "quin", "quare", "proinde", "porro", "praeterea", "denique", "ideo"]
+CAT_INTERROGATIUA = ["an", "num", "nonne", "utrum"]
+CAT_NE = [("encl", "*-ne* enclitique"), ("quidem", "*ne… quidem*"), ("conj", "*ne* conjonction"),
+          ("neg", "*ne* prohibitif et autres"), ("nec", "*ne* de *ne-c*, *ne-que*")]
+
+
+def phrases_ud(tb):
+    """Phrases d'un treebank : (mots, tokens multi-mots (début, fin))."""
+    for f in sorted(glob.glob(os.path.join(UD, f"UD_Latin-{tb}", "*.conllu"))):
+        mots, mwt = [], []
+        with open(f, encoding="utf8") as fh:
+            for l in fh:
+                l = l.rstrip("\n")
+                if not l:
+                    if mots:
+                        yield mots, mwt
+                    mots, mwt = [], []
+                    continue
+                if l[0] == "#":
+                    continue
+                t = l.split("\t")
+                if "-" in t[0]:
+                    a, b = t[0].split("-")
+                    mwt.append((int(a), int(b)))
+                elif "." not in t[0]:
+                    mots.append(t)
+        if mots:
+            yield mots, mwt
+
+
+def emploi_ne(mots, i, mwt):
+    """Emploi d'un ne (lemme et forme ne) : encl, nec, quidem, conj, neg ; None pour un ne étranger (X)."""
+    t = mots[i]
+    n = int(t[0])
+    suiv = cle(mots[i + 1][1]) if i + 1 < len(mots) else ""
+    if t[3] == "X":
+        return None
+    if any(a < n <= b for a, b in mwt):
+        return "encl"
+    if suiv in ("c", "que") or any(a == n for a, _ in mwt):
+        return "nec"
+    if any(cle(u[2]).rstrip("0123456789") == "quidem" for u in mots[i + 1:i + 6]):
+        return "quidem"
+    return "conj" if t[7].startswith("mark") else "neg"
+
+
+def categoriae(tbs):
+    suivis = set(CAT_PARTICULAE + CAT_INTERROGATIUA)
+    par_lemme = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))  # lemme -> tb -> UPOS
+    par_emploi = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))  # emploi -> tb -> UPOS
+    for tb in tbs:
+        for mots, mwt in phrases_ud(tb):
+            for i, t in enumerate(mots):
+                lem = cle(t[2]).rstrip("0123456789")
+                if lem in suivis:
+                    par_lemme[lem][tb][t[3]] += 1
+                elif lem == "ne" and cle(t[1]) == "ne":
+                    e = emploi_ne(mots, i, mwt)
+                    if e:
+                        par_emploi[e][tb][t[3]] += 1
+
+    def case(c):
+        n = sum(c.values())
+        if not n:
+            return "—"
+        parts = [(u, round(100 * v / n)) for u, v in c.most_common() if 100 * v / n >= 1]
+        s = parts[0][0] if len(parts) == 1 else " / ".join(f"{u} {p}" for u, p in parts)
+        return f"{s} ({n:,})".replace(",", "\u202f")
+
+    tete = ["| | " + " | ".join(tbs) + " |", "|---|" + "---|" * len(tbs)]
+    for nom, lemmes in (("particulae", CAT_PARTICULAE), ("interrogatiua", CAT_INTERROGATIUA)):
+        lignes = [tete[0].replace("| |", "| lemme |", 1), tete[1]]
+        for lem in lemmes:
+            titre = "*-ue*" if lem == "ue" else f"*{lem}*"
+            lignes.append(f"| {titre} | " + " | ".join(case(par_lemme[lem][tb]) for tb in tbs) + " |")
+        ecrire(f"lemmatisatio-categoriae-{nom}.fr.md", "\n".join(lignes))
+    lignes = [tete[0].replace("| |", "| emploi |", 1), tete[1]]
+    for e, titre in CAT_NE:
+        lignes.append(f"| {titre} | " + " | ".join(case(par_emploi[e][tb]) for tb in tbs) + " |")
+    ecrire("lemmatisatio-categoriae-ne.fr.md", "\n".join(lignes))
 
 
 if __name__ == "__main__":
