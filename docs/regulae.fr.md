@@ -13,7 +13,7 @@ La norme cherche à donner **une seule analyse** à chaque construction, sans la
 
 ## Écarts avec la norme adnotationes-latinae
 
-La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur dix-sept points, validés : cinq pour suivre Pinkster, un pour suivre la page latine d'UD et CIRCSE, un pour suivre Pinkster et la majorité des treebanks, deux (validés le 11 décembre 2026) pour suivre Pinkster, et les huit derniers (validés le 12 décembre 2026) pour suivre Pinkster (*On Latin Adverbs*, 1972 ; *Oxford Latin Syntax*, § 3.22–3.27 et § 24.15) :
+La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur dix-huit points, validés : cinq pour suivre Pinkster, un pour suivre la page latine d'UD et CIRCSE, un pour suivre Pinkster et la majorité des treebanks, deux (validés le 11 décembre 2026) pour suivre Pinkster, et les neuf derniers (validés le 12 décembre 2026) pour suivre Pinkster (*On Latin Adverbs*, 1972 ; *Oxford Latin Syntax*, § 3.22–3.27 et § 24.15) :
 
 - **Participe apposé** ([PTC-2](phaenomena/participium.md#regle)) : rattaché au verbe en `advcl:pred`, et non au nom en `acl`.
 - **Ablatif sans préposition d'une force** et origine après *natus* ([AG-3, AG-4](phaenomena/agens.md#regle)) : `obl`, et non `obl:agent`.
@@ -32,12 +32,9 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 - **Particule d'une question indirecte** ([INT-5](phaenomena/interrogatio.md#regle)) : `mark`, et non `discourse`, car Pinkster y voit la marque de la subordination, comme *si* (§ 15.49–15.50, § 15.57).
 - **Particules exclusives et particularisantes** (*solum*, *tantum*, *saltem*) ([FOC-1](phaenomena/focus.md#regle)) : `advmod:emph`, et non `advmod`, car Pinkster en fait une seule classe avec *etiam* et *quoque* (§ 22.20).
 - **Proposition juxtaposée explicative** ([CO-5](phaenomena/coordinatio.md#regle)) : `parataxis`, et non `conj`, car Pinkster distingue la coordination asyndétique de la connexion explicative de phrases (§ 19.14, § 24.47).
+- **Apostrophe dans une subordonnée** ([VOC-1](phaenomena/uocatiuus.md#regle)) : rattachée au prédicat principal, et non à celui de la subordonnée, car Pinkster en fait une unité indépendante adressée à toute la phrase (§ 22.56).
 
-### Écarts proposés, en attente de validation
-
-Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructions de la chaîne d'annotation) a fait apparaître d'autres écarts. Six ont été validés (ci-dessus). Le suivant reste en attente, et les fiches les signalent :
-
-- **Apostrophe dans une subordonnée** ([VOC-1](phaenomena/uocatiuus.md#regle)) : rattachée au prédicat principal, et non à celui de la subordonnée.
+Aucun écart ne reste en attente de validation.
 
 ## Règles par fiche
 
@@ -345,7 +342,7 @@ Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructi
 
 | Règle | Énoncé |
 |---|---|
-| [VOC-1](phaenomena/uocatiuus.md#regle) | Un nom (ou un pronom, un adjectif substantivé) en apostrophe dépend en `vocative` du prédicat de la proposition à laquelle il est adressé. Cela vaut quelle que soit sa place : en tête, en incise ou à la fin. Si l'apostrophe est écrite à l'intérieur d'une subordonnée, elle dépend quand même du prédicat principal, car elle s'adresse à toute la phrase. Seule, sans proposition (*o Romani !*), elle est la racine. |
+| [VOC-1](phaenomena/uocatiuus.md#regle) | Un nom (ou un pronom, un adjectif substantivé) en apostrophe dépend en `vocative` du prédicat de la proposition à laquelle il est adressé. Cela vaut quelle que soit sa place : en tête, en incise ou à la fin. Si l'apostrophe est écrite à l'intérieur d'une subordonnée (*si uenies, Marce, gaudebo*), elle dépend quand même du prédicat principal, car elle s'adresse à toute la phrase. Dans un discours direct, ce prédicat principal est celui du discours, non celui du verbe de parole ([OR-1](phaenomena/oratio.md#regle)). Seule, sans proposition (*o Romani !*), elle est la racine. |
 | [VOC-2](phaenomena/uocatiuus.md#regle) | Le nom en apostrophe porte `Case=Voc`, même quand sa forme se confond avec le nominatif (*patres conscripti*, *stulti*). Ses dépendants ont leur relation habituelle : *mea*, *bone* `amod` ou `det`, *adulescentum* `nmod`. Une seconde apostrophe adressée à la même personne (*mea dulcis Ipsitilla, meae deliciae*) est `appos` de la première ([NOM-3](phaenomena/nomen.md#regle)). Une apostrophe à une autre personne est un second `vocative`. |
 | [VOC-3](phaenomena/uocatiuus.md#regle) | Les interjections sont `INTJ` : *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *ehem*, *euge*, *eia*, *ei*, ainsi que les jurons *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*. Une interjection dépend en `discourse` du prédicat de la phrase qu'elle précède ou qu'elle interrompt. *o* et *pro* devant une apostrophe ou une exclamation (*o nouercales manus*, *pro di immortales*, *o fortunatos*) dépendent du nom qui suit. Seule, une interjection est la racine. |
 | [VOC-4](phaenomena/uocatiuus.md#regle) | *ecce* et *en* + nominatif ou accusatif (*ecce homo*, *en Priamus*, *ecce tibi*) : la phrase est une phrase sans verbe ([SV-1](phaenomena/sine-verbo.md#regle)). Le nom est la racine, et *ecce* en dépend en `discourse`. L'accusatif d'exclamation (*me miserum !*) est la racine, de même. |

@@ -14,7 +14,6 @@ EXERCITIA.apropos = `Ces exercices accompagnent la norme **Regulae Latine adnota
 **Numérotation.** Le chapitre *Segmentation* de la lemmatisation numérote ses règles LT-1 à LT-7, comme la fiche *Lieu et temps*. Ici, elles sont appelées SEG-1 à SEG-7 pour éviter la confusion.`;
 
 EXERCITIA.exclues = [
-  ['VOC-1', 'apostrophe écrite dans une subordonnée : rattachée au prédicat principal ou à celui de la subordonnée. Les exercices ne mettent l\'apostrophe que dans des propositions simples.'],
 ];
 
 EXERCITIA.part({

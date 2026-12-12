@@ -128,11 +128,11 @@ Marce Marcus PROPN 3 vocative Case=Voc @VOC-1 @VOC-2:F @LS-5:L
 ueni venio VERB 0 root Mood=Imp
 
 § voc-01b VOC-1
-# note = apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, en attente)
+# note = apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, Pinkster § 22.56)
 si si SCONJ 2 mark
 uenies venio VERB 6 advcl
 , , PUNCT 4 punct
-Marce Marcus PROPN 6 vocative Case=Voc @VOC-1
+Marce Marcus PROPN 6 vocative Case=Voc @VOC-1:HD
 , , PUNCT 4 punct
 gaudebo gaudeo VERB 0 root
 

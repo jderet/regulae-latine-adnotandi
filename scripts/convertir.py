@@ -118,6 +118,15 @@ def corriger(mots):
             fixer("rel", m["rel"].split(":")[0], "inventaire")
         if regles:
             m["regles"] = regles
+    # VOC-1 : apostrophe rattachée à un prédicat subordonné -> prédicat principal
+    for m in mots:
+        h = par.get(m["tete"])
+        if m["rel"] == "vocative" and h and h["rel"].split(":")[0] in ("advcl", "acl", "csubj"):
+            while h and h["rel"].split(":")[0] in ("advcl", "acl", "csubj"):
+                h = par.get(h["tete"])
+            if h:
+                m["tete"] = h["id"]
+                m.setdefault("regles", []).append("VOC-1")
     # NOM-5 : pronom personnel rattaché en det à un nom (ego Lupus) -> le nom est appos du pronom
     for m in mots:
         h = par.get(m["tete"])

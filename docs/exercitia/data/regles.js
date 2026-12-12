@@ -640,6 +640,10 @@ EXERCITIA.regles = {
   "f": "Groupe nominal",
   "t": "Une apposition de proposition, c'est-à-dire un groupe nominal qui juge toute la proposition précédente (*rem non difficilem*, *id quod*), dépend du prédicat de cette proposition en `appos`. Une relative autonome dans ce rôle relève de REL-2."
  },
+ "VOC-1": {
+  "f": "Vocatif et interjections",
+  "t": "Un nom (ou un pronom, un adjectif substantivé) en apostrophe dépend en `vocative` du prédicat de la proposition à laquelle il est adressé. Cela vaut quelle que soit sa place : en tête, en incise ou à la fin. Si l'apostrophe est écrite à l'intérieur d'une subordonnée (*si uenies, Marce, gaudebo*), elle dépend quand même du prédicat principal, car elle s'adresse à toute la phrase. Dans un discours direct, ce prédicat principal est celui du discours, non celui du verbe de parole (OR-1). Seule, sans proposition (*o Romani !*), elle est la racine."
+ },
  "VOC-2": {
   "f": "Vocatif et interjections",
   "t": "Le nom en apostrophe porte `Case=Voc`, même quand sa forme se confond avec le nominatif (*patres conscripti*, *stulti*). Ses dépendants ont leur relation habituelle : *mea*, *bone* `amod` ou `det`, *adulescentum* `nmod`. Une seconde apostrophe adressée à la même personne (*mea dulcis Ipsitilla, meae deliciae*) est `appos` de la première (NOM-3). Une apostrophe à une autre personne est un second `vocative`."

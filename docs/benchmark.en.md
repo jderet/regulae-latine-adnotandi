@@ -48,7 +48,7 @@ An ambiguous sentence has a reference tree and one or more alternative trees ([A
 
 If the system tokenises differently, words are aligned by character offsets; an unaligned word fails its probes. `--json` writes the details.
 
-The rule the author has not yet validated (VOC-1) is scored separately and left out of the conformity rate. Procedural rules (GEN-1, LX-1, LX-2, LX-4, LX-5, LX-9, LH-5, LE-7: priorities, lookup in the Vocabularium and Du Cange, choice between homonyms) are probed through their effect on a word: the lemma and `Lemme=` identifier chosen, the `DuCange=` headword, the analysis the prevailing rule imposes. LX-9 (uniqueness) is a pair: two spellings of the same word must receive the same lemma.
+Every rule has been validated by the author and counts toward the conformity rate. A rule awaiting validation would be scored separately. Procedural rules (GEN-1, LX-1, LX-2, LX-4, LX-5, LX-9, LH-5, LE-7: priorities, lookup in the Vocabularium and Du Cange, choice between homonyms) are probed through their effect on a word: the lemma and `Lemme=` identifier chosen, the `DuCange=` headword, the analysis the prevailing rule imposes. LX-9 (uniqueness) is a pair: two spellings of the same word must receive the same lemma.
 
 ## Gold validation
 

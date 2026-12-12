@@ -3133,7 +3133,7 @@
 # sent_id = voc-01b
 # text = si uenies, Marce, gaudebo
 # regles = VOC-1
-# note = apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, en attente)
+# note = apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, Pinkster § 22.56)
 1	si	si	SCONJ	_	_	2	mark	_	_
 2	uenies	venio	VERB	_	_	6	advcl	_	_
 3	,	,	PUNCT	_	_	4	punct	_	_

@@ -2773,14 +2773,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [VOC-1](phaenomena/uocatiuus.md#rule): A noun (or pronoun, or nominalised adjective) used in address depends as `vocative` on the predicate of the clause it is addressed in.
 
-*awaiting validation: scored separately, outside the conformity rate.*
-
 - `voc-01a` *Marce, ueni*
     - *Marce* : head *ueni*, `vocative`
     - *apostrophe : vocative du prédicat ; les virgules se rattachent à l'apostrophe*
 - `voc-01b` *si uenies, Marce, gaudebo*
     - *Marce* : head *gaudebo*, `vocative`
-    - *apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, en attente)*
+    - *apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, Pinkster § 22.56)*
 - `voc-01c` *o Romani*
     - *Romani* : root
     - *apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)*
@@ -5758,6 +5756,7 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `voc-01c` *o Romani* | 1 *o* | upos INTJ → PART, rel discourse → advmod:emph | VOC-3 | ✓ |
 | `int-05a` *quaero num ueniat* | 2 *num* | rel mark → discourse | INT-5 | ✓ |
 | `foc-01c` *sapiens solum uiuit* | 2 *solum* | rel advmod:emph → advmod | FOC-1 | ✓ |
+| `voc-01b` *si uenies, Marce, gaudebo* | 4 *Marce* | tete 6 → 2 | VOC-1 | ✓ |
 | `le-02` *ly homo currit* | 1 *ly* | upos DET → PRON | DET-5 |  |
 | `lp-04b` *tot homines* | 1 *tot* | rel det → nummod | NUM-1 |  |
 | `lr-05` *Iesus intrauit Hierusalem* | 1 *Iesus* | rel nsubj → flat:name | NP-1 |  |

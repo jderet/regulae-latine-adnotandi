@@ -2771,14 +2771,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [VOC-1](phaenomena/uocatiuus.md#regle) : Un nom (ou un pronom, un adjectif substantivé) en apostrophe dépend en `vocative` du prédicat de la proposition à laquelle il est adressé.
 
-*en attente de validation : notée à part, hors du taux de conformité.*
-
 - `voc-01a` *Marce, ueni*
     - *Marce* : tête *ueni*, `vocative`
     - *apostrophe : vocative du prédicat ; les virgules se rattachent à l'apostrophe*
 - `voc-01b` *si uenies, Marce, gaudebo*
     - *Marce* : tête *gaudebo*, `vocative`
-    - *apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, en attente)*
+    - *apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, Pinkster § 22.56)*
 - `voc-01c` *o Romani*
     - *Romani* : racine
     - *apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)*
@@ -5756,6 +5754,7 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `voc-01c` *o Romani* | 1 *o* | upos INTJ → PART, rel discourse → advmod:emph | VOC-3 | ✓ |
 | `int-05a` *quaero num ueniat* | 2 *num* | rel mark → discourse | INT-5 | ✓ |
 | `foc-01c` *sapiens solum uiuit* | 2 *solum* | rel advmod:emph → advmod | FOC-1 | ✓ |
+| `voc-01b` *si uenies, Marce, gaudebo* | 4 *Marce* | tete 6 → 2 | VOC-1 | ✓ |
 | `le-02` *ly homo currit* | 1 *ly* | upos DET → PRON | DET-5 |  |
 | `lp-04b` *tot homines* | 1 *tot* | rel det → nummod | NUM-1 |  |
 | `lr-05` *Iesus intrauit Hierusalem* | 1 *Iesus* | rel nsubj → flat:name | NP-1 |  |

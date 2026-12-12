@@ -65,7 +65,7 @@ from convertir import corriger  # noqa: E402
 
 # Règles dont l'écart avec adnotationes-latinae attend la validation de l'auteur : leurs sondes sont
 # évaluées à part, sans entrer dans le taux de conformité.
-EN_ATTENTE = {"VOC-1"}
+EN_ATTENTE = set()  # règles en attente de validation : aucune depuis le 12 décembre 2026
 # Règles qu'on ne peut pas sonder sur une phrase isolée (procédure, choix d'une source, ordre de priorité).
 # Elles sont exclues du contrôle de couverture, avec la raison.
 # Règles qu'aucune phrase isolée ne peut vérifier, avec la raison. Toutes les règles de procédure (GEN-1, LX-1,

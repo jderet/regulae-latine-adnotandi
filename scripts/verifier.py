@@ -142,6 +142,9 @@ def verifier(mots):
             E.append(("VOC-3", m["id"], f"o {up} {r}"))
         if lem in EMPHASE and up == "ADV" and r in ("advmod", "discourse"):
             E.append(("FOC-1", m["id"], f"{lem} {r}"))
+        # VOC-1 : l'apostrophe dépend du prédicat principal, jamais d'un prédicat subordonné
+        if r == "vocative" and h and h["rel"].split(":")[0] in ("advcl", "acl", "csubj"):
+            E.append(("VOC-1", m["id"], f"vocative d'un {h['rel']}"))
         # INT-5 : particule interrogative en tête d'une question indirecte (ccomp, csubj) : mark
         if lem in Q_PART and up == "PART" and r == "discourse" and h and h["rel"].split(":")[0] in ("ccomp", "csubj"):
             E.append(("INT-5", m["id"], f"{lem} discourse dans une question indirecte"))

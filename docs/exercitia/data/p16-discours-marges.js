@@ -26,11 +26,13 @@ EXERCITIA.part({
     {
       titre: 'Apostrophe et interjections',
       lecon: `- Le nom en apostrophe dépend du prédicat en \`vocative\` (relation UD). Il porte \`Case=Voc\`, même quand sa forme se confond avec le nominatif ; ses dépendants ont leur relation habituelle (*mi fili* : *mi* \`det\`) (VOC-2).
+- Écrite à l'intérieur d'une subordonnée, l'apostrophe dépend quand même du **prédicat principal** : elle s'adresse à toute la phrase (VOC-1).
 - ***ecce*** / ***en*** + nom (*ecce homo*) : phrase sans verbe ; le nom est la racine, *ecce* en dépend en \`discourse\` (VOC-4, SV-1).
 - Les **interjections** (*o*, *heu*, *heus*, *hercle*) sont \`INTJ\` \`discourse\`. *o* devant une apostrophe ou une exclamation dépend du nom qui suit ; ce n'est pas une particule \`PART\` (VOC-3, LI-6).
 - ***uae*** + datif (*uae uictis*) : l'interjection est la racine, le datif en dépend en \`obl\` (VOC-5).`,
       ex: [
         { s: 'ueni venio VERB 0 root; , , PUNCT 3 punct; Marce Marcus PROPN 1 vocative Case=Voc|Gender=Masc|Number=Sing', fr: 'Viens, Marcus.', ask: [['rel', 3, ['nsubj', 'obj', 'appos']], ['feats', 3, ['Case']]], n: { 3: 'Apostrophe : `vocative` du prédicat, `Case=Voc` (VOC-2).', 2: 'Signe avant une apostrophe : rattaché à la tête de l\'apostrophe (EX-6).' }, r: 'VOC-2 EX-6' },
+        { s: 'si si SCONJ 2 mark; uenies venio VERB 6 advcl; , , PUNCT 4 punct; Marce Marcus PROPN 6 vocative Case=Voc|Gender=Masc|Number=Sing; , , PUNCT 4 punct; gaudebo gaudeo VERB 0 root', fr: 'Si tu viens, Marcus, je me réjouirai.', ask: [['head', 4]], n: { 4: 'L\'apostrophe est écrite dans la subordonnée, mais elle s\'adresse à toute la phrase : elle dépend du prédicat principal *gaudebo* (VOC-1, Pinkster § 22.56).' }, r: 'VOC-1' },
         { s: 'audi audio VERB 0 root; mi meus DET 3 det; fili filius NOUN 1 vocative Case=Voc|Gender=Masc|Number=Sing', fr: 'Écoute, mon fils.', ask: [['lemme', 2], ['rel', 2, ['amod', 'nmod', 'vocative']]], n: { 2: '*mi* : vocatif de *meus*, `DET` `det` du nom (VOC-2, POS-2).', 3: '`Case=Voc` (VOC-2).' }, r: 'VOC-2 POS-2' },
         { s: 'ecce ecce INTJ 2 discourse; homo homo NOUN 0 root', fr: 'Voici l\'homme.', ask: [['head', 1], ['upos', 1]], n: { 1: '*ecce* + nom : le nom est la racine, *ecce* en dépend en `discourse` (VOC-4).' }, r: 'VOC-4' },
         { s: 'audi audio VERB 0 root; o o INTJ 3 discourse; Marce Marcus PROPN 1 vocative Case=Voc|Gender=Masc|Number=Sing', fr: 'Écoute, ô Marcus.', ask: [['upos', 2], ['head', 2], ['rel', 2, ['advmod:emph', 'vocative', 'mark']]], n: { 2: '*o* est une interjection d\'appel (Pinkster § 22.50) : `INTJ` `discourse`, rattaché à l\'apostrophe qu\'il introduit, et non `PART` `advmod:emph` (VOC-3, LI-6).' }, r: 'VOC-3 LI-6' },

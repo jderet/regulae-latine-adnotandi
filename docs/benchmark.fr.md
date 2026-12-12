@@ -69,7 +69,7 @@ Une phrase ambiguë a un arbre de référence et un ou plusieurs arbres alternat
 
 Si le système segmente autrement que l'or, les mots sont alignés par position de caractères ; un mot non aligné fait échouer ses sondes. `--json` écrit le détail pour un traitement ultérieur.
 
-La règle que l'auteur n'a pas encore validée (VOC-1) est notée à part et n'entre pas dans le taux de conformité. Les règles de procédure (GEN-1, LX-1, LX-2, LX-4, LX-5, LX-9, LH-5, LE-7 : priorités, recherche dans le Vocabularium et le Du Cange, choix entre homonymes) sont sondées par leur effet sur un mot : le lemme et l'identifiant `Lemme=` retenus, la vedette `DuCange=`, l'analyse qu'impose la règle prioritaire. LX-9 (unicité) est une paire : deux graphies du même mot doivent recevoir le même lemme.
+Toutes les règles sont validées par l'auteur et entrent dans le taux de conformité. Une règle en attente de validation serait notée à part. Les règles de procédure (GEN-1, LX-1, LX-2, LX-4, LX-5, LX-9, LH-5, LE-7 : priorités, recherche dans le Vocabularium et le Du Cange, choix entre homonymes) sont sondées par leur effet sur un mot : le lemme et l'identifiant `Lemme=` retenus, la vedette `DuCange=`, l'analyse qu'impose la règle prioritaire. LX-9 (unicité) est une paire : deux graphies du même mot doivent recevoir le même lemme.
 
 ## Validation de l'or
 
