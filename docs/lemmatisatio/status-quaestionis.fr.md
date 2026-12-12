@@ -255,6 +255,14 @@ Le lemme du LASLA suit le Forcellini. Ses indices d'homonymes (*populus1*, *popu
 **Fantoli, M., Passarotti, M. et Longrée, D. (2024). « Lemmas in Dialogue: Linking the L.A.S.L.A. Corpus to the LiLa Knowledge Base ». *Recent Trends and Findings in Latin Linguistics* II, De Gruyter, p. 297–314** [non lu : accès payant].
 Version longue du précédent. Les données qu'il décrit sont publiques et ont été dépouillées (entrée suivante).
 
+**Fantoli, M. (s. d., vers 2023). « Disclosing LASLA: linking LASLA lemmas to the LiLa Knowledge Base ». Diapositives, journée de clôture du projet LiLa, KU Leuven / ULiège, 21 p.** [lu en entier].
+Présentation du même travail que le chapitre de 2024. Le LASLA compte 2,5 millions de mots, et son schéma d'annotation a été élaboré en interne à partir des catégories des grammaires traditionnelles. Sa lemmatisation est « fondée sur le Forcellini », et son analyse morphologique sur le contexte. Trois points concernent la norme.
+- **Homonymes** : quand la morphologie ne suffit pas, le LASLA les distingue par son propre dictionnaire. LiLa les distingue par les ressources qui lui sont reliées : la formation des mots de WFL (*contingo* tiré de *tingo* ou de *tango*), le Lewis & Short (*sero* « planter » ou « joindre »), et les quantités inscrites dans la graphie du lemme. 2 118 lemmes homographes ont été départagés ainsi.
+- **Appariements multiples** (932 lemmes) : ils viennent surtout de la diachronie (*conditor*) et des variantes de lemme. On les a restreints par la classe de flexion.
+- **Absences** (3 369 lemmes sans correspondant) : elles viennent surtout de la frontière entre `PROPN` et `NOUN`.
+
+*Apport* : la méthode de LiLa pour départager les homonymes est celle de la norme. La catégorie et la flexion viennent d'abord, puis le sens d'après le dictionnaire de référence et la formation du mot (LH-2 à LH-4). La frontière entre `PROPN` et `NOUN` est la principale source d'écart entre le LASLA et LiLa, ce que tranchent LR-7 et LS-4.
+
 **CIRCSE/LASLA v1.0.1 (2023). *Linking LASLA corpus – LiLa LemmaBank*. Zenodo, doi:10.5281/zenodo.8370759, CC BY-NC-SA** [données dépouillées en entier].
 Le corpus du LASLA (1 839 371 mots, 242 fichiers CoNLL-U étendus) donne pour chaque mot :
 - le lemme LASLA et son indice d'homonyme (`LASLAVariant`, `N` pour les noms propres) ;
@@ -391,5 +399,6 @@ Il fait un lemme de chaque article et de chaque sous-lemme du Lewis & Short qui 
 - Reichle, E. (2017). *Annotation guidelines for substandard Latin* (PaLaFra).
 - Marongiu, P. et Sassolini, E. (2026). « From Lemmatization to Legal Terminology ». LT4HALA 2026, p. 418–428.
 - Forcellini, Ae. (1864–1871). *Lexicon totius Latinitatis*, éd. Corradini et Perin, Padoue. Archive.org : forcellini1 à forcellini4, 5forcellini.
+- Fantoli, M. (s. d.). « Disclosing LASLA: linking LASLA lemmas to the LiLa Knowledge Base ». Diapositives, KU Leuven / ULiège.
 - CIRCSE/LASLA v1.0.1 (2023). *Linking LASLA corpus – LiLa LemmaBank*. Zenodo, doi:10.5281/zenodo.8370759.
 - adnotationes-latinae : `scripts/annotation/norme.md`, `decisions.md`, `lemmes.tsv`, `vedettes.tsv`.
