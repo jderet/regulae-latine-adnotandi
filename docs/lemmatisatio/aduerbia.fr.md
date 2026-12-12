@@ -5,7 +5,7 @@
 !!! abstract "Norme"
     **LA-1. Forme de citation.** Un adverbe est invariable : son lemme est sa forme au positif, dans la graphie du Vocabularium (*cotidie* ⇒ *cottidie*, *quotidie* ⇒ *cottidie*, *setius* ⇒ *secus*).
 
-    **LA-2. Adverbes dérivés.** Un adverbe dérivé d'un adjectif, d'un nom ou d'un pronom a son propre lemme (décision 47, UD) : *bene*, *male*, *fortiter*, *facile*, *certe*, *vere*, *longe*, *recte*, *sane*, *valde*, *similiter*, *praecipue*, *subito*, *forte*, *statim*, *partim*, *ibi*, *hinc*, *huc*, *inde*, *unde*, *ubi*, *quo*, *qua*, *quomodo*. On ne le rattache jamais à l'adjectif (Perseus : *similiter* ⇒ *similis*, *certe* ⇒ *certus*). Peu importe que le dictionnaire le définisse dans l'article de l'adjectif (*similiter* dans *similis*, *absurde* dans *absurdus*) ou n'en ait aucune entrée : voir [LD-3](subordinata.md#4-regles).
+    **LA-2. Adverbes dérivés.** Un adverbe dérivé d'un adjectif, d'un nom ou d'un pronom a son propre lemme (décision 47, UD ; Pinkster 1972, ch. 5, qui conclut à la dérivation) : *bene*, *male*, *fortiter*, *facile*, *certe*, *vere*, *longe*, *recte*, *sane*, *valde*, *similiter*, *praecipue*, *subito*, *forte*, *statim*, *partim*, *ibi*, *hinc*, *huc*, *inde*, *unde*, *ubi*, *quo*, *qua*, *quomodo*. On ne le rattache jamais à l'adjectif (Perseus : *similiter* ⇒ *similis*, *certe* ⇒ *certus*). Peu importe que le dictionnaire le définisse dans l'article de l'adjectif (*similiter* dans *similis*, *absurde* dans *absurdus*) ou n'en ait aucune entrée : voir [LD-3](subordinata.md#4-regles).
 
     **LA-3. Cas figés pris comme adverbes.** Un neutre, un ablatif ou un accusatif figé employé comme adverbe (`ADV`) a pour lemme l'entrée d'adverbe du Vocabularium, s'il en a une. Liste fermée des cas fréquents :
 
@@ -24,7 +24,7 @@
 
     Si le mot n'est pas `ADV` mais le nom ou l'adjectif lui-même (*tantum argenti* : `DET`), il prend le lemme de l'adjectif (*tantus*).
 
-    **LA-4. Degrés des adverbes.** Le comparatif et le superlatif d'un adverbe ont le lemme de l'adverbe au positif ([LEM-4](../phaenomena/lemmata.md#regle)). Liste fermée :
+    **LA-4. Degrés des adverbes.** Le comparatif et le superlatif d'un adverbe ont le lemme de l'adverbe au positif ([LEM-4](../phaenomena/lemmata.md#regle)). Pinkster (1972, p. 70) rattache plutôt *prudentissime* au superlatif *prudentissimus*. La norme suit UD, qui fait du degré une flexion (`Degree`), comme pour l'adjectif (voir [LD-2](subordinata.md#4-regles)). Liste fermée :
 
     | Formes | Lemme | Formes | Lemme |
     |---|---|---|---|

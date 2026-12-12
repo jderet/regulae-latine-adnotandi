@@ -38,7 +38,13 @@ Appliqué au latin :
 
 - **degrés** : le comparatif et le superlatif sont des formes de l'adjectif (UD : trait `Degree`). *maior* n'est pas un lemme, même avec sa propre vedette.
 - **participes** : ce sont des formes du verbe. Un participe devenu adjectif (*doctus* « savant ») est un autre lexème, produit par conversion. Le même mot *docti* peut donc relever de l'un ou de l'autre selon l'emploi : c'est la « zone grise » d'UD, que la norme tranche par l'UPOS (LJ-5).
-- **adverbes en *-e*, *-ter*, *-im*** : leur statut est discuté en linguistique latine. Pinkster (1972, ch. 5) examine les deux analyses : forme de l'adjectif, ou mot dérivé. Hummel (2014) relève que les deux thèses ont leurs partisans, pour *-iter* comme pour l'anglais *-ly*. Pour une norme d'annotation, le changement de catégorie tranche (adjectif ⇒ adverbe) : c'est le choix d'UD, de WFL et de la plupart des treebanks (§ 2.4).
+- **adverbes en *-e*, *-ter*, *-im*** : leur statut a été discuté en linguistique latine. Pinkster (1972, ch. 5) examine la thèse flexionnelle sous ses trois formes :
+    - adverbe et adjectif, formes d'un même lexème ;
+    - morphème vide (Kuryłowicz) ;
+    - cas adverbial (Bergsland, Hjelmslev).
+
+  Il la rejette et conclut pour la **dérivation**. L'adverbe n'a ni nombre ni genre, il n'est pas réservé au verbe, et il évolue souvent autrement que l'adjectif (*sane* « certes » / *sanus* « sain »). Il cite *docte* comme exemple. Hummel (2014) rappelle que la question se pose aussi pour l'anglais *-ly*. La norme suit donc à la fois Pinkster, UD, WFL et la pratique des corpus (§ 2.4) : un adverbe dérivé est un autre lemme.
+- **degrés de l'adverbe** : selon Pinkster, *prudentissime* est apparenté au superlatif *prudentissimus*. Ce n'est pas, à strictement parler, un degré de *prudenter*. La norme garde néanmoins *prudentissime* sous *prudenter*, avec `Degree=Abs`. UD traite le degré comme une flexion (trait `Degree`), et tous les corpus le notent dans l'analyse, sans en faire un lemme (LA-4). C'est un choix assumé de cohérence avec la règle des adjectifs (LJ-3).
 - **substantivation** : *bonum* « le bien » est un nom tiré de l'adjectif par conversion. WFL l'enregistre comme une règle de formation (A-To-N : *malus* ⇒ *malum*).
 
 ### 2.3 Lexicographie
@@ -191,9 +197,8 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
 
 ## 6. Limites de l'enquête
 
-- **Sources fermées.** Deux travaux n'ont pas pu être lus en entier, faute d'accès libre.
+- **Source fermée.** Un travail n'a pas pu être lu, faute d'accès libre.
     - **Fantoli, Passarotti et Longrée (2024).** Chapitre payant chez De Gruyter. Les données qu'il décrit sont en revanche publiques : le corpus du LASLA relié à LiLa a été dépouillé intégralement (§ 2.6). L'article de 2022 sur le même travail a été lu.
-    - **Pinkster (1972), chapitre 5.** Payant chez Cambridge et chez De Gruyter. Il n'est ni sur archive.org ni dans le catalogue DOAB. Le résumé de l'éditeur pose deux solutions : l'adverbe est une forme de l'adjectif, ou il lui est apparenté par dérivation. Il signale une difficulté pour la première : décrire le comparatif et le superlatif d'un adverbe sans flexion. La norme ne dépend pas de la conclusion de Pinkster. Elle suit le critère d'UD (changement de catégorie) et la pratique des corpus, LASLA compris.
 
   Aucune ressource lue ne fait de la place dans un dictionnaire un critère de lemme. Ni le Forcellini lui-même, ni le LASLA, qui le suit, ne le font.
 - **Classes résiduelles.** La classe « autres » du § 1 a été dépouillée mot par mot, du plus fréquent au moins fréquent. Chaque cas relève d'une règle existante :

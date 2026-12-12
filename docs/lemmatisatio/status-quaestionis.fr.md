@@ -330,13 +330,23 @@ L'article harmonise les traits des cinq treebanks UD et du LASLA pour évaluer l
 
 ### 5.5 Linguistique et lexicographie
 
-**Pinkster, H. (1972). *On Latin Adverbs*. Amsterdam, North-Holland (réimpr. Amsterdam University Press, 2005), ch. 5, « Adverbs as Derived Forms », p. 63–70** [résumé de l'éditeur seul : chapitre payant chez Cambridge et chez De Gruyter].
-Le chapitre se demande comment rendre compte du fait que la plupart des adverbes sont apparentés, par la forme et par le sens, à des adjectifs, des noms, des pronoms ou des verbes. Il oppose deux solutions :
-1. l'adverbe est une forme de ces mots, et n'est donc pas une catégorie à part ;
-2. l'adverbe leur est apparenté par dérivation, et c'est un mot invariable. C'est la vue traditionnelle, qui remonte à Chrysippe.
+**Pinkster, H. (1972). *On Latin Adverbs*. Amsterdam, North-Holland (réimpr. Amsterdam University Press, 2005–2006), ch. 5, « Adverbs as Derived Forms », p. 63–70** [lu en entier].
+Pinkster examine les deux analyses possibles de l'adverbe apparenté à un adjectif, un nom, un pronom ou un verbe : forme fléchie de ce mot, ou mot dérivé et invariable. Il discute les trois versions de la thèse flexionnelle.
+1. **Adverbe et adjectif, formes d'un même lexème** (Matthews 1967 ; *prudens homo* / *prudenter fecit*). La thèse laisse inexpliqués les adverbes « primaires » sans adjectif (*clam*, *tam*, *sic*). Elle oublie aussi que l'adverbe ne se construit pas seulement avec un verbe.
+2. **Adjectif marqué par un morphème vide** (Kuryłowicz 1936, 1954). Le suffixe *-ter* signale seulement la fonction, comme l'accusatif signale l'objet.
+3. **Cas adverbial** (Bergsland 1940, après Hjelmslev 1935). Les quatre types d'adverbes (*prudenter*, *articulatim*, *recessim*, *hic*) seraient des cas d'un adjectif, d'un nom, d'un verbe ou d'un pronom.
 
-La première solution a trois versions : adverbe et adjectif sont des formes d'un même lexème ; l'adverbe est formé par un morphème vide ; tous les adverbes sont des cas adverbiaux. Le résumé lui oppose une difficulté : il faut alors décrire le comparatif et le superlatif d'un adverbe.
-*Apport* : il montre que la question est réelle en linguistique latine. Une norme d'annotation doit donc la trancher par convention, et le fait ici avec le critère d'UD (changement de catégorie).
+Pinkster écarte la troisième version :
+- un vrai cas porte aussi le nombre et le genre ;
+- *articulatim* ne peut pas recevoir d'adjectif, donc n'a rien d'un nom ;
+- *recessim* n'a ni objet ni rien de verbal ;
+- *crudeliter inimicus* et *crudelis inimicus* ne s'expliquent pas par le même relateur ;
+- il faudrait des cas ad hoc, qu'on ne trouve nulle part ailleurs.
+
+Il ajoute un argument de sens : l'adverbe évolue souvent autrement que l'adjectif (*sane* « certes » / *sanus* « sain »). Il conclut pour la dérivation, avec Kühner et Holzweissig (1912), O'Brien (1965) et Robins (1967), qui l'illustre justement par *docte*. Les adverbes sont des particules secondaires, tirées de certains radicaux par des procédés morphologiques, et leur syntaxe diffère de celle de leur base.
+
+Il en tire une conséquence pour les degrés. « Comparatif et superlatif d'un adverbe » n'est pas exact : *prudentissime* est un adverbe apparenté au superlatif *prudentissimus*, lui-même apparenté au lexème PRUDENS. Il le maintient malgré *diutius* et *diutissime*, qui n'ont pas d'adjectif (n. 14 : les degrés ne s'expliquent guère par la construction).
+*Apport* : la position de la linguistique latine de référence sur la question centrale du chapitre LD. L'adverbe dérivé est un autre mot que l'adjectif, donc un autre lemme (LA-2, LD-3). Sur les degrés, la norme s'écarte sciemment de la conclusion stricte de Pinkster. Elle suit UD, qui traite le degré comme une flexion (trait `Degree`), et la pratique de tous les corpus, LASLA compris, qui codent le degré dans l'analyse. *prudentissime* reste donc sous *prudenter* avec `Degree=Abs` (LA-4, [LD-2](subordinata.md#4-regles)).
 
 **Hummel, M. (2014). « The Adjective-Adverb Interface in Romance and English »** [introduction lue].
 L'article rappelle que le statut de *-iter*, de l'anglais *-ly* et du roman *-ment(e)* est discuté (Pinkster 1972 ; Haspelmath 1996 ; Ricca 1998). Les uns y voient une flexion, les autres un suffixe.
