@@ -31,7 +31,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 25 | 40 |
 | [Reported speech](#reported-speech) | 7 | 15 | 22 |
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
-| [Questions](#questions) | 9 | 27 | 41 |
+| [Questions](#questions) | 9 | 29 | 45 |
 | [Negation](#negation) | 9 | 30 | 42 |
 | [Particles and connectives](#particles-and-connectives) | 7 | 21 | 30 |
 | [Prepositions](#prepositions) | 8 | 28 | 36 |
@@ -65,9 +65,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **710** | **1395** |
+| **Total** | **371** | **712** | **1399** |
 
-Sentences count the 706 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 708 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -2127,6 +2127,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `int-02b` *tune uenis?*
     - *ne* : head *uenis*, `discourse`
     - *-ne sur un mot qui n'est pas le prédicat : il dépend du prédicat*
+- `int-05e` *quaero ueneritne*
+    - *ne* : lemma *ne*, split in *ueneritne*
+    - *-ne en question indirecte : marque de subordination, PART mark du prédicat de la question (Pinkster § 15.50)*
+- `int-05f` *uenitne?*
+    - *ne* : head *uenit*, `discourse`, `PART`
+    - *-ne en question directe : PART discourse, la phrase a sa force propre*
 
 #### INT-3
 
@@ -2164,12 +2170,16 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [INT-5](phaenomena/interrogatio.md#rule): An indirect question is `ccomp` of the verb that governs it.
 
-*awaiting validation: scored separately, outside the conformity rate.*
-
 - `int-05a` *quaero num ueniat*
     - *num* : head *ueniat*, `mark`, `PART`
     - *ueniat* : head *quaero*, `ccomp`
-    - *question indirecte : ccomp ; la particule mark (INT-5, en attente)*
+    - *question indirecte : ccomp ; la particule mark (INT-5)*
+- `int-05e` *quaero ueneritne*
+    - *ne* : head *uenerit*, `mark`, `PART`
+    - *-ne en question indirecte : marque de subordination, PART mark du prédicat de la question (Pinkster § 15.50)*
+- `int-05f` *uenitne?*
+    - *ne* : `discourse`
+    - *-ne en question directe : PART discourse, la phrase a sa force propre*
 - `int-05b` *incertum est utrum ueniat*
     - *utrum* : head *ueniat*, `mark`
     - *ueniat* : head *incertum*, `csubj`
@@ -5732,6 +5742,7 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `int-04a` *utrum uenis an manes?* | 3 *an* | upos CCONJ → PART | INT-4 | ✓ |
 | `par-02g` *sed uero Caesar uenit* | 2 *uero* | rel advmod → discourse | PAR-2 |  |
 | `voc-01c` *o Romani* | 1 *o* | upos INTJ → PART, rel discourse → advmod:emph | VOC-3 | ✓ |
+| `int-05a` *quaero num ueniat* | 2 *num* | rel mark → discourse | INT-5 | ✓ |
 | `le-02` *ly homo currit* | 1 *ly* | upos DET → PRON | DET-5 |  |
 | `lp-04b` *tot homines* | 1 *tot* | rel det → nummod | NUM-1 |  |
 | `lr-05` *Iesus intrauit Hierusalem* | 1 *Iesus* | rel nsubj → flat:name | NP-1 |  |

@@ -268,10 +268,24 @@ necne necne CCONJ 1 conj @INT-4
 ? ? PUNCT 1 punct
 
 § int-05a INT-5
-# note = question indirecte : ccomp ; la particule mark (INT-5, en attente)
+# note = question indirecte : ccomp ; la particule mark (INT-5)
 quaero quaero VERB 0 root
 num num PART 3 mark @INT-5:HDU
 ueniat venio VERB 1 ccomp Mood=Sub @INT-5
+
+§ int-05e INT-5 INT-2
+# paire = int-5-ne
+# note = -ne en question indirecte : marque de subordination, PART mark du prédicat de la question (Pinkster § 15.50)
+quaero quaero VERB 0 root
+uenerit venio VERB 1 ccomp Mood=Sub
+~ne ne PART 2 mark @INT-5:HDU @INT-2:SL
+
+§ int-05f INT-5 INT-2
+# paire = int-5-ne
+# note = -ne en question directe : PART discourse, la phrase a sa force propre
+uenit venio VERB 0 root
+~ne ne PART 1 discourse @INT-5:D @INT-2:HDU
+? ? PUNCT 1 punct
 
 § int-05b INT-5
 # note = question indirecte sujet : csubj

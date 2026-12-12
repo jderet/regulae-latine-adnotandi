@@ -265,6 +265,8 @@ int-04a	utrum uenis an manes?
 int-04b	an amas?
 int-04c	uenis necne?
 int-05a	quaero num ueniat
+int-05e	quaero ueneritne
+int-05f	uenitne?
 int-05b	incertum est utrum ueniat
 int-05c	quaeritur utrum mundus aeternus sit
 int-05d	scio ubi sit

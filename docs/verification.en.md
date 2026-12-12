@@ -33,6 +33,7 @@ The checker covers tree shape, the relation inventory, closed categories, functi
 | [OBQ-2](phaenomena/obliqui.md#rule) | `iobj` |
 | [PAR-1](phaenomena/particulae.md#rule) | *ceterum* other than `CCONJ` `cc` |
 | [PAR-2](phaenomena/particulae.md#rule) | *igitur*, *ergo*, *itaque* as `cc`; listed connective not `PART`; *uero* neither `PART` `discourse` nor `ADV` `advmod` |
+| [INT-5](phaenomena/interrogatio.md#rule) | question particle as `discourse` in an indirect question (`ccomp`, `csubj`) |
 | [INT-4](phaenomena/interrogatio.md#rule) | *an* as `cc` but not `CCONJ`, or `CCONJ` outside `cc` |
 | [VOC-3](phaenomena/uocatiuus.md#rule) | *o* not `INTJ` |
 | [SUB-3](phaenomena/substantiuum.md#rule) | plural of a quantifier lemmatised as a plural (*omnes*, *pauci*…) |
@@ -48,7 +49,7 @@ Deviations per 1,000 words, with the raw count in brackets. These figures measur
 
 | Rule | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **21.5 (625)** | **28.5 (832)** | **112.0 (23025)** | **28.4 (12798)** | **48.3 (11700)** | **29.5 (1638)** |
+| **Total** | **21.5 (626)** | **28.5 (833)** | **112.0 (23025)** | **28.4 (12798)** | **48.3 (11700)** | **29.6 (1646)** |
 | AG-3 | 3.9 (112) | — | 0.2 (34) | 0.1 (35) | — | 1.9 (105) |
 | CIR-1 | 0.2 (7) | 0.8 (24) | 1.0 (207) | 0.1 (32) | 0.0 (9) | 0.2 (11) |
 | CO-2 | — | 0.1 (4) | 0.1 (15) | 2.6 (1164) | 0.7 (163) | 0.1 (3) |
@@ -64,6 +65,7 @@ Deviations per 1,000 words, with the raw count in brackets. These figures measur
 | FOC-2 | 1.1 (31) | 2.3 (67) | 0.0 (1) | 2.5 (1136) | 2.0 (495) | 1.4 (78) |
 | GER-3 | — | — | 1.3 (262) | — | — | — |
 | INT-4 | 1.1 (31) | 0.2 (7) | — | — | — | — |
+| INT-5 | 0.0 (1) | 0.0 (1) | — | — | — | 0.1 (8) |
 | LEM-5 | 5.1 (147) | — | 4.9 (1012) | 1.8 (812) | 0.2 (50) | 0.8 (47) |
 | NEG-1 | 0.0 (1) | — | 13.3 (2735) | 0.2 (77) | — | 0.5 (25) |
 | NP-1 | 0.0 (1) | — | — | — | — | 0.1 (3) |
@@ -107,7 +109,7 @@ The script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adn
 - a coordinator as `mark`;
 - *quis*/*aliquis* by use (`DET` with a noun, `PRON` alone) and *aliqui* ⇒ *aliquis* (DET-3);
 - plurals of quantifiers (SUB-3);
-- *ergo*, *quippe*, *uero*, *ceterum* and coordinating *an* (PAR-1, PAR-2, INT-4), *o* as `INTJ` (VOC-3);
+- *ergo*, *quippe*, *uero*, *ceterum* and coordinating *an* (PAR-1, PAR-2, INT-4), *o* as `INTJ` (VOC-3), particle of an indirect question as `mark` (INT-5);
 - *iam* as `det`;
 - *una*/*simul cum* and *usque* ([FIX-3](phaenomena/fixed.md#rule), [PRE-5](phaenomena/praepositiones.md#rule)).
 
@@ -121,12 +123,12 @@ python3 scripts/convertir.py input.conllu > output.conllu
 
 | Treebank | words corrected | deviations before | deviations after | reduction |
 |---|---|---|---|---|
-| [CIRCSE](normes/circse.md) | 612 | 625 | 19 | 97 % |
-| [Perseus](normes/perseus.md) | 729 | 832 | 97 | 88 % |
+| [CIRCSE](normes/circse.md) | 613 | 626 | 19 | 97 % |
+| [Perseus](normes/perseus.md) | 730 | 833 | 97 | 88 % |
 | [PROIEL](normes/proiel-ud.md) | 21346 | 23025 | 464 | 98 % |
 | [ITTB](normes/ittb.md) | 12054 | 12798 | 478 | 96 % |
 | [LLCT](normes/llct.md) | 16272 | 11700 | 72 | 99 % |
-| [UDante](normes/udante.md) | 1530 | 1638 | 103 | 94 % |
+| [UDante](normes/udante.md) | 1538 | 1646 | 103 | 94 % |
 
 The remaining deviations need review, because fixing them changes the tree structure. They are mainly:
 

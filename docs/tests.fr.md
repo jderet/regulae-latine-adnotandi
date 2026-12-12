@@ -29,7 +29,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 25 | 40 |
 | [Discours rapporté](#discours-rapporte) | 7 | 15 | 22 |
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
-| [Interrogation](#interrogation) | 9 | 27 | 41 |
+| [Interrogation](#interrogation) | 9 | 29 | 45 |
 | [Négation](#negation) | 9 | 30 | 42 |
 | [Particules et connecteurs](#particules-et-connecteurs) | 7 | 21 | 30 |
 | [Prépositions](#prepositions) | 8 | 28 | 36 |
@@ -63,9 +63,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **710** | **1395** |
+| **Total** | **371** | **712** | **1399** |
 
-Les phrases comptent les 706 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 708 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -2125,6 +2125,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `int-02b` *tune uenis?*
     - *ne* : tête *uenis*, `discourse`
     - *-ne sur un mot qui n'est pas le prédicat : il dépend du prédicat*
+- `int-05e` *quaero ueneritne*
+    - *ne* : lemme *ne*, découpé dans *ueneritne*
+    - *-ne en question indirecte : marque de subordination, PART mark du prédicat de la question (Pinkster § 15.50)*
+- `int-05f` *uenitne?*
+    - *ne* : tête *uenit*, `discourse`, `PART`
+    - *-ne en question directe : PART discourse, la phrase a sa force propre*
 
 #### INT-3
 
@@ -2162,12 +2168,16 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [INT-5](phaenomena/interrogatio.md#regle) : Une question indirecte est `ccomp` du verbe qui la régit.
 
-*en attente de validation : notée à part, hors du taux de conformité.*
-
 - `int-05a` *quaero num ueniat*
     - *num* : tête *ueniat*, `mark`, `PART`
     - *ueniat* : tête *quaero*, `ccomp`
-    - *question indirecte : ccomp ; la particule mark (INT-5, en attente)*
+    - *question indirecte : ccomp ; la particule mark (INT-5)*
+- `int-05e` *quaero ueneritne*
+    - *ne* : tête *uenerit*, `mark`, `PART`
+    - *-ne en question indirecte : marque de subordination, PART mark du prédicat de la question (Pinkster § 15.50)*
+- `int-05f` *uenitne?*
+    - *ne* : `discourse`
+    - *-ne en question directe : PART discourse, la phrase a sa force propre*
 - `int-05b` *incertum est utrum ueniat*
     - *utrum* : tête *ueniat*, `mark`
     - *ueniat* : tête *incertum*, `csubj`
@@ -5730,6 +5740,7 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `int-04a` *utrum uenis an manes?* | 3 *an* | upos CCONJ → PART | INT-4 | ✓ |
 | `par-02g` *sed uero Caesar uenit* | 2 *uero* | rel advmod → discourse | PAR-2 |  |
 | `voc-01c` *o Romani* | 1 *o* | upos INTJ → PART, rel discourse → advmod:emph | VOC-3 | ✓ |
+| `int-05a` *quaero num ueniat* | 2 *num* | rel mark → discourse | INT-5 | ✓ |
 | `le-02` *ly homo currit* | 1 *ly* | upos DET → PRON | DET-5 |  |
 | `lp-04b` *tot homines* | 1 *tot* | rel det → nummod | NUM-1 |  |
 | `lr-05` *Iesus intrauit Hierusalem* | 1 *Iesus* | rel nsubj → flat:name | NP-1 |  |

@@ -31,7 +31,7 @@ La norme cherche à donner **une seule analyse** à chaque construction, sans la
 
 ## Écarts avec la norme adnotationes-latinae
 
-La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur quatorze points, validés : cinq pour suivre Pinkster, un pour suivre la page latine d'UD et CIRCSE, un pour suivre Pinkster et la majorité des treebanks, deux (validés le 11 décembre 2026) pour suivre Pinkster, et les cinq derniers (validés le 12 décembre 2026) pour suivre Pinkster (*On Latin Adverbs*, 1972 ; *Oxford Latin Syntax*, § 3.22–3.27 et § 24.15) :
+La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur quinze points, validés : cinq pour suivre Pinkster, un pour suivre la page latine d'UD et CIRCSE, un pour suivre Pinkster et la majorité des treebanks, deux (validés le 11 décembre 2026) pour suivre Pinkster, et les six derniers (validés le 12 décembre 2026) pour suivre Pinkster (*On Latin Adverbs*, 1972 ; *Oxford Latin Syntax*, § 3.22–3.27 et § 24.15) :
 
 - **Participe apposé** ([PTC-2](phaenomena/participium.md#regle)) : rattaché au verbe en `advcl:pred`, et non au nom en `acl`.
 - **Ablatif sans préposition d'une force** et origine après *natus* ([AG-3, AG-4](phaenomena/agens.md#regle)) : `obl`, et non `obl:agent`.
@@ -47,13 +47,13 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 - ***ceterum* « mais »** ([PAR-1](phaenomena/particulae.md#regle)) : `CCONJ` `cc`, et non `ADV` `advmod`.
 - ***an* coordonnant** ([INT-4](phaenomena/interrogatio.md#regle)) : `CCONJ` `cc`, et non `PART`.
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#regle)) : `INTJ` `discourse`, et non `PART` `advmod:emph` (décision 18), car Pinkster en fait une interjection d'appel et d'expression (§ 22.50, § 22.52).
+- **Particule d'une question indirecte** ([INT-5](phaenomena/interrogatio.md#regle)) : `mark`, et non `discourse`, car Pinkster y voit la marque de la subordination, comme *si* (§ 15.49–15.50, § 15.57).
 
 ### Écarts proposés, en attente de validation
 
-Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructions de la chaîne d'annotation) a fait apparaître d'autres écarts. Trois ont été validés (ci-dessus). Les quatre suivants restent en attente, et les fiches les signalent :
+Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructions de la chaîne d'annotation) a fait apparaître d'autres écarts. Quatre ont été validés (ci-dessus). Les trois suivants restent en attente, et les fiches les signalent :
 
 - **Apostrophe dans une subordonnée** ([VOC-1](phaenomena/uocatiuus.md#regle)) : rattachée au prédicat principal, et non à celui de la subordonnée.
-- **Particule d'une question indirecte** ([INT-5](phaenomena/interrogatio.md#regle)) : `mark`, et non `discourse`.
 - **Proposition juxtaposée explicative** ([CO-5](phaenomena/coordinatio.md#regle)) : `parataxis`, et non `conj`.
 - **Particules exclusives et particularisantes** (*solum*, *tantum*, *saltem*) ([FOC-1](phaenomena/focus.md#regle)) : `advmod:emph`, et non `advmod`.
 
@@ -79,7 +79,7 @@ The standard aims to give **a single analysis** to every construction, leaving t
 
 ## Departures from the adnotationes-latinae norm
 
-Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on fourteen validated points: five to follow Pinkster, one to follow UD's Latin page and CIRCSE, one to follow Pinkster and most treebanks, two (validated on 11 December 2026) to follow Pinkster, and the last five (validated on 12 December 2026) to follow Pinkster (*On Latin Adverbs*, 1972; *Oxford Latin Syntax*, § 3.22–3.27 and § 24.15):
+Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on fifteen validated points: five to follow Pinkster, one to follow UD's Latin page and CIRCSE, one to follow Pinkster and most treebanks, two (validated on 11 December 2026) to follow Pinkster, and the last six (validated on 12 December 2026) to follow Pinkster (*On Latin Adverbs*, 1972; *Oxford Latin Syntax*, § 3.22–3.27 and § 24.15):
 
 - **Appositive participle** ([PTC-2](phaenomena/participium.md#rule)): attached to the verb as `advcl:pred`, not to the noun as `acl`.
 - **Bare ablative of a force** and origin after *natus* ([AG-3, AG-4](phaenomena/agens.md#rule)): `obl`, not `obl:agent`.
@@ -95,13 +95,13 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 - ***ceterum* "but"** ([PAR-1](phaenomena/particulae.md#rule)): `CCONJ` `cc`, not `ADV` `advmod`.
 - ***an* as a coordinator** ([INT-4](phaenomena/interrogatio.md#rule)): `CCONJ` `cc`, not `PART`.
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#rule)): `INTJ` `discourse`, not `PART` `advmod:emph` (decision 18), because Pinkster treats it as a summons and expressive interjection (§ 22.50, § 22.52).
+- **Particle of an indirect question** ([INT-5](phaenomena/interrogatio.md#rule)): `mark`, not `discourse`, because Pinkster sees it as the mark of subordination, like *si* (§ 15.49–15.50, § 15.57).
 
 ### Proposed departures, awaiting validation
 
-A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out further departures. Three have been validated (above). The next four are still pending, and the pages flag them:
+A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out further departures. Four have been validated (above). The next three are still pending, and the pages flag them:
 
 - **Address inside a subordinate clause** ([VOC-1](phaenomena/uocatiuus.md#rule)): attached to the main predicate, not to the subordinate one.
-- **Particle of an indirect question** ([INT-5](phaenomena/interrogatio.md#rule)): `mark`, not `discourse`.
 - **Explanatory juxtaposed clause** ([CO-5](phaenomena/coordinatio.md#rule)): `parataxis`, not `conj`.
 - **Exclusive and particularizing particles** (*solum*, *tantum*, *saltem*) ([FOC-1](phaenomena/focus.md#rule)): `advmod:emph`, not `advmod`.
 

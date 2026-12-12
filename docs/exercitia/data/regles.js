@@ -492,6 +492,10 @@ EXERCITIA.regles = {
   "f": "Interrogation",
   "t": "Question double (*utrum… an…*, *-ne… an…*, *… an…*) : le second membre est `conj` du premier (CO-1), et *an* en est le coordonnant `CCONJ` `cc`. Il en va de même de *an* « ou » entre deux termes hors question (*duobus an tribus mensibus*). *utrum* ou *-ne* du premier membre restent `discourse` ou `mark` de ce membre. *an* est la particule `PART` `discourse` (ou `mark`) seulement quand il ouvre une question simple, sans premier membre dans la même phrase (*an amas ?*). *necne* « ou non » est le second membre réduit : il est `conj` du premier prédicat, selon ELL-1. *anne* et *annon* sont traités comme *an*, avec *-ne* et *non* séparés."
  },
+ "INT-5": {
+  "f": "Interrogation",
+  "t": "Une question indirecte est `ccomp` du verbe qui la régit. Elle est `csubj` si elle est sujet (*incertum est utrum…*), et `csubj:pass` après un verbe passif (*quaeritur utrum…*). La particule (*-ne*, *num*, *utrum*, *an*) ou *si* interrogatif est `mark` du prédicat de la question. Le pronom ou l'adverbe interrogatif n'est pas `mark` : il garde sa fonction (INT-1), et la proposition n'a alors pas de `mark`. Une question indirecte n'est jamais une relative (REL-5)."
+ },
  "INT-6": {
   "f": "Interrogation",
   "t": "*si* interrogatif (*quaero si*, *exspecto si*, *uide si*) et *ne* non enclitique de « pseudo-interrogative » (*uide ne*) sont `SCONJ` `mark`, comme ailleurs. Seule la relation de leur proposition change : `ccomp`, et non `advcl`."

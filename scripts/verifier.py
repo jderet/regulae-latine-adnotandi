@@ -37,6 +37,8 @@ PLURIELS_Q = {"omnes": "omnis", "omnia": "omnis", "cuncti": "cunctus", "cuncta":
 LEMMES = {"se": "sui", "sibi": "sui", "sese": "sui", "ac": "atque", "nec": "neque", "e": "ex", "abs": "ab",
           "nil": "nihil"}
 CONNECTEURS = {"igitur", "ergo", "itaque"}
+# INT-3, INT-5 : particules interrogatives
+Q_PART = {"ne", "num", "utrum", "an", "anne", "nonne", "numquid", "ecquid"}
 # PAR-2, PAR-7 : connecteurs et particules d'interaction, toujours PART
 PARTICULES = {"nam", "namque", "enim", "etenim", "autem", "igitur", "itaque", "ergo", "quippe", "nempe", "quidem",
               "equidem"}
@@ -136,6 +138,9 @@ def verifier(mots):
             E.append(("PAR-1", m["id"], f"ceterum {up} {r}"))
         if lem == "o" and up != "INTJ" and forme.lower() in ("o", "oh"):
             E.append(("VOC-3", m["id"], f"o {up} {r}"))
+        # INT-5 : particule interrogative en tête d'une question indirecte (ccomp, csubj) : mark
+        if lem in Q_PART and up == "PART" and r == "discourse" and h and h["rel"].split(":")[0] in ("ccomp", "csubj"):
+            E.append(("INT-5", m["id"], f"{lem} discourse dans une question indirecte"))
         if lem == "an" and (r == "cc") != (up == "CCONJ"):
             E.append(("INT-4", m["id"], f"an {up} {r}"))
         # NEG-7 : la négation promue (si non, an non, non ego) porte des dépendants et la relation de la proposition absente

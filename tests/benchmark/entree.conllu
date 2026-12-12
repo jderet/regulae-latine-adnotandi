@@ -1789,6 +1789,20 @@
 2	num	_	_	_	_	_	_	_	_
 3	ueniat	_	_	_	_	_	_	_	_
 
+# sent_id = int-05e
+# text = quaero ueneritne
+1	quaero	_	_	_	_	_	_	_	_
+2-3	ueneritne	_	_	_	_	_	_	_	_
+2	uenerit	_	_	_	_	_	_	_	_
+3	ne	_	_	_	_	_	_	_	_
+
+# sent_id = int-05f
+# text = uenitne?
+1-2	uenitne	_	_	_	_	_	_	_	_
+1	uenit	_	_	_	_	_	_	_	_
+2	ne	_	_	_	_	_	_	_	_
+3	?	_	_	_	_	_	_	_	_
+
 # sent_id = int-05b
 # text = incertum est utrum ueniat
 1	incertum	_	_	_	_	_	_	_	_

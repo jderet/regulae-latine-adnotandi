@@ -2314,10 +2314,30 @@
 # sent_id = int-05a
 # text = quaero num ueniat
 # regles = INT-5
-# note = question indirecte : ccomp ; la particule mark (INT-5, en attente)
+# note = question indirecte : ccomp ; la particule mark (INT-5)
 1	quaero	quaero	VERB	_	_	0	root	_	_
 2	num	num	PART	_	_	3	mark	_	Proba=INT-5:HDU
 3	ueniat	venio	VERB	_	Mood=Sub	1	ccomp	_	Proba=INT-5
+
+# sent_id = int-05e
+# text = quaero ueneritne
+# regles = INT-5, INT-2
+# paire = int-5-ne
+# note = -ne en question indirecte : marque de subordination, PART mark du prédicat de la question (Pinkster § 15.50)
+1	quaero	quaero	VERB	_	_	0	root	_	_
+2-3	ueneritne	_	_	_	_	_	_	_	_
+2	uenerit	venio	VERB	_	Mood=Sub	1	ccomp	_	_
+3	ne	ne	PART	_	_	2	mark	_	Proba=INT-5:HDU,INT-2:SL
+
+# sent_id = int-05f
+# text = uenitne?
+# regles = INT-5, INT-2
+# paire = int-5-ne
+# note = -ne en question directe : PART discourse, la phrase a sa force propre
+1-2	uenitne	_	_	_	_	_	_	_	_
+1	uenit	venio	VERB	_	_	0	root	_	_
+2	ne	ne	PART	_	_	1	discourse	_	Proba=INT-5:D,INT-2:HDU
+3	?	?	PUNCT	_	_	1	punct	_	_
 
 # sent_id = int-05b
 # text = incertum est utrum ueniat
