@@ -636,6 +636,10 @@ EXERCITIA.regles = {
   "f": "Vocatif et interjections",
   "t": "Le nom en apostrophe porte `Case=Voc`, même quand sa forme se confond avec le nominatif (*patres conscripti*, *stulti*). Ses dépendants ont leur relation habituelle : *mea*, *bone* `amod` ou `det`, *adulescentum* `nmod`. Une seconde apostrophe adressée à la même personne (*mea dulcis Ipsitilla, meae deliciae*) est `appos` de la première (NOM-3). Une apostrophe à une autre personne est un second `vocative`."
  },
+ "VOC-3": {
+  "f": "Vocatif et interjections",
+  "t": "Les interjections sont `INTJ` : *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *ehem*, *euge*, *eia*, *ei*, ainsi que les jurons *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*. Une interjection dépend en `discourse` du prédicat de la phrase qu'elle précède ou qu'elle interrompt. *o* et *pro* devant une apostrophe ou une exclamation (*o nouercales manus*, *pro di immortales*, *o fortunatos*) dépendent du nom qui suit. Seule, une interjection est la racine."
+ },
  "VOC-4": {
   "f": "Vocatif et interjections",
   "t": "*ecce* et *en* + nominatif ou accusatif (*ecce homo*, *en Priamus*, *ecce tibi*) : la phrase est une phrase sans verbe (SV-1). Le nom est la racine, et *ecce* en dépend en `discourse`. L'accusatif d'exclamation (*me miserum !*) est la racine, de même."
@@ -1186,7 +1190,7 @@ EXERCITIA.regles = {
  },
  "LI-6": {
   "f": "Lemmatisation · Prépositions, conjonctions, particules, interjections",
-  "t": "Interjections. Lemme = forme normalisée par le Vocabularium (*o*, *heu*, *eheu*, *ah*, *a* interjection ⇒ *ah*, *vae*, *ecce*, *en*, *eia*, *euoe*, *pol*, *edepol*, *ecastor*, *mehercule* ⇒ *mehercle*, *alleluia* ⇒ *alleluja*, *hem*, *em*, *ehem*, *hercle*). *o* devant un vocatif est `PART` (décision 18) mais garde le lemme *o*."
+  "t": "Interjections. Lemme = forme normalisée par le Vocabularium (*o*, *heu*, *eheu*, *ah*, *a* interjection ⇒ *ah*, *vae*, *ecce*, *en*, *eia*, *euoe*, *pol*, *edepol*, *ecastor*, *mehercule* ⇒ *mehercle*, *alleluia* ⇒ *alleluja*, *hem*, *em*, *ehem*, *hercle*). *o* est `INTJ` dans tous ses emplois, devant un vocatif comme seul (VOC-3, écart validé avec la décision 18, qui en faisait un `PART`)."
  },
  "LN-1": {
   "f": "Lemmatisation · Nombres",

@@ -2043,12 +2043,6 @@
 2	uos	_	_	_	_	_	_	_	_
 3	considerate	_	_	_	_	_	_	_	_
 
-# sent_id = int-04s
-# text = an amas?
-1	an	_	_	_	_	_	_	_	_
-2	amas	_	_	_	_	_	_	_	_
-3	?	_	_	_	_	_	_	_	_
-
 # sent_id = par-02f
 # text = hic enim uenit
 1	hic	_	_	_	_	_	_	_	_

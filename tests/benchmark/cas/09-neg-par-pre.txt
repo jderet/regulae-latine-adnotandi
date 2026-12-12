@@ -186,12 +186,6 @@ ceterum ceterum CCONJ 3 cc @PAR-1:HDU
 uos vos PRON 3 nsubj
 considerate considero VERB 0 root
 
-§ int-04s INT-3 INT-4
-# note = an ouvrant une question simple : PART discourse
-an an PART 2 discourse @INT-3:HDU @INT-4:U
-amas amo VERB 0 root
-? ? PUNCT 2 punct
-
 § par-02f PAR-2
 # note = enim et autem : PART discourse
 hic hic DET 3 nsubj

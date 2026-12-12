@@ -287,7 +287,7 @@
 # sent_id = sv-03c
 # text = o tempora
 # regles = SV-3, VOC-3
-# note = exclamation introduite par o ; o dépend du nom qui suit (VOC-3, en attente)
+# note = exclamation introduite par o ; o INTJ dépend du nom qui suit (VOC-3)
 1	o	o	INTJ	_	_	2	discourse	_	Proba=VOC-3:HDU
 2	tempora	tempus	NOUN	_	_	0	root	_	Proba=SV-3
 
@@ -2297,9 +2297,9 @@
 
 # sent_id = int-04b
 # text = an amas?
-# regles = INT-4
-# note = an seul ouvrant une question simple : discourse
-1	an	an	PART	_	_	2	discourse	_	Proba=INT-4
+# regles = INT-4, INT-3
+# note = an seul ouvrant une question simple : PART discourse, non CCONJ
+1	an	an	PART	_	_	2	discourse	_	Proba=INT-4:HDU,INT-3:U
 2	amas	amo	VERB	_	_	0	root	_	_
 3	?	?	PUNCT	_	_	2	punct	_	_
 
@@ -2661,14 +2661,6 @@
 1	ceterum	ceterum	CCONJ	_	_	3	cc	_	Proba=PAR-1:HDU
 2	uos	vos	PRON	_	_	3	nsubj	_	_
 3	considerate	considero	VERB	_	_	0	root	_	_
-
-# sent_id = int-04s
-# text = an amas?
-# regles = INT-3, INT-4
-# note = an ouvrant une question simple : PART discourse
-1	an	an	PART	_	_	2	discourse	_	Proba=INT-3:HDU,INT-4:U
-2	amas	amo	VERB	_	_	0	root	_	_
-3	?	?	PUNCT	_	_	2	punct	_	_
 
 # sent_id = par-02f
 # text = hic enim uenit
@@ -3117,9 +3109,9 @@
 
 # sent_id = voc-01c
 # text = o Romani
-# regles = VOC-1
-# note = apostrophe seule : racine
-1	o	o	INTJ	_	_	2	discourse	_	_
+# regles = VOC-1, VOC-3, LI-6
+# note = apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)
+1	o	o	INTJ	_	_	2	discourse	_	Proba=VOC-3:HDU,LI-6:UL
 2	Romani	Romanus	PROPN	_	Case=Voc	0	root	_	Proba=VOC-1
 
 # sent_id = voc-02a
@@ -3145,7 +3137,7 @@
 # sent_id = voc-03
 # text = heu quid agam?
 # regles = VOC-3, LI-6
-# note = interjection : INTJ discourse du prédicat (VOC-3, en attente)
+# note = interjection : INTJ discourse du prédicat (VOC-3)
 1	heu	heu	INTJ	_	_	3	discourse	_	Proba=VOC-3:HDU,LI-6:L
 2	quid	quis	PRON	_	_	3	obj	_	_
 3	agam	ago	VERB	_	Mood=Sub	0	root	_	_

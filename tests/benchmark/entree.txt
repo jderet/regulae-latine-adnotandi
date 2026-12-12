@@ -307,7 +307,6 @@ par-02e	Caesar uero uenit
 par-02g	sed uero Caesar uenit
 par-02h	quippe omnes didicimus
 par-01c	ceterum uos considerate
-int-04s	an amas?
 par-02f	hic enim uenit
 par-03a	cum autem uenisset, abiit
 par-03b	in eo autem anno obiit

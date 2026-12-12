@@ -29,12 +29,12 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 25 | 40 |
 | [Discours rapporté](#discours-rapporte) | 7 | 15 | 22 |
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
-| [Interrogation](#interrogation) | 9 | 28 | 42 |
+| [Interrogation](#interrogation) | 9 | 27 | 41 |
 | [Négation](#negation) | 9 | 30 | 42 |
 | [Particules et connecteurs](#particules-et-connecteurs) | 7 | 21 | 30 |
 | [Prépositions](#prepositions) | 8 | 28 | 36 |
 | [Groupe nominal](#groupe-nominal) | 7 | 22 | 26 |
-| [Vocatif et interjections](#vocatif-et-interjections) | 6 | 15 | 19 |
+| [Vocatif et interjections](#vocatif-et-interjections) | 6 | 15 | 20 |
 | [Nombres](#nombres) | 7 | 15 | 21 |
 | [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 15 | 25 |
 | [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 7 | 20 | 26 |
@@ -54,7 +54,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif](#lemmatisation-hors-lexique-mots-etrangers-abreviations-latin-tardif) | 8 | 17 | 19 |
 | [Lemmatisation · Graphie](#lemmatisation-graphie) | 10 | 28 | 35 |
 | [Lemmatisation · Homonymes](#lemmatisation-homonymes) | 6 | 13 | 13 |
-| [Lemmatisation · Prépositions, conjonctions, particules, interjections](#lemmatisation-prepositions-conjonctions-particules-interjections) | 6 | 14 | 17 |
+| [Lemmatisation · Prépositions, conjonctions, particules, interjections](#lemmatisation-prepositions-conjonctions-particules-interjections) | 6 | 15 | 18 |
 | [Lemmatisation · Nombres](#lemmatisation-nombres) | 7 | 15 | 17 |
 | [Lemmatisation · Principes et procédure](#lemmatisation-principes-et-procedure) | 9 | 21 | 22 |
 | [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 20 | 23 |
@@ -63,9 +63,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **711** | **1394** |
+| **Total** | **371** | **710** | **1395** |
 
-Les phrases comptent les 707 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 706 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -892,7 +892,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *accusatif d'exclamation*
 - `sv-03c` *o tempora*
     - *tempora* : racine
-    - *exclamation introduite par o ; o dépend du nom qui suit (VOC-3, en attente)*
+    - *exclamation introduite par o ; o INTJ dépend du nom qui suit (VOC-3)*
 
 ### Ellipse du verbe
 
@@ -2138,9 +2138,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `int-04a` *utrum uenis an manes?*
     - *utrum* : `PART`
     - *utrum… an : le second membre conj du premier, an son coordonnant CCONJ cc, utrum discourse du premier*
-- `int-04s` *an amas?*
-    - *an* : tête *amas*, `discourse`, `PART`
-    - *an ouvrant une question simple : PART discourse*
+- `int-04b` *an amas?*
+    - *an* : `PART`
+    - *an seul ouvrant une question simple : PART discourse, non CCONJ*
 
 #### INT-4
 
@@ -2152,14 +2152,11 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *manes* : tête *uenis*, `conj`
     - *utrum… an : le second membre conj du premier, an son coordonnant CCONJ cc, utrum discourse du premier*
 - `int-04b` *an amas?*
-    - *an* : tête *amas*, `discourse`
-    - *an seul ouvrant une question simple : discourse*
+    - *an* : tête *amas*, `discourse`, `PART`
+    - *an seul ouvrant une question simple : PART discourse, non CCONJ*
 - `int-04c` *uenis necne?*
     - *necne* : tête *uenis*, `conj`
     - *necne : second membre réduit, conj du premier prédicat*
-- `int-04s` *an amas?*
-    - *an* : `PART`
-    - *an ouvrant une question simple : PART discourse*
 
 #### INT-5
 
@@ -2773,7 +2770,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, en attente)*
 - `voc-01c` *o Romani*
     - *Romani* : racine
-    - *apostrophe seule : racine*
+    - *apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)*
 
 #### VOC-2
 
@@ -2793,14 +2790,15 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [VOC-3](phaenomena/uocatiuus.md#regle) : Les interjections sont `INTJ` : *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *ehem*, *euge*, *eia*, *ei*, ainsi que les jurons *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*.
 
-*en attente de validation : notée à part, hors du taux de conformité.*
-
 - `sv-03c` *o tempora*
     - *o* : tête *tempora*, `discourse`, `INTJ`
-    - *exclamation introduite par o ; o dépend du nom qui suit (VOC-3, en attente)*
+    - *exclamation introduite par o ; o INTJ dépend du nom qui suit (VOC-3)*
+- `voc-01c` *o Romani*
+    - *o* : tête *Romani*, `discourse`, `INTJ`
+    - *apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)*
 - `voc-03` *heu quid agam?*
     - *heu* : tête *agam*, `discourse`, `INTJ`
-    - *interjection : INTJ discourse du prédicat (VOC-3, en attente)*
+    - *interjection : INTJ discourse du prédicat (VOC-3)*
 - `voc-03b` *hercle uerum est*
     - *hercle* : tête *uerum*, `discourse`, `INTJ`
     - *juron : INTJ discourse*
@@ -4768,9 +4766,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [LI-6](lemmatisatio/inuariabilia.md#regles) : Interjections
 
+- `voc-01c` *o Romani*
+    - *o* : `INTJ`, lemme *o*
+    - *apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)*
 - `voc-03` *heu quid agam?*
     - *heu* : lemme *heu*
-    - *interjection : INTJ discourse du prédicat (VOC-3, en attente)*
+    - *interjection : INTJ discourse du prédicat (VOC-3)*
 - `voc-05` *uae uictis*
     - *uae* : lemme *vae*
     - *uae + datif : l'interjection racine, le datif obl*
@@ -5728,6 +5729,7 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `par-01c` *ceterum uos considerate* | 1 *ceterum* | upos CCONJ → ADV, rel cc → advmod | PAR-1 | ✓ |
 | `int-04a` *utrum uenis an manes?* | 3 *an* | upos CCONJ → PART | INT-4 | ✓ |
 | `par-02g` *sed uero Caesar uenit* | 2 *uero* | rel advmod → discourse | PAR-2 |  |
+| `voc-01c` *o Romani* | 1 *o* | upos INTJ → PART, rel discourse → advmod:emph | VOC-3 | ✓ |
 | `le-02` *ly homo currit* | 1 *ly* | upos DET → PRON | DET-5 |  |
 | `lp-04b` *tot homines* | 1 *tot* | rel det → nummod | NUM-1 |  |
 | `lr-05` *Iesus intrauit Hierusalem* | 1 *Iesus* | rel nsubj → flat:name | NP-1 |  |

@@ -147,7 +147,7 @@ me ego PRON 0 root Case=Acc @SV-3 @MOD-4 @VOC-4
 miserum miser ADJ 1 amod
 
 § sv-03c SV-3 VOC-3
-# note = exclamation introduite par o ; o dépend du nom qui suit (VOC-3, en attente)
+# note = exclamation introduite par o ; o INTJ dépend du nom qui suit (VOC-3)
 o o INTJ 2 discourse @VOC-3:HDU
 tempora tempus NOUN 0 root @SV-3
 

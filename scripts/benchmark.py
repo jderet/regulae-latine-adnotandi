@@ -65,7 +65,7 @@ from convertir import corriger  # noqa: E402
 
 # Règles dont l'écart avec adnotationes-latinae attend la validation de l'auteur : leurs sondes sont
 # évaluées à part, sans entrer dans le taux de conformité.
-EN_ATTENTE = {"VOC-1", "VOC-3", "INT-5", "CO-5", "FOC-1"}
+EN_ATTENTE = {"VOC-1", "INT-5", "CO-5", "FOC-1"}
 # Règles qu'on ne peut pas sonder sur une phrase isolée (procédure, choix d'une source, ordre de priorité).
 # Elles sont exclues du contrôle de couverture, avec la raison.
 # Règles qu'aucune phrase isolée ne peut vérifier, avec la raison. Toutes les règles de procédure (GEN-1, LX-1,

@@ -35,7 +35,7 @@
 
     **LI-5. Prépositions.** Lemme = forme, graphie de référence (*apud*, *adversus* / *adversum* ⇒ *adversus*, *erga*, *penes*, *tenus*, *usque*). *de*, *in*, *sub*, *super*, *pro*, *prae* : chacun son lemme. Une préposition postposée (*mecum*, *quamobrem*) suit [LT-2](segmentatio.md).
 
-    **LI-6. Interjections.** Lemme = forme normalisée par le Vocabularium (*o*, *heu*, *eheu*, *ah*, *a* interjection ⇒ *ah*, *vae*, *ecce*, *en*, *eia*, *euoe*, *pol*, *edepol*, *ecastor*, *mehercule* ⇒ *mehercle*, *alleluia* ⇒ *alleluja*, *hem*, *em*, *ehem*, *hercle*). *o* devant un vocatif est `PART` ([décision 18](../normes/adnotationes.md)) mais garde le lemme *o*.
+    **LI-6. Interjections.** Lemme = forme normalisée par le Vocabularium (*o*, *heu*, *eheu*, *ah*, *a* interjection ⇒ *ah*, *vae*, *ecce*, *en*, *eia*, *euoe*, *pol*, *edepol*, *ecastor*, *mehercule* ⇒ *mehercle*, *alleluia* ⇒ *alleluja*, *hem*, *em*, *ehem*, *hercle*). *o* est `INTJ` dans tous ses emplois, devant un vocatif comme seul ([VOC-3](../phaenomena/uocatiuus.md#regle), écart validé avec la [décision 18](../normes/adnotationes.md), qui en faisait un `PART`).
 
 ## Par rapport aux treebanks
 

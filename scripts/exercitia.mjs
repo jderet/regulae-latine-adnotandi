@@ -16,7 +16,7 @@ import { fileURLToPath } from 'node:url';
 const RACINE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const EXO = path.join(RACINE, 'docs', 'exercitia');
 const VOCAB = path.resolve(RACINE, '..', 'adnotationes-latinae', 'scripts', 'annotation', 'lemmes.tsv');
-const EXCLUES = ['VOC-1', 'VOC-3', 'INT-5', 'CO-5', 'FOC-1'];
+const EXCLUES = ['VOC-1', 'INT-5', 'CO-5', 'FOC-1'];
 // Lemmes imposés par une règle explicite alors que le Vocabularium n'a pas d'entrée de ce nom :
 // fio (LV-4, LEM-2 ; le Vocabularium en fait un renvoi vers facio).
 const LEMMES_IMPOSES = new Set(['fio']);

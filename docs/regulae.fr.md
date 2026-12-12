@@ -13,7 +13,7 @@ La norme cherche à donner **une seule analyse** à chaque construction, sans la
 
 ## Écarts avec la norme adnotationes-latinae
 
-La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur treize points, validés : cinq pour suivre Pinkster, un pour suivre la page latine d'UD et CIRCSE, un pour suivre Pinkster et la majorité des treebanks, deux (validés le 11 décembre 2026) pour suivre Pinkster, et les quatre derniers (validés le 12 décembre 2026) pour suivre Pinkster (*On Latin Adverbs*, 1972 ; *Oxford Latin Syntax*, § 3.22–3.27 et § 24.15) :
+La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur quatorze points, validés : cinq pour suivre Pinkster, un pour suivre la page latine d'UD et CIRCSE, un pour suivre Pinkster et la majorité des treebanks, deux (validés le 11 décembre 2026) pour suivre Pinkster, et les cinq derniers (validés le 12 décembre 2026) pour suivre Pinkster (*On Latin Adverbs*, 1972 ; *Oxford Latin Syntax*, § 3.22–3.27 et § 24.15) :
 
 - **Participe apposé** ([PTC-2](phaenomena/participium.md#regle)) : rattaché au verbe en `advcl:pred`, et non au nom en `acl`.
 - **Ablatif sans préposition d'une force** et origine après *natus* ([AG-3, AG-4](phaenomena/agens.md#regle)) : `obl`, et non `obl:agent`.
@@ -28,13 +28,13 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 - ***uero*** ([PAR-2](phaenomena/particulae.md#regle)) : connecteur `PART` `discourse`, adverbe `ADV` `advmod` (réponse, *sed uero*).
 - ***ceterum* « mais »** ([PAR-1](phaenomena/particulae.md#regle)) : `CCONJ` `cc`, et non `ADV` `advmod`.
 - ***an* coordonnant** ([INT-4](phaenomena/interrogatio.md#regle)) : `CCONJ` `cc`, et non `PART`.
+- ***o*** ([VOC-3](phaenomena/uocatiuus.md#regle)) : `INTJ` `discourse`, et non `PART` `advmod:emph` (décision 18), car Pinkster en fait une interjection d'appel et d'expression (§ 22.50, § 22.52).
 
 ### Écarts proposés, en attente de validation
 
-Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructions de la chaîne d'annotation) a fait apparaître d'autres écarts. Deux ont été validés (ci-dessus). Les cinq suivants restent en attente, et les fiches les signalent :
+Une relecture de la norme complète d'adnotationes-latinae (le texte d'instructions de la chaîne d'annotation) a fait apparaître d'autres écarts. Trois ont été validés (ci-dessus). Les quatre suivants restent en attente, et les fiches les signalent :
 
 - **Apostrophe dans une subordonnée** ([VOC-1](phaenomena/uocatiuus.md#regle)) : rattachée au prédicat principal, et non à celui de la subordonnée.
-- ***o*** ([VOC-3](phaenomena/uocatiuus.md#regle)) : `INTJ` `discourse`, et non `PART` `advmod:emph`.
 - **Particule d'une question indirecte** ([INT-5](phaenomena/interrogatio.md#regle)) : `mark`, et non `discourse`.
 - **Proposition juxtaposée explicative** ([CO-5](phaenomena/coordinatio.md#regle)) : `parataxis`, et non `conj`.
 - **Particules exclusives et particularisantes** (*solum*, *tantum*, *saltem*) ([FOC-1](phaenomena/focus.md#regle)) : `advmod:emph`, et non `advmod`.

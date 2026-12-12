@@ -134,6 +134,8 @@ def verifier(mots):
             E.append(("PAR-2", m["id"], f"uero {up} {r}"))
         if lem == "ceterum" and (up != "CCONJ" or r != "cc") and r not in ("fixed", "conj"):
             E.append(("PAR-1", m["id"], f"ceterum {up} {r}"))
+        if lem == "o" and up != "INTJ" and forme.lower() in ("o", "oh"):
+            E.append(("VOC-3", m["id"], f"o {up} {r}"))
         if lem == "an" and (r == "cc") != (up == "CCONJ"):
             E.append(("INT-4", m["id"], f"an {up} {r}"))
         # NEG-7 : la négation promue (si non, an non, non ego) porte des dépendants et la relation de la proposition absente

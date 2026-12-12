@@ -136,9 +136,9 @@ Marce Marcus PROPN 6 vocative Case=Voc @VOC-1
 , , PUNCT 4 punct
 gaudebo gaudeo VERB 0 root
 
-§ voc-01c VOC-1
-# note = apostrophe seule : racine
-o o INTJ 2 discourse
+§ voc-01c VOC-1 VOC-3 LI-6
+# note = apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)
+o o INTJ 2 discourse @VOC-3:HDU @LI-6:UL
 Romani Romanus PROPN 0 root Case=Voc @VOC-1
 
 § voc-02a VOC-2
@@ -158,7 +158,7 @@ deliciae deliciae NOUN 2 appos Case=Voc @VOC-2 @LS-3:L
 ueni venio VERB 0 root Mood=Imp
 
 § voc-03 VOC-3
-# note = interjection : INTJ discourse du prédicat (VOC-3, en attente)
+# note = interjection : INTJ discourse du prédicat (VOC-3)
 heu heu INTJ 3 discourse @VOC-3:HDU @LI-6:L
 quid quis PRON 3 obj
 agam ago VERB 0 root Mood=Sub

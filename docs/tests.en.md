@@ -31,12 +31,12 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 25 | 40 |
 | [Reported speech](#reported-speech) | 7 | 15 | 22 |
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
-| [Questions](#questions) | 9 | 28 | 42 |
+| [Questions](#questions) | 9 | 27 | 41 |
 | [Negation](#negation) | 9 | 30 | 42 |
 | [Particles and connectives](#particles-and-connectives) | 7 | 21 | 30 |
 | [Prepositions](#prepositions) | 8 | 28 | 36 |
 | [The noun phrase](#the-noun-phrase) | 7 | 22 | 26 |
-| [Vocatives and interjections](#vocatives-and-interjections) | 6 | 15 | 19 |
+| [Vocatives and interjections](#vocatives-and-interjections) | 6 | 15 | 20 |
 | [Numbers](#numbers) | 7 | 15 | 21 |
 | [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 7 | 20 | 26 |
@@ -56,7 +56,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif](#lemmatisation-hors-lexique-mots-etrangers-abreviations-latin-tardif) | 8 | 17 | 19 |
 | [Lemmatisation · Graphie](#lemmatisation-graphie) | 10 | 28 | 35 |
 | [Lemmatisation · Homonymes](#lemmatisation-homonymes) | 6 | 13 | 13 |
-| [Lemmatisation · Prépositions, conjonctions, particules, interjections](#lemmatisation-prepositions-conjonctions-particules-interjections) | 6 | 14 | 17 |
+| [Lemmatisation · Prépositions, conjonctions, particules, interjections](#lemmatisation-prepositions-conjonctions-particules-interjections) | 6 | 15 | 18 |
 | [Lemmatisation · Nombres](#lemmatisation-nombres) | 7 | 15 | 17 |
 | [Lemmatisation · Principes et procédure](#lemmatisation-principes-et-procedure) | 9 | 21 | 22 |
 | [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 20 | 23 |
@@ -65,9 +65,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **711** | **1394** |
+| **Total** | **371** | **710** | **1395** |
 
-Sentences count the 707 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 706 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -894,7 +894,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *accusatif d'exclamation*
 - `sv-03c` *o tempora*
     - *tempora* : root
-    - *exclamation introduite par o ; o dépend du nom qui suit (VOC-3, en attente)*
+    - *exclamation introduite par o ; o INTJ dépend du nom qui suit (VOC-3)*
 
 ### Verb ellipsis
 
@@ -2140,9 +2140,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `int-04a` *utrum uenis an manes?*
     - *utrum* : `PART`
     - *utrum… an : le second membre conj du premier, an son coordonnant CCONJ cc, utrum discourse du premier*
-- `int-04s` *an amas?*
-    - *an* : head *amas*, `discourse`, `PART`
-    - *an ouvrant une question simple : PART discourse*
+- `int-04b` *an amas?*
+    - *an* : `PART`
+    - *an seul ouvrant une question simple : PART discourse, non CCONJ*
 
 #### INT-4
 
@@ -2154,14 +2154,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *manes* : head *uenis*, `conj`
     - *utrum… an : le second membre conj du premier, an son coordonnant CCONJ cc, utrum discourse du premier*
 - `int-04b` *an amas?*
-    - *an* : head *amas*, `discourse`
-    - *an seul ouvrant une question simple : discourse*
+    - *an* : head *amas*, `discourse`, `PART`
+    - *an seul ouvrant une question simple : PART discourse, non CCONJ*
 - `int-04c` *uenis necne?*
     - *necne* : head *uenis*, `conj`
     - *necne : second membre réduit, conj du premier prédicat*
-- `int-04s` *an amas?*
-    - *an* : `PART`
-    - *an ouvrant une question simple : PART discourse*
 
 #### INT-5
 
@@ -2775,7 +2772,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, en attente)*
 - `voc-01c` *o Romani*
     - *Romani* : root
-    - *apostrophe seule : racine*
+    - *apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)*
 
 #### VOC-2
 
@@ -2795,14 +2792,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [VOC-3](phaenomena/uocatiuus.md#rule): Interjections are `INTJ`: *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *ehem*, *euge*, *eia*, *ei*, and the oaths *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*.
 
-*awaiting validation: scored separately, outside the conformity rate.*
-
 - `sv-03c` *o tempora*
     - *o* : head *tempora*, `discourse`, `INTJ`
-    - *exclamation introduite par o ; o dépend du nom qui suit (VOC-3, en attente)*
+    - *exclamation introduite par o ; o INTJ dépend du nom qui suit (VOC-3)*
+- `voc-01c` *o Romani*
+    - *o* : head *Romani*, `discourse`, `INTJ`
+    - *apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)*
 - `voc-03` *heu quid agam?*
     - *heu* : head *agam*, `discourse`, `INTJ`
-    - *interjection : INTJ discourse du prédicat (VOC-3, en attente)*
+    - *interjection : INTJ discourse du prédicat (VOC-3)*
 - `voc-03b` *hercle uerum est*
     - *hercle* : head *uerum*, `discourse`, `INTJ`
     - *juron : INTJ discourse*
@@ -4770,9 +4768,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [LI-6](lemmatisatio/inuariabilia.md#regles): Interjections
 
+- `voc-01c` *o Romani*
+    - *o* : `INTJ`, lemma *o*
+    - *apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)*
 - `voc-03` *heu quid agam?*
     - *heu* : lemma *heu*
-    - *interjection : INTJ discourse du prédicat (VOC-3, en attente)*
+    - *interjection : INTJ discourse du prédicat (VOC-3)*
 - `voc-05` *uae uictis*
     - *uae* : lemma *vae*
     - *uae + datif : l'interjection racine, le datif obl*
@@ -5730,6 +5731,7 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `par-01c` *ceterum uos considerate* | 1 *ceterum* | upos CCONJ → ADV, rel cc → advmod | PAR-1 | ✓ |
 | `int-04a` *utrum uenis an manes?* | 3 *an* | upos CCONJ → PART | INT-4 | ✓ |
 | `par-02g` *sed uero Caesar uenit* | 2 *uero* | rel advmod → discourse | PAR-2 |  |
+| `voc-01c` *o Romani* | 1 *o* | upos INTJ → PART, rel discourse → advmod:emph | VOC-3 | ✓ |
 | `le-02` *ly homo currit* | 1 *ly* | upos DET → PRON | DET-5 |  |
 | `lp-04b` *tot homines* | 1 *tot* | rel det → nummod | NUM-1 |  |
 | `lr-05` *Iesus intrauit Hierusalem* | 1 *Iesus* | rel nsubj → flat:name | NP-1 |  |

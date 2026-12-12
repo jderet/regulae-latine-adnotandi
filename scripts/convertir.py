@@ -78,6 +78,10 @@ def corriger(mots):
         if lem == "ceterum" and m["rel"] in ("advmod", "discourse", "cc"):
             fixer("upos", "CCONJ", "PAR-1")
             fixer("rel", "cc", "PAR-1")
+        if lem == "o" and m["upos"] in ("PART", "ADV") and m["forme"].lower() in ("o", "oh"):
+            fixer("upos", "INTJ", "VOC-3")
+            if m["rel"].startswith("advmod"):
+                fixer("rel", "discourse", "VOC-3")
         if lem == "an" and m["rel"] == "cc":
             fixer("upos", "CCONJ", "INT-4")
         if m["rel"] == "case" and h and h["feats"].get("VerbForm") in ("Ger", "Gdv"):

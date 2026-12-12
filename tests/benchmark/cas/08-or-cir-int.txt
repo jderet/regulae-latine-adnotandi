@@ -255,9 +255,9 @@ an an CCONJ 4 cc @INT-4:HDU
 manes maneo VERB 2 conj @INT-4
 ? ? PUNCT 2 punct
 
-§ int-04b INT-4
-# note = an seul ouvrant une question simple : discourse
-an an PART 2 discourse @INT-4
+§ int-04b INT-4 INT-3
+# note = an seul ouvrant une question simple : PART discourse, non CCONJ
+an an PART 2 discourse @INT-4:HDU @INT-3:U
 amas amo VERB 0 root
 ? ? PUNCT 2 punct
 
