@@ -13,7 +13,7 @@ The standard aims to give **a single analysis** to every construction, leaving t
 
 ## Departures from the adnotationes-latinae norm
 
-Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on sixteen validated points: five to follow Pinkster, one to follow UD's Latin page and CIRCSE, one to follow Pinkster and most treebanks, two (validated on 11 December 2026) to follow Pinkster, and the last seven (validated on 12 December 2026) to follow Pinkster (*On Latin Adverbs*, 1972; *Oxford Latin Syntax*, § 3.22–3.27 and § 24.15):
+Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on seventeen validated points: five to follow Pinkster, one to follow UD's Latin page and CIRCSE, one to follow Pinkster and most treebanks, two (validated on 11 December 2026) to follow Pinkster, and the last eight (validated on 12 December 2026) to follow Pinkster (*On Latin Adverbs*, 1972; *Oxford Latin Syntax*, § 3.22–3.27 and § 24.15):
 
 - **Appositive participle** ([PTC-2](phaenomena/participium.md#rule)): attached to the verb as `advcl:pred`, not to the noun as `acl`.
 - **Bare ablative of a force** and origin after *natus* ([AG-3, AG-4](phaenomena/agens.md#rule)): `obl`, not `obl:agent`.
@@ -31,13 +31,13 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#rule)): `INTJ` `discourse`, not `PART` `advmod:emph` (decision 18), because Pinkster treats it as a summons and expressive interjection (§ 22.50, § 22.52).
 - **Particle of an indirect question** ([INT-5](phaenomena/interrogatio.md#rule)): `mark`, not `discourse`, because Pinkster sees it as the mark of subordination, like *si* (§ 15.49–15.50, § 15.57).
 - **Exclusive and particularizing particles** (*solum*, *tantum*, *saltem*) ([FOC-1](phaenomena/focus.md#rule)): `advmod:emph`, not `advmod`, because Pinkster puts them in a single class with *etiam* and *quoque* (§ 22.20).
+- **Explanatory juxtaposed clause** ([CO-5](phaenomena/coordinatio.md#rule)): `parataxis`, not `conj`, because Pinkster separates asyndetic coordination from explanatory sentence connexion (§ 19.14, § 24.47).
 
 ### Proposed departures, awaiting validation
 
-A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out further departures. Five have been validated (above). The next two are still pending, and the pages flag them:
+A review of the full adnotationes-latinae standard (the instruction text of its annotation pipeline) brought out further departures. Six have been validated (above). The next one is still pending, and the pages flag them:
 
 - **Address inside a subordinate clause** ([VOC-1](phaenomena/uocatiuus.md#rule)): attached to the main predicate, not to the subordinate one.
-- **Explanatory juxtaposed clause** ([CO-5](phaenomena/coordinatio.md#rule)): `parataxis`, not `conj`.
 
 ## Rules by page
 
@@ -114,7 +114,7 @@ A review of the full adnotationes-latinae standard (the instruction text of its 
 | [CO-2](phaenomena/coordinatio.md#rule) | A coordinating conjunction (`CCONJ`, `cc`) depends on the head of the conjunct it introduces, not on the word it is written on. This covers *et*, *atque*, *ac*, *-que*, *aut*, *uel*, *-ue*, *sed*, *nec* and *neque*. In *studiisque ardentibus ausum talia deposcunt*, *que* attaches to *deposcunt*. In paired coordination (*et… et*, *neque… neque*, *aut… aut*), each conjunction depends on the head of its own conjunct, the first one included. |
 | [CO-3](phaenomena/coordinatio.md#rule) | *-que*, *-ue* and *-ne* form a multiword token with their host (`4-5 uirumque` → `uirum` + `que`). *neque*, *nec* and *atque* stay single words. |
 | [CO-4](phaenomena/coordinatio.md#rule) | A dependent shared by all conjuncts depends on the first conjunct, wherever it stands, even after the last conjunct (*nutrit et fouet eam*: *eam* → *nutrit*). A dependent of one conjunct only depends on that conjunct. Sharing is recorded under CO-9. |
-| [CO-5](phaenomena/coordinatio.md#rule) | Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*). Two juxtaposed independent clauses that do not form a series are `parataxis`: a parenthesis, an explanation, or direct speech without a verb of saying. |
+| [CO-5](phaenomena/coordinatio.md#rule) | Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*). Two juxtaposed independent clauses that do not form a series are `parataxis`: a parenthesis, an explanation or justification (the link would be *nam* or *enim*, not *et*), or direct speech without a verb of saying. The adversative relation (*nolo uictimas; agninis placari uolo*), which *sed* or *at* would express, stays `conj`. |
 | [CO-6](phaenomena/coordinatio.md#rule) | *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* is `advmod:neg`, *solum* and *etiam* are `advmod:emph` ([FOC-1](phaenomena/focus.md#rule)), *sed* is `cc`, *cum* and *tum* `cc`. |
 | [CO-7](phaenomena/coordinatio.md#rule) | Epitactic coordination, i.e. a specification added by a coordinator with no corresponding conjunct in what precedes (*multa euenient, et merito meo*; *prohibiti estis, et prohibiti summa cum iniuria*; *ueteranos tueri debeo, sed eos quibus sanitas est*; *idque*, *et quidem*). The specification depends on the head of what it specifies as `conj:expl`, and the coordinator is its `cc` (adnotationes-latinae standard). If the specification has no verb, its first remnant heads it, following [ELL-1](phaenomena/ellipsis.md#rule). Reformulation with *id est*, *scilicet*, *uidelicet* falls under [PAR-5](phaenomena/particulae.md#rule). |
 | [CO-8](phaenomena/coordinatio.md#rule) | A word repeated in sequence without a coordinator for emphasis (*iam iam*, *ego ego*, *i i*): the repetition depends on the first word as `flat:redup`. With a coordinator (*iam iamque*, *magis magisque*, *etiam atque etiam*), it is ordinary coordination (CO-1, CO-2). |

@@ -761,7 +761,7 @@
 # sent_id = co-05a
 # text = ueni, uidi, uici
 # regles = CO-5, EX-6, CO-1
-# note = conjoints juxtaposés sur le même plan : conj (CO-5, en attente)
+# note = conjoints juxtaposés sur le même plan : conj (CO-5)
 1	ueni	venio	VERB	_	_	0	root	_	_
 2	,	,	PUNCT	_	_	3	punct	_	Proba=EX-6
 3	uidi	video	VERB	_	_	1	conj	_	Proba=CO-5
@@ -771,12 +771,26 @@
 # sent_id = co-05b
 # text = nihil timeo: innocens sum
 # regles = CO-5
-# note = proposition juxtaposée explicative : parataxis (CO-5, en attente)
+# paire = co-5-asyndete
+# note = proposition juxtaposée explicative : parataxis (CO-5) ; le lien serait nam, non et (Pinkster § 24.47)
 1	nihil	nihil	PRON	_	_	2	obj	_	_
 2	timeo	timeo	VERB	_	_	0	root	_	_
 3	:	:	PUNCT	_	_	5	punct	_	_
 4	innocens	innocens	ADJ	_	_	2	parataxis	_	Proba=CO-5
 5	sum	sum	AUX	_	_	4	cop	_	_
+
+# sent_id = co-05c
+# text = nolo uictimas; agninis extis placari uolo
+# regles = CO-5
+# paire = co-5-asyndete
+# note = asyndète adversative : on rétablirait sed, un coordonnant : conj (Pinkster § 24.47, ex. f)
+1	nolo	nolo	VERB	_	_	0	root	_	_
+2	uictimas	victima	NOUN	_	_	1	obj	_	_
+3	;	;	PUNCT	_	_	6	punct	_	_
+4	agninis	agninus	ADJ	_	_	5	amod	_	_
+5	extis	exta	NOUN	_	_	7	obl	_	_
+6	placari	placo	VERB	_	_	7	xcomp	_	_
+7	uolo	volo	VERB	_	_	1	conj	_	Proba=CO-5
 
 # sent_id = co-06a
 # text = non solum Romae sed etiam Athenis

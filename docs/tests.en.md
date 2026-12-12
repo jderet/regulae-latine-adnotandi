@@ -14,7 +14,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Ablative absolute](#ablative-absolute) | 5 | 13 | 25 |
 | [Accusative and infinitive](#accusative-and-infinitive) | 5 | 18 | 30 |
 | [Gerund and gerundive](#gerund-and-gerundive) | 5 | 11 | 26 |
-| [Coordination with *-que*](#coordination-with-que) | 9 | 22 | 44 |
+| [Coordination with *-que*](#coordination-with-que) | 9 | 23 | 45 |
 | [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
 | [Verb ellipsis](#verb-ellipsis) | 4 | 12 | 23 |
 | [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 5 | 16 | 16 |
@@ -65,9 +65,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **714** | **1404** |
+| **Total** | **371** | **715** | **1405** |
 
-Sentences count the 710 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 711 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -709,7 +709,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *-que dépend de la tête du conjoint qu'il introduit, non de son hôte*
 - `co-05a` *ueni, uidi, uici*
     - *uici* : head *ueni*, `conj`
-    - *conjoints juxtaposés sur le même plan : conj (CO-5, en attente)*
+    - *conjoints juxtaposés sur le même plan : conj (CO-5)*
 - `co-06a` *non solum Romae sed etiam Athenis*
     - *Athenis* : head *Romae*, `conj`
     - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
@@ -784,15 +784,16 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [CO-5](phaenomena/coordinatio.md#rule): Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*).
 
-*awaiting validation: scored separately, outside the conformity rate.*
-
 - `co-05a` *ueni, uidi, uici*
     - *uidi* : head *ueni*, `conj`
     - *uici* : head *ueni*, `conj`
-    - *conjoints juxtaposés sur le même plan : conj (CO-5, en attente)*
+    - *conjoints juxtaposés sur le même plan : conj (CO-5)*
 - `co-05b` *nihil timeo: innocens sum*
     - *innocens* : head *timeo*, `parataxis`
-    - *proposition juxtaposée explicative : parataxis (CO-5, en attente)*
+    - *proposition juxtaposée explicative : parataxis (CO-5) ; le lien serait nam, non et (Pinkster § 24.47)*
+- `co-05c` *nolo uictimas; agninis extis placari uolo*
+    - *uolo* : head *nolo*, `conj`
+    - *asyndète adversative : on rétablirait sed, un coordonnant : conj (Pinkster § 24.47, ex. f)*
 
 #### CO-6
 
@@ -3502,7 +3503,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *participe passif : nom nsubj:pass, participe advcl:abs du prédicat principal*
 - `co-05a` *ueni, uidi, uici*
     - *,* : head *uidi*, `punct`
-    - *conjoints juxtaposés sur le même plan : conj (CO-5, en attente)*
+    - *conjoints juxtaposés sur le même plan : conj (CO-5)*
 - `rel-03` *diem dicit, qua die conueniant*
     - *,* : head *conueniant*, `punct`
     - *relatif déterminant : DET det sous le lemme qui*

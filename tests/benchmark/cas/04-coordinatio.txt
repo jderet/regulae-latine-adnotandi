@@ -67,7 +67,7 @@ Gaius Gaius PROPN 5 nsubj @CO-4
 scribit scribo VERB 2 conj
 
 § co-05a CO-5 EX-6
-# note = conjoints juxtaposés sur le même plan : conj (CO-5, en attente)
+# note = conjoints juxtaposés sur le même plan : conj (CO-5)
 ueni venio VERB 0 root
 , , PUNCT 3 punct @EX-6
 uidi video VERB 1 conj @CO-5
@@ -75,12 +75,24 @@ uidi video VERB 1 conj @CO-5
 uici vinco VERB 1 conj @CO-5 @CO-1
 
 § co-05b CO-5
-# note = proposition juxtaposée explicative : parataxis (CO-5, en attente)
+# paire = co-5-asyndete
+# note = proposition juxtaposée explicative : parataxis (CO-5) ; le lien serait nam, non et (Pinkster § 24.47)
 nihil nihil PRON 2 obj
 timeo timeo VERB 0 root
 : : PUNCT 5 punct
 innocens innocens ADJ 2 parataxis @CO-5
 sum sum AUX 4 cop
+
+§ co-05c CO-5
+# paire = co-5-asyndete
+# note = asyndète adversative : on rétablirait sed, un coordonnant : conj (Pinkster § 24.47, ex. f)
+nolo nolo VERB 0 root
+uictimas victima NOUN 1 obj
+; ; PUNCT 6 punct
+agninis agninus ADJ 5 amod
+extis exta NOUN 7 obl
+placari placo VERB 7 xcomp
+uolo volo VERB 1 conj @CO-5:HD
 
 § co-06a CO-6 FOC-5 NEG-1
 # note = non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.

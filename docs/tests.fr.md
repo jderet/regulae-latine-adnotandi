@@ -12,7 +12,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Ablatif absolu](#ablatif-absolu) | 5 | 13 | 25 |
 | [Proposition infinitive](#proposition-infinitive) | 5 | 18 | 30 |
 | [Gérondif et adjectif verbal](#gerondif-et-adjectif-verbal) | 5 | 11 | 26 |
-| [Coordination par *-que*](#coordination-par-que) | 9 | 22 | 44 |
+| [Coordination par *-que*](#coordination-par-que) | 9 | 23 | 45 |
 | [Proposition sans verbe](#proposition-sans-verbe) | 3 | 8 | 13 |
 | [Ellipse du verbe](#ellipse-du-verbe) | 4 | 12 | 23 |
 | [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 5 | 16 | 16 |
@@ -63,9 +63,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **714** | **1404** |
+| **Total** | **371** | **715** | **1405** |
 
-Les phrases comptent les 710 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 711 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -707,7 +707,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *-que dépend de la tête du conjoint qu'il introduit, non de son hôte*
 - `co-05a` *ueni, uidi, uici*
     - *uici* : tête *ueni*, `conj`
-    - *conjoints juxtaposés sur le même plan : conj (CO-5, en attente)*
+    - *conjoints juxtaposés sur le même plan : conj (CO-5)*
 - `co-06a` *non solum Romae sed etiam Athenis*
     - *Athenis* : tête *Romae*, `conj`
     - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
@@ -782,15 +782,16 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [CO-5](phaenomena/coordinatio.md#regle) : Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction et d'être sur le même plan (*ueni, uidi, uici*).
 
-*en attente de validation : notée à part, hors du taux de conformité.*
-
 - `co-05a` *ueni, uidi, uici*
     - *uidi* : tête *ueni*, `conj`
     - *uici* : tête *ueni*, `conj`
-    - *conjoints juxtaposés sur le même plan : conj (CO-5, en attente)*
+    - *conjoints juxtaposés sur le même plan : conj (CO-5)*
 - `co-05b` *nihil timeo: innocens sum*
     - *innocens* : tête *timeo*, `parataxis`
-    - *proposition juxtaposée explicative : parataxis (CO-5, en attente)*
+    - *proposition juxtaposée explicative : parataxis (CO-5) ; le lien serait nam, non et (Pinkster § 24.47)*
+- `co-05c` *nolo uictimas; agninis extis placari uolo*
+    - *uolo* : tête *nolo*, `conj`
+    - *asyndète adversative : on rétablirait sed, un coordonnant : conj (Pinkster § 24.47, ex. f)*
 
 #### CO-6
 
@@ -3500,7 +3501,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *participe passif : nom nsubj:pass, participe advcl:abs du prédicat principal*
 - `co-05a` *ueni, uidi, uici*
     - *,* : tête *uidi*, `punct`
-    - *conjoints juxtaposés sur le même plan : conj (CO-5, en attente)*
+    - *conjoints juxtaposés sur le même plan : conj (CO-5)*
 - `rel-03` *diem dicit, qua die conueniant*
     - *,* : tête *conueniant*, `punct`
     - *relatif déterminant : DET det sous le lemme qui*

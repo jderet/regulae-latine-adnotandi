@@ -87,6 +87,7 @@ co-04	Caesar uenit et uicit
 co-04b	Marcus legit et Gaius scribit
 co-05a	ueni, uidi, uici
 co-05b	nihil timeo: innocens sum
+co-05c	nolo uictimas; agninis extis placari uolo
 co-06a	non solum Romae sed etiam Athenis
 co-06b	cum in pace tum in bello fortis fuit
 co-07	multa euenient, et merito meo

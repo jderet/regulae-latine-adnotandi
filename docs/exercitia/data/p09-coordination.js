@@ -9,12 +9,15 @@ EXERCITIA.part({
       titre: 'Conjoints et conjonctions',
       lecon: `- Le **premier conjoint** est la tête ; chacun des suivants en dépend en \`conj\` (CO-1). Le groupe entier prend la relation du premier.
 - La **conjonction** (\`CCONJ\`, \`cc\`) dépend de la tête du conjoint **qu'elle introduit** (CO-2).
-- Des propositions coordonnées suivent la même règle : le prédicat de la seconde est \`conj\` du prédicat de la première.`,
+- Des propositions coordonnées suivent la même règle : le prédicat de la seconde est \`conj\` du prédicat de la première.
+- **Sans conjonction** (asyndète) : si l'on peut insérer *et*, *sed* ou *aut*, c'est \`conj\` (*ueni, uidi, uici*). Si la seconde proposition explique la première (on mettrait *nam*), c'est \`parataxis\` (CO-5).`,
       ex: [
         { s: 'Marcus Marcus PROPN 4 nsubj; et et CCONJ 3 cc; Gaius Gaius PROPN 1 conj; ueniunt venio VERB 0 root', fr: 'Marcus et Gaius viennent.', ask: [['head', 2], ['head', 3]], n: { 2: 'La conjonction dépend du conjoint qu\'elle introduit, *Gaius* (CO-2).', 3: 'Le second conjoint dépend du premier en `conj` (CO-1).' }, r: 'CO-1 CO-2' },
         { s: 'pater pater NOUN 4 nsubj; aut aut CCONJ 3 cc; mater mater NOUN 1 conj; ueniet venio VERB 0 root', fr: 'Le père ou la mère viendra.', ask: ['arbre'], n: { 1: 'Le premier conjoint porte la relation du groupe (CO-1).' }, r: 'CO-1 CO-2' },
         { s: 'Marcus Marcus PROPN 2 nsubj; legit lego VERB 0 root; et et CCONJ 5 cc; Gaius Gaius PROPN 5 nsubj; scribit scribo VERB 2 conj', fr: 'Marcus lit et Gaius écrit.', ask: [['head', 5], ['head', 3]], n: { 5: 'Le prédicat de la seconde proposition est `conj` du premier (CO-1).', 3: '*et* dépend du prédicat qu\'il introduit (CO-2).', 4: 'Chaque proposition garde son sujet.' }, r: 'CO-1 CO-2' },
         { s: 'Marcus Marcus PROPN 6 nsubj; Gaius Gaius PROPN 1 conj; Titus Titus PROPN 1 conj; et et CCONJ 5 cc; Lucius Lucius PROPN 1 conj; ueniunt venio VERB 0 root', fr: 'Marcus, Gaius, Titus et Lucius viennent.', ask: [['head', 3], ['head', 5]], n: { 3: 'Tous les conjoints suivants dépendent du premier, pas du précédent (CO-1).', 5: 'Même le dernier conjoint dépend du premier (CO-1).' }, r: 'CO-1' },
+        { s: 'ueni venio VERB 0 root; , , PUNCT 3 punct; uidi video VERB 1 conj; , , PUNCT 5 punct; uici vinco VERB 1 conj', fr: 'Je suis venu, j\'ai vu, j\'ai vaincu.', ask: [['rel', 3, ['parataxis', 'ccomp', 'advcl']]], n: { 3: 'Asyndète en série : on pourrait insérer *et*, les propositions sont sur le même plan : `conj` (CO-5, Pinkster § 19.14).' }, r: 'CO-5' },
+        { s: 'nihil nihil PRON 2 obj; timeo timeo VERB 0 root; : : PUNCT 5 punct; innocens innocens ADJ 2 parataxis; sum sum AUX 4 cop', fr: 'Je ne crains rien : je suis innocent.', ask: [['rel', 4, ['conj', 'advcl', 'ccomp']]], n: { 4: 'La seconde proposition explique la première : le lien serait *nam*, un connecteur, non *et*. Ce n\'est pas une coordination : `parataxis` (CO-5, Pinkster § 24.47).' }, r: 'CO-5' },
       ]
     },
     {

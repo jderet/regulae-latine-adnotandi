@@ -15,7 +15,6 @@ EXERCITIA.apropos = `Ces exercices accompagnent la norme **Regulae Latine adnota
 
 EXERCITIA.exclues = [
   ['VOC-1', 'apostrophe écrite dans une subordonnée : rattachée au prédicat principal ou à celui de la subordonnée. Les exercices ne mettent l\'apostrophe que dans des propositions simples.'],
-  ['CO-5', 'proposition juxtaposée explicative : `parataxis` ou `conj`. Les exercices n\'emploient pas de juxtaposition sans coordonnant entre propositions.'],
 ];
 
 EXERCITIA.part({

@@ -13,7 +13,7 @@
 
     **CO-4.** A dependent shared by all conjuncts depends on the first conjunct, wherever it stands, even after the last conjunct (*nutrit et fouet eam*: *eam* → *nutrit*). A dependent of one conjunct only depends on that conjunct. Sharing is recorded under CO-9.
 
-    **CO-5.** Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*). Two juxtaposed independent clauses that do not form a series are `parataxis`: a parenthesis, an explanation, or direct speech without a verb of saying.
+    **CO-5.** Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*). Two juxtaposed independent clauses that do not form a series are `parataxis`: a parenthesis, an explanation or justification (the link would be *nam* or *enim*, not *et*), or direct speech without a verb of saying. The adversative relation (*nolo uictimas; agninis placari uolo*), which *sed* or *at* would express, stays `conj`.
 
     **CO-6.** *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* is `advmod:neg`, *solum* and *etiam* are `advmod:emph` ([FOC-1](focus.md#rule)), *sed* is `cc`, *cum* and *tum* `cc`.
 
@@ -23,7 +23,7 @@
 
     **CO-9.** An argument shared by coordinated predicates is recorded in the enhanced layer (the `DEPS` column). This covers `nsubj`, `nsubj:pass`, `csubj`, `obj`, `iobj`, `ccomp`, `xcomp` and `obl:arg`. The basic tree stays as CO-4 has it. In `DEPS`, the argument gets its relation to each conjunct that shares it (*bellum indixit aut intulit*: *bellum* has `obj` to *indixit* and `obj` to *intulit*). A dependent without this propagation belongs to the first conjunct only. In a sentence where something is propagated, the `DEPS` column of every word repeats its basic head and relation (`HEAD:DEPREL`), and the propagated relations are added to it. In other sentences, `DEPS` is `_`. If the sharing depends on interpretation (*accepit panem et benedixit*: blessing the bread, or blessing God), do not propagate, and put `Doute=partage` in MISC. Adjuncts (`obl`, `advmod`, `advcl`) are not propagated.
 
-**Tests.** For juxtaposition without a conjunction, try inserting *et*. If the meaning is unchanged, apply CO-5 (`conj`). Otherwise use `parataxis`. Sharing (CO-9): repeat the argument with the second conjunct (*bellum indixit aut bellum intulit*). If the sentence keeps its meaning and the case fits the second verb's construction, propagate. If the second verb reads just as well with no complement (*Da veniam fassae; non patienter amo*), do not. If both readings are plausible, use `Doute=partage`.
+**Tests.** For juxtaposition without a conjunction, try inserting a coordinator (*et*, *sed*, *aut*). If the meaning is unchanged, apply CO-5 (`conj`). If the link can only be rendered by an explanatory connector (*nam*, *enim*), or the second clause comments on the first, use `parataxis`. Sharing (CO-9): repeat the argument with the second conjunct (*bellum indixit aut bellum intulit*). If the sentence keeps its meaning and the case fits the second verb's construction, propagate. If the second verb reads just as well with no complement (*Da veniam fassae; non patienter amo*), do not. If both readings are plausible, use `Doute=partage`.
 
 **Grounds.**
 
@@ -32,12 +32,16 @@
     - conjunctive and disjunctive coordinators (§ 19.23, § 19.43);
     - adversative coordination (§ 19.61);
     - quasi-coordinators (§ 19.71).
+- For asyndeton he separates two phenomena (§ 19.14). Asyndetic coordination joins conjoins, and "it is possible to supply one of the overt coordinators": this is the test of CO-5. Asyndetic sentence connexion links independent sentences, which cannot form a single compound sentence.
+- Among its relations Pinkster singles out the explanatory or justificatory one (§ 24.47: *Miser sum. ° Argentum nusquam invenio mutuom*, Pl. *Ps.* 80, where the second sentence explains the first). That link would be *nam* or *enim*, which the standard treats as connectives (`discourse`), not coordinators (PAR-2). If the editor joins the two sentences with a colon or semicolon, they do not become conjuncts: `parataxis`, UD's relation for clauses "placed side by side without any explicit coordination".
+- The adversative relation (§ 24.47, ex. f–g) would instead be *sed* or *at*, which are coordinators (§ 19.61): it stays `conj`.
+- Every treebank keeps `parataxis` for part of its juxtapositions (PROIEL 356, LLCT 168, ITTB 107, CIRCSE 58, Perseus 44, UDante 11), alongside thousands of conjuncts with no coordinator.
 - CO-9 applies the propagation of outgoing dependencies of enhanced UD, limited to core arguments as in the rule-based system of Nivre et al. (2018). This is how Finnish TDT, Swedish Talbanken and Italian ISDT do it. The LDT (shared dependent attached to the conjunction) and PROIEL (secondary edges) already recorded sharing, and the conversion to UD lost it. See the French page [Dépendants partagés par des conjoints](coordinatio-communia.md).
 - Epitactic coordination (§ 19.67), which adds a specification with no corresponding conjunct, justifies the `conj:expl` subtype (CO-7).
 - UD's general rule puts the first conjunct at the head and attaches the conjunction to the conjunct that follows it.
 - CIRCSE, PROIEL, ITTB, LLCT and UDante apply this rule (0 to 7 % deviations). Perseus alone attaches the conjunction to its host, in 65 % of cases. This comes from the conversion of the LDT.
 
-**Compared with adnotationes-latinae.** **Validated departure**: adnotationes-latinae leaves the `DEPS` column empty, whereas CO-9 records shared arguments there. The rule is the same for conjuncts (CO-1 to CO-4), for `conj:expl` (CO-7) and for `flat:redup` (CO-8) and for serial asyndeton (*ueni, uidi, uici*: `conj`). **Proposed departure, awaiting validation**: that standard keeps `parataxis` for parentheses and inserted clauses, and makes every juxtaposed main clause `conj`. CO-5 also uses `parataxis` for a juxtaposed clause that explains or justifies the previous one without being on the same level. Pinkster distinguishes asyndetic coordination (§ 19.14) from mere juxtaposition of sentences, and UD keeps `conj` for items of equal rank.
+**Compared with adnotationes-latinae.** **Validated departure**: adnotationes-latinae leaves the `DEPS` column empty, whereas CO-9 records shared arguments there. The rule is the same for conjuncts (CO-1 to CO-4), for `conj:expl` (CO-7) and for `flat:redup` (CO-8) and for serial asyndeton (*ueni, uidi, uici*: `conj`). **Validated departure** (12 December 2026): that standard keeps `parataxis` for parentheses and inserted clauses, and makes every juxtaposed main clause `conj`. CO-5 also uses `parataxis` for a juxtaposed clause that explains or justifies the previous one without being on the same level. Pinkster distinguishes asyndetic coordination from asyndetic sentence connexion (§ 19.14, § 24.47), and UD keeps `conj` for items of equal rank.
 
 ## Summary
 
