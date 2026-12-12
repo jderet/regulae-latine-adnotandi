@@ -428,8 +428,7 @@ non non PART 2 advmod:neg Polarity=Neg @FOC-5:DU
 modo modo ADV 3 advmod:emph @FOC-5:DU
 pueri puer NOUN 7 nsubj
 sed sed CCONJ 6 cc @FOC-5:HDU
-etiam etiam ADV 6 advmod:emph @FOC-5:DU
-// en attente : FOC-1 (place de etiam) ; seule sa relation est sondée
+etiam etiam ADV 6 advmod:emph @FOC-5:DU @FOC-3:H
 senes senex NOUN 3 conj
 uenerunt venio VERB 0 root
 

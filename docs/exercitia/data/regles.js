@@ -896,6 +896,10 @@ EXERCITIA.regles = {
   "f": "Supin",
   "t": "Une forme en *-u* ou *-um* qui a un déterminant, un adjectif, une préposition, ou une fonction de nom (sujet, objet d'un verbe qui n'est pas de mouvement, complément du nom) est le nom verbal de la quatrième déclinaison, `NOUN` sous son propre lemme : *auditu* dans *auditu percipere*, *maior natu*, *in conspectum*, *intellectu* « par l'intelligence »."
  },
+ "FOC-1": {
+  "f": "Adverbes focalisants",
+  "t": "Les particules d'emphase sont `advmod:emph` et dépendent du mot qui est leur portée. Cela vaut pour les additives et les scalaires (*etiam*, *quoque*, *et* et *uel* « aussi, même »), les exclusives (*solum*, *tantum*, *modo*, *tantummodo*, *solummodo*, *dumtaxat*) et les particularisantes (*saltem*, *demum*, *praesertim*, *imprimis*, *adeo* « justement »). Si la portée est toute la proposition, ou le prédicat lui-même, elles dépendent du prédicat."
+ },
  "FOC-2": {
   "f": "Adverbes focalisants",
   "t": "Catégories :"

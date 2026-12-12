@@ -12,7 +12,7 @@ import sys
 from collections import defaultdict
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
-from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, PARTICULES, PLURIELS_Q, QU, Q_PART, u_i  # noqa: E402
+from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, PARTICULES, PLURIELS_Q, QU, Q_PART, EMPHASE, u_i  # noqa: E402
 
 SOUS_TYPES = {"expl": None}
 
@@ -82,6 +82,8 @@ def corriger(mots):
             fixer("upos", "INTJ", "VOC-3")
             if m["rel"].startswith("advmod"):
                 fixer("rel", "discourse", "VOC-3")
+        if lem in EMPHASE and m["upos"] == "ADV" and m["rel"] in ("advmod", "discourse"):
+            fixer("rel", "advmod:emph", "FOC-1")
         if lem in Q_PART and m["upos"] == "PART" and m["rel"] == "discourse" and h and h["rel"].split(":")[0] in ("ccomp", "csubj"):
             fixer("rel", "mark", "INT-5")
         if lem == "an" and m["rel"] == "cc":

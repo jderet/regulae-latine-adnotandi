@@ -37,10 +37,15 @@
 
 1. Emphasis or degree? If the particle can be removed without changing what is asserted, and it only marks a constituent as added, excluded or highlighted, it is FOC-1. If it answers "how much?" or "to what extent?", it is a degree adverb (`advmod`).
 2. Coordinating or focusing *et*? If there is no conjunct with the same function before *et*, *et* is focusing ("also", "even"): FOC-1.
+3. Emphasizing particle or clause adverb? Pinkster's formal criteria (§ 22.20): an emphasizing particle cannot be coordinated with a similar word (*et*, *-que*, *sed*), cannot be followed by *quidem*, and does not open the sentence. A word free of these restrictions, or one that bears on the whole clause as a degree adverb (*in primis* "particularly", *maxime*), is `advmod` (FOC-4).
 
 **Grounds.**
 
 - Pinkster (II, § 22.20–22.24) distinguishes emphasizing particles from clause adverbs. They have a word or phrase in their scope, and they cannot be coordinated with one another (§ 22.20). Hence FOC-1 and test 1.
+- He gives three formal criteria: no coordination with a similar word, no following *quidem*, never sentence-initial. *in primis* escapes them, and it is then a degree adverb bearing on the clause (§ 22.20, ex. c; § 10.68). Hence test 3.
+- These criteria hold for the whole class. The three types he then distinguishes, additive, exclusive and particularizing, are separated "mainly on broad semantic grounds" (§ 22.20, n. 84). Meaning separates the subclasses, syntax unites them. A single relation, `advmod:emph`, therefore covers *solum* as well as *etiam*.
+- Particularizing particles can also serve as clause adverbs (§ 22.24); they are then `advmod`, by test 3.
+- UD uses `advmod:emph` for exclusive particles in other languages too (Czech *jen*, *pouze* "only").
 - He classifies them as:
     - additive (*quoque*, *et*, *etiam*, § 22.21);
     - scalar additive ("even", § 22.22);
@@ -52,7 +57,7 @@
     - *modo* and *solum* usually follow it, and *tantum* is freer (§ 22.23).
 - Pinkster treats *quidem* and *equidem* separately, among particularizing particles with an interactional role (§ 22.25). The adnotationes-latinae standard makes them `discourse`. Hence FOC-4.
 
-**Compared with adnotationes-latinae.** That standard makes *etiam*, *quoque* and *et* "even" `advmod:emph`. It makes *quoque* and *quidem* `PART`, *etiam*, *et* and *uel* "even" `ADV`, and *quidem* `discourse`. This page keeps those choices. **Proposed departure, awaiting validation**: it extends `advmod:emph` to Pinkster's other emphasizing particles, exclusive (*solum*, *tantum*, *modo*) and particularizing (*saltem*, *demum*, *praesertim*). That standard does not name them, and its general rule would make them `advmod`. Pinkster puts them in a single class with *etiam* and *quoque* (§ 22.20).
+**Compared with adnotationes-latinae.** That standard makes *etiam*, *quoque* and *et* "even" `advmod:emph`. It makes *quoque* and *quidem* `PART`, *etiam*, *et* and *uel* "even" `ADV`, and *quidem* `discourse`. This page keeps those choices. **Validated departure** (12 December 2026): it extends `advmod:emph` to Pinkster's other emphasizing particles, exclusive (*solum*, *tantum*, *modo*) and particularizing (*saltem*, *demum*, *praesertim*). That standard does not name them, and its general rule would make them `advmod`. Pinkster puts them in a single class with *etiam* and *quoque* (§ 22.20). The treebanks, except UDante for *solum* (48 cases), use `advmod`: ITTB for some 550 *solum* and 390 *tantum*, LLCT for some 330 *tantum*. The standard follows them for *tantum* "so much" and *modo* "just now" (FOC-4), not for the exclusive use.
 
 ## Summary
 

@@ -447,6 +447,8 @@ sup-04	puto urbem captum iri
 sup-05	maior natu est
 foc-01	etiam pueri uenerunt
 foc-01b	tantum tres uenerunt
+foc-01c	sapiens solum uiuit
+foc-01d	tantum ualet
 foc-02	ego quoque uenio
 foc-03	etiam si pluet, ueniam
 foc-04a	modo uenit

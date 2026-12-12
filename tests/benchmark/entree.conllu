@@ -2981,6 +2981,17 @@
 2	tres	_	_	_	_	_	_	_	_
 3	uenerunt	_	_	_	_	_	_	_	_
 
+# sent_id = foc-01c
+# text = sapiens solum uiuit
+1	sapiens	_	_	_	_	_	_	_	_
+2	solum	_	_	_	_	_	_	_	_
+3	uiuit	_	_	_	_	_	_	_	_
+
+# sent_id = foc-01d
+# text = tantum ualet
+1	tantum	_	_	_	_	_	_	_	_
+2	ualet	_	_	_	_	_	_	_	_
+
 # sent_id = foc-02
 # text = ego quoque uenio
 1	ego	_	_	_	_	_	_	_	_

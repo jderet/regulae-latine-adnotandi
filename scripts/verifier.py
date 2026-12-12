@@ -37,6 +37,8 @@ PLURIELS_Q = {"omnes": "omnis", "omnia": "omnis", "cuncti": "cunctus", "cuncta":
 LEMMES = {"se": "sui", "sibi": "sui", "sese": "sui", "ac": "atque", "nec": "neque", "e": "ex", "abs": "ab",
           "nil": "nihil"}
 CONNECTEURS = {"igitur", "ergo", "itaque"}
+# FOC-1 : particules exclusives et particularisantes sans autre emploi, toujours advmod:emph
+EMPHASE = {"solum", "solummodo", "tantummodo", "dumtaxat", "saltem"}
 # INT-3, INT-5 : particules interrogatives
 Q_PART = {"ne", "num", "utrum", "an", "anne", "nonne", "numquid", "ecquid"}
 # PAR-2, PAR-7 : connecteurs et particules d'interaction, toujours PART
@@ -138,6 +140,8 @@ def verifier(mots):
             E.append(("PAR-1", m["id"], f"ceterum {up} {r}"))
         if lem == "o" and up != "INTJ" and forme.lower() in ("o", "oh"):
             E.append(("VOC-3", m["id"], f"o {up} {r}"))
+        if lem in EMPHASE and up == "ADV" and r in ("advmod", "discourse"):
+            E.append(("FOC-1", m["id"], f"{lem} {r}"))
         # INT-5 : particule interrogative en tête d'une question indirecte (ccomp, csubj) : mark
         if lem in Q_PART and up == "PART" and r == "discourse" and h and h["rel"].split(":")[0] in ("ccomp", "csubj"):
             E.append(("INT-5", m["id"], f"{lem} discourse dans une question indirecte"))

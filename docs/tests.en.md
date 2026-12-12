@@ -46,7 +46,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 26 | 35 |
 | [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 17 | 30 |
 | [The supine](#the-supine) | 5 | 9 | 17 |
-| [Focus adverbs](#focus-adverbs) | 5 | 14 | 26 |
+| [Focus adverbs](#focus-adverbs) | 5 | 16 | 31 |
 | [Lemmas and morphological features](#lemmas-and-morphological-features) | 9 | 27 | 35 |
 | [Noun and adjective complement clauses](#noun-and-adjective-complement-clauses) | 5 | 11 | 13 |
 | [Wishes, injunctions and the middle voice](#wishes-injunctions-and-the-middle-voice) | 6 | 15 | 18 |
@@ -65,9 +65,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **712** | **1399** |
+| **Total** | **371** | **714** | **1404** |
 
-Sentences count the 708 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 710 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -3747,14 +3747,18 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [FOC-1](phaenomena/focus.md#rule): Emphasizing particles are `advmod:emph` and depend on the word that is their scope.
 
-*awaiting validation: scored separately, outside the conformity rate.*
-
 - `foc-01` *etiam pueri uenerunt*
-    - *etiam* : head *pueri*, `advmod:emph`
-    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)*
+    - *etiam* : `advmod:emph`
+    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1)*
 - `foc-01b` *tantum tres uenerunt*
-    - *tantum* : head *tres*, `advmod:emph`
-    - *particule exclusive tantum : advmod:emph (FOC-1, en attente)*
+    - *tantum* : `advmod:emph`
+    - *particule exclusive tantum : advmod:emph (FOC-1)*
+- `foc-01c` *sapiens solum uiuit*
+    - *solum* : `advmod:emph`, `ADV`
+    - *particule exclusive solum : advmod:emph, dépend du mot qui précède (Pinkster § 22.20, § 22.23)*
+- `foc-01d` *tantum ualet*
+    - *tantum* : `advmod`
+    - *tantum « tant », adverbe de degré du verbe : advmod, non advmod:emph*
 
 #### FOC-2
 
@@ -3765,7 +3769,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *sicut et : et « aussi » ADV advmod:emph du mot qui suit*
 - `foc-01` *etiam pueri uenerunt*
     - *etiam* : `ADV`
-    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)*
+    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1)*
 - `foc-02` *ego quoque uenio*
     - *quoque* : head *ego*, `advmod:emph`, `PART`
     - *quoque PART, suit sa portée*
@@ -3778,17 +3782,23 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *etiam* : head *Athenis*, `advmod:emph`
     - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
 - `foc-01` *etiam pueri uenerunt*
-    - *etiam* : head *pueri*, `advmod:emph`
-    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)*
+    - *etiam* : head *pueri*
+    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1)*
 - `foc-01b` *tantum tres uenerunt*
-    - *tantum* : head *tres*, `advmod:emph`
-    - *particule exclusive tantum : advmod:emph (FOC-1, en attente)*
+    - *tantum* : head *tres*
+    - *particule exclusive tantum : advmod:emph (FOC-1)*
+- `foc-01c` *sapiens solum uiuit*
+    - *solum* : head *sapiens*
+    - *particule exclusive solum : advmod:emph, dépend du mot qui précède (Pinkster § 22.20, § 22.23)*
 - `foc-02` *ego quoque uenio*
     - *quoque* : head *ego*, `advmod:emph`
     - *quoque PART, suit sa portée*
 - `foc-03` *etiam si pluet, ueniam*
     - *etiam* : head *pluet*, `advmod:emph`
     - *etiam si : la particule dépend du prédicat de la subordonnée*
+- `foc-05b` *non modo pueri sed etiam senes uenerunt*
+    - *etiam* : head *senes*
+    - *non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc*
 
 #### FOC-4
 
@@ -3797,6 +3807,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `neg-04a` *ne epistulam quidem misit*
     - *quidem* : `discourse`, `PART`
     - *ne… quidem : tous deux dépendent du mot mis en relief*
+- `foc-01d` *tantum ualet*
+    - *tantum* : head *ualet*, `advmod`, `ADV`
+    - *tantum « tant », adverbe de degré du verbe : advmod, non advmod:emph*
 - `foc-04a` *modo uenit*
     - *modo* : head *uenit*, `advmod:tmod`, `ADV`
     - *modo « tout à l'heure » : advmod:tmod*
@@ -4330,7 +4343,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *una cum : una ADV advmod du nom régi par cum*
 - `foc-01b` *tantum tres uenerunt*
     - *tantum* : lemma *tantum*
-    - *particule exclusive tantum : advmod:emph (FOC-1, en attente)*
+    - *particule exclusive tantum : advmod:emph (FOC-1)*
 
 #### LA-4
 
@@ -5743,6 +5756,7 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `par-02g` *sed uero Caesar uenit* | 2 *uero* | rel advmod → discourse | PAR-2 |  |
 | `voc-01c` *o Romani* | 1 *o* | upos INTJ → PART, rel discourse → advmod:emph | VOC-3 | ✓ |
 | `int-05a` *quaero num ueniat* | 2 *num* | rel mark → discourse | INT-5 | ✓ |
+| `foc-01c` *sapiens solum uiuit* | 2 *solum* | rel advmod:emph → advmod | FOC-1 | ✓ |
 | `le-02` *ly homo currit* | 1 *ly* | upos DET → PRON | DET-5 |  |
 | `lp-04b` *tot homines* | 1 *tot* | rel det → nummod | NUM-1 |  |
 | `lr-05` *Iesus intrauit Hierusalem* | 1 *Iesus* | rel nsubj → flat:name | NP-1 |  |

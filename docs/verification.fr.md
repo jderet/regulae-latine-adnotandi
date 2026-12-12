@@ -24,6 +24,7 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 | [DET-5](phaenomena/determinans.md#regle) | `det` sur un mot non `DET`, sauf *nescio* figé (INT-7) |
 | [EX-8](phaenomena/extra.md#regle) | `dep` sur un mot non endommagé |
 | [FIX-1](phaenomena/fixed.md#regle) | `fixed` non contigu |
+| [FOC-1](phaenomena/focus.md#regle) | *solum*, *solummodo*, *tantummodo*, *dumtaxat*, *saltem* en `advmod` ou `discourse` |
 | [FOC-2](phaenomena/focus.md#regle) | *et*/*uel* « même » en `CCONJ` (*nec* « pas même » `advmod:neg` admis, NEG-5) |
 | [GER-3](phaenomena/gerundium-gerundivum.md#regle) | préposition `case` d'un gérondif |
 | [LEM-5](phaenomena/lemmata.md#regle) | lemme non normalisé (*se*, *ac*, *nec*, *e*, *abs*, *nil*) |
@@ -49,7 +50,7 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 
 | Règle | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **21,5 (626)** | **28,5 (833)** | **112,0 (23025)** | **28,4 (12798)** | **48,3 (11700)** | **29,6 (1646)** |
+| **Total** | **21,6 (628)** | **28,6 (836)** | **112,2 (23072)** | **29,7 (13363)** | **48,3 (11702)** | **29,8 (1657)** |
 | AG-3 | 3,9 (112) | — | 0,2 (34) | 0,1 (35) | — | 1,9 (105) |
 | CIR-1 | 0,2 (7) | 0,8 (24) | 1,0 (207) | 0,1 (32) | 0,0 (9) | 0,2 (11) |
 | CO-2 | — | 0,1 (4) | 0,1 (15) | 2,6 (1164) | 0,7 (163) | 0,1 (3) |
@@ -62,6 +63,7 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 | DET-5 | 0,8 (24) | 0,1 (2) | 6,2 (1270) | 0,2 (86) | 23,2 (5622) | 0,3 (15) |
 | EX-8 | — | — | 0,2 (48) | — | — | — |
 | FIX-1 | — | — | 0,0 (8) | 0,0 (2) | — | — |
+| FOC-1 | 0,1 (2) | 0,1 (3) | 0,2 (47) | 1,3 (565) | 0,0 (2) | 0,2 (11) |
 | FOC-2 | 1,1 (31) | 2,3 (67) | 0,0 (1) | 2,5 (1136) | 2,0 (495) | 1,4 (78) |
 | GER-3 | — | — | 1,3 (262) | — | — | — |
 | INT-4 | 1,1 (31) | 0,2 (7) | — | — | — | — |
@@ -94,7 +96,7 @@ Toute modification de la norme ou du vérificateur doit laisser ce résultat à 
 
 ## Conversion automatique
 
-Le script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/convertir.py) applique les corrections qui ne demandent aucune interprétation : lemmes normalisés, catégories des listes fermées, *non*/*haud*, *et* « même », connecteurs, préposition d'un gérondif, `iobj`, participe `amod`, agent sans *a/ab*, sous-types hors norme ramenés à la relation de base, coordonnant en `mark`, *quis*/*aliquis* selon l'emploi (`DET` avec un nom, `PRON` seul) et *aliqui* ⇒ *aliquis* (DET-3), pluriels des quantifiants (SUB-3), *ergo*, *quippe*, *uero*, *ceterum* et *an* coordonnant (PAR-1, PAR-2, INT-4), *o* `INTJ` (VOC-3), particule d'une question indirecte en `mark` (INT-5), *iam* en `det`, *una*/*simul cum* et *usque* ([FIX-3](phaenomena/fixed.md#regle), [PRE-5](phaenomena/praepositiones.md#regle)). Il fait aussi une seule correction de structure, sans ambiguïté : le pronom personnel rattaché en `det` à un nom (*ego Lupus*, 5 100 cas dans LLCT) devient la tête, et le nom son `appos` ([NOM-5](phaenomena/nomen.md#regle)). Chaque mot modifié reçoit dans MISC la liste des règles appliquées (`Regula=DET-1,LEM-5`).
+Le script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/convertir.py) applique les corrections qui ne demandent aucune interprétation : lemmes normalisés, catégories des listes fermées, *non*/*haud*, *et* « même », connecteurs, préposition d'un gérondif, `iobj`, participe `amod`, agent sans *a/ab*, sous-types hors norme ramenés à la relation de base, coordonnant en `mark`, *quis*/*aliquis* selon l'emploi (`DET` avec un nom, `PRON` seul) et *aliqui* ⇒ *aliquis* (DET-3), pluriels des quantifiants (SUB-3), *ergo*, *quippe*, *uero*, *ceterum* et *an* coordonnant (PAR-1, PAR-2, INT-4), *o* `INTJ` (VOC-3), particule d'une question indirecte en `mark` (INT-5), particules exclusives en `advmod:emph` (FOC-1), *iam* en `det`, *una*/*simul cum* et *usque* ([FIX-3](phaenomena/fixed.md#regle), [PRE-5](phaenomena/praepositiones.md#regle)). Il fait aussi une seule correction de structure, sans ambiguïté : le pronom personnel rattaché en `det` à un nom (*ego Lupus*, 5 100 cas dans LLCT) devient la tête, et le nom son `appos` ([NOM-5](phaenomena/nomen.md#regle)). Chaque mot modifié reçoit dans MISC la liste des règles appliquées (`Regula=DET-1,LEM-5`).
 
 ```bash
 python3 scripts/convertir.py entree.conllu > sortie.conllu
@@ -102,12 +104,12 @@ python3 scripts/convertir.py entree.conllu > sortie.conllu
 
 | Treebank | mots corrigés | écarts avant | écarts après | réduction |
 |---|---|---|---|---|
-| [CIRCSE](normes/circse.md) | 613 | 626 | 19 | 97 % |
-| [Perseus](normes/perseus.md) | 730 | 833 | 97 | 88 % |
-| [PROIEL](normes/proiel-ud.md) | 21346 | 23025 | 464 | 98 % |
-| [ITTB](normes/ittb.md) | 12054 | 12798 | 478 | 96 % |
-| [LLCT](normes/llct.md) | 16272 | 11700 | 72 | 99 % |
-| [UDante](normes/udante.md) | 1538 | 1646 | 103 | 94 % |
+| [CIRCSE](normes/circse.md) | 615 | 628 | 19 | 97 % |
+| [Perseus](normes/perseus.md) | 733 | 836 | 97 | 88 % |
+| [PROIEL](normes/proiel-ud.md) | 21393 | 23072 | 464 | 98 % |
+| [ITTB](normes/ittb.md) | 12619 | 13363 | 478 | 96 % |
+| [LLCT](normes/llct.md) | 16274 | 11702 | 72 | 99 % |
+| [UDante](normes/udante.md) | 1549 | 1657 | 103 | 94 % |
 
 Les écarts restants demandent une relecture, car leur correction change la structure de l'arbre. Il s'agit surtout :
 

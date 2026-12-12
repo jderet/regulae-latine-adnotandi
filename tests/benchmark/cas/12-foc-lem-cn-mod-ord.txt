@@ -1,16 +1,29 @@
 // Focalisants (FOC), lemmes et traits (LEM), compléments de nom et d'adjectif (CN), modes (MOD), ordre (ORD), DEPS (CO-9).
 
 § foc-01 FOC-1 FOC-3
-# note = etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)
-etiam etiam ADV 2 advmod:emph @FOC-1 @FOC-3 @FOC-2:U
+# note = etiam précède sa portée : advmod:emph du mot qui suit (FOC-1)
+etiam etiam ADV 2 advmod:emph @FOC-1:D @FOC-3:H @FOC-2:U
 pueri puer NOUN 3 nsubj
 uenerunt venio VERB 0 root
 
 § foc-01b FOC-1
-# note = particule exclusive tantum : advmod:emph (FOC-1, en attente)
-tantum tantum ADV 2 advmod:emph @FOC-1 @FOC-3 @LA-3:L
+# note = particule exclusive tantum : advmod:emph (FOC-1)
+tantum tantum ADV 2 advmod:emph @FOC-1:D @FOC-3:H @LA-3:L
 tres tres NUM 3 nsubj
 uenerunt venio VERB 0 root
+
+§ foc-01c FOC-1 FOC-3
+# paire = foc-1-tantum
+# note = particule exclusive solum : advmod:emph, dépend du mot qui précède (Pinkster § 22.20, § 22.23)
+sapiens sapiens ADJ 3 nsubj
+solum solum ADV 1 advmod:emph @FOC-1:DU @FOC-3:H
+uiuit vivo VERB 0 root
+
+§ foc-01d FOC-1 FOC-4
+# paire = foc-1-tantum
+# note = tantum « tant », adverbe de degré du verbe : advmod, non advmod:emph
+tantum tantum ADV 2 advmod @FOC-4:HDU @FOC-1:D
+ualet valeo VERB 0 root
 
 § foc-02 FOC-2 FOC-3
 # note = quoque PART, suit sa portée

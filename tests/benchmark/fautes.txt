@@ -38,6 +38,7 @@ int-04a 3 upos=PART                     -> INT-4 conv
 par-02g 2 rel=discourse                  -> PAR-2
 voc-01c 1 upos=PART,rel=advmod:emph      -> VOC-3 conv
 int-05a 2 rel=discourse                  -> INT-5 conv
+foc-01c 2 rel=advmod                     -> FOC-1 conv
 le-02 1 upos=PRON                      -> DET-5
 lp-04b 1 rel=nummod                    -> NUM-1
 lr-05 1 rel=flat:name                  -> NP-1

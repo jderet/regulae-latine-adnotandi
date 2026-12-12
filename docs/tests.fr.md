@@ -44,7 +44,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 26 | 35 |
 | [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 17 | 30 |
 | [Supin](#supin) | 5 | 9 | 17 |
-| [Adverbes focalisants](#adverbes-focalisants) | 5 | 14 | 26 |
+| [Adverbes focalisants](#adverbes-focalisants) | 5 | 16 | 31 |
 | [Lemmes et traits morphologiques](#lemmes-et-traits-morphologiques) | 9 | 27 | 35 |
 | [Propositions compléments de nom et d'adjectif](#propositions-complements-de-nom-et-dadjectif) | 5 | 11 | 13 |
 | [Souhaits, injonctions et voix moyenne](#souhaits-injonctions-et-voix-moyenne) | 6 | 15 | 18 |
@@ -63,9 +63,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **712** | **1399** |
+| **Total** | **371** | **714** | **1404** |
 
-Les phrases comptent les 708 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 710 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -3745,14 +3745,18 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [FOC-1](phaenomena/focus.md#regle) : Les particules d'emphase sont `advmod:emph` et dépendent du mot qui est leur portée.
 
-*en attente de validation : notée à part, hors du taux de conformité.*
-
 - `foc-01` *etiam pueri uenerunt*
-    - *etiam* : tête *pueri*, `advmod:emph`
-    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)*
+    - *etiam* : `advmod:emph`
+    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1)*
 - `foc-01b` *tantum tres uenerunt*
-    - *tantum* : tête *tres*, `advmod:emph`
-    - *particule exclusive tantum : advmod:emph (FOC-1, en attente)*
+    - *tantum* : `advmod:emph`
+    - *particule exclusive tantum : advmod:emph (FOC-1)*
+- `foc-01c` *sapiens solum uiuit*
+    - *solum* : `advmod:emph`, `ADV`
+    - *particule exclusive solum : advmod:emph, dépend du mot qui précède (Pinkster § 22.20, § 22.23)*
+- `foc-01d` *tantum ualet*
+    - *tantum* : `advmod`
+    - *tantum « tant », adverbe de degré du verbe : advmod, non advmod:emph*
 
 #### FOC-2
 
@@ -3763,7 +3767,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *sicut et : et « aussi » ADV advmod:emph du mot qui suit*
 - `foc-01` *etiam pueri uenerunt*
     - *etiam* : `ADV`
-    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)*
+    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1)*
 - `foc-02` *ego quoque uenio*
     - *quoque* : tête *ego*, `advmod:emph`, `PART`
     - *quoque PART, suit sa portée*
@@ -3776,17 +3780,23 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *etiam* : tête *Athenis*, `advmod:emph`
     - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
 - `foc-01` *etiam pueri uenerunt*
-    - *etiam* : tête *pueri*, `advmod:emph`
-    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)*
+    - *etiam* : tête *pueri*
+    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1)*
 - `foc-01b` *tantum tres uenerunt*
-    - *tantum* : tête *tres*, `advmod:emph`
-    - *particule exclusive tantum : advmod:emph (FOC-1, en attente)*
+    - *tantum* : tête *tres*
+    - *particule exclusive tantum : advmod:emph (FOC-1)*
+- `foc-01c` *sapiens solum uiuit*
+    - *solum* : tête *sapiens*
+    - *particule exclusive solum : advmod:emph, dépend du mot qui précède (Pinkster § 22.20, § 22.23)*
 - `foc-02` *ego quoque uenio*
     - *quoque* : tête *ego*, `advmod:emph`
     - *quoque PART, suit sa portée*
 - `foc-03` *etiam si pluet, ueniam*
     - *etiam* : tête *pluet*, `advmod:emph`
     - *etiam si : la particule dépend du prédicat de la subordonnée*
+- `foc-05b` *non modo pueri sed etiam senes uenerunt*
+    - *etiam* : tête *senes*
+    - *non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc*
 
 #### FOC-4
 
@@ -3795,6 +3805,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `neg-04a` *ne epistulam quidem misit*
     - *quidem* : `discourse`, `PART`
     - *ne… quidem : tous deux dépendent du mot mis en relief*
+- `foc-01d` *tantum ualet*
+    - *tantum* : tête *ualet*, `advmod`, `ADV`
+    - *tantum « tant », adverbe de degré du verbe : advmod, non advmod:emph*
 - `foc-04a` *modo uenit*
     - *modo* : tête *uenit*, `advmod:tmod`, `ADV`
     - *modo « tout à l'heure » : advmod:tmod*
@@ -4328,7 +4341,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *una cum : una ADV advmod du nom régi par cum*
 - `foc-01b` *tantum tres uenerunt*
     - *tantum* : lemme *tantum*
-    - *particule exclusive tantum : advmod:emph (FOC-1, en attente)*
+    - *particule exclusive tantum : advmod:emph (FOC-1)*
 
 #### LA-4
 
@@ -5741,6 +5754,7 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `par-02g` *sed uero Caesar uenit* | 2 *uero* | rel advmod → discourse | PAR-2 |  |
 | `voc-01c` *o Romani* | 1 *o* | upos INTJ → PART, rel discourse → advmod:emph | VOC-3 | ✓ |
 | `int-05a` *quaero num ueniat* | 2 *num* | rel mark → discourse | INT-5 | ✓ |
+| `foc-01c` *sapiens solum uiuit* | 2 *solum* | rel advmod:emph → advmod | FOC-1 | ✓ |
 | `le-02` *ly homo currit* | 1 *ly* | upos DET → PRON | DET-5 |  |
 | `lp-04b` *tot homines* | 1 *tot* | rel det → nummod | NUM-1 |  |
 | `lr-05` *Iesus intrauit Hierusalem* | 1 *Iesus* | rel nsubj → flat:name | NP-1 |  |
