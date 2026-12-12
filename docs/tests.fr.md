@@ -1,0 +1,5156 @@
+# Liste des tests
+
+Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque règle de la norme, les phrases d'or qui la vérifient, les mots sondés et la valeur que la règle impose. Elle est générée à partir de `tests/benchmark/` par `python3 scripts/benchmark.py page` : ne pas la modifier à la main.
+
+## Vue d'ensemble
+
+| Fiche | Règles | Phrases | Sondes |
+|---|---:|---:|---:|
+| [Principes de décision](#principes-de-decision) | 9 | 10 | 10 |
+| [Ambiguïté du texte : arbres alternatifs](#ambiguite-du-texte-arbres-alternatifs) | 7 | 10 | 38 |
+| [Copule : *sum*](#copule-sum) | 4 | 22 | 37 |
+| [Ablatif absolu](#ablatif-absolu) | 5 | 11 | 20 |
+| [Proposition infinitive](#proposition-infinitive) | 5 | 17 | 28 |
+| [Gérondif et adjectif verbal](#gerondif-et-adjectif-verbal) | 5 | 9 | 23 |
+| [Coordination par *-que*](#coordination-par-que) | 9 | 21 | 42 |
+| [Proposition sans verbe](#proposition-sans-verbe) | 3 | 7 | 11 |
+| [Ellipse du verbe](#ellipse-du-verbe) | 4 | 8 | 16 |
+| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 5 | 14 | 14 |
+| [Participe](#participe) | 5 | 9 | 12 |
+| [Proposition relative](#proposition-relative) | 5 | 15 | 22 |
+| [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 3 | 11 | 14 |
+| [Adjectif prédicatif](#adjectif-predicatif) | 3 | 10 | 10 |
+| [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 8 | 8 |
+| [Génitif possessif : *eius*, *illius*](#genitif-possessif-eius-illius) | 4 | 5 | 5 |
+| [Complément d'agent](#complement-dagent) | 4 | 9 | 10 |
+| [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 6 | 11 | 19 |
+| [Attribut de l'objet](#attribut-de-lobjet) | 5 | 8 | 15 |
+| [Lieu et temps](#lieu-et-temps) | 6 | 22 | 25 |
+| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 21 | 36 |
+| [Discours rapporté](#discours-rapporte) | 7 | 12 | 19 |
+| [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 20 | 40 |
+| [Interrogation](#interrogation) | 9 | 26 | 39 |
+| [Négation](#negation) | 9 | 30 | 42 |
+| [Particules et connecteurs](#particules-et-connecteurs) | 6 | 15 | 21 |
+| [Prépositions](#prepositions) | 8 | 27 | 35 |
+| [Groupe nominal](#groupe-nominal) | 7 | 21 | 25 |
+| [Vocatif et interjections](#vocatif-et-interjections) | 6 | 14 | 17 |
+| [Nombres](#nombres) | 7 | 15 | 21 |
+| [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 12 | 21 |
+| [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 7 | 20 | 26 |
+| [Double accusatif](#double-accusatif) | 6 | 9 | 17 |
+| [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 13 | 19 |
+| [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 11 | 25 |
+| [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 20 | 28 |
+| [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 16 | 29 |
+| [Supin](#supin) | 5 | 5 | 10 |
+| [Adverbes focalisants](#adverbes-focalisants) | 5 | 13 | 22 |
+| [Lemmes et traits morphologiques](#lemmes-et-traits-morphologiques) | 9 | 23 | 30 |
+| [Propositions compléments de nom et d'adjectif](#propositions-complements-de-nom-et-dadjectif) | 5 | 9 | 11 |
+| [Souhaits, injonctions et voix moyenne](#souhaits-injonctions-et-voix-moyenne) | 6 | 15 | 18 |
+| [Ordre des mots, hyperbate et tmèse](#ordre-des-mots-hyperbate-et-tmese) | 6 | 9 | 11 |
+| [Lemmatisation · Adjectifs et participes](#lemmatisation-adjectifs-et-participes) | 8 | 16 | 17 |
+| [Lemmatisation · Adverbes](#lemmatisation-adverbes) | 7 | 14 | 16 |
+| [Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif](#lemmatisation-hors-lexique-mots-etrangers-abreviations-latin-tardif) | 8 | 10 | 11 |
+| [Lemmatisation · Graphie](#lemmatisation-graphie) | 10 | 22 | 27 |
+| [Lemmatisation · Homonymes](#lemmatisation-homonymes) | 6 | 10 | 10 |
+| [Lemmatisation · Prépositions, conjonctions, particules, interjections](#lemmatisation-prepositions-conjonctions-particules-interjections) | 6 | 12 | 15 |
+| [Lemmatisation · Nombres](#lemmatisation-nombres) | 7 | 8 | 9 |
+| [Lemmatisation · Principes et procédure](#lemmatisation-principes-et-procedure) | 9 | 7 | 8 |
+| [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 12 | 13 |
+| [Lemmatisation · Noms propres](#lemmatisation-noms-propres) | 7 | 10 | 14 |
+| [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 7 | 15 | 18 |
+| [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 11 | 17 |
+| [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 18 | 20 |
+| [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 27 | 28 |
+| **Total** | **369** | **562** | **1164** |
+
+Les phrases comptent les 558 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+
+## Lire une entrée
+
+Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot sondé est suivi de ce que la règle impose et que le système doit reproduire : sa tête (le mot dont il dépend), sa relation, sa catégorie, son lemme, ses traits, ses clés MISC, son découpage ou sa couche enrichie. Un champ non cité n'est pas évalué pour cette règle. La note du cas explique l'analyse.
+
+## Tests par règle
+
+### Principes de décision
+
+[Principes de décision](phaenomena/principia.md#regle)
+
+#### GEN-1
+
+[GEN-1](phaenomena/principia.md#regle) : Priorité des règles.
+
+*non sondable par une phrase isolée* : ordre de priorité entre règles, sans effet propre sur un mot.
+
+#### GEN-2
+
+[GEN-2](phaenomena/principia.md#regle) : Texte.
+
+- `gen-02` *Caesar < in > Galliam uenit*
+    - *in* : tête *Galliam*, `case`, `ADP`
+    - *mot ajouté par l'éditeur entre crochets obliques : annoté comme un mot du texte*
+
+#### GEN-3
+
+[GEN-3](phaenomena/principia.md#regle) : Lecture.
+
+- `gen-03` *aio te Aeacida Romanos uincere posse*
+    - *te* : tête *posse*, `nsubj`, MISC `Doubt=Yes`
+    - *ambiguïté réelle de l'oracle : la lecture retenue est signalée par Doubt=Yes, l'autre est un arbre alternatif*
+- `gen-03~b` *aio te Aeacida Romanos uincere posse* — arbre alternatif de `gen-03`
+    - *te* : tête *uincere*, `obj`, MISC `Doubt=Yes`
+    - *une seule ambiguïté (sujet / objet de l'infinitive) : te et Romanos changent ensemble, le reste est identique*
+
+#### GEN-4
+
+[GEN-4](phaenomena/principia.md#regle) : Rattachement.
+
+- `gen-04` *credo eum hic manere*
+    - *hic* : tête *manere*, `advmod:lmod`
+    - *circonstant rattachable à la principale ou à l'infinitive sans changer le sens : la tête la plus basse*
+- `gen-04b` *hodie legit et scribit*
+    - *hodie* : tête *legit*, `advmod:tmod`
+    - *dépendant commun à deux conjoints : CO-4, le premier conjoint*
+
+#### GEN-5
+
+[GEN-5](phaenomena/principia.md#regle) : Argument ou circonstant.
+
+- `gen-05` *cum amicis cenat*
+    - *amicis* : tête *cenat*, `obl`
+    - *complément sans test d'argument positif : circonstant*
+
+#### GEN-6
+
+[GEN-6](phaenomena/principia.md#regle) : Sous-type.
+
+- `gen-06` *in hac re errauit*
+    - *re* : tête *errauit*, `obl`
+    - *sous-type sans condition remplie (ni lieu propre, ni temps) : relation de base*
+
+#### GEN-7
+
+[GEN-7](phaenomena/principia.md#regle) : Reconstruction.
+
+- `gen-07` *nihil est melius quam otium*
+    - *otium* : tête *melius*, `obl:cmp`
+    - *pas d'ellipse quand la phrase s'analyse sans elle : pas d'orphan, pas de nœud vide*
+
+#### GEN-8
+
+[GEN-8](phaenomena/principia.md#regle) : Catégorie et lemme.
+
+- `gen-08` *illum uidi*
+    - *illum* : `DET`
+    - *la catégorie dépend du lemme : ille employé seul reste DET*
+
+#### GEN-9
+
+[GEN-9](phaenomena/principia.md#regle) : Structure informationnelle.
+
+- `gen-09` *Caesarem uidi*
+    - *Caesarem* : tête *uidi*, `obj`
+    - *l'objet mis en tête garde sa relation : la saillance n'est pas encodée*
+
+### Ambiguïté du texte : arbres alternatifs
+
+[Ambiguïté du texte : arbres alternatifs](phaenomena/ambiguitas.md#regle)
+
+#### AMB-1
+
+[AMB-1](phaenomena/ambiguitas.md#regle) : Ambiguïté ou hésitation.
+
+- `amb-02` *hic et illic pugnant*
+    - *hic* : tête *pugnant*, `advmod:lmod`, `ADV`, MISC `Lemme=L032209`
+    - *corrélatif de lieu : un test formel impose l'adverbe, le déterminant n'est pas ouvert (pas de # alt, pas de Doubt)*
+- `amb-03` *populus alta est*
+    - *populus* : lemme *populus*, MISC `Lemme=L055272`
+    - *l'accord (alta, féminin) départage peuple et peuplier : hésitation tranchée par la forme, pas d'alternative*
+
+#### AMB-2
+
+[AMB-2](phaenomena/ambiguitas.md#regle) : Arbre de référence.
+
+- `gen-03` *aio te Aeacida Romanos uincere posse*
+    - *te* : tête *posse*, `nsubj`, MISC `Doubt=Yes`
+    - *Romanos* : tête *uincere*, `obj`, MISC `Doubt=Yes`
+    - *ambiguïté réelle de l'oracle : la lecture retenue est signalée par Doubt=Yes, l'autre est un arbre alternatif*
+- `gen-03~b` *aio te Aeacida Romanos uincere posse* — arbre alternatif de `gen-03`
+    - *te* : tête *uincere*, `obj`, MISC `Doubt=Yes`
+    - *Romanos* : tête *posse*, `nsubj`, MISC `Doubt=Yes`
+    - *une seule ambiguïté (sujet / objet de l'infinitive) : te et Romanos changent ensemble, le reste est identique*
+- `amb-01` *hic puer currit*
+    - *hic* : tête *puer*, `det`, `DET`, MISC `Lemme=L032208|Doubt=Yes`
+    - *hic déterminant (référence, défaut de LH-4) ou adverbe de lieu (alternative ouverte par AMB-5) ; pas de lecture pronom, faute de ponctuation d'apposition*
+- `amb-01~b` *hic puer currit* — arbre alternatif de `amb-01`
+    - *hic* : tête *currit*, `advmod:lmod`, `ADV`, MISC `Lemme=L032209|Doubt=Yes`
+- `amb-04` *hic puer populum uidet*
+    - *hic* : tête *puer*, `det`, `DET`, MISC `Lemme=L032208|Doubt=Yes`
+    - *populum* : MISC `Lemme=L055271|Doubt=Yes`
+    - *deux ambiguïtés indépendantes (hic ; populum peuple ou peuplier) : deux arbres, ~b et ~c, et non quatre*
+- `amb-04~b` *hic puer populum uidet* — arbre alternatif de `amb-04`
+    - *hic* : tête *uidet*, `advmod:lmod`, `ADV`, MISC `Lemme=L032209|Doubt=Yes`
+    - *populum* : MISC `Lemme=L055271|Doubt=Yes`
+    - *seule l'ambiguïté de hic change ; populum garde la lecture de référence*
+- `amb-04~c` *hic puer populum uidet* — arbre alternatif de `amb-04`
+    - *hic* : tête *puer*, `det`, `DET`, MISC `Lemme=L032208|Doubt=Yes`
+    - *populum* : MISC `Lemme=L055272|Doubt=Yes`
+    - *ambiguïté de lemme seul : même LEMMA, l'arbre ne diffère que par Lemme= en MISC*
+
+#### AMB-3
+
+[AMB-3](phaenomena/ambiguitas.md#regle) : Arbre alternatif.
+
+- `gen-03~b` *aio te Aeacida Romanos uincere posse* — arbre alternatif de `gen-03`
+    - *te* : tête *uincere*, `obj`, MISC `Doubt=Yes`
+    - *Romanos* : tête *posse*, `nsubj`, MISC `Doubt=Yes`
+    - *une seule ambiguïté (sujet / objet de l'infinitive) : te et Romanos changent ensemble, le reste est identique*
+- `amb-01~b` *hic puer currit* — arbre alternatif de `amb-01`
+    - *hic* : tête *currit*, `advmod:lmod`, `ADV`, MISC `Lemme=L032209|Doubt=Yes`
+
+#### AMB-4
+
+[AMB-4](phaenomena/ambiguitas.md#regle) : Un arbre par ambiguïté.
+
+- `gen-03~b` *aio te Aeacida Romanos uincere posse* — arbre alternatif de `gen-03`
+    - *aio* : racine
+    - *Aeacida* : tête *aio*, `vocative`
+    - *uincere* : tête *posse*, `xcomp`
+    - *posse* : tête *aio*, `ccomp`
+    - *une seule ambiguïté (sujet / objet de l'infinitive) : te et Romanos changent ensemble, le reste est identique*
+- `amb-01~b` *hic puer currit* — arbre alternatif de `amb-01`
+    - *puer* : tête *currit*, `nsubj`
+    - *currit* : racine
+- `amb-04~b` *hic puer populum uidet* — arbre alternatif de `amb-04`
+    - *populum* : lemme *populus*, MISC `Lemme=L055271|Doubt=Yes`
+    - *seule l'ambiguïté de hic change ; populum garde la lecture de référence*
+- `amb-04~c` *hic puer populum uidet* — arbre alternatif de `amb-04`
+    - *hic* : tête *puer*, `det`, `DET`, MISC `Lemme=L032208|Doubt=Yes`
+    - *ambiguïté de lemme seul : même LEMMA, l'arbre ne diffère que par Lemme= en MISC*
+
+#### AMB-5
+
+[AMB-5](phaenomena/ambiguitas.md#regle) : Seuil d'ouverture.
+
+- `amb-01` *hic puer currit*
+    - *hic* : `DET`
+    - *hic déterminant (référence, défaut de LH-4) ou adverbe de lieu (alternative ouverte par AMB-5) ; pas de lecture pronom, faute de ponctuation d'apposition*
+- `amb-01~b` *hic puer currit* — arbre alternatif de `amb-01`
+    - *hic* : `ADV`
+- `amb-02` *hic et illic pugnant*
+    - *hic* : tête *pugnant*, `advmod:lmod`, `ADV`
+    - *corrélatif de lieu : un test formel impose l'adverbe, le déterminant n'est pas ouvert (pas de # alt, pas de Doubt)*
+
+#### AMB-6
+
+[AMB-6](phaenomena/ambiguitas.md#regle) : Usage.
+
+- `amb-01` *hic puer currit*
+    - *hic* : tête *puer*, `det`, `DET`
+    - *hic déterminant (référence, défaut de LH-4) ou adverbe de lieu (alternative ouverte par AMB-5) ; pas de lecture pronom, faute de ponctuation d'apposition*
+- `amb-01~b` *hic puer currit* — arbre alternatif de `amb-01`
+    - *hic* : tête *currit*, `advmod:lmod`, `ADV`
+- `amb-04` *hic puer populum uidet*
+    - *hic* : tête *puer*, `det`, `DET`
+    - *deux ambiguïtés indépendantes (hic ; populum peuple ou peuplier) : deux arbres, ~b et ~c, et non quatre*
+- `amb-04~b` *hic puer populum uidet* — arbre alternatif de `amb-04`
+    - *hic* : tête *uidet*, `advmod:lmod`, `ADV`
+    - *seule l'ambiguïté de hic change ; populum garde la lecture de référence*
+- `amb-04~c` *hic puer populum uidet* — arbre alternatif de `amb-04`
+    - *hic* : tête *puer*, `det`, `DET`
+    - *ambiguïté de lemme seul : même LEMMA, l'arbre ne diffère que par Lemme= en MISC*
+
+#### AMB-7
+
+[AMB-7](phaenomena/ambiguitas.md#regle) : Lemme seul.
+
+- `amb-03` *populus alta est*
+    - *populus* : lemme *populus*, MISC `Lemme=L055272`
+    - *l'accord (alta, féminin) départage peuple et peuplier : hésitation tranchée par la forme, pas d'alternative*
+- `amb-04` *hic puer populum uidet*
+    - *populum* : lemme *populus*, MISC `Lemme=L055271|Doubt=Yes`
+    - *deux ambiguïtés indépendantes (hic ; populum peuple ou peuplier) : deux arbres, ~b et ~c, et non quatre*
+- `amb-04~b` *hic puer populum uidet* — arbre alternatif de `amb-04`
+    - *populum* : lemme *populus*, MISC `Lemme=L055271|Doubt=Yes`
+    - *seule l'ambiguïté de hic change ; populum garde la lecture de référence*
+- `amb-04~c` *hic puer populum uidet* — arbre alternatif de `amb-04`
+    - *populum* : lemme *populus*, MISC `Lemme=L055272|Doubt=Yes`
+    - *ambiguïté de lemme seul : même LEMMA, l'arbre ne diffère que par Lemme= en MISC*
+- `amb-05` *populum*
+    - *populum* : lemme *populus*, MISC `Lemme=L055271|Doute=homonyme`
+    - *fragment : sens indécidable, pas d'alternative ; plus bas numéro et Doute=homonyme*
+
+### Copule : *sum*
+
+[Copule : *sum*](phaenomena/copula.md#regle)
+
+#### COP-1
+
+[COP-1](phaenomena/copula.md#regle) : *sum* (UPOS `AUX`, lemme *sum*) est `cop` dès qu'il a un prédicat.
+
+- `cop-01a` *Caesar consul erat*
+    - *Caesar* : tête *consul*, `nsubj`
+    - *consul* : racine
+    - *erat* : tête *consul*, `cop`, `AUX`, lemme *sum*
+    - *prédicat nominal au nominatif*
+- `cop-01b` *uita breuis est*
+    - *uita* : tête *breuis*, `nsubj`
+    - *breuis* : racine
+    - *est* : tête *breuis*, `cop`, `AUX`
+    - *prédicat adjectival*
+- `cop-01c` *uita non est breuis*
+    - *non* : tête *breuis*, `advmod:neg`
+    - *la négation de la proposition dépend du prédicat nominal, non de la copule*
+- `cop-01d` *haec sunt ingenii*
+    - *sunt* : tête *ingenii*, `cop`
+    - *ingenii* : racine
+    - *génitif d'appartenance prédicat*
+- `cop-01e` *id cordi est*
+    - *cordi* : racine
+    - *est* : tête *cordi*, `cop`
+    - *datif prédicatif*
+- `cop-01f` *tam firmo pectore est*
+    - *pectore* : racine
+    - *est* : tête *pectore*, `cop`
+    - *ablatif de qualité prédicat*
+- `cop-01g` *bene est*
+    - *bene* : racine
+    - *est* : tête *bene*, `cop`
+    - *adverbe prédicat*
+- `cop-01h` *Romae est*
+    - *Romae* : racine
+    - *est* : tête *Romae*, `cop`
+    - *lieu prédicat : le locatif est la tête, sans relation obl*
+- `cop-01i` *in conuiuio fuit*
+    - *conuiuio* : racine
+    - *groupe prépositionnel de lieu prédicat*
+- `cop-01j` *est mihi liber*
+    - *est* : tête *mihi*, `cop`
+    - *mihi* : racine
+    - *liber* : tête *mihi*, `nsubj`
+    - *datif de possession : le datif est le prédicat, le possédé le sujet*
+- `det-01h` *cuique homini aliqua uirtus est*
+    - *homini* : racine
+    - *quisque et aliqui accordés : DET ; datif de possession prédicat*
+
+#### COP-2
+
+[COP-2](phaenomena/copula.md#regle) : *sum* n'est tête (toujours `AUX`) que s'il n'a aucun prédicat : emploi existentiel (*fuit olim senex*, *est deus*, *sunt qui dicant*).
+
+- `cop-02a` *fuit olim senex*
+    - *fuit* : racine, `AUX`
+    - *olim* : tête *fuit*, `advmod:tmod`
+    - *senex* : tête *fuit*, `nsubj`
+    - *sum existentiel : tête, toujours AUX ; un circonstant de temps n'est pas un prédicat*
+- `cop-02b` *sunt qui dicant*
+    - *sunt* : racine, `AUX`
+    - *sunt qui dicant : sum existentiel, relative sans antécédent sujet*
+
+#### COP-3
+
+[COP-3](phaenomena/copula.md#regle) : *sum* auxiliaire.
+
+- `cop-03a` *urbs capta est*
+    - *est* : tête *capta*, `aux:pass`, `AUX`
+- `cop-03b` *Cicero locutus est*
+    - *est* : tête *locutus*, `aux`
+    - *parfait d'un déponent : aux, et non aux:pass*
+- `cop-03c` *facturus est*
+    - *est* : tête *facturus*, `aux`
+    - *futur périphrastique actif : aux*
+- `aci-01b` *scio urbem captam esse*
+    - *esse* : tête *captam*, `aux:pass`
+    - *infinitif passif : l'accusatif est nsubj:pass*
+- `ger-05` *mihi legendus est liber*
+    - *est* : tête *legendus*, `aux:pass`
+    - *périphrase obligative : l'adjectif verbal tête, sum aux:pass, datif d'agent obl:agent*
+
+#### COP-4
+
+[COP-4](phaenomena/copula.md#regle) : Seul *sum* est copule.
+
+- `cop-04a` *consul fit*
+    - *consul* : tête *fit*, `xcomp`
+    - *fit* : racine, `VERB`, lemme *fio*
+    - *fio n'est pas copule : verbe plein, attribut xcomp*
+- `cop-04b` *Marcus uidetur sapiens*
+    - *uidetur* : `VERB`, lemme *video*
+    - *sapiens* : tête *uidetur*, `xcomp`
+    - *uideor : verbe plein, attribut xcomp*
+- `cop-04c` *animus manet tranquillus*
+    - *manet* : `VERB`
+- `cop-04d` *Romulus appellatur rex*
+    - *appellatur* : `VERB`
+    - *appellor : verbe plein, attribut xcomp*
+
+### Ablatif absolu
+
+[Ablatif absolu](phaenomena/ablativus-absolutus.md#regle)
+
+#### ABS-1
+
+[ABS-1](phaenomena/ablativus-absolutus.md#regle) : Le prédicat de l'ablatif absolu est la tête du groupe.
+
+- `abs-01a` *urbe capta, Caesar ad castra rediit*
+    - *capta* : tête *rediit*, `advcl:abs`
+    - *participe passif : nom nsubj:pass, participe advcl:abs du prédicat principal*
+- `abs-01b` *Caesare duce Galli uicti sunt*
+    - *duce* : tête *uicti*, `advcl:abs`
+    - *nom prédicat d'un ablatif absolu : le nom prédicat est tête, l'autre nsubj*
+- `abs-01c` *Hannibale uiuo Romani timebant*
+    - *uiuo* : tête *timebant*, `advcl:abs`
+    - *adjectif prédicat d'un ablatif absolu*
+- `abs-01d` *me consule res floruit*
+    - *consule* : tête *floruit*, `advcl:abs`
+    - *pronom personnel + nom : me consule*
+- `abs-02b` *duce profecto milites fugerunt*
+    - *profecto* : tête *fugerunt*, `advcl:abs`
+    - *participe parfait d'un déponent : nom nsubj*
+- `np-06b` *M. Messala M. Pisone consulibus uenit*
+    - *consulibus* : tête *uenit*, `advcl:abs`
+    - *date consulaire : ablatif absolu, consulibus tête, les consuls nsubj coordonnés*
+
+#### ABS-2
+
+[ABS-2](phaenomena/ablativus-absolutus.md#regle) : Le nom à l'ablatif est le sujet de ce prédicat.
+
+- `abs-01a` *urbe capta, Caesar ad castra rediit*
+    - *urbe* : tête *capta*, `nsubj:pass`
+    - *participe passif : nom nsubj:pass, participe advcl:abs du prédicat principal*
+- `abs-01b` *Caesare duce Galli uicti sunt*
+    - *Caesare* : tête *duce*, `nsubj`
+    - *nom prédicat d'un ablatif absolu : le nom prédicat est tête, l'autre nsubj*
+- `abs-01c` *Hannibale uiuo Romani timebant*
+    - *Hannibale* : tête *uiuo*, `nsubj`
+    - *adjectif prédicat d'un ablatif absolu*
+- `abs-01d` *me consule res floruit*
+    - *me* : tête *consule*, `nsubj`
+    - *pronom personnel + nom : me consule*
+- `abs-02a` *regnante Augusto natus est*
+    - *Augusto* : tête *regnante*, `nsubj`
+    - *participe présent actif : nom nsubj, non nsubj:pass*
+- `abs-02b` *duce profecto milites fugerunt*
+    - *duce* : tête *profecto*, `nsubj`
+    - *participe parfait d'un déponent : nom nsubj*
+- `abs-04a` *uisa stella, magi gauisi sunt*
+    - *stella* : tête *uisa*, `nsubj:pass`
+    - *accusatif absolu (latin tardif)*
+- `abs-04b` *dicentis eius omnes tacuerunt*
+    - *eius* : tête *dicentis*, `nsubj`
+    - *génitif absolu*
+
+#### ABS-3
+
+[ABS-3](phaenomena/ablativus-absolutus.md#regle) : Un participe à l'ablatif sans nom (*audito*, *comperto*, *cognito quod…*) est encore `advcl:abs`.
+
+- `abs-03` *audito eum Romam uenisse, profectus est*
+    - *audito* : tête *profectus*, `advcl:abs`
+    - *uenisse* : tête *audito*, `csubj:pass`
+    - *participe sans nom : la proposition qui en dépend est son sujet csubj:pass*
+
+#### ABS-4
+
+[ABS-4](phaenomena/ablativus-absolutus.md#regle) : Le nominatif absolu et l'accusatif absolu (Pinkster II, § 16.95 et § 16.97) suivent les mêmes règles, avec `advcl:abs`.
+
+- `abs-04a` *uisa stella, magi gauisi sunt*
+    - *uisa* : tête *gauisi*, `advcl:abs`
+    - *accusatif absolu (latin tardif)*
+- `abs-04b` *dicentis eius omnes tacuerunt*
+    - *dicentis* : tête *tacuerunt*, `advcl:abs`
+    - *génitif absolu*
+
+#### ABS-5
+
+[ABS-5](phaenomena/ablativus-absolutus.md#regle) : Le relatif de liaison dans un ablatif absolu (*quibus rebus cognitis*) garde sa fonction de sujet (`nsubj:pass` de *cognitis*).
+
+- `abs-05` *quibus rebus cognitis Caesar profectus est*
+    - *rebus* : tête *cognitis*, `nsubj:pass`
+    - *cognitis* : tête *profectus*, `advcl:abs`
+    - *relatif de liaison dans un ablatif absolu : nsubj:pass, la proposition est racine*
+
+### Proposition infinitive
+
+[Proposition infinitive](phaenomena/accusativus-cum-infinitivo.md#regle)
+
+#### ACI-1
+
+[ACI-1](phaenomena/accusativus-cum-infinitivo.md#regle) : La proposition infinitive (accusatif + infinitif) a pour tête l'infinitif.
+
+- `aci-01a` *dico Caesarem uenisse*
+    - *Caesarem* : tête *uenisse*, `nsubj`
+    - *uenisse* : tête *dico*, `ccomp`
+    - *infinitive objet : infinitif ccomp, accusatif nsubj*
+- `aci-01b` *scio urbem captam esse*
+    - *urbem* : tête *captam*, `nsubj:pass`
+    - *captam* : tête *scio*, `ccomp`
+    - *infinitif passif : l'accusatif est nsubj:pass*
+- `aci-01c` *necesse est te abire*
+    - *abire* : tête *necesse*, `csubj`
+    - *infinitive sujet de necesse est : csubj*
+- `aci-01d` *traditur Romulum urbem condidisse*
+    - *Romulum* : tête *condidisse*, `nsubj`
+    - *condidisse* : tête *traditur*, `csubj:pass`
+    - *infinitive sujet d'un verbe passif : csubj:pass*
+
+#### ACI-2
+
+[ACI-2](phaenomena/accusativus-cum-infinitivo.md#regle) : Un infinitif sans sujet propre, dont le sujet est celui du verbe principal (*possum*, *uolo* sans accusatif, *incipio*, *debeo*, *statuo*), est `xcomp`.
+
+- `aci-02a` *uincere possum*
+    - *uincere* : tête *possum*, `xcomp`
+    - *infinitif sans sujet propre : xcomp*
+- `aci-02b` *legere incipit*
+    - *legere* : tête *incipit*, `xcomp`
+- `aci-02c` *uolo abire*
+    - *abire* : tête *uolo*, `xcomp`
+    - *uolo sans accusatif : xcomp*
+- `neg-09a` *noli abire*
+    - *abire* : tête *noli*, `xcomp`
+    - *noli + infinitif : nolo VERB, l'infinitif xcomp*
+
+#### ACI-3
+
+[ACI-3](phaenomena/accusativus-cum-infinitivo.md#regle) : Verbes d'ordre et de permission.
+
+- `aci-03a` *iubet eos castra munire*
+    - *eos* : tête *iubet*, `obj`
+    - *munire* : tête *iubet*, `xcomp`
+    - *iubeo + accusatif + infinitif actif : obj + xcomp*
+- `aci-03b` *pontem rescindi iubet*
+    - *pontem* : tête *rescindi*, `nsubj:pass`
+    - *rescindi* : tête *iubet*, `ccomp`
+    - *iubeo + infinitif passif : infinitive ccomp*
+- `aci-03c` *iubet abire*
+    - *abire* : tête *iubet*, `ccomp`
+    - *iubeo sans accusatif : infinitive ccomp*
+- `aci-03d` *hostes cogit cedere*
+    - *hostes* : tête *cogit*, `obj`
+    - *cedere* : tête *cogit*, `xcomp`
+    - *cogo : toujours obj + xcomp*
+- `aci-03e` *patior te abire*
+    - *te* : tête *abire*, `nsubj`
+    - *abire* : tête *patior*, `ccomp`
+    - *patior : toujours une infinitive ccomp*
+- `aci-03f` *uolo te uenire*
+    - *te* : tête *uenire*, `nsubj`
+    - *uenire* : tête *uolo*, `ccomp`
+    - *uolo + accusatif + infinitif : infinitive ccomp*
+
+#### ACI-4
+
+[ACI-4](phaenomena/accusativus-cum-infinitivo.md#regle) : Nominatif + infinitif (*dicitur esse*, *uidetur fecisse*) : le nominatif est le sujet du verbe principal (`nsubj:pass` de *dicitur*, `nsubj` de *uidetur*), et l'infinitif est `xcomp`.
+
+- `aci-04a` *Homerus dicitur caecus fuisse*
+    - *Homerus* : tête *dicitur*, `nsubj:pass`
+    - *caecus* : tête *dicitur*, `xcomp`
+    - *nominatif + infinitif avec dicitur : nsubj:pass du verbe principal, infinitif xcomp*
+- `aci-04b` *Marcus uidetur errasse*
+    - *Marcus* : tête *uidetur*, `nsubj`
+    - *errasse* : tête *uidetur*, `xcomp`
+    - *uidetur + infinitif : nominatif nsubj, infinitif xcomp*
+
+#### ACI-5
+
+[ACI-5](phaenomena/accusativus-cum-infinitivo.md#regle) : Un infinitif racine reste racine : discours indirect continu, infinitif de narration.
+
+- `aci-05` *hostes instare*
+    - *hostes* : tête *instare*, `nsubj`
+    - *instare* : racine
+    - *infinitif de narration : racine, le sujet reste nsubj*
+
+### Gérondif et adjectif verbal
+
+[Gérondif et adjectif verbal](phaenomena/gerundium-gerundivum.md#regle)
+
+#### GER-1
+
+[GER-1](phaenomena/gerundium-gerundivum.md#regle) : Gérondif et adjectif verbal sont `VERB`, sous le lemme du verbe.
+
+- `ger-01a` *ad pugnandum uenerunt*
+    - *pugnandum* : `VERB`, lemme *pugno*, traits `VerbForm=Ger|Case=Acc`
+    - *gérondif après ad : VERB, VerbForm=Ger, ad mark, groupe advcl*
+- `ger-01b` *cupiditas agros uastandi*
+    - *uastandi* : `VERB`, lemme *vasto*, traits `VerbForm=Ger|Case=Gen`
+    - *gérondif complément de nom avec objet : acl, l'objet reste obj*
+- `ger-02a` *ad pacem petendam uenerunt*
+    - *petendam* : `VERB`, traits `VerbForm=Gdv|Case=Acc|Gender=Fem`
+    - *adjectif verbal accordé : tête du groupe, le nom nsubj:pass, ad mark*
+
+#### GER-2
+
+[GER-2](phaenomena/gerundium-gerundivum.md#regle) : L'adjectif verbal accordé à un nom forme une proposition « dominante » dont il est la tête (*ad pacem petendam* : *petendam* tête).
+
+- `ger-02a` *ad pacem petendam uenerunt*
+    - *pacem* : tête *petendam*, `nsubj:pass`
+    - *petendam* : tête *uenerunt*, `advcl`
+    - *adjectif verbal accordé : tête du groupe, le nom nsubj:pass, ad mark*
+- `ger-02b` *pacis petendae causa uenerunt*
+    - *pacis* : tête *petendae*, `nsubj:pass`
+    - *petendae* : tête *causa*, `acl`
+    - *génitif + causa : le groupe est acl de causa (GER-4 l'emporte sur le nmod de PRE-3, GEN-1), le nom nsubj:pass*
+- `ger-02c` *decemuiri legibus scribundis*
+    - *legibus* : tête *scribundis*, `nsubj:pass`
+    - *scribundis* : tête *decemuiri*, `acl`
+    - *datif : l'adjectif verbal est tête*
+
+#### GER-3
+
+[GER-3](phaenomena/gerundium-gerundivum.md#regle) : Une préposition qui introduit un gérondif ou un adjectif verbal (*ad*, *in*, *de*, *ob*) est `mark` de la forme en *-nd-*.
+
+- `ger-01a` *ad pugnandum uenerunt*
+    - *ad* : tête *pugnandum*, `mark`
+    - *gérondif après ad : VERB, VerbForm=Ger, ad mark, groupe advcl*
+- `ger-01b` *cupiditas agros uastandi*
+    - *agros* : tête *uastandi*, `obj`
+    - *gérondif complément de nom avec objet : acl, l'objet reste obj*
+- `ger-02a` *ad pacem petendam uenerunt*
+    - *ad* : tête *petendam*, `mark`
+    - *adjectif verbal accordé : tête du groupe, le nom nsubj:pass, ad mark*
+
+#### GER-4
+
+[GER-4](phaenomena/gerundium-gerundivum.md#regle) : Relation du groupe dans la phrase :
+
+- `ger-01a` *ad pugnandum uenerunt*
+    - *pugnandum* : tête *uenerunt*, `advcl`
+    - *gérondif après ad : VERB, VerbForm=Ger, ad mark, groupe advcl*
+- `ger-01b` *cupiditas agros uastandi*
+    - *uastandi* : tête *cupiditas*, `acl`
+    - *gérondif complément de nom avec objet : acl, l'objet reste obj*
+- `ger-02a` *ad pacem petendam uenerunt*
+    - *petendam* : tête *uenerunt*, `advcl`
+    - *adjectif verbal accordé : tête du groupe, le nom nsubj:pass, ad mark*
+- `ger-02b` *pacis petendae causa uenerunt*
+    - *petendae* : tête *causa*, `acl`
+    - *génitif + causa : le groupe est acl de causa (GER-4 l'emporte sur le nmod de PRE-3, GEN-1), le nom nsubj:pass*
+- `ger-04a` *cupidus uidendi*
+    - *uidendi* : tête *cupidus*, `xcomp`
+    - *gérondif complément d'un adjectif : xcomp*
+- `ger-04b` *curat pontem faciendum*
+    - *pontem* : tête *curat*, `obj`
+    - *faciendum* : tête *curat*, `xcomp`
+    - *argument d'un verbe : xcomp, l'objet du verbe en obj*
+- `ger-04c` *ars dicendi*
+    - *dicendi* : tête *ars*, `acl`
+    - *gérondif complément de nom sans objet : acl*
+
+#### GER-5
+
+[GER-5](phaenomena/gerundium-gerundivum.md#regle) : Périphrase obligative (*delenda est Carthago*) : l'adjectif verbal est tête, *sum* est `aux:pass` ([COP-3](phaenomena/copula.md#regle)).
+
+- `ger-05` *mihi legendus est liber*
+    - *mihi* : tête *legendus*, `obl:agent`
+    - *legendus* : racine
+    - *est* : tête *legendus*, `aux:pass`
+    - *périphrase obligative : l'adjectif verbal tête, sum aux:pass, datif d'agent obl:agent*
+
+### Coordination par *-que*
+
+[Coordination par *-que*](phaenomena/coordinatio.md#regle)
+
+#### CO-1
+
+[CO-1](phaenomena/coordinatio.md#regle) : Le premier conjoint est la tête de la coordination.
+
+- `co-01` *Caesar et Pompeius uenerunt*
+    - *Caesar* : tête *uenerunt*, `nsubj`
+    - *Pompeius* : tête *Caesar*, `conj`
+- `co-02a` *pugnant magnoque animo uincunt*
+    - *uincunt* : tête *pugnant*, `conj`
+    - *-que dépend de la tête du conjoint qu'il introduit, non de son hôte*
+- `co-05a` *ueni, uidi, uici*
+    - *uici* : tête *ueni*, `conj`
+    - *conjoints juxtaposés sur le même plan : conj (CO-5, en attente)*
+- `co-06a` *non solum Romae sed etiam Athenis*
+    - *Athenis* : tête *Romae*, `conj`
+    - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
+
+#### CO-2
+
+[CO-2](phaenomena/coordinatio.md#regle) : Une conjonction de coordination (`CCONJ`, `cc`) dépend de la tête du conjoint qu'elle introduit, et non du mot auquel elle est attachée.
+
+- `co-01` *Caesar et Pompeius uenerunt*
+    - *et* : tête *Pompeius*, `cc`, `CCONJ`
+- `co-02a` *pugnant magnoque animo uincunt*
+    - *que* : tête *uincunt*, `cc`, `CCONJ`
+    - *-que dépend de la tête du conjoint qu'il introduit, non de son hôte*
+- `co-02b` *arma uirumque cano*
+    - *que* : tête *uirum*, `cc`
+    - *uirumque : -que sur l'hôte même du conjoint*
+- `co-02c` *et Caesar et Pompeius uenerunt*
+    - *et* : tête *Caesar*, `cc`
+    - *et* : tête *Pompeius*, `cc`
+    - *et… et : chaque conjonction dépend de son propre conjoint, la première comprise*
+- `co-02d` *nec uenit nec scripsit*
+    - *nec* : tête *uenit*, `cc`
+    - *nec… nec : chaque nec est cc de son conjoint ; nec n'est pas découpé, lemme neque*
+- `co-02e` *pater materue ueniet*
+    - *ue* : tête *mater*, `cc`
+    - *-ue : comme -que*
+
+#### CO-3
+
+[CO-3](phaenomena/coordinatio.md#regle) : *-que*, *-ue* et *-ne* forment avec leur hôte un mot multi-token (`4-5 uirumque` → `uirum` + `que`).
+
+- `co-02a` *pugnant magnoque animo uincunt*
+    - *que* : lemme *que*, découpé dans *magnoque*
+    - *-que dépend de la tête du conjoint qu'il introduit, non de son hôte*
+- `co-02b` *arma uirumque cano*
+    - *que* : découpé dans *uirumque*
+    - *uirumque : -que sur l'hôte même du conjoint*
+- `co-02d` *nec uenit nec scripsit*
+    - *nec* : non découpé
+    - *nec… nec : chaque nec est cc de son conjoint ; nec n'est pas découpé, lemme neque*
+- `co-02e` *pater materue ueniet*
+    - *ue* : lemme *ve*, découpé dans *materue*
+    - *-ue : comme -que*
+- `co-03` *senatus ac populus Romanus decreuerunt*
+    - *ac* : non découpé
+    - *atque reste un seul mot ; ac a pour lemme atque*
+
+#### CO-4
+
+[CO-4](phaenomena/coordinatio.md#regle) : Un dépendant commun à tous les conjoints dépend du premier conjoint, quelle que soit sa place, même s'il suit le dernier conjoint (*nutrit et fouet eam* : *eam* → *nutrit*).
+
+- `gen-04b` *hodie legit et scribit*
+    - *hodie* : tête *legit*, `advmod:tmod`
+    - *dépendant commun à deux conjoints : CO-4, le premier conjoint*
+- `co-04` *Caesar uenit et uicit*
+    - *Caesar* : tête *uenit*, `nsubj`
+    - *sujet commun aux deux conjoints : il dépend du premier*
+- `co-04b` *Marcus legit et Gaius scribit*
+    - *Gaius* : tête *scribit*, `nsubj`
+    - *dépendant propre au second conjoint : il dépend de ce conjoint*
+- `pre-08b` *in urbe et agris uiuunt*
+    - *in* : tête *urbe*, `case`
+    - *préposition non répétée : elle ne dépend que du premier conjoint*
+- `co-09a` *bellum indixit aut intulit*
+    - *bellum* : tête *indixit*, `obj`
+    - *argument partagé : arbre de base CO-4, DEPS avec la relation à chaque conjoint*
+- `co-04c` *nutrit et fouet eam*
+    - *eam* : tête *nutrit*, `obj`
+    - *dépendant commun placé après le dernier conjoint : il dépend du premier*
+
+#### CO-5
+
+[CO-5](phaenomena/coordinatio.md#regle) : Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction et d'être sur le même plan (*ueni, uidi, uici*).
+
+*en attente de validation : notée à part, hors du taux de conformité.*
+
+- `co-05a` *ueni, uidi, uici*
+    - *uidi* : tête *ueni*, `conj`
+    - *uici* : tête *ueni*, `conj`
+    - *conjoints juxtaposés sur le même plan : conj (CO-5, en attente)*
+- `co-05b` *nihil timeo: innocens sum*
+    - *innocens* : tête *timeo*, `parataxis`
+    - *proposition juxtaposée explicative : parataxis (CO-5, en attente)*
+
+#### CO-6
+
+[CO-6](phaenomena/coordinatio.md#regle) : Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations.
+
+- `co-06a` *non solum Romae sed etiam Athenis*
+    - *non* : `advmod:neg`
+    - *solum* : `advmod:emph`, `ADV`
+    - *sed* : tête *Athenis*, `cc`
+    - *etiam* : `advmod:emph`, `ADV`
+    - *Athenis* : tête *Romae*, `conj`
+    - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
+- `co-06b` *cum in pace tum in bello fortis fuit*
+    - *cum* : tête *pace*, `cc`, `CCONJ`
+    - *tum* : tête *bello*, `cc`, `CCONJ`
+    - *bello* : tête *pace*, `conj`
+    - *cum… tum : chaque élément est cc de son conjoint*
+
+#### CO-7
+
+[CO-7](phaenomena/coordinatio.md#regle) : Coordination épitactique, c'est-à-dire une précision ajoutée par un coordonnant sans conjoint correspondant dans ce qui précède (*multa euenient, et merito meo* ; *prohibiti estis, et prohibiti summa cum iniuria* ; *ueteranos tueri debeo, sed eos quibus sanitas est* ; *idque*, *et quidem*).
+
+- `co-07` *multa euenient, et merito meo*
+    - *et* : tête *merito*, `cc`
+    - *merito* : tête *euenient*, `conj:expl`
+    - *coordination épitactique : la précision est conj:expl de ce qu'elle précise, le coordonnant son cc*
+
+#### CO-8
+
+[CO-8](phaenomena/coordinatio.md#regle) : Un mot répété à la suite sans coordonnant pour l'insistance (*iam iam*, *ego ego*, *i i*) : la répétition dépend du premier mot en `flat:redup`.
+
+- `co-08a` *iam iam uenit*
+    - *iam* : tête *iam*, `flat:redup`
+    - *répétition d'insistance sans coordonnant : flat:redup du premier*
+- `co-08b` *magis magisque crescit*
+    - *magis* : tête *magis*, `conj`
+    - *que* : tête *magis*, `cc`
+    - *répétition avec coordonnant : coordination ordinaire*
+
+#### CO-9
+
+[CO-9](phaenomena/coordinatio.md#regle) : Un argument partagé par des prédicats coordonnés est noté dans la couche enrichie (colonne `DEPS`).
+
+- `co-09a` *bellum indixit aut intulit*
+    - *bellum* : tête *indixit*, `obj`, DEPS `2:obj|4:obj`
+    - *indixit* : DEPS `0:root`
+    - *argument partagé : arbre de base CO-4, DEPS avec la relation à chaque conjoint*
+- `co-09b` *accepit panem et benedixit*
+    - *panem* : tête *accepit*, `obj`, MISC `Doute=partage`
+    - *partage douteux : pas de propagation, Doute=partage*
+
+### Proposition sans verbe
+
+[Proposition sans verbe](phaenomena/sine-verbo.md#regle)
+
+#### SV-1
+
+[SV-1](phaenomena/sine-verbo.md#regle) : Une proposition sans verbe ni copule s'analyse comme si *sum* était écrit, et la règle [COP-1](phaenomena/copula.md#regle) en désigne la tête.
+
+- `sv-01a` *omnia praeclara rara*
+    - *praeclara* : tête *rara*, `nsubj`
+    - *rara* : racine
+    - *proposition sans verbe ni copule : le prédicat est tête, sans nœud vide*
+- `sv-01b` *Caesar in castris*
+    - *Caesar* : tête *castris*, `nsubj`
+    - *castris* : racine
+    - *prédicat prépositionnel sans copule*
+- `sv-01c` *hic Suebiae finis*
+    - *hic* : racine, `ADV`
+    - *finis* : tête *hic*, `nsubj`
+    - *prédicat adverbial sans copule : hic tête, finis sujet*
+
+#### SV-2
+
+[SV-2](phaenomena/sine-verbo.md#regle) : Si le verbe absent est un verbe plein, la règle d'ellipse s'applique (ELL-1).
+
+- `sv-02` *Petrus autem ad eam*
+    - *Petrus* : racine
+    - *eam* : tête *Petrus*, `orphan`
+    - *verbe plein seulement suggéré (« alla ») : ellipse, le sujet est promu*
+
+#### SV-3
+
+[SV-3](phaenomena/sine-verbo.md#regle) : Une proposition sans verbe qui ne contient qu'un seul syntagme est la racine de sa phrase, avec ses dépendants.
+
+- `sv-03a` *De bello Gallico*
+    - *bello* : racine
+    - *titre : un seul syntagme, racine avec ses dépendants*
+- `sv-03b` *me miserum*
+    - *me* : racine
+    - *accusatif d'exclamation*
+- `sv-03c` *o tempora*
+    - *tempora* : racine
+    - *exclamation introduite par o ; o dépend du nom qui suit (VOC-3, en attente)*
+
+### Ellipse du verbe
+
+[Ellipse du verbe](phaenomena/ellipsis.md#regle)
+
+#### ELL-1
+
+[ELL-1](phaenomena/ellipsis.md#regle) : Quand un verbe plein manque, on promeut l'un des restes au rang de tête.
+
+- `sv-02` *Petrus autem ad eam*
+    - *Petrus* : racine
+    - *eam* : tête *Petrus*, `orphan`
+    - *verbe plein seulement suggéré (« alla ») : ellipse, le sujet est promu*
+- `ell-01a` *Caesar Gallos uicit, Pompeius Hispanos*
+    - *Pompeius* : tête *uicit*, `conj`
+    - *Hispanos* : tête *Pompeius*, `orphan`
+    - *membre elliptique : le sujet est promu, l'objet en dépend en orphan*
+- `ell-01b` *librum patri dedi, epistulam matri*
+    - *epistulam* : tête *dedi*, `conj`
+    - *matri* : tête *epistulam*, `orphan`
+    - *sans sujet, l'objet passe avant le datif exigé*
+- `ell-01c` *Romae diu mansit, Athenis breuiter*
+    - *Athenis* : tête *mansit*, `conj`
+    - *breuiter* : tête *Athenis*, `orphan`
+    - *l'obl passe avant l'advmod*
+- `ell-01d` *in urbe cenauit, in uilla cum amicis*
+    - *uilla* : tête *cenauit*, `conj`
+    - *amicis* : tête *uilla*, `orphan`
+    - *à rang égal, le reste le plus à gauche est promu*
+
+#### ELL-2
+
+[ELL-2](phaenomena/ellipsis.md#regle) : L'ordre des membres décide de la structure, non la présence du verbe.
+
+- `ell-02` *alii Romam, alii Athenas profecti sunt*
+    - *alii* : racine
+    - *Romam* : tête *alii*, `orphan`
+    - *profecti* : tête *alii*, `conj`
+    - *le verbe n'est écrit que dans le second membre : le premier membre, sans verbe, est la tête*
+
+#### ELL-3
+
+[ELL-3](phaenomena/ellipsis.md#regle) : ELL-1 s'applique aussi hors de la coordination : réponse, phrase isolée, subordonnée de manière (*sicut…*, *ut…*).
+
+- `ell-03` *fecit sicut pater*
+    - *pater* : tête *fecit*, `advcl:cmp`
+    - *subordonnée de manière sans verbe : ELL-1 hors coordination*
+
+#### ELL-4
+
+[ELL-4](phaenomena/ellipsis.md#regle) : Si le verbe absent est *sum*, on applique la règle de la proposition sans verbe ([SV-1](phaenomena/sine-verbo.md#regle)), et non ELL-1.
+
+- `ell-04` *Caesar consul erat, Pompeius praetor*
+    - *Pompeius* : tête *praetor*, `nsubj`
+    - *praetor* : tête *consul*, `conj`
+    - *sum absent dans le second membre : proposition sans verbe, pas d'orphan*
+
+### Compléments régis à l'ablatif, au génitif et au datif
+
+[Compléments régis à l'ablatif, au génitif et au datif](phaenomena/obliqui.md#regle)
+
+#### OBQ-1
+
+[OBQ-1](phaenomena/obliqui.md#regle) : Seul l'objet à l'accusatif est `obj`.
+
+- `obq-01a` *gladio utitur*
+    - *gladio* : tête *utitur*, `obl:arg`
+    - *ablatif exigé : obl:arg*
+- `obq-01b` *hostibus parcit*
+    - *hostibus* : tête *parcit*, `obl:arg`
+    - *datif exigé : obl:arg*
+- `obq-01c` *iniuriarum obliuiscitur*
+    - *iniuriarum* : tête *obliuiscitur*, `obl:arg`
+    - *génitif exigé : obl:arg*
+- `obq-01d` *exercitui praeest*
+    - *exercitui* : tête *praeest*, `obl:arg`
+    - *composé de sum + datif : obl:arg*
+- `obq-01e` *librum legit*
+    - *librum* : tête *legit*, `obj`
+    - *seul l'objet à l'accusatif est obj*
+
+#### OBQ-2
+
+[OBQ-2](phaenomena/obliqui.md#regle) : Le datif du destinataire des verbes à trois places (*do*, *dico*, *mitto*, *promitto*, *ostendo*) est `obl:arg`.
+
+- `obq-02` *patri librum dat*
+    - *patri* : tête *dat*, `obl:arg`
+    - *datif du destinataire : obl:arg, jamais iobj*
+
+#### OBQ-3
+
+[OBQ-3](phaenomena/obliqui.md#regle) : Le datif libre (intérêt, éthique, jugement) est `obl`.
+
+- `cop-01j` *est mihi liber*
+    - *mihi* : racine
+    - *datif de possession : le datif est le prédicat, le possédé le sujet*
+- `obq-03` *non scholae sed uitae discimus*
+    - *scholae* : tête *discimus*, `obl`
+    - *datif d'intérêt : obl ; négation locale sur le constituant*
+
+#### OBQ-4
+
+[OBQ-4](phaenomena/obliqui.md#regle) : Le complément exigé par un adjectif à deux places est aussi `obl:arg` : *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*.
+
+- `obq-04a` *dignus laude est*
+    - *laude* : tête *dignus*, `obl:arg`
+    - *complément exigé par un adjectif : obl:arg*
+- `obq-04b` *plena timoris erat*
+    - *timoris* : tête *plena*, `obl:arg`
+- `obq-04c` *filius similis patri est*
+    - *patri* : tête *similis*, `obl:arg`
+- `obq-04d` *satis pecuniae habet*
+    - *pecuniae* : tête *satis*, `nmod`
+    - *génitif de quantité : nmod du mot de quantité*
+
+#### OBQ-5
+
+[OBQ-5](phaenomena/obliqui.md#regle) : Le prix et la valeur (*magni aestimo*, *uendo decem denariis*) sont `obl:arg` des verbes d'estimation, de prix et d'achat.
+
+- `obq-05a` *magni aestimo*
+    - *magni* : tête *aestimo*, `obl:arg`
+    - *prix et valeur : obl:arg*
+- `obq-05b` *uendo decem denariis*
+    - *denariis* : tête *uendo*, `obl:arg`
+
+### Participe
+
+[Participe](phaenomena/participium.md#regle)
+
+#### PTC-1
+
+[PTC-1](phaenomena/participium.md#regle) : Un participe épithète restreint ou caractérise le nom indépendamment du temps de l'action principale (*possidens paelex*, *res gestae*, *tela fabricata*).
+
+- `ptc-01` *res gestae memorabiles sunt*
+    - *gestae* : tête *res*, `acl`
+    - *participe épithète : acl du nom, jamais amod ; VERB sous le lemme du verbe*
+
+#### PTC-2
+
+[PTC-2](phaenomena/participium.md#regle) : Un participe prédicatif (apposé) dit l'état ou l'action de son référent pendant l'action du verbe principal (*terribilem picea tectus caligine uultum*, *comminatus eiecit*, *quae hinc modo flens abiit*).
+
+- `ptc-02a` *Marcus flens abiit*
+    - *flens* : tête *abiit*, `advcl:pred`
+    - *participe prédicatif accordé au sujet exprimé : advcl:pred du verbe, non acl du nom*
+- `ptc-02b` *comminatus eiecit*
+    - *comminatus* : tête *eiecit*, `advcl:pred`
+    - *participe prédicatif sans nom exprimé*
+- `ptc-02c` *hostem fugientem cepit*
+    - *fugientem* : tête *cepit*, `advcl:pred`
+    - *participe prédicatif accordé à l'objet, en hyperbate*
+
+#### PTC-3
+
+[PTC-3](phaenomena/participium.md#regle) : Un participe dominant porte le sens principal du groupe, et ne peut pas être retiré sans changer ce qui est dit (*ab urbe condita*, *post Christum natum*, *occisus dictator*).
+
+- `ptc-03a` *de urbe capta narrat*
+    - *urbe* : tête *capta*, `nsubj:pass`
+    - *capta* : tête *narrat*, `obl`
+    - *participe dominant sous préposition : tête du groupe, nom nsubj:pass, groupe obl*
+- `ptc-03b` *occisus dictator pulcherrimum uidebatur facinus*
+    - *occisus* : tête *uidebatur*, `nsubj`
+    - *dictator* : tête *occisus*, `nsubj:pass`
+    - *participe dominant en fonction de sujet*
+
+#### PTC-4
+
+[PTC-4](phaenomena/participium.md#regle) : Un participe substantivé prend la relation de sa fonction (`obj`, `nsubj`…).
+
+- `ptc-04` *amantes amentes sunt*
+    - *amantes* : tête *amentes*, `nsubj`
+    - *participe substantivé : relation de sa fonction, VERB sous le lemme du verbe*
+- `voc-05` *uae uictis*
+    - *uictis* : tête *uae*, `obl`
+    - *uae + datif : l'interjection racine, le datif obl*
+
+#### PTC-5
+
+[PTC-5](phaenomena/participium.md#regle) : Les participes sont `VERB`, sous le lemme du verbe.
+
+- `ptc-01` *res gestae memorabiles sunt*
+    - *gestae* : `VERB`, lemme *gero*
+    - *participe épithète : acl du nom, jamais amod ; VERB sous le lemme du verbe*
+- `ptc-05` *uir doctus*
+    - *doctus* : `ADJ`, lemme *doctus*
+    - *participe lexicalisé à article d'adjectif, employé dans ce sens : ADJ sous son propre lemme*
+
+### Proposition relative
+
+[Proposition relative](phaenomena/relativa.md#regle)
+
+#### REL-1
+
+[REL-1](phaenomena/relativa.md#regle) : Une relative qui a un antécédent dépend de lui en `acl:relcl`.
+
+- `rel-01a` *liber quem legi bonus est*
+    - *legi* : tête *liber*, `acl:relcl`
+    - *relative à antécédent : acl:relcl ; le relatif garde sa fonction*
+- `rel-01b` *is qui uenit amicus est*
+    - *uenit* : tête *is*, `acl:relcl`
+    - *démonstratif corrélatif antécédent*
+- `rel-03` *diem dicit, qua die conueniant*
+    - *conueniant* : tête *diem*, `acl:relcl`
+    - *relatif déterminant : DET det sous le lemme qui*
+
+#### REL-2
+
+[REL-2](phaenomena/relativa.md#regle) : Une relative sans antécédent (relative « autonome ») prend la relation de sa fonction dans la phrase, suivie du sous-type `:relcl` :
+
+- `cop-02b` *sunt qui dicant*
+    - *dicant* : tête *sunt*, `csubj:relcl`
+    - *sunt qui dicant : sum existentiel, relative sans antécédent sujet*
+- `rel-02a` *qui bene amat bene castigat*
+    - *amat* : tête *castigat*, `csubj:relcl`
+    - *relative autonome sujet : csubj:relcl*
+- `rel-02b` *quae mente agitaui audistis*
+    - *agitaui* : tête *audistis*, `ccomp:relcl`
+    - *relative autonome objet : ccomp:relcl*
+- `rel-02c` *ibo quo uoles*
+    - *uoles* : tête *ibo*, `advcl:relcl`
+    - *relative autonome circonstancielle, adverbe relatif de lieu : advcl:relcl*
+- `rel-02d` *fio quod es*
+    - *quod* : tête *fio*, `xcomp:relcl`
+    - *relative autonome attribut d'un verbe copulatif autre que sum : xcomp:relcl*
+- `rel-05b` *audio quae dicis*
+    - *dicis* : tête *audio*, `ccomp:relcl`
+    - *relative autonome objet à l'indicatif : ccomp:relcl*
+- `cn-03` *dignus est qui imperet*
+    - *imperet* : tête *dignus*, `ccomp:relcl`
+    - *relative sans antécédent complément d'un adjectif : ccomp:relcl*
+
+#### REL-3
+
+[REL-3](phaenomena/relativa.md#regle) : Le pronom, le déterminant ou l'adverbe relatif garde sa fonction dans la relative (*quae* `obj` de *agitaui*).
+
+- `cop-02b` *sunt qui dicant*
+    - *qui* : tête *dicant*, `nsubj`, `PRON`
+    - *sunt qui dicant : sum existentiel, relative sans antécédent sujet*
+- `rel-01a` *liber quem legi bonus est*
+    - *quem* : tête *legi*, `obj`, `PRON`, lemme *qui*
+    - *relative à antécédent : acl:relcl ; le relatif garde sa fonction*
+- `rel-01b` *is qui uenit amicus est*
+    - *qui* : tête *uenit*, `nsubj`
+    - *démonstratif corrélatif antécédent*
+- `rel-02b` *quae mente agitaui audistis*
+    - *quae* : tête *agitaui*, `obj`, `PRON`
+    - *relative autonome objet : ccomp:relcl*
+- `rel-03` *diem dicit, qua die conueniant*
+    - *qua* : tête *die*, `det`, `DET`
+    - *relatif déterminant : DET det sous le lemme qui*
+- `rel-04` *quem cum uidisset, fugit*
+    - *quem* : tête *uidisset*, `obj`
+    - *relatif de liaison en tête de phrase : sa proposition est la racine, il garde sa fonction*
+
+#### REL-4
+
+[REL-4](phaenomena/relativa.md#regle) : Un relatif de liaison commence une phrase de l'édition (*Quae cum ita sint…*, *Quibus rebus cognitis…*).
+
+- `abs-05` *quibus rebus cognitis Caesar profectus est*
+    - *profectus* : racine
+    - *relatif de liaison dans un ablatif absolu : nsubj:pass, la proposition est racine*
+- `rel-04` *quem cum uidisset, fugit*
+    - *quem* : tête *uidisset*, `obj`
+    - *fugit* : racine
+    - *relatif de liaison en tête de phrase : sa proposition est la racine, il garde sa fonction*
+
+#### REL-5
+
+[REL-5](phaenomena/relativa.md#regle) : Une interrogative indirecte (*nescio quid dicas*) est `ccomp` (ou `csubj`).
+
+- `da-05a` *rogo te quid facias*
+    - *facias* : tête *rogo*, `ccomp`
+    - *la chose est une interrogative indirecte : ccomp, la personne reste obj*
+- `rel-05` *nescio quid dicas*
+    - *dicas* : tête *nescio*, `ccomp`
+    - *interrogative indirecte : ccomp, pas de :relcl*
+- `int-05d` *scio ubi sit*
+    - *sit* : tête *scio*, `ccomp`
+    - *l'adverbe interrogatif garde sa fonction : pas de mark*
+
+### Complétive en *ut* et *ne*
+
+[Complétive en *ut* et *ne*](phaenomena/ut-completiva.md#regle)
+
+#### UT-1
+
+[UT-1](phaenomena/ut-completiva.md#regle) : Une proposition en *ut*, *ne*, *ut non* ou *quominus* au subjonctif est `ccomp` du verbe dont elle est l'argument, ou `csubj` si elle est sujet, et `csubj:pass` si elle est sujet d'un verbe passif (*imperatum est ut*, *persuasum est ut*).
+
+- `da-05b` *rogo te ut uenias*
+    - *ut* : tête *uenias*, `mark`, `SCONJ`
+    - *uenias* : tête *rogo*, `ccomp`
+- `ut-01a` *timeo ne ueniat*
+    - *ne* : tête *ueniat*, `mark`, `SCONJ`
+    - *ueniat* : tête *timeo*, `ccomp`
+    - *crainte : ne SCONJ mark, la proposition ccomp*
+- `ut-01b` *accidit ut Caesar abesset*
+    - *abesset* : tête *accidit*, `csubj`
+    - *impersonnel d'événement : csubj*
+- `ut-01c` *imperatum est ut manerent*
+    - *manerent* : tête *imperatum*, `csubj:pass`
+    - *sujet d'un verbe passif : csubj:pass*
+- `ut-01d` *impedio quominus abeat*
+    - *quominus* : tête *abeat*, `mark`, `SCONJ`
+    - *abeat* : tête *impedio*, `ccomp`
+    - *empêchement avec quominus : ccomp*
+- `ut-01e` *efficiam ut intellegas*
+    - *intellegas* : tête *efficiam*, `ccomp`
+    - *réalisation : facio ut, ccomp*
+- `ut-01f` *efficit ut non timeam*
+    - *timeam* : tête *efficit*, `ccomp`
+    - *ut non : ccomp, non nie le verbe de la complétive*
+
+#### UT-2
+
+[UT-2](phaenomena/ut-completiva.md#regle) : Une proposition finale ou consécutive circonstancielle est `advcl`.
+
+- `ut-02a` *uenit ut uideret*
+    - *uideret* : tête *uenit*, `advcl`
+    - *finale circonstancielle : advcl*
+- `ut-02b` *tanta uis fuit ut muri omnes caderent*
+    - *caderent* : tête *fuit*, `advcl`
+    - *consécutive annoncée par un corrélatif : advcl du prédicat principal*
+
+#### UT-3
+
+[UT-3](phaenomena/ut-completiva.md#regle) : Une proposition en *ut* qui complète un nom (*spes ut…*, *consilium ne…*) est `acl`.
+
+- `ut-03` *spem habebat ut hostes cederent*
+    - *cederent* : tête *spem*, `acl`
+    - *proposition en ut complément d'un nom : acl*
+- `ut-03b` *timor ne ueniret omnes tenebat*
+    - *ueniret* : tête *timor*, `acl`
+    - *proposition en ne complément d'un nom : acl*
+
+### Adjectif prédicatif
+
+[Adjectif prédicatif](phaenomena/praedicatiuum.md#regle)
+
+#### PRD-1
+
+[PRD-1](phaenomena/praedicatiuum.md#regle) : Un adjectif, un nom ou un quantificateur employé comme prédicat secondaire (libre) dit l'état de son référent pendant l'action du verbe principal.
+
+- `prd-01a` *laetus uenit*
+    - *laetus* : tête *uenit*, `advcl:pred`
+    - *adjectif prédicat secondaire : advcl:pred du verbe*
+- `prd-01b` *puer Romam uenit*
+    - *puer* : tête *uenit*, `advcl:pred`
+    - *nom borné au temps de l'action (« quand il était enfant ») : advcl:pred*
+- `prd-01c` *abeunt securi domum*
+    - *securi* : tête *abeunt*, `advcl:pred`
+    - *plusieurs prédicats secondaires accordés au sujet non exprimé*
+- `nom-05b` *nos consules perferemus*
+    - *consules* : tête *perferemus*, `advcl:pred`
+    - *nom borné au temps de l'action (« en tant que consuls ») : advcl:pred*
+
+#### PRD-2
+
+[PRD-2](phaenomena/praedicatiuum.md#regle) : L'attribut d'un verbe copulatif autre que *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*) est obligatoire.
+
+- `cop-04a` *consul fit*
+    - *consul* : tête *fit*, `xcomp`
+    - *fio n'est pas copule : verbe plein, attribut xcomp*
+- `cop-04b` *Marcus uidetur sapiens*
+    - *sapiens* : tête *uidetur*, `xcomp`
+    - *uideor : verbe plein, attribut xcomp*
+- `cop-04c` *animus manet tranquillus*
+    - *tranquillus* : tête *manet*, `xcomp`
+- `cop-04d` *Romulus appellatur rex*
+    - *rex* : tête *appellatur*, `xcomp`
+    - *appellor : verbe plein, attribut xcomp*
+- `prd-02` *poeta nascitur*
+    - *poeta* : tête *nascitur*, `xcomp`
+    - *attribut obligatoire d'un verbe copulatif autre que sum : xcomp*
+
+#### PRD-3
+
+[PRD-3](phaenomena/praedicatiuum.md#regle) : L'attribut de l'objet est `xcomp` ([OC-1](phaenomena/complementum-obiecti.md#regle)).
+
+- `oc-01a` *te felicem puto*
+    - *felicem* : tête *puto*, `xcomp`
+
+### Adjectif et participe substantivés
+
+[Adjectif et participe substantivés](phaenomena/substantiuum.md#regle)
+
+#### SUB-1
+
+[SUB-1](phaenomena/substantiuum.md#regle) : Un adjectif ou un participe employé comme nom est `NOUN`, sous le lemme du nom, si le Lewis & Short a pour ce sens un article de nom.
+
+- `rel-01b` *is qui uenit amicus est*
+    - *amicus* : `NOUN`, lemme *amicus*
+    - *démonstratif corrélatif antécédent*
+- `sub-01a` *malum uitat*
+    - *malum* : `NOUN`, lemme *malum*
+    - *adjectif substantivé à article de nom : NOUN sous le lemme du nom*
+- `sub-01b` *amicus uenit*
+    - *amicus* : `NOUN`, lemme *amicus*
+
+#### SUB-2
+
+[SUB-2](phaenomena/substantiuum.md#regle) : Sinon, il garde la catégorie (`ADJ`, `VERB` ou `DET`) et le lemme de l'adjectif ou du verbe.
+
+- `ptc-04` *amantes amentes sunt*
+    - *amantes* : tête *amentes*, `nsubj`, `VERB`, lemme *amo*
+    - *participe substantivé : relation de sa fonction, VERB sous le lemme du verbe*
+- `sub-02` *fortes fortuna adiuuat*
+    - *fortes* : tête *adiuuat*, `obj`, `ADJ`, lemme *fortis*
+    - *adjectif substantivé sans article de nom : garde ADJ et son lemme*
+
+#### SUB-3
+
+[SUB-3](phaenomena/substantiuum.md#regle) : Les pluriels pronominaux (*omnia*, *omnes*, *multa*, *pauca*, *cetera*) relèvent de SUB-2.
+
+- `sub-03a` *omnia uidit*
+    - *omnia* : `DET`, lemme *omnis*
+    - *pluriel pronominal : DET sous omnis, jamais NOUN*
+- `sub-03b` *multa scripsit*
+    - *multa* : `DET`, lemme *multus*
+- `sub-03c` *ceteri fugerunt*
+    - *ceteri* : `DET`, lemme *ceterus*
+    - *ceteri : lemme ceterus*
+
+### Génitif possessif : *eius*, *illius*
+
+[Génitif possessif : *eius*, *illius*](phaenomena/possessiuus.md#regle)
+
+#### POS-1
+
+[POS-1](phaenomena/possessiuus.md#regle) : Un génitif non accordé de *is*, *ille*, *hic*, *ipse* ou *idem* complément d'un nom est `nmod` : *pater eius*, *in synagoga eorum*, *patrimonium illius*.
+
+- `pos-01` *pater eius uenit*
+    - *eius* : tête *pater*, `nmod`, `DET`
+    - *génitif non accordé de is complément d'un nom : nmod, DET*
+
+#### POS-2
+
+[POS-2](phaenomena/possessiuus.md#regle) : Un possessif accordé (*meus*, *tuus*, *suus*, *noster*, *uester*) est `DET` `det` de son nom.
+
+- `pos-02` *pater meus uenit*
+    - *meus* : tête *pater*, `det`, `DET`, traits `Poss=Yes`
+- `pre-03a` *mea causa fecit*
+    - *mea* : tête *causa*, `det`
+    - *mea causa : causa NOUN, le possessif det*
+
+#### POS-3
+
+[POS-3](phaenomena/possessiuus.md#regle) : Un démonstratif accordé au génitif avec un nom au génitif (*huius rei*, *eius belli*) est `det`.
+
+- `pos-03` *huius rei causa uenit*
+    - *huius* : tête *rei*, `det`
+    - *démonstratif accordé au génitif avec un nom au génitif : det*
+
+#### POS-4
+
+[POS-4](phaenomena/possessiuus.md#regle) : Un possessif employé seul (*suos*, *meis* : « les siens », « les miens ») garde son lemme (*suus*, *meus*) et sa catégorie (`DET`).
+
+- `pos-04` *suos laudat*
+    - *suos* : tête *laudat*, `obj`, `DET`, lemme *suus*
+    - *possessif employé seul : garde suus et DET, relation de sa fonction*
+
+### Complément d'agent
+
+[Complément d'agent](phaenomena/agens.md#regle)
+
+#### AG-1
+
+[AG-1](phaenomena/agens.md#regle) : Le complément en *a/ab* + ablatif d'un verbe passif est `obl:agent` s'il désigne celui qui serait le sujet du verbe actif (*a me factum*, *a Caesare uictus*).
+
+- `ag-01` *a Caesare uicti sunt*
+    - *a* : tête *Caesare*, `case`, `ADP`
+    - *Caesare* : tête *uicti*, `obl:agent`
+    - *a/ab + ablatif d'un passif désignant le sujet de l'actif : obl:agent*
+- `ag-01b` *ab hostibus occisus est*
+    - *hostibus* : tête *occisus*, `obl:agent`
+    - *ab devant voyelle*
+
+#### AG-2
+
+[AG-2](phaenomena/agens.md#regle) : Le datif d'agent est `obl:agent`, avec l'adjectif verbal (*mihi faciendum est*) et avec le parfait passif (*mihi consilium captum est*).
+
+- `ger-05` *mihi legendus est liber*
+    - *mihi* : tête *legendus*, `obl:agent`
+    - *périphrase obligative : l'adjectif verbal tête, sum aux:pass, datif d'agent obl:agent*
+- `ag-02` *mihi consilium captum est*
+    - *mihi* : tête *captum*, `obl:agent`
+    - *datif d'agent avec le parfait passif*
+
+#### AG-3
+
+[AG-3](phaenomena/agens.md#regle) : L'ablatif sans préposition d'une chose qui agit, cause ou moyen, est `obl`, même sous un passif : *uentis agitata*, *iugo premitur*, *fame interierunt*.
+
+- `ag-03a` *uentis agitata est*
+    - *uentis* : tête *agitata*, `obl`
+    - *ablatif sans préposition d'une force : obl, même sous un passif*
+- `ag-03b` *fame interierunt*
+    - *fame* : tête *interierunt*, `obl`
+
+#### AG-4
+
+[AG-4](phaenomena/agens.md#regle) : L'origine après *natus*, *ortus* ou *genitus* (*Ioue natus*, *ab Hercule ortus*) est `obl`.
+
+- `ag-04a` *Ioue natus*
+    - *Ioue* : tête *natus*, `obl`
+    - *origine après natus : obl*
+- `ag-04b` *ab Hercule ortus*
+    - *Hercule* : tête *ortus*, `obl`
+    - *origine en a/ab après ortus : obl*
+- `ag-04c` *a Sarmatis separatur*
+    - *Sarmatis* : tête *separatur*, `obl:lmod`
+    - *séparation en a/ab sous un passif : lieu propre, obl:lmod*
+
+### Comparaison : *quam* et ablatif de comparaison
+
+[Comparaison : *quam* et ablatif de comparaison](phaenomena/comparatio.md#regle)
+
+#### CMP-1
+
+[CMP-1](phaenomena/comparatio.md#regle) : *quam* est `SCONJ` `mark`.
+
+- `gen-07` *nihil est melius quam otium*
+    - *quam* : tête *otium*, `mark`, `SCONJ`
+    - *pas d'ellipse quand la phrase s'analyse sans elle : pas d'orphan, pas de nœud vide*
+- `cmp-01` *res aliter euenit ac putabam*
+    - *ac* : tête *putabam*, `mark`, `SCONJ`, lemme *atque*
+    - *ac après un mot de comparaison (aliter) : SCONJ mark, lemme atque*
+- `cmp-02a` *hic est melior quam ille*
+    - *quam* : tête *ille*, `mark`, `SCONJ`
+    - *second terme nominal sans verbe : obl:cmp, quam mark du terme*
+
+#### CMP-2
+
+[CMP-2](phaenomena/comparatio.md#regle) : Un second terme sans verbe est `obl:cmp`, qu'il soit un nominal (nom, pronom, adjectif substantivé) ou un groupe prépositionnel : *melior quam reditus*, *plus quam semel*.
+
+- `gen-07` *nihil est melius quam otium*
+    - *otium* : tête *melius*, `obl:cmp`
+    - *pas d'ellipse quand la phrase s'analyse sans elle : pas d'orphan, pas de nœud vide*
+- `cmp-02a` *hic est melior quam ille*
+    - *ille* : tête *melior*, `obl:cmp`
+    - *second terme nominal sans verbe : obl:cmp, quam mark du terme*
+- `cmp-02b` *libentius Romae quam in agris uiuit*
+    - *agris* : tête *libentius*, `obl:cmp`
+    - *second terme prépositionnel sans verbe : obl:cmp, pas d'orphan*
+
+#### CMP-3
+
+[CMP-3](phaenomena/comparatio.md#regle) : Un second terme qui contient un verbe (fini, infinitif ou participe) est `advcl:cmp` : *maior quam putabam*.
+
+- `cmp-01` *res aliter euenit ac putabam*
+    - *putabam* : tête *aliter*, `advcl:cmp`
+    - *ac après un mot de comparaison (aliter) : SCONJ mark, lemme atque*
+- `cmp-03a` *maior est quam putabam*
+    - *putabam* : tête *maior*, `advcl:cmp`
+    - *second terme avec verbe : advcl:cmp*
+- `cmp-03b` *plus Caesar Gallis quam Pompeius Hispanis credebat*
+    - *Pompeius* : tête *credebat*, `advcl:cmp`
+    - *Hispanis* : tête *Pompeius*, `orphan`
+    - *second terme sans verbe à deux constituants : advcl:cmp, premier reste promu, l'autre orphan*
+- `cmp-05b` *malo mori quam seruire*
+    - *seruire* : tête *malo*, `advcl:cmp`
+    - *avec malo : le terme se rattache au verbe lui-même*
+
+#### CMP-4
+
+[CMP-4](phaenomena/comparatio.md#regle) : L'ablatif de comparaison (*bove latior*, *luce clarius*) est `obl:cmp` du comparatif.
+
+- `cmp-04` *luce clarior est*
+    - *luce* : tête *clarior*, `obl:cmp`
+    - *ablatif de comparaison : obl:cmp du comparatif*
+
+#### CMP-5
+
+[CMP-5](phaenomena/comparatio.md#regle) : Le second terme se rattache au mot qui porte le degré :
+
+- `cmp-01` *res aliter euenit ac putabam*
+    - *putabam* : tête *aliter*, `advcl:cmp`
+    - *ac après un mot de comparaison (aliter) : SCONJ mark, lemme atque*
+- `cmp-02b` *libentius Romae quam in agris uiuit*
+    - *agris* : tête *libentius*, `obl:cmp`
+    - *second terme prépositionnel sans verbe : obl:cmp, pas d'orphan*
+- `cmp-03b` *plus Caesar Gallis quam Pompeius Hispanis credebat*
+    - *Pompeius* : tête *credebat*, `advcl:cmp`
+    - *second terme sans verbe à deux constituants : advcl:cmp, premier reste promu, l'autre orphan*
+- `cmp-05a` *Marcus magis idoneus est quam Gaius*
+    - *Gaius* : tête *idoneus*, `obl:cmp`
+    - *avec magis : le terme se rattache au mot que magis modifie*
+- `cmp-05b` *malo mori quam seruire*
+    - *seruire* : tête *malo*, `advcl:cmp`
+    - *avec malo : le terme se rattache au verbe lui-même*
+
+#### CMP-6
+
+[CMP-6](phaenomena/comparatio.md#regle) : La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif.
+
+- `cmp-06a` *multo maior est*
+    - *multo* : tête *maior*, `obl`
+    - *mesure de la différence : obl du comparatif, non obl:cmp*
+- `cmp-06b` *paulo ante uenit*
+    - *paulo* : tête *ante*, `obl`
+    - *paulo ante : ante adverbe de temps, paulo obl de ante*
+
+### Attribut de l'objet
+
+[Attribut de l'objet](phaenomena/complementum-obiecti.md#regle)
+
+#### OC-1
+
+[OC-1](phaenomena/complementum-obiecti.md#regle) : Avec les verbes qui signifient faire, rendre, élire, désigner, estimer, tenir pour, appeler, l'objet est `obj`.
+
+- `da-06` *eum consulem creant*
+    - *consulem* : tête *creant*, `xcomp`
+    - *second accusatif attribut de l'objet : xcomp, pas un double accusatif*
+- `oc-01a` *te felicem puto*
+    - *te* : tête *puto*, `obj`
+    - *felicem* : tête *puto*, `xcomp`
+- `oc-01b` *irritum facitis praeceptum*
+    - *irritum* : tête *praeceptum*, `xcomp`
+    - *praeceptum* : tête *facitis*, `obj`
+
+#### OC-2
+
+[OC-2](phaenomena/complementum-obiecti.md#regle) : L'attribut de l'objet n'est jamais `advcl:pred`, même avec *reddo*, *praesto* et *habeo*.
+
+- `oc-02` *urbem tutam reddidit*
+    - *tutam* : tête *reddidit*, `xcomp`
+    - *même avec reddo, l'attribut de l'objet n'est pas advcl:pred*
+
+#### OC-3
+
+[OC-3](phaenomena/complementum-obiecti.md#regle) : Au passif, l'ancien objet est `nsubj:pass` et l'attribut est `xcomp` (*consul creatur*, *dicitur deus optimus*).
+
+- `oc-03` *Cicero consul creatur*
+    - *Cicero* : tête *creatur*, `nsubj:pass`
+    - *consul* : tête *creatur*, `xcomp`
+    - *passif : ancien objet nsubj:pass, attribut xcomp*
+
+#### OC-4
+
+[OC-4](phaenomena/complementum-obiecti.md#regle) : Avec les verbes d'opinion :
+
+- `oc-04a` *te felicem esse puto*
+    - *te* : tête *felicem*, `nsubj`
+    - *felicem* : tête *puto*, `ccomp`
+    - *esse* : tête *felicem*, `cop`
+    - *verbe d'opinion avec esse : infinitive, l'adjectif tête et ccomp, esse cop*
+- `oc-04b` *urbem captam puto*
+    - *urbem* : tête *puto*, `obj`
+    - *captam* : tête *puto*, `xcomp`
+    - *participe parfait passif sans esse : obj + xcomp*
+
+#### OC-5
+
+[OC-5](phaenomena/complementum-obiecti.md#regle) : Un attribut introduit par *pro* ou *tamquam* (*pro hoste habere*) est encore `xcomp`.
+
+- `oc-05` *eum pro hoste habuit*
+    - *pro* : tête *hoste*, `case`
+    - *hoste* : tête *habuit*, `xcomp`
+    - *attribut introduit par pro : xcomp, pro son case*
+
+### Lieu et temps
+
+[Lieu et temps](phaenomena/loca-tempora.md#regle)
+
+#### LT-1
+
+[LT-1](phaenomena/loca-tempora.md#regle) : Un complément de lieu au sens propre est `obl:lmod`, avec ou sans préposition : situation (*in Italia*), direction (*in urbem*, *Romam*, *domum*, *rus*), origine (*ex urbe*, *Roma*, *domo*), passage (*per agros*, *ea uia*).
+
+- `abs-01a` *urbe capta, Caesar ad castra rediit*
+    - *castra* : tête *rediit*, `obl:lmod`
+    - *participe passif : nom nsubj:pass, participe advcl:abs du prédicat principal*
+- `prd-01c` *abeunt securi domum*
+    - *domum* : tête *abeunt*, `obl:lmod`
+    - *plusieurs prédicats secondaires accordés au sujet non exprimé*
+- `lt-01a` *in Italia uixit*
+    - *Italia* : tête *uixit*, `obl:lmod`
+    - *situation : obl:lmod*
+- `lt-01b` *Romam it*
+    - *Romam* : tête *it*, `obl:lmod`
+    - *direction sans préposition, exigée par le verbe : obl:lmod, jamais obj*
+- `lt-01c` *domo exiit*
+    - *domo* : tête *exiit*, `obl:lmod`
+    - *origine sans préposition*
+- `lt-01d` *per agros errant*
+    - *agros* : tête *errant*, `obl:lmod`
+    - *passage*
+- `lt-01e` *domi manet*
+    - *domi* : tête *manet*, `obl:lmod`, traits `Case=Loc`
+    - *locatif : obl:lmod avec Case=Loc*
+- `lt-01f` *e castris eruperunt*
+    - *castris* : tête *eruperunt*, `obl:lmod`
+    - *ex urbe, e préposition : lemme ex*
+
+#### LT-2
+
+[LT-2](phaenomena/loca-tempora.md#regle) : Un complément de temps est `obl:tmod`, avec ou sans préposition : date (*eo die*, *hieme*, *in tempore*), durée (*tres annos*, *per triennium*), délai (*paucis diebus*).
+
+- `rel-03` *diem dicit, qua die conueniant*
+    - *die* : tête *conueniant*, `obl:tmod`
+    - *relatif déterminant : DET det sous le lemme qui*
+- `lt-02a` *eo die uenit*
+    - *die* : tête *uenit*, `obl:tmod`
+    - *date sans préposition*
+- `lt-02b` *tres annos regnauit*
+    - *annos* : tête *regnauit*, `obl:tmod`
+    - *durée*
+- `lt-02c` *per triennium pugnauit*
+    - *triennium* : tête *pugnauit*, `obl:tmod`
+    - *durée avec préposition*
+- `lt-02d` *paucis diebus redibit*
+    - *diebus* : tête *redibit*, `obl:tmod`
+    - *délai*
+
+#### LT-3
+
+[LT-3](phaenomena/loca-tempora.md#regle) : Un adverbe de lieu (*ibi*, *hic*, *illuc*, *inde*, *ubi*) est `advmod:lmod`.
+
+- `lt-03a` *ibi mansit*
+    - *ibi* : tête *mansit*, `advmod:lmod`
+- `lt-03b` *nunc scribo*
+    - *nunc* : tête *scribo*, `advmod:tmod`
+- `lt-03c` *cotidie legit*
+    - *cotidie* : tête *legit*, `advmod:tmod`
+    - *cotidie : lemme cottidie*
+- `lt-03d` *inde profectus est*
+    - *inde* : tête *profectus*, `advmod:lmod`
+
+#### LT-4
+
+[LT-4](phaenomena/loca-tempora.md#regle) : Un lieu figuré (*in eo errore*, *ex eo*, « de là » au sens de « par suite ») est `obl`, avec `LocFig=Yes` dans MISC.
+
+- `lt-04` *in eo errore uersatur*
+    - *errore* : tête *uersatur*, `obl`, MISC `LocFig=Yes`
+    - *lieu figuré : obl, avec LocFig=Yes*
+
+#### LT-5
+
+[LT-5](phaenomena/loca-tempora.md#regle) : Ces sous-types s'appliquent aussi quand le lieu est exigé par le verbe (*eo Romam*, *habito Romae*, *uenio ex urbe*).
+
+- `da-03` *milites flumen traducit*
+    - *flumen* : tête *traducit*, `obl:lmod`
+    - *traduco : objet obj, lieu franchi obl:lmod*
+- `prd-01c` *abeunt securi domum*
+    - *domum* : tête *abeunt*, `obl:lmod`
+    - *plusieurs prédicats secondaires accordés au sujet non exprimé*
+- `lt-01b` *Romam it*
+    - *Romam* : tête *it*, `obl:lmod`
+    - *direction sans préposition, exigée par le verbe : obl:lmod, jamais obj*
+- `lt-01e` *domi manet*
+    - *domi* : tête *manet*, `obl:lmod`
+    - *locatif : obl:lmod avec Case=Loc*
+- `lt-05` *Romae habito*
+    - *Romae* : tête *habito*, `obl:lmod`
+    - *lieu exigé (habito) : obl:lmod*
+
+#### LT-6
+
+[LT-6](phaenomena/loca-tempora.md#regle) : Un lieu ou un temps prédicat de *sum* est la tête de la proposition ([COP-1](phaenomena/copula.md#regle)).
+
+- `cop-01h` *Romae est*
+    - *Romae* : racine
+    - *lieu prédicat : le locatif est la tête, sans relation obl*
+- `cop-01i` *in conuiuio fuit*
+    - *conuiuio* : racine
+    - *groupe prépositionnel de lieu prédicat*
+
+### Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*
+
+[Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](phaenomena/determinans.md#regle)
+
+#### DET-1
+
+[DET-1](phaenomena/determinans.md#regle) : La catégorie dépend du lemme, non de l'emploi.
+
+- `gen-08` *illum uidi*
+    - *illum* : `DET`
+    - *la catégorie dépend du lemme : ille employé seul reste DET*
+- `ut-02b` *tanta uis fuit ut muri omnes caderent*
+    - *tanta* : `DET`
+    - *consécutive annoncée par un corrélatif : advcl du prédicat principal*
+- `det-01a` *hic liber et illa domus placent*
+    - *hic* : `DET`
+    - *illa* : `DET`
+    - *déterminants accordés à un nom : DET det*
+- `det-01i` *istum hominem odi*
+    - *istum* : `DET`
+- `det-01b` *ipse idem dixit*
+    - *ipse* : `DET`
+    - *idem* : `DET`
+    - *is, idem, ipse*
+- `det-01c` *nullus miles, nulla manus alia restabat*
+    - *nullus* : `DET`
+    - *alia* : `DET`
+    - *adjectifs pronominaux et quantifiants*
+- `det-01d` *quidam homo omnem pecuniam amisit*
+    - *quidam* : `DET`
+    - *omnem* : `DET`
+    - *indéfinis employés comme adjectifs, quantifiants*
+- `det-01e` *uterque fugit cum toto exercitu*
+    - *uterque* : `DET`
+    - *toto* : `DET`
+    - *alter, uterque, totus, solus, cunctus, reliquus*
+- `det-01f` *cuncti reliquos uicerunt*
+    - *cuncti* : `DET`
+    - *reliquos* : `DET`
+- `det-01g` *plerique fugerunt*
+    - *plerique* : `DET`
+    - *plerique : DET ; lemme plerusque selon LJ-1, alors que la liste de DET-1 cite plerique*
+- `det-01h` *cuique homini aliqua uirtus est*
+    - *cuique* : `DET`
+    - *aliqua* : `DET`
+    - *quisque et aliqui accordés : DET ; datif de possession prédicat*
+
+#### DET-2
+
+[DET-2](phaenomena/determinans.md#regle) : Les pronoms qui ne s'emploient que seuls sont `PRON` : *ego*, *tu*, *nos*, *uos*, *sui*, *quis* / *quid* (interrogatif et indéfini), *aliquis* / *aliquid*, *quisquam* / *quicquam*, *nemo*, *nihil*, *quispiam*.
+
+- `rel-05` *nescio quid dicas*
+    - *quid* : `PRON`, lemme *quis*
+    - *interrogative indirecte : ccomp, pas de :relcl*
+- `det-02` *ego nemini quicquam credo*
+    - *ego* : `PRON`
+    - *nemini* : `PRON`, lemme *nemo*
+    - *quicquam* : `PRON`, lemme *quisquam*
+    - *pronoms : PRON*
+- `det-02b` *nihil uidit*
+    - *nihil* : `PRON`
+    - *nihil et nemo PRON avec PronType=Neg*
+- `det-02c` *aliquis uenit*
+    - *aliquis* : `PRON`, lemme *aliquis*
+    - *aliquis employé seul : PRON*
+
+#### DET-3
+
+[DET-3](phaenomena/determinans.md#regle) : *qui* est `PRON` comme pronom relatif.
+
+- `abs-05` *quibus rebus cognitis Caesar profectus est*
+    - *quibus* : tête *rebus*, `det`, `DET`
+    - *relatif de liaison dans un ablatif absolu : nsubj:pass, la proposition est racine*
+- `rel-03` *diem dicit, qua die conueniant*
+    - *qua* : tête *die*, `det`, `DET`, lemme *qui*
+    - *relatif déterminant : DET det sous le lemme qui*
+- `det-03` *quae res te mouet?*
+    - *quae* : tête *res*, `det`, `DET`, lemme *qui*
+    - *qui interrogatif accordé à un nom : DET det, lemme qui*
+
+#### DET-4
+
+[DET-4](phaenomena/determinans.md#regle) : *unus* est `NUM` (`NumType=Card`), `nummod` avec un nom, quel que soit son sens (« un », « seul »).
+
+- `det-04` *unus homo uenit*
+    - *unus* : tête *homo*, `nummod`, `NUM`, traits `NumType=Card`
+    - *unus : NUM, nummod*
+- `det-04b` *uni tibi credo*
+    - *uni* : tête *tibi*, `nummod`, `NUM`
+    - *unus au sens de « seul » : NUM nummod*
+
+#### DET-5
+
+[DET-5](phaenomena/determinans.md#regle) : Relation.
+
+- `gen-08` *illum uidi*
+    - *illum* : tête *uidi*, `obj`
+    - *la catégorie dépend du lemme : ille employé seul reste DET*
+- `det-01a` *hic liber et illa domus placent*
+    - *hic* : tête *liber*, `det`
+    - *illa* : tête *domus*, `det`
+    - *déterminants accordés à un nom : DET det*
+- `det-01b` *ipse idem dixit*
+    - *ipse* : tête *dixit*, `nsubj`
+    - *idem* : tête *dixit*, `obj`
+    - *is, idem, ipse*
+- `det-01e` *uterque fugit cum toto exercitu*
+    - *uterque* : tête *fugit*, `nsubj`
+    - *alter, uterque, totus, solus, cunctus, reliquus*
+- `det-05` *liber meus est*
+    - *meus* : racine
+    - *DET attribut : tête de la proposition*
+
+### Discours rapporté
+
+[Discours rapporté](phaenomena/oratio.md#regle)
+
+#### OR-1
+
+[OR-1](phaenomena/oratio.md#regle) : Le discours direct dépend du verbe de parole en `ccomp:reported`, quelle que soit la place du verbe : avant le discours, après lui ou en incise.
+
+- `or-01a` *uenio, inquit, Romam*
+    - *uenio* : tête *inquit*, `ccomp:reported`
+    - *inquit* : racine, `VERB`, lemme *inquam*
+    - *inquit en incise : le discours dépend de lui en ccomp:reported ; inquit est la racine*
+- `or-01b` *Marcus dixit: ueni*
+    - *ueni* : tête *dixit*, `ccomp:reported`
+    - *verbe de parole avant le discours, deux-points : un seul arbre*
+- `or-01c` *ueni, ait*
+    - *ueni* : tête *ait*, `ccomp:reported`
+    - *verbe de parole après le discours*
+
+#### OR-2
+
+[OR-2](phaenomena/oratio.md#regle) : Avec un verbe de parole passif ou impersonnel (*dictum est*, *scriptum est*, *legitur*, *dicitur*), le discours direct est `csubj:reported`.
+
+- `or-02` *dictum est: ama deum*
+    - *ama* : tête *dictum*, `csubj:reported`
+    - *verbe de parole passif : csubj:reported*
+
+#### OR-3
+
+[OR-3](phaenomena/oratio.md#regle) : Le verbe de parole et la première phrase du discours forment un seul arbre, même si un deux-points les sépare.
+
+- `or-01b` *Marcus dixit: ueni*
+    - *dixit* : racine
+    - *ueni* : tête *dixit*, `ccomp:reported`
+    - *verbe de parole avant le discours, deux-points : un seul arbre*
+
+#### OR-4
+
+[OR-4](phaenomena/oratio.md#regle) : Un verbe d'opinion, de demande ou de perception employé en parenthèse dépend du prédicat de la proposition en `parataxis:reporting`.
+
+- `or-04a` *parce, precor, mihi*
+    - *precor* : tête *parce*, `parataxis:reporting`
+    - *verbe de demande en parenthèse : parataxis:reporting*
+- `or-04b` *uenit, credo, Marcus*
+    - *credo* : tête *uenit*, `parataxis:reporting`
+    - *verbe d'opinion en parenthèse*
+- `voc-06c` *dic, quaeso, quid uelis*
+    - *quaeso* : tête *dic*, `parataxis:reporting`
+    - *quaeso en incise : parataxis:reporting*
+
+#### OR-5
+
+[OR-5](phaenomena/oratio.md#regle) : Un mot qui prépare le discours (*hoc*, *haec*, *sic*, *ita*) garde sa relation : `obj` pour *hoc*, `advmod` pour *sic*.
+
+- `or-05` *sic respondit: nolo*
+    - *sic* : tête *respondit*, `advmod`
+    - *nolo* : tête *respondit*, `ccomp:reported`
+    - *mot qui prépare le discours : il garde sa relation, le discours reste ccomp:reported*
+- `or-05b` *hoc dixit: abi*
+    - *hoc* : tête *dixit*, `obj`
+    - *abi* : tête *dixit*, `ccomp:reported`
+
+#### OR-6
+
+[OR-6](phaenomena/oratio.md#regle) : Discours indirect :
+
+- `or-06a` *se Romam iturum esse*
+    - *se* : tête *iturum*, `nsubj`
+    - *iturum* : racine
+    - *discours indirect libre : l'infinitif est racine, l'accusatif nsubj*
+- `or-06b` *Caesar in Galliam reuerteretur*
+    - *reuerteretur* : racine
+    - *ordre au subjonctif dans le discours indirect : racine*
+
+#### OR-7
+
+[OR-7](phaenomena/oratio.md#regle) : Une citation employée comme un nom (*hoc ipsum « honeste, sapienter, iuste »*) reçoit la relation de sa fonction (`nsubj`, `obj`, `nmod`).
+
+- `or-07` *hoc ipsum honeste laudat*
+    - *hoc* : tête *honeste*, `det`
+    - *honeste* : tête *laudat*, `obj`
+    - *citation employée comme un nom : relation de sa fonction, hoc son det*
+
+### Subordonnées circonstancielles
+
+[Subordonnées circonstancielles](phaenomena/circumstantiales.md#regle)
+
+#### CIR-1
+
+[CIR-1](phaenomena/circumstantiales.md#regle) : Une proposition circonstancielle dépend du prédicat qu'elle modifie en `advcl`, sans sous-type de sens.
+
+- `ut-02a` *uenit ut uideret*
+    - *ut* : tête *uideret*, `mark`, `SCONJ`
+    - *finale circonstancielle : advcl*
+- `cir-01a` *cum uenisset, abiit*
+    - *cum* : tête *uenisset*, `mark`, `SCONJ`
+    - *uenisset* : tête *abiit*, `advcl`
+    - *circonstancielle : advcl sans sous-type, subordonnant SCONJ mark*
+- `cir-01b` *dixit se abiturum si pluisset*
+    - *pluisset* : tête *abiturum*, `advcl`
+    - *circonstancielle dans une autre subordonnée : advcl du prédicat qu'elle modifie*
+
+#### CIR-2
+
+[CIR-2](phaenomena/circumstantiales.md#regle) : Sont `SCONJ` :
+
+- `ut-01d` *impedio quominus abeat*
+    - *quominus* : `SCONJ`
+    - *empêchement avec quominus : ccomp*
+- `cir-01a` *cum uenisset, abiit*
+    - *cum* : `SCONJ`
+    - *circonstancielle : advcl sans sous-type, subordonnant SCONJ mark*
+- `cir-01b` *dixit se abiturum si pluisset*
+    - *si* : `SCONJ`
+    - *circonstancielle dans une autre subordonnée : advcl du prédicat qu'elle modifie*
+- `cir-02` *dum legit, quia fessus, postquam cenauit dormit*
+    - *dum* : tête *legit*, `mark`, `SCONJ`
+    - *quia* : tête *fessus*, `mark`, `SCONJ`
+    - *postquam* : tête *cenauit*, `mark`, `SCONJ`
+    - *subordonnants : SCONJ (dum, quia, quamquam, postquam, licet)*
+- `cir-02b` *licet fremant, manebo*
+    - *licet* : tête *fremant*, `mark`, `SCONJ`
+    - *licet employé comme conjonction : SCONJ*
+- `cir-02c` *ubi uenit, dixit*
+    - *ubi* : tête *uenit*, `mark`, `SCONJ`
+    - *ubi temporel : SCONJ mark*
+
+#### CIR-3
+
+[CIR-3](phaenomena/circumstantiales.md#regle) : Au sens de lieu, *ubi*, *unde*, *quo* et *qua* sont des adverbes relatifs, non des subordonnants.
+
+- `rel-02c` *ibo quo uoles*
+    - *quo* : tête *uoles*, `advmod:lmod`, `ADV`
+    - *uoles* : tête *ibo*, `advcl:relcl`
+    - *relative autonome circonstancielle, adverbe relatif de lieu : advcl:relcl*
+- `cir-02c` *ubi uenit, dixit*
+    - *ubi* : `SCONJ`
+    - *ubi temporel : SCONJ mark*
+- `cir-03` *locus ubi pugnatum est*
+    - *ubi* : tête *pugnatum*, `advmod:lmod`, `ADV`
+    - *pugnatum* : tête *locus*, `acl:relcl`
+    - *ubi de lieu après antécédent : ADV advmod:lmod, proposition acl:relcl*
+
+#### CIR-4
+
+[CIR-4](phaenomena/circumstantiales.md#regle) : La place de la proposition n'y change rien : avant, après ou à l'intérieur de la principale, elle dépend du même prédicat.
+
+- `cor-01` *ut sementem feceris, ita metes*
+    - *feceris* : tête *metes*, `advcl:cmp`
+    - *ita* : tête *metes*, `advmod`
+    - *ut… ita : la comparative advcl:cmp du prédicat principal, ita advmod du même prédicat*
+- `cir-04` *cum uenerit, tum loquar*
+    - *uenerit* : tête *loquar*, `advcl`
+    - *tum* : tête *loquar*, `advmod:tmod`
+    - *corrélatif tum : advmod:tmod du prédicat principal ; la subordonnée ne s'y rattache pas*
+
+#### CIR-5
+
+[CIR-5](phaenomena/circumstantiales.md#regle) : Subordonnants composés :
+
+- `cir-05a` *simul ac uenit, abiit*
+    - *simul* : tête *uenit*, `mark`, `SCONJ`
+    - *ac* : tête *simul*, `fixed`
+    - *subordonnant composé contigu : premier mot mark, les suivants fixed*
+- `cir-05b` *prius abiit quam uenimus*
+    - *prius* : tête *abiit*, `advmod`
+    - *quam* : tête *uenimus*, `mark`
+    - *uenimus* : tête *abiit*, `advcl`
+    - *prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée*
+- `cir-05c` *pro eo quod fecit, laudatur*
+    - *eo* : tête *laudatur*, `obl`
+    - *fecit* : tête *eo*, `acl`
+    - *pro eo quod : eo obl, la proposition en quod acl de eo*
+- `pre-07b` *ante quam uenit, abiit*
+    - *ante* : tête *uenit*, `mark`
+    - *quam* : tête *ante*, `fixed`
+    - *ante quam écrit en deux mots : subordonnant composé*
+
+#### CIR-6
+
+[CIR-6](phaenomena/circumstantiales.md#regle) : Une subordonnée sans verbe (*si quis*, *si forte*, *quamquam fessus*, *etsi iratus*, *nemo nisi Petrus*) prend pour tête le reste promu selon [ELL-1](phaenomena/ellipsis.md#regle).
+
+- `cir-06a` *quamquam fessus pugnauit*
+    - *quamquam* : tête *fessus*, `mark`
+    - *fessus* : tête *pugnauit*, `advcl`
+    - *subordonnée sans verbe : le reste promu advcl, le subordonnant son mark*
+- `cir-06b` *nemo nisi Petrus uenit*
+    - *nisi* : tête *Petrus*, `mark`, `SCONJ`
+    - *Petrus* : `advcl`
+    - *nisi « sauf » après une négation : advcl, non advcl:cmp (tête non fixée par la norme : relation seule)*
+
+#### CIR-7
+
+[CIR-7](phaenomena/circumstantiales.md#regle) : *quamquam*, *etsi* ou *tametsi* en tête d'une phrase indépendante, au sens de « et pourtant » (*quamquam quid loquor ?*), restent `SCONJ` `mark`.
+
+- `cir-07` *quamquam quid loquor?*
+    - *quamquam* : tête *loquor*, `mark`, `SCONJ`
+    - *loquor* : racine
+    - *quamquam en tête d'une indépendante : mark, la proposition reste racine*
+
+#### CIR-8
+
+[CIR-8](phaenomena/circumstantiales.md#regle) : Deux subordonnées coordonnées : la seconde dépend de la première en `conj` ([CO-1](phaenomena/coordinatio.md#regle)).
+
+- `cir-08a` *si manseris et si abieris, gaudebo*
+    - *si* : tête *abieris*, `mark`
+    - *abieris* : tête *manseris*, `conj`
+    - *deux subordonnées coordonnées, chacune avec son subordonnant : la seconde conj de la première*
+- `cir-08b` *si uenies et manebis, gaudebo*
+    - *si* : tête *uenies*, `mark`
+    - *manebis* : tête *uenies*, `conj`
+    - *subordonnant non répété : il ne se rattache qu'au premier conjoint*
+
+### Interrogation
+
+[Interrogation](phaenomena/interrogatio.md#regle)
+
+#### INT-1
+
+[INT-1](phaenomena/interrogatio.md#regle) : Une question directe n'a pas de structure propre.
+
+- `rel-05` *nescio quid dicas*
+    - *quid* : tête *dicas*, `obj`
+    - *interrogative indirecte : ccomp, pas de :relcl*
+- `det-03` *quae res te mouet?*
+    - *quae* : tête *res*, `det`
+    - *qui interrogatif accordé à un nom : DET det, lemme qui*
+- `int-01a` *quis uenit?*
+    - *quis* : tête *uenit*, `nsubj`, `PRON`, lemme *quis*
+    - *uenit* : racine
+    - *pronom interrogatif : garde sa fonction ; racine = le prédicat*
+- `int-01b` *ubi es?*
+    - *ubi* : tête *es*, `advmod:lmod`, `ADV`
+    - *adverbes interrogatifs de lieu, de temps et autres*
+- `int-01c` *quando uenies?*
+    - *quando* : tête *uenies*, `advmod:tmod`, `ADV`
+- `int-01d` *quare fugis?*
+    - *quare* : tête *fugis*, `advmod`, `ADV`, non découpé
+    - *quare : adverbe simple, non découpé*
+
+#### INT-2
+
+[INT-2](phaenomena/interrogatio.md#regle) : L'enclitique *-ne* est un token séparé de son hôte, dans un mot multi-tokens (*potesne* → *potes* + *ne*), comme *-que* ([CO-3](phaenomena/coordinatio.md#regle)).
+
+- `int-02` *uidesne?*
+    - *ne* : tête *uides*, `discourse`, `PART`, lemme *ne*, découpé dans *uidesne*
+    - *-ne enclitique : token séparé, PART discourse du prédicat*
+- `int-02b` *tune uenis?*
+    - *ne* : tête *uenis*, `discourse`
+    - *-ne sur un mot qui n'est pas le prédicat : il dépend du prédicat*
+
+#### INT-3
+
+[INT-3](phaenomena/interrogatio.md#regle) : Les particules interrogatives *num*, *nonne*, *numquid*, *ecquid*, *utrum* et *an* sont `PART`, quel que soit leur emploi.
+
+- `int-03` *num dubitas?*
+    - *num* : tête *dubitas*, `discourse`, `PART`
+    - *num, nonne : PART discourse dans une question directe*
+- `int-03b` *nonne uides?*
+    - *nonne* : tête *uides*, `discourse`, `PART`
+- `int-04a` *utrum uenis an manes?*
+    - *utrum* : `PART`
+    - *utrum… an : le second membre conj du premier, an son cc, utrum discourse du premier*
+
+#### INT-4
+
+[INT-4](phaenomena/interrogatio.md#regle) : Question double (*utrum… an…*, *-ne… an…*, *… an…*) : le second membre est `conj` du premier ([CO-1](phaenomena/coordinatio.md#regle)), et *an* en est le `cc`.
+
+- `int-04a` *utrum uenis an manes?*
+    - *utrum* : tête *uenis*, `discourse`
+    - *an* : tête *manes*, `cc`, `PART`
+    - *manes* : tête *uenis*, `conj`
+    - *utrum… an : le second membre conj du premier, an son cc, utrum discourse du premier*
+- `int-04b` *an amas?*
+    - *an* : tête *amas*, `discourse`
+    - *an seul ouvrant une question simple : discourse*
+- `int-04c` *uenis necne?*
+    - *necne* : tête *uenis*, `conj`
+    - *necne : second membre réduit, conj du premier prédicat*
+
+#### INT-5
+
+[INT-5](phaenomena/interrogatio.md#regle) : Une question indirecte est `ccomp` du verbe qui la régit.
+
+*en attente de validation : notée à part, hors du taux de conformité.*
+
+- `int-05a` *quaero num ueniat*
+    - *num* : tête *ueniat*, `mark`, `PART`
+    - *ueniat* : tête *quaero*, `ccomp`
+    - *question indirecte : ccomp ; la particule mark (INT-5, en attente)*
+- `int-05b` *incertum est utrum ueniat*
+    - *utrum* : tête *ueniat*, `mark`
+    - *ueniat* : tête *incertum*, `csubj`
+    - *question indirecte sujet : csubj*
+- `int-05c` *quaeritur utrum mundus aeternus sit*
+    - *aeternus* : tête *quaeritur*, `csubj:pass`
+    - *question indirecte après un passif : csubj:pass*
+- `int-05d` *scio ubi sit*
+    - *ubi* : tête *sit*, `advmod:lmod`
+    - *sit* : tête *scio*, `ccomp`
+    - *l'adverbe interrogatif garde sa fonction : pas de mark*
+- `neg-01b` *haud scio an ueniat*
+    - *an* : tête *ueniat*, `mark`
+
+#### INT-6
+
+[INT-6](phaenomena/interrogatio.md#regle) : *si* interrogatif (*quaero si*, *exspecto si*, *uide si*) et *ne* non enclitique de « pseudo-interrogative » (*uide ne*) sont `SCONJ` `mark`, comme ailleurs.
+
+- `int-06a` *quaero si ueniat*
+    - *si* : tête *ueniat*, `mark`, `SCONJ`
+    - *ueniat* : tête *quaero*, `ccomp`
+    - *si interrogatif : SCONJ mark, la proposition ccomp*
+- `int-06b` *uide ne cadas*
+    - *ne* : tête *cadas*, `mark`, `SCONJ`
+    - *cadas* : tête *uide*, `ccomp`
+    - *uide ne : ne SCONJ mark, ccomp*
+
+#### INT-7
+
+[INT-7](phaenomena/interrogatio.md#regle) : *nescio quis*, *nescio quid*, *nescio qui* + nom, *nescio quomodo*, *nescio an* employés comme indéfinis, en tant que constituant d'une autre proposition et sans verbe propre (*grande nescio quid parat*, *nescio qua dulcedine*), forment une expression figée.
+
+- `int-07` *grande nescio quid parat*
+    - *nescio* : tête *parat*, `obj`
+    - *quid* : tête *nescio*, `fixed`
+    - *nescio quid indéfini : nescio tête avec la relation du constituant, quid fixed*
+- `int-07b` *nescio quid paret*
+    - *quid* : tête *paret*, `obj`
+    - *paret* : tête *nescio*, `ccomp`
+    - *l'interrogatif a son propre verbe : interrogative indirecte (INT-5), pas d'expression figée*
+- `int-07c` *nescio qua dulcedine capitur*
+    - *nescio* : tête *dulcedine*, `det`
+    - *qua* : tête *nescio*, `fixed`
+    - *nescio qui + nom : nescio det du nom*
+
+#### INT-8
+
+[INT-8](phaenomena/interrogatio.md#regle) : Une question sans verbe (*quid ?*, *quid tum ?*, *cur ?*, *quo mihi fortunam ?*) suit [SV-1](phaenomena/sine-verbo.md#regle) et [ELL-1](phaenomena/ellipsis.md#regle) : le reste promu est la racine.
+
+- `int-08a` *quid tum?*
+    - *quid* : racine, `PRON`
+    - *tum* : tête *quid*, `orphan`
+    - *question sans verbe : le reste promu est la racine (obj avant advmod)*
+- `int-08b` *quid?*
+    - *quid* : racine, `PRON`
+    - *quid ? seul : PRON racine*
+
+#### INT-9
+
+[INT-9](phaenomena/interrogatio.md#regle) : Une exclamation (*quam magnus !*, *ut…!*, *qualis artifex pereo !*) se traite comme une question directe : *quam* et *ut* exclamatifs sont `ADV` `advmod` du mot qu'ils modifient, et *qualis* garde sa fonction.
+
+- `int-09` *quam magnus est!*
+    - *quam* : tête *magnus*, `advmod`, `ADV`
+    - *quam exclamatif : ADV advmod du mot qu'il modifie*
+
+### Négation
+
+[Négation](phaenomena/negatio.md#regle)
+
+#### NEG-1
+
+[NEG-1](phaenomena/negatio.md#regle) : *non*, *haud* et l'adverbe *nē* (prohibitif, et premier élément de *ne… quidem*) sont `PART`, avec le trait `Polarity=Neg`, et dépendent du mot qu'ils nient en `advmod:neg`.
+
+- `cop-01c` *uita non est breuis*
+    - *non* : tête *breuis*, `advmod:neg`, `PART`, traits `Polarity=Neg`
+    - *la négation de la proposition dépend du prédicat nominal, non de la copule*
+- `neg-01` *non uenit*
+    - *non* : tête *uenit*, `advmod:neg`, `PART`, traits `Polarity=Neg`
+    - *négation de proposition : PART advmod:neg du verbe, Polarity=Neg*
+- `neg-01b` *haud scio an ueniat*
+    - *haud* : tête *scio*, `advmod:neg`, `PART`, traits `Polarity=Neg`
+- `neg-03a` *ne timete*
+    - *ne* : tête *timete*, `advmod:neg`, `PART`, traits `Polarity=Neg`
+    - *ne prohibitif dans une indépendante : PART advmod:neg*
+
+#### NEG-2
+
+[NEG-2](phaenomena/negatio.md#regle) : Négation de proposition : quand la négation porte sur l'ensemble de la proposition, le négateur dépend du prédicat.
+
+- `cop-01c` *uita non est breuis*
+    - *non* : tête *breuis*, `advmod:neg`
+    - *la négation de la proposition dépend du prédicat nominal, non de la copule*
+- `obq-03` *non scholae sed uitae discimus*
+    - *non* : tête *scholae*, `advmod:neg`
+    - *datif d'intérêt : obl ; négation locale sur le constituant*
+- `ut-01f` *efficit ut non timeam*
+    - *non* : tête *timeam*, `advmod:neg`
+    - *ut non : ccomp, non nie le verbe de la complétive*
+- `neg-01` *non uenit*
+    - *non* : tête *uenit*, `advmod:neg`
+    - *négation de proposition : PART advmod:neg du verbe, Polarity=Neg*
+- `neg-02a` *non magnum modum habet*
+    - *non* : tête *magnum*, `advmod:neg`
+    - *négation locale : le négateur dépend du constituant nié*
+- `neg-02b` *non puto esse uenales*
+    - *non* : tête *puto*, `advmod:neg`
+    - *la négation reste où elle est écrite, même si elle porte sur l'infinitive*
+- `neg-02c` *in deo non sunt accidentia*
+    - *non* : tête *sunt*, `advmod:neg`
+    - *exemple de la fiche : in deo non sunt accidentia, non dépend de sunt*
+
+#### NEG-3
+
+[NEG-3](phaenomena/negatio.md#regle) : *nē* adverbe et *nē* conjonction sont deux mots, avec le même lemme *ne*.
+
+- `ut-01a` *timeo ne ueniat*
+    - *ne* : tête *ueniat*, `mark`, `SCONJ`
+    - *crainte : ne SCONJ mark, la proposition ccomp*
+- `int-06b` *uide ne cadas*
+    - *ne* : tête *cadas*, `mark`, `SCONJ`
+    - *uide ne : ne SCONJ mark, ccomp*
+- `neg-03a` *ne timete*
+    - *ne* : tête *timete*, `advmod:neg`, `PART`
+    - *ne prohibitif dans une indépendante : PART advmod:neg*
+- `neg-03b` *cauebat ne caderet*
+    - *ne* : tête *caderet*, `mark`, `SCONJ`
+    - *ne subordonnant : SCONJ mark*
+
+#### NEG-4
+
+[NEG-4](phaenomena/negatio.md#regle) : *ne… quidem* : *ne* (`PART` `advmod:neg`) et *quidem* (`PART` `discourse`) dépendent tous deux du mot qu'ils encadrent, qui est le mot mis en relief (*ne epistula quidem* : *epistula*).
+
+- `neg-04a` *ne epistulam quidem misit*
+    - *ne* : tête *epistulam*, `advmod:neg`, `PART`
+    - *quidem* : tête *epistulam*, `discourse`, `PART`
+    - *ne… quidem : tous deux dépendent du mot mis en relief*
+- `neg-04b` *ne quidem uenit*
+    - *ne* : tête *uenit*, `advmod:neg`
+    - *quidem* : tête *ne*, `fixed`
+    - *ne quidem en contact : quidem fixed de ne*
+
+#### NEG-5
+
+[NEG-5](phaenomena/negatio.md#regle) : *nec*, *neque*, *neue* et *neu* sont `CCONJ` avec `Polarity=Neg`, et ne sont jamais découpés ([CO-3](phaenomena/coordinatio.md#regle)).
+
+- `co-02d` *nec uenit nec scripsit*
+    - *nec* : tête *uenit*, `cc`, `CCONJ`, traits `Polarity=Neg`
+    - *nec* : tête *scripsit*, `cc`
+    - *nec… nec : chaque nec est cc de son conjoint ; nec n'est pas découpé, lemme neque*
+- `neg-05` *nec Caesar uenit*
+    - *nec* : tête *Caesar*, `advmod:neg`, `CCONJ`, traits `Polarity=Neg`
+    - *nec « pas même », sans conjoint : advmod:neg du mot mis en relief*
+
+#### NEG-6
+
+[NEG-6](phaenomena/negatio.md#regle) : Les mots négatifs gardent leur catégorie et leur fonction, avec le trait `PronType=Neg` :
+
+- `det-02b` *nihil uidit*
+    - *nihil* : `PRON`, traits `PronType=Neg`
+    - *nihil et nemo PRON avec PronType=Neg*
+- `neg-06a` *numquam uenit*
+    - *numquam* : tête *uenit*, `advmod:tmod`, `ADV`, traits `PronType=Neg`
+    - *numquam ADV advmod:tmod*
+- `neg-06e` *nusquam latet*
+    - *nusquam* : tête *latet*, `advmod:lmod`, `ADV`
+    - *nusquam ADV advmod:lmod*
+- `neg-06b` *nihil moror*
+    - *nihil* : tête *moror*, `obl`
+    - *nihil adverbial : obl*
+- `neg-06c` *nulla spes erat*
+    - *nulla* : `DET`, traits `PronType=Neg`
+    - *nullus DET*
+- `neg-06f` *nequaquam cessit*
+    - *nequaquam* : tête *cessit*, `advmod`, `ADV`
+    - *nequaquam ADV advmod*
+- `neg-06d` *nonnulli uenerunt*
+    - *nonnulli* : `DET`, non découpé
+    - *nonnulli : un seul mot*
+- `neg-08a` *nemo non uenit*
+    - *nemo* : `PRON`
+    - *deux négations : chacune son analyse, aucune fusion*
+
+#### NEG-7
+
+[NEG-7](phaenomena/negatio.md#regle) : Une négation reste seule quand le reste de la proposition est sous-entendu : *an non ?*, *si non*, *uel non*, *non ego*.
+
+- `neg-07a` *uenies an non?*
+    - *non* : tête *uenies*, `conj`
+    - *négation seule, reste promu : non conj du premier prédicat, an son cc*
+- `neg-07b` *si non, abibo*
+    - *non* : tête *abibo*, `advcl`
+    - *si non : non promu prend la relation advcl de la proposition absente*
+
+#### NEG-8
+
+[NEG-8](phaenomena/negatio.md#regle) : Plusieurs négations dans une proposition (*non nihil*, *nemo non*, *non nescio*, *neque… non*) : chaque négateur reçoit sa propre analyse selon NEG-1 à NEG-6.
+
+- `neg-08a` *nemo non uenit*
+    - *nemo* : tête *uenit*, `nsubj`
+    - *non* : tête *uenit*, `advmod:neg`
+    - *deux négations : chacune son analyse, aucune fusion*
+- `neg-08b` *non nihil profecit*
+    - *non* : tête *nihil*, `advmod:neg`
+    - *nihil* : tête *profecit*, `obl`
+    - *non nihil : non nie nihil (négation locale)*
+
+#### NEG-9
+
+[NEG-9](phaenomena/negatio.md#regle) : *nolo* est un verbe (`VERB`) : *noli* + infinitif suit la règle des verbes de volonté (infinitif `xcomp`, [ACI-2](phaenomena/accusativus-cum-infinitivo.md#regle)).
+
+- `or-05` *sic respondit: nolo*
+    - *nolo* : `VERB`
+    - *mot qui prépare le discours : il garde sa relation, le discours reste ccomp:reported*
+- `neg-01b` *haud scio an ueniat*
+    - *an* : tête *ueniat*, `mark`
+    - *ueniat* : tête *scio*, `ccomp`
+- `neg-09a` *noli abire*
+    - *noli* : `VERB`, lemme *nolo*
+    - *abire* : tête *noli*, `xcomp`
+    - *noli + infinitif : nolo VERB, l'infinitif xcomp*
+- `neg-09b` *caue facias*
+    - *facias* : tête *caue*, `ccomp`
+    - *caue + subjonctif sans subordonnant : ccomp*
+
+### Particules et connecteurs
+
+[Particules et connecteurs](phaenomena/particulae.md#regle)
+
+#### PAR-1
+
+[PAR-1](phaenomena/particulae.md#regle) : Les coordonnants gardent leur analyse quand ils relient deux phrases : *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* (« mais »).
+
+- `par-01` *sed abiit*
+    - *sed* : tête *abiit*, `cc`, `CCONJ`
+    - *coordonnant en tête de phrase : CCONJ cc de la racine*
+
+#### PAR-2
+
+[PAR-2](phaenomena/particulae.md#regle) : Les connecteurs et les particules d'interaction dépendent en `discourse` (PAR-3) :
+
+- `par-02a` *nam Caesar uenit*
+    - *nam* : tête *uenit*, `discourse`, `PART`
+    - *connecteurs PART discourse : nam, igitur*
+- `par-02b` *Caesar igitur uenit*
+    - *igitur* : tête *uenit*, `discourse`, `PART`
+    - *igitur PART discourse, jamais cc*
+- `par-02c` *itaque abiit*
+    - *itaque* : tête *abiit*, `discourse`, `PART`, lemme *itaque*
+    - *itaque : PART discourse, un seul mot, lemme itaque*
+- `par-02d` *ergo uenit*
+    - *ergo* : tête *uenit*, `discourse`, `ADV`
+    - *ergo et uero : ADV discourse*
+- `par-02e` *Caesar uero uenit*
+    - *uero* : tête *uenit*, `discourse`, `ADV`
+- `par-02f` *hic enim uenit*
+    - *enim* : tête *uenit*, `discourse`, `PART`
+    - *enim et autem : PART discourse*
+- `par-03a` *cum autem uenisset, abiit*
+    - *autem* : `PART`
+    - *connecteur dans une subordonnée initiale : il dépend du prédicat principal*
+
+#### PAR-3
+
+[PAR-3](phaenomena/particulae.md#regle) : Un connecteur de phrase dépend du prédicat de la phrase qu'il relie à la précédente, c'est-à-dire du prédicat principal.
+
+- `sv-02` *Petrus autem ad eam*
+    - *autem* : tête *Petrus*, `discourse`
+    - *verbe plein seulement suggéré (« alla ») : ellipse, le sujet est promu*
+- `par-03a` *cum autem uenisset, abiit*
+    - *autem* : tête *abiit*, `discourse`
+    - *connecteur dans une subordonnée initiale : il dépend du prédicat principal*
+- `par-03b` *in eo autem anno obiit*
+    - *autem* : tête *obiit*, `discourse`
+    - *connecteur dans un constituant : il dépend du prédicat principal*
+- `par-03c` *uenit, nihil dixit; abiit enim*
+    - *enim* : tête *abiit*, `discourse`
+    - *dans une proposition coordonnée : il dépend du prédicat de ce conjoint*
+
+#### PAR-4
+
+[PAR-4](phaenomena/particulae.md#regle) : Les adverbes de liaison sont `ADV` `advmod` du prédicat : *tamen*, *ceterum*, *contra*, *nihilominus*, *porro*, *praeterea*, *proinde*, *item*, *itidem*, *ideo*, *idcirco*, *propterea*, *ita*, *sic*.
+
+- `par-04` *tamen certe uenit*
+    - *tamen* : tête *uenit*, `advmod`, `ADV`
+    - *certe* : tête *uenit*, `advmod`, `ADV`
+    - *adverbes de liaison et d'attitude : ADV advmod*
+
+#### PAR-5
+
+[PAR-5](phaenomena/particulae.md#regle) : Une reformulation introduite par *id est*, *hoc est*, *scilicet*, *uidelicet* ou *nempe* (« c'est-à-dire », « à savoir ») dépend de ce qu'elle reformule : en `appos` si elle est nominale, en `parataxis` si c'est une proposition.
+
+- `par-05a` *Caesarem, id est ducem, uidi*
+    - *id* : tête *ducem*, `advmod`, `DET`
+    - *est* : tête *id*, `fixed`
+    - *ducem* : tête *Caesarem*, `appos`
+    - *id est : id tête, est fixed, l'ensemble advmod de la reformulation nominale (appos)*
+- `par-05b` *Romam, scilicet urbem petiit*
+    - *scilicet* : tête *urbem*, `advmod`, `ADV`
+    - *urbem* : tête *Romam*, `appos`
+    - *scilicet : ADV advmod de la reformulation*
+
+#### PAR-6
+
+[PAR-6](phaenomena/particulae.md#regle) : Plusieurs particules dans une même phrase (*sed tamen*, *at enim*, *et quidem*, *nam et*) reçoivent chacune leur analyse et dépendent toutes du même prédicat.
+
+- `par-06` *sed tamen uenit*
+    - *sed* : tête *uenit*, `cc`
+    - *tamen* : tête *uenit*, `advmod`
+    - *plusieurs particules : chacune son analyse, toutes du même prédicat*
+
+### Prépositions
+
+[Prépositions](phaenomena/praepositiones.md#regle)
+
+#### PRE-1
+
+[PRE-1](phaenomena/praepositiones.md#regle) : Une préposition est `ADP`, avec le trait `AdpType=Prep`.
+
+- `oc-05` *eum pro hoste habuit*
+    - *pro* : tête *hoste*, `case`, `ADP`, traits `AdpType=Prep`
+    - *attribut introduit par pro : xcomp, pro son case*
+- `pre-01a` *magna cum laude uicit*
+    - *cum* : tête *laude*, `case`, `ADP`, traits `AdpType=Prep`
+    - *préposition antéposée à l'adjectif : case du nom, jamais de l'adjectif*
+- `pre-01b` *qua de causa abiit*
+    - *de* : tête *causa*, `case`
+    - *qua de causa : de case de causa*
+
+#### PRE-2
+
+[PRE-2](phaenomena/praepositiones.md#regle) : Une postposition reçoit la même analyse, avec `AdpType=Post` : *tenus* (*Tauro tenus*), *uersus* (*Romam uersus*), et une préposition placée après son régime (*quem contra*, *his de rebus* restent `Prep`).
+
+- `pre-02a` *Tauro tenus regnauit*
+    - *tenus* : tête *Tauro*, `case`, `ADP`, traits `AdpType=Post`
+    - *postposition tenus : AdpType=Post*
+- `pre-02b` *mecum uenit*
+    - *me* : tête *uenit*, `obl`
+    - *cum* : tête *me*, `case`, `ADP`, traits `AdpType=Post`, découpé dans *mecum*
+    - *mecum : mot multi-tokens, le pronom porte la relation, cum case (Post)*
+- `pre-02c` *quem contra pugnauit*
+    - *contra* : tête *quem*, `case`, `ADP`, traits `AdpType=Prep`
+    - *préposition après son régime : case, AdpType=Prep*
+
+#### PRE-3
+
+[PRE-3](phaenomena/praepositiones.md#regle) : *causa*, *gratia* et *fine* / *fini* (« pour », « jusqu'à ») avec un génitif restent des `NOUN`.
+
+- `ger-02b` *pacis petendae causa uenerunt*
+    - *causa* : tête *uenerunt*, `obl`, `NOUN`
+    - *génitif + causa : le groupe est acl de causa (GER-4 l'emporte sur le nmod de PRE-3, GEN-1), le nom nsubj:pass*
+- `pos-03` *huius rei causa uenit*
+    - *causa* : tête *uenit*, `obl`
+    - *démonstratif accordé au génitif avec un nom au génitif : det*
+- `pre-03a` *mea causa fecit*
+    - *mea* : tête *causa*, `det`
+    - *causa* : tête *fecit*, `obl`, `NOUN`
+    - *mea causa : causa NOUN, le possessif det*
+- `pre-03b` *honoris causa dixit*
+    - *honoris* : tête *causa*, `nmod`
+    - *causa* : `NOUN`
+    - *honoris causa : le génitif nmod de causa*
+- `pre-03c` *illius ergo uenit*
+    - *ergo* : tête *illius*, `case`, `ADP`, traits `AdpType=Post`
+    - *ergo + génitif : ADP case postposé*
+
+#### PRE-4
+
+[PRE-4](phaenomena/praepositiones.md#regle) : Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *secundum*.
+
+- `cmp-06b` *paulo ante uenit*
+    - *ante* : tête *uenit*, `advmod:tmod`, `ADV`
+    - *paulo ante : ante adverbe de temps, paulo obl de ante*
+- `pre-04a` *ante lucem surrexit*
+    - *ante* : tête *lucem*, `case`, `ADP`
+    - *ante qui régit un cas : ADP case*
+- `pre-04b` *post uenit*
+    - *post* : tête *uenit*, `advmod:tmod`, `ADV`
+    - *post sans régime au sens de temps : ADV advmod:tmod, même lemme*
+- `pre-04c` *circa errant*
+    - *circa* : tête *errant*, `advmod:lmod`, `ADV`
+    - *circa adverbe de lieu : advmod:lmod*
+- `pre-04d` *multis post annis rediit*
+    - *post* : tête *rediit*, `advmod:tmod`, `ADV`
+    - *annis* : tête *post*, `obl`
+    - *multis post annis : l'ablatif obl de l'adverbe post, post advmod:tmod du verbe*
+- `pre-04e` *ad quadraginta milites ceciderunt*
+    - *ad* : tête *quadraginta*, `advmod`, `ADV`
+    - *ad devant un nombre : ADV advmod du nombre*
+
+#### PRE-5
+
+[PRE-5](phaenomena/praepositiones.md#regle) : *usque* devant une préposition (*usque ad mortem*, *usque in finem*) est `ADV` `advmod` du nom régi par cette préposition.
+
+- `pre-05a` *usque ad mortem pugnauit*
+    - *usque* : tête *mortem*, `advmod`, `ADV`
+    - *usque devant une préposition : ADV advmod du nom régi*
+- `pre-05b` *usque Romam uenit*
+    - *usque* : tête *Romam*, `case`, `ADP`
+    - *usque devant un nom sans préposition : ADP case*
+
+#### PRE-6
+
+[PRE-6](phaenomena/praepositiones.md#regle) : Une préposition devant un adverbe (*ex inde*, *de repente*, *a foris*, *in perpetuum*, *de improuiso*) dépend de ce mot en `case`.
+
+- `pre-06` *de repente uenit*
+    - *de* : tête *repente*, `case`, `ADP`
+    - *repente* : tête *uenit*, `advmod`
+    - *préposition devant un adverbe : case de l'adverbe, le groupe prend la relation de l'adverbe*
+- `pre-06b` *postea uenit*
+    - *postea* : non découpé
+    - *adverbe écrit en un mot : pas de découpage*
+
+#### PRE-7
+
+[PRE-7](phaenomena/praepositiones.md#regle) : Une préposition qui régit un infinitif ou une proposition (*inter ualere et aegrotare*, *praeter quod*, *pro eo quod*) dépend de l'infinitif ou du pronom en `case`.
+
+- `cir-05c` *pro eo quod fecit, laudatur*
+    - *pro* : tête *eo*, `case`
+    - *pro eo quod : eo obl, la proposition en quod acl de eo*
+- `pre-07a` *inter ualere et aegrotare multum interest*
+    - *inter* : tête *ualere*, `case`
+    - *ualere* : tête *interest*, `obl`
+    - *préposition qui régit un infinitif : case de l'infinitif, groupe obl*
+- `pre-07b` *ante quam uenit, abiit*
+    - *ante* : tête *uenit*, `mark`, `SCONJ`
+    - *quam* : tête *ante*, `fixed`
+    - *ante quam écrit en deux mots : subordonnant composé*
+- `pre-07c` *post urbem conditam regnauit*
+    - *post* : tête *conditam*, `case`, `ADP`
+    - *post + participe de date : case*
+
+#### PRE-8
+
+[PRE-8](phaenomena/praepositiones.md#regle) : Deux prépositions coordonnées qui régissent un seul nom (*ante et post brumam*) : la première est `case` du nom, la seconde est `conj` de la première, et la conjonction est `cc` de la seconde.
+
+- `pre-08a` *ante et post brumam pluit*
+    - *et* : tête *post*, `cc`
+    - *post* : tête *ante*, `conj`
+    - *deux prépositions coordonnées sur un seul nom : la seconde conj de la première*
+- `pre-08b` *in urbe et agris uiuunt*
+    - *in* : tête *urbe*, `case`
+    - *préposition non répétée : elle ne dépend que du premier conjoint*
+
+### Groupe nominal
+
+[Groupe nominal](phaenomena/nomen.md#regle)
+
+#### NOM-1
+
+[NOM-1](phaenomena/nomen.md#regle) : Tout dépendant nominal d'un nom est `nmod`, sans sous-type, quel que soit son sens.
+
+- `nom-01a` *amor patriae mouet*
+    - *patriae* : tête *amor*, `nmod`
+    - *génitif complément du nom : nmod, sans sous-type*
+- `nom-01b` *uir magni ingenii et summa uirtute*
+    - *ingenii* : tête *uir*, `nmod`
+    - *génitif de qualité et ablatif de qualité : nmod*
+- `nom-01c` *liber de amicitia*
+    - *amicitia* : tête *liber*, `nmod`
+    - *groupe prépositionnel complément du nom : nmod*
+
+#### NOM-2
+
+[NOM-2](phaenomena/nomen.md#regle) : Dans un groupe partitif, le mot de quantité est la tête : *multi militum*, *pars exercitus*, *nihil noui*, *quis nostrum*, *unus ex illis*, *duo milia passuum*, *satis pecuniae* ([OBQ-4](phaenomena/obliqui.md#regle)).
+
+- `obq-04d` *satis pecuniae habet*
+    - *pecuniae* : tête *satis*, `nmod`
+    - *génitif de quantité : nmod du mot de quantité*
+- `nom-02a` *multi militum ceciderunt*
+    - *multi* : tête *ceciderunt*, `nsubj`
+    - *militum* : tête *multi*, `nmod`
+    - *groupe partitif : le mot de quantité est la tête, le génitif nmod*
+- `nom-02b` *unus ex illis uenit*
+    - *unus* : tête *uenit*, `nsubj`
+    - *illis* : tête *unus*, `nmod`
+    - *unus ex illis : unus tête, le groupe en ex nmod*
+- `nom-02c` *fortissimi omnium sunt Belgae*
+    - *omnium* : tête *fortissimi*, `obl`
+    - *génitif partitif après un superlatif : obl de l'adjectif*
+- `nom-02d` *nihil noui audiui*
+    - *nihil* : tête *audiui*, `obj`
+    - *noui* : tête *nihil*, `nmod`
+    - *nihil noui : nihil tête, le génitif nmod*
+
+#### NOM-3
+
+[NOM-3](phaenomena/nomen.md#regle) : Deux noms au même cas, qui désignent la même entité, sans conjonction ni copule, forment une apposition : *urbs Roma*, *Tarquinius rex*, *flumen Rhenus*, *Petrus apostolus*, *dominus Iesus*.
+
+- `nom-03a` *urbs Roma creuit*
+    - *urbs* : tête *creuit*, `nsubj`
+    - *Roma* : tête *urbs*, `appos`
+    - *apposition : le premier nom est la tête, le second appos, quel que soit l'ordre*
+- `nom-03b` *Tarquinius rex regnauit*
+    - *rex* : tête *Tarquinius*, `appos`
+- `nom-03c` *Chrysopolim cepere, urbem in Arabia*
+    - *urbem* : tête *Chrysopolim*, `appos`
+    - *apposition détachée, même à distance*
+- `nom-03d` *in loco Padule uixit*
+    - *Padule* : tête *loco*, `appos`
+    - *in loco Padule : le nom de lieu appos*
+
+#### NOM-4
+
+[NOM-4](phaenomena/nomen.md#regle) : Exceptions à NOM-3 :
+
+- `prd-01b` *puer Romam uenit*
+    - *puer* : tête *uenit*, `advcl:pred`
+    - *nom borné au temps de l'action (« quand il était enfant ») : advcl:pred*
+- `nom-04` *farinam libras quattuor dedit*
+    - *libras* : tête *farinam*, `nmod`
+    - *nom de mesure au même cas : nmod (apposition partitive)*
+
+#### NOM-5
+
+[NOM-5](phaenomena/nomen.md#regle) : Un nom accordé avec un pronom personnel exprimé (*nos consules*, *ego Lemiso*, *uos philosophi*) suit la même alternative.
+
+- `nom-05a` *ego Marcus scribo*
+    - *Marcus* : tête *ego*, `appos`
+    - *nom qui identifie le pronom : appos du pronom*
+- `nom-05b` *nos consules perferemus*
+    - *consules* : tête *perferemus*, `advcl:pred`
+    - *nom borné au temps de l'action (« en tant que consuls ») : advcl:pred*
+- `nom-05c` *Themistocles ueni*
+    - *Themistocles* : tête *ueni*, `nsubj`
+    - *sujet non exprimé : le nominatif est nsubj*
+
+#### NOM-6
+
+[NOM-6](phaenomena/nomen.md#regle) : Un adverbe qui modifie un nom ou un groupe nominal (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) en dépend en `advmod`.
+
+- `cor-09` *uenerunt quasi decem milites*
+    - *quasi* : tête *decem*, `advmod`
+    - *quasi « environ » : ADV advmod du mot modifié*
+- `nom-06` *paene omnes fugerunt*
+    - *paene* : tête *omnes*, `advmod`
+    - *adverbe qui modifie un groupe nominal : advmod*
+- `nom-06b` *circiter mille homines uenerunt*
+    - *circiter* : tête *mille*, `advmod`, `ADV`
+
+#### NOM-7
+
+[NOM-7](phaenomena/nomen.md#regle) : Une apposition de proposition, c'est-à-dire un groupe nominal qui juge toute la proposition précédente (*rem non difficilem*, *id quod*), dépend du prédicat de cette proposition en `appos`.
+
+- `nom-07` *Caesar uicit, rem non difficilem*
+    - *rem* : tête *uicit*, `appos`
+    - *apposition de proposition : appos du prédicat de la proposition*
+
+### Vocatif et interjections
+
+[Vocatif et interjections](phaenomena/uocatiuus.md#regle)
+
+#### VOC-1
+
+[VOC-1](phaenomena/uocatiuus.md#regle) : Un nom (ou un pronom, un adjectif substantivé) en apostrophe dépend en `vocative` du prédicat de la proposition à laquelle il est adressé.
+
+*en attente de validation : notée à part, hors du taux de conformité.*
+
+- `voc-01a` *Marce, ueni*
+    - *Marce* : tête *ueni*, `vocative`
+    - *apostrophe : vocative du prédicat ; les virgules se rattachent à l'apostrophe*
+- `voc-01b` *si uenies, Marce, gaudebo*
+    - *Marce* : tête *gaudebo*, `vocative`
+    - *apostrophe dans une subordonnée : vocative du prédicat principal (VOC-1, en attente)*
+- `voc-01c` *o Romani*
+    - *Romani* : racine
+    - *apostrophe seule : racine*
+
+#### VOC-2
+
+[VOC-2](phaenomena/uocatiuus.md#regle) : Le nom en apostrophe porte `Case=Voc`, même quand sa forme se confond avec le nominatif (*patres conscripti*, *stulti*).
+
+- `voc-01a` *Marce, ueni*
+    - *Marce* : traits `Case=Voc`
+    - *apostrophe : vocative du prédicat ; les virgules se rattachent à l'apostrophe*
+- `voc-02a` *patres conscripti audite*
+    - *patres* : tête *audite*, `vocative`, traits `Case=Voc`
+    - *Case=Voc même quand la forme se confond avec le nominatif*
+- `voc-02b` *mea Ipsitilla, meae deliciae, ueni*
+    - *deliciae* : tête *Ipsitilla*, `appos`
+    - *seconde apostrophe à la même personne : appos de la première*
+
+#### VOC-3
+
+[VOC-3](phaenomena/uocatiuus.md#regle) : Les interjections sont `INTJ` : *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *ehem*, *euge*, *eia*, *ei*, ainsi que les jurons *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*.
+
+*en attente de validation : notée à part, hors du taux de conformité.*
+
+- `sv-03c` *o tempora*
+    - *o* : tête *tempora*, `discourse`, `INTJ`
+    - *exclamation introduite par o ; o dépend du nom qui suit (VOC-3, en attente)*
+- `voc-03` *heu quid agam?*
+    - *heu* : tête *agam*, `discourse`, `INTJ`
+    - *interjection : INTJ discourse du prédicat (VOC-3, en attente)*
+- `voc-03b` *hercle uerum est*
+    - *hercle* : tête *uerum*, `discourse`, `INTJ`
+    - *juron : INTJ discourse*
+
+#### VOC-4
+
+[VOC-4](phaenomena/uocatiuus.md#regle) : *ecce* et *en* + nominatif ou accusatif (*ecce homo*, *en Priamus*, *ecce tibi*) : la phrase est une phrase sans verbe ([SV-1](phaenomena/sine-verbo.md#regle)).
+
+- `sv-03b` *me miserum*
+    - *me* : racine
+    - *accusatif d'exclamation*
+- `voc-04` *ecce homo*
+    - *ecce* : tête *homo*, `discourse`, `INTJ`
+    - *homo* : racine
+    - *ecce + nominatif : phrase sans verbe, le nom racine, ecce discourse*
+
+#### VOC-5
+
+[VOC-5](phaenomena/uocatiuus.md#regle) : *uae*, *ei*, *heu* + datif (*uae uictis*, *ei mihi*) : l'interjection est la racine, et le datif en dépend en `obl`.
+
+- `voc-05` *uae uictis*
+    - *uae* : racine, `INTJ`
+    - *uictis* : tête *uae*, `obl`
+    - *uae + datif : l'interjection racine, le datif obl*
+
+#### VOC-6
+
+[VOC-6](phaenomena/uocatiuus.md#regle) : Verbes employés comme interjections ou formules :
+
+- `voc-06a` *salue, Marce*
+    - *salue* : racine, `VERB`
+    - *salue : impératif racine, l'apostrophe vocative*
+- `voc-06b` *age, dic*
+    - *age* : tête *dic*, `discourse`, `VERB`, lemme *ago*
+    - *age devant un impératif : VERB discourse du verbe suivant*
+- `voc-06c` *dic, quaeso, quid uelis*
+    - *quaeso* : tête *dic*, `parataxis:reporting`
+    - *quaeso en incise : parataxis:reporting*
+
+### Nombres
+
+[Nombres](phaenomena/numeri.md#regle)
+
+#### NUM-1
+
+[NUM-1](phaenomena/numeri.md#regle) : Les cardinaux (*unus* à *nongenti*, *mille* au singulier) sont `NUM`, avec le trait `NumType=Card`.
+
+- `num-01a` *tres milites uenerunt*
+    - *tres* : tête *milites*, `nummod`, `NUM`, traits `NumType=Card`
+    - *cardinal avec un nom : NUM nummod*
+- `num-01b` *tres uenerunt*
+    - *tres* : tête *uenerunt*, `nsubj`, `NUM`
+    - *cardinal seul : relation de sa fonction*
+
+#### NUM-2
+
+[NUM-2](phaenomena/numeri.md#regle) : *milia* (pluriel) est un nom de nombre : `NUM` (`NumType=Card`), tête de son groupe.
+
+- `num-02a` *duo milia passuum abest*
+    - *duo* : tête *milia*, `nummod`
+    - *milia* : tête *abest*, `obl`, `NUM`, lemme *mille*
+    - *passuum* : tête *milia*, `nmod`
+    - *milia : NUM tête, le multiplicateur nummod, la chose comptée nmod*
+- `num-02b` *mille passus ambulauit*
+    - *mille* : tête *passus*, `nummod`, `NUM`
+    - *mille au singulier : nummod du nom*
+
+#### NUM-3
+
+[NUM-3](phaenomena/numeri.md#regle) : Un nombre composé écrit en plusieurs mots est une unité.
+
+- `num-03a` *uiginti tres naues uenerunt*
+    - *uiginti* : tête *naues*, `nummod`
+    - *tres* : tête *uiginti*, `flat`
+    - *nombre composé sans conjonction : premier mot tête, les suivants flat*
+- `num-03b` *tres et uiginti naues uidit*
+    - *tres* : tête *naues*, `nummod`
+    - *et* : tête *uiginti*, `cc`
+    - *uiginti* : tête *tres*, `conj`
+    - *avec et : coordination*
+
+#### NUM-4
+
+[NUM-4](phaenomena/numeri.md#regle) : Les ordinaux (*primus*, *secundus*… *millesimus*) sont `ADJ`, avec le trait `NumType=Ord`.
+
+- `num-04a` *primus dies uenit*
+    - *primus* : tête *dies*, `amod`, `ADJ`, traits `NumType=Ord`
+    - *ordinal : ADJ NumType=Ord, amod*
+- `num-04b` *primum dicam*
+    - *primum* : tête *dicam*, `advmod`, `ADV`
+    - *forme adverbiale « premièrement » : ADV advmod*
+
+#### NUM-5
+
+[NUM-5](phaenomena/numeri.md#regle) : Un chiffre romain est `NUM`, avec `NumForm=Roman`, et sa valeur dans MISC (`NumValue=10`).
+
+- `num-05a` *legio X uenit*
+    - *X* : tête *legio*, `amod`, `NUM`, traits `NumForm=Roman|NumType=Ord`, MISC `NumValue=10`
+    - *chiffre romain ordinal : NUM amod, NumType=Ord, NumForm=Roman, valeur en MISC*
+- `num-05b` *milia passuum XX abest*
+    - *XX* : tête *milia*, `nummod`, `NUM`, traits `NumForm=Roman|NumType=Card`, MISC `NumValue=20`
+    - *chiffre romain cardinal : nummod*
+- `np-06c` *a. d. III Kal. Apr. uenit*
+    - *III* : tête *d.*, `amod`
+    - *a. d. III Kal. Apr. : diem obl:tmod, ante case, III amod, Kalendas nmod, Apriles amod de Kalendas*
+
+#### NUM-6
+
+[NUM-6](phaenomena/numeri.md#regle) : Les distributifs (*singuli*, *bini*, *terni*) sont `ADJ` avec `NumType=Dist`, et `amod` du nom.
+
+- `num-06a` *singulos agros dedit*
+    - *singulos* : tête *agros*, `amod`, `ADJ`, traits `NumType=Dist`
+    - *distributif : ADJ NumType=Dist, amod*
+- `num-06b` *bis uenit*
+    - *bis* : tête *uenit*, `advmod`, `ADV`, traits `NumType=Mult`
+    - *adverbe multiplicatif : ADV NumType=Mult, advmod*
+
+#### NUM-7
+
+[NUM-7](phaenomena/numeri.md#regle) : Un nombre dans une mesure garde sa règle, et la mesure prend la relation que lui donne la fiche concernée : âge (*annos natus uiginti* : *annos* `obl` de *natus*), distance (*duo milia passuum abest* : *milia* `obl`), prix (*denariis ducentis* : `obl:arg` des verbes d'achat, [OBQ-5](phaenomena/obliqui.md#regle)).
+
+- `obq-05b` *uendo decem denariis*
+    - *denariis* : tête *uendo*, `obl:arg`
+- `num-02a` *duo milia passuum abest*
+    - *milia* : tête *abest*, `obl`
+    - *milia : NUM tête, le multiplicateur nummod, la chose comptée nmod*
+- `num-07` *annos natus uiginti*
+    - *annos* : tête *natus*, `obl`
+    - *âge : annos obl de natus*
+
+### Noms propres et abréviations
+
+[Noms propres et abréviations](phaenomena/nomina.md#regle)
+
+#### NP-1
+
+[NP-1](phaenomena/nomina.md#regle) : Un nom propre composé de plusieurs noms propres au même cas, sans structure syntaxique interne, a pour tête son premier mot.
+
+- `np-01` *Gaius Iulius Caesar uenit*
+    - *Gaius* : tête *uenit*, `nsubj`, `PROPN`
+    - *Iulius* : tête *Gaius*, `flat:name`, `PROPN`
+    - *Caesar* : tête *Gaius*, `flat:name`, `PROPN`
+    - *nom propre composé : premier mot tête, les suivants flat:name, tous PROPN*
+
+#### NP-2
+
+[NP-2](phaenomena/nomina.md#regle) : Un élément au génitif qui dit la filiation ou l'appartenance (*Dantes Alagherii*, *Hannibal Gisgonis*, *Caecilia Metelli*) n'est pas une partie du nom au même cas.
+
+- `np-02a` *Hannibal Gisgonis uenit*
+    - *Gisgonis* : tête *Hannibal*, `nmod`
+    - *génitif de filiation : nmod, pas flat:name*
+- `np-02b` *Marcus Marci filius uenit*
+    - *Marci* : tête *filius*, `nmod`
+    - *filius* : tête *Marcus*, `appos`
+    - *Marcus Marci filius : filius appos, le génitif nmod de filius*
+
+#### NP-3
+
+[NP-3](phaenomena/nomina.md#regle) : Un nom propre qui a une structure interne garde cette structure, avec `PROPN` sur ses mots propres : *Forum Iulii* (*Iulii* `nmod`), *Aquae Sextiae* (*Sextiae* `amod`, `ADJ`), *Sanctus Petrus* (*Sanctus* `amod`).
+
+- `np-03a` *Forum Iulii uenit*
+    - *Iulii* : tête *Forum*, `nmod`
+    - *nom propre à structure interne : Forum Iulii, Iulii nmod*
+- `np-03b` *Scipio Africanus uicit*
+    - *Africanus* : tête *Scipio*, `flat:name`, `PROPN`
+    - *surnom écrit avec une majuscule : PROPN flat:name*
+- `np-03c` *Alexander magnus uicit*
+    - *magnus* : tête *Alexander*, `amod`, `ADJ`
+    - *adjectif en minuscule : amod*
+
+#### NP-4
+
+[NP-4](phaenomena/nomina.md#regle) : Un nom commun joint à un nom propre (*Pontio Pilato praesidi*, *Andrea clerico*, *rex Ptolemaeus*) relève de l'apposition ([NOM-3](phaenomena/nomen.md#regle)).
+
+- `nom-03b` *Tarquinius rex regnauit*
+    - *rex* : tête *Tarquinius*, `appos`
+- `np-04` *Castorem Pollucemque colunt*
+    - *Pollucem* : tête *Castorem*, `conj`
+    - *deux personnes nommées à la suite : conj*
+
+#### NP-5
+
+[NP-5](phaenomena/nomina.md#regle) : Un mot abrégé (*M.*, *C.*, *Cn.*, *Kal.*, *Id.*, *Non.*, *a.
+
+- `np-05` *M. Tullius dixit*
+    - *M.* : tête *dixit*, `nsubj`, `PROPN`, lemme *Marcus*, traits `Abbr=Yes`
+    - *abréviation : forme écrite, lemme et traits du mot complet, Abbr=Yes*
+
+#### NP-6
+
+[NP-6](phaenomena/nomina.md#regle) : Dates :
+
+- `np-06a` *Kalendis Ianuariis uenit*
+    - *Kalendis* : tête *uenit*, `obl:tmod`
+    - *Ianuariis* : tête *Kalendis*, `amod`, `ADJ`
+    - *date : le nom du jour obl:tmod, le mois amod*
+- `np-06b` *M. Messala M. Pisone consulibus uenit*
+    - *M.* : tête *M.*, `conj`
+    - *consulibus* : tête *uenit*, `advcl:abs`
+    - *date consulaire : ablatif absolu, consulibus tête, les consuls nsubj coordonnés*
+- `np-06c` *a. d. III Kal. Apr. uenit*
+    - *a.* : tête *d.*, `case`, `ADP`, lemme *ante*
+    - *d.* : tête *uenit*, `obl:tmod`, `NOUN`, lemme *dies*
+    - *III* : tête *d.*, `amod`
+    - *Kal.* : tête *d.*, `nmod`
+    - *Apr.* : tête *Kal.*, `amod`
+    - *a. d. III Kal. Apr. : diem obl:tmod, ante case, III amod, Kalendas nmod, Apriles amod de Kalendas*
+
+### Verbes impersonnels et réfléchi
+
+[Verbes impersonnels et réfléchi](phaenomena/impersonalia.md#regle)
+
+#### IMP-1
+
+[IMP-1](phaenomena/impersonalia.md#regle) : La proposition qui accompagne un verbe impersonnel est son sujet : `csubj`.
+
+- `aci-01c` *necesse est te abire*
+    - *abire* : tête *necesse*, `csubj`
+    - *infinitive sujet de necesse est : csubj*
+- `ut-01b` *accidit ut Caesar abesset*
+    - *abesset* : tête *accidit*, `csubj`
+    - *impersonnel d'événement : csubj*
+- `imp-01` *saluos sis licet*
+    - *sis* : tête *licet*, `csubj`
+    - *subjonctif sans subordonnant sujet de licet : csubj*
+- `imp-02a` *te oportet ire*
+    - *ire* : tête *oportet*, `csubj`
+    - *te oportet ire : te nsubj de l'infinitif, l'infinitif csubj d'oportet*
+- `imp-02b` *licet mihi abire*
+    - *abire* : tête *licet*, `csubj`
+    - *datif de licet : obl:arg*
+
+#### IMP-2
+
+[IMP-2](phaenomena/impersonalia.md#regle) : L'accusatif qui accompagne *oportet* + infinitif (*te oportet ire*) est le sujet de l'infinitif (`nsubj` de *ire*), qui est `csubj` d'*oportet*.
+
+- `imp-02a` *te oportet ire*
+    - *te* : tête *ire*, `nsubj`
+    - *ire* : tête *oportet*, `csubj`
+    - *te oportet ire : te nsubj de l'infinitif, l'infinitif csubj d'oportet*
+- `imp-02b` *licet mihi abire*
+    - *mihi* : tête *licet*, `obl:arg`
+    - *datif de licet : obl:arg*
+
+#### IMP-3
+
+[IMP-3](phaenomena/impersonalia.md#regle) : Verbes de sentiment (*pudet*, *piget*, *paenitet*, *taedet*, *miseret*) :
+
+- `imp-03a` *me pudet stultitiae*
+    - *me* : tête *pudet*, `obj`
+    - *stultitiae* : tête *pudet*, `obl:arg`
+    - *verbe de sentiment : personne obj, cause au génitif obl:arg*
+- `imp-03b` *hoc me piget*
+    - *hoc* : tête *piget*, `nsubj`
+    - *cause pronom neutre : nsubj*
+
+#### IMP-4
+
+[IMP-4](phaenomena/impersonalia.md#regle) : *interest* et *refert* : la personne intéressée, au génitif (*aratoris interest*), ou le possessif à l'ablatif féminin (*mea*, *tua*, *sua*), est `obl:arg`, le possessif restant `DET`.
+
+- `imp-04a` *mea interest te uenire*
+    - *mea* : tête *interest*, `obl:arg`, `DET`
+    - *uenire* : tête *interest*, `csubj`
+    - *interest + possessif à l'ablatif féminin : obl:arg, DET*
+- `imp-04b` *aratoris interest*
+    - *aratoris* : tête *interest*, `obl:arg`
+    - *personne au génitif : obl:arg*
+
+#### IMP-5
+
+[IMP-5](phaenomena/impersonalia.md#regle) : Passif impersonnel (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*) : le participe est la tête, *est* est `aux:pass`, et il n'y a pas de sujet.
+
+- `ut-01c` *imperatum est ut manerent*
+    - *manerent* : tête *imperatum*, `csubj:pass`
+    - *sujet d'un verbe passif : csubj:pass*
+- `cir-03` *locus ubi pugnatum est*
+    - *est* : tête *pugnatum*, `aux:pass`
+    - *ubi de lieu après antécédent : ADV advmod:lmod, proposition acl:relcl*
+- `imp-05` *pugnatum est acriter*
+    - *pugnatum* : racine
+    - *est* : tête *pugnatum*, `aux:pass`
+    - *passif impersonnel : le participe tête, aux:pass, pas de sujet*
+- `imp-05b` *in urbem itur*
+    - *itur* : racine
+    - *passif impersonnel à forme simple*
+- `imp-05c` *mihi persuasum est*
+    - *mihi* : tête *persuasum*, `obl:arg`
+    - *mihi persuasum est : le datif obl:arg*
+
+#### IMP-6
+
+[IMP-6](phaenomena/impersonalia.md#regle) : Les verbes météorologiques (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) n'ont pas de sujet.
+
+- `cir-01b` *dixit se abiturum si pluisset*
+    - *pluisset* : tête *abiturum*, `advcl`
+    - *circonstancielle dans une autre subordonnée : advcl du prédicat qu'elle modifie*
+- `imp-06` *pluit*
+    - *pluit* : racine
+    - *verbe météorologique : pas de sujet, pas d'expl*
+
+#### IMP-7
+
+[IMP-7](phaenomena/impersonalia.md#regle) : Le réfléchi *sui* / *sibi* / *se* est `PRON`, avec `Reflex=Yes`.
+
+- `or-06a` *se Romam iturum esse*
+    - *se* : `PRON`, lemme *sui*, traits `Reflex=Yes`
+    - *discours indirect libre : l'infinitif est racine, l'accusatif nsubj*
+- `imp-07a` *se torquet*
+    - *se* : tête *torquet*, `obj`, `PRON`, lemme *sui*, traits `Reflex=Yes`
+    - *réfléchi objet : PRON obj, Reflex=Yes, lemme sui*
+- `imp-07b` *inter se amant*
+    - *se* : tête *amant*, `obl`
+    - *inter se « mutuellement » : obl*
+- `imp-07c` *sibi placet*
+    - *sibi* : tête *placet*, `obl:arg`, `PRON`, lemme *sui*
+    - *sibi datif exigé : obl:arg*
+
+### Double accusatif
+
+[Double accusatif](phaenomena/accusatiuus-duplex.md#regle)
+
+#### DA-1
+
+[DA-1](phaenomena/accusatiuus-duplex.md#regle) : Avec les verbes d'enseignement et de demande (*doceo*, *edoceo*, *dedoceo*, *rogo*, *interrogo*, *oro*, *posco*, *reposco*, *flagito*, *postulo*, *celo*), la personne est `obj` : c'est l'accusatif qui devient sujet au passif (*doceor*, *rogatus sum*).
+
+- `da-01a` *magister pueros grammaticam docet*
+    - *pueros* : tête *docet*, `obj`
+    - *grammaticam* : tête *docet*, `obl:arg`
+    - *doceo : personne obj, chose obl:arg*
+- `da-01b` *id te rogo*
+    - *id* : tête *rogo*, `obl:arg`
+    - *te* : tête *rogo*, `obj`
+    - *rogo + pronom neutre : obl:arg*
+
+#### DA-2
+
+[DA-2](phaenomena/accusatiuus-duplex.md#regle) : Avec *moneo*, *admoneo*, *hortor*, *cogo* et un pronom ou adjectif neutre (*hoc te moneo*, *id cogit*, *pauca te hortor*), la personne est `obj` et le neutre `obl:arg`, comme en DA-1.
+
+- `da-02` *hoc te moneo*
+    - *hoc* : tête *moneo*, `obl:arg`
+    - *te* : tête *moneo*, `obj`
+    - *moneo + neutre : personne obj, neutre obl:arg*
+
+#### DA-3
+
+[DA-3](phaenomena/accusatiuus-duplex.md#regle) : Avec les composés de *trans*, *circum*, *praeter* (*traduco*, *traicio*, *transporto*, *circumduco*, *transmitto*), l'objet déplacé est `obj`, et le lieu franchi ou contourné est `obl:lmod` ([LT-1](phaenomena/loca-tempora.md#regle), [LT-5](phaenomena/loca-tempora.md#regle)) : *milites flumen traducit*.
+
+- `da-03` *milites flumen traducit*
+    - *milites* : tête *traducit*, `obj`
+    - *flumen* : tête *traducit*, `obl:lmod`
+    - *traduco : objet obj, lieu franchi obl:lmod*
+
+#### DA-4
+
+[DA-4](phaenomena/accusatiuus-duplex.md#regle) : Au passif, l'ancien objet est `nsubj:pass`, et l'accusatif conservé garde sa relation (`obl:arg` ou `obl:lmod`) : *rogatus sententiam*, *Rhenum traducti*.
+
+- `da-04a` *rogatus sententiam est*
+    - *sententiam* : tête *rogatus*, `obl:arg`
+    - *passif : l'ancien objet nsubj:pass, l'accusatif conservé garde obl:arg*
+- `da-04b` *milites Rhenum traducti sunt*
+    - *milites* : tête *traducti*, `nsubj:pass`
+    - *Rhenum* : tête *traducti*, `obl:lmod`
+
+#### DA-5
+
+[DA-5](phaenomena/accusatiuus-duplex.md#regle) : La chose peut être une proposition : une interrogative indirecte (*rogo te quid facias*) ou une proposition en *ut* (*rogo te ut uenias*).
+
+- `da-05a` *rogo te quid facias*
+    - *te* : tête *rogo*, `obj`
+    - *facias* : tête *rogo*, `ccomp`
+    - *la chose est une interrogative indirecte : ccomp, la personne reste obj*
+- `da-05b` *rogo te ut uenias*
+    - *te* : tête *rogo*, `obj`
+    - *uenias* : tête *rogo*, `ccomp`
+
+#### DA-6
+
+[DA-6](phaenomena/accusatiuus-duplex.md#regle) : Ce n'est pas un double accusatif quand le second accusatif est l'attribut de l'objet (*eum consulem creant*, *me miserum facis*).
+
+- `da-06` *eum consulem creant*
+    - *eum* : tête *creant*, `obj`
+    - *consulem* : tête *creant*, `xcomp`
+    - *second accusatif attribut de l'objet : xcomp, pas un double accusatif*
+
+### Complétives en *quod* et *quin*
+
+[Complétives en *quod* et *quin*](phaenomena/quod-quin.md#regle)
+
+#### QQ-1
+
+[QQ-1](phaenomena/quod-quin.md#regle) : Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`.
+
+- `qq-01a` *gaudeo quod uenisti*
+    - *quod* : tête *uenisti*, `mark`, `SCONJ`
+    - *uenisti* : tête *gaudeo*, `ccomp`
+    - *quod après un verbe de sentiment : ccomp, quod SCONJ mark*
+- `qq-01b` *scio quia filius uenit*
+    - *quia* : tête *uenit*, `mark`, `SCONJ`
+    - *uenit* : tête *scio*, `ccomp`
+    - *latin tardif : scio quia, ccomp*
+
+#### QQ-2
+
+[QQ-2](phaenomena/quod-quin.md#regle) : Une proposition en *quod* qui est le sujet est `csubj` : *accedit quod*, *fit quod*, *bene accidit quod*, *apparet quod*, *constat quod*.
+
+- `qq-02a` *accedit quod Caesar abest*
+    - *abest* : tête *accedit*, `csubj`
+    - *proposition en quod sujet : csubj*
+- `qq-02b` *dicitur quod uenit*
+    - *uenit* : tête *dicitur*, `csubj:pass`
+    - *après un verbe passif : csubj:pass*
+
+#### QQ-3
+
+[QQ-3](phaenomena/quod-quin.md#regle) : Une proposition en *quod* qui développe un pronom préparatoire ou un nom de fait (*hoc… quod*, *illud… quod*, *ex eo quod*, *in hoc quod*, *ea res quod*) dépend de ce pronom ou de ce nom en `acl`.
+
+- `cir-05c` *pro eo quod fecit, laudatur*
+    - *eo* : tête *laudatur*, `obl`
+    - *fecit* : tête *eo*, `acl`
+    - *pro eo quod : eo obl, la proposition en quod acl de eo*
+- `qq-03` *hoc leue est quod sum nocens*
+    - *hoc* : tête *leue*, `nsubj`
+    - *nocens* : tête *hoc*, `acl`
+    - *hoc… quod : hoc garde sa fonction, la proposition acl de hoc*
+
+#### QQ-4
+
+[QQ-4](phaenomena/quod-quin.md#regle) : *quod* causal (« parce que ») est `advcl` ([CIR-1](phaenomena/circumstantiales.md#regle)).
+
+- `qq-04a` *laudo te quod uenisti*
+    - *uenisti* : tête *laudo*, `advcl`
+    - *quod causal : advcl*
+- `qq-04b` *quod scribis, gaudeo*
+    - *scribis* : tête *gaudeo*, `advcl`
+    - *quod de relation en tête de phrase : advcl du prédicat principal*
+
+#### QQ-5
+
+[QQ-5](phaenomena/quod-quin.md#regle) : *quin* :
+
+- `qq-05a` *non dubito quin ueniat*
+    - *quin* : tête *ueniat*, `mark`, `SCONJ`
+    - *ueniat* : tête *dubito*, `ccomp`
+    - *quin après un verbe nié de doute : ccomp*
+- `qq-05b` *nemo est quin sciat*
+    - *sciat* : tête *nemo*, `acl`
+    - *quin après un pronom nié : acl du pronom*
+- `qq-05c` *numquam exit quin emat*
+    - *emat* : tête *exit*, `advcl`
+    - *principale niée « sans que » : advcl*
+- `qq-05d` *quin uenis?*
+    - *quin* : tête *uenis*, `advmod`, `ADV`
+    - *quin « pourquoi ne… pas » : ADV advmod*
+
+#### QQ-6
+
+[QQ-6](phaenomena/quod-quin.md#regle) : *quod* relatif ou conjonction ?
+
+- `cir-05c` *pro eo quod fecit, laudatur*
+    - *quod* : `SCONJ`
+    - *pro eo quod : eo obl, la proposition en quod acl de eo*
+- `qq-06` *librum quod scripsisti*
+    - *quod* : tête *scripsisti*, `obj`, `PRON`, lemme *qui*
+    - *quod avec une fonction dans sa proposition : pronom relatif*
+
+### Corrélatives et comparatives de manière
+
+[Corrélatives et comparatives de manière](phaenomena/correlatiuae.md#regle)
+
+#### COR-1
+
+[COR-1](phaenomena/correlatiuae.md#regle) : Une proposition de manière ou de comparaison introduite par *ut*, *sicut*, *sicuti*, *uelut*, *ueluti*, *tamquam*, *quasi*, *quemadmodum*, *ceu*, *prout* est `advcl:cmp` du prédicat qu'elle modifie.
+
+- `ell-03` *fecit sicut pater*
+    - *sicut* : tête *pater*, `mark`, `SCONJ`
+    - *subordonnée de manière sans verbe : ELL-1 hors coordination*
+- `cor-01` *ut sementem feceris, ita metes*
+    - *ut* : tête *feceris*, `mark`, `SCONJ`
+    - *feceris* : tête *metes*, `advcl:cmp`
+    - *ut… ita : la comparative advcl:cmp du prédicat principal, ita advmod du même prédicat*
+- `cor-03` *ita fecit ut dixerat*
+    - *dixerat* : tête *fecit*, `advcl:cmp`
+    - *ita… ut comparatif : la subordonnée dépend du prédicat, non de ita*
+
+#### COR-2
+
+[COR-2](phaenomena/correlatiuae.md#regle) : Une comparative de manière sans verbe (*sicut oues*, *uelut umbra*, *tamquam hostis*, *ut consul*) suit [ELL-3](phaenomena/ellipsis.md#regle).
+
+- `ell-03` *fecit sicut pater*
+    - *pater* : tête *fecit*, `advcl:cmp`
+    - *subordonnée de manière sans verbe : ELL-1 hors coordination*
+- `cor-02` *transit uelut umbra*
+    - *umbra* : tête *transit*, `advcl:cmp`
+    - *comparative de manière sans verbe : reste promu advcl:cmp, jamais obl:cmp*
+
+#### COR-3
+
+[COR-3](phaenomena/correlatiuae.md#regle) : Un corrélatif de manière dans la principale (*ita*, *sic*, *item*, *proinde*, *perinde*, *eodem modo*) dépend du prédicat principal en `advmod` (ou `obl` s'il est nominal).
+
+- `cor-01` *ut sementem feceris, ita metes*
+    - *feceris* : tête *metes*, `advcl:cmp`
+    - *ita* : tête *metes*, `advmod`
+    - *ut… ita : la comparative advcl:cmp du prédicat principal, ita advmod du même prédicat*
+- `cor-03` *ita fecit ut dixerat*
+    - *ita* : tête *fecit*, `advmod`
+    - *dixerat* : tête *fecit*, `advcl:cmp`
+    - *ita… ut comparatif : la subordonnée dépend du prédicat, non de ita*
+
+#### COR-4
+
+[COR-4](phaenomena/correlatiuae.md#regle) : Comparaison d'égalité (*tam… quam*, *aeque… ac*, *non minus… quam*) : *tam* est `advmod` du mot qu'il gradue.
+
+- `cor-04` *tam fortis erat quam Caesar*
+    - *tam* : tête *fortis*, `advmod`
+    - *Caesar* : tête *fortis*, `obl:cmp`
+    - *tam… quam : tam advmod du mot gradué, le terme obl:cmp de ce mot*
+
+#### COR-5
+
+[COR-5](phaenomena/correlatiuae.md#regle) : *tam… quam* « aussi bien… que », sans mot gradué et entre deux termes de même fonction (*tam de casis quam de rebus*, *tam clerici quam laici*), est une coordination ([CO-6](phaenomena/coordinatio.md#regle)).
+
+- `cor-05` *tam clerici quam laici uenerunt*
+    - *tam* : tête *clerici*, `cc`, `CCONJ`
+    - *quam* : tête *laici*, `cc`, `CCONJ`
+    - *laici* : tête *clerici*, `conj`
+    - *tam… quam « aussi bien… que » : coordination, tam et quam CCONJ cc*
+
+#### COR-6
+
+[COR-6](phaenomena/correlatiuae.md#regle) : *tantus… quantus*, *talis… qualis*, *tot… quot*, *totiens… quotiens* : la proposition de *quantus*, *qualis*, *quot* ou *quotiens* est comparative.
+
+- `cor-06a` *talis est qualis semper fuit*
+    - *talis* : `DET`
+    - *qualis* : tête *talis*, `advcl:cmp`, `DET`
+    - *talis… qualis : la proposition de qualis advcl:cmp du corrélatif*
+- `cor-06b` *quantum potest laborat*
+    - *quantum* : `DET`
+    - *potest* : tête *laborat*, `advcl:cmp`
+    - *sans corrélatif : advcl:cmp du prédicat*
+
+#### COR-7
+
+[COR-7](phaenomena/correlatiuae.md#regle) : Comparaison proportionnelle (*quo… eo*, *quanto… tanto*) : *quo* et *quanto* sont la mesure de la différence dans leur proposition, en `obl` ([CMP-6](phaenomena/comparatio.md#regle)).
+
+- `cor-07` *quo plura habent, eo plura cupiunt*
+    - *quo* : tête *plura*, `obl`
+    - *habent* : tête *cupiunt*, `advcl:cmp`
+    - *eo* : tête *plura*, `obl`
+    - *quo… eo : mesures de la différence obl ; la proposition de quo advcl:cmp du prédicat principal*
+
+#### COR-8
+
+[COR-8](phaenomena/correlatiuae.md#regle) : Une proposition consécutive annoncée par un corrélatif (*ita… ut*, *tam… ut*, *tantus… ut*, *adeo… ut*, *talis… ut*) n'est pas comparative.
+
+- `ut-02b` *tanta uis fuit ut muri omnes caderent*
+    - *tanta* : tête *uis*, `det`
+    - *caderent* : tête *fuit*, `advcl`
+    - *consécutive annoncée par un corrélatif : advcl du prédicat principal*
+
+#### COR-9
+
+[COR-9](phaenomena/correlatiuae.md#regle) : *quasi*, *tamquam* ou *uelut* au sens de « pour ainsi dire » ou « environ », sans comparaison reconstructible (*quasi quidam*, *quasi decem*), sont `ADV` `advmod` du mot qu'ils modifient.
+
+- `cor-09` *uenerunt quasi decem milites*
+    - *quasi* : tête *decem*, `advmod`, `ADV`
+    - *quasi « environ » : ADV advmod du mot modifié*
+
+### Dislocation, parenthèse, ponctuation et racine
+
+[Dislocation, parenthèse, ponctuation et racine](phaenomena/extra.md#regle)
+
+#### EX-1
+
+[EX-1](phaenomena/extra.md#regle) : Un thème, c'est-à-dire un groupe nominal placé en tête, sans fonction marquée dans la proposition qui suit et souvent repris par un pronom (*cancer ater, is olet* ; nominatif suspendu), est `dislocated` du prédicat de cette proposition, sans sous-type.
+
+- `ex-01` *cancer ater, is male olet*
+    - *cancer* : tête *olet*, `dislocated`
+    - *is* : tête *olet*, `nsubj`
+    - *thème suspendu repris par un pronom : dislocated, sans sous-type ; le pronom garde sa fonction*
+
+#### EX-2
+
+[EX-2](phaenomena/extra.md#regle) : Un constituant en tête qui porte une préposition ou un cas de complément (*de forma*, *quod ad me attinet*, *ceterum de…*) n'est pas un thème : il est `obl` (ou `advcl`) du prédicat principal.
+
+- `ex-02` *de forma, nihil dico*
+    - *forma* : tête *dico*, `obl`
+    - *constituant en tête avec préposition : obl, pas un thème*
+
+#### EX-3
+
+[EX-3](phaenomena/extra.md#regle) : Une relative antéposée reprise par un mot de la principale n'est pas `dislocated` :
+
+- `ex-03a` *qui uenit, is laudem meretur*
+    - *uenit* : tête *is*, `acl:relcl`
+    - *relative antéposée reprise par un pronom : acl:relcl du pronom, pas dislocated*
+- `ex-03b` *ubi fuit, ibi manet*
+    - *fuit* : tête *manet*, `advcl:relcl`
+    - *ibi* : tête *manet*, `advmod:lmod`
+    - *relative reprise par un adverbe : dépend du prédicat principal, l'adverbe garde sa relation*
+
+#### EX-4
+
+[EX-4](phaenomena/extra.md#regle) : Une queue, c'est-à-dire une précision ajoutée après la proposition et qui désigne le même référent qu'un de ses constituants (*hanc… sacram urnam Veneris* ; *pretium recepi, argento soledos dece*), est `appos` de ce constituant ([NOM-3](phaenomena/nomen.md#regle)), même si c'est un pronom.
+
+- `ex-04` *hanc dedi, urnam sacram*
+    - *urnam* : tête *hanc*, `appos`
+    - *queue : appos du constituant qu'elle reprend, même pronom, pas dislocated*
+
+#### EX-5
+
+[EX-5](phaenomena/extra.md#regle) : Une parenthèse, c'est-à-dire une phrase ou une proposition insérée sans lien grammatical (*balbi non sumus*, *nec quisquam alius affuit*), est `parataxis` du prédicat de la proposition hôte.
+
+- `or-04a` *parce, precor, mihi*
+    - *precor* : tête *parce*, `parataxis:reporting`
+    - *verbe de demande en parenthèse : parataxis:reporting*
+- `ex-05` *Caesar (nec quisquam alius affuit) uicit*
+    - *affuit* : tête *uicit*, `parataxis`
+    - *parenthèse : parataxis du prédicat hôte ; parenthèses appariées sur la tête de la parenthèse*
+
+#### EX-6
+
+[EX-6](phaenomena/extra.md#regle) : Ponctuation (norme adnotationes-latinae) : chaque signe est `PUNCT`, de lemme sa forme, en `punct`, et n'a jamais de dépendant.
+
+- `ell-01a` *Caesar Gallos uicit, Pompeius Hispanos*
+    - *,* : tête *Pompeius*, `punct`
+    - *membre elliptique : le sujet est promu, l'objet en dépend en orphan*
+- `abs-01a` *urbe capta, Caesar ad castra rediit*
+    - *,* : tête *capta*, `punct`
+    - *participe passif : nom nsubj:pass, participe advcl:abs du prédicat principal*
+- `co-05a` *ueni, uidi, uici*
+    - *,* : tête *uidi*, `punct`
+    - *conjoints juxtaposés sur le même plan : conj (CO-5, en attente)*
+- `rel-03` *diem dicit, qua die conueniant*
+    - *,* : tête *conueniant*, `punct`
+    - *relatif déterminant : DET det sous le lemme qui*
+- `det-03` *quae res te mouet?*
+    - *?* : tête *mouet*, `punct`
+    - *qui interrogatif accordé à un nom : DET det, lemme qui*
+- `or-01b` *Marcus dixit: ueni*
+    - *:* : tête *ueni*, `punct`
+    - *verbe de parole avant le discours, deux-points : un seul arbre*
+- `nom-03c` *Chrysopolim cepere, urbem in Arabia*
+    - *,* : tête *urbem*, `punct`
+    - *apposition détachée, même à distance*
+- `voc-01a` *Marce, ueni*
+    - *,* : tête *Marce*, `punct`
+    - *apostrophe : vocative du prédicat ; les virgules se rattachent à l'apostrophe*
+- `ex-01` *cancer ater, is male olet*
+    - *,* : tête *cancer*, `punct`
+    - *thème suspendu repris par un pronom : dislocated, sans sous-type ; le pronom garde sa fonction*
+- `ex-05` *Caesar (nec quisquam alius affuit) uicit*
+    - *(* : tête *affuit*, `punct`
+    - *)* : tête *affuit*, `punct`
+    - *parenthèse : parataxis du prédicat hôte ; parenthèses appariées sur la tête de la parenthèse*
+- `ex-06` *Caesar uenit.*
+    - *.* : tête *uenit*, `punct`, `PUNCT`, lemme *.*
+    - *signe final rattaché à la racine*
+- `ex-07a` *uenit; abiit.*
+    - *.* : tête *uenit*, `punct`
+    - *principales coordonnées : la racine est le premier conjoint ; le point-virgule ne coupe pas la phrase*
+
+#### EX-7
+
+[EX-7](phaenomena/extra.md#regle) : Racine : chaque phrase a une seule racine, le prédicat de sa proposition principale.
+
+- `ex-07a` *uenit; abiit.*
+    - *uenit* : racine
+    - *abiit* : tête *uenit*, `conj`
+    - *principales coordonnées : la racine est le premier conjoint ; le point-virgule ne coupe pas la phrase*
+
+#### EX-8
+
+[EX-8](phaenomena/extra.md#regle) : Lacunes et signes d'édition (*[--]*, *†*, *\*\*\**, *+*, *< >*) : `PUNCT` `punct`, rattachés selon EX-6.
+
+- `gen-02` *Caesar < in > Galliam uenit*
+    - *>* : tête *in*, `punct`, `PUNCT`
+    - *mot ajouté par l'éditeur entre crochets obliques : annoté comme un mot du texte*
+- `ex-08` *Caesar [...]us [--] uenit*
+    - *[...]us* : tête *uenit*, `dep`, `X`
+    - *[--]* : tête *uenit*, `punct`, `PUNCT`
+    - *mot mutilé : X en dep du prédicat ; signe de lacune PUNCT punct*
+
+#### EX-9
+
+[EX-9](phaenomena/extra.md#regle) : Répétition ou correction de copiste conservée par l'édition (dittographie, faux départ) : la forme abandonnée est `reparandum` de celle qui la remplace.
+
+- `ex-09` *uen uenit*
+    - *uen* : tête *uenit*, `reparandum`
+    - *faux départ conservé par l'édition : reparandum de la forme qui le remplace*
+
+### Expressions figées et subordonnants composés
+
+[Expressions figées et subordonnants composés](phaenomena/fixed.md#regle)
+
+#### FIX-1
+
+[FIX-1](phaenomena/fixed.md#regle) : `fixed` ne s'emploie que pour une suite de mots contigus qui remplit le rôle d'un seul mot grammatical (adverbe, subordonnant, préposition, connecteur, interjection), dont on ne peut ni fléchir, ni modifier, ni séparer les éléments.
+
+- `cir-05a` *simul ac uenit, abiit*
+    - *ac* : tête *simul*, `fixed`
+    - *subordonnant composé contigu : premier mot mark, les suivants fixed*
+- `par-05a` *Caesarem, id est ducem, uidi*
+    - *est* : tête *id*, `fixed`
+    - *id est : id tête, est fixed, l'ensemble advmod de la reformulation nominale (appos)*
+- `fix-01a` *quam ob rem abiit*
+    - *ob* : tête *quam*, `fixed`
+    - *rem* : tête *quam*, `fixed`
+    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod)*
+
+#### FIX-2
+
+[FIX-2](phaenomena/fixed.md#regle) : Liste fermée des expressions `fixed` :
+
+- `cir-05a` *simul ac uenit, abiit*
+    - *simul* : tête *uenit*, `mark`
+    - *ac* : tête *simul*, `fixed`
+    - *subordonnant composé contigu : premier mot mark, les suivants fixed*
+- `int-07` *grande nescio quid parat*
+    - *quid* : tête *nescio*, `fixed`
+    - *nescio quid indéfini : nescio tête avec la relation du constituant, quid fixed*
+- `neg-04b` *ne quidem uenit*
+    - *quidem* : tête *ne*, `fixed`
+    - *ne quidem en contact : quidem fixed de ne*
+- `par-05a` *Caesarem, id est ducem, uidi*
+    - *id* : tête *ducem*, `advmod`
+    - *id est : id tête, est fixed, l'ensemble advmod de la reformulation nominale (appos)*
+- `fix-01a` *quam ob rem abiit*
+    - *quam* : tête *abiit*, `advmod`
+    - *ob* : tête *quam*, `fixed`
+    - *rem* : tête *quam*, `fixed`
+    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod)*
+- `fix-01b` *nihilo minus uenit*
+    - *nihilo* : tête *uenit*, `advmod`
+    - *minus* : tête *nihilo*, `fixed`
+    - *nihilo minus en deux mots : fixed*
+- `fix-01c` *uerbi gratia dico*
+    - *uerbi* : tête *dico*, `advmod`
+    - *gratia* : tête *uerbi*, `fixed`
+    - *uerbi gratia : fixed*
+- `fix-02` *de sub terra exiit*
+    - *de* : tête *terra*, `case`
+    - *sub* : tête *de*, `fixed`
+    - *double préposition tardive : la première tête et case, la seconde fixed*
+
+#### FIX-3
+
+[FIX-3](phaenomena/fixed.md#regle) : Ne sont pas `fixed` les suites dont un élément fléchit ou se laisse modifier.
+
+- `pre-05a` *usque ad mortem pugnauit*
+    - *usque* : tête *mortem*, `advmod`
+    - *usque devant une préposition : ADV advmod du nom régi*
+- `fix-03a` *res publica floret*
+    - *publica* : tête *res*, `amod`
+    - *res publica : analyse ordinaire, publica amod, deux lemmes*
+- `fix-03b` *ita egit ut omnes laudarent*
+    - *ita* : tête *egit*, `advmod`
+    - *ut* : tête *omnes*, `mark`
+    - *ita ut : ita advmod du prédicat principal, ut mark de sa proposition*
+- `fix-03c` *una cum amicis uenit*
+    - *una* : tête *amicis*, `advmod`, `ADV`
+    - *una cum : una ADV advmod du nom régi par cum*
+- `fix-03d` *sicut et nos ita faciunt*
+    - *et* : tête *nos*, `advmod:emph`, `ADV`
+    - *sicut et : et « aussi » ADV advmod:emph du mot qui suit*
+
+#### FIX-4
+
+[FIX-4](phaenomena/fixed.md#regle) : *quod* devant *si*, *nisi*, *ubi*, *cum*, *ut* ou *utinam* en tête de phrase (*quod si…*, *quod ubi…*) est un connecteur.
+
+- `fix-04` *quod si uenerit, gaudebo*
+    - *quod* : tête *gaudebo*, `discourse`, `PART`, lemme *quod*
+    - *quod si en tête de phrase : quod PART discourse du prédicat principal*
+
+#### FIX-5
+
+[FIX-5](phaenomena/fixed.md#regle) : Formules des chartes :
+
+- `fix-05a` *Petrus qui supra subscripsit*
+    - *qui* : tête *Petrus*, `acl:relcl`
+    - *supra* : tête *qui*, `orphan`
+    - *qui supra : relative sans verbe, qui tête, supra orphan, le groupe acl:relcl*
+- `fix-05b` *locus supra dictus uenditur*
+    - *supra* : tête *dictus*, `advmod`
+    - *dictus* : tête *locus*, `acl`
+    - *supra dictus : le participe acl du nom, l'adverbe advmod du participe*
+
+### Supin
+
+[Supin](phaenomena/supinum.md#regle)
+
+#### SUP-1
+
+[SUP-1](phaenomena/supinum.md#regle) : Le supin est `VERB`, avec le trait `VerbForm=Sup` et un cas : `Case=Acc` en *-um*, `Case=Abl` en *-u*.
+
+- `sup-01` *salutatum uenit*
+    - *salutatum* : `VERB`, lemme *saluto*, traits `VerbForm=Sup|Case=Acc`
+    - *supin en -um après un verbe de mouvement : VERB VerbForm=Sup Case=Acc, advcl*
+- `sup-03` *facile dictu est*
+    - *dictu* : `VERB`, traits `VerbForm=Sup|Case=Abl`
+    - *supin en -u d'un adjectif d'évaluation : advcl de l'adjectif*
+
+#### SUP-2
+
+[SUP-2](phaenomena/supinum.md#regle) : Le supin en *-um* après un verbe de mouvement ou qui implique un mouvement (*eo*, *uenio*, *mitto*, *proficiscor*, *uoco*, *do*) est `advcl` de ce verbe : c'est une proposition finale.
+
+- `sup-01` *salutatum uenit*
+    - *salutatum* : tête *uenit*, `advcl`
+    - *supin en -um après un verbe de mouvement : VERB VerbForm=Sup Case=Acc, advcl*
+- `sup-02` *legatos mittunt auxilium rogatum*
+    - *auxilium* : tête *rogatum*, `obj`
+    - *rogatum* : tête *mittunt*, `advcl`
+    - *les compléments du supin dépendent de lui*
+
+#### SUP-3
+
+[SUP-3](phaenomena/supinum.md#regle) : Le supin en *-u* qui précise un adjectif ou une expression d'évaluation (*facilis*, *difficilis*, *mirabilis*, *incredibilis*, *dignus*, *horribilis*, *optimus*, *fas*, *nefas*, *opus est*) est `advcl` de cet adjectif ou de ce nom prédicat.
+
+- `sup-03` *facile dictu est*
+    - *dictu* : tête *facile*, `advcl`
+    - *supin en -u d'un adjectif d'évaluation : advcl de l'adjectif*
+
+#### SUP-4
+
+[SUP-4](phaenomena/supinum.md#regle) : Infinitif futur passif (*urbem captum iri*, *se occisum iri*) : *iri* est un `VERB` à l'infinitif, tête de la proposition, avec la relation de celle-ci (`ccomp` dans une infinitive, [ACI-1](phaenomena/accusativus-cum-infinitivo.md#regle)).
+
+- `sup-04` *puto urbem captum iri*
+    - *urbem* : tête *captum*, `obj`
+    - *captum* : tête *iri*, `advcl`
+    - *iri* : tête *puto*, `ccomp`, `VERB`, lemme *eo*
+    - *infinitif futur passif : iri tête VERB, le supin advcl de iri, l'accusatif obj du supin*
+
+#### SUP-5
+
+[SUP-5](phaenomena/supinum.md#regle) : Une forme en *-u* ou *-um* qui a un déterminant, un adjectif, une préposition, ou une fonction de nom (sujet, objet d'un verbe qui n'est pas de mouvement, complément du nom) est le nom verbal de la quatrième déclinaison, `NOUN` sous son propre lemme : *auditu* dans *auditu percipere*, *maior natu*, *in conspectum*, *intellectu* « par l'intelligence ».
+
+- `sup-05` *maior natu est*
+    - *natu* : `NOUN`, lemme *natus*
+    - *forme en -u à fonction de nom : NOUN sous son propre lemme*
+
+### Adverbes focalisants
+
+[Adverbes focalisants](phaenomena/focus.md#regle)
+
+#### FOC-1
+
+[FOC-1](phaenomena/focus.md#regle) : Les particules d'emphase sont `advmod:emph` et dépendent du mot qui est leur portée.
+
+*en attente de validation : notée à part, hors du taux de conformité.*
+
+- `foc-01` *etiam pueri uenerunt*
+    - *etiam* : tête *pueri*, `advmod:emph`
+    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)*
+- `foc-01b` *tantum tres uenerunt*
+    - *tantum* : tête *tres*, `advmod:emph`
+    - *particule exclusive tantum : advmod:emph (FOC-1, en attente)*
+
+#### FOC-2
+
+[FOC-2](phaenomena/focus.md#regle) : Catégories :
+
+- `fix-03d` *sicut et nos ita faciunt*
+    - *et* : `ADV`
+    - *sicut et : et « aussi » ADV advmod:emph du mot qui suit*
+- `foc-01` *etiam pueri uenerunt*
+    - *etiam* : `ADV`
+    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)*
+- `foc-02` *ego quoque uenio*
+    - *quoque* : tête *ego*, `advmod:emph`, `PART`
+    - *quoque PART, suit sa portée*
+
+#### FOC-3
+
+[FOC-3](phaenomena/focus.md#regle) : Portée et place.
+
+- `co-06a` *non solum Romae sed etiam Athenis*
+    - *etiam* : tête *Athenis*, `advmod:emph`
+    - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
+- `foc-01` *etiam pueri uenerunt*
+    - *etiam* : tête *pueri*, `advmod:emph`
+    - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1, en attente)*
+- `foc-01b` *tantum tres uenerunt*
+    - *tantum* : tête *tres*, `advmod:emph`
+    - *particule exclusive tantum : advmod:emph (FOC-1, en attente)*
+- `foc-02` *ego quoque uenio*
+    - *quoque* : tête *ego*, `advmod:emph`
+    - *quoque PART, suit sa portée*
+- `foc-03` *etiam si pluet, ueniam*
+    - *etiam* : tête *pluet*, `advmod:emph`
+    - *etiam si : la particule dépend du prédicat de la subordonnée*
+
+#### FOC-4
+
+[FOC-4](phaenomena/focus.md#regle) : Ne sont pas des particules d'emphase et gardent leur analyse ordinaire :
+
+- `neg-04a` *ne epistulam quidem misit*
+    - *quidem* : `discourse`, `PART`
+    - *ne… quidem : tous deux dépendent du mot mis en relief*
+- `foc-04a` *modo uenit*
+    - *modo* : tête *uenit*, `advmod:tmod`, `ADV`
+    - *modo « tout à l'heure » : advmod:tmod*
+- `foc-04b` *hoc modo fecit*
+    - *modo* : tête *fecit*, `obl`, `NOUN`, lemme *modus*
+    - *modo nom : NOUN obl*
+- `foc-04c` *ueniam modo liceat*
+    - *modo* : tête *liceat*, `mark`, `SCONJ`
+    - *modo « pourvu que » : SCONJ mark*
+- `foc-04d` *tantum pecuniae habet*
+    - *tantum* : `DET`, lemme *tantus*
+    - *tantum déterminant : DET*
+- `foc-04e` *maxime utilis est*
+    - *maxime* : tête *utilis*, `advmod`
+    - *maxime adverbe de degré : advmod*
+- `foc-04f` *modo ridet, modo flet*
+    - *modo* : tête *ridet*, `advmod:tmod`
+    - *modo* : tête *flet*, `advmod:tmod`
+    - *modo… modo : chacun advmod:tmod de son prédicat*
+
+#### FOC-5
+
+[FOC-5](phaenomena/focus.md#regle) : *non solum… sed etiam* et *non modo… sed etiam* : *solum*, *modo* et *etiam* sont `advmod:emph`, *non* est `advmod:neg`, et *sed* est `cc` ([CO-6](phaenomena/coordinatio.md#regle)).
+
+- `co-06a` *non solum Romae sed etiam Athenis*
+    - *non* : `advmod:neg`
+    - *solum* : `advmod:emph`
+    - *sed* : tête *Athenis*, `cc`
+    - *etiam* : tête *Athenis*, `advmod:emph`
+    - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
+
+### Lemmes et traits morphologiques
+
+[Lemmes et traits morphologiques](phaenomena/lemmata.md#regle)
+
+#### LEM-1
+
+[LEM-1](phaenomena/lemmata.md#regle) : Référence.
+
+- `lem-01` *iuuenis uenit Pompeium*
+    - *iuuenis* : lemme *juvenis*
+    - *uenit* : lemme *venio*
+    - *lemme : vedette sans quantités, v et j consonantiques, minuscule sauf nom propre*
+
+#### LEM-2
+
+[LEM-2](phaenomena/lemmata.md#regle) : Verbes :
+
+- `or-01a` *uenio, inquit, Romam*
+    - *inquit* : lemme *inquam*
+    - *inquit en incise : le discours dépend de lui en ccomp:reported ; inquit est la racine*
+
+#### LEM-3
+
+[LEM-3](phaenomena/lemmata.md#regle) : Noms :
+
+- `lem-03a` *Germani pugnant*
+    - *Germani* : lemme *Germanus*
+    - *peuple : lemme au singulier*
+- `lem-03b` *Didonem amauit Iulia*
+    - *Didonem* : lemme *Dido*
+    - *Iulia* : lemme *Julia*
+    - *nom propre grec : nominatif de sa propre déclinaison ; nom de femme : son propre lemme*
+
+#### LEM-4
+
+[LEM-4](phaenomena/lemmata.md#regle) : Adjectifs, pronoms et déterminants :
+
+- `ptc-03b` *occisus dictator pulcherrimum uidebatur facinus*
+    - *pulcherrimum* : lemme *pulcher*
+    - *participe dominant en fonction de sujet*
+- `cmp-05a` *Marcus magis idoneus est quam Gaius*
+    - *magis* : lemme *magnopere*
+    - *avec magis : le terme se rattache au mot que magis modifie*
+
+#### LEM-5
+
+[LEM-5](phaenomena/lemmata.md#regle) : Lemmes normalisés :
+
+- `co-02d` *nec uenit nec scripsit*
+    - *nec* : lemme *neque*
+    - *nec* : lemme *neque*
+    - *nec… nec : chaque nec est cc de son conjoint ; nec n'est pas découpé, lemme neque*
+- `co-03` *senatus ac populus Romanus decreuerunt*
+    - *ac* : lemme *atque*
+    - *atque reste un seul mot ; ac a pour lemme atque*
+- `ag-01` *a Caesare uicti sunt*
+    - *a* : lemme *ab*
+    - *a/ab + ablatif d'un passif désignant le sujet de l'actif : obl:agent*
+- `da-05a` *rogo te quid facias*
+    - *quid* : lemme *quis*
+    - *la chose est une interrogative indirecte : ccomp, la personne reste obj*
+- `rel-05b` *audio quae dicis*
+    - *quae* : lemme *qui*
+    - *relative autonome objet à l'indicatif : ccomp:relcl*
+- `lt-01f` *e castris eruperunt*
+    - *e* : lemme *ex*
+    - *ex urbe, e préposition : lemme ex*
+- `or-06a` *se Romam iturum esse*
+    - *se* : lemme *sui*
+    - *discours indirect libre : l'infinitif est racine, l'accusatif nsubj*
+
+#### LEM-6
+
+[LEM-6](phaenomena/lemmata.md#regle) : Découpage et formes spéciales :
+
+- `co-02a` *pugnant magnoque animo uincunt*
+    - *que* : lemme *que*, découpé dans *magnoque*
+    - *-que dépend de la tête du conjoint qu'il introduit, non de son hôte*
+- `pre-02b` *mecum uenit*
+    - *cum* : lemme *cum*, découpé dans *mecum*
+    - *mecum : mot multi-tokens, le pronom porte la relation, cum case (Post)*
+- `np-05` *M. Tullius dixit*
+    - *M.* : lemme *Marcus*
+    - *abréviation : forme écrite, lemme et traits du mot complet, Abbr=Yes*
+
+#### LEM-7
+
+[LEM-7](phaenomena/lemmata.md#regle) : Traits (FEATS).
+
+- `lem-07` *rosae florebant*
+    - *rosae* : traits `Case=Nom|Gender=Fem|Number=Plur`
+    - *florebant* : traits `Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act`
+    - *traits : inventaire et valeurs de LEM-7 ; temps et aspect selon LEM-8*
+
+#### LEM-8
+
+[LEM-8](phaenomena/lemmata.md#regle) : Temps et aspect :
+
+- `cop-03c` *facturus est*
+    - *facturus* : traits `VerbForm=Part|Voice=Act|Aspect=Prosp`
+    - *futur périphrastique actif : aux*
+- `ptc-02a` *Marcus flens abiit*
+    - *flens* : traits `VerbForm=Part|Voice=Act|Aspect=Imp`
+    - *participe prédicatif accordé au sujet exprimé : advcl:pred du verbe, non acl du nom*
+- `lem-07` *rosae florebant*
+    - *florebant* : traits `Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act`
+    - *traits : inventaire et valeurs de LEM-7 ; temps et aspect selon LEM-8*
+- `lem-08` *uenerat cum uenero*
+    - *uenerat* : traits `Aspect=Perf|Mood=Ind|Tense=Pqp|VerbForm=Fin`
+    - *uenero* : traits `Aspect=Perf|Mood=Ind|Tense=Fut|VerbForm=Fin`
+    - *plus-que-parfait et futur antérieur*
+
+#### LEM-9
+
+[LEM-9](phaenomena/lemmata.md#regle) : Les déponents ont `Voice=Pass` à toutes les formes de forme passive, et `Voice=Act` à leurs participes présent et futur et à leur gérondif.
+
+- `cop-03b` *Cicero locutus est*
+    - *locutus* : lemme *loquor*, traits `VerbForm=Part|Voice=Pass|Aspect=Perf`
+    - *parfait d'un déponent : aux, et non aux:pass*
+- `ptc-02b` *comminatus eiecit*
+    - *comminatus* : traits `VerbForm=Part|Voice=Pass`
+    - *participe prédicatif sans nom exprimé*
+- `lem-09` *sequens eum sequitur*
+    - *sequens* : lemme *sequor*, traits `VerbForm=Part|Voice=Act|Aspect=Imp`
+    - *sequitur* : lemme *sequor*, traits `Voice=Pass`
+    - *déponent : Voice=Pass aux formes passives, Voice=Act au participe présent ; lemme passif*
+
+### Propositions compléments de nom et d'adjectif
+
+[Propositions compléments de nom et d'adjectif](phaenomena/complementa.md#regle)
+
+#### CN-1
+
+[CN-1](phaenomena/complementa.md#regle) : Une proposition qui complète un nom est `acl` de ce nom, quel que soit son type.
+
+- `ut-03` *spem habebat ut hostes cederent*
+    - *cederent* : tête *spem*, `acl`
+    - *proposition en ut complément d'un nom : acl*
+- `ut-03b` *timor ne ueniret omnes tenebat*
+    - *ueniret* : tête *timor*, `acl`
+    - *proposition en ne complément d'un nom : acl*
+- `cn-01` *nuntius te quaestorem factum uenit*
+    - *te* : tête *factum*, `nsubj`
+    - *factum* : tête *nuntius*, `acl`
+    - *infinitive complément d'un nom : acl ; l'accusatif reste nsubj*
+
+#### CN-2
+
+[CN-2](phaenomena/complementa.md#regle) : Une proposition qui complète un adjectif dépend de lui :
+
+- `cn-02a` *paratus pugnare est*
+    - *pugnare* : tête *paratus*, `xcomp`
+    - *infinitif sans sujet propre d'un adjectif : xcomp*
+- `cn-02b` *dignus est ut laudetur*
+    - *laudetur* : tête *dignus*, `ccomp`
+    - *proposition avec subordonnant complément d'un adjectif : ccomp*
+
+#### CN-3
+
+[CN-3](phaenomena/complementa.md#regle) : Une relative sans antécédent qui complète un adjectif (*dignus qui imperet*, *indignos quos habeas*, *idoneus qui*) est `ccomp:relcl` de l'adjectif, selon [REL-2](phaenomena/relativa.md#regle).
+
+- `cn-03` *dignus est qui imperet*
+    - *qui* : tête *imperet*, `nsubj`
+    - *imperet* : tête *dignus*, `ccomp:relcl`
+    - *relative sans antécédent complément d'un adjectif : ccomp:relcl*
+
+#### CN-4
+
+[CN-4](phaenomena/complementa.md#regle) : Si le nom ou l'adjectif est le prédicat de *sum* (exprimé ou non) et que la proposition en est le sujet, la proposition est `csubj` du prédicat, et non `acl` ou `ccomp`.
+
+- `aci-01c` *necesse est te abire*
+    - *abire* : tête *necesse*, `csubj`
+    - *infinitive sujet de necesse est : csubj*
+- `cn-04` *tempus est abire*
+    - *abire* : tête *tempus*, `csubj`
+    - *nom prédicat de sum, proposition sujet : csubj*
+
+#### CN-5
+
+[CN-5](phaenomena/complementa.md#regle) : Une proposition qui complète un adverbe (*apte ad dicendum*, *satis ad uiuendum*) en dépend en `advcl`.
+
+- `cn-05` *satis ad uiuendum habet*
+    - *uiuendum* : tête *satis*, `advcl`
+    - *proposition qui complète un adverbe : advcl*
+
+### Souhaits, injonctions et voix moyenne
+
+[Souhaits, injonctions et voix moyenne](phaenomena/modus.md#regle)
+
+#### MOD-1
+
+[MOD-1](phaenomena/modus.md#regle) : *utinam* est `ADV` et dépend du prédicat de la proposition de souhait en `advmod`.
+
+- `mod-01a` *utinam ueniat*
+    - *utinam* : tête *ueniat*, `advmod`, `ADV`
+    - *ueniat* : racine
+    - *utinam : ADV advmod du prédicat, la proposition racine*
+- `mod-01b` *o si ueniat*
+    - *si* : tête *ueniat*, `mark`, `SCONJ`
+    - *ueniat* : racine
+    - *o si + subjonctif : si mark, la proposition reste racine*
+
+#### MOD-2
+
+[MOD-2](phaenomena/modus.md#regle) : *age*, *agite*, *agedum* devant un impératif ou un subjonctif d'exhortation sont `VERB` (lemme *ago*).
+
+- `voc-06b` *age, dic*
+    - *age* : tête *dic*, `discourse`, `VERB`, lemme *ago*
+    - *age devant un impératif : VERB discourse du verbe suivant*
+- `mod-02` *dic, sodes*
+    - *sodes* : tête *dic*, `discourse`, `ADV`, lemme *sodes*
+    - *sodes formule de politesse : ADV discourse (VOC-6 dit parataxis:reporting : conflit signalé)*
+
+#### MOD-3
+
+[MOD-3](phaenomena/modus.md#regle) : *fac*, *uide*, *caue*, *uelim*, *nolim*, *malim*, *uellem* + subjonctif sans subordonnant (*fac uenias*, *uelim scribas*, *uide sis*) : la proposition au subjonctif est `ccomp` du verbe de volonté ([NEG-9](phaenomena/negatio.md#regle) pour *caue*).
+
+- `neg-09b` *caue facias*
+    - *facias* : tête *caue*, `ccomp`
+    - *caue + subjonctif sans subordonnant : ccomp*
+- `mod-03a` *fac uenias*
+    - *uenias* : tête *fac*, `ccomp`
+    - *fac + subjonctif sans subordonnant : ccomp*
+- `mod-03b` *uelim scribas*
+    - *scribas* : tête *uelim*, `ccomp`
+
+#### MOD-4
+
+[MOD-4](phaenomena/modus.md#regle) : L'infinitif de narration et l'infinitive d'exclamation (*me miserum esse !*) restent racines ([ACI-5](phaenomena/accusativus-cum-infinitivo.md#regle)).
+
+- `sv-03b` *me miserum*
+    - *me* : racine
+    - *accusatif d'exclamation*
+- `aci-05` *hostes instare*
+    - *instare* : racine
+    - *infinitif de narration : racine, le sujet reste nsubj*
+
+#### MOD-5
+
+[MOD-5](phaenomena/modus.md#regle) : Voix moyenne et intransitivation (*lauor*, *uertor*, *moueor*, *feror* « se précipiter », *exerceor*, *delector*) : le verbe garde `Voice=Pass`, et son sujet est `nsubj:pass`, puisque la forme est passive ([LEM-9](phaenomena/lemmata.md#regle)).
+
+- `cop-03b` *Cicero locutus est*
+    - *Cicero* : tête *locutus*, `nsubj`
+    - *parfait d'un déponent : aux, et non aux:pass*
+- `imp-07a` *se torquet*
+    - *se* : tête *torquet*, `obj`
+    - *réfléchi objet : PRON obj, Reflex=Yes, lemme sui*
+- `mod-05a` *puer lauatur*
+    - *puer* : tête *lauatur*, `nsubj:pass`
+    - *lauatur* : traits `Voice=Pass`
+    - *voix moyenne : Voice=Pass, sujet nsubj:pass*
+- `mod-05b` *se mouet*
+    - *se* : tête *mouet*, `obj`
+    - *verbe actif + se : se obj*
+
+#### MOD-6
+
+[MOD-6](phaenomena/modus.md#regle) : Le subjonctif de souhait, d'exhortation, de délibération ou de possibilité dans une indépendante (*eamus*, *quid faciam ?*, *dicat aliquis*) n'a pas de structure propre.
+
+- `or-06b` *Caesar in Galliam reuerteretur*
+    - *reuerteretur* : racine, traits `Mood=Sub`
+    - *ordre au subjonctif dans le discours indirect : racine*
+- `mod-06` *eamus*
+    - *eamus* : racine, traits `Mood=Sub`
+    - *subjonctif d'exhortation : racine, Mood=Sub*
+
+### Ordre des mots, hyperbate et tmèse
+
+[Ordre des mots, hyperbate et tmèse](phaenomena/ordo.md#regle)
+
+#### ORD-1
+
+[ORD-1](phaenomena/ordo.md#regle) : La place d'un mot ne change jamais sa relation.
+
+- `gen-09` *Caesarem uidi*
+    - *Caesarem* : tête *uidi*, `obj`
+    - *l'objet mis en tête garde sa relation : la saillance n'est pas encodée*
+- `gen-09b` *uidi Caesarem*
+    - *Caesarem* : tête *uidi*, `obj`
+
+#### ORD-2
+
+[ORD-2](phaenomena/ordo.md#regle) : Hyperbate : un mot séparé de sa tête par d'autres mots dépend de sa tête grammaticale, quelle que soit la distance (*magnum* `amod` de *dolorem* dans *magnum nobis attulit dolorem*).
+
+- `ord-02` *magnum nobis attulit dolorem*
+    - *magnum* : tête *dolorem*, `amod`
+    - *hyperbate : le mot dépend de sa tête grammaticale, arbre non projectif*
+
+#### ORD-3
+
+[ORD-3](phaenomena/ordo.md#regle) : Conjoint disjoint (*Gallos uicit et Belgas*) : le second conjoint dépend du premier en `conj`, et la conjonction du second conjoint en `cc` ([CO-1](phaenomena/coordinatio.md#regle), [CO-2](phaenomena/coordinatio.md#regle)), même si le verbe les sépare.
+
+- `ord-03` *Gallos uicit et Belgas*
+    - *et* : tête *Belgas*, `cc`
+    - *Belgas* : tête *Gallos*, `conj`
+    - *conjoint disjoint : conj du premier conjoint, cc du second*
+
+#### ORD-4
+
+[ORD-4](phaenomena/ordo.md#regle) : Tmèse d'un verbe composé (*collo dare bracchia circum*, *inter enim iecta est*, *de me hortatur*) : on segmente selon le texte.
+
+- `ord-04` *inter enim iecta est*
+    - *inter* : tête *iecta*, `advmod`, `ADV`, lemme *inter*
+    - *iecta* : lemme *jacio*
+    - *tmèse : le préverbe isolé ADV advmod, lemmatisé sous sa forme ; le verbe garde le lemme de sa forme*
+- `ord-04b` *per mihi gratum est*
+    - *per* : tête *gratum*, `advmod`, `ADV`, lemme *per*
+    - *per intensif séparé : ADV advmod de l'adjectif*
+
+#### ORD-5
+
+[ORD-5](phaenomena/ordo.md#regle) : *-cumque*, *-libet* et *-uis* séparés de leur pronom ou adverbe (*quae me cumque*, *qua te libet*) sont `PART`, lemmatisés *cumque*, *libet*, *uis*, et dépendent du pronom ou de l'adverbe en `fixed`.
+
+- `ord-05` *quae me cumque uocant*
+    - *cumque* : tête *quae*, `fixed`, `PART`, lemme *cumque*
+    - *-cumque séparé : PART fixed du pronom, seule exception à la contiguïté*
+
+#### ORD-6
+
+[ORD-6](phaenomena/ordo.md#regle) : Les enclitiques de deuxième position (*-que*, *-ue*, *-ne*, *enim*, *autem*, *uero*, *quidem*) dépendent selon leur fonction, et non de leur hôte : [CO-2](phaenomena/coordinatio.md#regle), [INT-2](phaenomena/interrogatio.md#regle), [PAR-3](phaenomena/particulae.md#regle), [FOC-4](phaenomena/focus.md#regle).
+
+- `int-02b` *tune uenis?*
+    - *ne* : tête *uenis*, `discourse`
+    - *-ne sur un mot qui n'est pas le prédicat : il dépend du prédicat*
+- `par-03a` *cum autem uenisset, abiit*
+    - *autem* : tête *abiit*, `discourse`
+    - *connecteur dans une subordonnée initiale : il dépend du prédicat principal*
+
+### Lemmatisation · Adjectifs et participes
+
+[Lemmatisation · Adjectifs et participes](lemmatisatio/adiectiua.md#regles)
+
+#### LJ-1
+
+[LJ-1](lemmatisatio/adiectiua.md#regles) : Forme de citation
+
+- `sub-03c` *ceteri fugerunt*
+    - *ceteri* : lemme *ceterus*
+    - *ceteri : lemme ceterus*
+- `det-01g` *plerique fugerunt*
+    - *plerique* : lemme *plerusque*
+    - *plerique : DET ; lemme plerusque selon LJ-1, alors que la liste de DET-1 cite plerique*
+
+#### LJ-2
+
+[LJ-2](lemmatisatio/adiectiua.md#regles) : Adjectifs pluriels
+
+- `num-06a` *singulos agros dedit*
+    - *singulos* : lemme *singuli*
+    - *distributif : ADJ NumType=Dist, amod*
+
+#### LJ-3
+
+[LJ-3](lemmatisatio/adiectiua.md#regles) : Degrés
+
+- `ptc-03b` *occisus dictator pulcherrimum uidebatur facinus*
+    - *pulcherrimum* : lemme *pulcher*
+    - *participe dominant en fonction de sujet*
+- `cmp-02a` *hic est melior quam ille*
+    - *melior* : lemme *bonus*
+    - *second terme nominal sans verbe : obl:cmp, quam mark du terme*
+- `cmp-03a` *maior est quam putabam*
+    - *maior* : lemme *magnus*
+    - *second terme avec verbe : advcl:cmp*
+- `nom-01b` *uir magni ingenii et summa uirtute*
+    - *summa* : lemme *superus*
+    - *génitif de qualité et ablatif de qualité : nmod*
+
+#### LJ-4
+
+[LJ-4](lemmatisatio/adiectiua.md#regles) : Adjectifs dérivés
+
+- `lj-04` *aureus anulus*
+    - *aureus* : lemme *aureus*
+    - *adjectif dérivé : son propre lemme ; féminin substantivé ⇒ masculin*
+- `lj-04b` *humana curat*
+    - *humana* : lemme *humanus*
+
+#### LJ-5
+
+[LJ-5](lemmatisatio/adiectiua.md#regles) : Participes lexicalisés
+
+- `ptc-05` *uir doctus*
+    - *doctus* : `ADJ`, lemme *doctus*
+    - *participe lexicalisé à article d'adjectif, employé dans ce sens : ADJ sous son propre lemme*
+
+#### LJ-6
+
+[LJ-6](lemmatisatio/adiectiua.md#regles) : Adjectifs substantivés
+
+- `lj-06` *maiores dixerunt*
+    - *maiores* : `NOUN`, lemme *majores*
+    - *maiores « ancêtres » : NOUN majores*
+- `lj-06b` *maiores sunt*
+    - *maiores* : `ADJ`, lemme *magnus*
+    - *maiores « plus grands » : magnus*
+
+#### LJ-7
+
+[LJ-7](lemmatisatio/adiectiua.md#regles) : Adjectifs de nom propre
+
+- `ld-06` *populus Romanus uincit*
+    - *Romanus* : `ADJ`, lemme *Romanus*
+    - *adjectif tiré d'un nom propre : son lemme, distinct du nom de lieu*
+- `lj-07` *Graeci uenerunt Tulliana*
+    - *Graeci* : lemme *Graecus*
+    - *Tulliana* : lemme *Tullianus*
+    - *adjectif de nom propre employé comme nom : majuscule, son lemme*
+
+#### LJ-8
+
+[LJ-8](lemmatisatio/adiectiua.md#regles) : Adjectifs pronominaux
+
+- `lj-08` *totius urbis*
+    - *totius* : lemme *totus*
+    - *adjectifs pronominaux : masculin singulier*
+- `lj-08b` *nullius rei*
+    - *nullius* : lemme *nullus*
+
+### Lemmatisation · Adverbes
+
+[Lemmatisation · Adverbes](lemmatisatio/aduerbia.md#regles)
+
+#### LA-1
+
+[LA-1](lemmatisatio/aduerbia.md#regles) : Forme de citation
+
+- `lt-03c` *cotidie legit*
+    - *cotidie* : lemme *cottidie*
+    - *cotidie : lemme cottidie*
+
+#### LA-2
+
+[LA-2](lemmatisatio/aduerbia.md#regles) : Adverbes dérivés
+
+- `ld-03` *certe punit seuerissime*
+    - *certe* : lemme *certe*
+    - *adverbe dérivé et ses degrés : lemme de l'adverbe au positif*
+
+#### LA-3
+
+[LA-3](lemmatisatio/aduerbia.md#regles) : Cas figés pris comme adverbes
+
+- `cmp-06b` *paulo ante uenit*
+    - *paulo* : lemme *paulo*
+    - *paulo ante : ante adverbe de temps, paulo obl de ante*
+- `fix-03c` *una cum amicis uenit*
+    - *una* : lemme *una*
+    - *una cum : una ADV advmod du nom régi par cum*
+- `foc-01b` *tantum tres uenerunt*
+    - *tantum* : lemme *tantum*
+    - *particule exclusive tantum : advmod:emph (FOC-1, en attente)*
+
+#### LA-4
+
+[LA-4](lemmatisatio/aduerbia.md#regles) : Degrés des adverbes
+
+- `co-08b` *magis magisque crescit*
+    - *magis* : lemme *magnopere*
+    - *répétition avec coordonnant : coordination ordinaire*
+- `cmp-02b` *libentius Romae quam in agris uiuit*
+    - *libentius* : lemme *libenter*
+    - *second terme prépositionnel sans verbe : obl:cmp, pas d'orphan*
+- `cmp-03b` *plus Caesar Gallis quam Pompeius Hispanis credebat*
+    - *plus* : lemme *multum*
+    - *second terme sans verbe à deux constituants : advcl:cmp, premier reste promu, l'autre orphan*
+- `cmp-05a` *Marcus magis idoneus est quam Gaius*
+    - *magis* : lemme *magnopere*
+    - *avec magis : le terme se rattache au mot que magis modifie*
+- `foc-04e` *maxime utilis est*
+    - *maxime* : lemme *magnopere*
+    - *maxime adverbe de degré : advmod*
+
+#### LA-5
+
+[LA-5](lemmatisatio/aduerbia.md#regles) : Adverbe ou préposition
+
+- `pre-04a` *ante lucem surrexit*
+    - *ante* : lemme *ante*
+    - *ante qui régit un cas : ADP case*
+- `pre-04b` *post uenit*
+    - *post* : lemme *post*
+    - *post sans régime au sens de temps : ADV advmod:tmod, même lemme*
+
+#### LA-6
+
+[LA-6](lemmatisatio/aduerbia.md#regles) : Adverbes interrogatifs et relatifs
+
+- `int-01d` *quare fugis?*
+    - *quare* : lemme *quare*
+    - *quare : adverbe simple, non découpé*
+
+#### LA-7
+
+[LA-7](lemmatisatio/aduerbia.md#regles) : Adverbes de négation et d'affirmation
+
+- `la-07` *haud scio immo quidem uidi*
+    - *haud* : lemme *haud*
+    - *immo* : `ADV`, lemme *immo*
+    - *quidem* : `PART`, lemme *quidem*
+    - *adverbes de négation et d'affirmation*
+
+### Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif
+
+[Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif](lemmatisatio/extra.md#regles)
+
+#### LE-1
+
+[LE-1](lemmatisatio/extra.md#regles) : Écriture grecque
+
+- `le-01` *dicitur λόγος*
+    - *λόγος* : `X`, lemme *λόγος*, traits `Foreign=Yes`
+    - *mot en alphabet grec : forme pour lemme, X, Foreign=Yes*
+- `le-01b` *theos dicitur*
+    - *theos* : `X`, lemme *theos*, traits `Foreign=Yes`
+    - *mot grec translittéré absent du Vocabularium : forme du texte, X, Foreign=Yes*
+
+#### LE-2
+
+[LE-2](lemmatisatio/extra.md#regles) : Autres langues
+
+- `le-02` *ly homo currit*
+    - *ly* : `DET`, lemme *ly*, traits `Foreign=Yes`
+    - *ly scolastique : DET, lemme ly, Foreign=Yes*
+
+#### LE-3
+
+[LE-3](lemmatisatio/extra.md#regles) : Abréviations
+
+- `np-05` *M. Tullius dixit*
+    - *M.* : lemme *Marcus*, traits `Abbr=Yes`
+    - *abréviation : forme écrite, lemme et traits du mot complet, Abbr=Yes*
+
+#### LE-4
+
+[LE-4](lemmatisatio/extra.md#regles) : Abréviations des manuscrits
+
+- `le-04` *dni gratia*
+    - *dni* : lemme *dominus*, traits `Abbr=Yes`
+    - *abréviation des manuscrits : lemme du mot complet, Abbr=Yes*
+
+#### LE-5
+
+[LE-5](lemmatisatio/extra.md#regles) : Latin tardif et médiéval : formes nouvelles de mots classiques
+
+- `lg-07` *da michi panem*
+    - *michi* : lemme *ego*
+    - *graphie médiévale ch / h*
+- `le-05` *ipsus uenit nichil dixit*
+    - *ipsus* : lemme *ipse*
+    - *nichil* : lemme *nihil*
+    - *forme tardive d'un mot classique : lemme classique*
+
+#### LE-6
+
+[LE-6](lemmatisatio/extra.md#regles) : Mots nouveaux
+
+- `lx-08` *quidditas quaeritur*
+    - *quidditas* : lemme *quidditas*, MISC `Doute=lemme_hors_vocabularium`
+    - *mot nouveau hors Vocabularium : forme de citation reconstruite, Doute=lemme_hors_vocabularium*
+- `lx-08b` *scabini iudicant*
+    - *scabini* : lemme *scabinus*, MISC `Doute=lemme_hors_vocabularium`
+    - *nom au pluriel ramené au nominatif singulier reconstruit*
+
+#### LE-7
+
+[LE-7](lemmatisatio/extra.md#regles) : Du Cange
+
+*non sondable par une phrase isolée* : recherche dans le Du Cange, base locale.
+
+#### LE-8
+
+[LE-8](lemmatisatio/extra.md#regles) : Mot illisible ou lacune
+
+- `ex-08` *Caesar [...]us [--] uenit*
+    - *[...]us* : `X`, lemme *_*, MISC `Doute=lacune`
+    - *mot mutilé : X en dep du prédicat ; signe de lacune PUNCT punct*
+
+### Lemmatisation · Graphie
+
+[Lemmatisation · Graphie](lemmatisatio/graphia.md#regles)
+
+#### LG-1
+
+[LG-1](lemmatisatio/graphia.md#regles) : Ordre
+
+- `lg-01` *expectat*
+    - *expectat* : lemme *exspecto*
+    - *graphie hors Vocabularium ramenée à la vedette par une équivalence (exs- / ex-)*
+
+#### LG-2
+
+[LG-2](lemmatisatio/graphia.md#regles) : u/v, i/j
+
+- `aci-02c` *uolo abire*
+    - *uolo* : lemme *volo*
+    - *uolo sans accusatif : xcomp*
+- `aci-03a` *iubet eos castra munire*
+    - *iubet* : lemme *jubeo*
+    - *iubeo + accusatif + infinitif actif : obj + xcomp*
+- `obq-01c` *iniuriarum obliuiscitur*
+    - *iniuriarum* : lemme *injuria*
+    - *génitif exigé : obl:arg*
+- `np-01` *Gaius Iulius Caesar uenit*
+    - *Iulius* : lemme *Julius*
+    - *nom propre composé : premier mot tête, les suivants flat:name, tous PROPN*
+- `lem-01` *iuuenis uenit Pompeium*
+    - *iuuenis* : lemme *juvenis*
+    - *lemme : vedette sans quantités, v et j consonantiques, minuscule sauf nom propre*
+- `lx-08b` *scabini iudicant*
+    - *iudicant* : lemme *judico*
+    - *nom au pluriel ramené au nominatif singulier reconstruit*
+
+#### LG-3
+
+[LG-3](lemmatisatio/graphia.md#regles) : Préfixes
+
+- `ex-05` *Caesar (nec quisquam alius affuit) uicit*
+    - *affuit* : lemme *adsum*
+    - *parenthèse : parataxis du prédicat hôte ; parenthèses appariées sur la tête de la parenthèse*
+- `ord-02` *magnum nobis attulit dolorem*
+    - *attulit* : lemme *affero*
+    - *hyperbate : le mot dépend de sa tête grammaticale, arbre non projectif*
+- `lv-10` *adficit*
+    - *adficit* : lemme *afficio*
+    - *verbe composé : son propre lemme, préfixe dans la graphie de la vedette*
+- `lv-10b` *conlocat*
+    - *conlocat* : lemme *colloco*
+
+#### LG-4
+
+[LG-4](lemmatisatio/graphia.md#regles) : *exs-* / *ex-*
+
+- `lg-01` *expectat*
+    - *expectat* : lemme *exspecto*
+    - *graphie hors Vocabularium ramenée à la vedette par une équivalence (exs- / ex-)*
+- `lg-04b` *exul errat*
+    - *exul* : lemme *exsul*
+
+#### LG-5
+
+[LG-5](lemmatisatio/graphia.md#regles) : Voyelles
+
+- `lg-05` *celum intelligo*
+    - *celum* : lemme *caelum*
+    - *intelligo* : lemme *intellego*
+    - *e pour ae, i pour e : vedette du Vocabularium*
+- `lg-05b` *pena manet*
+    - *pena* : lemme *poena*
+    - *oe / e*
+
+#### LG-6
+
+[LG-6](lemmatisatio/graphia.md#regles) : Consonnes
+
+- `lg-06` *litera legit nuncius*
+    - *litera* : lemme *littera*
+    - *nuncius* : lemme *nuntius*
+    - *consonne simple / double ; ci / ti*
+
+#### LG-7
+
+[LG-7](lemmatisatio/graphia.md#regles) : Graphies médiévales systématiques
+
+- `lg-05` *celum intelligo*
+    - *celum* : lemme *caelum*
+    - *e pour ae, i pour e : vedette du Vocabularium*
+- `lg-07` *da michi panem*
+    - *michi* : lemme *ego*
+    - *graphie médiévale ch / h*
+- `le-05` *ipsus uenit nichil dixit*
+    - *nichil* : lemme *nihil*
+    - *forme tardive d'un mot classique : lemme classique*
+
+#### LG-8
+
+[LG-8](lemmatisatio/graphia.md#regles) : Casse et diacritiques
+
+- `lg-08` *Puer uenít*
+    - *Puer* : lemme *puer*
+    - *uenít* : lemme *venio*
+    - *majuscule d'initiale de phrase et diacritiques ignorés*
+
+#### LG-9
+
+[LG-9](lemmatisatio/graphia.md#regles) : Fautes du texte
+
+- `lg-09` *Caesar uenti*
+    - *uenti* : lemme *venio*, traits `Typo=Yes`, MISC `CorrectForm=uenit`
+    - *faute évidente de l'édition : lemme du mot juste, Typo=Yes, CorrectForm=*
+
+#### LG-10
+
+[LG-10](lemmatisatio/graphia.md#regles) : Graphies qui sont des mots distincts
+
+- `lg-10` *conditio urbis antiqua est*
+    - *conditio* : lemme *conditio*
+    - *deux graphies que le Vocabularium distingue restent deux lemmes*
+- `lg-10b` *condicio dura est*
+    - *condicio* : lemme *condicio*
+- `lg-10c` *ora patet*
+    - *ora* : lemme *ora*
+    - *ora « rivage » ≠ hora*
+
+### Lemmatisation · Homonymes
+
+[Lemmatisation · Homonymes](lemmatisatio/homonyma.md#regles)
+
+#### LH-1
+
+[LH-1](lemmatisatio/homonyma.md#regles) : Même lemme, identifiant distinct
+
+- `lg-10c` *ora patet*
+    - *ora* : lemme *ora*
+    - *ora « rivage » ≠ hora*
+- `lh-01` *cum amico uenit*
+    - *cum* : lemme *cum*
+    - *homonymes : LEMMA sans numéro, cum préposition et cum conjonction ont le même lemme*
+- `lh-01b` *cum uenisset, discessit*
+    - *cum* : lemme *cum*
+
+#### LH-2
+
+[LH-2](lemmatisatio/homonyma.md#regles) : Catégorie
+
+- `lh-02` *labitur*
+    - *labitur* : `VERB`, lemme *labor*
+    - *labor verbe / labor nom : la catégorie départage*
+- `lh-02b` *labor uincit*
+    - *labor* : `NOUN`, lemme *labor*
+
+#### LH-3
+
+[LH-3](lemmatisatio/homonyma.md#regles) : Flexion
+
+- `lh-03` *ossa iacent*
+    - *ossa* : lemme *os*
+    - *la flexion départage : ossa ⇒ os, ossis ; ore ⇒ os, oris*
+- `lh-03b` *ore loquitur*
+    - *ore* : lemme *os*
+
+#### LH-4
+
+[LH-4](lemmatisatio/homonyma.md#regles) : Sens
+
+- `lh-04` *puer malum edit*
+    - *malum* : `NOUN`, lemme *malum*
+    - *le sens départage malum « pomme » et malum « mal » ; même LEMMA*
+
+#### LH-5
+
+[LH-5](lemmatisatio/homonyma.md#regles) : Gloses
+
+*non sondable par une phrase isolée* : procédure de lecture des gloses.
+
+#### LH-6
+
+[LH-6](lemmatisatio/homonyma.md#regles) : Indécidable
+
+- `lh-06` *legat*
+    - *legat* : lemme *lego*, MISC `Doute=homonyme`
+    - *fragment indécidable : homonyme de plus bas numéro, Doute=homonyme*
+- `amb-05` *populum*
+    - *populum* : lemme *populus*, MISC `Lemme=L055271|Doute=homonyme`
+    - *fragment : sens indécidable, pas d'alternative ; plus bas numéro et Doute=homonyme*
+
+### Lemmatisation · Prépositions, conjonctions, particules, interjections
+
+[Lemmatisation · Prépositions, conjonctions, particules, interjections](lemmatisatio/inuariabilia.md#regles)
+
+#### LI-1
+
+[LI-1](lemmatisatio/inuariabilia.md#regles) : Forme de citation
+
+- `li-01` *apud Caesarem cenat*
+    - *apud* : lemme *apud*
+    - *mot invariable : sa forme pour lemme*
+
+#### LI-2
+
+[LI-2](lemmatisatio/inuariabilia.md#regles) : Doublets
+
+- `li-02` *abs te uenit ac abiit*
+    - *abs* : lemme *ab*
+    - *ac* : lemme *atque*
+    - *doublets : un seul lemme*
+- `li-02b` *nil dixit nec uenit*
+    - *nil* : lemme *nihil*
+    - *nec* : lemme *neque*
+- `li-02c` *uti ante dixi*
+    - *uti* : lemme *ut*
+
+#### LI-3
+
+[LI-3](lemmatisatio/inuariabilia.md#regles) : Homonymes invariables
+
+- `lh-01` *cum amico uenit*
+    - *cum* : `ADP`, lemme *cum*
+    - *homonymes : LEMMA sans numéro, cum préposition et cum conjonction ont le même lemme*
+- `lh-01b` *cum uenisset, discessit*
+    - *cum* : `SCONJ`, lemme *cum*
+- `li-03` *nae stultus es*
+    - *nae* : lemme *ne*
+    - *nae « certes » ⇒ ne*
+
+#### LI-4
+
+[LI-4](lemmatisatio/inuariabilia.md#regles) : Coordonnants et connecteurs composés
+
+- `par-02c` *itaque abiit*
+    - *itaque* : lemme *itaque*
+    - *itaque : PART discourse, un seul mot, lemme itaque*
+- `foc-02` *ego quoque uenio*
+    - *quoque* : lemme *quoque*
+    - *quoque PART, suit sa portée*
+
+#### LI-5
+
+[LI-5](lemmatisatio/inuariabilia.md#regles) : Prépositions
+
+- `li-01` *apud Caesarem cenat*
+    - *apud* : lemme *apud*
+    - *mot invariable : sa forme pour lemme*
+- `li-05` *aduersum hostes pugnat*
+    - *aduersum* : lemme *adversus*
+    - *adversum ⇒ adversus*
+
+#### LI-6
+
+[LI-6](lemmatisatio/inuariabilia.md#regles) : Interjections
+
+- `voc-03` *heu quid agam?*
+    - *heu* : lemme *heu*
+    - *interjection : INTJ discourse du prédicat (VOC-3, en attente)*
+- `voc-05` *uae uictis*
+    - *uae* : lemme *vae*
+    - *uae + datif : l'interjection racine, le datif obl*
+
+### Lemmatisation · Nombres
+
+[Lemmatisation · Nombres](lemmatisatio/numeralia.md#regles)
+
+#### LN-1
+
+[LN-1](lemmatisatio/numeralia.md#regles) : Cardinaux
+
+- `num-01a` *tres milites uenerunt*
+    - *tres* : lemme *tres*
+    - *cardinal avec un nom : NUM nummod*
+- `num-02a` *duo milia passuum abest*
+    - *milia* : lemme *mille*
+    - *milia : NUM tête, le multiplicateur nummod, la chose comptée nmod*
+
+#### LN-2
+
+[LN-2](lemmatisatio/numeralia.md#regles) : Ordinaux
+
+- `num-04a` *primus dies uenit*
+    - *primus* : lemme *primus*
+    - *ordinal : ADJ NumType=Ord, amod*
+
+#### LN-3
+
+[LN-3](lemmatisatio/numeralia.md#regles) : Distributifs
+
+- `num-06a` *singulos agros dedit*
+    - *singulos* : lemme *singuli*
+    - *distributif : ADJ NumType=Dist, amod*
+
+#### LN-4
+
+[LN-4](lemmatisatio/numeralia.md#regles) : Adverbes multiplicatifs
+
+- `num-06b` *bis uenit*
+    - *bis* : lemme *bis*
+    - *adverbe multiplicatif : ADV NumType=Mult, advmod*
+
+#### LN-5
+
+[LN-5](lemmatisatio/numeralia.md#regles) : Chiffres
+
+- `num-05a` *legio X uenit*
+    - *X* : lemme *X*, traits `NumForm=Roman|NumType=Ord`, MISC `NumValue=10`
+    - *chiffre romain ordinal : NUM amod, NumType=Ord, NumForm=Roman, valeur en MISC*
+
+#### LN-6
+
+[LN-6](lemmatisatio/numeralia.md#regles) : Composés
+
+- `num-03a` *uiginti tres naues uenerunt*
+    - *uiginti* : lemme *viginti*
+    - *nombre composé sans conjonction : premier mot tête, les suivants flat*
+
+#### LN-7
+
+[LN-7](lemmatisatio/numeralia.md#regles) : Fractions et nombres nominaux
+
+- `ln-07` *dimidium dedit trientem*
+    - *dimidium* : `NOUN`, lemme *dimidium*
+    - *trientem* : `NOUN`, lemme *triens*
+    - *fractions : noms, lemme du Vocabularium*
+
+### Lemmatisation · Principes et procédure
+
+[Lemmatisation · Principes et procédure](lemmatisatio/principia.md#regles)
+
+#### LX-1
+
+[LX-1](lemmatisatio/principia.md#regles) : Référence
+
+*non sondable par une phrase isolée* : choix du lexique de référence.
+
+#### LX-2
+
+[LX-2](lemmatisatio/principia.md#regles) : Priorité
+
+*non sondable par une phrase isolée* : ordre d'application des règles de lemmatisation.
+
+#### LX-3
+
+[LX-3](lemmatisatio/principia.md#regles) : Graphie du lemme
+
+- `lem-01` *iuuenis uenit Pompeium*
+    - *iuuenis* : lemme *juvenis*
+    - *Pompeium* : lemme *Pompeius*
+    - *lemme : vedette sans quantités, v et j consonantiques, minuscule sauf nom propre*
+
+#### LX-4
+
+[LX-4](lemmatisatio/principia.md#regles) : Recherche
+
+*non sondable par une phrase isolée* : procédure de recherche dans le Vocabularium.
+
+#### LX-5
+
+[LX-5](lemmatisatio/principia.md#regles) : Choix entre candidats
+
+*non sondable par une phrase isolée* : procédure de choix entre candidats.
+
+#### LX-6
+
+[LX-6](lemmatisatio/principia.md#regles) : Un mot, une entrée
+
+- `lx-06` *tulit*
+    - *tulit* : lemme *fero*
+    - *un paradigme, un lemme : formes supplétives, archaïques, syncopées*
+- `lx-06c` *amasti*
+    - *amasti* : lemme *amo*
+- `lx-06b` *utinam saluos siet*
+    - *siet* : lemme *sum*
+    - *forme archaïque de sum*
+
+#### LX-7
+
+[LX-7](lemmatisatio/principia.md#regles) : Lemme et catégorie
+
+- `or-01c` *ueni, ait*
+    - *ait* : `VERB`, lemme *aio*
+    - *verbe de parole après le discours*
+
+#### LX-8
+
+[LX-8](lemmatisatio/principia.md#regles) : Mots hors lexique
+
+- `lx-08` *quidditas quaeritur*
+    - *quidditas* : lemme *quidditas*, MISC `Doute=lemme_hors_vocabularium`
+    - *mot nouveau hors Vocabularium : forme de citation reconstruite, Doute=lemme_hors_vocabularium*
+- `lx-08b` *scabini iudicant*
+    - *scabini* : lemme *scabinus*, MISC `Doute=lemme_hors_vocabularium`
+    - *nom au pluriel ramené au nominatif singulier reconstruit*
+
+#### LX-9
+
+[LX-9](lemmatisatio/principia.md#regles) : Unicité
+
+*non sondable par une phrase isolée* : exigence d'unicité, mesurée par la cohérence des sondes de lemme.
+
+### Lemmatisation · Pronoms et déterminants
+
+[Lemmatisation · Pronoms et déterminants](lemmatisatio/pronomina.md#regles)
+
+#### LP-1
+
+[LP-1](lemmatisatio/pronomina.md#regles) : Forme de citation
+
+- `lp-01` *neminem uidi*
+    - *neminem* : lemme *nemo*
+    - *pronom fléchi : masculin nominatif singulier*
+
+#### LP-2
+
+[LP-2](lemmatisatio/pronomina.md#regles) : Pronoms personnels et réfléchi
+
+- `imp-07c` *sibi placet*
+    - *sibi* : lemme *sui*
+    - *sibi datif exigé : obl:arg*
+- `fix-03d` *sicut et nos ita faciunt*
+    - *nos* : lemme *nos*
+    - *sicut et : et « aussi » ADV advmod:emph du mot qui suit*
+
+#### LP-3
+
+[LP-3](lemmatisatio/pronomina.md#regles) : Possessifs
+
+- `pos-04` *suos laudat*
+    - *suos* : lemme *suus*
+    - *possessif employé seul : garde suus et DET, relation de sa fonction*
+
+#### LP-4
+
+[LP-4](lemmatisatio/pronomina.md#regles) : Démonstratifs, anaphoriques, identité
+
+- `le-05` *ipsus uenit nichil dixit*
+    - *ipsus* : lemme *ipse*
+    - *forme tardive d'un mot classique : lemme classique*
+- `lp-04` *huiusce rei*
+    - *huiusce* : lemme *hic*
+    - *particule -ce : lemme du démonstratif ; tot indéclinable*
+- `lp-04b` *tot homines*
+    - *tot* : lemme *tot*
+
+#### LP-5
+
+[LP-5](lemmatisatio/pronomina.md#regles) : Relatifs, interrogatifs, indéfinis : pronom ou déterminant
+
+- `det-01h` *cuique homini aliqua uirtus est*
+    - *aliqua* : lemme *aliqui*
+    - *quisque et aliqui accordés : DET ; datif de possession prédicat*
+- `det-02c` *aliquis uenit*
+    - *aliquis* : `PRON`, lemme *aliquis*
+    - *aliquis employé seul : PRON*
+
+#### LP-6
+
+[LP-6](lemmatisatio/pronomina.md#regles) : Formes archaïques et tardives
+
+- `det-02` *ego nemini quicquam credo*
+    - *quicquam* : lemme *quisquam*
+    - *pronoms : PRON*
+
+#### LP-7
+
+[LP-7](lemmatisatio/pronomina.md#regles) : Quantifieurs
+
+- `sub-03c` *ceteri fugerunt*
+    - *ceteri* : lemme *ceterus*
+    - *ceteri : lemme ceterus*
+
+#### LP-8
+
+[LP-8](lemmatisatio/pronomina.md#regles) : Négatifs
+
+- `det-02` *ego nemini quicquam credo*
+    - *nemini* : lemme *nemo*
+    - *pronoms : PRON*
+- `fix-01b` *nihilo minus uenit*
+    - *nihilo* : lemme *nihilum*
+    - *nihilo minus en deux mots : fixed*
+
+### Lemmatisation · Noms propres
+
+[Lemmatisation · Noms propres](lemmatisatio/propria.md#regles)
+
+#### LR-1
+
+[LR-1](lemmatisatio/propria.md#regles) : Graphie
+
+- `np-01` *Gaius Iulius Caesar uenit*
+    - *Caesar* : lemme *Caesar*
+    - *nom propre composé : premier mot tête, les suivants flat:name, tous PROPN*
+- `lem-01` *iuuenis uenit Pompeium*
+    - *Pompeium* : lemme *Pompeius*
+    - *lemme : vedette sans quantités, v et j consonantiques, minuscule sauf nom propre*
+
+#### LR-2
+
+[LR-2](lemmatisatio/propria.md#regles) : Forme de citation
+
+- `ag-04a` *Ioue natus*
+    - *Ioue* : lemme *Juppiter*
+    - *origine après natus : obl*
+- `lem-03b` *Didonem amauit Iulia*
+    - *Didonem* : lemme *Dido*
+    - *Iulia* : lemme *Julia*
+    - *nom propre grec : nominatif de sa propre déclinaison ; nom de femme : son propre lemme*
+
+#### LR-3
+
+[LR-3](lemmatisatio/propria.md#regles) : Peuples, habitants, adjectifs de nom propre
+
+- `lem-03a` *Germani pugnant*
+    - *Germani* : lemme *Germanus*
+    - *peuple : lemme au singulier*
+
+#### LR-4
+
+[LR-4](lemmatisatio/propria.md#regles) : Noms composés de plusieurs mots
+
+- `np-01` *Gaius Iulius Caesar uenit*
+    - *Gaius* : lemme *Gaius*
+    - *Iulius* : lemme *Julius*
+    - *nom propre composé : premier mot tête, les suivants flat:name, tous PROPN*
+
+#### LR-5
+
+[LR-5](lemmatisatio/propria.md#regles) : Noms bibliques et hébreux
+
+- `lr-05` *Iesus intrauit Hierusalem*
+    - *Iesus* : lemme *Iesus*
+    - *Hierusalem* : lemme *Hierusalem*
+    - *noms bibliques : vedette du Vocabularium ; indéclinable garde sa forme*
+- `lr-05b` *rex Israel*
+    - *Israel* : lemme *Israel*
+    - *nom hébreu indéclinable : sa forme pour lemme*
+
+#### LR-6
+
+[LR-6](lemmatisatio/propria.md#regles) : Noms absents du Vocabularium
+
+- `lr-06` *Hludowicus regnat*
+    - *Hludowicus* : lemme *Hludowicus*, MISC `Doute=lemme_hors_vocabularium`
+    - *nom médiéval absent du Vocabularium : forme de citation reconstruite, Doute*
+
+#### LR-7
+
+[LR-7](lemmatisatio/propria.md#regles) : Nom propre ou nom commun
+
+- `lr-07` *Fortuna fauet fortibus*
+    - *Fortuna* : `PROPN`, lemme *Fortuna*
+    - *divinité personnifiée qui agit : PROPN majuscule ; nom commun : minuscule*
+- `lr-07b` *mala fortuna nocet*
+    - *fortuna* : `NOUN`, lemme *fortuna*
+
+### Lemmatisation · Segmentation
+
+[Lemmatisation · Segmentation](lemmatisatio/segmentatio.md#regles)
+
+#### SEG-1
+
+[SEG-1](lemmatisatio/segmentatio.md#regles) : Enclitiques
+
+- `int-02` *uidesne?*
+    - *ne* : lemme *ne*, découpé dans *uidesne*
+    - *-ne enclitique : token séparé, PART discourse du prédicat*
+- `par-02c` *itaque abiit*
+    - *itaque* : non découpé
+    - *itaque : PART discourse, un seul mot, lemme itaque*
+- `foc-02` *ego quoque uenio*
+    - *quoque* : non découpé
+    - *quoque PART, suit sa portée*
+
+#### SEG-2
+
+[SEG-2](lemmatisatio/segmentatio.md#regles) : Préposition postposée
+
+- `int-01d` *quare fugis?*
+    - *quare* : lemme *quare*, non découpé
+    - *quare : adverbe simple, non découpé*
+- `pre-02b` *mecum uenit*
+    - *me* : lemme *ego*, découpé dans *mecum*
+    - *cum* : lemme *cum*, découpé dans *mecum*
+    - *mecum : mot multi-tokens, le pronom porte la relation, cum case (Post)*
+- `pre-06b` *postea uenit*
+    - *postea* : non découpé
+    - *adverbe écrit en un mot : pas de découpage*
+
+#### SEG-3
+
+[SEG-3](lemmatisatio/segmentatio.md#regles) : Prodélision et aphérèse
+
+- `seg-03` *certumst*
+    - *certum* : découpé dans *certumst*
+    - *st* : lemme *sum*, découpé dans *certumst*
+    - *prodélision : deux mots, le second lemme sum*
+
+#### SEG-4
+
+[SEG-4](lemmatisatio/segmentatio.md#regles) : Crase et formes contractées
+
+- `par-05b` *Romam, scilicet urbem petiit*
+    - *scilicet* : lemme *scilicet*, non découpé
+    - *scilicet : ADV advmod de la reformulation*
+- `mod-02` *dic, sodes*
+    - *sodes* : lemme *sodes*, non découpé
+    - *sodes formule de politesse : ADV discourse (VOC-6 dit parataxis:reporting : conflit signalé)*
+
+#### SEG-5
+
+[SEG-5](lemmatisatio/segmentatio.md#regles) : Composés soudés par l'édition
+
+- `seg-05` *egoipse ueni*
+    - *egoipse* : lemme *ego*, découpé dans *egoipse*
+    - *ipse* : lemme *ipse*, découpé dans *egoipse*
+    - *soudure de l'édition hors Vocabularium : découpée, chaque partie son lemme*
+- `seg-05b` *quamquam pluit, uenit*
+    - *quamquam* : lemme *quamquam*, non découpé
+    - *composé du Vocabularium : reste un mot*
+
+#### SEG-6
+
+[SEG-6](lemmatisatio/segmentatio.md#regles) : Mots séparés par l'édition et tmèse
+
+- `ord-04` *inter enim iecta est*
+    - *inter* : lemme *inter*
+    - *tmèse : le préverbe isolé ADV advmod, lemmatisé sous sa forme ; le verbe garde le lemme de sa forme*
+- `ord-04b` *per mihi gratum est*
+    - *per* : lemme *per*
+    - *per intensif séparé : ADV advmod de l'adjectif*
+- `ord-05` *quae me cumque uocant*
+    - *cumque* : lemme *cumque*
+    - *-cumque séparé : PART fixed du pronom, seule exception à la contiguïté*
+
+#### SEG-7
+
+[SEG-7](lemmatisatio/segmentatio.md#regles) : *res publica*, *jus jurandum*
+
+- `fix-03a` *res publica floret*
+    - *publica* : lemme *publicus*
+    - *res publica : analyse ordinaire, publica amod, deux lemmes*
+
+### Lemmatisation · Lemmes traités dans l'article d'un autre
+
+[Lemmatisation · Lemmes traités dans l'article d'un autre](lemmatisatio/subordinata.md#regles)
+
+#### LD-1
+
+[LD-1](lemmatisatio/subordinata.md#regles) : La place dans le dictionnaire ne compte pas
+
+- `ld-01` *docte scribit*
+    - *docte* : lemme *docte*
+    - *adverbe défini dans l'article d'un verbe : son propre lemme*
+
+#### LD-2
+
+[LD-2](lemmatisatio/subordinata.md#regles) : Critère : un autre mot, ou une forme du même mot
+
+- `ld-02` *maior est*
+    - *maior* : lemme *magnus*
+    - *degré : case du paradigme, pas un lemme*
+
+#### LD-3
+
+[LD-3](lemmatisatio/subordinata.md#regles) : Adverbes dérivés
+
+- `ld-01` *docte scribit*
+    - *docte* : lemme *docte*
+    - *adverbe défini dans l'article d'un verbe : son propre lemme*
+- `ld-03` *certe punit seuerissime*
+    - *certe* : lemme *certe*
+    - *seuerissime* : lemme *severe*
+    - *adverbe dérivé et ses degrés : lemme de l'adverbe au positif*
+
+#### LD-4
+
+[LD-4](lemmatisatio/subordinata.md#regles) : Participes-adjectifs
+
+- `ld-04` *praedicta causa ualet*
+    - *praedicta* : `ADJ`, lemme *praedictus*
+    - *participe-adjectif ADJ « susdit » : son lemme*
+- `ld-04b` *res praedicta est*
+    - *praedicta* : `VERB`, lemme *praedico*
+    - *même mot en emploi verbal « annoncée » : lemme du verbe*
+
+#### LD-5
+
+[LD-5](lemmatisatio/subordinata.md#regles) : Noms tirés d'un adjectif ou d'un participe
+
+- `ld-05` *summum bonum est*
+    - *bonum* : `NOUN`, lemme *bonum*
+    - *sous-lemme nom : NOUN sous ce lemme ; emploi occasionnel : lemme de l'adjectif*
+- `ld-05b` *boni laudantur*
+    - *boni* : `ADJ`, lemme *bonus*
+
+#### LD-6
+
+[LD-6](lemmatisatio/subordinata.md#regles) : Dérivés de noms propres
+
+- `ld-06` *populus Romanus uincit*
+    - *Romanus* : `ADJ`, lemme *Romanus*
+    - *adjectif tiré d'un nom propre : son lemme, distinct du nom de lieu*
+
+#### LD-7
+
+[LD-7](lemmatisatio/subordinata.md#regles) : Doublons
+
+- `ld-07` *doctus est*
+    - *doctus* : `ADJ`, lemme *doctus*
+    - *doublon sous-lemme / article : le lemme du Vocabularium*
+
+#### LD-8
+
+[LD-8](lemmatisatio/subordinata.md#regles) : Correspondance avec LiLa
+
+- `ld-01` *docte scribit*
+    - *docte* : lemme *docte*
+    - *adverbe défini dans l'article d'un verbe : son propre lemme*
+- `ld-04` *praedicta causa ualet*
+    - *praedicta* : lemme *praedictus*
+    - *participe-adjectif ADJ « susdit » : son lemme*
+- `ld-04b` *res praedicta est*
+    - *praedicta* : lemme *praedico*
+    - *même mot en emploi verbal « annoncée » : lemme du verbe*
+
+#### LD-9
+
+[LD-9](lemmatisatio/subordinata.md#regles) : Défauts du Vocabularium
+
+- `ld-09` *occulte agit*
+    - *occulte* : lemme *occulte*, MISC `Doute=lemme_hors_vocabularium`
+    - *adverbe fondu dans un nom : lemme construit, Doute ; degrés idem*
+- `ld-09b` *multum potest multum*
+    - *multum* : lemme *multum*
+    - *multum* : lemme *multus*
+    - *adverbe publié au superlatif : positif multum ; nom multum ⇒ multus*
+
+### Lemmatisation · Noms communs
+
+[Lemmatisation · Noms communs](lemmatisatio/substantiua.md#regles)
+
+#### LS-1
+
+[LS-1](lemmatisatio/substantiua.md#regles) : Forme de citation
+
+- `ut-02b` *tanta uis fuit ut muri omnes caderent*
+    - *uis* : lemme *vis*
+    - *consécutive annoncée par un corrélatif : advcl du prédicat principal*
+- `lem-07` *rosae florebant*
+    - *rosae* : lemme *rosa*
+    - *traits : inventaire et valeurs de LEM-7 ; temps et aspect selon LEM-8*
+
+#### LS-2
+
+[LS-2](lemmatisatio/substantiua.md#regles) : Genre
+
+- `ls-02` *baculus fractus est*
+    - *baculus* : lemme *baculum*
+    - *nom à deux genres : lemme publié par le Vocabularium, quel que soit le genre de la forme*
+
+#### LS-3
+
+[LS-3](lemmatisatio/substantiua.md#regles) : Pluralia tantum
+
+- `abs-01a` *urbe capta, Caesar ad castra rediit*
+    - *castra* : lemme *castra*
+    - *participe passif : nom nsubj:pass, participe advcl:abs du prédicat principal*
+- `ger-02c` *decemuiri legibus scribundis*
+    - *decemuiri* : lemme *decemviri*
+    - *datif : l'adjectif verbal est tête*
+- `co-02b` *arma uirumque cano*
+    - *arma* : lemme *arma*
+    - *uirumque : -que sur l'hôte même du conjoint*
+- `voc-02b` *mea Ipsitilla, meae deliciae, ueni*
+    - *deliciae* : lemme *deliciae*
+    - *seconde apostrophe à la même personne : appos de la première*
+- `np-06a` *Kalendis Ianuariis uenit*
+    - *Kalendis* : lemme *Kalendae*
+    - *date : le nom du jour obl:tmod, le mois amod*
+
+#### LS-4
+
+[LS-4](lemmatisatio/substantiua.md#regles) : Peuples et habitants
+
+- `ag-04c` *a Sarmatis separatur*
+    - *Sarmatis* : lemme *Sarmata*
+    - *séparation en a/ab sous un passif : lieu propre, obl:lmod*
+- `nom-02c` *fortissimi omnium sunt Belgae*
+    - *Belgae* : lemme *Belga*
+    - *génitif partitif après un superlatif : obl de l'adjectif*
+- `lem-03a` *Germani pugnant*
+    - *Germani* : lemme *Germanus*
+    - *peuple : lemme au singulier*
+
+#### LS-5
+
+[LS-5](lemmatisatio/substantiua.md#regles) : Noms en *-ius*, *-ium*
+
+- `voc-01a` *Marce, ueni*
+    - *Marce* : lemme *Marcus*
+    - *apostrophe : vocative du prédicat ; les virgules se rattachent à l'apostrophe*
+
+#### LS-6
+
+[LS-6](lemmatisatio/substantiua.md#regles) : Noms issus d'adjectifs ou de participes
+
+- `sub-01a` *malum uitat*
+    - *malum* : `NOUN`, lemme *malum*
+    - *adjectif substantivé à article de nom : NOUN sous le lemme du nom*
+- `sup-02` *legatos mittunt auxilium rogatum*
+    - *legatos* : `NOUN`, lemme *legatus*
+    - *les compléments du supin dépendent de lui*
+
+#### LS-7
+
+[LS-7](lemmatisatio/substantiua.md#regles) : Noms verbaux
+
+- `sup-05` *maior natu est*
+    - *natu* : `NOUN`, lemme *natus*
+    - *forme en -u à fonction de nom : NOUN sous son propre lemme*
+
+#### LS-8
+
+[LS-8](lemmatisatio/substantiua.md#regles) : Diminutifs et dérivés
+
+- `ls-08` *puella libellum legit*
+    - *puella* : lemme *puella*
+    - *libellum* : lemme *libellus*
+    - *diminutif : son propre lemme*
+
+#### LS-9
+
+[LS-9](lemmatisatio/substantiua.md#regles) : Noms grecs
+
+- `ls-09` *poesin amat*
+    - *poesin* : lemme *poesis*, traits `Variant=Greek`
+    - *flexion grecque : même lemme, Variant=Greek sur la forme*
+
+#### LS-10
+
+[LS-10](lemmatisatio/substantiua.md#regles) : Noms indéclinables
+
+- `ls-10` *fas est instar*
+    - *fas* : lemme *fas*
+    - *instar* : lemme *instar*
+    - *nom indéclinable : sa forme pour lemme*
+
+### Lemmatisation · Verbes
+
+[Lemmatisation · Verbes](lemmatisatio/verba.md#regles)
+
+#### LV-1
+
+[LV-1](lemmatisatio/verba.md#regles) : Forme de citation
+
+- `imp-01` *saluos sis licet*
+    - *licet* : lemme *licet*
+    - *subjonctif sans subordonnant sujet de licet : csubj*
+- `imp-02a` *te oportet ire*
+    - *oportet* : lemme *oportet*
+    - *te oportet ire : te nsubj de l'infinitif, l'infinitif csubj d'oportet*
+- `imp-03a` *me pudet stultitiae*
+    - *pudet* : lemme *pudeo*
+    - *verbe de sentiment : personne obj, cause au génitif obl:arg*
+- `imp-03b` *hoc me piget*
+    - *piget* : lemme *pigeo*
+    - *cause pronom neutre : nsubj*
+- `imp-06` *pluit*
+    - *pluit* : lemme *pluo*
+    - *verbe météorologique : pas de sujet, pas d'expl*
+- `qq-01a` *gaudeo quod uenisti*
+    - *gaudeo* : lemme *gaudeo*
+    - *quod après un verbe de sentiment : ccomp, quod SCONJ mark*
+- `lem-09` *sequens eum sequitur*
+    - *sequens* : lemme *sequor*
+    - *déponent : Voice=Pass aux formes passives, Voice=Act au participe présent ; lemme passif*
+
+#### LV-2
+
+[LV-2](lemmatisatio/verba.md#regles) : *sum* et ses composés
+
+- `aci-02a` *uincere possum*
+    - *possum* : lemme *possum*
+    - *infinitif sans sujet propre : xcomp*
+- `obq-01d` *exercitui praeest*
+    - *praeest* : lemme *praesum*
+    - *composé de sum + datif : obl:arg*
+
+#### LV-3
+
+[LV-3](lemmatisatio/verba.md#regles) : Verbes irréguliers
+
+- `rel-02c` *ibo quo uoles*
+    - *ibo* : lemme *eo*
+    - *relative autonome circonstancielle, adverbe relatif de lieu : advcl:relcl*
+- `cmp-05b` *malo mori quam seruire*
+    - *malo* : lemme *malo*
+    - *avec malo : le terme se rattache au verbe lui-même*
+- `co-09a` *bellum indixit aut intulit*
+    - *intulit* : lemme *infero*
+    - *argument partagé : arbre de base CO-4, DEPS avec la relation à chaque conjoint*
+
+#### LV-4
+
+[LV-4](lemmatisatio/verba.md#regles) : *fio* et *facio*
+
+- `lv-04` *fit*
+    - *fit* : lemme *fio*
+    - *fieri ⇒ fio ; factum est ⇒ facio*
+- `lv-04b` *factum est*
+    - *factum* : lemme *facio*
+
+#### LV-5
+
+[LV-5](lemmatisatio/verba.md#regles) : Formes non finies
+
+- `sup-01` *salutatum uenit*
+    - *salutatum* : lemme *saluto*
+    - *supin en -um après un verbe de mouvement : VERB VerbForm=Sup Case=Acc, advcl*
+- `sup-05` *maior natu est*
+    - *natu* : `NOUN`, lemme *natus*
+    - *forme en -u à fonction de nom : NOUN sous son propre lemme*
+
+#### LV-6
+
+[LV-6](lemmatisatio/verba.md#regles) : Parfaits à sens de présent et verbes à radical double
+
+- `det-01i` *istum hominem odi*
+    - *odi* : lemme *odi*
+- `ord-02` *magnum nobis attulit dolorem*
+    - *attulit* : lemme *affero*
+    - *hyperbate : le mot dépend de sa tête grammaticale, arbre non projectif*
+
+#### LV-7
+
+[LV-7](lemmatisatio/verba.md#regles) : Homonymes verbaux
+
+- `lh-04` *puer malum edit*
+    - *edit* : lemme *edo*
+    - *le sens départage malum « pomme » et malum « mal » ; même LEMMA*
+- `lv-07` *fundus uenit magno*
+    - *uenit* : lemme *veneo*
+    - *venit « il est vendu » ⇒ veneo*
+- `lv-07b` *auis uolat*
+    - *uolat* : lemme *volo*
+    - *volare ⇒ volo 2 (même LEMMA volo)*
+
+#### LV-8
+
+[LV-8](lemmatisatio/verba.md#regles) : Voix et lemme
+
+- `lt-04` *in eo errore uersatur*
+    - *uersatur* : lemme *verso*
+    - *lieu figuré : obl, avec LocFig=Yes*
+- `lem-09` *sequens eum sequitur*
+    - *sequens* : lemme *sequor*
+    - *déponent : Voice=Pass aux formes passives, Voice=Act au participe présent ; lemme passif*
+
+#### LV-9
+
+[LV-9](lemmatisatio/verba.md#regles) : Périphrases
+
+- `sup-04` *puto urbem captum iri*
+    - *iri* : lemme *eo*
+    - *infinitif futur passif : iri tête VERB, le supin advcl de iri, l'accusatif obj du supin*
+
+#### LV-10
+
+[LV-10](lemmatisatio/verba.md#regles) : Verbes à préfixe
+
+- `lv-10` *adficit*
+    - *adficit* : lemme *afficio*
+    - *verbe composé : son propre lemme, préfixe dans la graphie de la vedette*
+- `lv-10b` *conlocat*
+    - *conlocat* : lemme *colloco*
+
+#### LV-11
+
+[LV-11](lemmatisatio/verba.md#regles) : Fréquentatifs, inchoatifs, désidératifs
+
+- `lv-11` *dictitat*
+    - *dictitat* : lemme *dictito*
+    - *fréquentatif, inchoatif : leur propre lemme*
+- `lv-11b` *calescit*
+    - *calescit* : lemme *calesco*
+
+## Arbres alternatifs
+
+Phrases ambiguës ([AMB-2](phaenomena/ambiguitas.md#regle)) : l'arbre de référence est dans `or.conllu`, chaque autre lecture dans `or.alt.conllu`. Le système est noté contre la lecture dont il est le plus proche ([AMB-6](phaenomena/ambiguitas.md#regle)).
+
+| Phrase | Lecture | Source |
+|---|---|---|
+| `gen-03` *aio te Aeacida Romanos uincere posse* | ambiguïté réelle de l'oracle : la lecture retenue est signalée par Doubt=Yes, l'autre est un arbre alternatif | |
+| `gen-03~b` | Romanos sujet, te objet : « je dis que les Romains peuvent te vaincre, Éacide » | Cicéron, De diuinatione II, 116 |
+| `amb-01` *hic puer currit* | hic déterminant (référence, défaut de LH-4) ou adverbe de lieu (alternative ouverte par AMB-5) ; pas de lecture pronom, faute de ponctuation d'apposition | |
+| `amb-01~b` | hic adverbe de lieu : « ici, le garçon court » | forme |
+| `amb-04` *hic puer populum uidet* | deux ambiguïtés indépendantes (hic ; populum peuple ou peuplier) : deux arbres, ~b et ~c, et non quatre | |
+| `amb-04~b` | hic adverbe de lieu : « ici, le garçon voit le peuple » | forme |
+| `amb-04~c` | populum « peuplier » : « ce garçon voit le peuplier » | forme |
+
+## Banc de fautes
+
+Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la règle attendue ; quand la colonne Réparation est cochée, `convertir.py` doit rendre l'or à l'identique.
+
+| Phrase | Mot | Altération | Règle attendue | Réparation |
+|---|---|---|---|:-:|
+| `ex-07a` *uenit; abiit.* | 3 *abiit* | tete 1 → 0, rel conj → root | EX-7 |  |
+| `ex-06` *Caesar uenit.* | 3 *.* | rel punct → advmod | EX-6 | ✓ |
+| `ex-06` *Caesar uenit.* | 2 *uenit* | upos VERB → PUNCT | EX-6 |  |
+| `ex-08` *Caesar [...]us [--] uenit* | 2 *[...]us* | upos X → NOUN | EX-8 |  |
+| `ex-06` *Caesar uenit.* | 1 *Caesar* | rel nsubj → nsubj:agens | inventaire | ✓ |
+| `imp-02b` *licet mihi abire* | 2 *mihi* | rel obl:arg → iobj | OBQ-2 | ✓ |
+| `imp-05b` *in urbem itur* | 2 *urbem* | rel obl:lmod → expl | IMP-6 |  |
+| `cn-04` *tempus est abire* | 3 *abire* | tete 1 → 2 | mots-outils |  |
+| `lx-06b` *utinam saluos siet* | 3 *siet* | upos AUX → VERB | COP-1 | ✓ |
+| `cn-04` *tempus est abire* | 2 *est* | lemme sum → fio | COP-4 |  |
+| `lv-04b` *factum est* | 2 *est* | lemme sum → habeo | COP-3 |  |
+| `le-01b` *theos dicitur* | 1 *theos* | lemme theos → sum, upos X → VERB | COP-1 |  |
+| `ld-04` *praedicta causa ualet* | 1 *praedicta* | upos ADJ → VERB | PTC-1 |  |
+| `lj-08` *totius urbis* | 1 *totius* | upos DET → ADJ | DET-1 | ✓ |
+| `ld-09b` *multum potest multum* | 3 *multum* | upos DET → ADJ | DET-1 | ✓ |
+| `lp-01` *neminem uidi* | 1 *neminem* | upos PRON → DET | DET-2 | ✓ |
+| `abs-05` *quibus rebus cognitis Caesar profectus est* | 1 *quibus* | upos DET → PRON | DET-3 | ✓ |
+| `le-02` *ly homo currit* | 1 *ly* | upos DET → PRON | DET-5 |  |
+| `lp-04b` *tot homines* | 1 *tot* | rel det → nummod | NUM-1 |  |
+| `lr-05` *Iesus intrauit Hierusalem* | 1 *Iesus* | rel nsubj → flat:name | NP-1 |  |
+| `li-02` *abs te uenit ac abiit* | 4 *ac* | rel cc → obj | CO-2 |  |
+| `li-02` *abs te uenit ac abiit* | 4 *ac* | rel cc → mark | CO-2 | ✓ |
+| `co-02a` *pugnant magnoque animo uincunt* | 3 *que* | rel cc → advmod | FOC-2 |  |
+| `par-02b` *Caesar igitur uenit* | 2 *igitur* | upos PART → CCONJ, rel discourse → cc | PAR-2 | ✓ |
+| `la-07` *haud scio immo quidem uidi* | 1 *haud* | upos PART → ADV | NEG-1 | ✓ |
+| `la-07` *haud scio immo quidem uidi* | 1 *haud* | rel advmod:neg → advmod | NEG-1 | ✓ |
+| `la-07` *haud scio immo quidem uidi* | 1 *haud* | rel advmod:neg → discourse | NEG-1 | ✓ |
+| `li-02b` *nil dixit nec uenit* | 3 *nec* | lemme neque → nec | LEM-5 | ✓ |
+| `li-02` *abs te uenit ac abiit* | 1 *abs* | lemme ab → abs | LEM-5 | ✓ |
+| `imp-07c` *sibi placet* | 1 *sibi* | lemme sui → sibi | LEM-5 | ✓ |
+| `lh-01` *cum amico uenit* | 1 *cum* | rel case → advmod | PRE-1 |  |
+| `li-01` *apud Caesarem cenat* | 1 *apud* | upos ADP → ADV | PRE-1 |  |
+| `cn-05` *satis ad uiuendum habet* | 2 *ad* | rel mark → case | GER-3 | ✓ |
+| `lh-01b` *cum uenisset, discessit* | 1 *cum* | rel mark → advmod | CIR-1 |  |
+| `ag-01` *a Caesare uicti sunt* | 1 *a* | rel case → advmod | AG-3 |  |
+| `ag-01` *a Caesare uicti sunt* | 1 *a* | tete 2 → 3 | AG-3 |  |
+| `fix-01a` *quam ob rem abiit* | 2 *ob* | rel fixed → case, tete 1 → 3 | FIX-1 |  |
+| `neg-07b` *si non, abibo* | 1 *si* | rel mark → nsubj | NEG-1 |  |
+| `neg-05` *nec Caesar uenit* | 1 *nec* | rel advmod:neg → advmod | FOC-2 |  |
+| `neg-05` *nec Caesar uenit* | 1 *nec* | lemme neque → et, traits Polarity=Neg → _ | FOC-2 |  |
+| `int-07c` *nescio qua dulcedine capitur* | 2 *qua* | rel fixed → obj, tete 1 → 4 | DET-5 |  |
+
+## Contrôles du corpus d'or
+
+Avant toute évaluation, `python3 scripts/benchmark.py valider` vérifie que l'or suit lui-même la norme : arbres bien formés, aucune règle sans sonde, aucun écart de `verifier.py`, `convertir.py` sans effet, lemmes présents dans le Vocabularium, forme des arbres alternatifs. Le détail est sur la page [Banc d'essai](benchmark.md#validation-de-lor).

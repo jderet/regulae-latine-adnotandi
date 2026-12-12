@@ -259,7 +259,11 @@ homines homo NOUN 0 root
 Iesus Iesus PROPN 2 nsubj @LR-5:L
 intrauit intro VERB 0 root
 Hierusalem Hierusalem PROPN 2 obj @LR-5:L
-Israel Israel PROPN 2 obj @LR-5:L
+
+§ lr-05b LR-5
+# note = nom hébreu indéclinable : sa forme pour lemme
+rex rex NOUN 0 root
+Israel Israel PROPN 1 nmod @LR-5:L
 
 § lr-06 LR-6
 # note = nom médiéval absent du Vocabularium : forme de citation reconstruite, Doute

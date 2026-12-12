@@ -14,11 +14,12 @@ Le banc mesure à quel point une annotation suit la norme, règle par règle. Il
    s'il prétend la traiter.
 
 Usage :
-    python3 scripts/benchmark.py construire           écrit or.conllu, entree.conllu et entree.txt
+    python3 scripts/benchmark.py construire           écrit or.conllu, or.alt.conllu, entree.conllu, entree.txt et la page
     python3 scripts/benchmark.py valider              contrôle le corpus d'or (code de sortie 1 en cas d'erreur)
     python3 scripts/benchmark.py evaluer SYSTEME.conllu [--details N] [--json FICHIER] [--regle PREFIXE]
     python3 scripts/benchmark.py fautes               banc du vérificateur et du convertisseur
     python3 scripts/benchmark.py couverture           liste des règles et nombre de sondes
+    python3 scripts/benchmark.py page                 écrit la page de référence docs/tests.{fr,en}.md
 
 Format des cas (une phrase par bloc, séparés par une ligne vide) :
 
@@ -276,6 +277,8 @@ def construire(phrases=None, bavard=True):
     OR_ALT.write_text("\n".join(conllu(p) for p in alts), encoding="utf-8")
     ENTREE.write_text("\n".join(conllu(p, vide=True) for p in refs), encoding="utf-8")
     TEXTE.write_text("".join(f"{p['id']}\t{texte(p)}\n" for p in refs), encoding="utf-8")
+    if FAUTES.exists():
+        page(bavard=False)
     if bavard:
         n = sum(len(m["sondes"]) for p in phrases for m in p["mots"])
         print(f"{len(refs)} phrases et {len(alts)} arbres alternatifs, {sum(len(p['mots']) for p in refs)} mots, "
@@ -775,6 +778,233 @@ def fautes():
     return 0
 
 
+# ---------------------------------------------------------------- page de référence du site
+
+PAGE = {"fr": RACINE / "docs" / "tests.fr.md", "en": RACINE / "docs" / "tests.en.md"}
+
+TXT = {
+    "fr": {
+        "titre": "Liste des tests",
+        "intro": "Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque règle de la norme, les "
+                 "phrases d'or qui la vérifient, les mots sondés et la valeur que la règle impose. Elle est générée "
+                 "à partir de `tests/benchmark/` par `python3 scripts/benchmark.py page` : ne pas la modifier à la main.",
+        "vue": "Vue d'ensemble", "fiche": "Fiche", "regles": "Règles", "phrases": "Phrases", "sondes": "Sondes",
+        "total": "Total",
+        "compte": "Les phrases comptent les {} phrases d'or et leurs {} arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.",
+        "lire": "Lire une entrée",
+        "lire_txt": "Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot sondé est suivi de "
+                    "ce que la règle impose et que le système doit reproduire : sa tête (le mot dont il dépend), sa "
+                    "relation, sa catégorie, son lemme, ses traits, ses clés MISC, son découpage ou sa couche enrichie. "
+                    "Un champ non cité n'est pas évalué pour cette règle. La note du cas explique l'analyse.",
+        "par_regle": "Tests par règle",
+        "attente": "en attente de validation : notée à part, hors du taux de conformité",
+        "non_sondable": "non sondable par une phrase isolée",
+        "alt_de": "arbre alternatif de", "racine": "racine", "tete": "tête", "rel": "relation",
+        "upos": "catégorie", "lemme": "lemme", "traits": "traits", "misc": "MISC", "seg_mwt": "découpé dans",
+        "seg_non": "non découpé", "deps": "DEPS",
+        "alts": "Arbres alternatifs",
+        "alts_txt": "Phrases ambiguës ([AMB-2](phaenomena/ambiguitas.md#regle)) : l'arbre de référence est dans "
+                    "`or.conllu`, chaque autre lecture dans `or.alt.conllu`. Le système est noté contre la lecture "
+                    "dont il est le plus proche ([AMB-6](phaenomena/ambiguitas.md#regle)).",
+        "lecture": "Lecture", "source": "Source",
+        "fautes": "Banc de fautes",
+        "fautes_txt": "Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la règle attendue ; "
+                      "quand la colonne Réparation est cochée, `convertir.py` doit rendre l'or à l'identique.",
+        "phrase": "Phrase", "mot": "Mot", "alteration": "Altération", "attendu": "Règle attendue",
+        "reparation": "Réparation",
+        "controles": "Contrôles du corpus d'or",
+        "controles_txt": "Avant toute évaluation, `python3 scripts/benchmark.py valider` vérifie que l'or suit lui-même "
+                         "la norme : arbres bien formés, aucune règle sans sonde, aucun écart de `verifier.py`, "
+                         "`convertir.py` sans effet, lemmes présents dans le Vocabularium, forme des arbres "
+                         "alternatifs. Le détail est sur la page [Banc d'essai](benchmark.md#validation-de-lor).",
+        "notes": "",
+        "ancre_lem": "#regles",
+    },
+    "en": {
+        "titre": "List of tests",
+        "intro": "This page describes every test of the [benchmark](benchmark.md): for each rule of the standard, "
+                 "the gold sentences that check it, the words probed and the value the rule imposes. It is generated "
+                 "from `tests/benchmark/` by `python3 scripts/benchmark.py page`: do not edit it by hand.",
+        "vue": "Overview", "fiche": "Rule sheet", "regles": "Rules", "phrases": "Sentences", "sondes": "Probes",
+        "total": "Total",
+        "compte": "Sentences count the {} gold sentences and their {} alternative trees; a sentence that probes several rules is listed under each.",
+        "lire": "Reading an entry",
+        "lire_txt": "Each test is a minimal sentence with its identifier. Below it, each probed word is followed by "
+                    "what the rule imposes and the system must reproduce: its head (the word it depends on), its "
+                    "relation, its category, its lemma, its features, its MISC keys, its tokenisation or its "
+                    "enhanced layer. A field not listed is not scored for that rule. The case note explains the "
+                    "analysis.",
+        "par_regle": "Tests by rule",
+        "attente": "awaiting validation: scored separately, outside the conformity rate",
+        "non_sondable": "cannot be probed by an isolated sentence",
+        "alt_de": "alternative tree of", "racine": "root", "tete": "head", "rel": "relation",
+        "upos": "category", "lemme": "lemma", "traits": "features", "misc": "MISC", "seg_mwt": "split in",
+        "seg_non": "not split", "deps": "DEPS",
+        "alts": "Alternative trees",
+        "alts_txt": "Ambiguous sentences ([AMB-2](phaenomena/ambiguitas.md#rule)): the reference tree is in "
+                    "`or.conllu`, each other reading in `or.alt.conllu`. The system is scored against the reading "
+                    "it is closest to ([AMB-6](phaenomena/ambiguitas.md#rule)).",
+        "lecture": "Reading", "source": "Source",
+        "fautes": "Fault bench",
+        "fautes_txt": "Each line alters one word of a gold sentence. `verifier.py` must report the expected rule; "
+                      "when the Repair column is ticked, `convertir.py` must restore the gold exactly.",
+        "phrase": "Sentence", "mot": "Word", "alteration": "Alteration", "attendu": "Expected rule",
+        "reparation": "Repair",
+        "controles": "Checks on the gold corpus",
+        "controles_txt": "Before any evaluation, `python3 scripts/benchmark.py valider` checks that the gold itself "
+                         "follows the standard: well-formed trees, no rule without a probe, no `verifier.py` "
+                         "deviation, no `convertir.py` change, lemmas present in the Vocabularium, form of the "
+                         "alternative trees. Details are on the [Benchmark](benchmark.md#gold-validation) page.",
+        "notes": "Rule summaries of the lemmatisation chapters, case notes and alternative readings are in French.",
+        "ancre_lem": "#regles",
+    },
+}
+
+
+def regles_site(langue):
+    """[(fiche, lien de la fiche, [(règle, lien, résumé)])] dans l'ordre de la norme."""
+    fiches, courante = [], None
+    src = (RACINE / "docs" / f"regulae.{langue}.md").read_text(encoding="utf-8")
+    for l in src.split("\n"):
+        m = re.match(r"^### \[(.+?)\]\((.+?)\)", l)
+        if m:
+            courante = (m.group(1), m.group(2), [])
+            fiches.append(courante)
+            continue
+        r = re.match(r"^\| \[([A-Z]+-\d+)\]\((.+?)\) \| (.+) \|$", l)
+        if r and courante:
+            courante[2].append((r.group(1), r.group(2), resume(r.group(3))))
+    for f in sorted((RACINE / "docs" / "lemmatisatio").glob("*.fr.md")):
+        texte_f = f.read_text(encoding="utf-8")
+        titre = (re.search(r"^# (.+)$", texte_f, re.M) or [None, f.stem])[1]
+        lien = f"lemmatisatio/{f.name[:-6]}.md{TXT[langue]['ancre_lem']}"
+        regles = []
+        for r in re.finditer(r"^\s*\*\*(L[A-Z]-\d+)\.\s*(.*?)\*\*", texte_f, re.M):
+            id_ = r.group(1).replace("LT-", "SEG-") if f.name.startswith("segmentatio") else r.group(1)
+            if id_ not in {x[0] for x in regles}:
+                regles.append((id_, lien, r.group(2).strip().rstrip(".") or ""))
+        if regles:
+            fiches.append(("Lemmatisation · " + titre, lien, regles))
+    return fiches
+
+
+def ancre_md(titre):
+    """Ancre d'un titre, comme la calcule l'extension toc de Python-Markdown (slugify par défaut)."""
+    import unicodedata
+    v = re.sub(r"[*`]", "", titre)
+    v = unicodedata.normalize("NFKD", v).encode("ascii", "ignore").decode("ascii")
+    v = re.sub(r"[^\w\s-]", "", v).strip().lower()
+    return re.sub(r"[-\s]+", "-", v)
+
+
+def resume(cellule):
+    """Première phrase d'un énoncé de règle."""
+    m = re.match(r"(.+?[.!?])(\s|$)", cellule)
+    return (m.group(1) if m else cellule).strip()
+
+
+def expliquer_sonde(p, m, ch, t):
+    par = {x["id"]: x for x in p["mots"]}
+    out = []
+    if "H" in ch:
+        out.append(t["racine"] if m["tete"] == 0 else f"{t['tete']} *{par[m['tete']]['forme']}*")
+    if "D" in ch and not ("H" in ch and m["tete"] == 0):
+        out.append(f"`{m['rel']}`")
+    if "U" in ch:
+        out.append(f"`{m['upos']}`")
+    if "L" in ch:
+        out.append(f"{t['lemme']} *{m['lemme']}*")
+    if "F" in ch:
+        out.append(f"{t['traits']} `{m['traits']}`")
+    if "M" in ch:
+        out.append(f"{t['misc']} `{m['misc']}`")
+    if "S" in ch:
+        groupe = next(((d, f, forme) for d, (f, forme) in p["mwt"].items() if d <= m["id"] <= f), None)
+        out.append(f"{t['seg_mwt']} *{groupe[2]}*" if groupe else t["seg_non"])
+    if "E" in ch:
+        out.append(f"{t['deps']} `{m['deps']}`")
+    return ", ".join(out)
+
+
+def page(bavard=True):
+    phrases = lire_cas()
+    fautes_l = lire_fautes()
+    par_id = {p["id"]: p for p in phrases}
+    tests = defaultdict(list)          # règle -> [(phrase, [(mot, champs)])]
+    for p in phrases:
+        par_regle = defaultdict(list)
+        for m in p["mots"]:
+            for r, ch in m["sondes"]:
+                par_regle[r].append((m, ch))
+        for r, liste in par_regle.items():
+            tests[r].append((p, liste))
+    for langue, chemin in PAGE.items():
+        t = TXT[langue]
+        fiches = regles_site(langue)
+        L = [f"# {t['titre']}", "", t["intro"], ""]
+        if t["notes"]:
+            L += [t["notes"], ""]
+        L += [f"## {t['vue']}", "", f"| {t['fiche']} | {t['regles']} | {t['phrases']} | {t['sondes']} |",
+              "|---|---:|---:|---:|"]
+        tot = [0, 0, 0]
+        for nom, lien, regles in fiches:
+            ids = {r for r, _, _ in regles}
+            ph = {p["id"] for r in ids for p, _ in tests[r]}
+            so = sum(len(l) for r in ids for _, l in tests[r])
+            ancre = ancre_md(nom)
+            L.append(f"| [{nom}](#{ancre}) | {len(ids)} | {len(ph)} | {so} |")
+            tot[0] += len(ids)
+            tot[1] += len(ph)
+            tot[2] += so
+        L += [f"| **{t['total']}** | **{tot[0]}** | **{len({p['id'] for p in phrases})}** | **{tot[2]}** |", "",
+              t["compte"].format(len(references(phrases)), len(phrases) - len(references(phrases))), ""]
+        L += [f"## {t['lire']}", "", t["lire_txt"], "", f"## {t['par_regle']}", ""]
+        for nom, lien, regles in fiches:
+            L += [f"### {nom}", "", f"[{nom}]({lien})", ""]
+            for r, lien_r, res in regles:
+                L.append(f"#### {r}")
+                L.append("")
+                if res:
+                    L += [f"[{r}]({lien_r}) : {res}" if langue == "fr" else f"[{r}]({lien_r}): {res}", ""]
+                if r in EN_ATTENTE:
+                    L += [f"*{t['attente']}.*", ""]
+                if r in NON_SONDABLES:
+                    L += [f"*{t['non_sondable']}* : {NON_SONDABLES[r]}.", ""]
+                    continue
+                for p, liste in tests[r]:
+                    alt = f" — {t['alt_de']} `{p['id'].split('~')[0]}`" if "~" in p["id"] else ""
+                    L.append(f"- `{p['id']}` *{texte(p)}*{alt}")
+                    for m, ch in liste:
+                        L.append(f"    - *{m['forme']}* : {expliquer_sonde(p, m, ch, t)}")
+                    note = meta(p, "note")
+                    if note:
+                        L.append(f"    - *{note}*")
+                L.append("")
+        alts = alternatives(phrases)
+        L += [f"## {t['alts']}", "", t["alts_txt"], "",
+              f"| {t['phrase']} | {t['lecture']} | {t['source']} |", "|---|---|---|"]
+        for base, liste in alts.items():
+            ref = par_id[base]
+            L.append(f"| `{base}` *{texte(ref)}* | {meta(ref, 'note') or ''} | |")
+            for a in liste:
+                L.append(f"| `{a['id']}` | {meta(a, 'alt_desc')} | {meta(a, 'alt_source')} |")
+        L += ["", f"## {t['fautes']}", "", t["fautes_txt"], "",
+              f"| {t['phrase']} | {t['mot']} | {t['alteration']} | {t['attendu']} | {t['reparation']} |",
+              "|---|---|---|---|:-:|"]
+        for f in fautes_l:
+            p = par_id.get(f["phrase"])
+            mot = p["mots"][f["mot"] - 1] if p else None
+            alteration = ", ".join(
+                f"{k} {mot[{'traits': 'traits'}.get(k, k)] if mot else '?'} → {v}" for k, v in f["modifs"].items())
+            L.append(f"| `{f['phrase']}` *{texte(p) if p else ''}* | {f['mot']} *{mot['forme'] if mot else ''}* | "
+                     f"{alteration} | {f['regle']} | {'✓' if f['conv'] else ''} |")
+        L += ["", f"## {t['controles']}", "", t["controles_txt"], ""]
+        chemin.write_text("\n".join(L), encoding="utf-8")
+        if bavard:
+            print(f"{chemin.relative_to(RACINE)} : {len(L)} lignes")
+    return 0
+
+
 def main():
     a = sys.argv[1:]
     if not a or a[0] in ("-h", "--help"):
@@ -792,6 +1022,8 @@ def main():
             return 0
         if cmd == "fautes":
             return fautes()
+        if cmd == "page":
+            return page()
         if cmd == "evaluer":
             opt = lambda n, d=None: a[a.index(n) + 1] if n in a else d  # noqa: E731
             fichiers = [x for i, x in enumerate(a[1:], 1) if not x.startswith("--")

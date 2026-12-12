@@ -10,12 +10,14 @@ python3 scripts/benchmark.py fautes                        # fault bench for the
 python3 scripts/benchmark.py couverture                    # probed, unprobeable and unprobed rules
 ```
 
+The [list of tests](tests.md) describes every sentence, probe and injected fault, rule by rule.
+
 ## Contents
 
 | | |
 |---|---|
-| Sentences | 557, 1 to 10 words, Classical and Late Latin, plus 4 alternative trees |
-| Words | 1,816 excluding punctuation |
+| Sentences | 558, 1 to 10 words, Classical and Late Latin, plus 4 alternative trees |
+| Words | 1,817 excluding punctuation |
 | Probes | 1,164, on 361 of the 369 rules |
 | Contrastive pairs | 18 |
 | Injected faults | 41, on the checker's 27 rules |

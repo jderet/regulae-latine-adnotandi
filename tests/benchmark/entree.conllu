@@ -3408,11 +3408,15 @@
 2	homines	_	_	_	_	_	_	_	_
 
 # sent_id = lr-05
-# text = Iesus intrauit Hierusalem Israel
+# text = Iesus intrauit Hierusalem
 1	Iesus	_	_	_	_	_	_	_	_
 2	intrauit	_	_	_	_	_	_	_	_
 3	Hierusalem	_	_	_	_	_	_	_	_
-4	Israel	_	_	_	_	_	_	_	_
+
+# sent_id = lr-05b
+# text = rex Israel
+1	rex	_	_	_	_	_	_	_	_
+2	Israel	_	_	_	_	_	_	_	_
 
 # sent_id = lr-06
 # text = Hludowicus regnat

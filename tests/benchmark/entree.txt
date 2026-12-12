@@ -523,7 +523,8 @@ lv-11b	calescit
 lp-01	neminem uidi
 lp-04	huiusce rei
 lp-04b	tot homines
-lr-05	Iesus intrauit Hierusalem Israel
+lr-05	Iesus intrauit Hierusalem
+lr-05b	rex Israel
 lr-06	Hludowicus regnat
 lr-07	Fortuna fauet fortibus
 lr-07b	mala fortuna nocet

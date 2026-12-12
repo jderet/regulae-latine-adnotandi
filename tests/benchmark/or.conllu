@@ -4448,13 +4448,19 @@
 2	homines	homo	NOUN	_	_	0	root	_	_
 
 # sent_id = lr-05
-# text = Iesus intrauit Hierusalem Israel
+# text = Iesus intrauit Hierusalem
 # regles = LR-5
 # note = noms bibliques : vedette du Vocabularium ; indéclinable garde sa forme
 1	Iesus	Iesus	PROPN	_	_	2	nsubj	_	Proba=LR-5:L
 2	intrauit	intro	VERB	_	_	0	root	_	_
 3	Hierusalem	Hierusalem	PROPN	_	_	2	obj	_	Proba=LR-5:L
-4	Israel	Israel	PROPN	_	_	2	obj	_	Proba=LR-5:L
+
+# sent_id = lr-05b
+# text = rex Israel
+# regles = LR-5
+# note = nom hébreu indéclinable : sa forme pour lemme
+1	rex	rex	NOUN	_	_	0	root	_	_
+2	Israel	Israel	PROPN	_	_	1	nmod	_	Proba=LR-5:L
 
 # sent_id = lr-06
 # text = Hludowicus regnat

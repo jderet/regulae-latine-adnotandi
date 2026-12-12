@@ -10,12 +10,14 @@ python3 scripts/benchmark.py fautes                        # banc de fautes du v
 python3 scripts/benchmark.py couverture                    # règles sondées, non sondables, sans sonde
 ```
 
+La [liste des tests](tests.md) décrit chaque phrase, chaque sonde et chaque faute injectée, règle par règle.
+
 ## Ce que contient le banc
 
 | | |
 |---|---|
-| Phrases | 557, de 1 à 10 mots, classiques et tardives, et 4 arbres alternatifs |
-| Mots | 1 816 hors ponctuation |
+| Phrases | 558, de 1 à 10 mots, classiques et tardives, et 4 arbres alternatifs |
+| Mots | 1 817 hors ponctuation |
 | Sondes | 1 164, sur 361 des 369 règles |
 | Paires contrastives | 18 |
 | Fautes injectées | 41, sur les 27 règles du vérificateur |
