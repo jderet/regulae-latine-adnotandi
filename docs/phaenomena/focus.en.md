@@ -58,7 +58,7 @@
     - *adeo* "even, indeed" follows it, except after *atque*, where it precedes the second conjunct (§ 22.22, ex. m: *hoc consilio atque adeo hac amentia*);
     - *modo* and *solum* usually follow it (§ 22.23);
     - *tantum* and *tantummodo* mean the same as *solum*, but their position is "less restricted" (§ 22.23). Pinkster shows them after their scope (*locum tantum*, *annum tantum modo*, *unum tantum*, *uulneribus tantummodo*) as well as before it (*tantummodo commoditatis*, *tantummodo gloriae auidus*, *tantum modo ordinis*). Position is not enough, so the meaning identifies the scope. The treebanks do not settle it either: adverbial *tantum* (`advmod` or `advmod:emph`) depends on a preceding word in 523 cases and on a following one in 332;
-    - *solummodo*, rare and late, which Pinkster cites once, before its scope (*qui uos solummodo occidere possunt*, Tert.), goes with *tantummodo*. The default is that of *solum*, whose meaning these words share;
+    - *solummodo*, rare and late, which Pinkster cites once, before its scope (*qui uos solummodo occidere possunt*, Tert.), goes with *tantummodo*. The default is that of *solum*, whose meaning these words share. It is also the practice of ITTB, the only treebank where these words are frequent: *tantum* there mostly depends on the constituent before it (244 cases, against 40 for the one after it). LLCT attaches them to the predicate, which loses the scope. This default was validated on 13 December 2026;
     - *adeo* "so much" (*adeo… ut*) is a degree adverb, hence FOC-4.
 - Pinkster treats *quidem* and *equidem* separately, among particularizing particles with an interactional role (§ 22.25). The adnotationes-latinae standard makes them `discourse`. Hence FOC-4.
 
