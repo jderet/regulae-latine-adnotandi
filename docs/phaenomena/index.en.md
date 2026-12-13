@@ -17,6 +17,7 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Accusative and infinitive](accusativus-cum-infinitivo.md) | `ccomp` or `csubj`; `xcomp` or `ccomp` after *iubeo*, *sino* |
 | [Gerund and gerundive](gerundium-gerundivum.md) | morphological distinction; preposition `case` or `mark` |
 | [Coordination with *-que*](coordinatio.md) | splitting; attachment to the host or to the head of the conjunct; *neque* |
+| [Dependents shared by conjuncts](coordinatio-communia.md) | object shared by two verbs; information lost in the basic tree; enhanced layer (CO-9) |
 | [Verbless clauses](sine-verbo.md) | head when the predicate is a dative, a genitive or an adverb; PROIEL empty node, LDT `ExD` |
 | [Verb ellipsis](ellipsis.md) | `orphan` or empty node; verb missing from the first conjunct; ellipsis outside coordination |
 | [Governed obliques](obliqui.md) | `obl:arg`, `obl` or `obj` for a governed ablative, genitive or dative; `iobj` |
