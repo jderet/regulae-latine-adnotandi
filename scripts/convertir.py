@@ -44,7 +44,7 @@ def corriger(mots):
         elif m["upos"] == "AUX":
             fixer("upos", "VERB", "COP-4")
         if r != "fixed":
-            if lem in DET and not (lem == "hic" and m["upos"] == "ADV"):
+            if lem in DET and not (lem == "hic" and m["upos"] == "ADV") and not (lem == "uter" and m["upos"] == "NOUN"):
                 fixer("upos", "DET", "DET-1")
             elif lem in PRON:
                 fixer("upos", "PRON", "DET-2")

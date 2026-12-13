@@ -6,7 +6,7 @@ EXERCITIA.regles = {
  },
  "GEN-2": {
   "f": "Principes de décision",
-  "t": "Texte. On annote le texte de l'édition tel qu'il est, avec sa ponctuation et sa division en phrases (EX-7), sans corriger ni compléter. Un mot ajouté par l'éditeur entre crochets obliques est annoté comme un mot du texte. Une lacune et un mot endommagé relèvent d'EX-8. Des mots collés par erreur sont séparés en tokens, sans changer le texte (LT-8)."
+  "t": "Texte. On annote le texte de l'édition tel qu'il est, avec sa ponctuation et sa division en phrases (EX-7), sans corriger ni compléter. Un mot ajouté par l'éditeur entre crochets obliques est annoté comme un mot du texte. Une lacune et un mot endommagé relèvent d'EX-8. Des mots collés par erreur sont séparés en tokens, sans changer le texte (SEG-8)."
  },
  "GEN-3": {
   "f": "Principes de décision",
@@ -30,7 +30,7 @@ EXERCITIA.regles = {
  },
  "GEN-8": {
   "f": "Principes de décision",
-  "t": "Catégorie et lemme. Les listes fermées des fiches décident d'abord (DET-1, LEM-5). À défaut, on suit l'article du Lewis & Short qui correspond au sens du passage (LEM-1, SUB-1). La catégorie dépend du lemme, et non de l'emploi, sauf pour les mots qui sont tantôt préposition, tantôt adverbe (PRE-4)."
+  "t": "Catégorie et lemme. Les listes fermées des fiches décident d'abord (DET-1, LEM-5). À défaut, on suit l'entrée du Vocabularium qui correspond au sens du passage (LEM-1, SUB-1). En règle générale, la catégorie dépend du lemme, et non de l'emploi. Les fiches nomment elles-mêmes les mots dont la catégorie suit l'emploi : les mots tantôt préposition, tantôt adverbe (PRE-4), l'interrogatif, les indéfinis en *qu-* et le relatif (DET-3), *an* (INT-4), *uero* et *ergo* (PAR-2), *tam* et *quam* (COR-5) et les participes lexicalisés (PTC-5)."
  },
  "GEN-9": {
   "f": "Principes de décision",
@@ -242,7 +242,7 @@ EXERCITIA.regles = {
  },
  "PTC-5": {
   "f": "Participe",
-  "t": "Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé qui a un article d'adjectif dans le Lewis & Short (*doctus*, *notus*, *tacitus*) et qui est employé dans ce sens. Il est alors `ADJ`, sous son propre lemme. Le choix entre `VERB` et `ADJ` suit les sept tests formels de LD-4, qui se terminent par une liste fermée tirée de l'usage du LASLA."
+  "t": "Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé qui a une entrée d'adjectif ou de participe-adjectif dans le Vocabularium (*doctus*, *notus*, *tacitus*, LJ-5) et qui est employé dans ce sens. Il est alors `ADJ`, sous son propre lemme. Le choix entre `VERB` et `ADJ` suit les sept tests formels de LD-4, qui se terminent par une liste fermée tirée de l'usage du LASLA."
  },
  "REL-1": {
   "f": "Proposition relative",
@@ -290,7 +290,7 @@ EXERCITIA.regles = {
  },
  "SUB-1": {
   "f": "Adjectif et participe substantivés",
-  "t": "Un adjectif ou un participe employé comme nom est `NOUN`, sous le lemme du nom, si le Lewis & Short a pour ce sens un article de nom. Un simple renvoi suffit (*mălum, i, v. malus*). C'est le cas de *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* « fils », *amicus*, *uicinus*, *superi*."
+  "t": "Un adjectif ou un participe employé comme nom est `NOUN`, sous le lemme du nom, si le Vocabularium a pour ce sens une entrée de nom (LS-6). Une entrée tirée d'un simple renvoi du Lewis & Short suffit (*mălum, i, v. malus*). C'est le cas de *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* « fils », *amicus*, *uicinus*, *superi*."
  },
  "SUB-2": {
   "f": "Adjectif et participe substantivés",
@@ -402,7 +402,7 @@ EXERCITIA.regles = {
  },
  "DET-1": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
-  "t": "La catégorie dépend du lemme, non de l'emploi. Les lexèmes qui s'emploient aussi bien seuls qu'avec un nom sont `DET`, dans les deux emplois :"
+  "t": "Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. L'interrogatif, les indéfinis en *qu-* et le relatif font exception (DET-3). Ces lexèmes sont :"
  },
  "DET-2": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
@@ -606,7 +606,7 @@ EXERCITIA.regles = {
  },
  "PRE-7": {
   "f": "Prépositions",
-  "t": "Une préposition qui régit un infinitif ou une proposition (*inter ualere et aegrotare*, *praeter quod*, *pro eo quod*) dépend de l'infinitif ou du pronom en `case`. Le groupe est `obl`, ou `advcl` si la tête est un verbe fini. Une préposition suivie de *quam* (*antequam*, *postquam*, *priusquam*) est un subordonnant composé (CIR-5), même écrit en deux mots. *post* `ADP` `mark` devant un participe de date (*post traditam*) est une préposition : `case`."
+  "t": "Une préposition qui régit un infinitif ou une proposition (*inter ualere et aegrotare*, *praeter quod*, *pro eo quod*) dépend de l'infinitif ou du pronom en `case`. Le groupe est `obl`, ou `advcl` si la tête est un verbe fini. Une préposition suivie de *quam* (*antequam*, *postquam*, *priusquam*) est un subordonnant composé (CIR-5), même écrit en deux mots. *post* devant un participe de date (*post traditam*) reste une préposition : `ADP` `case` du participe, et non `mark`."
  },
  "PRE-8": {
   "f": "Prépositions",
@@ -686,7 +686,7 @@ EXERCITIA.regles = {
  },
  "NUM-6": {
   "f": "Nombres",
-  "t": "Les distributifs (*singuli*, *bini*, *terni*) sont `ADJ` avec `NumType=Dist`, et `amod` du nom. Les adverbes multiplicatifs (*semel*, *bis*, *ter*, *quater*, *deciens*, *miliens*) sont `ADV` avec `NumType=Mult`, et `advmod` du verbe ou du nombre qu'ils multiplient (*bis mille*)."
+  "t": "Les distributifs (*singuli*, *bini*, *terni*) sont `ADJ` avec `NumType=Dist`, et `amod` du nom. Les adverbes multiplicatifs (*semel*, *bis*, *ter*, *quater*, *decies*, *millies*) sont `ADV` avec `NumType=Mult`, et `advmod` du verbe ou du nombre qu'ils multiplient (*bis mille*)."
  },
  "NUM-7": {
   "f": "Nombres",
@@ -722,7 +722,7 @@ EXERCITIA.regles = {
  },
  "IMP-2": {
   "f": "Verbes impersonnels et réfléchi",
-  "t": "L'accusatif qui accompagne *oportet* + infinitif (*te oportet ire*) est le sujet de l'infinitif (`nsubj` de *ire*), qui est `csubj` d'*oportet*. Le datif de *licet*, *libet*, *placet*, *expedit* (*licet mihi*) est `obl:arg` du verbe impersonnel (OBQ-1). Quand l'infinitif a son propre sujet attribut (*licet mihi esse beato*), celui-ci suit PRD-2."
+  "t": "L'accusatif qui accompagne *oportet* + infinitif (*te oportet ire*) est le sujet de l'infinitif (`nsubj` de *ire*), qui est `csubj` d'*oportet*. Le datif de *licet*, *libet*, *placet*, *expedit* (*licet mihi*) est `obl:arg` du verbe impersonnel (OBQ-1). Quand l'infinitif est *esse* avec un attribut (*licet mihi esse beato*), l'attribut est la tête de la proposition `csubj`, et *esse* en est le `cop` (COP-1)."
  },
  "IMP-3": {
   "f": "Verbes impersonnels et réfléchi",
@@ -926,7 +926,7 @@ EXERCITIA.regles = {
  },
  "LEM-1": {
   "f": "Lemmes et traits morphologiques",
-  "t": "Référence. Le lemme est la vedette du Lewis & Short, sans quantités, en minuscules sauf pour les noms propres. Il porte *v* et *j* consonantiques comme ce dictionnaire (*venio*, *jam*). La colonne MISC donne l'article (`LS=`) et le lemme de la *Lemma Bank* LiLa (`LiLa=`). Un mot absent du Lewis & Short prend la vedette du Gaffiot (`Gaffiot=`)."
+  "t": "Référence. Le lemme est la graphie d'une entrée du Vocabularium d'adnotationes-latinae (LX-1), qui réunit les vedettes du Lewis & Short, puis du Gaffiot et du Georges. Il est sans quantités, en minuscules sauf pour les noms propres, avec *v* et *j* consonantiques comme le Lewis & Short (*venio*, *jam*). La colonne MISC donne l'identifiant de l'entrée (`Lemme=`), l'article du Lewis & Short (`LS=`) ou à défaut du Gaffiot (`Gaffiot=`), et le lemme de la *Lemma Bank* LiLa (`LiLa=`). Un mot absent du Vocabularium suit LX-8."
  },
  "LEM-2": {
   "f": "Lemmes et traits morphologiques",
@@ -1058,7 +1058,7 @@ EXERCITIA.regles = {
  },
  "LJ-8": {
   "f": "Lemmatisation · Adjectifs et participes",
-  "t": "Adjectifs pronominaux. *alius*, *alter*, *ullus*, *nullus*, *solus*, *totus*, *unus*, *uter*, *neuter*, *uterque* ont leur lemme au masculin singulier. Leur catégorie relève de DET-1."
+  "t": "Adjectifs pronominaux. *alius*, *alter*, *ullus*, *nullus*, *solus*, *totus*, *unus*, *uter*, *neuter*, *uterque* ont leur lemme au masculin singulier. Leur catégorie relève de DET-1, sauf *unus*, `NUM` (DET-4)."
  },
  "LA-1": {
   "f": "Lemmatisation · Adverbes",
@@ -1086,7 +1086,7 @@ EXERCITIA.regles = {
  },
  "LA-7": {
   "f": "Lemmatisation · Adverbes",
-  "t": "Adverbes de négation et d'affirmation. *non*, *haud*, *ne* (adverbe, NEG-3), *nequaquam*, *neutiquam*, *minime* (⇒ *parum*, LA-4), *immo*, *etiam*, *sane*, *nae* « certes » (⇒ *ne* interjection, LI-3), *quidem* (`PART`)."
+  "t": "Adverbes de négation et d'affirmation. *non*, *haud*, *ne* (adverbe, NEG-3 ; tous trois `PART` par NEG-1), *nequaquam*, *neutiquam*, *minime* (⇒ *parum*, LA-4), *immo*, *etiam*, *sane*, *nae* « certes » (⇒ *ne* interjection, LI-3), *quidem* (`PART`)."
  },
  "LE-1": {
   "f": "Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif",
@@ -1154,7 +1154,7 @@ EXERCITIA.regles = {
  },
  "LG-9": {
   "f": "Lemmatisation · Graphie",
-  "t": "Fautes du texte. Une faute évidente de l'édition (*mitarentur*) prend le lemme du mot juste, `Typo=Yes` sur la forme, et la forme juste en MISC (`CorrectForm=`), selon UD. Des mots collés par erreur ne sont pas une faute de forme : ils sont séparés en tokens (LT-8)."
+  "t": "Fautes du texte. Une faute évidente de l'édition (*mitarentur*) prend le lemme du mot juste, `Typo=Yes` sur la forme, et la forme juste en MISC (`CorrectForm=`), selon UD. Des mots collés par erreur ne sont pas une faute de forme : ils sont séparés en tokens (SEG-8)."
  },
  "LG-10": {
   "f": "Lemmatisation · Graphie",
@@ -1198,11 +1198,11 @@ EXERCITIA.regles = {
  },
  "LI-4": {
   "f": "Lemmatisation · Prépositions, conjonctions, particules, interjections",
-  "t": "Coordonnants et connecteurs composés. *itaque* (un mot, décision 38), *namque*, *atque*, *neque*, *etenim*, *quoque*, *quidem*, *equidem*, *igitur*, *ergo*, *enim*, *autem*, *tamen*, *verum*, *vero*, *sed*, *at*, *ast*, *aut*, *vel*. *itaque* n'est jamais lemmatisé *ita* (Perseus). Les enclitiques *-que*, *-ve*, *-ne*, *-ce* relèvent de LT-1."
+  "t": "Coordonnants et connecteurs composés. *itaque* (un mot, décision 38), *namque*, *atque*, *neque*, *etenim*, *quoque*, *quidem*, *equidem*, *igitur*, *ergo*, *enim*, *autem*, *tamen*, *verum*, *vero*, *sed*, *at*, *ast*, *aut*, *vel*. *itaque* n'est jamais lemmatisé *ita* (Perseus). Les enclitiques *-que*, *-ve*, *-ne*, *-ce* relèvent de SEG-1."
  },
  "LI-5": {
   "f": "Lemmatisation · Prépositions, conjonctions, particules, interjections",
-  "t": "Prépositions. Lemme = forme, graphie de référence (*apud*, *adversus* / *adversum* ⇒ *adversus*, *erga*, *penes*, *tenus*, *usque*). *de*, *in*, *sub*, *super*, *pro*, *prae* : chacun son lemme. Une préposition postposée (*mecum*, *quamobrem*) suit LT-2."
+  "t": "Prépositions. Lemme = forme, graphie de référence (*apud*, *adversus* / *adversum* ⇒ *adversus*, *erga*, *penes*, *tenus*, *usque*). *de*, *in*, *sub*, *super*, *pro*, *prae* : chacun son lemme. Une préposition postposée (*mecum*, *quamobrem*) suit SEG-2."
  },
  "LI-6": {
   "f": "Lemmatisation · Prépositions, conjonctions, particules, interjections",
@@ -1222,7 +1222,7 @@ EXERCITIA.regles = {
  },
  "LN-4": {
   "f": "Lemmatisation · Nombres",
-  "t": "Adverbes multiplicatifs. *semel*, *bis*, *ter*, *quater*, *quinquies*, *decies*, *centies*… : lemme = forme (`ADV`, `NumType=Mult`)."
+  "t": "Adverbes multiplicatifs. *semel*, *bis*, *ter*, *quater*, *quinquiens*, *decies*, *centiens*, *millies*… : lemme = vedette du Vocabularium (`ADV`, `NumType=Mult`). Les finales *-ies* et *-iens* sont deux graphies d'un même mot (LG-6) : le Vocabularium n'a qu'une entrée par adverbe, sous la vedette du Lewis & Short (*deciens* ⇒ *decies* ; *quinquies* ⇒ *quinquiens* ; *vicies* ⇒ *viciens* ; *centies* ⇒ *centiens*)."
  },
  "LN-5": {
   "f": "Lemmatisation · Nombres",
@@ -1334,35 +1334,35 @@ EXERCITIA.regles = {
  },
  "SEG-1": {
   "f": "Lemmatisation · Segmentation",
-  "t": "(LT-1 du chapitre Segmentation) Enclitiques. *-que*, *-ve*, *-ne* (interrogatif), *-ce* démonstratif non lexicalisé sont des mots à part, dans un mot multi-tokens (CO-3, INT-2) : lemmes *que*, *ve*, *ne*. Ne sont pas découpés les mots où la finale fait partie du lemme : *itaque*, *namque*, *atque*, *neque*, *quoque*, *quisque*, *uterque*, *ubique*, *undique*, *plerique*, *denique*, *utique*, *quinque*, *usque*, *absque*, *cumque* ; *-ne* de…"
+  "t": "Enclitiques. *-que*, *-ve*, *-ne* (interrogatif), *-ce* démonstratif non lexicalisé sont des mots à part, dans un mot multi-tokens (CO-3, INT-2) : lemmes *que*, *ve*, *ne*. Ne sont pas découpés les mots où la finale fait partie du lemme : *itaque*, *namque*, *atque*, *neque*, *quoque*, *quisque*, *uterque*, *ubique*, *undique*, *plerique*, *denique*, *utique*, *quinque*, *usque*, *absque*, *cumque* ; *-ne* de…"
  },
  "SEG-2": {
   "f": "Lemmatisation · Segmentation",
-  "t": "(LT-2 du chapitre Segmentation) Préposition postposée. *mecum*, *tecum*, *secum*, *nobiscum*, *vobiscum*, *quocum*, *quacum*, *quibuscum* : deux mots, *ego* / *tu* / *sui* / *nos* / *vos* / *qui* + *cum*. *quamobrem*, *quapropter*, *quemadmodum*, *quare*, *quomodo*, *postmodum*, *interea*, *praeterea*, *postea*, *antea* ne sont pas découpés : ils ont une entrée propre."
+  "t": "Préposition postposée. *mecum*, *tecum*, *secum*, *nobiscum*, *vobiscum*, *quocum*, *quacum*, *quibuscum* : deux mots, *ego* / *tu* / *sui* / *nos* / *vos* / *qui* + *cum*. *quamobrem*, *quapropter*, *quemadmodum*, *quare*, *quomodo*, *postmodum*, *interea*, *praeterea*, *postea*, *antea* ne sont pas découpés : ils ont une entrée propre."
  },
  "SEG-3": {
   "f": "Lemmatisation · Segmentation",
-  "t": "(LT-3 du chapitre Segmentation) Prodélision et aphérèse. *certumst*, *dictust*, *opust*, *meliust*, *necessest* : deux mots, le second de lemme *sum* (*st*, *s*) (décision 52). *'st* séparé : *sum*."
+  "t": "Prodélision et aphérèse. *certumst*, *dictust*, *opust*, *meliust*, *necessest* : deux mots, le second de lemme *sum* (*st*, *s*) (décision 52). *'st* séparé : *sum*."
  },
  "SEG-4": {
   "f": "Lemmatisation · Segmentation",
-  "t": "(LT-4 du chapitre Segmentation) Crase et formes contractées. *nostin* (*nostine*) ⇒ *nosco* + *ne* ; *satin* ⇒ *satis* + *ne* ; *viden* ⇒ *video* + *ne* ; *ain* ⇒ *aio* + *ne* ; *sis* « si tu veux » (= *si vis*) et *sodes* ne sont pas découpés : `ADV`, lemme *sis* (*si* + *vis* figé) et *sodes* (MOD-2). *ilicet*, *scilicet*, *videlicet* : un mot, entrée propre."
+  "t": "Crase et formes contractées. *nostin* (*nostine*) ⇒ *nosco* + *ne* ; *satin* ⇒ *satis* + *ne* ; *viden* ⇒ *video* + *ne* ; *ain* ⇒ *aio* + *ne* ; *sis* « si tu veux » (= *si vis*) et *sodes* ne sont pas découpés : `ADV`, lemme *sis* (*si* + *vis* figé) et *sodes* (MOD-2). *ilicet*, *scilicet*, *videlicet* : un mot, entrée propre."
  },
  "SEG-5": {
   "f": "Lemmatisation · Segmentation",
-  "t": "(LT-5 du chapitre Segmentation) Composés soudés par l'édition. Une soudure qui n'est pas un mot du Vocabularium est découpée, et chaque partie a son lemme : *egoipse* ⇒ *ego* + *ipse* ; *seipsum* ⇒ *se* + *ipse* ; *nosmetipsi* ⇒ *nos* + *ipse* ; *inquantum* ⇒ *in* + *quantum* ; *idest* ⇒ *id* + *est*. Un composé que le Vocabularium a (*quamquam*, *etiamsi*, *quantumvis*, *nihilominus*, *respublica* ⇒ voir LT-7) reste un mot."
+  "t": "Composés soudés par l'édition. Une soudure qui n'est pas un mot du Vocabularium est découpée, et chaque partie a son lemme : *egoipse* ⇒ *ego* + *ipse* ; *seipsum* ⇒ *se* + *ipse* ; *nosmetipsi* ⇒ *nos* + *ipse* ; *inquantum* ⇒ *in* + *quantum* ; *idest* ⇒ *id* + *est*. Un composé que le Vocabularium a (*quamquam*, *etiamsi*, *quantumvis*, *nihilominus*, *respublica* ⇒ voir SEG-7) reste un mot."
  },
  "SEG-6": {
   "f": "Lemmatisation · Segmentation",
-  "t": "(LT-6 du chapitre Segmentation) Mots séparés par l'édition et tmèse. Un mot que l'édition coupe à tort (*con tra*) a le lemme du mot entier sur la première partie, selon UD. Une tmèse (*per mihi gratum*, *inque ligatus*, *quae me cumque vocant*) : chaque partie garde son propre lemme (*per* = *per* préfixe-adverbe ⇒ *per*), on ne reconstruit pas le composé."
+  "t": "Mots séparés par l'édition et tmèse. Un mot que l'édition coupe à tort (*con tra*) a le lemme du mot entier sur la première partie, selon UD. Une tmèse (*per mihi gratum*, *inque ligatus*, *quae me cumque vocant*) : chaque partie garde son propre lemme (*per* = *per* préfixe-adverbe ⇒ *per*), on ne reconstruit pas le composé."
  },
  "SEG-7": {
   "f": "Lemmatisation · Segmentation",
-  "t": "(LT-7 du chapitre Segmentation) *res publica*, *jus jurandum*. Écrits en deux mots, deux lemmes (*res* + *publicus*, *jus* + *juro*). Écrits en un mot (*respublica*, *jusjurandum*) : un mot, lemme *respublica* (entrée du Vocabularium) ; *jusjurandum* ⇒ vedette du Vocabularium, sinon découpé."
+  "t": "*res publica*, *jus jurandum*. Écrits en deux mots, deux lemmes (*res* + *publicus*, *jus* + *juro*). Écrits en un mot (*respublica*, *jusjurandum*) : un mot, lemme *respublica* (entrée du Vocabularium) ; *jusjurandum* ⇒ vedette du Vocabularium, sinon découpé."
  },
  "SEG-8": {
   "f": "Lemmatisation · Segmentation",
-  "t": "(LT-8 du chapitre Segmentation) Mots collés par erreur. Quand l'édition ou sa numérisation écrit ensemble, sans espace, des mots qui ne forment pas un mot (*iamveterem*, *tamengenio*, *etfiliisconcubinarum*), on les sépare en autant de tokens qu'il y a de mots. Chacun reçoit son lemme, sa catégorie, ses traits, sa tête et sa relation, comme si l'espace était écrite. Ce n'est pas un mot multi-tokens : il n'y a pas de ligne de plage, car cette…"
+  "t": "Mots collés par erreur. Quand l'édition ou sa numérisation écrit ensemble, sans espace, des mots qui ne forment pas un mot (*iamveterem*, *tamengenio*, *etfiliisconcubinarum*), on les sépare en autant de tokens qu'il y a de mots. Chacun reçoit son lemme, sa catégorie, ses traits, sa tête et sa relation, comme si l'espace était écrite. Ce n'est pas un mot multi-tokens : il n'y a pas de ligne de plage, car cette…"
  },
  "LD-1": {
   "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
@@ -1478,7 +1478,7 @@ EXERCITIA.regles = {
  },
  "LV-10": {
   "f": "Lemmatisation · Verbes",
-  "t": "Verbes à préfixe. Un verbe composé a son propre lemme, distinct du simple (*adeo* ≠ *eo*, *perficio* ≠ *facio*). La graphie du préfixe est celle de la vedette de référence (LX-3, Graphie) : *adficio* ⇒ *afficio*, *conlocare* ⇒ *colloco*, *inmitto* ⇒ *immitto*, *exspecto* (le Lewis & Short a *exspecto*), *exsisto* (et non *existo*). Une tmèse (*per mihi gratum*, *inque ligatus*) est traitée en Segmentation (LT-6)."
+  "t": "Verbes à préfixe. Un verbe composé a son propre lemme, distinct du simple (*adeo* ≠ *eo*, *perficio* ≠ *facio*). La graphie du préfixe est celle de la vedette de référence (LX-3, Graphie) : *adficio* ⇒ *afficio*, *conlocare* ⇒ *colloco*, *inmitto* ⇒ *immitto*, *exspecto* (le Lewis & Short a *exspecto*), *exsisto* (et non *existo*). Une tmèse (*per mihi gratum*, *inque ligatus*) est traitée en Segmentation (SEG-6)."
  },
  "LV-11": {
   "f": "Lemmatisation · Verbes",

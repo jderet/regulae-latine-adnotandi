@@ -31,9 +31,9 @@
     - *vel* : un lemme ; *-ve* enclitique : *ve*.
     - *si*, *sin*, *nisi*, *etsi*, *etiamsi*, *tametsi*, *quasi*, *quamvis*, *quamquam*, *postquam*, *antequam*, *priusquam* : chacun son lemme quand il est écrit en un mot ; écrit en deux mots (*post quam*), chaque mot a le sien ([FIX-1](../phaenomena/fixed.md#regle)).
 
-    **LI-4. Coordonnants et connecteurs composés.** *itaque* (un mot, décision 38), *namque*, *atque*, *neque*, *etenim*, *quoque*, *quidem*, *equidem*, *igitur*, *ergo*, *enim*, *autem*, *tamen*, *verum*, *vero*, *sed*, *at*, *ast*, *aut*, *vel*. *itaque* n'est jamais lemmatisé *ita* (Perseus). Les enclitiques *-que*, *-ve*, *-ne*, *-ce* relèvent de [LT-1](segmentatio.md).
+    **LI-4. Coordonnants et connecteurs composés.** *itaque* (un mot, décision 38), *namque*, *atque*, *neque*, *etenim*, *quoque*, *quidem*, *equidem*, *igitur*, *ergo*, *enim*, *autem*, *tamen*, *verum*, *vero*, *sed*, *at*, *ast*, *aut*, *vel*. *itaque* n'est jamais lemmatisé *ita* (Perseus). Les enclitiques *-que*, *-ve*, *-ne*, *-ce* relèvent de [SEG-1](segmentatio.md).
 
-    **LI-5. Prépositions.** Lemme = forme, graphie de référence (*apud*, *adversus* / *adversum* ⇒ *adversus*, *erga*, *penes*, *tenus*, *usque*). *de*, *in*, *sub*, *super*, *pro*, *prae* : chacun son lemme. Une préposition postposée (*mecum*, *quamobrem*) suit [LT-2](segmentatio.md).
+    **LI-5. Prépositions.** Lemme = forme, graphie de référence (*apud*, *adversus* / *adversum* ⇒ *adversus*, *erga*, *penes*, *tenus*, *usque*). *de*, *in*, *sub*, *super*, *pro*, *prae* : chacun son lemme. Une préposition postposée (*mecum*, *quamobrem*) suit [SEG-2](segmentatio.md).
 
     **LI-6. Interjections.** Lemme = forme normalisée par le Vocabularium (*o*, *heu*, *eheu*, *ah*, *a* interjection ⇒ *ah*, *vae*, *ecce*, *en*, *eia*, *euoe*, *pol*, *edepol*, *ecastor*, *mehercule* ⇒ *mehercle*, *alleluia* ⇒ *alleluja*, *hem*, *em*, *ehem*, *hercle*). *o* est `INTJ` dans tous ses emplois, devant un vocatif comme seul ([VOC-3](../phaenomena/uocatiuus.md#regle), écart validé avec la [décision 18](../normes/adnotationes.md), qui en faisait un `PART`).
 

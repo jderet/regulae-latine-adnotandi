@@ -14,7 +14,7 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
 ## Rule
 
 !!! abstract "Standard"
-    **LEM-1.** Reference. The lemma is the Lewis & Short headword, without quantities, in lower case except for proper names. It is written with consonantal *v* and *j*, as in that dictionary (*venio*, *jam*). The MISC column gives the entry (`LS=`) and the LiLa *Lemma Bank* lemma (`LiLa=`). A word missing from Lewis & Short takes the Gaffiot headword (`Gaffiot=`).
+    **LEM-1.** Reference. The lemma is the spelling of an entry of the adnotationes-latinae Vocabularium ([LX-1](../lemmatisatio/principia.md)), which gathers the headwords of Lewis & Short, then Gaffiot and Georges. It is written without quantities, in lower case except for proper names, with consonantal *v* and *j* as in Lewis & Short (*venio*, *jam*). The MISC column gives the entry identifier (`Lemme=`), the Lewis & Short entry (`LS=`) or failing that the Gaffiot one (`Gaffiot=`), and the LiLa *Lemma Bank* lemma (`LiLa=`). A word missing from the Vocabularium follows [LX-8](../lemmatisatio/principia.md).
 
     **LEM-2.** Verbs:
 
@@ -87,7 +87,7 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
 
 **Tests.**
 
-1. Own lemma or base lemma? Look the form up as a Lewis & Short headword. An adjective or participle has its own lemma only if there is an adjective or noun entry (PTC-5, SUB-1). A comparative or superlative has its own lemma only if there is no positive (*prior*, *ultimus*).
+1. Own lemma or base lemma? Look the form up as a Vocabularium entry. An adjective or participle has its own lemma only if there is an adjective or noun entry (PTC-5, SUB-1). A comparative or superlative has its own lemma only if there is no positive (*prior*, *ultimus*).
 2. `Voice` of a deponent? Look at the ending, not the meaning: *-tur*, *-ri*, *-tus est* give Pass; *-ns* or *-turus* give Act.
 
 **Grounds.**

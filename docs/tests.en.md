@@ -1309,7 +1309,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### SUB-1
 
-[SUB-1](phaenomena/substantiuum.md#rule): An adjective or participle used as a noun is `NOUN`, under the noun's lemma, if Lewis & Short has a noun entry for that sense.
+[SUB-1](phaenomena/substantiuum.md#rule): An adjective or participle used as a noun is `NOUN`, under the noun's lemma, if the Vocabularium has a noun entry for that sense ([LS-6](lemmatisatio/substantiua.md)).
 
 - `rel-01b` *is qui uenit amicus est*
     - *amicus* : `NOUN`, lemma *amicus*
@@ -1744,7 +1744,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### DET-1
 
-[DET-1](phaenomena/determinans.md#rule): The category depends on the lemma, not on the use.
+[DET-1](phaenomena/determinans.md#rule): For lexemes that can stand alone or go with a noun, the category depends on the lemma, not on the use: they are `DET` in both uses.
 
 - `gen-08` *illum uidi*
     - *illum* : `DET`

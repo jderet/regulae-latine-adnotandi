@@ -14,7 +14,7 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
 ## Règle
 
 !!! abstract "Norme"
-    **LEM-1.** Référence. Le lemme est la vedette du Lewis & Short, sans quantités, en minuscules sauf pour les noms propres. Il porte *v* et *j* consonantiques comme ce dictionnaire (*venio*, *jam*). La colonne MISC donne l'article (`LS=`) et le lemme de la *Lemma Bank* LiLa (`LiLa=`). Un mot absent du Lewis & Short prend la vedette du Gaffiot (`Gaffiot=`).
+    **LEM-1.** Référence. Le lemme est la graphie d'une entrée du Vocabularium d'adnotationes-latinae ([LX-1](../lemmatisatio/principia.md)), qui réunit les vedettes du Lewis & Short, puis du Gaffiot et du Georges. Il est sans quantités, en minuscules sauf pour les noms propres, avec *v* et *j* consonantiques comme le Lewis & Short (*venio*, *jam*). La colonne MISC donne l'identifiant de l'entrée (`Lemme=`), l'article du Lewis & Short (`LS=`) ou à défaut du Gaffiot (`Gaffiot=`), et le lemme de la *Lemma Bank* LiLa (`LiLa=`). Un mot absent du Vocabularium suit [LX-8](../lemmatisatio/principia.md).
 
     **LEM-2.** Verbes :
 
@@ -87,7 +87,7 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
 
 **Tests.**
 
-1. Lemme propre ou lemme de base ? On cherche la forme comme vedette dans le Lewis & Short. Un adjectif ou un participe n'a son propre lemme que s'il y a un article d'adjectif ou de nom (PTC-5, SUB-1). Un comparatif ou un superlatif n'a son propre lemme que s'il n'y a pas de positif (*prior*, *ultimus*).
+1. Lemme propre ou lemme de base ? On cherche la forme comme entrée du Vocabularium. Un adjectif ou un participe n'a son propre lemme que s'il y a une entrée d'adjectif ou de nom (PTC-5, SUB-1). Un comparatif ou un superlatif n'a son propre lemme que s'il n'y a pas de positif (*prior*, *ultimus*).
 2. `Voice` d'un déponent ? On regarde la désinence, non le sens : *-tur*, *-ri*, *-tus est* donnent Pass, et *-ns* ou *-turus* donnent Act.
 
 **Fondements.** Pinkster (I, ch. 3) décrit les classes de mots et leurs catégories flexionnelles : nombre, cas et genre des nominaux (§ 3.2–3.9), catégories du verbe fini (§ 3.12) et formes non finies (§ 3.13–3.21). Il appelle déponents les verbes de forme passive et de sens actif, qui ont pourtant des participes présent et futur actifs (§ 3.12), d'où LEM-9 et le test 2. Le système temporel latin oppose les formes de l'*infectum* et celles du *perfectum* (§ 7.4), que le trait `Aspect` exprime (Imp, Perf), d'où LEM-8.

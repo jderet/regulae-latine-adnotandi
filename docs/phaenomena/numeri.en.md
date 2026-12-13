@@ -34,7 +34,7 @@ The treebanks agree on simple cardinals (`NUM` `nummod`). They diverge on:
 
     Choose the ordinal when Latin would read an ordinal (*legio decima*, *anno duodecimo*).
 
-    **NUM-6.** Distributives (*singuli*, *bini*, *terni*) are `ADJ` with `NumType=Dist`, and `amod` of the noun. Multiplicative adverbs (*semel*, *bis*, *ter*, *quater*, *deciens*, *miliens*) are `ADV` with `NumType=Mult`, and `advmod` of the verb or of the number they multiply (*bis mille*).
+    **NUM-6.** Distributives (*singuli*, *bini*, *terni*) are `ADJ` with `NumType=Dist`, and `amod` of the noun. Multiplicative adverbs (*semel*, *bis*, *ter*, *quater*, *decies*, *millies*) are `ADV` with `NumType=Mult`, and `advmod` of the verb or of the number they multiply (*bis mille*).
 
     **NUM-7.** A number inside a measure keeps its own rule, and the measure takes the relation given by the relevant page:
 

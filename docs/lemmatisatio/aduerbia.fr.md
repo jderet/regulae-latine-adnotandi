@@ -45,7 +45,7 @@
 
     **LA-6. Adverbes interrogatifs et relatifs.** *cur*, *quare* (un mot, lemme *quare*), *quamobrem*, *quemadmodum*, *quomodo*, *ubi*, *unde*, *quo*, *qua*, *quando*, *quotiens*, *quam* : chacun son lemme. *quare* n'est jamais lemmatisé *qua* (PROIEL : *qua* ⇒ *quare*, erreur).
 
-    **LA-7. Adverbes de négation et d'affirmation.** *non*, *haud*, *ne* (adverbe, [NEG-3](../phaenomena/negatio.md#regle)), *nequaquam*, *neutiquam*, *minime* (⇒ *parum*, LA-4), *immo*, *etiam*, *sane*, *nae* « certes » (⇒ *ne* interjection, LI-3), *quidem* (`PART`).
+    **LA-7. Adverbes de négation et d'affirmation.** *non*, *haud*, *ne* (adverbe, [NEG-3](../phaenomena/negatio.md#regle) ; tous trois `PART` par [NEG-1](../phaenomena/negatio.md#regle)), *nequaquam*, *neutiquam*, *minime* (⇒ *parum*, LA-4), *immo*, *etiam*, *sane*, *nae* « certes » (⇒ *ne* interjection, LI-3), *quidem* (`PART`).
 
 ## Par rapport aux treebanks
 

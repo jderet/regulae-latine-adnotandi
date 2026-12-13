@@ -9,9 +9,7 @@ EXERCITIA.apropos = `Ces exercices accompagnent la norme **Regulae Latine adnota
 
 **Les types d'exercices.** Relation d'un mot (sa tête est indiquée). Tête d'un mot (clic). Catégorie. Lemme (saisie libre, graphie exigée). Traits morphologiques. Classement. Questions de cours, vrai ou faux. Erreur à trouver dans un arbre. Arbre complet (tête et relation de chaque mot, parfois avec la catégorie).
 
-**Contrôle.** Toutes les phrases sont exportées en CoNLL-U et passées au vérificateur de la norme (\`scripts/verifier.py\`) par \`node scripts/exercitia.mjs verifier\`, qui contrôle aussi que chaque arbre est bien formé, que chaque règle citée existe et que chaque lemme figure dans le Vocabularium.
-
-**Numérotation.** Le chapitre *Segmentation* de la lemmatisation numérote ses règles LT-1 à LT-7, comme la fiche *Lieu et temps*. Ici, elles sont appelées SEG-1 à SEG-7 pour éviter la confusion.`;
+**Contrôle.** Toutes les phrases sont exportées en CoNLL-U et passées au vérificateur de la norme (\`scripts/verifier.py\`) par \`node scripts/exercitia.mjs verifier\`, qui contrôle aussi que chaque arbre est bien formé, que chaque règle citée existe et que chaque lemme figure dans le Vocabularium.`;
 
 EXERCITIA.exclues = [
 ];

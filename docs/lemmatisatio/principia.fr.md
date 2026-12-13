@@ -70,7 +70,7 @@ La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md
 
     La graphie se construit mécaniquement, sans jugement :
 
-    - on retire quantités, accents et tout signe qui n'est pas une lettre (*in+quantum* ⇒ découpé par LT-5 s'il s'agit d'une soudure, sinon *inquantum*) ;
+    - on retire quantités, accents et tout signe qui n'est pas une lettre (*in+quantum* ⇒ découpé par SEG-5 s'il s'agit d'une soudure, sinon *inquantum*) ;
     - minuscules, avec une majuscule initiale pour un nom propre ;
     - *u* consonne ⇒ *v*, à l'initiale devant voyelle (*uirgareum* ⇒ *virgareum*) ou entre deux voyelles, sauf après *q* et *g* ;
     - *i* ⇒ *j* à l'initiale devant une autre voyelle que *i*, sauf dans un nom propre (décision 98) ;

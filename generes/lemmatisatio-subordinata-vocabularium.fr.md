@@ -3,8 +3,8 @@
 | vedette principale du Lewis & Short = un article | 43 560 | 59.9 % |
 | vedette principale du Lewis & Short = un sous-lemme dans l'article d'un autre mot | 9 833 | 13.5 % |
 | vedette principale du Lewis & Short = l'article d'un autre mot, sans sous-lemme (renvoi « v. ») | 685 | 0.9 % |
-| absents du Lewis & Short (Gaffiot ou Georges seuls) | 18 634 | 25.6 % |
-| total (lemmes, locutions, degrés) | 72 712 | 100 % |
+| absents du Lewis & Short (Gaffiot ou Georges seuls) | 18 631 | 25.6 % |
+| total (lemmes, locutions, degrés) | 72 709 | 100 % |
 
 Le Gaffiot traite de son côté 3 511 de ces lemmes dans l'article d'un autre (sous-lemme « || »).
 

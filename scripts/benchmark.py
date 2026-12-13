@@ -301,11 +301,8 @@ def regles_norme():
     for f in sorted((RACINE / "docs" / "lemmatisatio").glob("*.fr.md")):
         src = f.read_text(encoding="utf-8")
         titre = (re.search(r"^# (.+)$", src, re.M) or [None, f.stem])[1]
-        for r in re.finditer(r"^\s*\*\*(L[A-Z]-\d+)\.", src, re.M):
-            id_ = r.group(1)
-            if f.name.startswith("segmentatio"):
-                id_ = id_.replace("LT-", "SEG-")
-            out.setdefault(id_, "Lemmatisation · " + titre)
+        for r in re.finditer(r"^\s*\*\*((?:L[A-Z]|SEG)-\d+)\.", src, re.M):
+            out.setdefault(r.group(1), "Lemmatisation · " + titre)
     return out
 
 
@@ -905,8 +902,8 @@ def regles_site(langue):
         titre = (re.search(r"^# (.+)$", texte_f, re.M) or [None, f.stem])[1]
         lien = f"lemmatisatio/{f.name[:-6]}.md{TXT[langue]['ancre_lem']}"
         regles = []
-        for r in re.finditer(r"^\s*\*\*(L[A-Z]-\d+)\.\s*(.*?)\*\*", texte_f, re.M):
-            id_ = r.group(1).replace("LT-", "SEG-") if f.name.startswith("segmentatio") else r.group(1)
+        for r in re.finditer(r"^\s*\*\*((?:L[A-Z]|SEG)-\d+)\.\s*(.*?)\*\*", texte_f, re.M):
+            id_ = r.group(1)
             if id_ not in {x[0] for x in regles}:
                 regles.append((id_, lien, r.group(2).strip().rstrip(".") or ""))
         if regles:

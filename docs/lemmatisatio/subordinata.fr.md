@@ -202,8 +202,8 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
 
   Aucune ressource lue ne fait de la place dans un dictionnaire un critère de lemme. Ni le Forcellini lui-même, ni le LASLA, qui le suit, ne le font.
 - **Classes résiduelles.** La classe « autres » du § 1 a été dépouillée mot par mot, du plus fréquent au moins fréquent. Chaque cas relève d'une règle existante :
-    - pronoms pluriels traités dans l'article du singulier (*vos* dans *tu*) : lemmes propres (LP-2, décision du 11/12). Cela explique que Perseus et UDante écrivent *vos* ⇒ *tu*. *nobiscum*, que le Lewis & Short traite dans *ego*, est découpé en deux mots (LT-2) ;
-    - composés et soudures traités dans l'article d'un de leurs éléments (*unusquisque* dans *unus*, *prout* dans *pro*, *antequam* dans *ante*, *crucifigo* dans *crux*, *satisfacio* dans *satis*, *hujuscemodi* dans *modus*) : lemmes propres (LT-5 : un composé que le Vocabularium a garde son lemme) ;
+    - pronoms pluriels traités dans l'article du singulier (*vos* dans *tu*) : lemmes propres (LP-2, décision du 11/12). Cela explique que Perseus et UDante écrivent *vos* ⇒ *tu*. *nobiscum*, que le Lewis & Short traite dans *ego*, est découpé en deux mots (SEG-2) ;
+    - composés et soudures traités dans l'article d'un de leurs éléments (*unusquisque* dans *unus*, *prout* dans *pro*, *antequam* dans *ante*, *crucifigo* dans *crux*, *satisfacio* dans *satis*, *hujuscemodi* dans *modus*) : lemmes propres (SEG-5 : un composé que le Vocabularium a garde son lemme) ;
     - cas figés pris comme adverbes (*forte* dans *fors*, *numero* dans *numerus*, *partim* dans *pars*) : lemmes propres (LA-3) ;
     - noms propres tirés d'un nom commun ou d'un adjectif (*Campus*, *Superi*, *Tertius*) : lemmes propres (LR-7) ;
     - variantes de voix (*adstipulo* / *astipulor*) : deux lemmes au Vocabularium, comme les *lemma variants* de LiLa ;

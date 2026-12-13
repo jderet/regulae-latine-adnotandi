@@ -24,7 +24,7 @@ FEUILLES = {"case", "mark", "cc", "cop", "aux", "aux:pass", "punct"}
 # reparandum : une forme abandonnée dépend de celle qui la remplace, même d'un mot-outil (EX-9)
 DEP_FEUILLES = {"fixed", "conj", "punct", "reparandum"}
 DET = {"hic", "ille", "iste", "ipse", "idem", "is", "omnis", "totus", "cunctus", "solus", "alius", "alter",
-       "ceterus", "reliquus", "nullus", "ullus", "uterque", "neuter", "quisque", "quidam", "quicumque",
+       "ceterus", "reliquus", "nullus", "ullus", "uter", "uterque", "neuter", "quisque", "quidam", "quicumque",
        "multus", "paucus", "tantus", "talis", "quantus", "qualis", "tot", "quot", "meus", "tuus", "suus",
        "noster", "uester", "nonnullus", "quilibet", "quiuis", "unusquisque", "plerique"}
 PRON = {"ego", "tu", "nos", "uos", "sui", "quisquam", "nemo", "nihil"}
@@ -110,7 +110,8 @@ def verifier(mots):
             E.append(("COP-3", m["id"], f"{r} {lem}"))
         if r == "amod" and up == "VERB":
             E.append(("PTC-1", m["id"], "participe amod"))
-        if lem in DET and up != "DET" and r != "fixed" and not (lem == "hic" and up == "ADV"):
+        if lem in DET and up != "DET" and r != "fixed" and not (lem == "hic" and up == "ADV") \
+                and not (lem == "uter" and up == "NOUN"):   # uter, utris « outre »
             E.append(("DET-1", m["id"], f"{lem} {up}"))
         if lem in PRON and up != "PRON" and r != "fixed":
             E.append(("DET-2", m["id"], f"{lem} {up}"))

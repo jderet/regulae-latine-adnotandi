@@ -1,4 +1,4 @@
-842 entrées.
+841 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -345,8 +345,7 @@
 | **vicesimus** | PROPN | `L074738` | 2 |  |  |  |  | uicesimus 2 |  |
 | **Vicetia** | PROPN | `L074739` | 1 |  |  |  |  |  | uicentia 1 |
 | **vicia** | NOUN | `L074741,L074742` | 2 |  |  | vicia 2 |  |  |  |
-| **viciens** | ADV | `L074745` | 2 |  | viciens 1 | vicie(n)s 1 |  |  |  |
-| **vicies** | ADV | `L074746` | 1 |  |  | vicie(n)s 1 |  |  |  |
+| **viciens** | ADV | `L074745` | 3 |  | viciens 1 | vicie(n)s 2 |  |  |  |
 | **vicina** | NOUN | `L074748,L074749` | 1 |  |  | vicina 1 |  |  |  |
 | **vicine** | ADV | `L074753` | 3 |  |  |  | uicine 2 |  | uicine 1 |
 | **vicinia** | NOUN | `L074754` | 3 |  |  |  |  |  | uicinia 3 |

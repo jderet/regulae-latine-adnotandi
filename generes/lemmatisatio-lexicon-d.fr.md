@@ -1,4 +1,4 @@
-1006 entrées.
+1005 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -89,7 +89,6 @@
 | **Decapolis** | PROPN | `L020098` | 3 |  |  | Decapolis 3 |  |  |  |
 | **decasyllabus** | ADJ | `L020109` | 1 |  |  |  |  |  | decasyllabus 1 |
 | **decedo** | VERB | `L020113` | 24 |  | decedo 1 | decedo 19 | decedo 2 | decedo 1 | decedo 1 |
-| **decem** | ADV | `L020116` | 1 |  |  |  | decem 1 |  |  |
 | **decem** | NUM | `L020116` | 130 | decem 5 | decem 5 | decem 43 | decem 4 | decem 71 | decem 2 |
 | **December** | ADJ | `L020117` | 39 |  |  | December 2 |  | december 37 |  |
 | **December** | NOUN | `L020117` | 6 |  |  |  |  | december 6 |  |
@@ -111,7 +110,7 @@
 | **decet** | VERB | `L020178` | 59 | decet 14 | decet 4 | decet 18 | decet 12 | decet 1 | decet 10 |
 | **decibilis** | NOUN | `L020186` | 1 |  |  |  | decibilis 1 |  |  |
 | **decido** | VERB | `L020190,L020191` | 39 | decido 3 | decido 4 | decido 12 | decido 19 | decido 1 |  |
-| **decies** | ADV | `L020194` | 1 |  | decies 1 |  |  |  |  |
+| **decies** | ADV | `L020194` | 2 |  | decies 1 |  | decem 1 |  |  |
 | **decima** | NOUN | `L020197` | 7 |  |  |  |  | decima 7 |  |
 | **decimanus** | ADJ | `L020200` | 4 |  |  | decumanus 3, decimanus 1 |  |  |  |
 | **decimanus** | NOUN | `L020201` | 1 |  |  | decimanus 1 |  |  |  |

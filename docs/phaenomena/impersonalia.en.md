@@ -15,7 +15,7 @@ UD attaches a subject clause as `csubj`. The treebanks diverge:
 
     The verbs concerned are *oportet*, *licet*, *libet*, *decet*, *placet*, *constat*, *apparet*, *accidit*, *contingit*, *fit*, *sequitur*, *interest*, *refert*, and *necesse est* or *opus est* ([ACI-1](accusativus-cum-infinitivo.md#rule), [UT-1](ut-completiva.md#rule)). So in *salvos sis licet*, *sis* is `csubj` of *licet*.
 
-    **IMP-2.** The accusative with *oportet* + infinitive (*te oportet ire*) is the subject of the infinitive (`nsubj` of *ire*), which is `csubj` of *oportet*. The dative with *licet*, *libet*, *placet*, *expedit* (*licet mihi*) is `obl:arg` of the impersonal verb ([OBQ-1](obliqui.md#rule)). When the infinitive has its own subject complement (*licet mihi esse beato*), that complement follows [PRD-2](praedicatiuum.md#rule).
+    **IMP-2.** The accusative with *oportet* + infinitive (*te oportet ire*) is the subject of the infinitive (`nsubj` of *ire*), which is `csubj` of *oportet*. The dative with *licet*, *libet*, *placet*, *expedit* (*licet mihi*) is `obl:arg` of the impersonal verb ([OBQ-1](obliqui.md#rule)). When the infinitive is *esse* with a predicate (*licet mihi esse beato*), the predicate heads the `csubj` clause and *esse* is its `cop` ([COP-1](copula.md#rule)).
 
     **IMP-3.** Verbs of feeling (*pudet*, *piget*, *paenitet*, *taedet*, *miseret*):
 

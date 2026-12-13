@@ -5,12 +5,12 @@
 ## Rule
 
 !!! abstract "Standard"
-    **DET-1.** The category depends on the lemma, not on the use. Lexemes that can stand alone or go with a noun are `DET` in both uses:
+    **DET-1.** For lexemes that can stand alone or go with a noun, the category depends on the lemma, not on the use: they are `DET` in both uses. The interrogative, the *qu-* indefinites and the relative are the exception ([DET-3](#rule)). These lexemes are:
 
     - demonstratives: *hic*, *iste*, *ille*;
     - *is*, *idem*, *ipse*;
-    - pronominal adjectives: *alius*, *alter*, *uterque*, *neuter*, *ullus*, *nullus*, *solus*, *totus*, *unusquisque*;
-    - indefinites: *quidam*, *quisque*, *quilibet*, *quiuis*;
+    - pronominal adjectives: *alius*, *alter*, *uter* ("which of two"; *uter, utris* "wineskin" is a noun), *uterque*, *neuter*, *ullus*, *nullus*, *solus*, *totus*, *unusquisque*;
+    - indefinites: *quidam*, *quisque*, *quicumque*, *quilibet*, *quiuis*;
     - quantifiers: *omnis*, *cunctus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerique*, *nonnullus*;
     - correlatives: *talis*, *tantus*, *qualis*, *quantus*, *tot*, *quot*;
     - possessives: *meus*, *tuus*, *suus*, *noster*, *uester*.

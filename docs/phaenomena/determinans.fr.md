@@ -5,12 +5,12 @@
 ## Règle
 
 !!! abstract "Norme"
-    **DET-1.** La catégorie dépend du lemme, non de l'emploi. Les lexèmes qui s'emploient aussi bien seuls qu'avec un nom sont `DET`, dans les deux emplois :
+    **DET-1.** Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. L'interrogatif, les indéfinis en *qu-* et le relatif font exception ([DET-3](#regle)). Ces lexèmes sont :
 
     - démonstratifs : *hic*, *iste*, *ille* ;
     - *is*, *idem*, *ipse* ;
-    - adjectifs pronominaux : *alius*, *alter*, *uterque*, *neuter*, *ullus*, *nullus*, *solus*, *totus*, *unusquisque* ;
-    - indéfinis : *quidam*, *quisque*, *quilibet*, *quiuis* ;
+    - adjectifs pronominaux : *alius*, *alter*, *uter* (« lequel des deux » ; *uter, utris* « outre » est un nom), *uterque*, *neuter*, *ullus*, *nullus*, *solus*, *totus*, *unusquisque* ;
+    - indéfinis : *quidam*, *quisque*, *quicumque*, *quilibet*, *quiuis* ;
     - quantifiants : *omnis*, *cunctus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerique*, *nonnullus* ;
     - corrélatifs : *talis*, *tantus*, *qualis*, *quantus*, *tot*, *quot* ;
     - possessifs : *meus*, *tuus*, *suus*, *noster*, *uester*.

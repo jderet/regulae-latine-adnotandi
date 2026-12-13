@@ -7,7 +7,7 @@
 !!! abstract "Norme"
     **IMP-1.** La proposition qui accompagne un verbe impersonnel est son sujet : `csubj`. C'est le cas d'une infinitive, avec ou sans accusatif, d'une proposition en *ut*, *quod* ou *ne*, ou d'un subjonctif sans subordonnant. Les verbes concernés sont *oportet*, *licet*, *libet*, *decet*, *placet*, *constat*, *apparet*, *accidit*, *contingit*, *fit*, *sequitur*, *interest*, *refert*, et *necesse est* ou *opus est* ([ACI-1](accusativus-cum-infinitivo.md#regle), [UT-1](ut-completiva.md#regle)). Ainsi, dans *salvos sis licet*, *sis* est `csubj` de *licet*.
 
-    **IMP-2.** L'accusatif qui accompagne *oportet* + infinitif (*te oportet ire*) est le sujet de l'infinitif (`nsubj` de *ire*), qui est `csubj` d'*oportet*. Le datif de *licet*, *libet*, *placet*, *expedit* (*licet mihi*) est `obl:arg` du verbe impersonnel ([OBQ-1](obliqui.md#regle)). Quand l'infinitif a son propre sujet attribut (*licet mihi esse beato*), celui-ci suit [PRD-2](praedicatiuum.md#regle).
+    **IMP-2.** L'accusatif qui accompagne *oportet* + infinitif (*te oportet ire*) est le sujet de l'infinitif (`nsubj` de *ire*), qui est `csubj` d'*oportet*. Le datif de *licet*, *libet*, *placet*, *expedit* (*licet mihi*) est `obl:arg` du verbe impersonnel ([OBQ-1](obliqui.md#regle)). Quand l'infinitif est *esse* avec un attribut (*licet mihi esse beato*), l'attribut est la tête de la proposition `csubj`, et *esse* en est le `cop` ([COP-1](copula.md#regle)).
 
     **IMP-3.** Verbes de sentiment (*pudet*, *piget*, *paenitet*, *taedet*, *miseret*) :
 

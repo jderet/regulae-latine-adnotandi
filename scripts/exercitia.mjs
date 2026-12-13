@@ -37,13 +37,11 @@ function regles() {
     const src = fs.readFileSync(path.join(dir, f), 'utf8');
     const titre = (src.match(/^# (.+)$/m) || [, f])[1];
     for (const l of src.split('\n')) {
-      const r = l.match(/^\s*\*\*(L[A-Z]-\d+)\.\s*(.*?)\*\*\s*(.*)$/);
+      const r = l.match(/^\s*\*\*((?:L[A-Z]|SEG)-\d+)\.\s*(.*?)\*\*\s*(.*)$/);
       if (!r) continue;
       let t = sansLiens(((r[2] ? r[2] + ' ' : '') + r[3]).trim());
       if (t.length > 420) t = t.slice(0, 417).replace(/\s+\S*$/, '') + '…';
-      // Le chapitre Segmentation numérote ses règles LT-n, comme la fiche Lieu et temps : on les renomme SEG-n.
-      if (f.startsWith('segmentatio')) out[r[1].replace('LT-', 'SEG-')] = { f: 'Lemmatisation · ' + titre, t: `(${r[1]} du chapitre Segmentation) ` + t };
-      else out[r[1]] = { f: 'Lemmatisation · ' + titre, t };
+      out[r[1]] = { f: 'Lemmatisation · ' + titre, t };
     }
   }
   for (const id of EXCLUES) delete out[id];

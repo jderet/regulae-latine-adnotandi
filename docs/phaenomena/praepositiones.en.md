@@ -36,7 +36,7 @@
 
     **PRE-7.** A preposition governing an infinitive or a clause (*inter ualere et aegrotare*, *praeter quod*, *pro eo quod*) depends on the infinitive or pronoun as `case`. The phrase is `obl`, or `advcl` if its head is a finite verb.
 
-    A preposition followed by *quam* (*antequam*, *postquam*, *priusquam*) is a compound subordinator ([CIR-5](circumstantiales.md#rule)), even when written as two words. *post* as `ADP` `mark` before a dating participle (*post traditam*) is a preposition: `case`.
+    A preposition followed by *quam* (*antequam*, *postquam*, *priusquam*) is a compound subordinator ([CIR-5](circumstantiales.md#rule)), even when written as two words. *post* before a dating participle (*post traditam*) remains a preposition: `ADP` `case` of the participle, not `mark`.
 
     **PRE-8.** When two coordinated prepositions govern a single noun (*ante et post brumam*), the first is `case` of the noun, the second is `conj` of the first, and the conjunction is `cc` of the second. A preposition that is not repeated before coordinated nouns (*in urbe et agris*) depends only on the first conjunct ([CO-4](coordinatio.md#rule)).
 

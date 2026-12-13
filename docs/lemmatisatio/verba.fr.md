@@ -55,7 +55,7 @@
 
     **LV-9. Périphrases.** Chaque mot d'une périphrase garde son lemme : *amaturus sum* ⇒ *amo* + *sum* ; *amatum iri* ⇒ *amo* + *eo* ; *opus est* ⇒ *opus* + *sum* ; *necesse est* ⇒ *necesse* + *sum* ; *potis est* ⇒ *potis* + *sum* ; *pote est* ⇒ *pote* + *sum*. *potest* en un mot ⇒ *possum*.
 
-    **LV-10. Verbes à préfixe.** Un verbe composé a son propre lemme, distinct du simple (*adeo* ≠ *eo*, *perficio* ≠ *facio*). La graphie du préfixe est celle de la vedette de référence (LX-3, [Graphie](graphia.md)) : *adficio* ⇒ *afficio*, *conlocare* ⇒ *colloco*, *inmitto* ⇒ *immitto*, *exspecto* (le Lewis & Short a *exspecto*), *exsisto* (et non *existo*). Une tmèse (*per mihi gratum*, *inque ligatus*) est traitée en [Segmentation](segmentatio.md) (LT-6).
+    **LV-10. Verbes à préfixe.** Un verbe composé a son propre lemme, distinct du simple (*adeo* ≠ *eo*, *perficio* ≠ *facio*). La graphie du préfixe est celle de la vedette de référence (LX-3, [Graphie](graphia.md)) : *adficio* ⇒ *afficio*, *conlocare* ⇒ *colloco*, *inmitto* ⇒ *immitto*, *exspecto* (le Lewis & Short a *exspecto*), *exsisto* (et non *existo*). Une tmèse (*per mihi gratum*, *inque ligatus*) est traitée en [Segmentation](segmentatio.md) (SEG-6).
 
     **LV-11. Fréquentatifs, inchoatifs, désidératifs.** Ils ont leur propre lemme (*dictito* ≠ *dicto* ≠ *dico* ; *calesco* ≠ *caleo* ; *esurio* ≠ *edo*), même quand une forme pourrait relever des deux (*pavesco* ≠ *paveo*).
 

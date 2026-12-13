@@ -1307,7 +1307,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### SUB-1
 
-[SUB-1](phaenomena/substantiuum.md#regle) : Un adjectif ou un participe employé comme nom est `NOUN`, sous le lemme du nom, si le Lewis & Short a pour ce sens un article de nom.
+[SUB-1](phaenomena/substantiuum.md#regle) : Un adjectif ou un participe employé comme nom est `NOUN`, sous le lemme du nom, si le Vocabularium a pour ce sens une entrée de nom ([LS-6](lemmatisatio/substantiua.md)).
 
 - `rel-01b` *is qui uenit amicus est*
     - *amicus* : `NOUN`, lemme *amicus*
@@ -1742,7 +1742,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### DET-1
 
-[DET-1](phaenomena/determinans.md#regle) : La catégorie dépend du lemme, non de l'emploi.
+[DET-1](phaenomena/determinans.md#regle) : Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois.
 
 - `gen-08` *illum uidi*
     - *illum* : `DET`

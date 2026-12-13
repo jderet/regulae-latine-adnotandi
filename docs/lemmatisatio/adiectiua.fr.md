@@ -39,7 +39,7 @@
 
     **LJ-7. Adjectifs de nom propre.** Ils prennent une majuscule et leur propre lemme (*Romanus*, *Graecus*, *Tullianus*), qu'ils soient employés comme adjectifs ou comme noms (LR-3).
 
-    **LJ-8. Adjectifs pronominaux.** *alius*, *alter*, *ullus*, *nullus*, *solus*, *totus*, *unus*, *uter*, *neuter*, *uterque* ont leur lemme au masculin singulier. Leur catégorie relève de [DET-1](../phaenomena/determinans.md#regle).
+    **LJ-8. Adjectifs pronominaux.** *alius*, *alter*, *ullus*, *nullus*, *solus*, *totus*, *unus*, *uter*, *neuter*, *uterque* ont leur lemme au masculin singulier. Leur catégorie relève de [DET-1](../phaenomena/determinans.md#regle), sauf *unus*, `NUM` ([DET-4](../phaenomena/determinans.md#regle)).
 
 ## Tests
 
