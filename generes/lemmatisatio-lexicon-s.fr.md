@@ -550,7 +550,7 @@
 | **septeni** | ADJ | `L064472` | 2 | septenus 2 |  |  |  |  |  |
 | **septentrionalis** | ADJ | `L064474` | 4 | septentrionalis 1 |  |  |  |  | septentrionalis 3 |
 | **septentriones** | NOUN | `L064476` | 11 |  |  | septentriones 11 |  |  |  |
-| **septiens** (LX-8, hors Vocabularium) | ADV | — | 5 |  |  | septiens 5 |  |  |  |
+| **septies** | ADV | `L064486` | 5 |  |  | septiens 5 |  |  |  |
 | **Septimius** | PROPN | `L064504` | 1 |  |  | Septimius 1 |  |  |  |
 | **septimo** | ADV | `L064505` | 2 |  |  |  | septimo 2 |  |  |
 | **Septimus** | NOUN | `L064512` | 3 |  |  |  | septimus 3 |  |  |

@@ -713,7 +713,7 @@
 | *septenus* | **septeni** | `L064472` | adjectif pl. 1re cl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *septeresmus* | **septeresmos** | `L064477` | adjectif 2e cl. | graphie (georges) |
 | *septidromus* | **septidromum** | `L064485` | nom n. 2e décl. | genre-nombre (gaffiot) |
-| *septiens* | **septies** | `L064486` | numéral | graphie (gaffiot), graphie (georges) |
+| *septiens* | **septies** | `L064486` | adverbe | graphie (gaffiot), graphie (georges) |
 | *septimestris* | **septemmestris** | `L064456` | adjectif 2e cl. | graphie (ls) |
 | *septimumus* | **septimus** | `L064513` | adjectif 1re cl. | graphie (gaffiot) |
 | *septingentiens* | **septingenties** | `L064522` | adverbe | graphie (gaffiot) |
@@ -795,7 +795,7 @@
 | *sesama* | **sesamum** | `L064772` | nom n. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *sesamon* | **sesamum** | `L064772` | nom n. 2e décl. | graphie (georges) |
 | *sesceni* | **sescenteni** | `L064776` | numéral | doublon (georges), forme (ls) |
-| *sescentiens* | **sescenties** | `L064779` | numéral | graphie (georges) |
+| *sescentiens* | **sescenties** | `L064779` | adverbe | graphie (georges) |
 | *sesconcia* | **sescuncia** | `L064782` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Sesculixes* | **Sesquiulixes** | `L064835` | nom propre m. 3e décl. | forme (ls) |
 | *Sesculysses* | **Sesquiulixes** | `L064835` | nom propre m. 3e décl. | graphie (gaffiot) |
@@ -844,23 +844,23 @@
 | *seutlophace* | **teutlophace** | `L070616` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *sevum* | **sebosus** | `L063705` | adjectif 1re cl. | graphie (gaffiot) |
 | *sevum* | **sebum** | `L063706` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *sexagesies* | **sexagies** | `L064925` | numéral | graphie (gaffiot), graphie (ls) |
-| *sexagiens* | **sexagies** | `L064925` | numéral | graphie (gaffiot) |
+| *sexagesies* | **sexagies** | `L064925` | adverbe | graphie (gaffiot), graphie (ls) |
+| *sexagiens* | **sexagies** | `L064925` | adverbe | graphie (gaffiot) |
 | *sexceni* | **sescenteni** | `L064776` | numéral | graphie (ls) |
 | *sexcenteni* | **sescenteni** | `L064776` | numéral | graphie (gaffiot), graphie (ls) |
 | *sexcentesimus* | **sescentesimus** | `L064777` | adjectif 1re cl. | graphie (ls) |
 | *sexcenti* | **sescenti** | `L064778` | adjectif pl. 1re cl. | graphie (ls) |
-| *sexcentiens* | **sescenties** | `L064779` | numéral | graphie (gaffiot) |
-| *sexcenties* | **sescenties** | `L064779` | numéral | graphie (ls) |
+| *sexcentiens* | **sescenties** | `L064779` | adverbe | graphie (gaffiot) |
+| *sexcenties* | **sescenties** | `L064779` | adverbe | graphie (ls) |
 | *Sexcentoplagus* | **Sescentoplagus** | `L064780` | nom propre m. 2e décl. | graphie (ls) |
 | *sexcuplus* | **sescuplus** | `L064787` | adjectif 1re cl. | graphie (gaffiot) |
 | *sexdecies* | **sedecies** | `L063819` | adverbe | graphie (gaffiot) |
 | *sexdecim* | **sedecim** | `L063820` | numéral | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *sexegiens* | **sexagies** | `L064925` | numéral | graphie (georges) |
-| *sexiens* | **sexies** | `L064940` | numéral | graphie (gaffiot), graphie (georges) |
+| *sexegiens* | **sexagies** | `L064925` | adverbe | graphie (georges) |
+| *sexiens* | **sexies** | `L064940` | adverbe | graphie (gaffiot), graphie (georges) |
 | *sexiugis* | **sejugis** | `L063939` | nom m. 3e décl. | graphie (georges) |
 | *sexjugis* | **sejugis** | `L063939` | nom m. 3e décl. | graphie (gaffiot) |
-| *sexsiens* | **sexies** | `L064940` | numéral | graphie (gaffiot), graphie (georges) |
+| *sexsiens* | **sexies** | `L064940` | adverbe | graphie (gaffiot), graphie (georges) |
 | *Sextianus* | **Sestianus** | `L064858` | adjectif (nom propre) 1re cl. | graphie (georges), graphie (ls) |
 | *Sextius* | **Sestius** | `L064863` | nom propre m. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *sextius* | **Sestius** | `L064863` | nom propre m. 2e décl. | graphie (ls) |

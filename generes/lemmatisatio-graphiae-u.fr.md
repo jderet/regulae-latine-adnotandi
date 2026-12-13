@@ -466,7 +466,7 @@
 | *undeciens* | **undecies** | `L075552` | adverbe | graphie (georges) |
 | *undecimani* | **undecumani** | `L075558` | nom m. pl. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *undecunque* | **undecumque** | `L075559` | adverbe | graphie (georges), graphie (ls) |
-| *undequadragiens* | **undequadragies** | `L075568` | numéral | graphie (gaffiot) |
+| *undequadragiens* | **undequadragies** | `L075568` | adverbe | graphie (gaffiot) |
 | *undetrigesimus* | **undetricesimus** | `L075575` | numéral | graphie (ls) |
 | *undevigesimus* | **undevicesimus** | `L075579` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *unduosus* | **undosus** | `L075590` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |

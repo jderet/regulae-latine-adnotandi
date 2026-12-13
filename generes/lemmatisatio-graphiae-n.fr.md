@@ -341,7 +341,7 @@
 | *Novensiles* | **Novensides** | `L047197` | nom propre m. pl. 3e décl. | graphie (georges), graphie (ls) |
 | *Noverus* | **Noverum** | `L047206` | nom propre n. 2e décl. | genre-nombre (gaffiot) |
 | *novi* | **nosco** | `L047088` | verbe 3e conj. | forme (ls) |
-| *noviens* | **novies** | `L047216` | numéral | graphie (gaffiot), graphie (georges) |
+| *noviens* | **novies** | `L047216` | adverbe | graphie (gaffiot), graphie (georges) |
 | *nouiodunum* | **Nebiodunum** | `L046191` | nom propre n. 2e décl. | graphie (ls) |
 | *Noviomagum* | **Nivomagus** | `L046860` | nom propre f. 2e décl. | graphie (gaffiot) |
 | *Noviomagus* | **Nivomagus** | `L046860` | nom propre f. 2e décl. | graphie (gaffiot), graphie (ls) |
