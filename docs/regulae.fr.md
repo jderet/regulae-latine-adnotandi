@@ -242,7 +242,7 @@ Aucun écart ne reste en attente de validation.
 
 | Règle | Énoncé |
 |---|---|
-| [DET-1](phaenomena/determinans.md#regle) | Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. L'interrogatif, les indéfinis en *qu-* et le relatif font exception ([DET-3](phaenomena/#regle)). Ces lexèmes sont : |
+| [DET-1](phaenomena/determinans.md#regle) | Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. L'interrogatif, les indéfinis en *qu-* et le relatif font exception ([DET-3](phaenomena/determinans.md#regle)). Ces lexèmes sont : |
 | [DET-2](phaenomena/determinans.md#regle) | Les pronoms qui ne s'emploient que seuls sont `PRON` : *ego*, *tu*, *nos*, *uos*, *sui*, *quisquam* / *quicquam* (son déterminant est *ullus*), *nemo*, *nihil*. |
 | [DET-3](phaenomena/determinans.md#regle) | Interrogatif, indéfinis en *qu-* et relatif. Le paradigme de ces mots oppose une forme autonome à une forme déterminative : *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*. On les annote ainsi : |
 | [DET-4](phaenomena/determinans.md#regle) | *unus* est `NUM` (`NumType=Card`), `nummod` avec un nom, quel que soit son sens (« un », « seul »). |

@@ -242,7 +242,7 @@ No departure is still awaiting validation.
 
 | Rule | Statement |
 |---|---|
-| [DET-1](phaenomena/determinans.md#rule) | For lexemes that can stand alone or go with a noun, the category depends on the lemma, not on the use: they are `DET` in both uses. The interrogative, the *qu-* indefinites and the relative are the exception ([DET-3](phaenomena/#rule)). These lexemes are: |
+| [DET-1](phaenomena/determinans.md#rule) | For lexemes that can stand alone or go with a noun, the category depends on the lemma, not on the use: they are `DET` in both uses. The interrogative, the *qu-* indefinites and the relative are the exception ([DET-3](phaenomena/determinans.md#rule)). These lexemes are: |
 | [DET-2](phaenomena/determinans.md#rule) | Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *quisquam* / *quicquam* (its determiner is *ullus*), *nemo*, *nihil*. |
 | [DET-3](phaenomena/determinans.md#rule) | The interrogative, the *qu-* indefinites and the relative. The paradigm of these words contrasts an independent form with a determiner form: *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*. They are annotated as follows: |
 | [DET-4](phaenomena/determinans.md#rule) | *unus* is `NUM` (`NumType=Card`), and `nummod` with a noun, whatever its sense ("one", "alone"). |

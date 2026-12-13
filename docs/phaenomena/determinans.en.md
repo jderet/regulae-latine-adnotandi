@@ -5,7 +5,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **DET-1.** For lexemes that can stand alone or go with a noun, the category depends on the lemma, not on the use: they are `DET` in both uses. The interrogative, the *qu-* indefinites and the relative are the exception ([DET-3](#rule)). These lexemes are:
+    **DET-1.** For lexemes that can stand alone or go with a noun, the category depends on the lemma, not on the use: they are `DET` in both uses. The interrogative, the *qu-* indefinites and the relative are the exception ([DET-3](determinans.md#rule)). These lexemes are:
 
     - demonstratives: *hic*, *iste*, *ille*;
     - *is*, *idem*, *ipse*;
@@ -46,7 +46,7 @@
     - **The relative is another word.** Pinkster lists it separately (§ 3.8, "relative pronouns"), and it has its own syntax (ch. 18). Giving it the lemma of the interrogative determiner, as lemmatising by use would, would merge two words whose forms merely coincide.
     - **The category follows the use.** For *hic* the independent and determiner uses share the same forms, and the category follows the lemma (DET-1). For the words of DET-3 the paradigm itself distinguishes the two uses (*quis* / *qui*, *quid* / *quod*, *aliquid* / *aliquod*), so the category follows a fact of form, the presence of an agreeing noun, without interpretation. This is also UD's convention for interrogative and relative words: determiners when they modify a noun, pronouns otherwise.
 
-**Compared with adnotationes-latinae.** The rule is the same (decisions 16 and 17). *unus* is `NUM`, as in that standard, which lists it among the cardinals. For the lemma, DET-3 follows that standard, which asks for "*quid*, *quis* interrogative → *quis*; relative → *qui*", as does CIRCSE (71 interrogative determiners lemmatised *quis*). For the category, it departs from it: the standard tags *qui*, *quis* and *aliquis* `PRON` in every case, DET-3 makes them `DET` when they agree with a noun. This departure was validated for *qui* on 11 December 2026, then extended to *quis* and *aliquis* on 12 December 2026.
+**Compared with adnotationes-latinae.** The rule is the same (decisions 16 and 17). *unus* is `NUM`, as in that standard, which lists it among the cardinals. For the lemma, DET-3 follows that standard, which asks for "*quid*, *quis* interrogative → *quis*; relative → *qui*", as does CIRCSE (71 interrogative determiners lemmatised *quis*). For the category, it departs from it: the standard tags *qui*, *quis* and *aliquis* `PRON` in every case, DET-3 makes them `DET` when they agree with a noun. This departure was validated for *qui* on 11 December 2026, then extended to *quis* and *aliquis* on 12 December 2026. The DET-1 list takes over that standard's list, which already tags *quicumque* `DET`; it adds *uter* "which of the two", which the standard does not name, on the model of *uterque* and *neuter*. This addition was validated on 13 December 2026.
 
 ## At a glance
 

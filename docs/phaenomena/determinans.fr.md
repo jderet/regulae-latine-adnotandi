@@ -5,7 +5,7 @@
 ## Règle
 
 !!! abstract "Norme"
-    **DET-1.** Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. L'interrogatif, les indéfinis en *qu-* et le relatif font exception ([DET-3](#regle)). Ces lexèmes sont :
+    **DET-1.** Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. L'interrogatif, les indéfinis en *qu-* et le relatif font exception ([DET-3](determinans.md#regle)). Ces lexèmes sont :
 
     - démonstratifs : *hic*, *iste*, *ille* ;
     - *is*, *idem*, *ipse* ;
@@ -37,7 +37,7 @@
 - **Le relatif est un autre mot.** Pinkster le range à part (§ 3.8, « pronoms relatifs »), et il a sa propre syntaxe (ch. 18). Lui donner le lemme de l'interrogatif déterminant, comme on le ferait en lemmatisant selon l'emploi, confondrait deux mots dont seules les formes coïncident.
 - **La catégorie suit l'emploi.** Pour *hic*, l'emploi autonome et l'emploi déterminatif ont les mêmes formes, et la catégorie suit le lemme (DET-1). Pour les mots de DET-3, le paradigme lui-même distingue les deux emplois (*quis* / *qui*, *quid* / *quod*, *aliquid* / *aliquod*) : la catégorie suit donc un fait de forme, la présence d'un nom accordé, sans interprétation. C'est aussi la convention d'UD pour les mots interrogatifs et relatifs, déterminants quand ils modifient un nom et pronoms sinon.
 
-**Par rapport à adnotationes-latinae.** La norme est la même (décisions 16 et 17). *unus* est `NUM`, comme dans la norme, qui le range parmi les cardinaux. Pour le lemme, DET-3 suit la norme, qui demande « *quid*, *quis* interrogatifs → *quis* ; relatif → *qui* », comme CIRCSE (71 interrogatifs déterminants lemmatisés *quis*). Pour la catégorie, elle s'en écarte : la norme met *qui*, *quis* et *aliquis* en `PRON` dans tous les cas, DET-3 en fait des `DET` quand ils sont accordés à un nom. Cet écart a été validé pour *qui* le 11 décembre 2026, puis étendu à *quis* et *aliquis* le 12 décembre 2026.
+**Par rapport à adnotationes-latinae.** La norme est la même (décisions 16 et 17). *unus* est `NUM`, comme dans la norme, qui le range parmi les cardinaux. Pour le lemme, DET-3 suit la norme, qui demande « *quid*, *quis* interrogatifs → *quis* ; relatif → *qui* », comme CIRCSE (71 interrogatifs déterminants lemmatisés *quis*). Pour la catégorie, elle s'en écarte : la norme met *qui*, *quis* et *aliquis* en `PRON` dans tous les cas, DET-3 en fait des `DET` quand ils sont accordés à un nom. Cet écart a été validé pour *qui* le 11 décembre 2026, puis étendu à *quis* et *aliquis* le 12 décembre 2026. La liste de DET-1 reprend celle de la norme, qui range déjà *quicumque* en `DET` ; elle y ajoute *uter* « lequel des deux », que la norme ne cite pas, sur le modèle d'*uterque* et de *neuter*. Ce complément a été validé le 13 décembre 2026.
 
 ## En bref
 
