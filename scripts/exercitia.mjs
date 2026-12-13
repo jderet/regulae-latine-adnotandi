@@ -164,18 +164,29 @@ function verifier() {
           if (T.filter(t => t.head === 0).length !== 1) pb.push(`${ou} : ${T.filter(t => t.head === 0).length} racines`);
           if (cycle(heads)) pb.push(`${ou} : cycle`);
           // FOC-3 : la particule d'emphase dépend de la tête du constituant voisin
-          // (qui la précède pour quoque, solum…, qui la suit pour etiam, tantum…).
-          const APRES = new Set(['quoque', 'solum', 'modo', 'demum', 'dumtaxat']);
-          const AVANT = new Set(['etiam', 'et', 'vel', 'tantum', 'saltem', 'praesertim', 'imprimis']);
+          // (qui la précède pour quoque, solum…, qui la suit pour etiam, saltem… ;
+          // l'un ou l'autre pour tantum, tantummodo, solummodo ; adeo après atque précède).
+          const APRES = new Set(['quoque', 'solum', 'modo', 'demum', 'dumtaxat', 'adeo']);
+          const AVANT = new Set(['etiam', 'et', 'vel', 'saltem', 'praesertim', 'imprimis']);
+          const LIBRES = new Set(['tantum', 'tantummodo', 'solummodo']);
           const INTERNES = new Set(['amod', 'det', 'nummod', 'case', 'nmod', 'flat', 'flat:name', 'appos', 'fixed', 'acl', 'acl:relcl']);
-          if (!cycle(heads)) T.forEach(t => {
-            if (t.rel !== 'advmod:emph' || !(APRES.has(t.lemma) || AVANT.has(t.lemma))) return;
-            const v = T[t.id + (APRES.has(t.lemma) ? -2 : 0)];
-            if (!v) { pb.push(`${ou} : ${t.form} sans constituant voisin (FOC-3)`); return; }
-            // Remonter du voisin jusqu'à la tête de la particule par des relations internes au constituant.
+          // Remonter du voisin jusqu'à la tête de la particule par des relations internes au constituant.
+          const tient = (t, v) => {
             let n = v, ok = n.id === t.head;
             while (!ok && n.head && INTERNES.has(n.rel)) { n = T[n.head - 1]; ok = n.id === t.head; }
-            if (!ok) pb.push(`${ou} : ${t.form} devrait dépendre de la tête du constituant ${APRES.has(t.lemma) ? 'qui le précède' : 'qui le suit'} (${v.form}) (FOC-3)`);
+            return ok;
+          };
+          if (!cycle(heads)) T.forEach(t => {
+            if (t.rel !== 'advmod:emph' || !(APRES.has(t.lemma) || AVANT.has(t.lemma) || LIBRES.has(t.lemma))) return;
+            const prec = T[t.id - 2], suiv = T[t.id];
+            if (LIBRES.has(t.lemma)) {
+              if (!(prec && tient(t, prec)) && !(suiv && tient(t, suiv))) pb.push(`${ou} : ${t.form} devrait dépendre de la tête d'un constituant voisin (FOC-3)`);
+              return;
+            }
+            const avant = AVANT.has(t.lemma) || (t.lemma === 'adeo' && prec && ['atque', 'et'].includes(prec.lemma));
+            const v = avant ? suiv : prec;
+            if (!v) { pb.push(`${ou} : ${t.form} sans constituant voisin (FOC-3)`); return; }
+            if (!tient(t, v)) pb.push(`${ou} : ${t.form} devrait dépendre de la tête du constituant ${avant ? 'qui le suit' : 'qui le précède'} (${v.form}) (FOC-3)`);
           });
           const asks = raw.ask || ['arbre'];
           asks.forEach(a => {

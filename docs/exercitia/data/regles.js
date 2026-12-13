@@ -906,7 +906,7 @@ EXERCITIA.regles = {
  },
  "FOC-1": {
   "f": "Adverbes focalisants",
-  "t": "Les particules d'emphase sont `advmod:emph` et dépendent du mot qui est leur portée. Cela vaut pour les additives et les scalaires (*etiam*, *quoque*, *et* et *uel* « aussi, même »), les exclusives (*solum*, *tantum*, *modo*, *tantummodo*, *solummodo*, *dumtaxat*) et les particularisantes (*saltem*, *demum*, *praesertim*, *imprimis*, *adeo* « justement »). Si la portée est toute la proposition, ou le prédicat lui-même, elles dépendent du prédicat."
+  "t": "Les particules d'emphase sont `advmod:emph` et dépendent du mot qui est leur portée. Cela vaut pour les additives et les scalaires (*etiam*, *quoque*, *et* et *uel* « aussi, même », *adeo* « même, justement »), les exclusives (*solum*, *tantum*, *modo*, *tantummodo*, *solummodo*, *dumtaxat*) et les particularisantes (*saltem*, *demum*, *praesertim*, *imprimis*). Si la portée est toute la proposition, ou le prédicat lui-même, elles dépendent du prédicat."
  },
  "FOC-2": {
   "f": "Adverbes focalisants",
@@ -914,7 +914,7 @@ EXERCITIA.regles = {
  },
  "FOC-3": {
   "f": "Adverbes focalisants",
-  "t": "Portée et place. *quoque*, *solum*, *modo*, *demum* et *dumtaxat* suivent leur portée : ils dépendent de la tête du constituant qui les précède immédiatement. *etiam*, *et*, *uel*, *tantum*, *saltem*, *praesertim* et *imprimis* la précèdent : ils dépendent de la tête du constituant qui les suit immédiatement. Si ce constituant est une proposition subordonnée (*etiam si*, *praesertim cum*), la particule dépend du prédicat de cette subordonnée."
+  "t": "Portée et place. La particule dépend de la tête du constituant qui est sa portée, et sa place permet de le trouver. *quoque*, *solum*, *modo*, *demum*, *dumtaxat* et *adeo* suivent leur portée : ils dépendent de la tête du constituant qui les précède immédiatement. Après *atque*, *ac* ou *et*, *adeo* précède sa portée, le second conjoint, et dépend de sa tête (*hoc consilio atque adeo hac amentia*). *etiam*, *et*, *uel*, *saltem*, *praesertim* et *imprimis* précèdent leur portée : ils dépendent de la tête du constituant qui les suit immédiatement. *tantum*, *tantummodo* et *solummodo* n'ont pas de place fixe : ils dépendent de la tête de celui des deux constituants voisins que le sens oppose à d'autres (*locum tantum… mutarat* « il n'avait changé que le lieu » : *locum* ; *tantummodo gloriae auidus* « avide de gloire seulement » : *gloriae*). Si le sens ne permet pas de choisir, ils dépendent du constituant qui les précède, comme *solum*, et en tête de proposition de celui qui les suit. Si la portée est une proposition subordonnée (*etiam si*, *praesertim cum*), la particule dépend du prédicat de cette subordonnée."
  },
  "FOC-4": {
   "f": "Adverbes focalisants",

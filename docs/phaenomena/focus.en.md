@@ -8,7 +8,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **FOC-1.** Emphasizing particles are `advmod:emph` and depend on the word that is their scope. This covers additive and scalar particles (*etiam*, *quoque*, and *et* and *uel* "also, even"), exclusive particles (*solum*, *tantum*, *modo*, *tantummodo*, *solummodo*, *dumtaxat*) and particularizing particles (*saltem*, *demum*, *praesertim*, *imprimis*, *adeo* "precisely"). If the scope is the whole clause, or the predicate itself, they depend on the predicate.
+    **FOC-1.** Emphasizing particles are `advmod:emph` and depend on the word that is their scope. This covers additive and scalar particles (*etiam*, *quoque*, *et* and *uel* "also, even", *adeo* "even, indeed"), exclusive particles (*solum*, *tantum*, *modo*, *tantummodo*, *solummodo*, *dumtaxat*) and particularizing particles (*saltem*, *demum*, *praesertim*, *imprimis*). If the scope is the whole clause, or the predicate itself, they depend on the predicate.
 
     **FOC-2.** Categories:
 
@@ -16,7 +16,7 @@
     - *et* and *uel* "also, even" are `ADV` ([CO-2](coordinatio.md#rule) applies only to their coordinating use);
     - the other particles are `ADV`.
 
-    **FOC-3.** Scope and position. *quoque*, *solum*, *modo*, *demum* and *dumtaxat* follow their scope: they depend on the head of the constituent immediately before them. *etiam*, *et*, *uel*, *tantum*, *saltem*, *praesertim* and *imprimis* precede it: they depend on the head of the constituent immediately after them. If that constituent is a subordinate clause (*etiam si*, *praesertim cum*), the particle depends on the predicate of that clause.
+    **FOC-3.** Scope and position. The particle depends on the head of the constituent that is its scope, and its position shows which one. *quoque*, *solum*, *modo*, *demum*, *dumtaxat* and *adeo* follow their scope: they depend on the head of the constituent immediately before them. After *atque*, *ac* or *et*, *adeo* precedes its scope, the second conjunct, and depends on its head (*hoc consilio atque adeo hac amentia*). *etiam*, *et*, *uel*, *saltem*, *praesertim* and *imprimis* precede their scope: they depend on the head of the constituent immediately after them. *tantum*, *tantummodo* and *solummodo* have no fixed position: they depend on the head of whichever neighbouring constituent the meaning contrasts with others (*locum tantum… mutarat* "had changed only the place": *locum*; *tantummodo gloriae auidus* "greedy only for glory": *gloriae*). If the meaning does not decide, they depend on the constituent before them, as *solum* does, and at the start of a clause on the one after them. If the scope is a subordinate clause (*etiam si*, *praesertim cum*), the particle depends on the predicate of that clause.
 
     **FOC-4.** The following are not emphasizing particles and keep their ordinary analysis:
 
@@ -29,7 +29,8 @@
     - *tantum* as a determiner (*tantum pecuniae*): `DET` ([DET-1](determinans.md#rule));
     - *solum* "ground": `NOUN`;
     - *quoque* as a form of *quisque* (*ut quoque*): `DET`;
-    - *maxime* and *imprimis* as degree adverbs modifying an adjective or a verb: `advmod`.
+    - *maxime* and *imprimis* as degree adverbs modifying an adjective or a verb: `advmod`;
+    - *adeo* "so much, to such a degree" (*adeo… ut*): `advmod` ([COR-8](correlatiuae.md#rule)).
 
     **FOC-5.** *non solum… sed etiam* and *non modo… sed etiam*: *solum*, *modo* and *etiam* are `advmod:emph`, *non* is `advmod:neg`, and *sed* is `cc` ([CO-6](coordinatio.md#rule)).
 
@@ -48,13 +49,17 @@
 - UD uses `advmod:emph` for exclusive particles in other languages too (Czech *jen*, *pouze* "only").
 - He classifies them as:
     - additive (*quoque*, *et*, *etiam*, § 22.21);
-    - scalar additive ("even", § 22.22);
+    - scalar additive ("even": *et*, *etiam*, *uel*, *adeo*, § 22.22);
     - exclusive (*modo*, *solum*, *tantum*, *tantummodo*, § 22.23);
     - particularizing (§ 22.24).
 - Position is the basis of FOC-3:
     - *quoque* follows the word in its scope (§ 22.20);
     - *et* and *etiam* precede it (§ 22.21);
-    - *modo* and *solum* usually follow it, and *tantum* is freer (§ 22.23).
+    - *adeo* "even, indeed" follows it, except after *atque*, where it precedes the second conjunct (§ 22.22, ex. m: *hoc consilio atque adeo hac amentia*);
+    - *modo* and *solum* usually follow it (§ 22.23);
+    - *tantum* and *tantummodo* mean the same as *solum*, but their position is "less restricted" (§ 22.23). Pinkster shows them after their scope (*locum tantum*, *annum tantum modo*, *unum tantum*, *uulneribus tantummodo*) as well as before it (*tantummodo commoditatis*, *tantummodo gloriae auidus*, *tantum modo ordinis*). Position is not enough, so the meaning identifies the scope. The treebanks do not settle it either: adverbial *tantum* (`advmod` or `advmod:emph`) depends on a preceding word in 523 cases and on a following one in 332;
+    - *solummodo*, rare and late, which Pinkster cites once, before its scope (*qui uos solummodo occidere possunt*, Tert.), goes with *tantummodo*. The default is that of *solum*, whose meaning these words share;
+    - *adeo* "so much" (*adeo… ut*) is a degree adverb, hence FOC-4.
 - Pinkster treats *quidem* and *equidem* separately, among particularizing particles with an interactional role (§ 22.25). The adnotationes-latinae standard makes them `discourse`. Hence FOC-4.
 
 **Compared with adnotationes-latinae.** That standard makes *etiam*, *quoque* and *et* "even" `advmod:emph`. It makes *quoque* and *quidem* `PART`, *etiam*, *et* and *uel* "even" `ADV`, and *quidem* `discourse`. This page keeps those choices. **Validated departure** (12 December 2026): it extends `advmod:emph` to Pinkster's other emphasizing particles, exclusive (*solum*, *tantum*, *modo*) and particularizing (*saltem*, *demum*, *praesertim*). That standard does not name them, and its general rule would make them `advmod`. Pinkster puts them in a single class with *etiam* and *quoque* (§ 22.20). The treebanks, except UDante for *solum* (48 cases), use `advmod`: ITTB for some 550 *solum* and 390 *tantum*, LLCT for some 330 *tantum*. The standard follows them for *tantum* "so much" and *modo* "just now" (FOC-4), not for the exclusive use.
