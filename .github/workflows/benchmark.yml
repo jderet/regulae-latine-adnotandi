@@ -22,5 +22,7 @@ jobs:
       - run: python3 scripts/benchmark.py valider
       - run: python3 scripts/benchmark.py fautes
       - run: python3 scripts/benchmark.py mutations
+      - name: Cohérence des règles COP et DET (Z3)
+        run: pip install z3-solver && python3 scripts/coherence.py
       - name: Les fichiers générés sont à jour
         run: git diff --exit-code tests/benchmark docs/tests.fr.md docs/tests.en.md

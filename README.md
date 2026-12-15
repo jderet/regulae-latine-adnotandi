@@ -12,6 +12,7 @@ Site : <https://julesderet.fr/regulae-latine-adnotandi/> (français et anglais)
   - `docs/phaenomena/` : une fiche par phénomène, qui compare les normes ;
 - `scripts/telecharger.sh` : télécharge les treebanks à des versions figées (UD 2.18, LDT 2.1, PROIEL) dans `.cache/` ;
 - `scripts/exemples.py` : compte les analyses de chaque phénomène, choisit les exemples, dessine les arbres en SVG et écrit les fragments de `generes/`, inclus dans les fiches ;
+- `scripts/coherence.py` : vérifie avec le solveur Z3 que les règles COP et DET ne se contredisent pas, ne laissent aucun cas sans réponse et s'accordent avec `scripts/verifier.py` (demande `pip install z3-solver`) ;
 - `generes/` : fragments produits par le script, versionnés.
 
 ## Construire
