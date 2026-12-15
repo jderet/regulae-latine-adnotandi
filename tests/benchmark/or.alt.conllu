@@ -30,7 +30,7 @@
 # regles = AMB-3, AMB-4, AMB-6, AMB-2, AMB-5
 # alt_desc = hic adverbe de lieu : « ici, le garçon court »
 # alt_source = forme
-1	hic	hic	ADV	_	PronType=Dem	3	advmod:lmod	_	Lemme=L032209|Doubt=Yes|Proba=AMB-3:HDUM,AMB-2:HDUM,AMB-6:HDU,AMB-5:U
+1	hic	hic	ADV	_	_	3	advmod:lmod	_	Lemme=L032209|Doubt=Yes|Proba=AMB-3:HDUM,AMB-2:HDUM,AMB-6:HDU,AMB-5:U
 2	puer	puer	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Proba=AMB-4
 3	currit	curro	VERB	_	_	0	root	_	Proba=AMB-4
 
@@ -41,7 +41,7 @@
 # alt_desc = hic adverbe de lieu : « ici, le garçon voit le peuple »
 # alt_source = forme
 # note = seule l'ambiguïté de hic change ; populum garde la lecture de référence
-1	hic	hic	ADV	_	PronType=Dem	4	advmod:lmod	_	Lemme=L032209|Doubt=Yes|Proba=AMB-2:HDUM,AMB-6:HDU
+1	hic	hic	ADV	_	_	4	advmod:lmod	_	Lemme=L032209|Doubt=Yes|Proba=AMB-2:HDUM,AMB-6:HDU
 2	puer	puer	NOUN	_	_	4	nsubj	_	_
 3	populum	populus	NOUN	_	_	4	obj	_	Lemme=L055271|Doubt=Yes|Proba=AMB-4:LM,AMB-7:LM,AMB-2:M
 4	uidet	video	VERB	_	_	0	root	_	_

@@ -62,10 +62,10 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
     - `VERB`, `AUX` : `VerbForm` (Fin, Inf, Part, Ger, Gdv, Sup) ;
         - aux formes personnelles, `Mood` (Ind, Sub, Imp), `Tense`, `Aspect`, `Voice` (Act, Pass), `Person` et `Number` ;
         - aux participes et infinitifs, `Aspect` et `Voice` sans `Tense`, et en plus `Case`, `Gender` et `Number` pour les participes ;
-    - `ADV` : `Degree` quand il y a degré, `NumType=Mult` ([NUM-6](numeri.md#regle)) ;
-    - tous : `Polarity=Neg` pour les négateurs ([NEG-1](negatio.md#regle)), `Abbr=Yes`, `NumForm=Roman`, `Foreign=Yes`.
+    - `ADV` : `Degree` quand il y a degré, `NumType=Mult` ([NUM-6](numeri.md#regle)), `PronType=Neg` pour les adverbes négatifs ([NEG-6](negatio.md#regle)) ;
+    - tous : `Polarity=Neg` pour les négateurs ([NEG-1](negatio.md#regle)), `Abbr=Yes`, `NumForm=Roman`, `Foreign=Yes`, `Typo=Yes` ([LG-9](../lemmatisatio/graphia.md)).
 
-    Les traits `InflClass`, `Form`, `Variant`, `Compound`, `NameType`, `Proper`, `AdvType`, `PartType` et `ExtPos` ne sont pas employés.
+    Les traits `InflClass`, `Form`, `Variant` (sauf `Variant=Greek`, [LS-9](../lemmatisatio/substantiua.md)), `Compound`, `NameType`, `Proper`, `AdvType`, `PartType` et `ExtPos` ne sont pas employés.
 
     **LEM-8.** Temps et aspect :
 

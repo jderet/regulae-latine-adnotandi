@@ -26,14 +26,15 @@ DEP_FEUILLES = {"fixed", "conj", "punct", "reparandum"}
 DET = {"hic", "ille", "iste", "ipse", "idem", "is", "omnis", "totus", "cunctus", "solus", "alius", "alter",
        "ceterus", "reliquus", "nullus", "ullus", "uter", "uterque", "neuter", "quisque", "quidam", "quicumque",
        "multus", "paucus", "tantus", "talis", "quantus", "qualis", "tot", "quot", "meus", "tuus", "suus",
-       "noster", "uester", "nonnullus", "quilibet", "quiuis", "unusquisque", "plerique"}
+       "noster", "uester", "nonnullus", "quilibet", "quiuis", "unusquisque", "plerusque"}
 PRON = {"ego", "tu", "nos", "uos", "sui", "quisquam", "nemo", "nihil"}
 # DET-3 : un mot, un lemme ; PRON seul, DET avec un nom
 QU = {"qui", "quis", "aliquis", "quispiam"}
 LEMMES_QU = {"aliqui": "aliquis"}
 # SUB-3 : pluriels substantivés des quantifiants, sous le singulier
 PLURIELS_Q = {"omnes": "omnis", "omnia": "omnis", "cuncti": "cunctus", "cuncta": "cunctus", "multi": "multus",
-              "pauci": "paucus", "pauca": "paucus", "ceteri": "ceterus", "reliqui": "reliquus", "nonnulli": "nonnullus"}
+              "pauci": "paucus", "pauca": "paucus", "ceteri": "ceterus", "reliqui": "reliquus", "nonnulli": "nonnullus",
+              "plerique": "plerusque"}
 LEMMES = {"se": "sui", "sibi": "sui", "sese": "sui", "ac": "atque", "nec": "neque", "e": "ex", "abs": "ab",
           "nil": "nihil"}
 CONNECTEURS = {"igitur", "ergo", "itaque"}

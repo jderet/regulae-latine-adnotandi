@@ -31,7 +31,7 @@ The treebanks agree on the vocative. They diverge on:
     **VOC-6.** Verbs used as interjections or formulas:
 
     - *age*, *agite* and *agedum* before an imperative or subjunctive (*age, dic*) keep `VERB` and depend on the following verb as `discourse`;
-    - inserted *quaeso*, *amabo*, *oro*, *precor*, *sis*, *sodes* are `parataxis:reporting` ([OR-4](oratio.md#rule));
+    - inserted *quaeso*, *amabo*, *oro*, *precor* are `parataxis:reporting` ([OR-4](oratio.md#rule)); *sis* and *sodes*, which are frozen, are `ADV` `discourse` ([MOD-2](modus.md#rule));
     - *salue*, *uale*, *aue* are imperatives: the root of their sentence, with the address as `vocative`.
 
 **Tests.**

@@ -11,13 +11,13 @@ currit curro VERB 0 root
 § amb-01~b AMB-3 AMB-4 AMB-6
 # alt_desc = hic adverbe de lieu : « ici, le garçon court »
 # alt_source = forme
-hic hic ADV 3 advmod:lmod PronType=Dem Lemme=L032209|Doubt=Yes @AMB-3:HDUM @AMB-2:HDUM @AMB-6:HDU @AMB-5:U
+hic hic ADV 3 advmod:lmod _ Lemme=L032209|Doubt=Yes @AMB-3:HDUM @AMB-2:HDUM @AMB-6:HDU @AMB-5:U
 puer puer NOUN 3 nsubj Case=Nom|Gender=Masc|Number=Sing @AMB-4
 currit curro VERB 0 root @AMB-4
 
 § amb-02 AMB-1 AMB-5
 # note = corrélatif de lieu : un test formel impose l'adverbe, le déterminant n'est pas ouvert (pas de # alt, pas de Doubt)
-hic hic ADV 4 advmod:lmod PronType=Dem Lemme=L032209 @AMB-1:HDUM @AMB-5:HDU
+hic hic ADV 4 advmod:lmod _ Lemme=L032209 @AMB-1:HDUM @AMB-5:HDU
 et et CCONJ 3 cc
 illic illic ADV 1 conj
 pugnant pugno VERB 0 root
@@ -40,7 +40,7 @@ uidet video VERB 0 root
 # alt_desc = hic adverbe de lieu : « ici, le garçon voit le peuple »
 # alt_source = forme
 # note = seule l'ambiguïté de hic change ; populum garde la lecture de référence
-hic hic ADV 4 advmod:lmod PronType=Dem Lemme=L032209|Doubt=Yes @AMB-2:HDUM @AMB-6:HDU
+hic hic ADV 4 advmod:lmod _ Lemme=L032209|Doubt=Yes @AMB-2:HDUM @AMB-6:HDU
 puer puer NOUN 4 nsubj
 populum populus NOUN 4 obj _ Lemme=L055271|Doubt=Yes @AMB-4:LM @AMB-7:LM @AMB-2:M
 uidet video VERB 0 root

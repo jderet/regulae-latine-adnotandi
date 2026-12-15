@@ -20,7 +20,7 @@
     - dans une question directe : `discourse` ;
     - dans une question indirecte : `mark` (INT-5).
 
-    *numquid* et *ecquid* ne sont pas découpés. *ecquis*, *ecqui* et *numquis* sont des pronoms indéfinis interrogatifs (`PRON` ou `DET` selon [DET-1](determinans.md#regle)) et gardent leur fonction.
+    *numquid* et *ecquid* ne sont pas découpés. *ecquis*, *ecqui* et *numquis* sont des pronoms indéfinis interrogatifs (`PRON` seuls, `DET` avec un nom, selon [DET-3](determinans.md#regle)) et gardent leur fonction.
 
     **INT-4.** Question double (*utrum… an…*, *-ne… an…*, *… an…*) : le second membre est `conj` du premier ([CO-1](coordinatio.md#regle)), et *an* en est le coordonnant `CCONJ` `cc`. Il en va de même de *an* « ou » entre deux termes hors question (*duobus an tribus mensibus*). *utrum* ou *-ne* du premier membre restent `discourse` ou `mark` de ce membre. *an* est la particule `PART` `discourse` (ou `mark`) seulement quand il ouvre une question simple, sans premier membre dans la même phrase (*an amas ?*). *necne* « ou non » est le second membre réduit : il est `conj` du premier prédicat, selon [ELL-1](ellipsis.md#regle). *anne* et *annon* sont traités comme *an*, avec *-ne* et *non* séparés.
 

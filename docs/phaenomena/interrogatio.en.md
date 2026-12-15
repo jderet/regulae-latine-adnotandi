@@ -28,7 +28,7 @@ UD gives question particles no relation of their own, and the Latin treebanks tr
     - in a direct question: `discourse`;
     - in an indirect question: `mark` (INT-5).
 
-    *numquid* and *ecquid* are not split. *ecquis*, *ecqui* and *numquis* are interrogative indefinite pronouns (`PRON` or `DET` by [DET-1](determinans.md#rule)) and keep their function.
+    *numquid* and *ecquid* are not split. *ecquis*, *ecqui* and *numquis* are interrogative indefinite pronouns (`PRON` alone, `DET` with a noun, by [DET-3](determinans.md#rule)) and keep their function.
 
     **INT-4.** In an alternative question (*utrum… an…*, *-ne… an…*, *… an…*), the second member is `conj` of the first ([CO-1](coordinatio.md#rule)), and *an* is its coordinator, `CCONJ` `cc`. The same holds for *an* "or" between two terms outside a question (*duobus an tribus mensibus*). *utrum* or *-ne* in the first member stays `discourse` or `mark` of that member. *an* is the particle `PART` `discourse` (or `mark`) only when it opens a simple question, with no first member in the same sentence (*an amas?*).
 

@@ -11,7 +11,7 @@
     - *is*, *idem*, *ipse*;
     - pronominal adjectives: *alius*, *alter*, *uter* ("which of two"; *uter, utris* "wineskin" is a noun), *uterque*, *neuter*, *ullus*, *nullus*, *solus*, *totus*, *unusquisque*;
     - indefinites: *quidam*, *quisque*, *quicumque*, *quilibet*, *quiuis*;
-    - quantifiers: *omnis*, *cunctus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerique*, *nonnullus*;
+    - quantifiers: *omnis*, *cunctus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerusque* (*plerique*), *nonnullus*;
     - correlatives: *talis*, *tantus*, *qualis*, *quantus*, *tot*, *quot*;
     - possessives: *meus*, *tuus*, *suus*, *noster*, *uester*.
 

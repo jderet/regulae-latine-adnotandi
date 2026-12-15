@@ -13,7 +13,8 @@
     - objet : `ccomp:relcl` (*quae mente agitaui, audistis*) ;
     - complément circonstanciel : `advcl:relcl` ;
     - attribut d'un verbe copulatif autre que *sum* ou de l'objet : `xcomp:relcl` (*fio quod es*) ;
-    - complément d'un nom : `acl:relcl`.
+    - complément d'un nom : `acl:relcl` ;
+    - complément d'un adjectif (*dignus qui imperet*) : `ccomp:relcl` ([CN-3](complementa.md#regle)).
 
     **REL-3.** Le pronom, le déterminant ou l'adverbe relatif garde sa fonction dans la relative (*quae* `obj` de *agitaui*). Le relatif est `PRON`. Le relatif déterminant (*quae res*, *quo die*) est `DET` `det` ([DET-3](determinans.md#regle)).
 

@@ -36,7 +36,7 @@ orat oro VERB 0 root
 § lx-05a LX-5 LH-2
 # paire = lx-5
 # note = hic ADV : l'entrée dont la nature convient à la catégorie (hīc 2 adverbe)
-hic hic ADV 2 advmod:lmod PronType=Dem Lemme=L032209 @LX-5:ULM
+hic hic ADV 2 advmod:lmod _ Lemme=L032209 @LX-5:ULM
 manet maneo VERB 0 root
 
 § lx-05b LX-5 LH-2

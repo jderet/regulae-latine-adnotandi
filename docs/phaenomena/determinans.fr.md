@@ -11,7 +11,7 @@
     - *is*, *idem*, *ipse* ;
     - adjectifs pronominaux : *alius*, *alter*, *uter* (« lequel des deux » ; *uter, utris* « outre » est un nom), *uterque*, *neuter*, *ullus*, *nullus*, *solus*, *totus*, *unusquisque* ;
     - indéfinis : *quidam*, *quisque*, *quicumque*, *quilibet*, *quiuis* ;
-    - quantifiants : *omnis*, *cunctus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerique*, *nonnullus* ;
+    - quantifiants : *omnis*, *cunctus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerusque* (*plerique*), *nonnullus* ;
     - corrélatifs : *talis*, *tantus*, *qualis*, *quantus*, *tot*, *quot* ;
     - possessifs : *meus*, *tuus*, *suus*, *noster*, *uester*.
 

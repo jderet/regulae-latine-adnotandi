@@ -62,7 +62,7 @@ Fichier compagnon (`.alt.conllu`) :
 # alt_desc = hic adverbe de lieu : « ici, le garçon court »
 # alt_source = forme
 # text = hic puer currit
-1	hic	hic	ADV	_	PronType=Dem	3	advmod:lmod	_	Lemme=L032209|Doubt=Yes
+1	hic	hic	ADV	_	_	3	advmod:lmod	_	Lemme=L032209|Doubt=Yes
 2	puer	puer	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
 3	currit	curro	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
 ```

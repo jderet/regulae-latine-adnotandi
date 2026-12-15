@@ -1883,7 +1883,7 @@
 # sent_id = det-01g
 # text = plerique fugerunt
 # regles = DET-1, LJ-1
-# note = plerique : DET ; lemme plerusque selon LJ-1, alors que la liste de DET-1 cite plerique
+# note = plerique : DET (DET-1), lemme plerusque (LJ-1, SUB-3)
 1	plerique	plerusque	DET	_	_	2	nsubj	_	Proba=DET-1:U,LJ-1:L
 2	fugerunt	fugio	VERB	_	_	0	root	_	_
 
@@ -4104,7 +4104,7 @@
 # sent_id = mod-02
 # text = dic, sodes
 # regles = MOD-2, SEG-4
-# note = sodes formule de politesse : ADV discourse (VOC-6 dit parataxis:reporting : conflit signalé)
+# note = sodes formule de politesse : ADV discourse (MOD-2, VOC-6)
 1	dic	dico	VERB	_	Mood=Imp	0	root	_	_
 2	,	,	PUNCT	_	_	3	punct	_	_
 3	sodes	sodes	ADV	_	_	1	discourse	_	Proba=MOD-2:HDUL,SEG-4:SL
@@ -4806,7 +4806,7 @@
 # text = hic et illic pugnant
 # regles = AMB-1, AMB-5
 # note = corrélatif de lieu : un test formel impose l'adverbe, le déterminant n'est pas ouvert (pas de # alt, pas de Doubt)
-1	hic	hic	ADV	_	PronType=Dem	4	advmod:lmod	_	Lemme=L032209|Proba=AMB-1:HDUM,AMB-5:HDU
+1	hic	hic	ADV	_	_	4	advmod:lmod	_	Lemme=L032209|Proba=AMB-1:HDUM,AMB-5:HDU
 2	et	et	CCONJ	_	_	3	cc	_	_
 3	illic	illic	ADV	_	_	1	conj	_	_
 4	pugnant	pugno	VERB	_	_	0	root	_	_
@@ -5908,7 +5908,7 @@
 # regles = LX-5, LH-2
 # paire = lx-5
 # note = hic ADV : l'entrée dont la nature convient à la catégorie (hīc 2 adverbe)
-1	hic	hic	ADV	_	PronType=Dem	2	advmod:lmod	_	Lemme=L032209|Proba=LX-5:ULM
+1	hic	hic	ADV	_	_	2	advmod:lmod	_	Lemme=L032209|Proba=LX-5:ULM
 2	manet	maneo	VERB	_	_	0	root	_	_
 
 # sent_id = lx-05b

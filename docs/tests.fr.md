@@ -1786,7 +1786,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *reliquos* : `DET`
 - `det-01g` *plerique fugerunt*
     - *plerique* : `DET`
-    - *plerique : DET ; lemme plerusque selon LJ-1, alors que la liste de DET-1 cite plerique*
+    - *plerique : DET (DET-1), lemme plerusque (LJ-1, SUB-3)*
 - `det-01h` *cuique homini aliqua uirtus est*
     - *cuique* : `DET`
     - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
@@ -4083,7 +4083,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *age devant un impératif : VERB discourse du verbe suivant*
 - `mod-02` *dic, sodes*
     - *sodes* : tête *dic*, `discourse`, `ADV`, lemme *sodes*
-    - *sodes formule de politesse : ADV discourse (VOC-6 dit parataxis:reporting : conflit signalé)*
+    - *sodes formule de politesse : ADV discourse (MOD-2, VOC-6)*
 
 #### MOD-3
 
@@ -4223,7 +4223,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *ceteri : lemme ceterus*
 - `det-01g` *plerique fugerunt*
     - *plerique* : lemme *plerusque*
-    - *plerique : DET ; lemme plerusque selon LJ-1, alors que la liste de DET-1 cite plerique*
+    - *plerique : DET (DET-1), lemme plerusque (LJ-1, SUB-3)*
 
 #### LJ-2
 
@@ -5261,7 +5261,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *scilicet : ADV advmod de la reformulation*
 - `mod-02` *dic, sodes*
     - *sodes* : lemme *sodes*, non découpé
-    - *sodes formule de politesse : ADV discourse (VOC-6 dit parataxis:reporting : conflit signalé)*
+    - *sodes formule de politesse : ADV discourse (MOD-2, VOC-6)*
 
 #### SEG-5
 

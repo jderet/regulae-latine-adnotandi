@@ -286,7 +286,7 @@ reliquos reliquus DET 3 obj @DET-1:U
 uicerunt vinco VERB 0 root
 
 § det-01g DET-1 LJ-1
-# note = plerique : DET ; lemme plerusque selon LJ-1, alors que la liste de DET-1 cite plerique
+# note = plerique : DET (DET-1), lemme plerusque (LJ-1, SUB-3)
 plerique plerusque DET 2 nsubj @DET-1:U @LJ-1:L
 fugerunt fugio VERB 0 root
 

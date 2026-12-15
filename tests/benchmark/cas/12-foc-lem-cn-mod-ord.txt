@@ -165,7 +165,7 @@ si si SCONJ 3 mark @MOD-1:HDU
 ueniat venio VERB 0 root Mood=Sub @MOD-1
 
 § mod-02 MOD-2 SEG-4
-# note = sodes formule de politesse : ADV discourse (VOC-6 dit parataxis:reporting : conflit signalé)
+# note = sodes formule de politesse : ADV discourse (MOD-2, VOC-6)
 dic dico VERB 0 root Mood=Imp
 , , PUNCT 3 punct
 sodes sodes ADV 1 discourse @MOD-2:HDUL @SEG-4:SL

@@ -1788,7 +1788,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *reliquos* : `DET`
 - `det-01g` *plerique fugerunt*
     - *plerique* : `DET`
-    - *plerique : DET ; lemme plerusque selon LJ-1, alors que la liste de DET-1 cite plerique*
+    - *plerique : DET (DET-1), lemme plerusque (LJ-1, SUB-3)*
 - `det-01h` *cuique homini aliqua uirtus est*
     - *cuique* : `DET`
     - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
@@ -4085,7 +4085,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *age devant un impératif : VERB discourse du verbe suivant*
 - `mod-02` *dic, sodes*
     - *sodes* : head *dic*, `discourse`, `ADV`, lemma *sodes*
-    - *sodes formule de politesse : ADV discourse (VOC-6 dit parataxis:reporting : conflit signalé)*
+    - *sodes formule de politesse : ADV discourse (MOD-2, VOC-6)*
 
 #### MOD-3
 
@@ -4225,7 +4225,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *ceteri : lemme ceterus*
 - `det-01g` *plerique fugerunt*
     - *plerique* : lemma *plerusque*
-    - *plerique : DET ; lemme plerusque selon LJ-1, alors que la liste de DET-1 cite plerique*
+    - *plerique : DET (DET-1), lemme plerusque (LJ-1, SUB-3)*
 
 #### LJ-2
 
@@ -5263,7 +5263,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *scilicet : ADV advmod de la reformulation*
 - `mod-02` *dic, sodes*
     - *sodes* : lemma *sodes*, not split
-    - *sodes formule de politesse : ADV discourse (VOC-6 dit parataxis:reporting : conflit signalé)*
+    - *sodes formule de politesse : ADV discourse (MOD-2, VOC-6)*
 
 #### SEG-5
 

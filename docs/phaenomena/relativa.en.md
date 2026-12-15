@@ -13,7 +13,8 @@
     - object: `ccomp:relcl` (*quae mente agitaui, audistis*);
     - adjunct: `advcl:relcl`;
     - complement of a copular verb other than *sum*, or object complement: `xcomp:relcl` (*fio quod es*);
-    - complement of a noun: `acl:relcl`.
+    - complement of a noun: `acl:relcl`;
+    - complement of an adjective (*dignus qui imperet*): `ccomp:relcl` ([CN-3](complementa.md#rule)).
 
     **REL-3.** The relative pronoun, determiner or adverb keeps its function inside the relative clause (*quae* `obj` of *agitaui*). The relative pronoun is `PRON`. The relative determiner (*quae res*, *quo die*) is `DET` `det` ([DET-3](determinans.md#rule)).
 

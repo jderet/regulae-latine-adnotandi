@@ -62,10 +62,10 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
     - `VERB`, `AUX`: `VerbForm` (Fin, Inf, Part, Ger, Gdv, Sup);
         - finite forms add `Mood` (Ind, Sub, Imp), `Tense`, `Aspect`, `Voice` (Act, Pass), `Person` and `Number`;
         - participles and infinitives add `Aspect` and `Voice` with no `Tense`, and participles also add `Case`, `Gender` and `Number`;
-    - `ADV`: `Degree` where there is degree, `NumType=Mult` ([NUM-6](numeri.md#rule));
-    - any category: `Polarity=Neg` for negators ([NEG-1](negatio.md#rule)), `Abbr=Yes`, `NumForm=Roman`, `Foreign=Yes`.
+    - `ADV`: `Degree` where there is degree, `NumType=Mult` ([NUM-6](numeri.md#rule)), `PronType=Neg` for negative adverbs ([NEG-6](negatio.md#rule));
+    - any category: `Polarity=Neg` for negators ([NEG-1](negatio.md#rule)), `Abbr=Yes`, `NumForm=Roman`, `Foreign=Yes`, `Typo=Yes` ([LG-9](../lemmatisatio/graphia.md)).
 
-    The features `InflClass`, `Form`, `Variant`, `Compound`, `NameType`, `Proper`, `AdvType`, `PartType` and `ExtPos` are not used.
+    The features `InflClass`, `Form`, `Variant` (except `Variant=Greek`, [LS-9](../lemmatisatio/substantiua.md)), `Compound`, `NameType`, `Proper`, `AdvType`, `PartType` and `ExtPos` are not used.
 
     **LEM-8.** Tense and aspect:
 

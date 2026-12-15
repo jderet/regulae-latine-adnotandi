@@ -18,7 +18,7 @@
     **VOC-6.** Verbes employés comme interjections ou formules :
 
     - *age*, *agite* et *agedum* devant un impératif ou un subjonctif (*age, dic*) gardent `VERB` et dépendent du verbe suivant en `discourse` ;
-    - *quaeso*, *amabo*, *oro*, *precor*, *sis*, *sodes* en incise sont `parataxis:reporting` ([OR-4](oratio.md#regle)) ;
+    - *quaeso*, *amabo*, *oro*, *precor* en incise sont `parataxis:reporting` ([OR-4](oratio.md#regle)) ; *sis* et *sodes*, figés, sont `ADV` `discourse` ([MOD-2](modus.md#regle)) ;
     - *salue*, *uale*, *aue* sont des impératifs : racine de leur phrase, avec l'apostrophe en `vocative`.
 
 **Tests.**

@@ -11,7 +11,7 @@
 
     - temps : *cum*, *ubi*, *ut*, *quando*, *quotiens*, *postquam*, *posteaquam*, *antequam*, *priusquam*, *dum*, *donec*, *quoad*, *simul* (*ac*) ;
     - cause : *quia*, *quoniam*, *quod*, *quandoquidem*, *siquidem*, et *cum* ;
-    - condition : *si*, *nisi*, *ni*, *sin*, *siue*, *seu* ;
+    - condition : *si*, *nisi*, *ni*, *sin*, *siue*, *seu*, et *dum*, *modo*, *dummodo* « pourvu que » ([FOC-4](focus.md#regle)) ;
     - concession : *etsi*, *etiamsi*, *tametsi*, *quamquam*, *quamuis*, et *licet* employé comme conjonction ;
     - but et conséquence : *ut*, *ne*, *quo*, *quominus*, *quin* ([UT-2](ut-completiva.md#regle)).
 
