@@ -41,7 +41,31 @@
 2. Look for the page's formal test that excludes one of the readings (agreement, case, punctuation, quantity, correlative). If there is one, the excluded reading is not opened.
 3. Check that the alternative tree differs from the reference only in the words of the ambiguity (AMB-4).
 
-**Example: *hic puer currit*.** The category of *hic* decides between the two homonyms of the Vocabularium ([LH-2](../lemmatisatio/homonyma.md#regles)), and the category is read from the syntax. With no translation or commentary, the default is the determiner, per the table in [LH-4](../lemmatisatio/homonyma.md#regles). The adverb is opened under AMB-5: no formal test excludes it (*hic* can agree with *puer*, but does not have to), and "here, the boy runs" is a complete meaning. See the French page for the two CoNLL-U trees.
+**Example: *hic puer currit*.** The category of *hic* decides between the two homonyms of the Vocabularium ([LH-2](../lemmatisatio/homonyma.md#regles)), and the category is read from the syntax. With no translation or commentary, the default is the determiner, per the table in [LH-4](../lemmatisatio/homonyma.md#regles). The adverb is opened under AMB-5: no formal test excludes it (*hic* can agree with *puer*, but does not have to), and "here, the boy runs" is a complete meaning.
+
+Main file:
+
+```
+# sent_id = ex:1
+# text = hic puer currit
+# alt = b
+1	hic	hic	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	2	det	_	Lemme=L032208|Doubt=Yes
+2	puer	puer	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	currit	curro	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+```
+
+Companion file (`.alt.conllu`):
+
+```
+# sent_id = ex:1~b
+# alt_of = ex:1
+# alt_desc = hic adverb of place: "here, the boy runs"
+# alt_source = forme
+# text = hic puer currit
+1	hic	hic	ADV	_	_	3	advmod:lmod	_	Lemme=L032209|Doubt=Yes
+2	puer	puer	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	currit	curro	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+```
 
 In the Latin UD treebanks, *hic* followed by a nominative masculine singular noun is DET 96 times, ADV 6 times and PRON 6 times. The ADV cases show the clues that force the adverb: a correlative of place (*ecce hic Christus aut illic*, *hic uultur illic luctifer bubo*), or a noun that cannot take the demonstrative (*si fuisses hic, frater meus non fuisset mortuus*). In those sentences the adverb is the reference and the determiner is not opened.
 
@@ -50,9 +74,30 @@ In the Latin UD treebanks, *hic* followed by a nominative masculine singular nou
 - UD gives one tree per sentence, and the sentence identifier must be unique across the whole treebank ([CoNLL-U Plus format](https://universaldependencies.org/ext-format.html)). The main file therefore remains ordinary CoNLL-U. The alternative trees are in a separate file, with suffixed identifiers, and also pass the validator.
 - The enhanced layer (`DEPS`, [CO-9](coordinatio.md#rule)) does not fit: it adds relations that all hold at once. It would say that *hic* is both `det` and `advmod`, not one or the other.
 - A complete tree, rather than a list of differences in MISC, can be validated and queried as it is. It also stays consistent when a reading changes several words (ablative absolute or `obl`, relative or indirect question).
-- The state of the art (on the French page) shows how other projects keep or discard ambiguity: one analysis in UD and in all Latin treebanks; all analyses with the chosen one in LinGO Redwoods (HPSG); multiple tags on a word in the Penn Treebank.
+- The table in the next section shows how other projects keep or discard ambiguity.
 
-**Compared with adnotationes-latinae.** **Validated departure** (12 December 2026): adnotationes-latinae chooses "the most probable reading" and records the doubt in NOTE (`doute:`), without keeping the other reading. Of the corpus's 173,599 `Doute=` marks, almost all concern the lemma or the state of the text. Reading ambiguities are recorded only in free text and rarely (42 `lecture_incertaine`, 4 `construction_ambiguë`). AMB-2 keeps adnotationes-latinae's choice as the reference, and AMB-3 adds the tree of the other reading.
+**Compared with adnotationes-latinae.** **Validated departure** (12 December 2026): adnotationes-latinae chooses "the most probable reading" and records the doubt in NOTE (`doute:`), without keeping the other reading. Of the corpus's 173,599 `Doute=` marks, almost all concern the lemma (64,521 `lemme_hors_vocabularium`) or the state of the text (corrupt text, cut sentence, abbreviation). Reading ambiguities are recorded only in free text and rarely: 42 `lecture_incertaine`, 8 `forme_ambiguë`, 4 `construction_ambiguë`, 3 `rattachement_incertain`. The discarded reading is never described. AMB-2 keeps adnotationes-latinae's choice as the reference, and AMB-3 adds the tree of the other reading.
+
+## State of the art
+
+| Project | What is kept in case of ambiguity | What the standard draws from it |
+|---|---|---|
+| Universal Dependencies (CoNLL-U format) | A single tree; sentence identifier unique in the treebank. No provision for a second reading. | The main file follows this constraint (AMB-2). |
+| Penn Treebank (Taylor, Marcus and Santorini 2003) | Several tags on one word (`JJ\|VBN`) when the category cannot be decided or the annotator hesitates. | Ambiguity of a single word, with no tree: not enough when the head and the relation change with the category, as for *hic*. |
+| LinGO Redwoods, HPSG (Oepen, Flickinger, Toutanova and Manning 2002; Oepen et al. 2004) | Every analysis the grammar produces, with the one the annotator chose through "discriminants". | The closest model: one analysis chosen, the others kept. The standard keeps only plausible readings (AMB-5), not the whole forest of analyses. |
+| LDT, PROIEL, IT-TB, LASLA, Latin UD treebanks | A single analysis, with no mark of the other reading. | No Latin corpus keeps the discarded reading. |
+| adnotationes-latinae | One analysis, with a free-text doubt (see above). | Starting point of AMB-2. |
+| Plank, Hovy and Søgaard (2014) | Study of disagreements between annotators (parts of speech): most concern "linguistically debatable" cases, not errors, and they are systematic across domains. | A repeated disagreement often signals a real ambiguity. AMB-1 separates these cases from the hesitations the standard must settle. |
+| Uma, Fornaciari, Hovy, Paun, Plank and Poesio (2021) | Survey of methods that learn from all annotations instead of a single "gold" answer. | Grounds AMB-6: evaluate against the set of admitted readings, not against one alone. |
+
+## References
+
+- Oepen, S., Flickinger, D., Toutanova, K. and Manning, C. D. (2002). LinGO Redwoods: A Rich and Dynamic Treebank for HPSG. *TLT 2002*. <https://www-nlp.stanford.edu/pubs/oepen2002tlt.pdf>
+- Oepen, S., Flickinger, D., Toutanova, K. and Manning, C. D. (2004). LinGO Redwoods. *Research on Language and Computation* 2, pp. 575-596.
+- Plank, B., Hovy, D. and Søgaard, A. (2014). Linguistically debatable or just plain wrong? *ACL 2014*, pp. 507-511. <https://aclanthology.org/P14-2083>
+- Taylor, A., Marcus, M. and Santorini, B. (2003). The Penn Treebank: An Overview. In A. Abeillé (ed.), *Treebanks*, Kluwer.
+- Uma, A., Fornaciari, T., Hovy, D., Paun, S., Plank, B. and Poesio, M. (2021). Learning from Disagreement: A Survey. *Journal of Artificial Intelligence Research* 72, pp. 1385-1470.
+- Universal Dependencies, [CoNLL-U Plus Format](https://universaldependencies.org/ext-format.html).
 
 ## See also
 

@@ -33,6 +33,6 @@ This page maps each chapter of Harm Pinkster's *The Oxford Latin Syntax* (2015â€
 
 Three questions belong to no single chapter. The standard settles them in the [Decision principles](phaenomena/principia.md#rule):
 
-- **Interpretation.** If the text allows two readings, follow the reference translation, then the standard commentaries. As a last resort, apply the default choices ([GEN-3](phaenomena/principia.md#rule) to [GEN-7](phaenomena/principia.md#rule)).
+- **Interpretation.** If the text allows two readings, follow the reference translation, then the standard commentaries. As a last resort, apply the default choices ([GEN-3](phaenomena/principia.md#rule) to [GEN-7](phaenomena/principia.md#rule)). If the other reading remains plausible, it is kept as an alternative tree ([AMB-2](phaenomena/ambiguitas.md#rule), [AMB-3](phaenomena/ambiguitas.md#rule)).
 - **Information structure** (Pinkster ch. 22). It is annotated only through `dislocated` and `advmod:emph`, and by no other relation or feature ([GEN-9](phaenomena/principia.md#rule)).
 - **Word order** (Pinkster ch. 23). It has no effect on the tree ([ORD-1](phaenomena/ordo.md#rule)).

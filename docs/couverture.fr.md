@@ -33,6 +33,6 @@ Cette page associe chaque chapitre de *The Oxford Latin Syntax* de Harm Pinkster
 
 Trois questions ne relèvent d'aucun chapitre particulier. La norme les règle dans les [Principes de décision](phaenomena/principia.md#regle) :
 
-- **L'interprétation.** Si le texte admet deux lectures, on suit la traduction de référence, puis les commentaires usuels. En dernier recours, on applique les choix par défaut ([GEN-3](phaenomena/principia.md#regle) à [GEN-7](phaenomena/principia.md#regle)).
+- **L'interprétation.** Si le texte admet deux lectures, on suit la traduction de référence, puis les commentaires usuels. En dernier recours, on applique les choix par défaut ([GEN-3](phaenomena/principia.md#regle) à [GEN-7](phaenomena/principia.md#regle)). Si l'autre lecture reste plausible, elle est gardée comme arbre alternatif ([AMB-2](phaenomena/ambiguitas.md#regle), [AMB-3](phaenomena/ambiguitas.md#regle)).
 - **La structure informationnelle** (Pinkster ch. 22). Elle n'est annotée que par `dislocated` et `advmod:emph`, et par aucune autre relation ni aucun trait ([GEN-9](phaenomena/principia.md#regle)).
 - **L'ordre des mots** (Pinkster ch. 23). Il n'a pas d'effet sur l'arbre ([ORD-1](phaenomena/ordo.md#regle)).

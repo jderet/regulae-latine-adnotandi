@@ -51,7 +51,7 @@ Fichier principal :
 # alt = b
 1	hic	hic	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	2	det	_	Lemme=L032208|Doubt=Yes
 2	puer	puer	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
-3	currit	curro	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	currit	curro	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
 ```
 
 Fichier compagnon (`.alt.conllu`) :
@@ -64,7 +64,7 @@ Fichier compagnon (`.alt.conllu`) :
 # text = hic puer currit
 1	hic	hic	ADV	_	_	3	advmod:lmod	_	Lemme=L032209|Doubt=Yes
 2	puer	puer	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
-3	currit	curro	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	currit	curro	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
 ```
 
 Dans les treebanks UD latins, *hic* suivi d'un nom au nominatif masculin singulier est DET 96 fois, ADV 6 fois et PRON 6 fois. Les cas en ADV montrent les indices qui imposent l'adverbe. Il peut s'agir d'un corrélatif de lieu (*ecce hic Christus aut illic*, *hic uultur illic luctifer bubo*) ou d'un nom qui ne peut pas recevoir le démonstratif (*si fuisses hic, frater meus non fuisset mortuus*). Dans ces phrases, l'adverbe est la référence, et le déterminant n'est pas ouvert.
@@ -98,3 +98,8 @@ Dans les treebanks UD latins, *hic* suivi d'un nom au nominatif masculin singuli
 - Taylor, A., Marcus, M. et Santorini, B. (2003). The Penn Treebank: An Overview. Dans A. Abeillé (dir.), *Treebanks*, Kluwer.
 - Uma, A., Fornaciari, T., Hovy, D., Paun, S., Plank, B. et Poesio, M. (2021). Learning from Disagreement: A Survey. *Journal of Artificial Intelligence Research* 72, p. 1385-1470.
 - Universal Dependencies, [CoNLL-U Plus Format](https://universaldependencies.org/ext-format.html).
+
+## Voir aussi
+
+- [Principes de décision](principia.md) : GEN-3 choisit la lecture de référence.
+- [Homonymes](../lemmatisatio/homonyma.md) : le tableau de LH-4, avec la ligne *hic*.

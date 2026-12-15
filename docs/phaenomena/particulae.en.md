@@ -80,14 +80,14 @@ UD gives `cc` to coordinators, `discourse` to particles that play no role in the
 
 **Compared with adnotationes-latinae.** *nam*, *enim* and *autem* are `PART` `discourse`, as in that standard.
 
-**Validated departure.** The standard makes *igitur*, *ergo* (decision 15) and *itaque* (decision 38) `CCONJ` `cc`, "as in CIRCSE". This page makes them `discourse` connectives (PAR-2), for four reasons:
+**Validated departure** (11 December 2026). The standard makes *igitur*, *ergo* (decision 15) and *itaque* (decision 38) `CCONJ` `cc`, "as in CIRCSE". This page makes them `discourse` connectives (PAR-2), for four reasons:
 
 - Pinkster classes them as connectives, not coordinators (§ 24.43–24.45).
 - They come second in their clause (test 1).
 - CIRCSE has only ten of them, split evenly.
 - All the other treebanks use `discourse` (ITTB: 3,304 *igitur* out of 3,384).
 
-**Validated departures** (12 December 2026). That standard names neither *ergo* `ADV`, nor *quippe*, *uero* or *ceterum*. But the adnotationes pipeline and every treebank make these four words `ADV`. So did this page until now, for *ergo*, *uero* and *quippe* (PAR-2) and for *ceterum* (PAR-4). The changes:
+**Validated departures** (12 December 2026). That standard names neither *ergo* `ADV`, nor *quippe*, *uero* or *ceterum*. But the adnotationes pipeline and every treebank make these four words `ADV`. The changes:
 
 - *ergo* and *quippe* become `PART` (PAR-2). The first goes against every treebank (*ergo* `ADV`: ITTB 1,053, PROIEL 419, UDante 157). The second goes against ITTB, PROIEL, Perseus and UDante. The reason is Pinkster's demonstration (1972, ch. 10; § 24.39, § 24.45).
 - *uero* is `PART` as a connective, `ADV` as an adverb (PAR-2). The treebanks make it `ADV` in every case.
