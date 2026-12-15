@@ -42,7 +42,7 @@ EXERCITIA.regles = {
  },
  "AMB-2": {
   "f": "Ambiguïté du texte : arbres alternatifs",
-  "t": "Arbre de référence. Le fichier principal contient exactement un arbre par phrase. En cas d'ambiguïté, c'est l'arbre de la lecture que choisit GEN-3 : la traduction de référence, puis les commentaires usuels, puis le choix par défaut de la fiche ou du lemme concernés. Les mots dont l'analyse change d'une lecture à l'autre portent `Doubt=Yes` dans MISC. La phrase porte en commentaire la liste de ses alternatives : `# alt = b`, ou `# alt = b c` s'il y en a plusieurs."
+  "t": "Arbre de référence. Le fichier principal contient exactement un arbre par phrase. En cas d'ambiguïté, c'est l'arbre de la lecture que choisit GEN-3 : la traduction de référence, puis les commentaires usuels, puis le choix par défaut de la fiche ou du lemme concernés. Les mots dont l'analyse change d'une lecture à l'autre, y compris par la seule colonne `DEPS` (CO-9), portent `Doubt=Yes` dans MISC. `Doute=…` (lemme hors Vocabularium, homonyme indécidable, lacune) marque au contraire un doute sans arbre alternatif. La phrase porte en commentaire la liste de ses alternatives : `# alt = b`, ou `# alt = b c` s'il y en a plusieurs."
  },
  "AMB-3": {
   "f": "Ambiguïté du texte : arbres alternatifs",
@@ -174,7 +174,7 @@ EXERCITIA.regles = {
  },
  "CO-9": {
   "f": "Coordination par -que",
-  "t": "Un argument partagé par des prédicats coordonnés est noté dans la couche enrichie (colonne `DEPS`). Cela concerne `nsubj`, `nsubj:pass`, `csubj`, `obj`, `ccomp`, `xcomp` et `obl:arg`. L'arbre de base reste celui de CO-4. Dans `DEPS`, l'argument reçoit sa relation à chacun des conjoints qui le partagent (*bellum indixit aut intulit* : *bellum* a `obj` vers *indixit* et `obj` vers *intulit*). Un dépendant sans cette propagation est propre au premier conjoint. Dans une phrase où l'on propage, la colonne `DEPS` de chaque mot reprend sa tête et sa relation de base (`HEAD:DEPREL`), et les relations propagées s'y ajoutent. Dans les autres phrases, `DEPS` vaut `_`. Si le partage dépend de l'interprétation (*accepit panem et benedixit* : bénir le pain, ou bénir Dieu), on ne propage pas et on note `Doute=partage` dans MISC. Les circonstants (`obl`, `advmod`, `advcl`) ne sont pas propagés."
+  "t": "Un argument partagé par des prédicats coordonnés est noté dans la couche enrichie (colonne `DEPS`). Cela concerne `nsubj`, `nsubj:pass`, `csubj`, `obj`, `ccomp`, `xcomp` et `obl:arg`. L'arbre de base reste celui de CO-4. Dans `DEPS`, l'argument reçoit sa relation à chacun des conjoints qui le partagent (*bellum indixit aut intulit* : *bellum* a `obj` vers *indixit* et `obj` vers *intulit*). Un dépendant sans cette propagation est propre au premier conjoint. Dans une phrase où l'on propage, la colonne `DEPS` de chaque mot reprend sa tête et sa relation de base (`HEAD:DEPREL`), et les relations propagées s'y ajoutent. Dans les autres phrases, `DEPS` vaut `_`. Si le partage dépend de l'interprétation (*accepit panem et benedixit* : bénir le pain, ou bénir Dieu), c'est une ambiguïté du texte (AMB-1 à AMB-7). L'arbre de référence suit la lecture que choisit GEN-3, et à défaut ne propage pas. L'autre lecture est un arbre alternatif qui ne diffère de la référence que par la colonne `DEPS`. L'argument partagé porte `Doubt=Yes` dans les deux arbres. Les circonstants (`obl`, `advmod`, `advcl`) ne sont pas propagés."
  },
  "SV-1": {
   "f": "Proposition sans verbe",

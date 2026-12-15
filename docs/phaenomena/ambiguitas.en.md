@@ -12,7 +12,7 @@
 
     This is test 1 of [GEN-3](principia.md#rule).
 
-    **AMB-2.** Reference tree. The main file contains exactly one tree per sentence. In a case of ambiguity, it is the tree of the reading chosen by [GEN-3](principia.md#rule): the reference translation, then the standard commentaries, then the default of the page or lemma concerned. Words whose analysis changes from one reading to the other carry `Doubt=Yes` in MISC. The sentence lists its alternatives in a comment: `# alt = b`, or `# alt = b c` if there are several.
+    **AMB-2.** Reference tree. The main file contains exactly one tree per sentence. In a case of ambiguity, it is the tree of the reading chosen by [GEN-3](principia.md#rule): the reference translation, then the standard commentaries, then the default of the page or lemma concerned. Words whose analysis changes from one reading to the other, including in the `DEPS` column alone ([CO-9](coordinatio.md#rule)), carry `Doubt=Yes` in MISC. `Doute=…` (lemma outside the Vocabularium, undecidable homonym, gap) marks instead a doubt with no alternative tree. The sentence lists its alternatives in a comment: `# alt = b`, or `# alt = b c` if there are several.
 
     **AMB-3.** Alternative tree. Each other reading is a complete tree, valid in UD. It has the same words, unless the ambiguity concerns the segmentation itself (*quin* or *qui ne*). It fills every column, and it is written in a companion file with the same name as the main file and the extension `.alt.conllu`. Its comments:
 

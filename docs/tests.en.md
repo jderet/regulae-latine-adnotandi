@@ -9,12 +9,12 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | Rule sheet | Rules | Sentences | Probes |
 |---|---:|---:|---:|
 | [Decision principles](#decision-principles) | 9 | 19 | 19 |
-| [Textual ambiguity: alternative trees](#textual-ambiguity-alternative-trees) | 7 | 10 | 38 |
+| [Textual ambiguity: alternative trees](#textual-ambiguity-alternative-trees) | 7 | 12 | 40 |
 | [Copula: *sum*](#copula-sum) | 4 | 22 | 37 |
 | [Ablative absolute](#ablative-absolute) | 5 | 13 | 25 |
 | [Accusative and infinitive](#accusative-and-infinitive) | 5 | 18 | 30 |
 | [Gerund and gerundive](#gerund-and-gerundive) | 5 | 11 | 26 |
-| [Coordination with *-que*](#coordination-with-que) | 9 | 23 | 45 |
+| [Coordination with *-que*](#coordination-with-que) | 9 | 24 | 46 |
 | [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
 | [Verb ellipsis](#verb-ellipsis) | 4 | 12 | 23 |
 | [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 5 | 16 | 16 |
@@ -65,9 +65,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **715** | **1405** |
+| **Total** | **371** | **716** | **1408** |
 
-Sentences count the 711 gold sentences and their 4 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 711 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -208,6 +208,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *te* : head *uincere*, `obj`, MISC `Doubt=Yes`
     - *Romanos* : head *posse*, `nsubj`, MISC `Doubt=Yes`
     - *une seule ambiguïté (sujet / objet de l'infinitive) : te et Romanos changent ensemble, le reste est identique*
+- `co-09b` *accepit panem et benedixit*
+    - *panem* : MISC `Doubt=Yes`
+    - *partage douteux : la référence ne propage pas (défaut de CO-9), l'autre lecture est un arbre alternatif*
 - `amb-01` *hic puer currit*
     - *hic* : head *puer*, `det`, `DET`, MISC `Lemme=L032208|Doubt=Yes`
     - *hic déterminant (référence, défaut de LH-4) ou adverbe de lieu (alternative ouverte par AMB-5) ; pas de lecture pronom, faute de ponctuation d'apposition*
@@ -234,6 +237,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *te* : head *uincere*, `obj`, MISC `Doubt=Yes`
     - *Romanos* : head *posse*, `nsubj`, MISC `Doubt=Yes`
     - *une seule ambiguïté (sujet / objet de l'infinitive) : te et Romanos changent ensemble, le reste est identique*
+- `co-09b~b` *accepit panem et benedixit* — alternative tree of `co-09b`
+    - *panem* : MISC `Doubt=Yes`, DEPS `1:obj|4:obj`
+    - *l'arbre alternatif ne diffère que par DEPS*
 - `amb-01~b` *hic puer currit* — alternative tree of `amb-01`
     - *hic* : head *currit*, `advmod:lmod`, `ADV`, MISC `Lemme=L032209|Doubt=Yes`
 
@@ -846,8 +852,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *indixit* : DEPS `0:root`
     - *argument partagé : arbre de base CO-4, DEPS avec la relation à chaque conjoint*
 - `co-09b` *accepit panem et benedixit*
-    - *panem* : head *accepit*, `obj`, MISC `Doute=partage`
-    - *partage douteux : pas de propagation, Doute=partage*
+    - *panem* : head *accepit*, `obj`, MISC `Doubt=Yes`
+    - *partage douteux : la référence ne propage pas (défaut de CO-9), l'autre lecture est un arbre alternatif*
+- `co-09b~b` *accepit panem et benedixit* — alternative tree of `co-09b`
+    - *panem* : head *accepit*, `obj`, MISC `Doubt=Yes`, DEPS `1:obj|4:obj`
+    - *l'arbre alternatif ne diffère que par DEPS*
 
 ### Verbless clauses
 
@@ -5714,6 +5723,8 @@ Ambiguous sentences ([AMB-2](phaenomena/ambiguitas.md#rule)): the reference tree
 |---|---|---|
 | `gen-03` *aio te Aeacida Romanos uincere posse* | ambiguïté réelle de l'oracle : la lecture retenue est signalée par Doubt=Yes, l'autre est un arbre alternatif | |
 | `gen-03~b` | Romanos sujet, te objet : « je dis que les Romains peuvent te vaincre, Éacide » | Cicéron, De diuinatione II, 116 |
+| `co-09b` *accepit panem et benedixit* | partage douteux : la référence ne propage pas (défaut de CO-9), l'autre lecture est un arbre alternatif | |
+| `co-09b~b` | panem objet aussi de benedixit : « il prit le pain et le bénit » | forme |
 | `amb-01` *hic puer currit* | hic déterminant (référence, défaut de LH-4) ou adverbe de lieu (alternative ouverte par AMB-5) ; pas de lecture pronom, faute de ponctuation d'apposition | |
 | `amb-01~b` | hic adverbe de lieu : « ici, le garçon court » | forme |
 | `amb-04` *hic puer populum uidet* | deux ambiguïtés indépendantes (hic ; populum peuple ou peuplier) : deux arbres, ~b et ~c, et non quatre | |

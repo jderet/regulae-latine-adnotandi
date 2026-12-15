@@ -7,12 +7,12 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | Fiche | Règles | Phrases | Sondes |
 |---|---:|---:|---:|
 | [Principes de décision](#principes-de-decision) | 9 | 19 | 19 |
-| [Ambiguïté du texte : arbres alternatifs](#ambiguite-du-texte-arbres-alternatifs) | 7 | 10 | 38 |
+| [Ambiguïté du texte : arbres alternatifs](#ambiguite-du-texte-arbres-alternatifs) | 7 | 12 | 40 |
 | [Copule : *sum*](#copule-sum) | 4 | 22 | 37 |
 | [Ablatif absolu](#ablatif-absolu) | 5 | 13 | 25 |
 | [Proposition infinitive](#proposition-infinitive) | 5 | 18 | 30 |
 | [Gérondif et adjectif verbal](#gerondif-et-adjectif-verbal) | 5 | 11 | 26 |
-| [Coordination par *-que*](#coordination-par-que) | 9 | 23 | 45 |
+| [Coordination par *-que*](#coordination-par-que) | 9 | 24 | 46 |
 | [Proposition sans verbe](#proposition-sans-verbe) | 3 | 8 | 13 |
 | [Ellipse du verbe](#ellipse-du-verbe) | 4 | 12 | 23 |
 | [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 5 | 16 | 16 |
@@ -63,9 +63,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **715** | **1405** |
+| **Total** | **371** | **716** | **1408** |
 
-Les phrases comptent les 711 phrases d'or et leurs 4 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 711 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -206,6 +206,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *te* : tête *uincere*, `obj`, MISC `Doubt=Yes`
     - *Romanos* : tête *posse*, `nsubj`, MISC `Doubt=Yes`
     - *une seule ambiguïté (sujet / objet de l'infinitive) : te et Romanos changent ensemble, le reste est identique*
+- `co-09b` *accepit panem et benedixit*
+    - *panem* : MISC `Doubt=Yes`
+    - *partage douteux : la référence ne propage pas (défaut de CO-9), l'autre lecture est un arbre alternatif*
 - `amb-01` *hic puer currit*
     - *hic* : tête *puer*, `det`, `DET`, MISC `Lemme=L032208|Doubt=Yes`
     - *hic déterminant (référence, défaut de LH-4) ou adverbe de lieu (alternative ouverte par AMB-5) ; pas de lecture pronom, faute de ponctuation d'apposition*
@@ -232,6 +235,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *te* : tête *uincere*, `obj`, MISC `Doubt=Yes`
     - *Romanos* : tête *posse*, `nsubj`, MISC `Doubt=Yes`
     - *une seule ambiguïté (sujet / objet de l'infinitive) : te et Romanos changent ensemble, le reste est identique*
+- `co-09b~b` *accepit panem et benedixit* — arbre alternatif de `co-09b`
+    - *panem* : MISC `Doubt=Yes`, DEPS `1:obj|4:obj`
+    - *l'arbre alternatif ne diffère que par DEPS*
 - `amb-01~b` *hic puer currit* — arbre alternatif de `amb-01`
     - *hic* : tête *currit*, `advmod:lmod`, `ADV`, MISC `Lemme=L032209|Doubt=Yes`
 
@@ -844,8 +850,11 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *indixit* : DEPS `0:root`
     - *argument partagé : arbre de base CO-4, DEPS avec la relation à chaque conjoint*
 - `co-09b` *accepit panem et benedixit*
-    - *panem* : tête *accepit*, `obj`, MISC `Doute=partage`
-    - *partage douteux : pas de propagation, Doute=partage*
+    - *panem* : tête *accepit*, `obj`, MISC `Doubt=Yes`
+    - *partage douteux : la référence ne propage pas (défaut de CO-9), l'autre lecture est un arbre alternatif*
+- `co-09b~b` *accepit panem et benedixit* — arbre alternatif de `co-09b`
+    - *panem* : tête *accepit*, `obj`, MISC `Doubt=Yes`, DEPS `1:obj|4:obj`
+    - *l'arbre alternatif ne diffère que par DEPS*
 
 ### Proposition sans verbe
 
@@ -5712,6 +5721,8 @@ Phrases ambiguës ([AMB-2](phaenomena/ambiguitas.md#regle)) : l'arbre de référ
 |---|---|---|
 | `gen-03` *aio te Aeacida Romanos uincere posse* | ambiguïté réelle de l'oracle : la lecture retenue est signalée par Doubt=Yes, l'autre est un arbre alternatif | |
 | `gen-03~b` | Romanos sujet, te objet : « je dis que les Romains peuvent te vaincre, Éacide » | Cicéron, De diuinatione II, 116 |
+| `co-09b` *accepit panem et benedixit* | partage douteux : la référence ne propage pas (défaut de CO-9), l'autre lecture est un arbre alternatif | |
+| `co-09b~b` | panem objet aussi de benedixit : « il prit le pain et le bénit » | forme |
 | `amb-01` *hic puer currit* | hic déterminant (référence, défaut de LH-4) ou adverbe de lieu (alternative ouverte par AMB-5) ; pas de lecture pronom, faute de ponctuation d'apposition | |
 | `amb-01~b` | hic adverbe de lieu : « ici, le garçon court » | forme |
 | `amb-04` *hic puer populum uidet* | deux ambiguïtés indépendantes (hic ; populum peuple ou peuplier) : deux arbres, ~b et ~c, et non quatre | |

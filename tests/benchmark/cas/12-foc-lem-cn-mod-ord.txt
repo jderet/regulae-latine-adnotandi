@@ -235,12 +235,22 @@ indixit indico VERB 0 root deps=0:root @CO-9:E
 aut aut CCONJ 4 cc deps=4:cc
 intulit infero VERB 2 conj deps=2:conj @LV-3:L
 
-§ co-09b CO-9
-# note = partage douteux : pas de propagation, Doute=partage
+§ co-09b CO-9 AMB-2
+# note = partage douteux : la référence ne propage pas (défaut de CO-9), l'autre lecture est un arbre alternatif
+# alt = b
 accepit accipio VERB 0 root
-panem panis NOUN 1 obj _ Doute=partage @CO-9:HDM
+panem panis NOUN 1 obj _ Doubt=Yes @CO-9:HDM @AMB-2:M
 et et CCONJ 4 cc
 benedixit benedico VERB 1 conj
+
+§ co-09b~b CO-9 AMB-3
+# alt_desc = panem objet aussi de benedixit : « il prit le pain et le bénit »
+# alt_source = forme
+# note = l'arbre alternatif ne diffère que par DEPS
+accepit accipio VERB 0 root deps=0:root
+panem panis NOUN 1 obj deps=1:obj|4:obj _ Doubt=Yes @CO-9:HDEM @AMB-3:EM
+et et CCONJ 4 cc deps=4:cc
+benedixit benedico VERB 1 conj deps=1:conj
 
 § co-04c CO-4
 # note = dépendant commun placé après le dernier conjoint : il dépend du premier

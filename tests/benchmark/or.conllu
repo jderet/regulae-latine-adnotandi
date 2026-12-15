@@ -4198,10 +4198,11 @@
 
 # sent_id = co-09b
 # text = accepit panem et benedixit
-# regles = CO-9
-# note = partage douteux : pas de propagation, Doute=partage
+# regles = CO-9, AMB-2
+# note = partage douteux : la référence ne propage pas (défaut de CO-9), l'autre lecture est un arbre alternatif
+# alt = b
 1	accepit	accipio	VERB	_	_	0	root	_	_
-2	panem	panis	NOUN	_	_	1	obj	_	Doute=partage|Proba=CO-9:HDM
+2	panem	panis	NOUN	_	_	1	obj	_	Doubt=Yes|Proba=CO-9:HDM,AMB-2:M
 3	et	et	CCONJ	_	_	4	cc	_	_
 4	benedixit	benedico	VERB	_	_	1	conj	_	_
 

@@ -476,6 +476,17 @@ def valider():
 CHAMPS_LECTURE = ("lemme", "upos", "tete", "rel", "traits")
 
 
+def arcs_propages(m):
+    """Arcs de DEPS autres que l'arc de base (CO-9) : ce qu'une lecture peut changer par DEPS seule."""
+    return set() if m["deps"] == "_" else set(m["deps"].split("|")) - {f"{m['tete']}:{m['rel']}"}
+
+
+def meme_lecture(m, n):
+    """Même analyse pour un mot dans deux arbres : champs, lemme du Vocabularium et arcs propagés."""
+    return all(m[k] == n[k] for k in CHAMPS_LECTURE) and arcs_propages(m) == arcs_propages(n) \
+        and dico(m["misc"]).get("Lemme") == dico(n["misc"]).get("Lemme")
+
+
 def controler_alternatives(phrases):
     """AMB-2 à AMB-4 : liste des problèmes de forme des arbres alternatifs."""
     pb = []
@@ -508,6 +519,8 @@ def controler_alternatives(phrases):
                 diff = [k for k in CHAMPS_LECTURE if mr[k] != ma[k]]
                 if dico(mr["misc"]).get("Lemme") != dico(ma["misc"]).get("Lemme"):
                     diff.append("Lemme=")
+                if arcs_propages(mr) != arcs_propages(ma):
+                    diff.append("DEPS")
                 doute = dico(mr["misc"]).get("Doubt") == "Yes" and dico(ma["misc"]).get("Doubt") == "Yes"
                 if diff and not doute:
                     pb.append(f"{ou} #{mr['id']} {mr['forme']} : {', '.join(diff)} change sans Doubt=Yes "
@@ -517,17 +530,14 @@ def controler_alternatives(phrases):
         # un mot Doubt=Yes doit changer dans au moins une lecture (AMB-4)
         for m in ref["mots"]:
             if dico(m["misc"]).get("Doubt") == "Yes" and all(
-                    all(m[k] == a["mots"][m["id"] - 1][k] for k in CHAMPS_LECTURE)
-                    and dico(m["misc"]).get("Lemme") == dico(a["mots"][m["id"] - 1]["misc"]).get("Lemme")
+                    meme_lecture(m, a["mots"][m["id"] - 1])
                     for a in liste if len(a["mots"]) == len(ref["mots"])):
                 pb.append(f"{base} #{m['id']} {m['forme']} : Doubt=Yes sur un mot qu'aucune lecture ne change (AMB-4)")
         for a in liste:
             ou = f"{a['id']} ({a['fichier']}:{a['ligne']})"
             if texte(a) != texte(ref):
                 continue
-            if all(mr[k] == ma[k] for mr, ma in zip(ref["mots"], a["mots"]) for k in CHAMPS_LECTURE) and \
-                    all(dico(mr["misc"]).get("Lemme") == dico(ma["misc"]).get("Lemme")
-                        for mr, ma in zip(ref["mots"], a["mots"])):
+            if all(meme_lecture(mr, ma) for mr, ma in zip(ref["mots"], a["mots"])):
                 pb.append(f"{ou} : identique à la référence (AMB-3)")
     return pb
 

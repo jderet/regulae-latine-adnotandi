@@ -12,7 +12,7 @@
 
     C'est le test 1 de [GEN-3](principia.md#regle).
 
-    **AMB-2.** Arbre de référence. Le fichier principal contient exactement un arbre par phrase. En cas d'ambiguïté, c'est l'arbre de la lecture que choisit [GEN-3](principia.md#regle) : la traduction de référence, puis les commentaires usuels, puis le choix par défaut de la fiche ou du lemme concernés. Les mots dont l'analyse change d'une lecture à l'autre portent `Doubt=Yes` dans MISC. La phrase porte en commentaire la liste de ses alternatives : `# alt = b`, ou `# alt = b c` s'il y en a plusieurs.
+    **AMB-2.** Arbre de référence. Le fichier principal contient exactement un arbre par phrase. En cas d'ambiguïté, c'est l'arbre de la lecture que choisit [GEN-3](principia.md#regle) : la traduction de référence, puis les commentaires usuels, puis le choix par défaut de la fiche ou du lemme concernés. Les mots dont l'analyse change d'une lecture à l'autre, y compris par la seule colonne `DEPS` ([CO-9](coordinatio.md#regle)), portent `Doubt=Yes` dans MISC. `Doute=…` (lemme hors Vocabularium, homonyme indécidable, lacune) marque au contraire un doute sans arbre alternatif. La phrase porte en commentaire la liste de ses alternatives : `# alt = b`, ou `# alt = b c` s'il y en a plusieurs.
 
     **AMB-3.** Arbre alternatif. Chaque autre lecture est un arbre complet et valide en UD. Il a les mêmes mots, sauf si l'ambiguïté porte sur le découpage lui-même (*quin* ou *qui ne*). Il porte toutes les colonnes, et il est écrit dans un fichier compagnon qui a le même nom que le fichier principal, avec l'extension `.alt.conllu`. Ses commentaires :
 
