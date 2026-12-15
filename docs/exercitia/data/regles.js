@@ -78,7 +78,7 @@ EXERCITIA.regles = {
  },
  "COP-4": {
   "f": "Copule : sum",
-  "t": "Seul *sum* est copule. *fio*, *uideor*, *maneo*, *euado*, *appellor* et *dicor* sont des verbes pleins : ils sont têtes, et leur attribut est `xcomp`."
+  "t": "Seul *sum* est copule. *fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor* et *dicor* sont des verbes pleins : ils sont têtes, et leur attribut est `xcomp`."
  },
  "ABS-1": {
   "f": "Ablatif absolu",
@@ -174,7 +174,7 @@ EXERCITIA.regles = {
  },
  "CO-9": {
   "f": "Coordination par -que",
-  "t": "Un argument partagé par des prédicats coordonnés est noté dans la couche enrichie (colonne `DEPS`). Cela concerne `nsubj`, `nsubj:pass`, `csubj`, `obj`, `iobj`, `ccomp`, `xcomp` et `obl:arg`. L'arbre de base reste celui de CO-4. Dans `DEPS`, l'argument reçoit sa relation à chacun des conjoints qui le partagent (*bellum indixit aut intulit* : *bellum* a `obj` vers *indixit* et `obj` vers *intulit*). Un dépendant sans cette propagation est propre au premier conjoint. Dans une phrase où l'on propage, la colonne `DEPS` de chaque mot reprend sa tête et sa relation de base (`HEAD:DEPREL`), et les relations propagées s'y ajoutent. Dans les autres phrases, `DEPS` vaut `_`. Si le partage dépend de l'interprétation (*accepit panem et benedixit* : bénir le pain, ou bénir Dieu), on ne propage pas et on note `Doute=partage` dans MISC. Les circonstants (`obl`, `advmod`, `advcl`) ne sont pas propagés."
+  "t": "Un argument partagé par des prédicats coordonnés est noté dans la couche enrichie (colonne `DEPS`). Cela concerne `nsubj`, `nsubj:pass`, `csubj`, `obj`, `ccomp`, `xcomp` et `obl:arg`. L'arbre de base reste celui de CO-4. Dans `DEPS`, l'argument reçoit sa relation à chacun des conjoints qui le partagent (*bellum indixit aut intulit* : *bellum* a `obj` vers *indixit* et `obj` vers *intulit*). Un dépendant sans cette propagation est propre au premier conjoint. Dans une phrase où l'on propage, la colonne `DEPS` de chaque mot reprend sa tête et sa relation de base (`HEAD:DEPREL`), et les relations propagées s'y ajoutent. Dans les autres phrases, `DEPS` vaut `_`. Si le partage dépend de l'interprétation (*accepit panem et benedixit* : bénir le pain, ou bénir Dieu), on ne propage pas et on note `Doute=partage` dans MISC. Les circonstants (`obl`, `advmod`, `advcl`) ne sont pas propagés."
  },
  "SV-1": {
   "f": "Proposition sans verbe",
@@ -282,7 +282,7 @@ EXERCITIA.regles = {
  },
  "PRD-2": {
   "f": "Adjectif prédicatif",
-  "t": "L'attribut d'un verbe copulatif autre que *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*) est obligatoire. Il dépend du verbe en `xcomp`."
+  "t": "L'attribut d'un verbe copulatif autre que *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*, *dicor*) est obligatoire. Il dépend du verbe en `xcomp`."
  },
  "PRD-3": {
   "f": "Adjectif prédicatif",
@@ -342,7 +342,7 @@ EXERCITIA.regles = {
  },
  "CMP-3": {
   "f": "Comparaison : quam et ablatif de comparaison",
-  "t": "Un second terme qui contient un verbe (fini, infinitif ou participe) est `advcl:cmp` : *maior quam putabam*. Il en va de même d'un second terme sans verbe qui garde deux constituants qui seraient chacun dépendants du verbe : *plus Caesar quam Pompeius equitibus ualebat* donne `advcl:cmp`, avec le premier reste promu et les autres en `orphan` (ELL-1)."
+  "t": "Un second terme qui contient un verbe (fini, infinitif ou participe) est `advcl:cmp` : *maior quam putabam*. Il en va de même d'un second terme sans verbe qui garde deux constituants qui seraient chacun dépendants du verbe : *plus Caesar equitibus quam Pompeius peditibus ualebat* donne `advcl:cmp`, avec le premier reste promu et les autres en `orphan` (ELL-1)."
  },
  "CMP-4": {
   "f": "Comparaison : quam et ablatif de comparaison",
@@ -462,7 +462,7 @@ EXERCITIA.regles = {
  },
  "CIR-4": {
   "f": "Subordonnées circonstancielles",
-  "t": "La place de la proposition n'y change rien : avant, après ou à l'intérieur de la principale, elle dépend du même prédicat. Un corrélatif de la principale dépend du prédicat principal, et la subordonnée ne se rattache pas à lui. Ces corrélatifs sont *tum*, *ita*, *sic*, *eo*, *ideo*, *idcirco*, *propterea*, *tamen*, *tum demum*. Ils sont `advmod`, ou `advmod:tmod` pour *tum*."
+  "t": "La place de la proposition n'y change rien : avant, après ou à l'intérieur de la principale, elle dépend du même prédicat. Un corrélatif de la principale dépend du prédicat principal, et la subordonnée ne se rattache pas à lui. Ces corrélatifs sont *tum*, *ita*, *sic*, *eo* (l'adverbe « pour cela », non l'ablatif de *is*), *ideo*, *idcirco*, *propterea* et *tamen*. Ils sont `advmod`, ou `advmod:tmod` pour *tum*. Dans *tum demum*, *demum* est `advmod:emph` de *tum* (FOC-1)."
  },
  "CIR-5": {
   "f": "Subordonnées circonstancielles",
@@ -594,7 +594,7 @@ EXERCITIA.regles = {
  },
  "PRE-4": {
   "f": "Prépositions",
-  "t": "Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *secundum*. On tranche par l'emploi. S'il régit une forme casuelle, il est `ADP` `case`. Sinon il est `ADV`, avec la relation des adverbes :"
+  "t": "Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *secundum*, *usque*. On tranche par l'emploi. S'il régit une forme casuelle, il est `ADP` `case`. Sinon il est `ADV`, avec la relation des adverbes :"
  },
  "PRE-5": {
   "f": "Prépositions",
@@ -630,7 +630,7 @@ EXERCITIA.regles = {
  },
  "NOM-5": {
   "f": "Groupe nominal",
-  "t": "Un nom accordé avec un pronom personnel exprimé (*nos consules*, *ego Lemiso*, *uos philosophi*) suit la même alternative. S'il identifie le référent, il est `appos` du pronom. S'il est borné au temps de l'action (*nos consules perferemus*, « en tant que consuls »), il est `advcl:pred`. Avec un sujet non exprimé (*philosophi sumus exorti*, *Themistocles ueni*), le nom au nominatif est `nsubj`."
+  "t": "Un nom accordé avec un pronom personnel exprimé (*nos consules*, *ego Lemiso*, *uos philosophi*) suit la même alternative. S'il identifie le référent, il est `appos` du pronom. S'il est borné au temps de l'action (*nos consules perferemus*, « en tant que consuls »), il est `advcl:pred`. Avec un sujet non exprimé, le même test s'applique : le nom au nominatif est `nsubj` s'il identifie le référent (*philosophi sumus exorti*, *Themistocles ueni*), et `advcl:pred` s'il est borné au temps de l'action (*quaestorem consul ornaram*, PRD-1)."
  },
  "NOM-6": {
   "f": "Groupe nominal",
@@ -818,7 +818,7 @@ EXERCITIA.regles = {
  },
  "COR-7": {
   "f": "Corrélatives et comparatives de manière",
-  "t": "Comparaison proportionnelle (*quo… eo*, *quanto… tanto*) : *quo* et *quanto* sont la mesure de la différence dans leur proposition, en `obl` (CMP-6). Leur proposition est `advcl:cmp` du prédicat principal. *eo* et *tanto* sont `obl` du comparatif de la principale."
+  "t": "Comparaison proportionnelle (*quo… eo*, *quanto… tanto*) : *quo* et *quanto* sont la mesure de la différence dans leur proposition, en `obl` (CMP-6). Leur proposition est `advcl:cmp` du prédicat principal. *eo* (ablatif de *is*, `DET`) et *tanto* sont `obl` du comparatif de la principale."
  },
  "COR-8": {
   "f": "Corrélatives et comparatives de manière",
@@ -1006,7 +1006,7 @@ EXERCITIA.regles = {
  },
  "ORD-1": {
   "f": "Ordre des mots, hyperbate et tmèse",
-  "t": "La place d'un mot ne change jamais sa relation. Un même constituant reçoit la même analyse quel que soit l'ordre (*Caesar uicit* / *uicit Caesar*). Seules les règles qui le disent expressément tiennent compte de la place : la portée des focalisants (FOC-3) et la ponctuation (EX-6)."
+  "t": "La place d'un mot ne change jamais sa relation. Un même constituant reçoit la même analyse quel que soit l'ordre (*Caesar uicit* / *uicit Caesar*). Seules les règles qui le disent expressément tiennent compte de la place. Elle sert à trouver le mot dont on dépend : portée des focalisants (FOC-3), prédicat d'un connecteur (PAR-3) ou d'une interjection (VOC-3), ponctuation (EX-6). Elle sert aussi à choisir la tête entre des mots de même fonction : premier conjoint (CO-1, ELL-2), premier nom (NOM-3, NP-1), premier reste promu (ELL-1), tête la plus proche (GEN-4). Dans aucun de ces cas la place ne change la relation."
  },
  "ORD-2": {
   "f": "Ordre des mots, hyperbate et tmèse",

@@ -21,7 +21,7 @@
 
     **COR-6.** *tantus… quantus*, *talis… qualis*, *tot… quot*, *totiens… quotiens* : la proposition de *quantus*, *qualis*, *quot* ou *quotiens* est comparative. Elle est `advcl:cmp` du corrélatif, qui porte le degré ou la qualité ([CMP-5](comparatio.md#regle)). Le relatif garde sa fonction dans sa proposition ([REL-3](relativa.md#regle)). Le corrélatif garde la sienne : `det` d'un nom, attribut, `obj`… *tantus*, *talis*, *quantus* et *qualis* sont `DET` ([DET-1](determinans.md#regle)). Sans corrélatif (*qualis erat*, *quantum potest*), la proposition est `advcl:cmp` du prédicat qu'elle modifie.
 
-    **COR-7.** Comparaison proportionnelle (*quo… eo*, *quanto… tanto*) : *quo* et *quanto* sont la mesure de la différence dans leur proposition, en `obl` ([CMP-6](comparatio.md#regle)). Leur proposition est `advcl:cmp` du prédicat principal. *eo* et *tanto* sont `obl` du comparatif de la principale.
+    **COR-7.** Comparaison proportionnelle (*quo… eo*, *quanto… tanto*) : *quo* et *quanto* sont la mesure de la différence dans leur proposition, en `obl` ([CMP-6](comparatio.md#regle)). Leur proposition est `advcl:cmp` du prédicat principal. *eo* (ablatif de *is*, `DET`) et *tanto* sont `obl` du comparatif de la principale.
 
     **COR-8.** Une proposition consécutive annoncée par un corrélatif (*ita… ut*, *tam… ut*, *tantus… ut*, *adeo… ut*, *talis… ut*) n'est pas comparative. Elle est `advcl` du prédicat principal ([UT-2](ut-completiva.md#regle)), le corrélatif restant `advmod`, `amod` ou `det`.
 

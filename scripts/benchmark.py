@@ -900,7 +900,10 @@ def regles_site(langue):
     for f in sorted((RACINE / "docs" / "lemmatisatio").glob("*.fr.md")):
         texte_f = f.read_text(encoding="utf-8")
         titre = (re.search(r"^# (.+)$", texte_f, re.M) or [None, f.stem])[1]
-        lien = f"lemmatisatio/{f.name[:-6]}.md{TXT[langue]['ancre_lem']}"
+        # Ancre de la section « Règles » (« 4. Règles » dans subordinata : #4-regles).
+        sec = re.search(r"^## (\d+)\. Règles$", texte_f, re.M)
+        ancre = f"#{sec[1]}-regles" if sec else TXT[langue]['ancre_lem']
+        lien = f"lemmatisatio/{f.name[:-6]}.md{ancre}"
         regles = []
         for r in re.finditer(r"^\s*\*\*((?:L[A-Z]|SEG)-\d+)\.\s*(.*?)\*\*", texte_f, re.M):
             id_ = r.group(1)

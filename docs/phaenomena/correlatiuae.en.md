@@ -21,7 +21,7 @@
 
     **COR-6.** *tantus… quantus*, *talis… qualis*, *tot… quot*, *totiens… quotiens*: the clause of *quantus*, *qualis*, *quot* or *quotiens* is comparative. It is `advcl:cmp` of the correlative, which carries the degree or quality ([CMP-5](comparatio.md#rule)). The relative keeps its function in its clause ([REL-3](relativa.md#rule)). The correlative keeps its own: `det` of a noun, subject complement, `obj`… *tantus*, *talis*, *quantus* and *qualis* are `DET` ([DET-1](determinans.md#rule)). Without a correlative (*qualis erat*, *quantum potest*), the clause is `advcl:cmp` of the predicate it modifies.
 
-    **COR-7.** Proportional comparison (*quo… eo*, *quanto… tanto*): *quo* and *quanto* are the measure of difference in their clause, as `obl` ([CMP-6](comparatio.md#rule)). Their clause is `advcl:cmp` of the main predicate. *eo* and *tanto* are `obl` of the comparative in the main clause.
+    **COR-7.** Proportional comparison (*quo… eo*, *quanto… tanto*): *quo* and *quanto* are the measure of difference in their clause, as `obl` ([CMP-6](comparatio.md#rule)). Their clause is `advcl:cmp` of the main predicate. *eo* (ablative of *is*, `DET`) and *tanto* are `obl` of the comparative in the main clause.
 
     **COR-8.** A consecutive clause announced by a correlative (*ita… ut*, *tam… ut*, *tantus… ut*, *adeo… ut*, *talis… ut*) is not comparative. It is `advcl` of the main predicate ([UT-2](ut-completiva.md#rule)); the correlative stays `advmod`, `amod` or `det`.
 

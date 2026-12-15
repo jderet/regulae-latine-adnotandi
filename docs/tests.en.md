@@ -1276,7 +1276,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### PRD-2
 
-[PRD-2](phaenomena/praedicatiuum.md#rule): The complement of a copular verb other than *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*) is obligatory.
+[PRD-2](phaenomena/praedicatiuum.md#rule): The complement of a copular verb other than *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*, *dicor*) is obligatory.
 
 - `cop-04a` *consul fit*
     - *consul* : head *fit*, `xcomp`
@@ -2579,7 +2579,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### PRE-4
 
-[PRE-4](phaenomena/praepositiones.md#rule): The same word can be a preposition or an adverb: *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *secundum*.
+[PRE-4](phaenomena/praepositiones.md#rule): The same word can be a preposition or an adverb: *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *secundum*, *usque*.
 
 - `cmp-06b` *paulo ante uenit*
     - *ante* : head *uenit*, `advmod:tmod`, `ADV`
@@ -5312,11 +5312,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 ### Lemmatisation · Lemmes traités dans l'article d'un autre
 
-[Lemmatisation · Lemmes traités dans l'article d'un autre](lemmatisatio/subordinata.md#regles)
+[Lemmatisation · Lemmes traités dans l'article d'un autre](lemmatisatio/subordinata.md#4-regles)
 
 #### LD-1
 
-[LD-1](lemmatisatio/subordinata.md#regles): La place dans le dictionnaire ne compte pas
+[LD-1](lemmatisatio/subordinata.md#4-regles): La place dans le dictionnaire ne compte pas
 
 - `ld-01` *docte scribit*
     - *docte* : lemma *docte*
@@ -5327,7 +5327,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### LD-2
 
-[LD-2](lemmatisatio/subordinata.md#regles): Critère : un autre mot, ou une forme du même mot
+[LD-2](lemmatisatio/subordinata.md#4-regles): Critère : un autre mot, ou une forme du même mot
 
 - `ld-02` *maior est*
     - *maior* : lemma *magnus*
@@ -5338,7 +5338,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### LD-3
 
-[LD-3](lemmatisatio/subordinata.md#regles): Adverbes dérivés
+[LD-3](lemmatisatio/subordinata.md#4-regles): Adverbes dérivés
 
 - `ld-01` *docte scribit*
     - *docte* : lemma *docte*
@@ -5350,7 +5350,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### LD-4
 
-[LD-4](lemmatisatio/subordinata.md#regles): Participes-adjectifs
+[LD-4](lemmatisatio/subordinata.md#4-regles): Participes-adjectifs
 
 - `ld-04` *praedicta causa ualet*
     - *praedicta* : `ADJ`, lemma *praedictus*
@@ -5364,7 +5364,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### LD-5
 
-[LD-5](lemmatisatio/subordinata.md#regles): Noms tirés d'un adjectif ou d'un participe
+[LD-5](lemmatisatio/subordinata.md#4-regles): Noms tirés d'un adjectif ou d'un participe
 
 - `ld-05` *summum bonum est*
     - *bonum* : `NOUN`, lemma *bonum*
@@ -5374,7 +5374,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### LD-6
 
-[LD-6](lemmatisatio/subordinata.md#regles): Dérivés de noms propres
+[LD-6](lemmatisatio/subordinata.md#4-regles): Dérivés de noms propres
 
 - `ld-06` *populus Romanus uincit*
     - *Romanus* : `ADJ`, lemma *Romanus*
@@ -5385,7 +5385,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### LD-7
 
-[LD-7](lemmatisatio/subordinata.md#regles): Doublons
+[LD-7](lemmatisatio/subordinata.md#4-regles): Doublons
 
 - `ld-07` *doctus est*
     - *doctus* : `ADJ`, lemma *doctus*
@@ -5396,7 +5396,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### LD-8
 
-[LD-8](lemmatisatio/subordinata.md#regles): Correspondance avec LiLa
+[LD-8](lemmatisatio/subordinata.md#4-regles): Correspondance avec LiLa
 
 - `ld-01` *docte scribit*
     - *docte* : lemma *docte*
@@ -5410,7 +5410,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### LD-9
 
-[LD-9](lemmatisatio/subordinata.md#regles): Défauts du Vocabularium
+[LD-9](lemmatisatio/subordinata.md#4-regles): Défauts du Vocabularium
 
 - `ld-09` *occulte agit*
     - *occulte* : lemma *occulte*, MISC `Doute=lemme_hors_vocabularium`

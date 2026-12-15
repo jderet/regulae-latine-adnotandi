@@ -7,7 +7,7 @@
 !!! abstract "Norme"
     **PRD-1.** Un adjectif, un nom ou un quantificateur employé comme prédicat secondaire (libre) dit l'état de son référent pendant l'action du verbe principal. Il dépend de ce verbe en `advcl:pred` : *laetus uenit*, *nudus asto*, *abeunt securi domum*, *quaestorem consul ornaram*, *quos omnes uicit*. Il ne dépend jamais du nom.
 
-    **PRD-2.** L'attribut d'un verbe copulatif autre que *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*) est obligatoire. Il dépend du verbe en `xcomp`.
+    **PRD-2.** L'attribut d'un verbe copulatif autre que *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*, *dicor*) est obligatoire. Il dépend du verbe en `xcomp`.
 
     **PRD-3.** L'attribut de l'objet est `xcomp` ([OC-1](complementum-obiecti.md#regle)).
 

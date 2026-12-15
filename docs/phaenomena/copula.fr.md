@@ -20,7 +20,7 @@
 
     **COP-3.** *sum* auxiliaire. Il est `aux:pass` au parfait passif (*laudatus est*) et dans la périphrase obligative (*delenda est*). Il est `aux` au parfait des déponents (*locutus est*) et au futur périphrastique (*facturus est*). La forme verbale est la tête.
 
-    **COP-4.** Seul *sum* est copule. *fio*, *uideor*, *maneo*, *euado*, *appellor* et *dicor* sont des verbes pleins : ils sont têtes, et leur attribut est `xcomp`.
+    **COP-4.** Seul *sum* est copule. *fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor* et *dicor* sont des verbes pleins : ils sont têtes, et leur attribut est `xcomp`.
 
 **Tests.**
 

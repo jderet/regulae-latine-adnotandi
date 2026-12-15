@@ -20,7 +20,7 @@
 
     **COP-3.** Auxiliary *sum*. It is `aux:pass` in the perfect passive (*laudatus est*) and in the obligative periphrasis (*delenda est*). It is `aux` in the perfect of deponents (*locutus est*) and in the periphrastic future (*facturus est*). The verb form is the head.
 
-    **COP-4.** Only *sum* is a copula. *fio*, *uideor*, *maneo*, *euado*, *appellor* and *dicor* are full verbs: they are heads, and their complement is `xcomp`.
+    **COP-4.** Only *sum* is a copula. *fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor* and *dicor* are full verbs: they are heads, and their complement is `xcomp`.
 
 **Tests.**
 

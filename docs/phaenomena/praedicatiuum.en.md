@@ -7,7 +7,7 @@
 !!! abstract "Standard"
     **PRD-1.** An adjective, noun or quantifier used as a (free) secondary predicate states the condition of its referent during the action of the main verb. It depends on that verb as `advcl:pred`: *laetus uenit*, *nudus asto*, *abeunt securi domum*, *quaestorem consul ornaram*, *quos omnes uicit*. It never depends on the noun.
 
-    **PRD-2.** The complement of a copular verb other than *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*) is obligatory. It depends on the verb as `xcomp`.
+    **PRD-2.** The complement of a copular verb other than *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*, *dicor*) is obligatory. It depends on the verb as `xcomp`.
 
     **PRD-3.** The object complement is `xcomp` ([OC-1](complementum-obiecti.md#rule)).
 

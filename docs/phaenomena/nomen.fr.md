@@ -17,7 +17,7 @@
     - un nom borné au temps de l'action (*consul*, *puer*, *dux*, « quand il était consul ») est un prédicat secondaire, `advcl:pred` du verbe ([PRD-1](praedicatiuum.md#regle), test 3) ;
     - un nom au même cas qui désigne une mesure (*farinam libras quattuor*) est `nmod` (apposition partitive).
 
-    **NOM-5.** Un nom accordé avec un pronom personnel exprimé (*nos consules*, *ego Lemiso*, *uos philosophi*) suit la même alternative. S'il identifie le référent, il est `appos` du pronom. S'il est borné au temps de l'action (*nos consules perferemus*, « en tant que consuls »), il est `advcl:pred`. Avec un sujet non exprimé (*philosophi sumus exorti*, *Themistocles ueni*), le nom au nominatif est `nsubj`.
+    **NOM-5.** Un nom accordé avec un pronom personnel exprimé (*nos consules*, *ego Lemiso*, *uos philosophi*) suit la même alternative. S'il identifie le référent, il est `appos` du pronom. S'il est borné au temps de l'action (*nos consules perferemus*, « en tant que consuls »), il est `advcl:pred`. Avec un sujet non exprimé, le même test s'applique : le nom au nominatif est `nsubj` s'il identifie le référent (*philosophi sumus exorti*, *Themistocles ueni*), et `advcl:pred` s'il est borné au temps de l'action (*quaestorem consul ornaram*, [PRD-1](praedicatiuum.md#regle)).
 
     **NOM-6.** Un adverbe qui modifie un nom ou un groupe nominal (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) en dépend en `advmod`. Un adjectif est `amod`, un participe `acl` ([PTC-1](participium.md#regle)).
 
@@ -33,7 +33,7 @@
 
 UD définit `appos` comme un nom qui suit immédiatement un autre nom et le définit ou le modifie. La relation va toujours de gauche à droite. `nmod` couvre tout autre dépendant nominal d'un nom. Les six treebanks annotent le génitif adnominal en `nmod` (CIRCSE 1 044 cas sur 1 048, ITTB 15 895 sur 16 439).
 
-**Par rapport à adnotationes-latinae.** **Écart validé** (11 décembre 2026). La norme fait du nom accordé avec un pronom ou avec un sujet non exprimé un `xcomp`, « jamais `appos` » (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). NOM-5 applique à la place le test du prédicat secondaire, comme [PRD-1](praedicatiuum.md#regle) et [OC-2](complementum-obiecti.md#regle) : `advcl:pred` si le nom est borné au temps de l'action, `appos` s'il identifie le référent, jamais `xcomp`. Pinkster traite ces noms comme des appositions (§ 11.86) ou des prédicats secondaires, non comme des compléments exigés par le verbe.
+**Par rapport à adnotationes-latinae.** **Écart validé** (11 décembre 2026). La norme fait du nom accordé avec un pronom ou avec un sujet non exprimé un `xcomp`, « jamais `appos` » (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). NOM-5 applique à la place le test du prédicat secondaire, comme [PRD-1](praedicatiuum.md#regle) et [OC-2](complementum-obiecti.md#regle) : `advcl:pred` si le nom est borné au temps de l'action ; s'il identifie le référent, `appos` du pronom ou, sans pronom, `nsubj` ; jamais `xcomp`. Pinkster traite ces noms comme des appositions (§ 11.86) ou des prédicats secondaires, non comme des compléments exigés par le verbe.
 
 ## En bref
 

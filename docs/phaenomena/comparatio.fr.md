@@ -9,7 +9,7 @@
 
     **CMP-2.** Un second terme sans verbe est `obl:cmp`, qu'il soit un nominal (nom, pronom, adjectif substantivé) ou un groupe prépositionnel : *melior quam reditus*, *plus quam semel*. Il garde le cas qu'il aurait dans la proposition. Les mots qui en dépendent lui restent rattachés. Pas d'`orphan`.
 
-    **CMP-3.** Un second terme qui contient un verbe (fini, infinitif ou participe) est `advcl:cmp` : *maior quam putabam*. Il en va de même d'un second terme sans verbe qui garde deux constituants qui seraient chacun dépendants du verbe : *plus Caesar quam Pompeius equitibus ualebat* donne `advcl:cmp`, avec le premier reste promu et les autres en `orphan` ([ELL-1](ellipsis.md#regle)).
+    **CMP-3.** Un second terme qui contient un verbe (fini, infinitif ou participe) est `advcl:cmp` : *maior quam putabam*. Il en va de même d'un second terme sans verbe qui garde deux constituants qui seraient chacun dépendants du verbe : *plus Caesar equitibus quam Pompeius peditibus ualebat* donne `advcl:cmp`, avec le premier reste promu et les autres en `orphan` ([ELL-1](ellipsis.md#regle)).
 
     **CMP-4.** L'ablatif de comparaison (*bove latior*, *luce clarius*) est `obl:cmp` du comparatif.
 

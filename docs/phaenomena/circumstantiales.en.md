@@ -22,7 +22,7 @@
 
     **CIR-3.** In the sense of place, *ubi*, *unde*, *quo* and *qua* are relative adverbs, not subordinators. They are `ADV`, with the relation `advmod:lmod` inside their own clause. Their clause is `acl:relcl` of the antecedent (*locus ubi…*), or `advcl:relcl` if there is none. Interrogative *ubi* (*ubi me recondam*) falls under REL-5. In the sense of time ("when", "as soon as"), *ubi* falls under CIR-2.
 
-    **CIR-4.** The position of the clause changes nothing. Before, after or inside the main clause, it depends on the same predicate. A correlative in the main clause depends on the main predicate, and the subordinate clause does not attach to it. These correlatives are *tum*, *ita*, *sic*, *eo*, *ideo*, *idcirco*, *propterea*, *tamen* and *tum demum*. They are `advmod`, or `advmod:tmod` for *tum*.
+    **CIR-4.** The position of the clause changes nothing. Before, after or inside the main clause, it depends on the same predicate. A correlative in the main clause depends on the main predicate, and the subordinate clause does not attach to it. These correlatives are *tum*, *ita*, *sic*, *eo* (the adverb "for that reason", not the ablative of *is*), *ideo*, *idcirco*, *propterea* and *tamen*. They are `advmod`, or `advmod:tmod` for *tum*. In *tum demum*, *demum* is `advmod:emph` of *tum* ([FOC-1](focus.md#rule)).
 
     **CIR-5.** Compound subordinators:
 

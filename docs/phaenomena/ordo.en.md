@@ -11,7 +11,7 @@ Dependency analysis follows the grammar, not word position, so non-projective tr
 ## Rule
 
 !!! abstract "Standard"
-    **ORD-1.** A word's position never changes its relation. A constituent receives the same analysis whatever the order (*Caesar uicit* / *uicit Caesar*). Only rules that say so explicitly take position into account: the scope of focus particles ([FOC-3](focus.md#rule)) and punctuation ([EX-6](extra.md#rule)).
+    **ORD-1.** A word's position never changes its relation. A constituent receives the same analysis whatever the order (*Caesar uicit* / *uicit Caesar*). Only rules that say so explicitly take position into account. It is used to find the word something depends on: the scope of focus particles ([FOC-3](focus.md#rule)), the predicate of a connective ([PAR-3](particulae.md#rule)) or of an interjection ([VOC-3](uocatiuus.md#rule)), punctuation ([EX-6](extra.md#rule)). It is also used to choose the head among words with the same function: first conjunct ([CO-1](coordinatio.md#rule), [ELL-2](ellipsis.md#rule)), first noun ([NOM-3](nomen.md#rule), [NP-1](nomina.md#rule)), first promoted remnant ([ELL-1](ellipsis.md#rule)), nearest head ([GEN-4](principia.md#rule)). In none of these cases does position change the relation.
 
     **ORD-2.** Hyperbaton: a word separated from its head by other words depends on its grammatical head, however far away it is (*magnum* `amod` of *dolorem* in *magnum nobis attulit dolorem*). Non-projective trees are allowed. A word is never attached to a neighbour to avoid crossing branches, and `dep`, `orphan` and `reparandum` are never used for that purpose.
 
