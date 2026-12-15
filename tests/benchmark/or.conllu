@@ -168,6 +168,42 @@
 2	mihi	ego	PRON	_	Case=Dat	0	root	_	Proba=COP-1,OBQ-3
 3	liber	liber	NOUN	_	_	2	nsubj	_	Proba=COP-1
 
+# sent_id = cop-01k
+# text = Caesar Romae consul erat
+# regles = COP-1, LT-1
+# note = attribut et lieu : l'attribut est le prédicat, le lieu son circonstant
+1	Caesar	Caesar	PROPN	_	_	3	nsubj	_	_
+2	Romae	Roma	PROPN	_	Case=Loc	3	obl:lmod	_	Proba=COP-1,LT-1
+3	consul	consul	NOUN	_	_	0	root	_	Proba=COP-1
+4	erat	sum	AUX	_	_	3	cop	_	_
+
+# sent_id = cop-01l
+# text = in conuiuio comiter fuit
+# regles = COP-1
+# note = lieu et adverbe de comportement : le lieu est le prédicat, l'adverbe advmod
+1	in	in	ADP	_	_	2	case	_	_
+2	conuiuio	convivium	NOUN	_	_	0	root	_	Proba=COP-1
+3	comiter	comiter	ADV	_	_	2	advmod	_	Proba=COP-1
+4	fuit	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = cop-01m
+# text = Samia mihi mater fuit
+# regles = COP-1
+# note = datif de possession et adjectif épithète du sujet : le datif est le prédicat
+1	Samia	Samius	ADJ	_	_	3	amod	_	Proba=COP-1
+2	mihi	ego	PRON	_	Case=Dat	0	root	_	Proba=COP-1
+3	mater	mater	NOUN	_	_	2	nsubj	_	Proba=COP-1
+4	fuit	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = cop-01n
+# text = frater mihi carus est
+# regles = COP-1, OBQ-4
+# note = datif exigé par l'adjectif : l'adjectif est le prédicat, le datif obl:arg
+1	frater	frater	NOUN	_	_	3	nsubj	_	_
+2	mihi	ego	PRON	_	Case=Dat	3	obl:arg	_	Proba=COP-1,OBQ-4
+3	carus	carus	ADJ	_	_	0	root	_	Proba=COP-1
+4	est	sum	AUX	_	_	3	cop	_	_
+
 # sent_id = cop-02a
 # text = fuit olim senex
 # regles = COP-2
@@ -205,6 +241,14 @@
 # note = futur périphrastique actif : aux
 1	facturus	facio	VERB	_	VerbForm=Part|Voice=Act|Aspect=Prosp	0	root	_	Proba=LEM-8:F
 2	est	sum	AUX	_	_	1	aux	_	Proba=COP-3
+
+# sent_id = cop-03d
+# text = Romae occisus est
+# regles = COP-3, LT-1
+# note = sum auxiliaire avec un lieu : le participe est la tête, le lieu son circonstant
+1	Romae	Roma	PROPN	_	Case=Loc	2	obl:lmod	_	Proba=COP-3,LT-1
+2	occisus	occido	VERB	_	VerbForm=Part|Voice=Pass|Aspect=Perf	0	root	_	Proba=COP-3:HDU
+3	est	sum	AUX	_	_	2	aux:pass	_	Proba=COP-3:HDU
 
 # sent_id = cop-04a
 # text = consul fit
@@ -1855,9 +1899,9 @@
 
 # sent_id = det-01d
 # text = quidam homo omnem pecuniam amisit
-# regles = DET-1
-# note = indéfinis employés comme adjectifs, quantifiants
-1	quidam	quidam	DET	_	_	2	det	_	Proba=DET-1:U
+# regles = DET-1, DET-3
+# note = quidam épithète : DET (DET-3) ; omnis : DET (DET-1)
+1	quidam	quidam	DET	_	_	2	det	_	Proba=DET-3:U
 2	homo	homo	NOUN	_	_	5	nsubj	_	_
 3	omnem	omnis	DET	_	_	4	det	_	Proba=DET-1:U
 4	pecuniam	pecunia	NOUN	_	_	5	obj	_	_
@@ -1890,8 +1934,8 @@
 # sent_id = det-01h
 # text = cuique homini aliqua uirtus est
 # regles = DET-1, DET-3, COP-1, LP-5
-# note = quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat
-1	cuique	quisque	DET	_	_	2	det	_	Proba=DET-1:U
+# note = quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat
+1	cuique	quisque	DET	_	_	2	det	_	Proba=DET-3:U
 2	homini	homo	NOUN	_	Case=Dat	0	root	_	Proba=COP-1
 3	aliqua	aliquis	DET	_	_	4	det	_	Proba=DET-3:UL,LP-5:L
 4	uirtus	virtus	NOUN	_	_	2	nsubj	_	_
@@ -1929,6 +1973,21 @@
 3	te	tu	PRON	_	_	4	obj	_	_
 4	mouet	moveo	VERB	_	_	0	root	_	_
 5	?	?	PUNCT	_	_	4	punct	_	Proba=EX-6
+
+# sent_id = det-03e
+# text = quiddam dixit
+# regles = DET-3
+# note = quidam employé seul : PRON, lemme quidam (Pinkster, § 11.153)
+1	quiddam	quidam	PRON	_	_	2	obj	_	Proba=DET-3:UL
+2	dixit	dico	VERB	_	_	0	root	_	_
+
+# sent_id = det-03f
+# text = suum quisque defendit
+# regles = DET-3
+# note = quisque employé seul : PRON
+1	suum	suus	DET	_	Reflex=Yes	3	obj	_	_
+2	quisque	quisque	PRON	_	_	3	nsubj	_	Proba=DET-3:UL
+3	defendit	defendo	VERB	_	_	0	root	_	_
 
 # sent_id = det-03b
 # text = quis homo uenit?
@@ -5282,10 +5341,10 @@
 
 # sent_id = cor-09b
 # text = quasi quidam uenit
-# regles = COR-9
-# note = quasi « pour ainsi dire » : ADV advmod du mot modifié
+# regles = COR-9, DET-3
+# note = quasi « pour ainsi dire » : ADV advmod du mot modifié ; quidam seul : PRON
 1	quasi	quasi	ADV	_	_	2	advmod	_	Proba=COR-9:HDU
-2	quidam	quidam	DET	_	_	3	nsubj	_	_
+2	quidam	quidam	PRON	_	_	3	nsubj	_	Proba=DET-3:U
 3	uenit	venio	VERB	_	_	0	root	_	_
 
 # sent_id = ex-01b

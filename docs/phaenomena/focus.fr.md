@@ -28,7 +28,7 @@
     - *tantum* « tant » (*tantum ualet*) : `advmod` ;
     - *tantum* déterminant (*tantum pecuniae*) : `DET` ([DET-1](determinans.md#regle)) ;
     - *solum* « sol » : `NOUN` ;
-    - *quoque* forme de *quisque* (*ut quoque*) : `DET` ;
+    - *quoque* forme de *quisque* : `DET` épithète (*quinto quoque sulco*), `PRON` seul (*de quoque*) ([DET-3](determinans.md#regle)) ;
     - *maxime* et *imprimis* adverbes de degré qui modifient un adjectif ou un verbe : `advmod` ;
     - *adeo* « à tel point, tellement » (*adeo… ut*) : `advmod` ([COR-8](correlatiuae.md#regle)).
 

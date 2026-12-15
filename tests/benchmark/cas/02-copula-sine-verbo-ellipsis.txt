@@ -60,6 +60,34 @@ est sum AUX 2 cop @COP-1
 mihi ego PRON 0 root Case=Dat @COP-1 @OBQ-3
 liber liber NOUN 2 nsubj @COP-1
 
+§ cop-01k COP-1 LT-1
+# note = attribut et lieu : l'attribut est le prédicat, le lieu son circonstant
+Caesar Caesar PROPN 3 nsubj
+Romae Roma PROPN 3 obl:lmod Case=Loc @COP-1 @LT-1
+consul consul NOUN 0 root @COP-1
+erat sum AUX 3 cop
+
+§ cop-01l COP-1
+# note = lieu et adverbe de comportement : le lieu est le prédicat, l'adverbe advmod
+in in ADP 2 case
+conuiuio convivium NOUN 0 root @COP-1
+comiter comiter ADV 2 advmod @COP-1
+fuit sum AUX 2 cop
+
+§ cop-01m COP-1
+# note = datif de possession et adjectif épithète du sujet : le datif est le prédicat
+Samia Samius ADJ 3 amod @COP-1
+mihi ego PRON 0 root Case=Dat @COP-1
+mater mater NOUN 2 nsubj @COP-1
+fuit sum AUX 2 cop
+
+§ cop-01n COP-1 OBQ-4
+# note = datif exigé par l'adjectif : l'adjectif est le prédicat, le datif obl:arg
+frater frater NOUN 3 nsubj
+mihi ego PRON 3 obl:arg Case=Dat @COP-1 @OBQ-4
+carus carus ADJ 0 root @COP-1
+est sum AUX 3 cop
+
 § cop-02a COP-2
 # note = sum existentiel : tête, toujours AUX ; un circonstant de temps n'est pas un prédicat
 fuit sum AUX 0 root @COP-2:HDU
@@ -87,6 +115,12 @@ est sum AUX 2 aux @COP-3
 # note = futur périphrastique actif : aux
 facturus facio VERB 0 root VerbForm=Part|Voice=Act|Aspect=Prosp @LEM-8:F
 est sum AUX 1 aux @COP-3
+
+§ cop-03d COP-3 LT-1
+# note = sum auxiliaire avec un lieu : le participe est la tête, le lieu son circonstant
+Romae Roma PROPN 2 obl:lmod Case=Loc @COP-3 @LT-1
+occisus occido VERB 0 root VerbForm=Part|Voice=Pass|Aspect=Perf @COP-3:HDU
+est sum AUX 2 aux:pass @COP-3:HDU
 
 § cop-04a COP-4 PRD-2
 # note = fio n'est pas copule : verbe plein, attribut xcomp

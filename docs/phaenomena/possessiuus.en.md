@@ -7,7 +7,7 @@
 !!! abstract "Standard"
     **POS-1.** A non-agreeing genitive of *is*, *ille*, *hic*, *ipse* or *idem* that complements a noun is `nmod`: *pater eius*, *in synagoga eorum*, *patrimonium illius*. Its category stays `DET`, by [DET-1](determinans.md#rule).
 
-    **POS-2.** An agreeing possessive (*meus*, *tuus*, *suus*, *noster*, *uester*) is `DET` `det` of its noun.
+    **POS-2.** An attributive possessive (*meus*, *tuus*, *suus*, *noster*, *uester*) is `DET` `det` of its noun. As a predicate, it heads the clause, even when it agrees with the subject ([DET-5](determinans.md#rule)): *liber meus est*: *meus* is the head, *liber* `nsubj`.
 
     **POS-3.** A demonstrative that agrees in the genitive with a genitive noun (*huius rei*, *eius belli*) is `det`.
 

@@ -31,12 +31,13 @@ La norme cherche à donner **une seule analyse** à chaque construction, sans la
 
 ## Écarts avec la norme adnotationes-latinae
 
-La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur vingt et un points, tous validés (les dates sont dans les fiches). Dix-sept suivent Pinkster (*Oxford Latin Syntax* ; *On Latin Adverbs*, 1972), dont un (PAR-2) avec la majorité des treebanks. Un suit la page latine d'UD et CIRCSE (OR-1). Les trois derniers gardent une information que la norme laisse perdre (CO-9, AMB, SEG-8) :
+La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur vingt-deux points, tous validés (les dates sont dans les fiches). Dix-huit suivent Pinkster (*Oxford Latin Syntax* ; *On Latin Adverbs*, 1972), dont un (PAR-2) avec la majorité des treebanks. Un suit la page latine d'UD et CIRCSE (OR-1). Les trois derniers gardent une information que la norme laisse perdre (CO-9, AMB, SEG-8) :
 
 - **Participe apposé** ([PTC-2](phaenomena/participium.md#regle)) : rattaché au verbe en `advcl:pred`, et non au nom en `acl`.
 - **Ablatif sans préposition d'une force** et origine après *natus* ([AG-3, AG-4](phaenomena/agens.md#regle)) : `obl`, et non `obl:agent`.
 - **Complément d'un adjectif** (*dignus*, *plenus*, *cupidus*) ([OBQ-4](phaenomena/obliqui.md#regle)) : `obl:arg`.
-- **Interrogatif, indéfini et relatif accordés à un nom** ([DET-3](phaenomena/determinans.md#regle)) : `DET`, et non `PRON` (*qui uir?*, *quis homo?*, *aliqua res*, *quo die*). Le lemme suit le mot, comme dans la norme : *quis*, *aliquis*, relatif *qui*.
+- **Interrogatif, indéfini et relatif épithètes d'un nom** ([DET-3](phaenomena/determinans.md#regle)) : `DET`, et non `PRON` (*qui uir?*, *quis homo?*, *aliqua res*, *quo die*). Le lemme suit le mot, comme dans la norme : *quis*, *aliquis*, relatif *qui*.
+- ***quidam*, *quisque*, *unusquisque*, *quilibet*, *quiuis*** ([DET-3](phaenomena/determinans.md#regle)) : `PRON` employés seuls, `DET` épithètes, et non `DET` dans tous les cas (décision 105), comme *aliquis*.
 - **Attribut de l'objet** ([OC-2](phaenomena/complementum-obiecti.md#regle)) : jamais `advcl:pred`.
 - **Discours direct avec *inquit* en incise** ([OR-1](phaenomena/oratio.md#regle)) : le discours dépend du verbe en `ccomp:reported`, quelle que soit la place du verbe.
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#regle)) : connecteurs `discourse`, et non `CCONJ` `cc` (décisions 15 et 38), pour suivre Pinkster et tous les treebanks hors CIRCSE.
@@ -79,12 +80,13 @@ The standard aims to give **a single analysis** to every construction, leaving t
 
 ## Departures from the adnotationes-latinae norm
 
-Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on twenty-one points, all validated (the dates are given on each page). Seventeen follow Pinkster (*Oxford Latin Syntax*; *On Latin Adverbs*, 1972), one of them (PAR-2) together with most treebanks. One follows UD's Latin page and CIRCSE (OR-1). The last three keep information that the standard lets drop (CO-9, AMB, SEG-8):
+Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on twenty-two points, all validated (the dates are given on each page). Eighteen follow Pinkster (*Oxford Latin Syntax*; *On Latin Adverbs*, 1972), one of them (PAR-2) together with most treebanks. One follows UD's Latin page and CIRCSE (OR-1). The last three keep information that the standard lets drop (CO-9, AMB, SEG-8):
 
 - **Appositive participle** ([PTC-2](phaenomena/participium.md#rule)): attached to the verb as `advcl:pred`, not to the noun as `acl`.
 - **Bare ablative of a force** and origin after *natus* ([AG-3, AG-4](phaenomena/agens.md#rule)): `obl`, not `obl:agent`.
 - **Complement of an adjective** (*dignus*, *plenus*, *cupidus*) ([OBQ-4](phaenomena/obliqui.md#rule)): `obl:arg`.
-- **Interrogative, indefinite and relative agreeing with a noun** ([DET-3](phaenomena/determinans.md#rule)): `DET`, not `PRON` (*qui uir?*, *quis homo?*, *aliqua res*, *quo die*). The lemma follows the word, as in that standard: *quis*, *aliquis*, relative *qui*.
+- **Attributive interrogative, indefinite and relative** ([DET-3](phaenomena/determinans.md#rule)): `DET`, not `PRON` (*qui uir?*, *quis homo?*, *aliqua res*, *quo die*). The lemma follows the word, as in that standard: *quis*, *aliquis*, relative *qui*.
+- ***quidam*, *quisque*, *unusquisque*, *quilibet*, *quiuis*** ([DET-3](phaenomena/determinans.md#rule)): `PRON` standing alone, `DET` when attributive, not `DET` in every case (decision 105), like *aliquis*.
 - **Object complement** ([OC-2](phaenomena/complementum-obiecti.md#rule)): never `advcl:pred`.
 - **Direct speech with inserted *inquit*** ([OR-1](phaenomena/oratio.md#rule)): the speech depends on the verb as `ccomp:reported`, wherever the verb stands.
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#rule)): `discourse` connectives, not `CCONJ` `cc` (decisions 15 and 38), to follow Pinkster and every treebank but CIRCSE.

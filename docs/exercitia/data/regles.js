@@ -66,7 +66,7 @@ EXERCITIA.regles = {
  },
  "COP-1": {
   "f": "Copule : sum",
-  "t": "*sum* (UPOS `AUX`, lemme *sum*) est `cop` dès qu'il a un prédicat. Le prédicat est la tête de la proposition. Il porte le sujet (`nsubj`), la négation, les circonstants et la relation de la proposition dans la phrase. Peuvent être prédicat :"
+  "t": "*sum* (UPOS `AUX`, lemme *sum*) est `cop` dès qu'il a un prédicat et qu'il n'est pas auxiliaire (COP-3). Le prédicat est la tête de la proposition. Il porte le sujet (`nsubj`), la négation, les circonstants et la relation de la proposition dans la phrase. Peuvent être prédicat :"
  },
  "COP-2": {
   "f": "Copule : sum",
@@ -74,7 +74,7 @@ EXERCITIA.regles = {
  },
  "COP-3": {
   "f": "Copule : sum",
-  "t": "*sum* auxiliaire. Il est `aux:pass` au parfait passif (*laudatus est*) et dans la périphrase obligative (*delenda est*). Il est `aux` au parfait des déponents (*locutus est*) et au futur périphrastique (*facturus est*). La forme verbale est la tête."
+  "t": "*sum* auxiliaire. Il est `aux:pass` au parfait passif (*laudatus est*) et dans la périphrase obligative (*delenda est*). Il est `aux` au parfait des déponents (*locutus est*) et au futur périphrastique (*facturus est*). La forme verbale est la tête. COP-3 l'emporte sur COP-1 : quand *sum* est auxiliaire, un lieu, un ablatif ou un datif dépend de la forme verbale et n'est pas prédicat (*Romae occisus est* : *occisus* tête, *Romae* dépendant d'*occisus*)."
  },
  "COP-4": {
   "f": "Copule : sum",
@@ -306,7 +306,7 @@ EXERCITIA.regles = {
  },
  "POS-2": {
   "f": "Génitif possessif : eius, illius",
-  "t": "Un possessif accordé (*meus*, *tuus*, *suus*, *noster*, *uester*) est `DET` `det` de son nom."
+  "t": "Un possessif (*meus*, *tuus*, *suus*, *noster*, *uester*) épithète d'un nom est `DET` `det` de ce nom. Attribut, il est la tête de la proposition, même s'il s'accorde avec le sujet (DET-5) : *liber meus est* : *meus* tête, *liber* `nsubj`."
  },
  "POS-3": {
   "f": "Génitif possessif : eius, illius",
@@ -402,7 +402,7 @@ EXERCITIA.regles = {
  },
  "DET-1": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
-  "t": "Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. L'interrogatif, les indéfinis en *qu-* et le relatif font exception (DET-3). Ces lexèmes sont :"
+  "t": "Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. Seuls les mots de DET-3 font exception (*quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet*, *quiuis*) : les autres interrogatifs, relatifs et indéfinis de la liste (*uter*, *qualis*, *quantus*, *quot*, *quicumque*) suivent DET-1. Ces lexèmes sont :"
  },
  "DET-2": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
@@ -410,7 +410,7 @@ EXERCITIA.regles = {
  },
  "DET-3": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
-  "t": "Interrogatif, indéfinis en *qu-* et relatif. Le paradigme de ces mots oppose une forme autonome à une forme déterminative : *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*. On les annote ainsi :"
+  "t": "L'interrogatif, le relatif et les indéfinis en *qu-* : *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* et *quiuis*. La liste est fermée. Le paradigme de ces mots oppose une forme autonome à une forme déterminative : *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*, *quiddam* / *quoddam*, *quidque* / *quodque*, *quidlibet* / *quodlibet*, *quiduis* / *quoduis*. On les annote ainsi :"
  },
  "DET-4": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
@@ -418,7 +418,7 @@ EXERCITIA.regles = {
  },
  "DET-5": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
-  "t": "Relation. Un `DET` accordé à un nom en dépend en `det`. Un `DET` employé seul reçoit la relation de sa fonction : `nsubj`, `obj`, `obl`, `nmod`… Un `DET` attribut est la tête de la proposition (COP-1)."
+  "t": "Relation. Un `DET` épithète d'un nom en dépend en `det`. Un `DET` employé seul reçoit la relation de sa fonction : `nsubj`, `obj`, `obl`, `nmod`… Un `DET` attribut est la tête de la proposition (COP-1), même s'il s'accorde avec le sujet (*haec res mea est* : *mea* tête, *res* `nsubj`)."
  },
  "OR-1": {
   "f": "Discours rapporté",

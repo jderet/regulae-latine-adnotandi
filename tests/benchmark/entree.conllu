@@ -126,6 +126,34 @@
 2	mihi	_	_	_	_	_	_	_	_
 3	liber	_	_	_	_	_	_	_	_
 
+# sent_id = cop-01k
+# text = Caesar Romae consul erat
+1	Caesar	_	_	_	_	_	_	_	_
+2	Romae	_	_	_	_	_	_	_	_
+3	consul	_	_	_	_	_	_	_	_
+4	erat	_	_	_	_	_	_	_	_
+
+# sent_id = cop-01l
+# text = in conuiuio comiter fuit
+1	in	_	_	_	_	_	_	_	_
+2	conuiuio	_	_	_	_	_	_	_	_
+3	comiter	_	_	_	_	_	_	_	_
+4	fuit	_	_	_	_	_	_	_	_
+
+# sent_id = cop-01m
+# text = Samia mihi mater fuit
+1	Samia	_	_	_	_	_	_	_	_
+2	mihi	_	_	_	_	_	_	_	_
+3	mater	_	_	_	_	_	_	_	_
+4	fuit	_	_	_	_	_	_	_	_
+
+# sent_id = cop-01n
+# text = frater mihi carus est
+1	frater	_	_	_	_	_	_	_	_
+2	mihi	_	_	_	_	_	_	_	_
+3	carus	_	_	_	_	_	_	_	_
+4	est	_	_	_	_	_	_	_	_
+
 # sent_id = cop-02a
 # text = fuit olim senex
 1	fuit	_	_	_	_	_	_	_	_
@@ -154,6 +182,12 @@
 # text = facturus est
 1	facturus	_	_	_	_	_	_	_	_
 2	est	_	_	_	_	_	_	_	_
+
+# sent_id = cop-03d
+# text = Romae occisus est
+1	Romae	_	_	_	_	_	_	_	_
+2	occisus	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
 
 # sent_id = cop-04a
 # text = consul fit
@@ -1484,6 +1518,17 @@
 3	te	_	_	_	_	_	_	_	_
 4	mouet	_	_	_	_	_	_	_	_
 5	?	_	_	_	_	_	_	_	_
+
+# sent_id = det-03e
+# text = quiddam dixit
+1	quiddam	_	_	_	_	_	_	_	_
+2	dixit	_	_	_	_	_	_	_	_
+
+# sent_id = det-03f
+# text = suum quisque defendit
+1	suum	_	_	_	_	_	_	_	_
+2	quisque	_	_	_	_	_	_	_	_
+3	defendit	_	_	_	_	_	_	_	_
 
 # sent_id = det-03b
 # text = quis homo uenit?

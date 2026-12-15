@@ -264,9 +264,9 @@ manus manus NOUN 2 conj
 alia alius DET 5 det @DET-1:U
 restabat resto VERB 0 root
 
-§ det-01d DET-1
-# note = indéfinis employés comme adjectifs, quantifiants
-quidam quidam DET 2 det @DET-1:U
+§ det-01d DET-1 DET-3
+# note = quidam épithète : DET (DET-3) ; omnis : DET (DET-1)
+quidam quidam DET 2 det @DET-3:U
 homo homo NOUN 5 nsubj
 omnem omnis DET 4 det @DET-1:U
 pecuniam pecunia NOUN 5 obj
@@ -291,8 +291,8 @@ plerique plerusque DET 2 nsubj @DET-1:U @LJ-1:L
 fugerunt fugio VERB 0 root
 
 § det-01h DET-1 DET-3 COP-1
-# note = quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat
-cuique quisque DET 2 det @DET-1:U
+# note = quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat
+cuique quisque DET 2 det @DET-3:U
 homini homo NOUN 0 root Case=Dat @COP-1
 aliqua aliquis DET 4 det @DET-3:UL @LP-5:L
 uirtus virtus NOUN 2 nsubj
@@ -322,6 +322,17 @@ res res NOUN 4 nsubj
 te tu PRON 4 obj
 mouet moveo VERB 0 root
 ? ? PUNCT 4 punct @EX-6
+
+§ det-03e DET-3
+# note = quidam employé seul : PRON, lemme quidam (Pinkster, § 11.153)
+quiddam quidam PRON 2 obj @DET-3:UL
+dixit dico VERB 0 root
+
+§ det-03f DET-3
+# note = quisque employé seul : PRON
+suum suus DET 3 obj Reflex=Yes
+quisque quisque PRON 3 nsubj @DET-3:UL
+defendit defendo VERB 0 root
 
 § det-03b DET-3 LP-5
 # paire = det-3-quis

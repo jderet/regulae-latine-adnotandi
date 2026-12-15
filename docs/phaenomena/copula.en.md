@@ -5,28 +5,38 @@
 ## Rule
 
 !!! abstract "Standard"
-    **COP-1.** *sum* (UPOS `AUX`, lemma *sum*) is `cop` whenever it has a predicate. The predicate is the head of the clause. It carries the subject (`nsubj`), the negation, the adjuncts and the clause's own relation in the sentence. The predicate may be:
+    **COP-1.** *sum* (UPOS `AUX`, lemma *sum*) is `cop` whenever it has a predicate and is not an auxiliary (COP-3). The predicate is the head of the clause. It carries the subject (`nsubj`), the negation, the adjuncts and the clause's own relation in the sentence. The predicate may be:
 
     - a noun or pronoun in the nominative (*Caesar consul erat*);
     - an adjective, an adjectival participle, a quantifier or a numeral;
     - a genitive of quality or of belonging (*haec sunt ingenii*);
     - a predicative dative (*cordi est*);
     - an ablative of quality (*tam firmo pectore est*);
-    - an adverb of state or manner (*bene est*);
+    - an adverb of state (*ita est*, *palam est*) or of manner (*bene est*);
     - a place expression (*Romae est*, *in conuiuio fuit*);
     - a possessive dative (*est mihi liber*: *mihi* is the head, *liber* `nsubj`).
 
+    **Several candidates.** A clause has only one predicate. When several constituents from the list are present, the first one in the following order is the predicate, and the others depend on it:
+
+    1. a subject complement: noun or pronoun in the nominative, adjective, adjectival participle, quantifier, numeral, genitive, predicative dative, ablative of quality, or adverb of state (*ita*, *sic*, *palam*, *clam*, *frustra*, *impune*, *praesto*). A place expression is then an adjunct of the subject complement, as `obl:lmod` ([LT-1](loca-tempora.md#rule)): *Caesar Romae consul erat*: *consul* is the head, *Romae* `obl:lmod` of *consul*. A dative required by the adjective depends on it as `obl:arg` ([OBQ-4](obliqui.md#rule)): *mihi carus est*: *carus* is the head;
+    2. otherwise, a place expression. An adverb of behaviour (*comiter*, *iucunde*, *libenter*) depends on it as `advmod`: *in conuiuio comiter fuit*: *conuiuio* is the head;
+    3. otherwise, a possessive dative. An adjective or ablative of quality describing the subject is an attribute of the subject: *Samia mihi mater fuit* "I had a Samian mother": *mihi* is the head, *mater* `nsubj`, *Samia* `amod` of *mater*;
+    4. otherwise, an adverb of manner (*bene est*).
+
+    A candidate that depends on another one is not the predicate: a genitive or ablative complementing a noun (*uir magni ingenii est*: *uir* is the head), a dative required by an adjective. Between an agreeing adjective (or adjectival participle) and noun, the adjective is the predicate. Between two nouns in the nominative, the subject is the definite one (proper name, pronoun, noun with a determiner); failing that, the first of the two is the predicate (as in [SV](sine-verbo.md#rule), test 2).
+
     **COP-2.** *sum* is the head (still `AUX`) only when it has no predicate at all. This is the existential use: *fuit olim senex*, *est deus*, *sunt qui dicant*. A time adjunct (*olim*) does not count as a predicate.
 
-    **COP-3.** Auxiliary *sum*. It is `aux:pass` in the perfect passive (*laudatus est*) and in the obligative periphrasis (*delenda est*). It is `aux` in the perfect of deponents (*locutus est*) and in the periphrastic future (*facturus est*). The verb form is the head.
+    **COP-3.** Auxiliary *sum*. It is `aux:pass` in the perfect passive (*laudatus est*) and in the obligative periphrasis (*delenda est*). It is `aux` in the perfect of deponents (*locutus est*) and in the periphrastic future (*facturus est*). The verb form is the head. COP-3 overrides COP-1: when *sum* is an auxiliary, a place expression, an ablative or a dative depends on the verb form and is not a predicate (*Romae occisus est*: *occisus* is the head, *Romae* depends on *occisus*).
 
     **COP-4.** Only *sum* is a copula. *fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor* and *dicor* are full verbs: they are heads, and their complement is `xcomp`.
 
 **Tests.**
 
-1. Perfect passive participle with *sum*. Ask whether it can take an agent or a time adjunct of the action (*urbs a Gallis capta est*). If so, it is verbal (COP-3). If not, it is adjectival (COP-1): *doctus est* "he is learned". When in doubt, apply COP-3.
-2. An ablative or prepositional phrase with *sum* is a predicate (COP-1). It is an adjunct of existential *sum* only when it answers "when?" or "why?".
+1. Participle with *sum* (perfect passive, perfect of a deponent, or future). Ask whether it can take an agent or a time adjunct of the action (*urbs a Gallis capta est*, *cras profecturus est*). If so, it is verbal (COP-3). If not, it is adjectival (COP-1): *doctus est* "he is learned". When in doubt, apply COP-3.
+2. An ablative or prepositional phrase with non-auxiliary *sum* is a predicate (COP-1), unless a higher-ranking candidate is present: it is then an adjunct of that candidate (*Caesar Romae consul erat*). It is an adjunct of existential *sum* only when it answers "when?" or "why?".
 3. Inside an infinitive clause (*Orestem se esse*) the same rules apply: *Orestem* is the head, *se* `nsubj`, *esse* `cop`.
+4. A dative and an adjective with *sum*. If the adjective requires the dative (*carus*, *similis*, *utilis*, *amicus*), the adjective is the predicate (rank 1). Otherwise, if the clause can be rendered with *habeo* and the adjective as an attribute (*Samia mihi mater fuit* ⇒ *Samiam matrem habui*), it is a possessive dative (rank 3). When in doubt, the adjective is the predicate.
 
 **Grounds.**
 
@@ -41,8 +51,14 @@
 - For place and dative, the standard does not follow Pinkster's distinction of meaning, for two reasons:
     - most treebanks make *sum* `cop` there. For place: ITTB 1,926 against 183, PROIEL 410 against 75, CIRCSE 10 against 0, UDante 50 against 0;
     - above all, a clause must have the same tree whether or not *sum* is written (see [Verbless clauses](sine-verbo.md)).
+- The order of candidates follows Pinkster's analysis. These uses of *sum* are distinct (§ 4.92, end), and a clause realises only one of them: when two candidates are present, one is an argument and the other an adjunct.
+    - **Rank 1 before rank 2.** Place is not among the subject complements of table 9.6 (§ 9.21), and a place adjunct can go with any type of state of affairs (§ 10.3). Pinkster thus lists *Is apud scortum corruptelae est liberis* (Plautus, *As.* 867) among predicative datives used as subject complements (§ 9.34): *apud scortum* is an adjunct there. Adverbs of state (*ita*, *sic*, *palam*, *frustra*, *impune*, *praesto*) are true subject complements (§ 9.36).
+    - **Rank 2 before adverbs of behaviour.** In *cum in conuiuio comiter et iucunde fuisses* (Cic. *Deiot.* 19), *sum* means "to be somewhere" because of *in conuiuio* (§ 4.95). Adverbs derived from adjectives that describe behaviour are manner adjuncts there (§ 9.36).
+    - **Rank 3 and test 4.** Pinkster lists *Samia mihi mater fuit* (Terence, *Eun.* 106) and *sunt mihi bis septem praestanti corpore Nymphae* (Virgil, *Aen.* 1.71) among possessive datives (§ 4.26): the adjective and the ablative of quality describe the subject. He compares the construction with *habeo* (§ 4.26), hence the test.
+    - **Complement of the subject complement.** The valency of *sum* plus its subject complement is that of the subject complement (§ 4.92: *dignus* with the ablative). An adjective's complement therefore depends on it.
+    - Pinkster hesitates over an adverb on its own: he treats *bene fui* as two-place *sum* (§ 4.95), but takes several adverbs of this type as manner adjuncts (§ 9.36). The standard keeps the adverb as predicate when it is alone (rank 4).
 
-**Compared with adnotationes-latinae.** The rule is the same. This page only spells out the participle test and the list of predicates.
+**Compared with adnotationes-latinae.** The rule is the same. This page only spells out the participle test, the list of predicates and their order when there are several.
 
 ## Summary
 

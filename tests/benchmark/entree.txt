@@ -18,11 +18,16 @@ cop-01g	bene est
 cop-01h	Romae est
 cop-01i	in conuiuio fuit
 cop-01j	est mihi liber
+cop-01k	Caesar Romae consul erat
+cop-01l	in conuiuio comiter fuit
+cop-01m	Samia mihi mater fuit
+cop-01n	frater mihi carus est
 cop-02a	fuit olim senex
 cop-02b	sunt qui dicant
 cop-03a	urbs capta est
 cop-03b	Cicero locutus est
 cop-03c	facturus est
+cop-03d	Romae occisus est
 cop-04a	consul fit
 cop-04b	Marcus uidetur sapiens
 cop-04c	animus manet tranquillus
@@ -222,6 +227,8 @@ det-02	ego nemini quicquam credo
 det-02b	nihil uidit
 det-02c	aliquis uenit
 det-03	quae res te mouet?
+det-03e	quiddam dixit
+det-03f	suum quisque defendit
 det-03b	quis homo uenit?
 det-03c	qui uir uenit?
 det-03d	qui uocat?

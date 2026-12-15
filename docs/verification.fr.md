@@ -20,7 +20,7 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 | [COP-4](phaenomena/copula.md#regle) | copule ou `AUX` autre que *sum* |
 | [DET-1](phaenomena/determinans.md#regle) | lemme de la liste des déterminants non `DET` |
 | [DET-2](phaenomena/determinans.md#regle) | lemme de la liste des pronoms non `PRON` |
-| [DET-3](phaenomena/determinans.md#regle) | *qui*, *quis*, *aliquis* : `DET` sans nom, ou accordé à un nom sans être `DET` ; lemme *aliqui* ; *qui* interrogatif ou indéfini |
+| [DET-3](phaenomena/determinans.md#regle) | mot de DET-3 (*qui*, *quis*, *aliquis*, *quidam*, *quisque*…) : `DET` sans nom, ou accordé à un nom sans être `DET` ; lemme *aliqui* ; *qui* interrogatif ou indéfini |
 | [DET-5](phaenomena/determinans.md#regle) | `det` sur un mot non `DET`, sauf *nescio* figé (INT-7) |
 | [EX-8](phaenomena/extra.md#regle) | `dep` sur un mot non endommagé |
 | [FIX-1](phaenomena/fixed.md#regle) | `fixed` non contigu |
@@ -52,17 +52,17 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 
 | Règle | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **21,9 (636)** | **29,0 (848)** | **112,4 (23100)** | **29,7 (13364)** | **48,3 (11702)** | **30,0 (1665)** |
+| **Total** | **22,7 (661)** | **30,3 (884)** | **111,2 (22867)** | **31,4 (14156)** | **48,5 (11751)** | **31,5 (1749)** |
 | AG-3 | 3,9 (112) | — | 0,2 (34) | 0,1 (35) | — | 1,9 (105) |
 | CIR-1 | 0,2 (7) | 0,8 (24) | 1,0 (207) | 0,1 (32) | 0,0 (9) | 0,2 (11) |
 | CO-2 | — | 0,1 (4) | 0,1 (15) | 2,6 (1164) | 0,7 (163) | 0,1 (3) |
 | COP-1 | — | 0,0 (1) | — | — | — | — |
 | COP-3 | — | — | 0,1 (12) | — | 0,1 (14) | — |
 | COP-4 | — | — | 0,1 (12) | — | 0,1 (14) | — |
-| DET-1 | 1,7 (49) | 8,1 (237) | 57,8 (11875) | 11,0 (4946) | 9,9 (2404) | 5,7 (315) |
+| DET-1 | 1,7 (49) | 8,0 (235) | 56,6 (11642) | 11,0 (4942) | 9,9 (2404) | 5,7 (315) |
 | DET-2 | 0,3 (9) | 1,4 (42) | 0,2 (44) | 0,0 (15) | 0,0 (6) | 0,3 (18) |
-| DET-3 | 3,3 (97) | 2,3 (66) | 1,9 (388) | 5,0 (2265) | 5,3 (1296) | 3,2 (179) |
-| DET-5 | 0,8 (24) | 0,1 (2) | 6,2 (1270) | 0,2 (86) | 23,2 (5622) | 0,3 (15) |
+| DET-3 | 4,2 (122) | 3,6 (104) | 1,9 (388) | 6,8 (3064) | 5,5 (1345) | 4,7 (263) |
+| DET-5 | 0,8 (24) | 0,1 (2) | 6,2 (1270) | 0,2 (83) | 23,2 (5622) | 0,3 (15) |
 | EX-8 | — | — | 0,2 (48) | — | — | — |
 | FIX-1 | — | — | 0,0 (8) | 0,0 (2) | — | — |
 | FOC-1 | 0,1 (2) | 0,1 (3) | 0,2 (47) | 1,3 (565) | 0,0 (2) | 0,2 (11) |
@@ -99,7 +99,7 @@ Toute modification de la norme ou du vérificateur doit laisser ce résultat à 
 
 ## Conversion automatique
 
-Le script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/convertir.py) applique les corrections qui ne demandent aucune interprétation : lemmes normalisés, catégories des listes fermées, *non*/*haud*, *et* « même », connecteurs, préposition d'un gérondif, `iobj`, participe `amod`, agent sans *a/ab*, sous-types hors norme ramenés à la relation de base, coordonnant en `mark`, *quis*/*aliquis* selon l'emploi (`DET` avec un nom, `PRON` seul) et *aliqui* ⇒ *aliquis* (DET-3), pluriels des quantifiants (SUB-3), *ergo*, *quippe*, *uero*, *ceterum* et *an* coordonnant (PAR-1, PAR-2, INT-4), *o* `INTJ` (VOC-3), particule d'une question indirecte en `mark` (INT-5), particules exclusives en `advmod:emph` (FOC-1), *iam* en `det`, *una*/*simul cum* et *usque* ([FIX-3](phaenomena/fixed.md#regle), [PRE-5](phaenomena/praepositiones.md#regle)). Il fait aussi deux corrections de structure, sans ambiguïté. L'apostrophe rattachée à un prédicat subordonné remonte au prédicat principal ([VOC-1](phaenomena/uocatiuus.md#regle)). Et le pronom personnel rattaché en `det` à un nom (*ego Lupus*, 5 100 cas dans LLCT) devient la tête, et le nom son `appos` ([NOM-5](phaenomena/nomen.md#regle)). Chaque mot modifié reçoit dans MISC la liste des règles appliquées (`Regula=DET-1,LEM-5`).
+Le script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/convertir.py) applique les corrections qui ne demandent aucune interprétation : lemmes normalisés, catégories des listes fermées, *non*/*haud*, *et* « même », connecteurs, préposition d'un gérondif, `iobj`, participe `amod`, agent sans *a/ab*, sous-types hors norme ramenés à la relation de base, coordonnant en `mark`, les mots de DET-3 (*quis*, *aliquis*, *quidam*, *quisque*…) selon l'emploi (`DET` avec un nom, `PRON` seul) et *aliqui* ⇒ *aliquis* (DET-3), pluriels des quantifiants (SUB-3), *ergo*, *quippe*, *uero*, *ceterum* et *an* coordonnant (PAR-1, PAR-2, INT-4), *o* `INTJ` (VOC-3), particule d'une question indirecte en `mark` (INT-5), particules exclusives en `advmod:emph` (FOC-1), *iam* en `det`, *una*/*simul cum* et *usque* ([FIX-3](phaenomena/fixed.md#regle), [PRE-5](phaenomena/praepositiones.md#regle)). Il fait aussi deux corrections de structure, sans ambiguïté. L'apostrophe rattachée à un prédicat subordonné remonte au prédicat principal ([VOC-1](phaenomena/uocatiuus.md#regle)). Et le pronom personnel rattaché en `det` à un nom (*ego Lupus*, 5 100 cas dans LLCT) devient la tête, et le nom son `appos` ([NOM-5](phaenomena/nomen.md#regle)). Chaque mot modifié reçoit dans MISC la liste des règles appliquées (`Regula=DET-1,LEM-5`).
 
 ```bash
 python3 scripts/convertir.py entree.conllu > sortie.conllu
@@ -107,12 +107,12 @@ python3 scripts/convertir.py entree.conllu > sortie.conllu
 
 | Treebank | mots corrigés | écarts avant | écarts après | réduction |
 |---|---|---|---|---|
-| [CIRCSE](normes/circse.md) | 622 | 636 | 19 | 97 % |
-| [Perseus](normes/perseus.md) | 743 | 846 | 97 | 89 % |
-| [PROIEL](normes/proiel-ud.md) | 21398 | 23077 | 463 | 98 % |
-| [ITTB](normes/ittb.md) | 12620 | 13364 | 478 | 96 % |
-| [LLCT](normes/llct.md) | 16274 | 11702 | 72 | 99 % |
-| [UDante](normes/udante.md) | 1557 | 1665 | 103 | 94 % |
+| [CIRCSE](normes/circse.md) | 646 | 661 | 20 | 97 % |
+| [Perseus](normes/perseus.md) | 779 | 884 | 99 | 89 % |
+| [PROIEL](normes/proiel-ud.md) | 21189 | 22867 | 463 | 98 % |
+| [ITTB](normes/ittb.md) | 13372 | 14156 | 521 | 96 % |
+| [LLCT](normes/llct.md) | 16320 | 11751 | 75 | 99 % |
+| [UDante](normes/udante.md) | 1620 | 1749 | 124 | 93 % |
 
 Les écarts restants demandent une relecture, car leur correction change la structure de l'arbre. Il s'agit surtout :
 

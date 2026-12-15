@@ -10,14 +10,14 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 |---|---:|---:|---:|
 | [Decision principles](#decision-principles) | 9 | 19 | 19 |
 | [Textual ambiguity: alternative trees](#textual-ambiguity-alternative-trees) | 7 | 12 | 40 |
-| [Copula: *sum*](#copula-sum) | 4 | 22 | 37 |
+| [Copula: *sum*](#copula-sum) | 4 | 27 | 49 |
 | [Ablative absolute](#ablative-absolute) | 5 | 13 | 25 |
 | [Accusative and infinitive](#accusative-and-infinitive) | 5 | 18 | 30 |
 | [Gerund and gerundive](#gerund-and-gerundive) | 5 | 11 | 26 |
 | [Coordination with *-que*](#coordination-with-que) | 9 | 24 | 46 |
 | [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
 | [Verb ellipsis](#verb-ellipsis) | 4 | 12 | 23 |
-| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 5 | 16 | 16 |
+| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 5 | 17 | 17 |
 | [Participles](#participles) | 5 | 10 | 13 |
 | [Relative clauses](#relative-clauses) | 5 | 15 | 22 |
 | [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 3 | 11 | 14 |
@@ -27,8 +27,8 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Agent complement](#agent-complement) | 4 | 9 | 10 |
 | [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 6 | 13 | 21 |
 | [Object complement](#object-complement) | 5 | 13 | 21 |
-| [Place and time](#place-and-time) | 6 | 24 | 27 |
-| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 25 | 40 |
+| [Place and time](#place-and-time) | 6 | 26 | 29 |
+| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 28 | 43 |
 | [Reported speech](#reported-speech) | 7 | 15 | 22 |
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
 | [Questions](#questions) | 9 | 29 | 45 |
@@ -65,9 +65,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **716** | **1410** |
+| **Total** | **371** | **723** | **1428** |
 
-Sentences count the 711 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 718 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -321,7 +321,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### COP-1
 
-[COP-1](phaenomena/copula.md#rule): *sum* (UPOS `AUX`, lemma *sum*) is `cop` whenever it has a predicate.
+[COP-1](phaenomena/copula.md#rule): *sum* (UPOS `AUX`, lemma *sum*) is `cop` whenever it has a predicate and is not an auxiliary (COP-3).
 
 - `cop-01a` *Caesar consul erat*
     - *Caesar* : head *consul*, `nsubj`
@@ -364,9 +364,26 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *mihi* : root
     - *liber* : head *mihi*, `nsubj`
     - *datif de possession : le datif est le prédicat, le possédé le sujet*
+- `cop-01k` *Caesar Romae consul erat*
+    - *Romae* : head *consul*, `obl:lmod`
+    - *consul* : root
+    - *attribut et lieu : l'attribut est le prédicat, le lieu son circonstant*
+- `cop-01l` *in conuiuio comiter fuit*
+    - *conuiuio* : root
+    - *comiter* : head *conuiuio*, `advmod`
+    - *lieu et adverbe de comportement : le lieu est le prédicat, l'adverbe advmod*
+- `cop-01m` *Samia mihi mater fuit*
+    - *Samia* : head *mater*, `amod`
+    - *mihi* : root
+    - *mater* : head *mihi*, `nsubj`
+    - *datif de possession et adjectif épithète du sujet : le datif est le prédicat*
+- `cop-01n` *frater mihi carus est*
+    - *mihi* : head *carus*, `obl:arg`
+    - *carus* : root
+    - *datif exigé par l'adjectif : l'adjectif est le prédicat, le datif obl:arg*
 - `det-01h` *cuique homini aliqua uirtus est*
     - *homini* : root
-    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
+    - *quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
 
 #### COP-2
 
@@ -393,6 +410,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cop-03c` *facturus est*
     - *est* : head *facturus*, `aux`
     - *futur périphrastique actif : aux*
+- `cop-03d` *Romae occisus est*
+    - *Romae* : head *occisus*, `obl:lmod`
+    - *occisus* : root, `VERB`
+    - *est* : head *occisus*, `aux:pass`, `AUX`
+    - *sum auxiliaire avec un lieu : le participe est la tête, le lieu son circonstant*
 - `aci-01b` *scio urbem captam esse*
     - *esse* : head *captam*, `aux:pass`
     - *infinitif passif : l'accusatif est nsubj:pass*
@@ -1030,6 +1052,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [OBQ-4](phaenomena/obliqui.md#rule): The complement that a two-place adjective requires is also `obl:arg`: *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*.
 
+- `cop-01n` *frater mihi carus est*
+    - *mihi* : head *carus*, `obl:arg`
+    - *datif exigé par l'adjectif : l'adjectif est le prédicat, le datif obl:arg*
 - `obq-04a` *dignus laude est*
     - *laude* : head *dignus*, `obl:arg`
     - *complément exigé par un adjectif : obl:arg*
@@ -1379,7 +1404,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### POS-2
 
-[POS-2](phaenomena/possessiuus.md#rule): An agreeing possessive (*meus*, *tuus*, *suus*, *noster*, *uester*) is `DET` `det` of its noun.
+[POS-2](phaenomena/possessiuus.md#rule): An attributive possessive (*meus*, *tuus*, *suus*, *noster*, *uester*) is `DET` `det` of its noun.
 
 - `pos-02` *pater meus uenit*
     - *meus* : head *pater*, `det`, `DET`, features `Poss=Yes`
@@ -1643,6 +1668,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [LT-1](phaenomena/loca-tempora.md#rule): A place expression in the literal sense is `obl:lmod`, with or without a preposition:
 
+- `cop-01k` *Caesar Romae consul erat*
+    - *Romae* : head *consul*, `obl:lmod`
+    - *attribut et lieu : l'attribut est le prédicat, le lieu son circonstant*
+- `cop-03d` *Romae occisus est*
+    - *Romae* : head *occisus*, `obl:lmod`
+    - *sum auxiliaire avec un lieu : le participe est la tête, le lieu son circonstant*
 - `abs-01a` *urbe capta, Caesar ad castra rediit*
     - *castra* : head *rediit*, `obl:lmod`
     - *participe passif : nom nsubj:pass, participe advcl:abs du prédicat principal*
@@ -1776,9 +1807,8 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *alia* : `DET`
     - *adjectifs pronominaux et quantifiants*
 - `det-01d` *quidam homo omnem pecuniam amisit*
-    - *quidam* : `DET`
     - *omnem* : `DET`
-    - *indéfinis employés comme adjectifs, quantifiants*
+    - *quidam épithète : DET (DET-3) ; omnis : DET (DET-1)*
 - `det-01e` *uterque fugit cum toto exercitu*
     - *uterque* : `DET`
     - *toto* : `DET`
@@ -1789,9 +1819,6 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-01g` *plerique fugerunt*
     - *plerique* : `DET`
     - *plerique : DET (DET-1), lemme plerusque (LJ-1, SUB-3)*
-- `det-01h` *cuique homini aliqua uirtus est*
-    - *cuique* : `DET`
-    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
 - `lj-02b` *singulos denarios dedit paucis*
     - *paucis* : `DET`
     - *distributif publié au pluriel ; paucus au singulier, quantifiant DET (DET-1, LX-7)*
@@ -1811,7 +1838,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### DET-3
 
-[DET-3](phaenomena/determinans.md#rule): The interrogative, the *qu-* indefinites and the relative.
+[DET-3](phaenomena/determinans.md#rule): The interrogative, the relative and the *qu-* indefinites: *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* and *quiuis*.
 
 - `abs-05` *quibus rebus cognitis Caesar profectus est*
     - *quibus* : head *rebus*, `det`, `DET`
@@ -1822,15 +1849,25 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `rel-05` *nescio quid dicas*
     - *quid* : `PRON`, lemma *quis*
     - *interrogative indirecte : ccomp, pas de :relcl*
+- `det-01d` *quidam homo omnem pecuniam amisit*
+    - *quidam* : `DET`
+    - *quidam épithète : DET (DET-3) ; omnis : DET (DET-1)*
 - `det-01h` *cuique homini aliqua uirtus est*
+    - *cuique* : `DET`
     - *aliqua* : `DET`, lemma *aliquis*
-    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
+    - *quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
 - `det-02c` *aliquis uenit*
     - *aliquis* : `PRON`, lemma *aliquis*
     - *aliquis employé seul : PRON*
 - `det-03` *quae res te mouet?*
     - *quae* : head *res*, `det`, `DET`, lemma *quis*
     - *interrogatif accordé à un nom : DET det, lemme quis*
+- `det-03e` *quiddam dixit*
+    - *quiddam* : `PRON`, lemma *quidam*
+    - *quidam employé seul : PRON, lemme quidam (Pinkster, § 11.153)*
+- `det-03f` *suum quisque defendit*
+    - *quisque* : `PRON`, lemma *quisque*
+    - *quisque employé seul : PRON*
 - `det-03b` *quis homo uenit?*
     - *quis* : head *homo*, `det`, `DET`, lemma *quis*
     - *quis accordé à un nom : même analyse que qui uir (DET, lemme quis)*
@@ -1840,6 +1877,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-03d` *qui uocat?*
     - *qui* : head *uocat*, `nsubj`, `PRON`, lemma *quis*
     - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
+- `cor-09b` *quasi quidam uenit*
+    - *quidam* : `PRON`
+    - *quasi « pour ainsi dire » : ADV advmod du mot modifié ; quidam seul : PRON*
 
 #### DET-4
 
@@ -3440,7 +3480,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *quasi « environ » : ADV advmod du mot modifié*
 - `cor-09b` *quasi quidam uenit*
     - *quasi* : head *quidam*, `advmod`, `ADV`
-    - *quasi « pour ainsi dire » : ADV advmod du mot modifié*
+    - *quasi « pour ainsi dire » : ADV advmod du mot modifié ; quidam seul : PRON*
 
 ### Dislocation, parenthesis, punctuation and root
 
@@ -5074,7 +5114,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 - `det-01h` *cuique homini aliqua uirtus est*
     - *aliqua* : lemma *aliquis*
-    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
+    - *quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
 - `det-02c` *aliquis uenit*
     - *aliquis* : `PRON`, lemma *aliquis*
     - *aliquis employé seul : PRON*

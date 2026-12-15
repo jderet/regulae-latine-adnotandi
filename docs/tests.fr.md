@@ -8,14 +8,14 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 |---|---:|---:|---:|
 | [Principes de décision](#principes-de-decision) | 9 | 19 | 19 |
 | [Ambiguïté du texte : arbres alternatifs](#ambiguite-du-texte-arbres-alternatifs) | 7 | 12 | 40 |
-| [Copule : *sum*](#copule-sum) | 4 | 22 | 37 |
+| [Copule : *sum*](#copule-sum) | 4 | 27 | 49 |
 | [Ablatif absolu](#ablatif-absolu) | 5 | 13 | 25 |
 | [Proposition infinitive](#proposition-infinitive) | 5 | 18 | 30 |
 | [Gérondif et adjectif verbal](#gerondif-et-adjectif-verbal) | 5 | 11 | 26 |
 | [Coordination par *-que*](#coordination-par-que) | 9 | 24 | 46 |
 | [Proposition sans verbe](#proposition-sans-verbe) | 3 | 8 | 13 |
 | [Ellipse du verbe](#ellipse-du-verbe) | 4 | 12 | 23 |
-| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 5 | 16 | 16 |
+| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 5 | 17 | 17 |
 | [Participe](#participe) | 5 | 10 | 13 |
 | [Proposition relative](#proposition-relative) | 5 | 15 | 22 |
 | [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 3 | 11 | 14 |
@@ -25,8 +25,8 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Complément d'agent](#complement-dagent) | 4 | 9 | 10 |
 | [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 6 | 13 | 21 |
 | [Attribut de l'objet](#attribut-de-lobjet) | 5 | 13 | 21 |
-| [Lieu et temps](#lieu-et-temps) | 6 | 24 | 27 |
-| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 25 | 40 |
+| [Lieu et temps](#lieu-et-temps) | 6 | 26 | 29 |
+| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 28 | 43 |
 | [Discours rapporté](#discours-rapporte) | 7 | 15 | 22 |
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
 | [Interrogation](#interrogation) | 9 | 29 | 45 |
@@ -63,9 +63,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **716** | **1410** |
+| **Total** | **371** | **723** | **1428** |
 
-Les phrases comptent les 711 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 718 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -319,7 +319,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### COP-1
 
-[COP-1](phaenomena/copula.md#regle) : *sum* (UPOS `AUX`, lemme *sum*) est `cop` dès qu'il a un prédicat.
+[COP-1](phaenomena/copula.md#regle) : *sum* (UPOS `AUX`, lemme *sum*) est `cop` dès qu'il a un prédicat et qu'il n'est pas auxiliaire (COP-3).
 
 - `cop-01a` *Caesar consul erat*
     - *Caesar* : tête *consul*, `nsubj`
@@ -362,9 +362,26 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *mihi* : racine
     - *liber* : tête *mihi*, `nsubj`
     - *datif de possession : le datif est le prédicat, le possédé le sujet*
+- `cop-01k` *Caesar Romae consul erat*
+    - *Romae* : tête *consul*, `obl:lmod`
+    - *consul* : racine
+    - *attribut et lieu : l'attribut est le prédicat, le lieu son circonstant*
+- `cop-01l` *in conuiuio comiter fuit*
+    - *conuiuio* : racine
+    - *comiter* : tête *conuiuio*, `advmod`
+    - *lieu et adverbe de comportement : le lieu est le prédicat, l'adverbe advmod*
+- `cop-01m` *Samia mihi mater fuit*
+    - *Samia* : tête *mater*, `amod`
+    - *mihi* : racine
+    - *mater* : tête *mihi*, `nsubj`
+    - *datif de possession et adjectif épithète du sujet : le datif est le prédicat*
+- `cop-01n` *frater mihi carus est*
+    - *mihi* : tête *carus*, `obl:arg`
+    - *carus* : racine
+    - *datif exigé par l'adjectif : l'adjectif est le prédicat, le datif obl:arg*
 - `det-01h` *cuique homini aliqua uirtus est*
     - *homini* : racine
-    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
+    - *quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
 
 #### COP-2
 
@@ -391,6 +408,11 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cop-03c` *facturus est*
     - *est* : tête *facturus*, `aux`
     - *futur périphrastique actif : aux*
+- `cop-03d` *Romae occisus est*
+    - *Romae* : tête *occisus*, `obl:lmod`
+    - *occisus* : racine, `VERB`
+    - *est* : tête *occisus*, `aux:pass`, `AUX`
+    - *sum auxiliaire avec un lieu : le participe est la tête, le lieu son circonstant*
 - `aci-01b` *scio urbem captam esse*
     - *esse* : tête *captam*, `aux:pass`
     - *infinitif passif : l'accusatif est nsubj:pass*
@@ -1028,6 +1050,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [OBQ-4](phaenomena/obliqui.md#regle) : Le complément exigé par un adjectif à deux places est aussi `obl:arg` : *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*.
 
+- `cop-01n` *frater mihi carus est*
+    - *mihi* : tête *carus*, `obl:arg`
+    - *datif exigé par l'adjectif : l'adjectif est le prédicat, le datif obl:arg*
 - `obq-04a` *dignus laude est*
     - *laude* : tête *dignus*, `obl:arg`
     - *complément exigé par un adjectif : obl:arg*
@@ -1377,7 +1402,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### POS-2
 
-[POS-2](phaenomena/possessiuus.md#regle) : Un possessif accordé (*meus*, *tuus*, *suus*, *noster*, *uester*) est `DET` `det` de son nom.
+[POS-2](phaenomena/possessiuus.md#regle) : Un possessif (*meus*, *tuus*, *suus*, *noster*, *uester*) épithète d'un nom est `DET` `det` de ce nom.
 
 - `pos-02` *pater meus uenit*
     - *meus* : tête *pater*, `det`, `DET`, traits `Poss=Yes`
@@ -1641,6 +1666,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [LT-1](phaenomena/loca-tempora.md#regle) : Un complément de lieu au sens propre est `obl:lmod`, avec ou sans préposition : situation (*in Italia*), direction (*in urbem*, *Romam*, *domum*, *rus*), origine (*ex urbe*, *Roma*, *domo*), passage (*per agros*, *ea uia*).
 
+- `cop-01k` *Caesar Romae consul erat*
+    - *Romae* : tête *consul*, `obl:lmod`
+    - *attribut et lieu : l'attribut est le prédicat, le lieu son circonstant*
+- `cop-03d` *Romae occisus est*
+    - *Romae* : tête *occisus*, `obl:lmod`
+    - *sum auxiliaire avec un lieu : le participe est la tête, le lieu son circonstant*
 - `abs-01a` *urbe capta, Caesar ad castra rediit*
     - *castra* : tête *rediit*, `obl:lmod`
     - *participe passif : nom nsubj:pass, participe advcl:abs du prédicat principal*
@@ -1774,9 +1805,8 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *alia* : `DET`
     - *adjectifs pronominaux et quantifiants*
 - `det-01d` *quidam homo omnem pecuniam amisit*
-    - *quidam* : `DET`
     - *omnem* : `DET`
-    - *indéfinis employés comme adjectifs, quantifiants*
+    - *quidam épithète : DET (DET-3) ; omnis : DET (DET-1)*
 - `det-01e` *uterque fugit cum toto exercitu*
     - *uterque* : `DET`
     - *toto* : `DET`
@@ -1787,9 +1817,6 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `det-01g` *plerique fugerunt*
     - *plerique* : `DET`
     - *plerique : DET (DET-1), lemme plerusque (LJ-1, SUB-3)*
-- `det-01h` *cuique homini aliqua uirtus est*
-    - *cuique* : `DET`
-    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
 - `lj-02b` *singulos denarios dedit paucis*
     - *paucis* : `DET`
     - *distributif publié au pluriel ; paucus au singulier, quantifiant DET (DET-1, LX-7)*
@@ -1809,7 +1836,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### DET-3
 
-[DET-3](phaenomena/determinans.md#regle) : Interrogatif, indéfinis en *qu-* et relatif.
+[DET-3](phaenomena/determinans.md#regle) : L'interrogatif, le relatif et les indéfinis en *qu-* : *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* et *quiuis*.
 
 - `abs-05` *quibus rebus cognitis Caesar profectus est*
     - *quibus* : tête *rebus*, `det`, `DET`
@@ -1820,15 +1847,25 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `rel-05` *nescio quid dicas*
     - *quid* : `PRON`, lemme *quis*
     - *interrogative indirecte : ccomp, pas de :relcl*
+- `det-01d` *quidam homo omnem pecuniam amisit*
+    - *quidam* : `DET`
+    - *quidam épithète : DET (DET-3) ; omnis : DET (DET-1)*
 - `det-01h` *cuique homini aliqua uirtus est*
+    - *cuique* : `DET`
     - *aliqua* : `DET`, lemme *aliquis*
-    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
+    - *quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
 - `det-02c` *aliquis uenit*
     - *aliquis* : `PRON`, lemme *aliquis*
     - *aliquis employé seul : PRON*
 - `det-03` *quae res te mouet?*
     - *quae* : tête *res*, `det`, `DET`, lemme *quis*
     - *interrogatif accordé à un nom : DET det, lemme quis*
+- `det-03e` *quiddam dixit*
+    - *quiddam* : `PRON`, lemme *quidam*
+    - *quidam employé seul : PRON, lemme quidam (Pinkster, § 11.153)*
+- `det-03f` *suum quisque defendit*
+    - *quisque* : `PRON`, lemme *quisque*
+    - *quisque employé seul : PRON*
 - `det-03b` *quis homo uenit?*
     - *quis* : tête *homo*, `det`, `DET`, lemme *quis*
     - *quis accordé à un nom : même analyse que qui uir (DET, lemme quis)*
@@ -1838,6 +1875,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `det-03d` *qui uocat?*
     - *qui* : tête *uocat*, `nsubj`, `PRON`, lemme *quis*
     - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
+- `cor-09b` *quasi quidam uenit*
+    - *quidam* : `PRON`
+    - *quasi « pour ainsi dire » : ADV advmod du mot modifié ; quidam seul : PRON*
 
 #### DET-4
 
@@ -3438,7 +3478,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *quasi « environ » : ADV advmod du mot modifié*
 - `cor-09b` *quasi quidam uenit*
     - *quasi* : tête *quidam*, `advmod`, `ADV`
-    - *quasi « pour ainsi dire » : ADV advmod du mot modifié*
+    - *quasi « pour ainsi dire » : ADV advmod du mot modifié ; quidam seul : PRON*
 
 ### Dislocation, parenthèse, ponctuation et racine
 
@@ -5072,7 +5112,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 - `det-01h` *cuique homini aliqua uirtus est*
     - *aliqua* : lemme *aliquis*
-    - *quisque et aliquis accordés : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
+    - *quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
 - `det-02c` *aliquis uenit*
     - *aliquis* : `PRON`, lemme *aliquis*
     - *aliquis employé seul : PRON*

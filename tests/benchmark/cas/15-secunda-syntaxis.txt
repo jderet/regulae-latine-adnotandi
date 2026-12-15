@@ -345,10 +345,10 @@ pugnauit pugno VERB 0 root
 ut ut SCONJ 4 mark
 uinceret vinco VERB 2 advcl Mood=Sub @COR-8
 
-§ cor-09b COR-9
-# note = quasi « pour ainsi dire » : ADV advmod du mot modifié
+§ cor-09b COR-9 DET-3
+# note = quasi « pour ainsi dire » : ADV advmod du mot modifié ; quidam seul : PRON
 quasi quasi ADV 2 advmod @COR-9:HDU
-quidam quidam DET 3 nsubj
+quidam quidam PRON 3 nsubj @DET-3:U
 uenit venio VERB 0 root
 
 § ex-01b EX-1

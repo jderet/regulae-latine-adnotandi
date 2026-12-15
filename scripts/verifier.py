@@ -24,12 +24,12 @@ FEUILLES = {"case", "mark", "cc", "cop", "aux", "aux:pass", "punct"}
 # reparandum : une forme abandonnée dépend de celle qui la remplace, même d'un mot-outil (EX-9)
 DEP_FEUILLES = {"fixed", "conj", "punct", "reparandum"}
 DET = {"hic", "ille", "iste", "ipse", "idem", "is", "omnis", "totus", "cunctus", "solus", "alius", "alter",
-       "ceterus", "reliquus", "nullus", "ullus", "uter", "uterque", "neuter", "quisque", "quidam", "quicumque",
+       "ceterus", "reliquus", "nullus", "ullus", "uter", "uterque", "neuter", "quicumque",
        "multus", "paucus", "tantus", "talis", "quantus", "qualis", "tot", "quot", "meus", "tuus", "suus",
-       "noster", "uester", "nonnullus", "quilibet", "quiuis", "unusquisque", "plerusque"}
+       "noster", "uester", "nonnullus", "plerusque"}
 PRON = {"ego", "tu", "nos", "uos", "sui", "quisquam", "nemo", "nihil"}
 # DET-3 : un mot, un lemme ; PRON seul, DET avec un nom
-QU = {"qui", "quis", "aliquis", "quispiam"}
+QU = {"qui", "quis", "aliquis", "quispiam", "quidam", "quisque", "unusquisque", "quilibet", "quiuis"}
 LEMMES_QU = {"aliqui": "aliquis"}
 # SUB-3 : pluriels substantivés des quantifiants, sous le singulier
 PLURIELS_Q = {"omnes": "omnis", "omnia": "omnis", "cuncti": "cunctus", "cuncta": "cunctus", "multi": "multus",

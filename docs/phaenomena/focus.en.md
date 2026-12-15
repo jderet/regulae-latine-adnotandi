@@ -28,7 +28,7 @@
     - *tantum* "so much" (*tantum ualet*): `advmod`;
     - *tantum* as a determiner (*tantum pecuniae*): `DET` ([DET-1](determinans.md#rule));
     - *solum* "ground": `NOUN`;
-    - *quoque* as a form of *quisque* (*ut quoque*): `DET`;
+    - *quoque* as a form of *quisque*: attributive `DET` (*quinto quoque sulco*), `PRON` alone (*de quoque*) ([DET-3](determinans.md#rule));
     - *maxime* and *imprimis* as degree adverbs modifying an adjective or a verb: `advmod`;
     - *adeo* "so much, to such a degree" (*adeo… ut*): `advmod` ([COR-8](correlatiuae.md#rule)).
 

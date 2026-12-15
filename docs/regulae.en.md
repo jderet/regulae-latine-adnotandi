@@ -13,12 +13,13 @@ The standard aims to give **a single analysis** to every construction, leaving t
 
 ## Departures from the adnotationes-latinae norm
 
-Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on twenty-one points, all validated (the dates are given on each page). Seventeen follow Pinkster (*Oxford Latin Syntax*; *On Latin Adverbs*, 1972), one of them (PAR-2) together with most treebanks. One follows UD's Latin page and CIRCSE (OR-1). The last three keep information that the standard lets drop (CO-9, AMB, SEG-8):
+Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on twenty-two points, all validated (the dates are given on each page). Eighteen follow Pinkster (*Oxford Latin Syntax*; *On Latin Adverbs*, 1972), one of them (PAR-2) together with most treebanks. One follows UD's Latin page and CIRCSE (OR-1). The last three keep information that the standard lets drop (CO-9, AMB, SEG-8):
 
 - **Appositive participle** ([PTC-2](phaenomena/participium.md#rule)): attached to the verb as `advcl:pred`, not to the noun as `acl`.
 - **Bare ablative of a force** and origin after *natus* ([AG-3, AG-4](phaenomena/agens.md#rule)): `obl`, not `obl:agent`.
 - **Complement of an adjective** (*dignus*, *plenus*, *cupidus*) ([OBQ-4](phaenomena/obliqui.md#rule)): `obl:arg`.
-- **Interrogative, indefinite and relative agreeing with a noun** ([DET-3](phaenomena/determinans.md#rule)): `DET`, not `PRON` (*qui uir?*, *quis homo?*, *aliqua res*, *quo die*). The lemma follows the word, as in that standard: *quis*, *aliquis*, relative *qui*.
+- **Attributive interrogative, indefinite and relative** ([DET-3](phaenomena/determinans.md#rule)): `DET`, not `PRON` (*qui uir?*, *quis homo?*, *aliqua res*, *quo die*). The lemma follows the word, as in that standard: *quis*, *aliquis*, relative *qui*.
+- ***quidam*, *quisque*, *unusquisque*, *quilibet*, *quiuis*** ([DET-3](phaenomena/determinans.md#rule)): `PRON` standing alone, `DET` when attributive, not `DET` in every case (decision 105), like *aliquis*.
 - **Object complement** ([OC-2](phaenomena/complementum-obiecti.md#rule)): never `advcl:pred`.
 - **Direct speech with inserted *inquit*** ([OR-1](phaenomena/oratio.md#rule)): the speech depends on the verb as `ccomp:reported`, wherever the verb stands.
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#rule)): `discourse` connectives, not `CCONJ` `cc` (decisions 15 and 38), to follow Pinkster and every treebank but CIRCSE.
@@ -71,9 +72,9 @@ No departure is still awaiting validation.
 
 | Rule | Statement |
 |---|---|
-| [COP-1](phaenomena/copula.md#rule) | *sum* (UPOS `AUX`, lemma *sum*) is `cop` whenever it has a predicate. The predicate is the head of the clause. It carries the subject (`nsubj`), the negation, the adjuncts and the clause's own relation in the sentence. The predicate may be: |
+| [COP-1](phaenomena/copula.md#rule) | *sum* (UPOS `AUX`, lemma *sum*) is `cop` whenever it has a predicate and is not an auxiliary (COP-3). The predicate is the head of the clause. It carries the subject (`nsubj`), the negation, the adjuncts and the clause's own relation in the sentence. The predicate may be: |
 | [COP-2](phaenomena/copula.md#rule) | *sum* is the head (still `AUX`) only when it has no predicate at all. This is the existential use: *fuit olim senex*, *est deus*, *sunt qui dicant*. A time adjunct (*olim*) does not count as a predicate. |
-| [COP-3](phaenomena/copula.md#rule) | Auxiliary *sum*. It is `aux:pass` in the perfect passive (*laudatus est*) and in the obligative periphrasis (*delenda est*). It is `aux` in the perfect of deponents (*locutus est*) and in the periphrastic future (*facturus est*). The verb form is the head. |
+| [COP-3](phaenomena/copula.md#rule) | Auxiliary *sum*. It is `aux:pass` in the perfect passive (*laudatus est*) and in the obligative periphrasis (*delenda est*). It is `aux` in the perfect of deponents (*locutus est*) and in the periphrastic future (*facturus est*). The verb form is the head. COP-3 overrides COP-1: when *sum* is an auxiliary, a place expression, an ablative or a dative depends on the verb form and is not a predicate (*Romae occisus est*: *occisus* is the head, *Romae* depends on *occisus*). |
 | [COP-4](phaenomena/copula.md#rule) | Only *sum* is a copula. *fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor* and *dicor* are full verbs: they are heads, and their complement is `xcomp`. |
 
 ### [Ablative absolute](phaenomena/ablativus-absolutus.md#rule)
@@ -196,7 +197,7 @@ No departure is still awaiting validation.
 | Rule | Statement |
 |---|---|
 | [POS-1](phaenomena/possessiuus.md#rule) | A non-agreeing genitive of *is*, *ille*, *hic*, *ipse* or *idem* that complements a noun is `nmod`: *pater eius*, *in synagoga eorum*, *patrimonium illius*. Its category stays `DET`, by [DET-1](phaenomena/determinans.md#rule). |
-| [POS-2](phaenomena/possessiuus.md#rule) | An agreeing possessive (*meus*, *tuus*, *suus*, *noster*, *uester*) is `DET` `det` of its noun. |
+| [POS-2](phaenomena/possessiuus.md#rule) | An attributive possessive (*meus*, *tuus*, *suus*, *noster*, *uester*) is `DET` `det` of its noun. As a predicate, it heads the clause, even when it agrees with the subject ([DET-5](phaenomena/determinans.md#rule)): *liber meus est*: *meus* is the head, *liber* `nsubj`. |
 | [POS-3](phaenomena/possessiuus.md#rule) | A demonstrative that agrees in the genitive with a genitive noun (*huius rei*, *eius belli*) is `det`. |
 | [POS-4](phaenomena/possessiuus.md#rule) | A possessive standing alone (*suos*, *meis*: "his people", "my people") keeps its lemma (*suus*, *meus*) and its category (`DET`). It takes the relation of its function. |
 
@@ -245,9 +246,9 @@ No departure is still awaiting validation.
 
 | Rule | Statement |
 |---|---|
-| [DET-1](phaenomena/determinans.md#rule) | For lexemes that can stand alone or go with a noun, the category depends on the lemma, not on the use: they are `DET` in both uses. The interrogative, the *qu-* indefinites and the relative are the exception ([DET-3](phaenomena/determinans.md#rule)). These lexemes are: |
+| [DET-1](phaenomena/determinans.md#rule) | For lexemes that can stand alone or go with a noun, the category depends on the lemma, not on the use: they are `DET` in both uses. Only the words of DET-3 are exceptions (*quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet*, *quiuis*): the other interrogatives, relatives and indefinites of the list (*uter*, *qualis*, *quantus*, *quot*, *quicumque*) follow DET-1. These lexemes are: |
 | [DET-2](phaenomena/determinans.md#rule) | Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *quisquam* / *quicquam* (its determiner is *ullus*), *nemo*, *nihil*. |
-| [DET-3](phaenomena/determinans.md#rule) | The interrogative, the *qu-* indefinites and the relative. The paradigm of these words contrasts an independent form with a determiner form: *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*. They are annotated as follows: |
+| [DET-3](phaenomena/determinans.md#rule) | The interrogative, the relative and the *qu-* indefinites: *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* and *quiuis*. The list is closed. The paradigm of these words contrasts an independent form with a determiner form: *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*, *quiddam* / *quoddam*, *quidque* / *quodque*, *quidlibet* / *quodlibet*, *quiduis* / *quoduis*. They are annotated as follows: |
 | [DET-4](phaenomena/determinans.md#rule) | *unus* is `NUM` (`NumType=Card`), and `nummod` with a noun, whatever its sense ("one", "alone"). |
 | [DET-5](phaenomena/determinans.md#rule) | Relations: |
 

@@ -5,32 +5,51 @@
 ## Règle
 
 !!! abstract "Norme"
-    **COP-1.** *sum* (UPOS `AUX`, lemme *sum*) est `cop` dès qu'il a un prédicat. Le prédicat est la tête de la proposition. Il porte le sujet (`nsubj`), la négation, les circonstants et la relation de la proposition dans la phrase. Peuvent être prédicat :
+    **COP-1.** *sum* (UPOS `AUX`, lemme *sum*) est `cop` dès qu'il a un prédicat et qu'il n'est pas auxiliaire (COP-3). Le prédicat est la tête de la proposition. Il porte le sujet (`nsubj`), la négation, les circonstants et la relation de la proposition dans la phrase. Peuvent être prédicat :
 
     - un nom ou un pronom au nominatif (*Caesar consul erat*) ;
     - un adjectif, un participe adjectival, un quantificateur ou un numéral ;
     - un génitif de qualité ou d'appartenance (*haec sunt ingenii*) ;
     - un datif prédicatif (*cordi est*) ;
     - un ablatif de qualité (*tam firmo pectore est*) ;
-    - un adverbe d'état ou de manière (*bene est*) ;
+    - un adverbe d'état (*ita est*, *palam est*) ou de manière (*bene est*) ;
     - un complément de lieu (*Romae est*, *in conuiuio fuit*) ;
     - un datif de possession (*est mihi liber* : *mihi* tête, *liber* `nsubj`).
 
+    **Plusieurs candidats.** Une proposition n'a qu'un prédicat. Si plusieurs constituants de la liste sont présents, le premier dans l'ordre suivant est le prédicat, et les autres en dépendent :
+
+    1. un attribut : nom ou pronom au nominatif, adjectif, participe adjectival, quantificateur, numéral, génitif, datif prédicatif, ablatif de qualité, ou adverbe d'état (*ita*, *sic*, *palam*, *clam*, *frustra*, *impune*, *praesto*). Un lieu est alors circonstant de l'attribut, en `obl:lmod` ([LT-1](loca-tempora.md#regle)) : *Caesar Romae consul erat* : *consul* tête, *Romae* `obl:lmod` de *consul*. Un datif exigé par l'adjectif en dépend en `obl:arg` ([OBQ-4](obliqui.md#regle)) : *mihi carus est* : *carus* tête ;
+    2. sinon, un lieu. Un adverbe de comportement (*comiter*, *iucunde*, *libenter*) en dépend en `advmod` : *in conuiuio comiter fuit* : *conuiuio* tête ;
+    3. sinon, un datif de possession. Un adjectif ou un ablatif de qualité qui qualifie le sujet en est l'épithète : *Samia mihi mater fuit* « j'avais une mère samienne » : *mihi* tête, *mater* `nsubj`, *Samia* `amod` de *mater* ;
+    4. sinon, un adverbe de manière (*bene est*).
+
+    Un candidat qui dépend d'un autre n'est pas prédicat : génitif ou ablatif complément d'un nom (*uir magni ingenii est* : *uir* tête), datif exigé par un adjectif. Entre un adjectif (ou un participe adjectival) et un nom accordés, l'adjectif est le prédicat. Entre deux noms au nominatif, le sujet est celui qui est défini (nom propre, pronom, nom accompagné d'un déterminant) ; à défaut, le premier des deux est le prédicat (comme en [SV](sine-verbo.md#regle), test 2).
+
     **COP-2.** *sum* n'est tête (toujours `AUX`) que s'il n'a aucun prédicat : emploi existentiel (*fuit olim senex*, *est deus*, *sunt qui dicant*). Un circonstant de temps (*olim*) ne compte pas comme prédicat.
 
-    **COP-3.** *sum* auxiliaire. Il est `aux:pass` au parfait passif (*laudatus est*) et dans la périphrase obligative (*delenda est*). Il est `aux` au parfait des déponents (*locutus est*) et au futur périphrastique (*facturus est*). La forme verbale est la tête.
+    **COP-3.** *sum* auxiliaire. Il est `aux:pass` au parfait passif (*laudatus est*) et dans la périphrase obligative (*delenda est*). Il est `aux` au parfait des déponents (*locutus est*) et au futur périphrastique (*facturus est*). La forme verbale est la tête. COP-3 l'emporte sur COP-1 : quand *sum* est auxiliaire, un lieu, un ablatif ou un datif dépend de la forme verbale et n'est pas prédicat (*Romae occisus est* : *occisus* tête, *Romae* dépendant d'*occisus*).
 
     **COP-4.** Seul *sum* est copule. *fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor* et *dicor* sont des verbes pleins : ils sont têtes, et leur attribut est `xcomp`.
 
 **Tests.**
 
-1. Un participe parfait passif avec *sum* : il est verbal (COP-3) si on peut lui donner un agent ou un circonstant de temps propre à l'action (*urbs a Gallis capta est*). Sinon, il est adjectival (COP-1) : *doctus est* « il est savant ». Dans le doute, on applique COP-3.
-2. Un ablatif ou un groupe prépositionnel avec *sum* est prédicat (COP-1). Il n'est circonstant de *sum* existentiel que s'il répond à « quand ? » ou « pourquoi ? ».
+1. Un participe avec *sum* (parfait passif, parfait de déponent ou futur) : il est verbal (COP-3) si on peut lui donner un agent ou un circonstant de temps propre à l'action (*urbs a Gallis capta est*, *cras profecturus est*). Sinon, il est adjectival (COP-1) : *doctus est* « il est savant ». Dans le doute, on applique COP-3.
+2. Un ablatif ou un groupe prépositionnel avec *sum* non auxiliaire est prédicat (COP-1), sauf si un candidat de rang supérieur est présent : il en est alors circonstant (*Caesar Romae consul erat*). Il n'est circonstant de *sum* existentiel que s'il répond à « quand ? » ou « pourquoi ? ».
 3. Dans une infinitive (*Orestem se esse*), les mêmes règles s'appliquent : *Orestem* est tête, *se* `nsubj`, *esse* `cop`.
+4. Un datif et un adjectif avec *sum* : si l'adjectif exige le datif (*carus*, *similis*, *utilis*, *amicus*), l'adjectif est prédicat (rang 1). Sinon, si la phrase se rend par *habeo* avec l'adjectif épithète (*Samia mihi mater fuit* ⇒ *Samiam matrem habui*), c'est un datif de possession (rang 3). Dans le doute, l'adjectif est prédicat.
 
 **Fondements.** Pinkster (*Oxford Latin Syntax* I, § 4.91–4.97) distingue la copule, qui a pour arguments un sujet et un attribut (§ 4.92 ; liste des catégories qui peuvent être attribut au tableau 9.6, § 9.21), l'auxiliaire, qui couvre le parfait passif, le parfait des déponents, le futur périphrastique et la périphrase obligative (§ 4.93), *sum* existentiel (§ 4.94), *sum* avec un adverbe (§ 4.95), et les verbes copulatifs *fio* et *maneo* (§ 4.97). Il traite à part *sum* avec un lieu (§ 4.42) et *sum* avec un datif de possession (§ 4.26). UD impose que l'attribut soit la tête et que *sum* soit son dépendant `cop`. Il réserve `cop` à une seule copule par langue. Pour le lieu et le datif, la norme ne suit pas la distinction de sens de Pinkster, pour deux raisons. Les treebanks y mettent *sum* en `cop` dans leur grande majorité (lieu : ITTB 1 926 contre 183, PROIEL 410 contre 75, CIRCSE 10 contre 0, UDante 50 contre 0). Surtout, une proposition doit avoir le même arbre avec ou sans *sum* écrit (voir [Proposition sans verbe](sine-verbo.md)).
 
-**Par rapport à adnotationes-latinae.** La norme est la même. Elle précise seulement le test du participe et la liste des prédicats.
+L'ordre des candidats suit l'analyse de Pinkster. Ces emplois de *sum* sont distincts (§ 4.92, fin), et une proposition n'en réalise qu'un : quand deux candidats sont présents, l'un est argument, l'autre circonstant.
+
+- **Rang 1 avant rang 2.** Le lieu ne figure pas parmi les attributs du tableau 9.6 (§ 9.21), et un circonstant de lieu peut accompagner tout type de procès (§ 10.3). Pinkster range ainsi *Is apud scortum corruptelae est liberis* (Plaute, *As.* 867) parmi les datifs prédicatifs attributs (§ 9.34) : *apud scortum* y est circonstant. Les adverbes d'état (*ita*, *sic*, *palam*, *frustra*, *impune*, *praesto*) sont de vrais attributs (§ 9.36).
+- **Rang 2 avant les adverbes de comportement.** Dans *cum in conuiuio comiter et iucunde fuisses* (Cic. *Deiot.* 19), *sum* signifie « être quelque part » à cause d'*in conuiuio* (§ 4.95). Les adverbes tirés d'adjectifs qui décrivent un comportement y sont des circonstants de manière (§ 9.36).
+- **Rang 3 et test 4.** Pinkster range *Samia mihi mater fuit* (Térence, *Eun.* 106) et *sunt mihi bis septem praestanti corpore Nymphae* (Virgile, *Én.* 1.71) parmi les datifs de possession (§ 4.26) : l'adjectif et l'ablatif de qualité y qualifient le sujet. Il rapproche cette construction de *habeo* (§ 4.26), d'où le test.
+- **Complément de l'attribut.** La valence de l'ensemble formé par *sum* et l'attribut est celle de l'attribut (§ 4.92 : *dignus* avec l'ablatif). Le complément d'un adjectif en dépend donc.
+
+Pour un adverbe seul, Pinkster hésite : il fait de *bene fui* un emploi de *sum* à deux arguments (§ 4.95), mais tient plusieurs adverbes de ce type pour des circonstants de manière (§ 9.36). La norme garde l'adverbe prédicat quand il est seul (rang 4).
+
+**Par rapport à adnotationes-latinae.** La norme est la même. Elle précise seulement le test du participe, la liste des prédicats et leur ordre quand il y en a plusieurs.
 
 ## En bref
 
