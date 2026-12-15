@@ -28,6 +28,7 @@ Elle repose sur trois choses :
 | [Hors lexique](extra.md) | LE-1 à LE-8 | grec, abréviations, latin tardif, Du Cange |
 | [Lemmes traités dans l'article d'un autre](subordinata.md) | LD-1 à LD-9 | sous-lemmes des dictionnaires : adverbes, participes, substantivés, dérivés de noms propres |
 | [Désaccords entre treebanks](dissensus.md) | — | 726 formes tranchées |
+| [Correspondance avec LiLa](lila.md) | — | entrées du Vocabularium et nœuds de la *Lemma Bank* (table générée) |
 | [Lexique de référence](lexicon/index.md) | — | lemmes des treebanks, graphies, homonymes (tables générées) |
 
 ## Rapport avec les fiches
@@ -40,7 +41,7 @@ La fiche [Lemmes et traits](../phaenomena/lemmata.md) résume les règles LEM-1 
 .venv/bin/python scripts/lemmatisatio.py ../adnotationes-latinae/scripts/annotation
 ```
 
-Le script lit `lemmes.tsv`, `vedettes.tsv` et `renvois.tsv` d'adnotationes-latinae, la base du Du Cange (`~/Documents/dictionnaires/`, ou la variable `DUCANGE`), et les treebanks de `.cache/ud`.
+Le script lit `lemmes.tsv`, `vedettes.tsv` et `renvois.tsv` d'adnotationes-latinae, la base du Du Cange (`~/Documents/dictionnaires/`, ou la variable `DUCANGE`), et les treebanks de `.cache/ud`, ainsi que la *Lemma Bank* de LiLa et la correspondance Lewis & Short → LiLa du CIRCSE dans `.cache/lila` (`scripts/telecharger.sh`).
 
 ## Décisions du 11/12/2026
 

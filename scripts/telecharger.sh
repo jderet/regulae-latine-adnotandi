@@ -28,4 +28,12 @@ if [ ! -d "$CACHE/proiel" ]; then
       "https://raw.githubusercontent.com/proiel/proiel-treebank/$PROIEL_COMMIT/$f.xml"
   done
 fi
+# LiLa : Lemma Bank (dump SQL, CC BY-SA 4.0) et correspondance Lewis & Short → LiLa du CIRCSE (CC BY-NC-SA 4.0)
+LILA_COMMIT=1a1ee929e3bca85781582482b7c65ee86f62d568
+LEWISSHORT_COMMIT=04b4c99df8f109c33cb0dead0ecc742355991e2a
+mkdir -p "$CACHE/lila"
+[ -f "$CACHE/lila/lila_db.sql.gz" ] || curl -sSfL -o "$CACHE/lila/lila_db.sql.gz" \
+  "https://raw.githubusercontent.com/CIRCSE/LiLa_Lemma-Bank/$LILA_COMMIT/lila_db.sql.gz"
+[ -f "$CACHE/lila/LewisShort.tar.gz" ] || curl -sSfL -o "$CACHE/lila/LewisShort.tar.gz" \
+  "https://raw.githubusercontent.com/CIRCSE/LewisShort/$LEWISSHORT_COMMIT/LewisShort.tar.gz"
 echo "Données prêtes dans $CACHE"

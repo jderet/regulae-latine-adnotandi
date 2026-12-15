@@ -11,9 +11,13 @@ du Gaffiot et du Georges) et les six treebanks UD latins de .cache/ud, puis écr
   lemmatisatio-homonyma-X.fr.md      groupes d'homonymes du Vocabularium (une page par lettre)
   lemmatisatio-subordinata-*.fr.md   mots définis dans l'article d'un autre (chapitre LD)
   lemmatisatio-categoriae-*.fr.md    UPOS des connecteurs, particules et interrogatifs, et de ne selon l'emploi
+  lemmatisatio-lila.fr.md            correspondance des entrées du Vocabularium avec la Lemma Bank de LiLa
 
 Le chapitre LD ajoute une ligne pour le corpus du LASLA relié à LiLa, s'il est présent dans .cache/lasla
 (ou la variable LASLA) : fichiers conllup/*.conllup de https://zenodo.org/records/8370759 (CC BY-NC-SA).
+
+La correspondance avec LiLa demande .cache/lila (scripts/telecharger.sh) ; la table complète y est écrite
+(vocabularium-lila.tsv), hors dépôt, parce qu'elle dérive de la correspondance du CIRCSE (CC BY-NC-SA).
 
 La résolution suit la procédure de docs/lemmatisatio/principia.fr.md (LX-1 à LX-8).
 
@@ -529,6 +533,290 @@ def participia(V, lasla):
     print("participes-adjectifs", len(lignes), "ADJ par défaut", n_a)
 
 
+# --- Correspondance avec LiLa (docs/lemmatisatio/lila.fr.md) ----------------------------------------------------
+LILA = os.environ.get("LILA") or os.path.join(RACINE, ".cache", "lila")
+# Lemma Bank (lila_db.sql.gz, CC BY-SA 4.0) et correspondance L&S → LiLa du CIRCSE (LewisShort.tar.gz,
+# CC BY-NC-SA 4.0), téléchargées par scripts/telecharger.sh. La table complète reste dans .cache/lila.
+
+
+def lignes_sql(chemin, tables):
+    """(table, tuple) des INSERT d'un dump MariaDB gzippé, pour les tables demandées."""
+    import gzip
+    prefixes = {t: f"INSERT INTO `{t}` VALUES " for t in tables}
+    with gzip.open(chemin, "rt", encoding="utf8") as f:
+        for ligne in f:
+            for t, p in prefixes.items():
+                if ligne.startswith(p):
+                    for r in tuples_sql(ligne[len(p):]):
+                        yield t, r
+
+
+def tuples_sql(s):
+    i, n = 0, len(s)
+    while i < n:
+        if s[i] != "(":
+            i += 1
+            continue
+        i += 1
+        row = []
+        while True:
+            if s[i] == "'":
+                j, buf = i + 1, []
+                while True:
+                    c = s[j]
+                    if c == "\\":
+                        buf.append(s[j + 1])
+                        j += 2
+                    elif c == "'" and s[j + 1] == "'":
+                        buf.append("'")
+                        j += 2
+                    elif c == "'":
+                        break
+                    else:
+                        buf.append(c)
+                        j += 1
+                row.append("".join(buf))
+                i = j + 1
+            else:
+                j = i
+                while s[j] not in ",)":
+                    j += 1
+                v = s[i:j]
+                row.append(None if v == "NULL" else v)
+                i = j
+            if s[i] == ",":
+                i += 1
+                continue
+            i += 1
+            yield tuple(row)
+            break
+
+
+class LemmaBank:
+    """Lemmes et hypolemmes de LiLa, indexés par clé de graphie."""
+    TYPE_UPOS = {"POS_ADV": "ADV", "COMP_ADV": "ADV", "SUP_ADV": "ADV", "PRON": "PRON"}
+
+    def __init__(self, chemin):
+        self.L, self.H, self.depr = {}, {}, {}
+        wr_l, wr_h = collections.defaultdict(set), collections.defaultdict(set)
+        self.lemme_de = collections.defaultdict(set)      # hypolemme -> lemmes (lila:isHypolemma)
+        for t, r in lignes_sql(chemin, ["lemma", "ipolemma", "lemma_wr", "ipolemma_wr", "lemma_ipolemma",
+                                        "deprecatedLemma"]):
+            if t == "lemma":
+                self.L[r[0]] = dict(fl=r[1] or "", gen=r[2] or "", label=r[5], upos=r[7])
+            elif t == "ipolemma":
+                self.H[r[0]] = dict(label=r[1], type=r[2], upos=self.TYPE_UPOS.get(r[2], "ADJ"))
+            elif t == "lemma_wr":
+                wr_l[r[0]].add(r[1])
+            elif t == "ipolemma_wr":
+                wr_h[r[0]].add(r[1])
+            elif t == "lemma_ipolemma":
+                self.lemme_de[r[1]].add(r[0])
+            else:
+                self.depr[r[0]] = (r[9], r[10])          # lemme déprécié -> (byLemma, byHypolemma)
+        self.par_cle = collections.defaultdict(set)
+        for i, d in self.L.items():
+            for w in wr_l[i] | {d["label"]}:
+                self.par_cle[cle(w)].add("lemma/" + i)
+        for i, d in self.H.items():
+            for w in wr_h[i] | {d["label"]}:
+                self.par_cle[cle(w)].add("hypolemma/" + i)
+
+    def noeud(self, n):
+        g, i = n.split("/")
+        return self.L[i] if g == "lemma" else self.H[i]
+
+    def actuel(self, i):
+        """Nœud actuel d'un identifiant de lemme de 2023 (un lemme déprécié renvoie à son remplaçant)."""
+        if i in self.L:
+            return "lemma/" + i
+        bl, bh = self.depr.get(i, (None, None))
+        return "lemma/" + bl if bl else ("hypolemma/" + bh if bh else None)
+
+    def decrire(self, n):
+        d = self.noeud(n)
+        return f"{n} *{d['label']}* {d['upos']}" + (f" {d['fl']}" if d.get("fl") else "")
+
+
+def ls_vers_lila(archive):
+    """Article du Lewis & Short → premier lemme LiLa de sa forme canonique (correspondance du CIRCSE)."""
+    import json
+    import tarfile
+    chemin = os.path.join(os.path.dirname(archive), "ls-lila.json")
+    if os.path.exists(chemin) and os.path.getmtime(chemin) >= os.path.getmtime(archive):
+        return json.load(open(chemin))
+    with tarfile.open(archive) as t:
+        membre = next(m for m in t.getmembers() if m.name.endswith(".ttl") and "Lexicon" not in m.name)
+        texte = t.extractfile(membre).read().decode("utf-8")
+    out = {}
+    for bloc in texte.split("\n\n"):
+        m = re.match(r"\s*ls_lexical_entry:(n\d+)\b", bloc)
+        if m:
+            lemmes = re.findall(r"canonicalForm\s+<http://lila-erc\.eu/data/id/lemma/(\d+)>", bloc)
+            if lemmes:
+                out[m.group(1)] = lemmes[0]
+    json.dump(out, open(chemin, "w"))
+    return out
+
+
+LILA_COMPAT = {"ADJ": {"ADJ", "DET"}, "PRON": {"PRON", "DET"}, "ADV": {"ADV", "PART"}}  # le Vocabularium n'a ni DET ni PART
+LILA_GENRE = {"Masc": "m", "Fem": "f", "Neut": "n"}
+LILA_CONJ = {"1": "v1", "2": "v2", "3": "v3", "4": "v4", "3m": "v5", "irr": "v6"}
+LILA_CLASSES = [
+    ("lemme", "un seul lemme LiLa de même graphie et de même catégorie"),
+    ("flexion", "plusieurs lemmes, un seul de même flexion (déclinaison, genre, conjugaison)"),
+    ("circse", "plusieurs lemmes, départagés par la correspondance Lewis & Short → LiLa du CIRCSE"),
+    ("elimination", "plusieurs lemmes, départagés par élimination (l'homonyme a pris l'autre nœud)"),
+    ("hypolemme", "pas de lemme, mais un hypolemme de même catégorie (LD-8)"),
+    ("categorie", "même graphie, mais dans une autre catégorie seulement"),
+    ("ambigu", "plusieurs lemmes que rien ne départage"),
+    ("absent", "aucun nœud de même graphie"),
+]
+
+
+def lila_morpho(e, d):
+    """La flexion de l'entrée e est-elle celle du lemme LiLa d ? (None : rien à comparer)"""
+    fl, ok = d["fl"], []
+    if e["upos"] in ("NOUN", "PROPN") and e["decl"]:
+        ok.append(fl.startswith("n" + e["decl"]))
+    if e["upos"] in ("NOUN", "PROPN") and e["genre"] in LILA_GENRE and d["gen"] in ("m", "f", "n"):
+        ok.append(LILA_GENRE[e["genre"]] == d["gen"])
+    if e["upos"] == "ADJ" and e["decl"] in ("1", "2"):
+        ok.append(fl.startswith("n6" if e["decl"] == "1" else "n7"))
+    if e["upos"] == "VERB" and e["conj"] in LILA_CONJ:
+        ok.append(fl.startswith(LILA_CONJ[e["conj"]]))
+    return all(ok) if ok else None
+
+
+def lila(V, lasla):
+    """Apparie chaque entrée « lemme » du Vocabularium avec un nœud de la Lemma Bank de LiLa."""
+    sql, archive = os.path.join(LILA, "lila_db.sql.gz"), os.path.join(LILA, "LewisShort.tar.gz")
+    if not (os.path.exists(sql) and os.path.exists(archive)):
+        print("LiLa absent de", LILA, ": lancer scripts/telecharger.sh")
+        return
+
+    def nb(n):
+        return f"{n:,}".replace(",", " ")
+    B = LemmaBank(sql)
+    ls = ls_vers_lila(archive)
+    articles = collections.defaultdict(list)    # entrée -> articles entiers du L&S dont la vedette est le mot
+    with open(os.path.join(VOC, "vedettes.tsv"), encoding="utf8") as f:
+        lignes = [l for l in f if not l.startswith("#")]
+    for r in csv.DictReader(lignes, delimiter="\t"):
+        if r["dico"] == "ls" and r["id"] in V.L and "." not in r["unite"] and \
+                (r["role"] == "principale" or r["type"] == "doublon") and cle(r["vedette"]) == cle(V.L[r["id"]]["lemme"]):
+            articles[r["id"]].append(r["unite"])
+
+    res = {}        # entrée -> [classe, nœuds candidats, nœud retenu, nœud du CIRCSE]
+    for i, e in V.L.items():
+        if e["entree"] != "lemme":
+            continue
+        cands = B.par_cle.get(cle(e["lemme"]), set())
+        ups = {u for u in e["upos"].split(",") if u}
+        compat = set().union(*(LILA_COMPAT.get(u, {u}) for u in ups)) if ups else None
+        ok = sorted(n for n in cands if compat is None or B.noeud(n)["upos"] in compat)
+        lem = [n for n in ok if n.startswith("lemma/")]
+        hyp = [n for n in ok if n.startswith("hypolemma/")]
+        circ = next((c for c in (B.actuel(ls[a]) for a in articles[i] if a in ls) if c), None)
+        if not cands:
+            res[i] = ["absent", [], None, circ]
+        elif len(lem) == 1:
+            res[i] = ["lemme", lem, lem[0], circ]
+        elif lem:
+            bons = [n for n in lem if lila_morpho(e, B.noeud(n)) is not False]
+            if len(bons) == 1:
+                res[i] = ["flexion", lem, bons[0], circ]
+            elif circ in (bons or lem) and "," not in e["upos"]:
+                res[i] = ["circse", lem, circ, circ]
+            else:
+                res[i] = ["ambigu", bons or lem, None, circ]
+        elif hyp:
+            res[i] = ["hypolemme", hyp, hyp[0] if len(hyp) == 1 else None, circ]
+        else:
+            res[i] = ["categorie", sorted(cands), None, circ]
+    # Élimination : dans un groupe d'homonymes (même clé, même UPOS), la seule entrée ambiguë reçoit le seul
+    # candidat qu'aucune autre entrée du groupe n'a pris.
+    groupes = collections.defaultdict(list)
+    for i in res:
+        groupes[(cle(V.L[i]["lemme"]), V.L[i]["upos"])].append(i)
+    for g in groupes.values():
+        reste = [i for i in g if res[i][0] == "ambigu"]
+        pris = {res[i][2] for i in g if res[i][2]}
+        if len(reste) == 1 and pris:
+            libres = [n for n in res[reste[0]][1] if n not in pris]
+            if len(libres) == 1:
+                res[reste[0]][0], res[reste[0]][2] = "elimination", libres[0]
+
+    # Pondération par l'usage du LASLA : (clé du lemme, UPOS) → entrées de même clé et de même UPOS.
+    par_cle = collections.defaultdict(list)
+    for i in res:
+        for u in V.L[i]["upos"].split(","):
+            par_cle[(cle(V.L[i]["lemme"]), u)].append(i)
+    poids, couvert, total = collections.Counter(), 0, 0
+    proches = {"AUX": ["VERB"], "DET": ["ADJ", "PRON"], "PART": ["ADV"], "CCONJ": ["CCONJ", "ADV"],
+               "SCONJ": ["SCONJ", "ADV"]}
+    freq = collections.Counter()
+    for (forme, upos, lemme), n in (lasla or {}).items():
+        freq[(cle(lemme), upos)] += n
+    for (k, u), n in freq.items():
+        total += n
+        ids = next((par_cle[(k, p)] for p in proches.get(u, [u]) if par_cle.get((k, p))), [])
+        if ids:
+            couvert += n
+            for i in ids:
+                poids[i] += n / len(ids)
+
+    with open(os.path.join(LILA, "vocabularium-lila.tsv"), "w", encoding="utf8") as f:
+        f.write("id\tlemme\tupos\tclasse\tnoeud\tcandidats\tcircse\tlemme_de_l_hypolemme\n")
+        for i, (c, cands, n, circ) in res.items():
+            sup = " ".join(sorted("lemma/" + x for x in B.lemme_de.get(n.split("/")[1], ()))) \
+                if n and n.startswith("hypolemma/") else ""
+            f.write(f"{i}\t{V.L[i]['lemme']}\t{V.L[i]['upos']}\t{c}\t{n or ''}\t{' '.join(cands)}\t{circ or ''}\t{sup}\n")
+
+    par_classe = collections.Counter(c for c, *_ in res.values())
+    pond = collections.Counter()
+    for i, (c, *_ ) in res.items():
+        pond[c] += poids[i]
+    out = [f"{nb(len(B.L))} lemmes et {nb(len(B.H))} hypolemmes dans la Lemma Bank ; {nb(len(res))} entrées "
+           f"de type `lemme` dans le Vocabularium.", ""]
+    if couvert:
+        out += [f"Pondération : {nb(total)} mots du LASLA, dont {nb(couvert)} ({100*couvert/total:.1f} %) ont pour "
+                "lemme une entrée du Vocabularium de même graphie et de même catégorie.", ""]
+    out += ["| Classe | Définition | Entrées | Part | Mots du LASLA |", "|---|---|---:|---:|---:|"]
+    for c, d in LILA_CLASSES:
+        p = f"{100*pond[c]/couvert:.1f} %" if couvert else "—"
+        out.append(f"| {c} | {d} | {nb(par_classe[c])} | {100*par_classe[c]/len(res):.1f} % | {p} |")
+    # Contrôle : là où l'appariement par graphie a déjà tranché, la correspondance du CIRCSE dit-elle la même chose ?
+    ctrl = [(n, circ) for c, _, n, circ in res.values() if c in ("lemme", "flexion") and circ]
+    accord = sum(1 for n, circ in ctrl if n == circ)
+    out += ["", f"Contrôle : là où la graphie et la flexion suffisent et où le CIRCSE relie l'article du Lewis & Short, "
+            f"les deux méthodes donnent le même lemme dans {nb(accord)} cas sur {nb(len(ctrl))} "
+            f"({100*accord/len(ctrl):.1f} %)."]
+    types = collections.Counter(B.noeud(n)["type"] for c, _, n, _ in res.values() if c == "hypolemme" and n)
+    out += ["", "Hypolemmes par type : " + ", ".join(f"`{t}` {nb(v)}" for t, v in types.most_common()) + "."]
+    cats = collections.Counter((V.L[i]["upos"], ",".join(sorted({B.noeud(n)["upos"] for n in r[1]})))
+                               for i, r in res.items() if r[0] == "categorie")
+    out += ["", "Catégories divergentes (Vocabularium → LiLa) : " +
+            ", ".join(f"{a} → {b} {nb(v)}" for (a, b), v in cats.most_common(8)) + "."]
+    amb = sorted((i for i, r in res.items() if r[0] == "ambigu"), key=lambda i: (-poids[i], cle(V.L[i]["lemme"])))
+    out += ["", "### Entrées ambiguës", "",
+            f"{nb(len(amb))} entrées, de la plus fréquente dans le LASLA à la moins fréquente.", "",
+            "| Entrée | Lemme | UPOS | Mots du LASLA | Candidats LiLa |", "|---|---|---|---:|---|"]
+    for i in amb:
+        out.append(f"| `{i}` | *{V.L[i]['lemme']}* | {V.L[i]['upos']} | {nb(round(poids[i]))} | "
+                   + "<br>".join(B.decrire(n) for n in res[i][1]) + " |")
+    abs_circ = [i for i, r in res.items() if r[0] == "absent" and r[3]]
+    out += ["", "### Entrées absentes que le CIRCSE relie à LiLa", "",
+            f"{nb(len(abs_circ))} entrées n'ont aucun nœud de même graphie, mais l'article du Lewis & Short qui "
+            "porte leur vedette est relié à un lemme LiLa. Ce sont des formes fléchies prises pour des lemmes "
+            "(*abambulantes* pour *abambulo*), des variantes de graphie, ou des erreurs de la correspondance.", "",
+            "| Entrée | Lemme | UPOS | Lemme LiLa du CIRCSE |", "|---|---|---|---|"]
+    for i in sorted(abs_circ, key=lambda i: cle(V.L[i]["lemme"])):
+        out.append(f"| `{i}` | *{V.L[i]['lemme']}* | {V.L[i]['upos']} | {B.decrire(res[i][3])} |")
+    ecrire("lemmatisatio-lila.fr.md", "\n".join(out))
+    print("LiLa :", dict(par_classe), f"contrôle {accord}/{len(ctrl)}")
+
+
 def echapper(s):
     return s.replace("|", "\\|")
 
@@ -715,9 +1003,12 @@ def main():
         ecrire(f"lemmatisatio-homonyma-{L}.fr.md", f"{len(rows)} lemmes.\n\n" + "\n".join(out + [r[3] for r in rows]))
 
     # 7. Lemmes traités dans l'article d'un autre (sous-lemmes du Lewis & Short).
-    subordinata(V, data, tbs, cache)
+    lasla = subordinata(V, data, tbs, cache)
 
-    # 8. Catégorie des mots invariables (docs/lemmatisatio/categoriae.fr.md).
+    # 8. Correspondance avec la Lemma Bank de LiLa (docs/lemmatisatio/lila.fr.md).
+    lila(V, lasla)
+
+    # 9. Catégorie des mots invariables (docs/lemmatisatio/categoriae.fr.md).
     categoriae(tbs)
 
     print(f"Du Cange : {DC.n} vedettes")
@@ -874,6 +1165,7 @@ def subordinata(V, data, tbs, cache):
         out.append(f"| {tb} | {nb(m['mots'])} | {nb(m['sub'])} ({100*m['sub']/m['mots']:.1f} %) | {nb(m['sub_tete'])} | "
                    f"{nb(m['adv_propre'])} | {nb(m['adv_base'])} | {nb(m['part_verbe'])} | {nb(m['part_propre'])} |")
     ecrire("lemmatisatio-subordinata-treebanks.fr.md", "\n".join(out))
+    return lasla
 
 
 # Catégorie des mots invariables : lemmes suivis, dans l'ordre des tableaux de docs/lemmatisatio/categoriae.fr.md.
