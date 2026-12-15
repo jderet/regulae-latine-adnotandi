@@ -37,7 +37,7 @@
 **Tests.**
 
 1. Emphasis or degree? If the particle can be removed without changing what is asserted, and it only marks a constituent as added, excluded or highlighted, it is FOC-1. If it answers "how much?" or "to what extent?", it is a degree adverb (`advmod`).
-2. Coordinating or focusing *et*? If there is no conjunct with the same function before *et*, *et* is focusing ("also", "even"): FOC-1.
+2. Coordinating or focusing *et*? If there is no conjunct with the same function before *et*, *et* is focusing ("also", "even"): FOC-1. The first member of a pair (*et… et*, *uel… uel*) remains a coordinator ([CO-2](coordinatio.md#rule)): the conjunct it opens precedes the other one.
 3. Emphasizing particle or clause adverb? Pinkster's formal criteria (§ 22.20): an emphasizing particle cannot be coordinated with a similar word (*et*, *-que*, *sed*), cannot be followed by *quidem*, and does not open the sentence. A word free of these restrictions, or one that bears on the whole clause as a degree adverb (*in primis* "particularly", *maxime*), is `advmod` (FOC-4).
 
 **Grounds.**

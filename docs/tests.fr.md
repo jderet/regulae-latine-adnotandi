@@ -8,21 +8,21 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 |---|---:|---:|---:|
 | [Principes de décision](#principes-de-decision) | 9 | 19 | 19 |
 | [Ambiguïté du texte : arbres alternatifs](#ambiguite-du-texte-arbres-alternatifs) | 7 | 12 | 40 |
-| [Copule : *sum*](#copule-sum) | 4 | 27 | 49 |
+| [Copule : *sum*](#copule-sum) | 4 | 28 | 50 |
 | [Ablatif absolu](#ablatif-absolu) | 5 | 13 | 25 |
 | [Proposition infinitive](#proposition-infinitive) | 5 | 18 | 30 |
 | [Gérondif et adjectif verbal](#gerondif-et-adjectif-verbal) | 5 | 11 | 26 |
 | [Coordination par *-que*](#coordination-par-que) | 9 | 24 | 46 |
 | [Proposition sans verbe](#proposition-sans-verbe) | 3 | 8 | 13 |
 | [Ellipse du verbe](#ellipse-du-verbe) | 4 | 12 | 23 |
-| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 5 | 17 | 17 |
-| [Participe](#participe) | 5 | 10 | 13 |
+| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 5 | 18 | 18 |
+| [Participe](#participe) | 5 | 11 | 16 |
 | [Proposition relative](#proposition-relative) | 5 | 15 | 22 |
 | [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 3 | 11 | 14 |
 | [Adjectif prédicatif](#adjectif-predicatif) | 3 | 11 | 11 |
 | [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 10 | 10 |
 | [Génitif possessif : *eius*, *illius*](#genitif-possessif-eius-illius) | 4 | 10 | 11 |
-| [Complément d'agent](#complement-dagent) | 4 | 9 | 10 |
+| [Complément d'agent](#complement-dagent) | 4 | 10 | 11 |
 | [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 6 | 13 | 21 |
 | [Attribut de l'objet](#attribut-de-lobjet) | 5 | 13 | 21 |
 | [Lieu et temps](#lieu-et-temps) | 6 | 26 | 29 |
@@ -37,14 +37,14 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Vocatif et interjections](#vocatif-et-interjections) | 6 | 15 | 20 |
 | [Nombres](#nombres) | 7 | 15 | 21 |
 | [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 15 | 25 |
-| [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 7 | 20 | 26 |
+| [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 7 | 21 | 27 |
 | [Double accusatif](#double-accusatif) | 6 | 12 | 22 |
 | [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 13 | 19 |
 | [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 17 | 38 |
 | [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 26 | 35 |
 | [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 17 | 30 |
 | [Supin](#supin) | 5 | 9 | 17 |
-| [Adverbes focalisants](#adverbes-focalisants) | 5 | 16 | 31 |
+| [Adverbes focalisants](#adverbes-focalisants) | 5 | 17 | 32 |
 | [Lemmes et traits morphologiques](#lemmes-et-traits-morphologiques) | 9 | 27 | 35 |
 | [Propositions compléments de nom et d'adjectif](#propositions-complements-de-nom-et-dadjectif) | 5 | 11 | 13 |
 | [Souhaits, injonctions et voix moyenne](#souhaits-injonctions-et-voix-moyenne) | 6 | 15 | 18 |
@@ -63,9 +63,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **723** | **1428** |
+| **Total** | **371** | **726** | **1436** |
 
-Les phrases comptent les 718 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 721 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -379,6 +379,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *mihi* : tête *carus*, `obl:arg`
     - *carus* : racine
     - *datif exigé par l'adjectif : l'adjectif est le prédicat, le datif obl:arg*
+- `obq-03b` *mihi domus Romae est*
+    - *Romae* : racine, `PROPN`
+    - *datif de possession avec un lieu : le lieu est prédicat, le datif obl*
 - `det-01h` *cuique homini aliqua uirtus est*
     - *homini* : racine
     - *quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
@@ -755,7 +758,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `co-02c` *et Caesar et Pompeius uenerunt*
     - *et* : tête *Caesar*, `cc`
     - *et* : tête *Pompeius*, `cc`
-    - *et… et : chaque conjonction dépend de son propre conjoint, la première comprise*
+    - *et… et : chaque conjonction dépend de son propre conjoint, la première comprise ; la première n'est pas focalisante (FOC, test 2)*
 - `co-02d` *nec uenit nec scripsit*
     - *nec* : tête *uenit*, `cc`
     - *nec… nec : chaque nec est cc de son conjoint ; nec n'est pas découpé, lemme neque*
@@ -1045,6 +1048,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `obq-03` *non scholae sed uitae discimus*
     - *scholae* : tête *discimus*, `obl`
     - *datif d'intérêt : obl ; négation locale sur le constituant*
+- `obq-03b` *mihi domus Romae est*
+    - *mihi* : tête *Romae*, `obl`
+    - *datif de possession avec un lieu : le lieu est prédicat, le datif obl*
 
 #### OBQ-4
 
@@ -1085,6 +1091,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `ptc-01` *res gestae memorabiles sunt*
     - *gestae* : tête *res*, `acl`
     - *participe épithète : acl du nom, jamais amod ; VERB sous le lemme du verbe*
+- `ptc-05` *uir doctus*
+    - *doctus* : tête *uir*, `amod`, `ADJ`
+    - *participe lexicalisé à article d'adjectif, employé dans ce sens : ADJ sous son propre lemme*
 - `ptc-01b` *mulier flens abiit*
     - *flens* : tête *mulier*, `acl`, `VERB`
     - *participe présent épithète : acl, jamais amod*
@@ -1115,6 +1124,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *occisus* : tête *uidebatur*, `nsubj`
     - *dictator* : tête *occisus*, `nsubj:pass`
     - *participe dominant en fonction de sujet*
+- `ptc-03c` *post Christum natum scripsit*
+    - *Christum* : tête *natum*, `nsubj`
+    - *natum* : tête *scripsit*
+    - *participe dominant déponent : le nom est nsubj, non nsubj:pass*
 
 #### PTC-4
 
@@ -1464,6 +1477,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `ag-02` *mihi consilium captum est*
     - *mihi* : tête *captum*, `obl:agent`
     - *datif d'agent avec le parfait passif*
+- `imp-05d` *mihi deliberatum est*
+    - *mihi* : tête *deliberatum*, `obl:agent`
+    - *passif impersonnel avec datif d'agent : obl:agent, non obl:arg*
 
 #### AG-3
 
@@ -3162,6 +3178,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `imp-05b` *in urbem itur*
     - *itur* : racine
     - *passif impersonnel à forme simple*
+- `imp-05d` *mihi deliberatum est*
+    - *mihi* : tête *deliberatum*, `obl:agent`
+    - *passif impersonnel avec datif d'agent : obl:agent, non obl:arg*
 - `imp-05c` *mihi persuasum est*
     - *mihi* : tête *persuasum*, `obl:arg`
     - *mihi persuasum est : le datif obl:arg*
@@ -3799,6 +3818,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [FOC-1](phaenomena/focus.md#regle) : Les particules d'emphase sont `advmod:emph` et dépendent du mot qui est leur portée.
 
+- `co-02c` *et Caesar et Pompeius uenerunt*
+    - *et* : `cc`, `CCONJ`
+    - *et… et : chaque conjonction dépend de son propre conjoint, la première comprise ; la première n'est pas focalisante (FOC, test 2)*
 - `foc-01` *etiam pueri uenerunt*
     - *etiam* : `advmod:emph`
     - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1)*

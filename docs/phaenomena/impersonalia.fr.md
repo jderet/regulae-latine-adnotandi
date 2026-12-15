@@ -17,7 +17,7 @@
 
     **IMP-4.** *interest* et *refert* : la personne intéressée, au génitif (*aratoris interest*), ou le possessif à l'ablatif féminin (*mea*, *tua*, *sua*), est `obl:arg`, le possessif restant `DET`. La chose qui importe est `csubj` (proposition) ou `nsubj` (pronom neutre).
 
-    **IMP-5.** Passif impersonnel (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*) : le participe est la tête, *est* est `aux:pass`, et il n'y a pas de sujet. Une proposition qui dépend du verbe (*dictum est quod…*, *persuasum est ut…*) est `csubj:pass`. Le datif est `obl:arg` ([OBQ-1](obliqui.md#regle)).
+    **IMP-5.** Passif impersonnel (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*) : le participe est la tête, *est* est `aux:pass`, et il n'y a pas de sujet. Une proposition qui dépend du verbe (*dictum est quod…*, *persuasum est ut…*) est `csubj:pass`. Le datif exigé par le verbe est `obl:arg` ([OBQ-1](obliqui.md#regle) : *mihi persuasum est*). Le datif d'agent est `obl:agent` ([AG-2](agens.md#regle) : *mihi deliberatum est*), et le datif libre `obl` ([OBQ-3](obliqui.md#regle)).
 
     **IMP-6.** Les verbes météorologiques (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) n'ont pas de sujet. On n'ajoute jamais de sujet explétif, et la relation `expl` n'est pas employée en latin.
 

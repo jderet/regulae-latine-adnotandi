@@ -10,8 +10,8 @@ EXERCITIA.part({
       lecon: `Trois emplois du participe accordé :
 
 - **épithète** (*res gestae*) : \`acl\` du nom (PTC-1, partie 7) ;
-- **apposé** (prédicatif) : il dit l'état ou l'action de son référent **pendant l'action principale** ; il dépend du **verbe principal** en \`advcl:pred\` (PTC-2). Test : on peut le remplacer par « alors que / après que / parce qu'il… ». Dans le doute, pour un participe accordé au sujet ou à l'objet, on choisit PTC-2 ;
-- **dominant** : il porte le sens principal (*occisus dictator* « le meurtre du dictateur ») ; il est la **tête** du groupe, le nom est son sujet (\`nsubj:pass\`), et le groupe prend la relation qu'aurait eue le nom (PTC-3).
+- **apposé** (prédicatif) : il dit l'état ou l'action de son référent **pendant l'action principale** ; il dépend du **verbe principal** en \`advcl:pred\` (PTC-2). Test : on peut le remplacer par « alors que / après que / parce qu'il… ». Dans le doute, pour un participe accordé à un argument du verbe principal (sujet, objet, datif…) ou à un sujet non exprimé, on choisit PTC-2 ;
+- **dominant** : il porte le sens principal (*occisus dictator* « le meurtre du dictateur ») ; il est la **tête** du groupe, le nom est son sujet (\`nsubj:pass\` si le participe est passif, \`nsubj\` s'il est actif ou déponent : *post Christum natum*), et le groupe prend la relation qu'aurait eue le nom (PTC-3). On le reconnaît en premier : il se traduit par un nom d'action.
 
 Le participe garde ses compléments verbaux (objet, agent…).`,
       ex: [

@@ -23,7 +23,7 @@
     3. otherwise, a possessive dative. An adjective or ablative of quality describing the subject is an attribute of the subject: *Samia mihi mater fuit* "I had a Samian mother": *mihi* is the head, *mater* `nsubj`, *Samia* `amod` of *mater*;
     4. otherwise, an adverb of manner (*bene est*).
 
-    A candidate that depends on another one is not the predicate: a genitive or ablative complementing a noun (*uir magni ingenii est*: *uir* is the head), a dative required by an adjective. Between an agreeing adjective (or adjectival participle) and noun, the adjective is the predicate. Between two nouns in the nominative, the subject is the definite one (proper name, pronoun, noun with a determiner); failing that, the first of the two is the predicate (as in [SV](sine-verbo.md#rule), test 2).
+    A possessive dative that is not the predicate is `obl` of the predicate ([OBQ-3](obliqui.md#rule)). A candidate that depends on another one is not the predicate: a genitive or ablative complementing a noun (*uir magni ingenii est*: *uir* is the head), a dative required by an adjective. Between an agreeing adjective (or adjectival participle) and noun, the adjective is the predicate. Between two nouns in the nominative, the subject is the definite one (proper name, pronoun, noun with a determiner); failing that, the first of the two is the predicate (as in [SV](sine-verbo.md#rule), test 2).
 
     **COP-2.** *sum* is the head (still `AUX`) only when it has no predicate at all. This is the existential use: *fuit olim senex*, *est deus*, *sunt qui dicant*. A time adjunct (*olim*) does not count as a predicate.
 

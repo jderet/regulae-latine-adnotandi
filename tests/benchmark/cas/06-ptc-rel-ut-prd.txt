@@ -41,16 +41,23 @@ pulcherrimum pulcher ADJ 5 amod Degree=Sup @LJ-3:L @LEM-4:L
 uidebatur video VERB 0 root Voice=Pass
 facinus facinus NOUN 4 xcomp
 
+§ ptc-03c PTC-3 PRE-7
+# note = participe dominant déponent : le nom est nsubj, non nsubj:pass
+post post ADP 3 case
+Christum Christus PROPN 3 nsubj @PTC-3
+natum nascor VERB 4 obl:tmod VerbForm=Part|Voice=Pass @PTC-3:H
+scripsit scribo VERB 0 root
+
 § ptc-04 PTC-4 SUB-2
 # note = participe substantivé : relation de sa fonction, VERB sous le lemme du verbe
 amantes amo VERB 2 nsubj VerbForm=Part @PTC-4 @SUB-2:ULHD
 amentes amens ADJ 0 root
 sunt sum AUX 2 cop
 
-§ ptc-05 PTC-5 LJ-5
+§ ptc-05 PTC-5 LJ-5 PTC-1
 # note = participe lexicalisé à article d'adjectif, employé dans ce sens : ADJ sous son propre lemme
 uir vir NOUN 0 root
-doctus doctus ADJ 1 amod @PTC-5:UL @LJ-5:UL
+doctus doctus ADJ 1 amod @PTC-5:UL @LJ-5:UL @PTC-1:HDU
 
 § rel-01a REL-1 REL-3
 # note = relative à antécédent : acl:relcl ; le relatif garde sa fonction

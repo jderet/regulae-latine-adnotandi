@@ -13,7 +13,7 @@
 
     **OBQ-2.** The dative recipient of three-place verbs (*do*, *dico*, *mitto*, *promitto*, *ostendo*) is `obl:arg`. `iobj` is not used for Latin.
 
-    **OBQ-3.** A free dative (interest, ethical, judgement) is `obl`. The possessive dative with *sum* is the predicate ([COP-1](copula.md#rule)).
+    **OBQ-3.** A free dative (interest, ethical, judgement) is `obl`. The possessive dative with *sum* is the predicate ([COP-1](copula.md#rule)), unless a subject complement or a place is present: it is then `obl` of that predicate (*mihi domus Romae est*: *Romae* is the head, *mihi* `obl`).
 
     **OBQ-4.** The complement that a two-place adjective requires is also `obl:arg`: *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*. The genitive of quantity (*satis pecuniae*) is `nmod`.
 

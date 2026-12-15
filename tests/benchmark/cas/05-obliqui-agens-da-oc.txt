@@ -39,6 +39,13 @@ sed sed CCONJ 4 cc
 uitae vita NOUN 2 conj
 discimus disco VERB 0 root
 
+§ obq-03b OBQ-3 COP-1 LT-6
+# note = datif de possession avec un lieu : le lieu est prédicat, le datif obl
+mihi ego PRON 3 obl Case=Dat @OBQ-3
+domus domus NOUN 3 nsubj
+Romae Roma PROPN 0 root Case=Loc @COP-1:HDU
+est sum AUX 3 cop
+
 § obq-04a OBQ-4
 # note = complément exigé par un adjectif : obl:arg
 dignus dignus ADJ 0 root

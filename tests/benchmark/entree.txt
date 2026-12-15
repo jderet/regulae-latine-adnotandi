@@ -105,6 +105,7 @@ obq-01d	exercitui praeest
 obq-01e	librum legit
 obq-02	patri librum dat
 obq-03	non scholae sed uitae discimus
+obq-03b	mihi domus Romae est
 obq-04a	dignus laude est
 obq-04b	plena timoris erat
 obq-04c	filius similis patri est
@@ -141,6 +142,7 @@ ptc-02b	comminatus eiecit
 ptc-02c	hostem fugientem cepit
 ptc-03a	de urbe capta narrat
 ptc-03b	occisus dictator pulcherrimum uidebatur facinus
+ptc-03c	post Christum natum scripsit
 ptc-04	amantes amentes sunt
 ptc-05	uir doctus
 rel-01a	liber quem legi bonus est
@@ -410,6 +412,7 @@ imp-04a	mea interest te uenire
 imp-04b	aratoris interest
 imp-05	pugnatum est acriter
 imp-05b	in urbem itur
+imp-05d	mihi deliberatum est
 imp-05c	mihi persuasum est
 imp-06	pluit
 imp-07a	se torquet

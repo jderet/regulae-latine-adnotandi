@@ -21,9 +21,9 @@ uirum vir NOUN 1 conj
 ~que que CCONJ 2 cc @CO-2 @CO-3:S
 cano cano VERB 0 root
 
-§ co-02c CO-2
-# note = et… et : chaque conjonction dépend de son propre conjoint, la première comprise
-et et CCONJ 2 cc @CO-2
+§ co-02c CO-2 FOC-1
+# note = et… et : chaque conjonction dépend de son propre conjoint, la première comprise ; la première n'est pas focalisante (FOC, test 2)
+et et CCONJ 2 cc @CO-2 @FOC-1:DU
 Caesar Caesar PROPN 5 nsubj
 et et CCONJ 4 cc @CO-2
 Pompeius Pompejus PROPN 2 conj

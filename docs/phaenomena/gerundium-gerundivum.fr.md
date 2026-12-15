@@ -7,7 +7,7 @@
 !!! abstract "Norme"
     **GER-1.** Gérondif et adjectif verbal sont `VERB`, sous le lemme du verbe. Le gérondif a `VerbForm=Ger`, l'adjectif verbal `VerbForm=Gdv`.
 
-    **GER-2.** L'adjectif verbal accordé à un nom forme une proposition « dominante » dont il est la tête (*ad pacem petendam* : *petendam* tête). Le nom est son sujet en `nsubj:pass`. Il en va de même au génitif (*pacis petendae causa*) et au datif. Dans *ab urbe condita*, le participe parfait est traité de même ([PTC-3](participium.md#regle)).
+    **GER-2.** L'adjectif verbal accordé à un nom forme une proposition « dominante » dont il est la tête (*ad pacem petendam* : *petendam* tête). Le nom est son sujet en `nsubj:pass`. Il en va de même au génitif (*pacis petendae causa*) et au datif. Il en va autrement quand le groupe est l'argument d'un verbe (*curo pontem faciendum*) : le nom est alors l'objet du verbe (GER-4). Dans *ab urbe condita*, le participe parfait est traité de même ([PTC-3](participium.md#regle)).
 
     **GER-3.** Une préposition qui introduit un gérondif ou un adjectif verbal (*ad*, *in*, *de*, *ob*) est `mark` de la forme en *-nd-*. Le gérondif garde ses compléments verbaux (*ad pugnandum*, *cupiditas agros uastandi* : *agros* `obj`).
 

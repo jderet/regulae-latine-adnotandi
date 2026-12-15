@@ -746,9 +746,9 @@
 
 # sent_id = co-02c
 # text = et Caesar et Pompeius uenerunt
-# regles = CO-2
-# note = et… et : chaque conjonction dépend de son propre conjoint, la première comprise
-1	et	et	CCONJ	_	_	2	cc	_	Proba=CO-2
+# regles = CO-2, FOC-1
+# note = et… et : chaque conjonction dépend de son propre conjoint, la première comprise ; la première n'est pas focalisante (FOC, test 2)
+1	et	et	CCONJ	_	_	2	cc	_	Proba=CO-2,FOC-1:DU
 2	Caesar	Caesar	PROPN	_	_	5	nsubj	_	_
 3	et	et	CCONJ	_	_	4	cc	_	Proba=CO-2
 4	Pompeius	Pompejus	PROPN	_	_	2	conj	_	_
@@ -941,6 +941,15 @@
 3	sed	sed	CCONJ	_	_	4	cc	_	_
 4	uitae	vita	NOUN	_	_	2	conj	_	_
 5	discimus	disco	VERB	_	_	0	root	_	_
+
+# sent_id = obq-03b
+# text = mihi domus Romae est
+# regles = OBQ-3, COP-1, LT-6
+# note = datif de possession avec un lieu : le lieu est prédicat, le datif obl
+1	mihi	ego	PRON	_	Case=Dat	3	obl	_	Proba=OBQ-3
+2	domus	domus	NOUN	_	_	3	nsubj	_	_
+3	Romae	Roma	PROPN	_	Case=Loc	0	root	_	Proba=COP-1:HDU
+4	est	sum	AUX	_	_	3	cop	_	_
 
 # sent_id = obq-04a
 # text = dignus laude est
@@ -1236,6 +1245,15 @@
 4	uidebatur	video	VERB	_	Voice=Pass	0	root	_	_
 5	facinus	facinus	NOUN	_	_	4	xcomp	_	_
 
+# sent_id = ptc-03c
+# text = post Christum natum scripsit
+# regles = PTC-3, PRE-7
+# note = participe dominant déponent : le nom est nsubj, non nsubj:pass
+1	post	post	ADP	_	_	3	case	_	_
+2	Christum	Christus	PROPN	_	_	3	nsubj	_	Proba=PTC-3
+3	natum	nascor	VERB	_	VerbForm=Part|Voice=Pass	4	obl:tmod	_	Proba=PTC-3:H
+4	scripsit	scribo	VERB	_	_	0	root	_	_
+
 # sent_id = ptc-04
 # text = amantes amentes sunt
 # regles = PTC-4, SUB-2
@@ -1246,10 +1264,10 @@
 
 # sent_id = ptc-05
 # text = uir doctus
-# regles = PTC-5, LJ-5
+# regles = PTC-5, LJ-5, PTC-1
 # note = participe lexicalisé à article d'adjectif, employé dans ce sens : ADJ sous son propre lemme
 1	uir	vir	NOUN	_	_	0	root	_	_
-2	doctus	doctus	ADJ	_	_	1	amod	_	Proba=PTC-5:UL,LJ-5:UL
+2	doctus	doctus	ADJ	_	_	1	amod	_	Proba=PTC-5:UL,LJ-5:UL,PTC-1:HDU
 
 # sent_id = rel-01a
 # text = liber quem legi bonus est
@@ -3562,6 +3580,14 @@
 1	in	in	ADP	_	_	2	case	_	_
 2	urbem	urbs	NOUN	_	_	3	obl:lmod	_	_
 3	itur	eo	VERB	_	Voice=Pass	0	root	_	Proba=IMP-5
+
+# sent_id = imp-05d
+# text = mihi deliberatum est
+# regles = IMP-5, AG-2
+# note = passif impersonnel avec datif d'agent : obl:agent, non obl:arg
+1	mihi	ego	PRON	_	Case=Dat	2	obl:agent	_	Proba=IMP-5,AG-2
+2	deliberatum	delibero	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+3	est	sum	AUX	_	_	2	aux:pass	_	_
 
 # sent_id = imp-05c
 # text = mihi persuasum est

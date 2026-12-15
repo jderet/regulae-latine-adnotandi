@@ -126,7 +126,7 @@ EXERCITIA.regles = {
  },
  "GER-2": {
   "f": "Gérondif et adjectif verbal",
-  "t": "L'adjectif verbal accordé à un nom forme une proposition « dominante » dont il est la tête (*ad pacem petendam* : *petendam* tête). Le nom est son sujet en `nsubj:pass`. Il en va de même au génitif (*pacis petendae causa*) et au datif. Dans *ab urbe condita*, le participe parfait est traité de même (PTC-3)."
+  "t": "L'adjectif verbal accordé à un nom forme une proposition « dominante » dont il est la tête (*ad pacem petendam* : *petendam* tête). Le nom est son sujet en `nsubj:pass`. Il en va de même au génitif (*pacis petendae causa*) et au datif. Il en va autrement quand le groupe est l'argument d'un verbe (*curo pontem faciendum*) : le nom est alors l'objet du verbe (GER-4). Dans *ab urbe condita*, le participe parfait est traité de même (PTC-3)."
  },
  "GER-3": {
   "f": "Gérondif et adjectif verbal",
@@ -214,7 +214,7 @@ EXERCITIA.regles = {
  },
  "OBQ-3": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
-  "t": "Le datif libre (intérêt, éthique, jugement) est `obl`. Le datif de possession avec *sum* est le prédicat (COP-1)."
+  "t": "Le datif libre (intérêt, éthique, jugement) est `obl`. Le datif de possession avec *sum* est le prédicat (COP-1), sauf si un attribut ou un lieu est présent : il est alors `obl` de ce prédicat (*mihi domus Romae est* : *Romae* tête, *mihi* `obl`)."
  },
  "OBQ-4": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
@@ -226,7 +226,7 @@ EXERCITIA.regles = {
  },
  "PTC-1": {
   "f": "Participe",
-  "t": "Un participe épithète restreint ou caractérise le nom indépendamment du temps de l'action principale (*possidens paelex*, *res gestae*, *tela fabricata*). Il dépend de son nom en `acl`, jamais en `amod`."
+  "t": "Un participe épithète restreint ou caractérise le nom indépendamment du temps de l'action principale (*possidens paelex*, *res gestae*, *tela fabricata*). Il dépend de son nom en `acl`. Un participe `VERB` n'est jamais `amod` ; un participe lexicalisé `ADJ` (PTC-5) est `amod`, comme un adjectif (*uir doctus*)."
  },
  "PTC-2": {
   "f": "Participe",
@@ -234,7 +234,7 @@ EXERCITIA.regles = {
  },
  "PTC-3": {
   "f": "Participe",
-  "t": "Un participe dominant porte le sens principal du groupe, et ne peut pas être retiré sans changer ce qui est dit (*ab urbe condita*, *post Christum natum*, *occisus dictator*). Il est la tête du groupe, et le nom est son sujet (`nsubj:pass`). Le groupe prend la relation qu'aurait le nom : `obl` sous une préposition, `nsubj` en sujet."
+  "t": "Un participe dominant porte le sens principal du groupe, et ne peut pas être retiré sans changer ce qui est dit (*ab urbe condita*, *post Christum natum*, *occisus dictator*). Il est la tête du groupe, et le nom est son sujet : `nsubj:pass` si le participe est passif (*ab urbe condita*), `nsubj` s'il est actif ou déponent (*post Christum natum*), comme dans l'ablatif absolu (ABS-2). Le groupe prend la relation qu'aurait le nom : `obl` sous une préposition, `nsubj` en sujet."
  },
  "PTC-4": {
   "f": "Participe",
@@ -242,7 +242,7 @@ EXERCITIA.regles = {
  },
  "PTC-5": {
   "f": "Participe",
-  "t": "Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé qui a une entrée d'adjectif ou de participe-adjectif dans le Vocabularium (*doctus*, *notus*, *tacitus*, LJ-5) et qui est employé dans ce sens. Il est alors `ADJ`, sous son propre lemme. Le choix entre `VERB` et `ADJ` suit les sept tests formels de LD-4, qui se terminent par une liste fermée tirée de l'usage du LASLA."
+  "t": "Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé que les sept tests formels de LD-4 classent `ADJ` (LJ-5). Il est alors `ADJ`, sous son propre lemme. Au comparatif ou au superlatif (*doctior*), ou coordonné à un adjectif (*doctus et prudens*), un participe qui a une entrée d'adjectif au Vocabularium est `ADJ`. Hors de ces deux cas, seuls les participes-adjectifs `ADJ` par défaut de la liste fermée tirée du LASLA le sont (*doctus*, *notus*, *tacitus*, *apertus*, *paratus*, *sapiens*, *patiens*…) : la liste complète est donnée ci-dessous. Un participe substantivé relève de SUB-1 (PTC-4)."
  },
  "REL-1": {
   "f": "Proposition relative",
@@ -298,7 +298,7 @@ EXERCITIA.regles = {
  },
  "SUB-3": {
   "f": "Adjectif et participe substantivés",
-  "t": "Les pluriels substantivés des quantifiants de DET-1 sont `DET`, sous le lemme du singulier, même quand le Lewis & Short ou le Vocabularium leur donne une entrée de nom (exception à SUB-1 et à LS-3) : *omnes*, *omnia* ⇒ *omnis* ; *cuncti*, *cuncta* ⇒ *cunctus* ; *multi*, *multa* ⇒ *multus* ; *pauci*, *pauca* ⇒ *paucus* ; *ceteri*, *cetera* ⇒ *ceterus* ; *reliqui* ⇒ *reliquus* ; *plerique* ⇒ *plerusque* ; *nonnulli* ⇒ *nonnullus*. Ils ne sont jamais `NOUN`. Les homographes sans rapport de sens gardent leur entrée : *multa* « amende » (`NOUN`), *ceterum* « du reste » (`ADV`)."
+  "t": "Les pluriels substantivés des quantifiants de DET-1 sont `DET`, sous le lemme du singulier, même quand le Lewis & Short ou le Vocabularium leur donne une entrée de nom (exception à SUB-1 et à LS-3) : *omnes*, *omnia* ⇒ *omnis* ; *cuncti*, *cuncta* ⇒ *cunctus* ; *multi*, *multa* ⇒ *multus* ; *pauci*, *pauca* ⇒ *paucus* ; *ceteri*, *cetera* ⇒ *ceterus* ; *reliqui* ⇒ *reliquus* ; *plerique* ⇒ *plerusque* ; *nonnulli* ⇒ *nonnullus*. Ils ne sont jamais `NOUN`. Les homographes sans rapport de sens gardent leur entrée : *multa* « amende » (`NOUN`), *ceterum* « du reste », coordonnant `CCONJ` (PAR-1)."
  },
  "POS-1": {
   "f": "Génitif possessif : eius, illius",
@@ -734,7 +734,7 @@ EXERCITIA.regles = {
  },
  "IMP-5": {
   "f": "Verbes impersonnels et réfléchi",
-  "t": "Passif impersonnel (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*) : le participe est la tête, *est* est `aux:pass`, et il n'y a pas de sujet. Une proposition qui dépend du verbe (*dictum est quod…*, *persuasum est ut…*) est `csubj:pass`. Le datif est `obl:arg` (OBQ-1)."
+  "t": "Passif impersonnel (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*) : le participe est la tête, *est* est `aux:pass`, et il n'y a pas de sujet. Une proposition qui dépend du verbe (*dictum est quod…*, *persuasum est ut…*) est `csubj:pass`. Le datif exigé par le verbe est `obl:arg` (OBQ-1 : *mihi persuasum est*). Le datif d'agent est `obl:agent` (AG-2 : *mihi deliberatum est*), et le datif libre `obl` (OBQ-3)."
  },
  "IMP-6": {
   "f": "Verbes impersonnels et réfléchi",

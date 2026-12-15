@@ -5,22 +5,23 @@
 ## Rule
 
 !!! abstract "Standard"
-    **PTC-1.** An attributive participle restricts or characterizes its noun independently of the time of the main action (*possidens paelex*, *res gestae*, *tela fabricata*). It depends on the noun as `acl`, never `amod`.
+    **PTC-1.** An attributive participle restricts or characterizes its noun independently of the time of the main action (*possidens paelex*, *res gestae*, *tela fabricata*). It depends on the noun as `acl`. A `VERB` participle is never `amod`; a lexicalized `ADJ` participle (PTC-5) is `amod`, like an adjective (*uir doctus*).
 
     **PTC-2.** A predicative (appositive) participle states the condition or action of its referent during the action of the main verb (*terribilem picea tectus caligine uultum*, *comminatus eiecit*, *quae hinc modo flens abiit*). It depends on the main verb as `advcl:pred`, whether or not the noun is expressed.
 
-    **PTC-3.** A dominant participle carries the main content of the group and cannot be removed without changing what is said (*ab urbe condita*, *post Christum natum*, *occisus dictator*). It heads the group, and the noun is its subject (`nsubj:pass`). The group takes the relation the noun would have: `obl` under a preposition, `nsubj` as subject.
+    **PTC-3.** A dominant participle carries the main content of the group and cannot be removed without changing what is said (*ab urbe condita*, *post Christum natum*, *occisus dictator*). It heads the group, and the noun is its subject: `nsubj:pass` if the participle is passive (*ab urbe condita*), `nsubj` if it is active or deponent (*post Christum natum*), as in the ablative absolute ([ABS-2](ablativus-absolutus.md#rule)). The group takes the relation the noun would have: `obl` under a preposition, `nsubj` as subject.
 
     **PTC-4.** A substantivized participle takes the relation of its function (`obj`, `nsubj`…). For its category and lemma, see [SUB-1](substantiuum.md#rule).
 
-    **PTC-5.** Participles are `VERB`, with the verb's lemma. The exception is a lexicalized participle used in the sense of an adjective or participle-adjective entry in the Vocabularium (*doctus*, *notus*, *tacitus*, [LJ-5](../lemmatisatio/adiectiua.md)). It is then `ADJ`, under its own lemma. The choice between `VERB` and `ADJ` follows the seven formal tests of [LD-4](../lemmatisatio/subordinata.md#4-regles), the last of which is a closed list drawn from LASLA usage.
+    **PTC-5.** Participles are `VERB`, with the verb's lemma. The exception is a lexicalized participle that the seven formal tests of [LD-4](../lemmatisatio/subordinata.md#4-regles) classify as `ADJ` ([LJ-5](../lemmatisatio/adiectiua.md)). It is then `ADJ`, under its own lemma. In the comparative or superlative (*doctior*), or coordinated with an adjective (*doctus et prudens*), a participle with an adjective entry in the Vocabularium is `ADJ`. Otherwise, only the participle-adjectives that are `ADJ` by default in the closed list drawn from LASLA are (*doctus*, *notus*, *tacitus*, *apertus*, *paratus*, *sapiens*, *patiens*…): see the [full list](../lemmatisatio/subordinata.md#7-liste-fermee-des-participes-adjectifs) (277 `ADJ` by default out of 617). A substantivized participle falls under [SUB-1](substantiuum.md#rule) (PTC-4).
 
 **Tests**, applied in order:
 
+0. Does the participle carry the main content of the group, so that it translates as an action noun (*ab urbe condita* "since the founding of the city")? If so, apply PTC-3.
 1. Can the participle be replaced by a restrictive relative clause ("the … who …") without changing who is meant, and does it hold outside the time of the main action? If so, apply PTC-1.
 2. Can it be replaced by an adverbial clause ("while / after / because he …") whose subject is the noun? If so, apply PTC-2.
 3. If the participle agrees with a noun that is not an argument of its verb (a genitive dependent of a noun, the object of a preposition), apply PTC-1.
-4. If doubt remains for a participle agreeing with the subject or object, apply PTC-2.
+4. If doubt remains for a participle agreeing with an argument of the main verb (subject, object, dative…) or with an unexpressed subject, apply PTC-2.
 
 **Grounds.**
 

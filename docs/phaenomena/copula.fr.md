@@ -23,7 +23,7 @@
     3. sinon, un datif de possession. Un adjectif ou un ablatif de qualité qui qualifie le sujet en est l'épithète : *Samia mihi mater fuit* « j'avais une mère samienne » : *mihi* tête, *mater* `nsubj`, *Samia* `amod` de *mater* ;
     4. sinon, un adverbe de manière (*bene est*).
 
-    Un candidat qui dépend d'un autre n'est pas prédicat : génitif ou ablatif complément d'un nom (*uir magni ingenii est* : *uir* tête), datif exigé par un adjectif. Entre un adjectif (ou un participe adjectival) et un nom accordés, l'adjectif est le prédicat. Entre deux noms au nominatif, le sujet est celui qui est défini (nom propre, pronom, nom accompagné d'un déterminant) ; à défaut, le premier des deux est le prédicat (comme en [SV](sine-verbo.md#regle), test 2).
+    Un datif de possession qui n'est pas prédicat est `obl` du prédicat ([OBQ-3](obliqui.md#regle)). Un candidat qui dépend d'un autre n'est pas prédicat : génitif ou ablatif complément d'un nom (*uir magni ingenii est* : *uir* tête), datif exigé par un adjectif. Entre un adjectif (ou un participe adjectival) et un nom accordés, l'adjectif est le prédicat. Entre deux noms au nominatif, le sujet est celui qui est défini (nom propre, pronom, nom accompagné d'un déterminant) ; à défaut, le premier des deux est le prédicat (comme en [SV](sine-verbo.md#regle), test 2).
 
     **COP-2.** *sum* n'est tête (toujours `AUX`) que s'il n'a aucun prédicat : emploi existentiel (*fuit olim senex*, *est deus*, *sunt qui dicant*). Un circonstant de temps (*olim*) ne compte pas comme prédicat.
 

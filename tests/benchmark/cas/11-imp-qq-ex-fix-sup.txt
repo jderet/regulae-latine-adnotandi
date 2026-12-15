@@ -54,6 +54,12 @@ in in ADP 2 case
 urbem urbs NOUN 3 obl:lmod
 itur eo VERB 0 root Voice=Pass @IMP-5
 
+§ imp-05d IMP-5 AG-2
+# note = passif impersonnel avec datif d'agent : obl:agent, non obl:arg
+mihi ego PRON 2 obl:agent Case=Dat @IMP-5 @AG-2
+deliberatum delibero VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 2 aux:pass
+
 § imp-05c IMP-5 OBQ-1
 # note = mihi persuasum est : le datif obl:arg
 mihi ego PRON 2 obl:arg Case=Dat @IMP-5

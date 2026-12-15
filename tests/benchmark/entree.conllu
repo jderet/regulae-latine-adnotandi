@@ -726,6 +726,13 @@
 4	uitae	_	_	_	_	_	_	_	_
 5	discimus	_	_	_	_	_	_	_	_
 
+# sent_id = obq-03b
+# text = mihi domus Romae est
+1	mihi	_	_	_	_	_	_	_	_
+2	domus	_	_	_	_	_	_	_	_
+3	Romae	_	_	_	_	_	_	_	_
+4	est	_	_	_	_	_	_	_	_
+
 # sent_id = obq-04a
 # text = dignus laude est
 1	dignus	_	_	_	_	_	_	_	_
@@ -951,6 +958,13 @@
 3	pulcherrimum	_	_	_	_	_	_	_	_
 4	uidebatur	_	_	_	_	_	_	_	_
 5	facinus	_	_	_	_	_	_	_	_
+
+# sent_id = ptc-03c
+# text = post Christum natum scripsit
+1	post	_	_	_	_	_	_	_	_
+2	Christum	_	_	_	_	_	_	_	_
+3	natum	_	_	_	_	_	_	_	_
+4	scripsit	_	_	_	_	_	_	_	_
 
 # sent_id = ptc-04
 # text = amantes amentes sunt
@@ -2729,6 +2743,12 @@
 1	in	_	_	_	_	_	_	_	_
 2	urbem	_	_	_	_	_	_	_	_
 3	itur	_	_	_	_	_	_	_	_
+
+# sent_id = imp-05d
+# text = mihi deliberatum est
+1	mihi	_	_	_	_	_	_	_	_
+2	deliberatum	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
 
 # sent_id = imp-05c
 # text = mihi persuasum est

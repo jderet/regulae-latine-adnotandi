@@ -25,7 +25,7 @@ UD attaches a subject clause as `csubj`. The treebanks diverge:
 
     **IMP-4.** *interest* and *refert*: the person concerned, in the genitive (*aratoris interest*), or the possessive in the feminine ablative (*mea*, *tua*, *sua*), is `obl:arg`; the possessive stays `DET`. The thing that matters is `csubj` (a clause) or `nsubj` (a neuter pronoun).
 
-    **IMP-5.** Impersonal passive (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*): the participle is the head, *est* is `aux:pass`, and there is no subject. A clause depending on the verb (*dictum est quod…*, *persuasum est ut…*) is `csubj:pass`. The dative is `obl:arg` ([OBQ-1](obliqui.md#rule)).
+    **IMP-5.** Impersonal passive (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*): the participle is the head, *est* is `aux:pass`, and there is no subject. A clause depending on the verb (*dictum est quod…*, *persuasum est ut…*) is `csubj:pass`. A dative required by the verb is `obl:arg` ([OBQ-1](obliqui.md#rule): *mihi persuasum est*). The dative of agent is `obl:agent` ([AG-2](agens.md#rule): *mihi deliberatum est*), and a free dative `obl` ([OBQ-3](obliqui.md#rule)).
 
     **IMP-6.** Weather verbs (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) have no subject. An expletive subject is never added, and the relation `expl` is not used in Latin.
 

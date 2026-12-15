@@ -10,21 +10,21 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 |---|---:|---:|---:|
 | [Decision principles](#decision-principles) | 9 | 19 | 19 |
 | [Textual ambiguity: alternative trees](#textual-ambiguity-alternative-trees) | 7 | 12 | 40 |
-| [Copula: *sum*](#copula-sum) | 4 | 27 | 49 |
+| [Copula: *sum*](#copula-sum) | 4 | 28 | 50 |
 | [Ablative absolute](#ablative-absolute) | 5 | 13 | 25 |
 | [Accusative and infinitive](#accusative-and-infinitive) | 5 | 18 | 30 |
 | [Gerund and gerundive](#gerund-and-gerundive) | 5 | 11 | 26 |
 | [Coordination with *-que*](#coordination-with-que) | 9 | 24 | 46 |
 | [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
 | [Verb ellipsis](#verb-ellipsis) | 4 | 12 | 23 |
-| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 5 | 17 | 17 |
-| [Participles](#participles) | 5 | 10 | 13 |
+| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 5 | 18 | 18 |
+| [Participles](#participles) | 5 | 11 | 16 |
 | [Relative clauses](#relative-clauses) | 5 | 15 | 22 |
 | [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 3 | 11 | 14 |
 | [Predicative adjectives](#predicative-adjectives) | 3 | 11 | 11 |
 | [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 10 | 10 |
 | [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 10 | 11 |
-| [Agent complement](#agent-complement) | 4 | 9 | 10 |
+| [Agent complement](#agent-complement) | 4 | 10 | 11 |
 | [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 6 | 13 | 21 |
 | [Object complement](#object-complement) | 5 | 13 | 21 |
 | [Place and time](#place-and-time) | 6 | 26 | 29 |
@@ -39,14 +39,14 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Vocatives and interjections](#vocatives-and-interjections) | 6 | 15 | 20 |
 | [Numbers](#numbers) | 7 | 15 | 21 |
 | [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
-| [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 7 | 20 | 26 |
+| [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 7 | 21 | 27 |
 | [The double accusative](#the-double-accusative) | 6 | 12 | 22 |
 | [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 13 | 19 |
 | [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 17 | 38 |
 | [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 26 | 35 |
 | [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 17 | 30 |
 | [The supine](#the-supine) | 5 | 9 | 17 |
-| [Focus adverbs](#focus-adverbs) | 5 | 16 | 31 |
+| [Focus adverbs](#focus-adverbs) | 5 | 17 | 32 |
 | [Lemmas and morphological features](#lemmas-and-morphological-features) | 9 | 27 | 35 |
 | [Noun and adjective complement clauses](#noun-and-adjective-complement-clauses) | 5 | 11 | 13 |
 | [Wishes, injunctions and the middle voice](#wishes-injunctions-and-the-middle-voice) | 6 | 15 | 18 |
@@ -65,9 +65,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **723** | **1428** |
+| **Total** | **371** | **726** | **1436** |
 
-Sentences count the 718 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 721 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -381,6 +381,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *mihi* : head *carus*, `obl:arg`
     - *carus* : root
     - *datif exigé par l'adjectif : l'adjectif est le prédicat, le datif obl:arg*
+- `obq-03b` *mihi domus Romae est*
+    - *Romae* : root, `PROPN`
+    - *datif de possession avec un lieu : le lieu est prédicat, le datif obl*
 - `det-01h` *cuique homini aliqua uirtus est*
     - *homini* : root
     - *quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
@@ -757,7 +760,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `co-02c` *et Caesar et Pompeius uenerunt*
     - *et* : head *Caesar*, `cc`
     - *et* : head *Pompeius*, `cc`
-    - *et… et : chaque conjonction dépend de son propre conjoint, la première comprise*
+    - *et… et : chaque conjonction dépend de son propre conjoint, la première comprise ; la première n'est pas focalisante (FOC, test 2)*
 - `co-02d` *nec uenit nec scripsit*
     - *nec* : head *uenit*, `cc`
     - *nec… nec : chaque nec est cc de son conjoint ; nec n'est pas découpé, lemme neque*
@@ -1047,6 +1050,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `obq-03` *non scholae sed uitae discimus*
     - *scholae* : head *discimus*, `obl`
     - *datif d'intérêt : obl ; négation locale sur le constituant*
+- `obq-03b` *mihi domus Romae est*
+    - *mihi* : head *Romae*, `obl`
+    - *datif de possession avec un lieu : le lieu est prédicat, le datif obl*
 
 #### OBQ-4
 
@@ -1087,6 +1093,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ptc-01` *res gestae memorabiles sunt*
     - *gestae* : head *res*, `acl`
     - *participe épithète : acl du nom, jamais amod ; VERB sous le lemme du verbe*
+- `ptc-05` *uir doctus*
+    - *doctus* : head *uir*, `amod`, `ADJ`
+    - *participe lexicalisé à article d'adjectif, employé dans ce sens : ADJ sous son propre lemme*
 - `ptc-01b` *mulier flens abiit*
     - *flens* : head *mulier*, `acl`, `VERB`
     - *participe présent épithète : acl, jamais amod*
@@ -1117,6 +1126,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *occisus* : head *uidebatur*, `nsubj`
     - *dictator* : head *occisus*, `nsubj:pass`
     - *participe dominant en fonction de sujet*
+- `ptc-03c` *post Christum natum scripsit*
+    - *Christum* : head *natum*, `nsubj`
+    - *natum* : head *scripsit*
+    - *participe dominant déponent : le nom est nsubj, non nsubj:pass*
 
 #### PTC-4
 
@@ -1466,6 +1479,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ag-02` *mihi consilium captum est*
     - *mihi* : head *captum*, `obl:agent`
     - *datif d'agent avec le parfait passif*
+- `imp-05d` *mihi deliberatum est*
+    - *mihi* : head *deliberatum*, `obl:agent`
+    - *passif impersonnel avec datif d'agent : obl:agent, non obl:arg*
 
 #### AG-3
 
@@ -3164,6 +3180,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `imp-05b` *in urbem itur*
     - *itur* : root
     - *passif impersonnel à forme simple*
+- `imp-05d` *mihi deliberatum est*
+    - *mihi* : head *deliberatum*, `obl:agent`
+    - *passif impersonnel avec datif d'agent : obl:agent, non obl:arg*
 - `imp-05c` *mihi persuasum est*
     - *mihi* : head *persuasum*, `obl:arg`
     - *mihi persuasum est : le datif obl:arg*
@@ -3801,6 +3820,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [FOC-1](phaenomena/focus.md#rule): Emphasizing particles are `advmod:emph` and depend on the word that is their scope.
 
+- `co-02c` *et Caesar et Pompeius uenerunt*
+    - *et* : `cc`, `CCONJ`
+    - *et… et : chaque conjonction dépend de son propre conjoint, la première comprise ; la première n'est pas focalisante (FOC, test 2)*
 - `foc-01` *etiam pueri uenerunt*
     - *etiam* : `advmod:emph`
     - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1)*

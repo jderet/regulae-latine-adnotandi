@@ -7,7 +7,7 @@
 !!! abstract "Standard"
     **GER-1.** The gerund and the gerundive are `VERB`, with the verb's lemma. The gerund has `VerbForm=Ger`, the gerundive `VerbForm=Gdv`.
 
-    **GER-2.** A gerundive agreeing with a noun forms a "dominant" clause headed by the gerundive (*ad pacem petendam*: *petendam* is the head). The noun is its subject, `nsubj:pass`. The same holds in the genitive (*pacis petendae causa*) and in the dative. *ab urbe condita* is treated alike for the participle ([PTC-3](participium.md#rule)).
+    **GER-2.** A gerundive agreeing with a noun forms a "dominant" clause headed by the gerundive (*ad pacem petendam*: *petendam* is the head). The noun is its subject, `nsubj:pass`. The same holds in the genitive (*pacis petendae causa*) and in the dative. It is otherwise when the group is an argument of a verb (*curo pontem faciendum*): the noun is then the object of the verb (GER-4). *ab urbe condita* is treated alike for the participle ([PTC-3](participium.md#rule)).
 
     **GER-3.** A preposition introducing a gerund or gerundive (*ad*, *in*, *de*, *ob*) is `mark` of the *-nd-* form. The gerund keeps its verbal dependents (*ad pugnandum*; *cupiditas agros uastandi*: *agros* `obj`).
 

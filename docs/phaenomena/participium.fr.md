@@ -5,28 +5,34 @@
 ## Règle
 
 !!! abstract "Norme"
-    **PTC-1.** Un participe épithète restreint ou caractérise le nom indépendamment du temps de l'action principale (*possidens paelex*, *res gestae*, *tela fabricata*). Il dépend de son nom en `acl`, jamais en `amod`.
+    **PTC-1.** Un participe épithète restreint ou caractérise le nom indépendamment du temps de l'action principale (*possidens paelex*, *res gestae*, *tela fabricata*). Il dépend de son nom en `acl`. Un participe `VERB` n'est jamais `amod` ; un participe lexicalisé `ADJ` (PTC-5) est `amod`, comme un adjectif (*uir doctus*).
 
     **PTC-2.** Un participe prédicatif (apposé) dit l'état ou l'action de son référent pendant l'action du verbe principal (*terribilem picea tectus caligine uultum*, *comminatus eiecit*, *quae hinc modo flens abiit*). Il dépend du verbe principal en `advcl:pred`, que le nom soit exprimé ou non.
 
-    **PTC-3.** Un participe dominant porte le sens principal du groupe, et ne peut pas être retiré sans changer ce qui est dit (*ab urbe condita*, *post Christum natum*, *occisus dictator*). Il est la tête du groupe, et le nom est son sujet (`nsubj:pass`). Le groupe prend la relation qu'aurait le nom : `obl` sous une préposition, `nsubj` en sujet.
+    **PTC-3.** Un participe dominant porte le sens principal du groupe, et ne peut pas être retiré sans changer ce qui est dit (*ab urbe condita*, *post Christum natum*, *occisus dictator*). Il est la tête du groupe, et le nom est son sujet : `nsubj:pass` si le participe est passif (*ab urbe condita*), `nsubj` s'il est actif ou déponent (*post Christum natum*), comme dans l'ablatif absolu ([ABS-2](ablativus-absolutus.md#regle)). Le groupe prend la relation qu'aurait le nom : `obl` sous une préposition, `nsubj` en sujet.
 
     **PTC-4.** Un participe substantivé prend la relation de sa fonction (`obj`, `nsubj`…). Pour sa catégorie et son lemme, voir [SUB-1](substantiuum.md#regle).
 
-    **PTC-5.** Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé qui a une entrée d'adjectif ou de participe-adjectif dans le Vocabularium (*doctus*, *notus*, *tacitus*, [LJ-5](../lemmatisatio/adiectiua.md)) et qui est employé dans ce sens. Il est alors `ADJ`, sous son propre lemme. Le choix entre `VERB` et `ADJ` suit les sept tests formels de [LD-4](../lemmatisatio/subordinata.md#4-regles), qui se terminent par une liste fermée tirée de l'usage du LASLA.
+    **PTC-5.** Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé que les sept tests formels de [LD-4](../lemmatisatio/subordinata.md#4-regles) classent `ADJ` ([LJ-5](../lemmatisatio/adiectiua.md)). Il est alors `ADJ`, sous son propre lemme. Au comparatif ou au superlatif (*doctior*), ou coordonné à un adjectif (*doctus et prudens*), un participe qui a une entrée d'adjectif au Vocabularium est `ADJ`. Hors de ces deux cas, seuls les participes-adjectifs `ADJ` par défaut de la liste fermée tirée du LASLA le sont (*doctus*, *notus*, *tacitus*, *apertus*, *paratus*, *sapiens*, *patiens*…) : la liste complète est donnée ci-dessous. Un participe substantivé relève de [SUB-1](substantiuum.md#regle) (PTC-4).
 
 **Tests**, à appliquer dans l'ordre :
 
+0. Le participe porte-t-il le sens principal du groupe, de sorte qu'on traduit par un nom d'action (*ab urbe condita* « depuis la fondation de la ville ») ? Si oui, on applique PTC-3.
 1. Peut-on remplacer le participe par une relative restrictive (« le … qui … ») sans changer qui est désigné, et le participe garde-t-il sa valeur hors du temps de l'action principale ? Si oui, on applique PTC-1.
 2. Peut-on le remplacer par une circonstancielle (« alors que / après que / parce que il … ») dont le sujet est le nom ? Si oui, on applique PTC-2.
 3. Si le participe s'accorde avec un nom qui n'est pas un argument de son verbe (génitif complément d'un nom, objet d'une préposition), on applique PTC-1.
-4. Si l'on reste dans le doute pour un participe accordé au sujet ou à l'objet, on applique PTC-2.
+4. Si l'on reste dans le doute pour un participe accordé à un argument du verbe principal (sujet, objet, datif…) ou à un sujet non exprimé, on applique PTC-2.
 
 **Fondements.** Pinkster (II, ch. 21) range le participe apposé parmi les prédicats secondaires (§ 21.1, ex. *flens abiit*). C'est un constituant facultatif, rapporté à un argument avec lequel il s'accorde, mais qui « n'est pas un attribut de ce constituant ». Il est valable au temps du verbe principal. Pinkster ajoute que l'analyse adverbiale ne convient pas toujours (§ 21.1). UD range le prédicatif facultatif (« depictive ») parmi les `advcl`. Le sous-type `advcl:pred` est celui de CIRCSE et d'UDante. Le rattachement au verbe est celui de PROIEL, qui distinguait déjà le prédicatif (`xadv`) de l'épithète (`atr`). Le participe dominant est décrit par Pinkster en II, § 15.132 et § 14.14.
 
 **Par rapport à adnotationes-latinae.** C'est le principal écart. CIRCSE et la norme adnotationes-latinae rattachent au nom, en `acl`, tout participe accordé à un nom exprimé, même en hyperbate. La norme proposée rattache au verbe le participe prédicatif (PTC-2), conformément à Pinkster et à UD. `advcl:pred` ne dépend donc plus de l'expression du nom. Le même participe reçoit la même analyse, que son nom soit écrit ou non. Cet écart a été validé.
 
 **Écart validé** (11 décembre 2026) : PTC-3 fait aussi du participe dominant (*ab urbe condita*, *post Christum natum*) la tête du groupe, avec le nom en `nsubj:pass`. La norme rattache tout participe accordé au nom en `acl`. Pinkster (II, § 15) montre que dans ce tour le participe porte le sens principal : *ab urbe condita* signifie « depuis la fondation de la ville », et non « depuis la ville fondée ». [GER-2](gerundium-gerundivum.md#regle) applique la même analyse à l'adjectif verbal accordé (*ad pacem petendam*), que la norme ne règle pas.
+
+??? note "Liste fermée des participes-adjectifs (LD-4, test 6)"
+    Hors degré et coordination, un participe n'est `ADJ` que s'il est `ADJ` par défaut dans cette liste. Elle est tirée du LASLA ; la procédure complète est celle de [LD-4](../lemmatisatio/subordinata.md#4-regles).
+
+    --8<-- "lemmatisatio-participia.fr.md"
 
 ## En bref
 

@@ -1,8 +1,14 @@
 #!/usr/bin/env python3
-"""Cherche avec le solveur Z3 des contradictions et des trous dans les règles COP et DET.
+"""Cherche avec le solveur Z3 des contradictions et des trous dans les règles de la norme.
 
-Usage : python3 scripts/coherence.py [--ancienne] [--exemples N]
+Usage : python3 scripts/coherence.py [FAMILLE…] [--ancienne] [--exemples N]
         (demande le paquet z3-solver : pip install z3-solver)
+
+Familles (toutes par défaut) :
+  det-cop  DET-1 à DET-5 et COP-1 à COP-3 ;
+  ptc      participe et formes en -nd- : PTC, ABS, GER, SUB-1/2 ;
+  dat      datif : OBQ, AG-2, IMP-5, rangs de COP-1, VOC-5 ;
+  par      coordonnants, connecteurs et particules : CO-2, CO-6, PAR, NEG-4/5, FOC, SUB-3.
 
 Le modèle ne représente pas des phrases entières mais des configurations : pour DET, un mot (lexème, emploi,
 fonction, accord) et ce que la norme doit lui donner (catégorie, relation, lemme) ; pour COP, une proposition
@@ -22,16 +28,18 @@ Contrôles :
 Les listes de lexèmes de DET-1, DET-2 et DET-3 sont lues dans scripts/verifier.py. Les propriétés
 linguistiques des lexèmes (interrogatif, relatif, opposition quid / quod) sont fixées dans LEXEMES.
 
---ancienne encode le texte des fiches avant le 15 décembre 2026 (commit 2ae8497), lu à la lettre : le
-solveur y retrouve les contradictions qui ont motivé les corrections. Code de sortie : 1 si la norme
-actuelle présente une contradiction, un trou ou un désaccord.
+--ancienne encode le texte des fiches avant les corrections du 15 décembre 2026 (commit 2ae8497 pour DET et
+COP, fa9842a pour les autres familles), lu à la lettre : le solveur y retrouve les contradictions qui ont
+motivé les corrections. Code de sortie :
+1 si la norme actuelle présente une contradiction, un trou ou un désaccord. La priorité de GEN-1 est
+appliquée : l'ablatif absolu et le substantivé ont leur règle propre.
 """
 import sys
 from itertools import product
 from pathlib import Path
 
 try:
-    from z3 import EnumSort, Const, Bool, BoolVal, And, Or, Not, Implies, Solver, PbLe, PbEq, sat, unsat
+    from z3 import EnumSort, Const, Bool, BoolVal, And, Or, Not, Implies, If, Solver, PbLe, PbEq, sat, unsat
 except ImportError:
     sys.exit("Ce script demande le solveur Z3 : pip install z3-solver")
 
@@ -299,6 +307,317 @@ def regles_cop(ancienne):
             ("COP-3", r_cop3), ("arbre", r_arbre)]
 
 
+def un(x, dico, noms):
+    return Or([x == dico[n] for n in noms])
+
+
+# ======================================================================== PTC : participe, forme en -nd-
+# Un participe ou une forme en -nd- hors de sum (les périphrases relèvent de COP). Les tests de la fiche
+# Participe sont des questions de sens : leurs réponses sont des entrées (t1, t2, dominant).
+Forme, FO = enum("Forme", ["PRES", "PPP", "PPP_DEP", "FUT", "GDV", "GER"])
+NomP, NO = enum("NomP", ["AUCUN", "SUJET", "OBJET", "ARG_AUTRE", "NON_ARG", "ABL_ABS", "ABL_SANS_NOM"])
+Cadre, CA = enum("Cadre", ["CIRC", "NOM", "ADJ", "VERBE"])
+UposP, UPP = enum("UposP", ["VERB", "ADJ", "NOUN"])
+RelP, RLP = enum("RelP", ["acl", "amod", "advcl_pred", "advcl_abs", "advcl", "xcomp", "nominale", "fonction"])
+NomRel, NR = enum("NomRel", ["aucun", "propre", "nsubj", "nsubj_pass"])
+PARTICIPES = ["PRES", "PPP", "PPP_DEP", "FUT"]
+
+
+def ptc_entree():
+    # nom : le nom auquel la forme s'accorde, et sa place (argument du verbe principal ou non, ablatif absolu)
+    # cadre : ce que complète une forme en -nd- (GER-4)
+    return dict(forme=Const("forme", Forme), nom=Const("nom", NomP), cadre=Const("cadre", Cadre),
+                t1=Bool("t1_relative"), t2=Bool("t2_circonstancielle"), dom=Bool("dominant"),
+                lex=Bool("lexicalise"), subst=Bool("substantive"), subst_nom=Bool("entree_de_nom"))
+
+
+def ptc_sortie(s=""):
+    return dict(upos=Const("upos_p" + s, UposP), rel=Const("rel_p" + s, RelP), nomrel=Const("nomrel" + s, NomRel))
+
+
+def ptc_domaine(e):
+    f, n = e["forme"], e["nom"]
+    part = un(f, FO, PARTICIPES)
+    return And(
+        Implies(f == FO["GER"], And(n == NO["AUCUN"], Not(e["dom"]), Not(e["t1"]), Not(e["t2"]))),
+        Implies(f == FO["GDV"], un(n, NO, ["SUJET", "OBJET", "ARG_AUTRE", "NON_ARG"])),   # GER, test : accordé
+        Implies(e["cadre"] == CA["VERBE"], Or(f == FO["GER"], n == NO["OBJET"])),        # curo pontem faciendum
+        Implies(part, e["cadre"] == CA["CIRC"]),                                          # le cadre ne sert qu'à GER-4
+        Implies(e["lex"], un(f, FO, ["PRES", "PPP"])),                                    # doctus, patiens
+        Implies(e["subst_nom"], e["subst"]),
+        Implies(e["subst"], And(part, n == NO["AUCUN"], Not(e["dom"]), Not(e["t1"]), Not(e["t2"]))),
+        Implies(n == NO["AUCUN"], Not(e["t1"])),                                          # pas de nom à restreindre
+        Implies(e["dom"], And(part, un(n, NO, ["SUJET", "OBJET", "ARG_AUTRE", "NON_ARG"]))),
+        Implies(un(n, NO, ["ABL_ABS", "ABL_SANS_NOM"]), And(part, Not(e["t1"]))),
+    )
+
+
+def regles_ptc(ancienne):
+    corrige = not ancienne   # texte corrigé le 15 décembre 2026
+    def part(e):
+        return un(e["forme"], FO, PARTICIPES)
+
+    def absolu(e):
+        return un(e["nom"], NO, ["ABL_ABS", "ABL_SANS_NOM"])
+
+    def soumis_tests(e):   # GEN-1 : l'ablatif absolu (ABS) et le substantivé (PTC-4, SUB) ont leur règle propre
+        base = And(part(e), Not(e["subst"]), Not(absolu(e)))
+        return And(base, Not(e["dom"])) if corrige else base       # depuis le 15 décembre 2026 : test 0, le participe dominant
+
+    def epithete(e):       # tests 1 et 3
+        return Or(e["t1"], And(Not(e["t2"]), e["nom"] == NO["NON_ARG"]))
+
+    def predicatif(e):     # tests 2 et 4
+        # depuis le 15 décembre 2026 : test 4 pour tout nom argument, et pour le sujet non exprimé
+        doute = un(e["nom"], NO, ["SUJET", "OBJET", "ARG_AUTRE", "AUCUN"] if corrige else ["SUJET", "OBJET"])
+        return And(Not(e["t1"]), Or(e["t2"], And(e["nom"] != NO["NON_ARG"], doute)))
+
+    def r_ptc1(e, s):      # PTC-1 : acl ; « un participe lexicalisé ADJ (PTC-5) est amod » (autrefois « jamais en amod »)
+        rel = Or(And(s["upos"] == UPP["VERB"], s["rel"] == RLP["acl"]),
+                 And(s["upos"] == UPP["ADJ"], s["rel"] == RLP["amod"])) if corrige else s["rel"] == RLP["acl"]
+        return Implies(And(soumis_tests(e), epithete(e)), And(rel, s["nomrel"] == NR["propre"]))
+
+    def r_ptc2(e, s):      # PTC-2 : advcl:pred du verbe principal
+        return Implies(And(soumis_tests(e), predicatif(e)), s["rel"] == RLP["advcl_pred"])
+
+    def r_ptc3(e, s):      # PTC-3 : tête du groupe, le nom nsubj:pass, le groupe prend la relation du nom
+        # depuis le 15 décembre 2026 : nsubj:pass ou nsubj selon la voix, comme ABS-2
+        sujet = un(s["nomrel"], NR, ["nsubj", "nsubj_pass"]) if corrige else s["nomrel"] == NR["nsubj_pass"]
+        return Implies(And(part(e), e["dom"], Not(absolu(e))), And(s["rel"] == RLP["nominale"], sujet))
+
+    def r_ptc4(e, s):
+        return Implies(e["subst"], s["rel"] == RLP["fonction"])
+
+    def r_ptc5(e, s):      # PTC-5 (le substantivé relève de SUB-1 par le renvoi de PTC-4 : GEN-1)
+        return Implies(And(part(e), Not(e["subst"])), And(Implies(e["lex"], s["upos"] == UPP["ADJ"]),
+                                                          Implies(Not(e["lex"]), s["upos"] == UPP["VERB"])))
+
+    def r_sub(e, s):       # SUB-1, SUB-2
+        return And(Implies(e["subst_nom"], s["upos"] == UPP["NOUN"]),
+                   Implies(And(e["subst"], Not(e["subst_nom"])),
+                           And(Implies(e["lex"], s["upos"] == UPP["ADJ"]),
+                               Implies(Not(e["lex"]), s["upos"] == UPP["VERB"]))))
+
+    def r_abs(e, s):       # ABS-1, ABS-2, ABS-3
+        passif = e["forme"] == FO["PPP"]
+        return And(Implies(absolu(e), s["rel"] == RLP["advcl_abs"]),
+                   Implies(And(e["nom"] == NO["ABL_ABS"], passif), s["nomrel"] == NR["nsubj_pass"]),
+                   Implies(And(e["nom"] == NO["ABL_ABS"], Not(passif)), s["nomrel"] == NR["nsubj"]))
+
+    def r_ger1(e, s):
+        return Implies(un(e["forme"], FO, ["GDV", "GER"]), s["upos"] == UPP["VERB"])
+
+    def r_ger2(e, s):      # GER-2 : l'adjectif verbal accordé est la tête, le nom nsubj:pass
+        cond = e["forme"] == FO["GDV"]
+        if corrige:        # depuis le 15 décembre 2026 : sauf argument d'un verbe (GER-4)
+            cond = And(cond, e["cadre"] != CA["VERBE"])
+        return Implies(cond, s["nomrel"] == NR["nsubj_pass"])
+
+    def r_ger4(e, s):      # GER-4 : relation du groupe
+        nd = un(e["forme"], FO, ["GDV", "GER"])
+        c = e["cadre"]
+        return Implies(nd, And(Implies(c == CA["CIRC"], s["rel"] == RLP["advcl"]),
+                               Implies(c == CA["NOM"], s["rel"] == RLP["acl"]),
+                               Implies(c == CA["ADJ"], s["rel"] == RLP["xcomp"]),
+                               Implies(c == CA["VERBE"], s["rel"] == RLP["xcomp"]),
+                               Implies(And(c == CA["VERBE"], e["forme"] == FO["GDV"]), s["nomrel"] == NR["propre"])))
+
+    def r_or(e, s):        # corpus d'or (ptc-05 : doctus ADJ amod) et verifier.py (PTC-1 : un VERB n'est pas amod)
+        return And(Implies(s["upos"] == UPP["VERB"], s["rel"] != RLP["amod"]),
+                   Implies(And(s["upos"] == UPP["ADJ"], s["rel"] != RLP["fonction"], e["nom"] != NO["AUCUN"],
+                               Not(absolu(e)), s["nomrel"] == NR["propre"], s["rel"] != RLP["advcl_pred"]),
+                           s["rel"] == RLP["amod"]))
+
+    def r_voix(e, s):      # ABS-2 et COP-3 : le déponent est actif ; nsubj:pass seulement sous une forme passive
+        passif = un(e["forme"], FO, ["PPP", "GDV"])
+        return And(Implies(s["nomrel"] == NR["nsubj_pass"], passif), Implies(s["nomrel"] == NR["nsubj"], Not(passif)))
+
+    def part_ou_adj(e):
+        return Not(un(e["forme"], FO, ["GDV", "GER"]))
+
+    def r_arbre(e, s):
+        sans_nom = un(e["nom"], NO, ["AUCUN", "ABL_SANS_NOM"])
+        return And(sans_nom == (s["nomrel"] == NR["aucun"]),
+                   # un participe épithète ou prédicatif laisse au nom sa fonction ; une forme en -nd- acl
+                   # complète un autre nom (pacis petendae causa) et peut avoir son sujet
+                   Implies(And(un(s["rel"], RLP, ["acl", "amod", "advcl_pred"]), part_ou_adj(e)),
+                           un(s["nomrel"], NR, ["propre", "aucun"])),
+                   Implies(s["rel"] == RLP["nominale"], un(s["nomrel"], NR, ["nsubj", "nsubj_pass"])),
+                   Implies(s["rel"] == RLP["fonction"], e["subst"]))
+
+    regles = [("PTC-1", r_ptc1), ("PTC-2", r_ptc2), ("PTC-3", r_ptc3), ("PTC-4", r_ptc4), ("PTC-5", r_ptc5),
+              ("SUB-1/2", r_sub), ("ABS-1/2/3", r_abs), ("GER-1", r_ger1), ("GER-2", r_ger2), ("GER-4", r_ger4),
+              ("or et verifier.py", r_or), ("arbre", r_arbre)]
+    return regles + [("voix (ABS-2, COP-3)", r_voix)]
+
+
+# ============================================================================================== DAT
+# Un datif et son contexte. Les sens (agent, argument, possession…) sont des entrées : la norme les
+# distingue par ses tests (AG, OBQ), et le modèle vérifie ce qu'elle fait de chacun.
+CtxD, CD = enum("CtxD", ["COPULE", "LIEU_SUM", "SUM_SEUL", "GDV_SUM", "PPP_SUM", "IMPERS", "VERBE", "INTERJ"])
+SensD, SD = enum("SensD", ["AGENT", "ARG_VERBE", "ARG_ADJ", "POSSESSION", "PREDICATIF", "LIBRE"])
+RelD, RD = enum("RelD", ["tete", "obl", "obl_arg", "obl_agent", "iobj"])
+
+
+def dat_entree():
+    return dict(ctx=Const("contexte", CtxD), sens=Const("sens", SensD))
+
+
+def dat_sortie(s=""):
+    return dict(rel=Const("rel_d" + s, RelD))
+
+
+def dat_domaine(e):
+    c, s = e["ctx"], e["sens"]
+    return And(
+        Implies(s == SD["AGENT"], un(c, CD, ["GDV_SUM", "PPP_SUM", "IMPERS"])),   # mihi deliberatum est
+        Implies(s == SD["ARG_VERBE"], un(c, CD, ["VERBE", "PPP_SUM", "IMPERS"])),  # mihi persuasum est
+        Implies(s == SD["ARG_ADJ"], c == CD["COPULE"]),                            # mihi carus est
+        Implies(s == SD["POSSESSION"], un(c, CD, ["COPULE", "LIEU_SUM", "SUM_SEUL"])),
+        Implies(s == SD["PREDICATIF"], un(c, CD, ["SUM_SEUL", "LIEU_SUM"])),       # le datif est l'attribut
+        Implies(c == CD["INTERJ"], s == SD["LIBRE"]),                              # uae uictis
+    )
+
+
+def regles_dat(ancienne):
+    corrige = not ancienne
+    def r_obq1(e, s):      # OBQ-1, OBQ-2 : datif exigé par le verbe, destinataire : obl:arg ; jamais iobj
+        return And(Implies(e["sens"] == SD["ARG_VERBE"], s["rel"] == RD["obl_arg"]), s["rel"] != RD["iobj"])
+
+    def r_obq3(e, s):      # OBQ-3 : datif libre obl ; datif de possession avec sum : le prédicat
+        poss = e["sens"] == SD["POSSESSION"]
+        if corrige:        # depuis le 15 décembre 2026 : prédicat s'il n'y a pas de candidat de rang supérieur (COP-1), sinon obl
+            poss_rel = If(e["ctx"] == CD["SUM_SEUL"], RD["tete"], RD["obl"])
+            return And(Implies(e["sens"] == SD["LIBRE"], s["rel"] == RD["obl"]), Implies(poss, s["rel"] == poss_rel))
+        return And(Implies(e["sens"] == SD["LIBRE"], s["rel"] == RD["obl"]), Implies(poss, s["rel"] == RD["tete"]))
+
+    def r_obq4(e, s):
+        return Implies(e["sens"] == SD["ARG_ADJ"], s["rel"] == RD["obl_arg"])
+
+    def r_ag2(e, s):       # AG-2 : datif d'agent avec l'adjectif verbal et avec le parfait passif
+        return Implies(e["sens"] == SD["AGENT"], s["rel"] == RD["obl_agent"])
+
+    def r_imp5(e, s):      # IMP-5 : « Le datif est obl:arg » ; depuis le 15 décembre 2026 : le datif exigé par le verbe
+        cond = e["ctx"] == CD["IMPERS"]
+        if corrige:
+            cond = And(cond, e["sens"] == SD["ARG_VERBE"])
+        return Implies(cond, s["rel"] == RD["obl_arg"])
+
+    def r_cop1(e, s):      # COP-1, plusieurs candidats : rang 1 (dont le datif prédicatif) > lieu > possession
+        poss = e["sens"] == SD["POSSESSION"]
+        return And(Implies(e["sens"] == SD["PREDICATIF"], s["rel"] == RD["tete"]),
+                   Implies(And(poss, e["ctx"] == CD["SUM_SEUL"]), s["rel"] == RD["tete"]),
+                   Implies(And(poss, un(e["ctx"], CD, ["COPULE", "LIEU_SUM"])), s["rel"] != RD["tete"]),
+                   Implies(s["rel"] == RD["tete"], Or(e["sens"] == SD["PREDICATIF"], poss)))
+
+    def r_cop3(e, s):      # COP-3 : sum auxiliaire ; un datif dépend de la forme verbale et n'est pas prédicat
+        return Implies(un(e["ctx"], CD, ["GDV_SUM", "PPP_SUM", "IMPERS"]), s["rel"] != RD["tete"])
+
+    def r_voc5(e, s):
+        return Implies(e["ctx"] == CD["INTERJ"], s["rel"] == RD["obl"])
+
+    return [("OBQ-1/2", r_obq1), ("OBQ-3", r_obq3), ("OBQ-4", r_obq4), ("AG-2", r_ag2), ("IMP-5", r_imp5),
+            ("COP-1 rangs", r_cop1), ("COP-3", r_cop3), ("VOC-5", r_voc5)]
+
+
+# ============================================================================================== PAR
+# Coordonnants, connecteurs et particules d'emphase : un mot et son emploi.
+USAGES = {   # emplois possibles de chaque mot
+    "et": "COORD PAIRE_1 PHRASE FOCAL", "uel": "COORD PAIRE_1 PHRASE FOCAL", "aut": "COORD PAIRE_1 PHRASE",
+    "nec": "COORD PAIRE_1 PHRASE PAS_MEME", "sed": "COORD PHRASE", "uerum": "COORD PHRASE", "ceterum": "PHRASE",
+    "quidem": "POSTPOSE NE_QUIDEM_SEPARE NE_QUIDEM_CONTIGU", "uero": "POSTPOSE APRES_COORD REPONSE",
+    "enim": "POSTPOSE APRES_COORD", "igitur": "POSTPOSE PHRASE", "tamen": "ADVERBE APRES_COORD",
+    "etiam": "FOCAL APRES_COORD", "quoque": "FOCAL", "solum": "FOCAL",
+}
+# COORD : un conjoint de même fonction précède ; PAIRE_1 : premier terme de et… et, uel… uel, aut… aut,
+# nec… nec ; PHRASE : ouvre une phrase reliée à la précédente ; FOCAL : « aussi, même », « seulement » ;
+# POSTPOSE : en deuxième position ; APRES_COORD : après un coordonnant (sed uero, sed etiam, sed tamen) ;
+# REPONSE : uero seul ; PAS_MEME : nec « pas même » ; NE_QUIDEM_* : quidem de ne… quidem
+LexQ, LQ = enum("LexQ", list(USAGES))
+Usage, US = enum("Usage", sorted({u for v in USAGES.values() for u in v.split()}))
+UposQ, UQ = enum("UposQ", ["CCONJ", "PART", "ADV"])
+RelQ, RQ = enum("RelQ", ["cc", "discourse", "advmod", "advmod_emph", "advmod_neg", "fixed"])
+
+
+def par_entree():
+    return dict(lex=Const("mot", LexQ), usage=Const("emploi", Usage))
+
+
+def par_sortie(s=""):
+    return dict(upos=Const("upos_q" + s, UposQ), rel=Const("rel_q" + s, RelQ))
+
+
+def par_domaine(e):
+    return Or([And(e["lex"] == LQ[l], un(e["usage"], US, u.split())) for l, u in USAGES.items()])
+
+
+def regles_par(ancienne):
+    corrige = not ancienne
+    def mot(e, *ls):
+        return un(e["lex"], LQ, ls)
+
+    def emploi(e, *us):
+        return un(e["usage"], US, us)
+
+    def cc(s):
+        return And(s["upos"] == UQ["CCONJ"], s["rel"] == RQ["cc"])
+
+    def r_co2(e, s):       # CO-2, CO-6 : coordonnant, le premier terme d'une paire compris
+        return Implies(And(mot(e, "et", "aut", "uel", "sed", "nec"), emploi(e, "COORD", "PAIRE_1")), cc(s))
+
+    def r_par1(e, s):      # PAR-1 : coordonnants entre deux phrases, uerum et ceterum compris
+        return Implies(And(mot(e, "et", "aut", "uel", "sed", "nec", "uerum", "ceterum"), emploi(e, "PHRASE", "COORD")),
+                       cc(s))
+
+    def r_neg5(e, s):      # NEG-5 : nec CCONJ ; « pas même » : advmod:neg
+        return Implies(mot(e, "nec"), And(s["upos"] == UQ["CCONJ"],
+                                          Implies(emploi(e, "PAS_MEME"), s["rel"] == RQ["advmod_neg"])))
+
+    def r_par2(e, s):      # PAR-2 : connecteurs PART discourse, jamais cc ni advmod ; uero ADV advmod hors connecteur
+        disc = And(s["upos"] == UQ["PART"], s["rel"] == RQ["discourse"])
+        return And(Implies(And(mot(e, "enim", "igitur"), emploi(e, "POSTPOSE", "APRES_COORD", "PHRASE")), disc),
+                   Implies(And(mot(e, "quidem"), emploi(e, "POSTPOSE", "NE_QUIDEM_SEPARE")), disc),
+                   Implies(And(mot(e, "uero"), emploi(e, "POSTPOSE")), disc),
+                   Implies(And(mot(e, "uero"), emploi(e, "REPONSE", "APRES_COORD")),
+                           And(s["upos"] == UQ["ADV"], s["rel"] == RQ["advmod"])))
+
+    def r_neg4(e, s):      # NEG-4 : ne quidem en contact : quidem fixed
+        return Implies(And(mot(e, "quidem"), emploi(e, "NE_QUIDEM_CONTIGU")),
+                       And(s["upos"] == UQ["PART"], s["rel"] == RQ["fixed"]))
+
+    def r_par4(e, s):
+        return Implies(mot(e, "tamen"), And(s["upos"] == UQ["ADV"], s["rel"] == RQ["advmod"]))
+
+    def r_foc(e, s):       # FOC-1, FOC-2, FOC-5, test 2 : et, uel sans conjoint avant eux : focalisants
+        sans_conjoint = emploi(e, "FOCAL") if corrige else emploi(e, "FOCAL", "PAIRE_1")
+        foc = Or(And(mot(e, "et", "uel"), sans_conjoint), And(mot(e, "etiam", "solum"), emploi(e, "FOCAL", "APRES_COORD")))
+        return And(Implies(foc, And(s["upos"] == UQ["ADV"], s["rel"] == RQ["advmod_emph"])),
+                   Implies(mot(e, "quoque"), And(s["upos"] == UQ["PART"], s["rel"] == RQ["advmod_emph"])))
+
+    def r_sub3(e, s):      # SUB-3 : « ceterum « du reste » (ADV) » ; depuis le 15 décembre 2026 : renvoi à PAR-1
+        return BoolVal(True) if corrige else Implies(mot(e, "ceterum"), s["upos"] == UQ["ADV"])
+
+    def r_par7(e, s):      # PAR-7 : liste fermée des PART
+        return Implies(s["upos"] == UQ["PART"], mot(e, "quidem", "uero", "enim", "igitur", "quoque"))
+
+    return [("CO-2/CO-6", r_co2), ("PAR-1", r_par1), ("NEG-5", r_neg5), ("PAR-2", r_par2), ("NEG-4", r_neg4),
+            ("PAR-4", r_par4), ("FOC (test 2)", r_foc), ("SUB-3", r_sub3), ("PAR-7", r_par7)]
+
+
+def verificateur_par(e, s):
+    """Les contrôles de scripts/verifier.py sur ces mots."""
+    def mot(*ls):
+        return un(e["lex"], LQ, [l for l in ls if l in USAGES])
+    return And(
+        Implies(And(mot(*verifier.CONNECTEURS), s["rel"] == RQ["cc"]), BoolVal(False)),
+        Implies(mot(*verifier.PARTICULES), Or(s["upos"] == UQ["PART"])),
+        Implies(mot("uero"), Or(And(s["upos"] == UQ["PART"], s["rel"] == RQ["discourse"]),
+                                And(s["upos"] == UQ["ADV"], s["rel"] == RQ["advmod"]), s["rel"] == RQ["fixed"])),
+        Implies(mot("ceterum"), And(s["upos"] == UQ["CCONJ"], s["rel"] == RQ["cc"])),
+        Implies(And(mot(*verifier.EMPHASE), s["upos"] == UQ["ADV"]), Not(un(s["rel"], RQ, ["advmod", "discourse"]))),
+    )
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -340,9 +659,9 @@ def trous(entree, domaine, regles, sortie, cle):
     return trouves
 
 
-def desaccords_verificateur(domaine, regles, verif):
+def desaccords_verificateur(domaine, regles, verif, entree=det_entree, sortie=det_sortie):
     """Analyses conformes aux règles que scripts/verifier.py rejetterait."""
-    e, o, s, trouves = det_entree(), det_sortie(), Solver(), []
+    e, o, s, trouves = entree(), sortie(), Solver(), []
     s.add(domaine(e), And([r(e, o) for _, r in regles]), Not(verif(e, o)))
     while s.check() == sat:
         m = s.model()
@@ -386,15 +705,25 @@ def rapport_liste(titre, cas, n):
     return len(cas)
 
 
-def main():
-    ancienne = "--ancienne" in sys.argv
-    n = int(sys.argv[sys.argv.index("--exemples") + 1]) if "--exemples" in sys.argv else 5
+def decrire_ptc(v):
+    traits = [k for k in ("t1", "t2", "dom", "lex", "subst", "subst_nom") if vrai(v[k])]
+    cadre = f", cadre {v['cadre']}" if str(v["forme"]) in ("GDV", "GER") else ""
+    return f"{v['forme']}, nom {v['nom']}{cadre}" + (f" [{' '.join(traits)}]" if traits else "")
+
+
+def decrire_dat(v):
+    return f"datif {v['sens']} dans {v['ctx']}"
+
+
+def decrire_par(v):
+    return f"{v['lex']} {v['usage']}"
+
+
+def famille_det_cop(ancienne, n):
     L = listes(ancienne)
-    print("Norme avant le 15 décembre 2026, lue à la lettre" if ancienne else "Norme actuelle")
     print("DET-1 :", ", ".join(sorted(L["d1"])))
     print("DET-2 :", ", ".join(sorted(L["d2"])))
-    print("DET-3 :", ", ".join(sorted(L["d3"]).__iter__()).replace("quis_qui", "quis, qui"))
-
+    print("DET-3 :", ", ".join(sorted(L["d3"])).replace("quis_qui", "quis, qui"))
     det_dom, det_reg = det_domaine(L), regles_det(ancienne)
     cop_reg = regles_cop(ancienne)
     total = 0
@@ -404,6 +733,12 @@ def main():
     total += rapport_liste(
         "DET, catégorie non déterminée",
         [f"{decrire_det(v)} : {a} ou {b}" for v, a, b in trous(det_entree, det_dom, det_reg, det_sortie, "upos")], n)
+    total += rapport_liste(
+        "DET, analyses conformes aux règles que verifier.py rejette",
+        [f"{decrire_det(v)} ⇒ {v['upos']} {v['rel']}" for v in
+         desaccords_verificateur(det_dom, det_reg, regles_verificateur(L))], n)
+    fondement = sorted(x for x in LEXEMES if ("op" in LEXEMES[x].split()) != (x in L["d3"]))
+    total += rapport_liste("DET-3, liste fermée et opposition quid / quod en désaccord", fondement, n)
     total += rapport_contradictions(
         "COP, contradictions",
         contradictions(cop_entree, cop_domaine_minimal, cop_reg, dict(tete=TT, rel=RS), cop_sortie), decrire_cop, n)
@@ -411,13 +746,54 @@ def main():
         "COP, tête non déterminée",
         [f"{decrire_cop(v)} : {a} ou {b}" for v, a, b in trous(cop_entree, cop_domaine_candidats, cop_reg, cop_sortie,
                                                               "tete")], n)
-    total += rapport_liste(
-        "DET, analyses conformes aux règles que verifier.py rejette",
-        [f"{decrire_det(v)} ⇒ {v['upos']} {v['rel']}" for v in
-         desaccords_verificateur(det_dom, det_reg, regles_verificateur(L))], n)
-    fondement = sorted(x for x in LEXEMES if ("op" in LEXEMES[x].split()) != (x in L["d3"]))
-    total += rapport_liste("DET-3, liste fermée et opposition quid / quod en désaccord", fondement, n)
+    return total
 
+
+def famille(nom, entree, domaine, regles, valeurs, sortie, cles, decrire, n, verif=None):
+    total = rapport_contradictions(f"{nom}, contradictions",
+                                   contradictions(entree, domaine, regles, valeurs, sortie), decrire, n)
+    for cle in cles:
+        total += rapport_liste(f"{nom}, {cle} non déterminé",
+                               [f"{decrire(v)} : {a} ou {b}" for v, a, b in trous(entree, domaine, regles, sortie, cle)],
+                               n)
+    if verif is not None:
+        total += rapport_liste(f"{nom}, analyses conformes aux règles que verifier.py rejette",
+                               [f"{decrire(v)} ⇒ " + " ".join(str(v[k]) for k in valeurs) for v in
+                                desaccords_verificateur(domaine, regles, verif, entree, sortie)], n)
+    return total
+
+
+def famille_ptc(ancienne, n):
+    return famille("PTC", ptc_entree, ptc_domaine, regles_ptc(ancienne), dict(upos=UPP, rel=RLP, nomrel=NR),
+                   ptc_sortie, ["upos", "rel", "nomrel"], decrire_ptc, n)
+
+
+def famille_dat(ancienne, n):
+    return famille("DAT", dat_entree, dat_domaine, regles_dat(ancienne), dict(rel=RD), dat_sortie, ["rel"],
+                   decrire_dat, n)
+
+
+def famille_par(ancienne, n):
+    return famille("PAR", par_entree, par_domaine, regles_par(ancienne), dict(upos=UQ, rel=RQ), par_sortie,
+                   ["upos", "rel"], decrire_par, n, verif=verificateur_par)
+
+
+FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, ABS, GER, SUB)",
+            "dat": "datif (OBQ, AG-2, IMP-5, COP-1, VOC-5)", "par": "coordonnants et particules (CO, PAR, NEG, FOC)"}
+
+
+def main():
+    ancienne = "--ancienne" in sys.argv
+    n = int(sys.argv[sys.argv.index("--exemples") + 1]) if "--exemples" in sys.argv else 5
+    noms = [a for a in sys.argv[1:] if a in FAMILLES] or list(FAMILLES)
+    print("Norme avant les corrections du 15 décembre 2026, lue à la lettre" if ancienne else "Norme actuelle")
+    total = 0
+    for f in noms:
+        print(f"\n=== {FAMILLES[f]}")
+        if f == "det-cop":
+            total += famille_det_cop(ancienne, n)
+        else:
+            total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")
     return 1 if total and not ancienne else 0
 
