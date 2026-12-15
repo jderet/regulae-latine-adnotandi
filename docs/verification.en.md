@@ -41,6 +41,7 @@ The checker covers tree shape, the relation inventory, closed categories, functi
 | [SUB-3](phaenomena/substantiuum.md#rule) | plural of a quantifier lemmatised as a plural (*omnes*, *pauci*…) |
 | [PRE-1](phaenomena/praepositiones.md#rule) | `ADP` outside `case`, or `case` on a non-`ADP` word |
 | [PTC-1](phaenomena/participium.md#rule) | participle as `amod` |
+| [IMP-6](phaenomena/impersonalia.md#rule) | `expl` relation |
 | inventory | relation not in the standard (`nsubj:outer`, `flat:gov`, `dislocated:csubj`…) |
 | inventory | dependent of a function word (`case`, `mark`, `cc`, `cop`, `aux`, `punct`) |
 | [EX-6](phaenomena/extra.md#rule), [EX-7](phaenomena/extra.md#rule) | `PUNCT` without `punct` or the reverse; number of roots other than 1 |
@@ -51,14 +52,14 @@ Deviations per 1,000 words, with the raw count in brackets. These figures measur
 
 | Rule | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **21.9 (636)** | **28.9 (846)** | **112.3 (23077)** | **29.7 (13364)** | **48.3 (11702)** | **30.0 (1665)** |
+| **Total** | **21.9 (636)** | **29.0 (848)** | **112.4 (23100)** | **29.7 (13364)** | **48.3 (11702)** | **30.0 (1665)** |
 | AG-3 | 3.9 (112) | — | 0.2 (34) | 0.1 (35) | — | 1.9 (105) |
 | CIR-1 | 0.2 (7) | 0.8 (24) | 1.0 (207) | 0.1 (32) | 0.0 (9) | 0.2 (11) |
 | CO-2 | — | 0.1 (4) | 0.1 (15) | 2.6 (1164) | 0.7 (163) | 0.1 (3) |
 | COP-1 | — | 0.0 (1) | — | — | — | — |
 | COP-3 | — | — | 0.1 (12) | — | 0.1 (14) | — |
 | COP-4 | — | — | 0.1 (12) | — | 0.1 (14) | — |
-| DET-1 | 1.7 (50) | 8.0 (235) | 57.7 (11852) | 11.0 (4946) | 9.9 (2404) | 5.7 (315) |
+| DET-1 | 1.7 (49) | 8.1 (237) | 57.8 (11875) | 11.0 (4946) | 9.9 (2404) | 5.7 (315) |
 | DET-2 | 0.3 (9) | 1.4 (42) | 0.2 (44) | 0.0 (15) | 0.0 (6) | 0.3 (18) |
 | DET-3 | 3.3 (97) | 2.3 (66) | 1.9 (388) | 5.0 (2265) | 5.3 (1296) | 3.2 (179) |
 | DET-5 | 0.8 (24) | 0.1 (2) | 6.2 (1270) | 0.2 (86) | 23.2 (5622) | 0.3 (15) |
@@ -78,7 +79,7 @@ Deviations per 1,000 words, with the raw count in brackets. These figures measur
 | PAR-2 | 0.5 (15) | 1.6 (46) | 23.8 (4890) | 4.1 (1826) | 0.9 (227) | 5.2 (291) |
 | PRE-1 | 0.2 (5) | 0.5 (14) | 0.4 (77) | 0.3 (119) | 2.4 (578) | 0.2 (12) |
 | PTC-1 | 0.4 (12) | 7.4 (215) | 0.0 (7) | — | — | — |
-| SUB-3 | 0.3 (9) | 0.9 (25) | — | — | — | 0.0 (1) |
+| SUB-3 | 0.3 (10) | 0.9 (25) | — | — | — | 0.0 (1) |
 | VOC-1 | 0.3 (8) | 0.3 (8) | — | 0.0 (1) | — | 0.1 (8) |
 | VOC-3 | 1.2 (36) | 0.3 (8) | — | 0.0 (4) | — | 0.4 (23) |
 | inventory | 0.7 (20) | 0.2 (5) | 0.7 (153) | 0.6 (255) | 3.3 (792) | 8.6 (476) |

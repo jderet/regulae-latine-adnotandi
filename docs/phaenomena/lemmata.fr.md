@@ -62,6 +62,8 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
     - `VERB`, `AUX` : `VerbForm` (Fin, Inf, Part, Ger, Gdv, Sup) ;
         - aux formes personnelles, `Mood` (Ind, Sub, Imp), `Tense`, `Aspect`, `Voice` (Act, Pass), `Person` et `Number` ;
         - aux participes et infinitifs, `Aspect` et `Voice` sans `Tense`, et en plus `Case`, `Gender` et `Number` pour les participes ;
+        - à l'adjectif verbal, les traits du participe (`Aspect=Prosp`) ; au gérondif et au supin, `Case` (et `Voice`, [LEM-9](#regle)) ;
+    - `ADP` : `AdpType` (Prep, Post) ([PRE-1](praepositiones.md#regle), [PRE-2](praepositiones.md#regle)) ;
     - `ADV` : `Degree` quand il y a degré, `NumType=Mult` ([NUM-6](numeri.md#regle)), `PronType=Neg` pour les adverbes négatifs ([NEG-6](negatio.md#regle)) ;
     - tous : `Polarity=Neg` pour les négateurs ([NEG-1](negatio.md#regle)), `Abbr=Yes`, `NumForm=Roman`, `Foreign=Yes`, `Typo=Yes` ([LG-9](../lemmatisatio/graphia.md)).
 
@@ -77,7 +79,7 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
     | parfait | Past | Perf |
     | plus-que-parfait | Pqp | Perf |
     | futur antérieur | Fut | Perf |
-    | participe présent | — | Imp |
+    | participe présent, infinitif présent | — | Imp |
     | participe parfait, infinitif parfait | — | Perf |
     | participe futur, adjectif verbal | — | Prosp |
 

@@ -2698,10 +2698,10 @@
 
 # sent_id = par-02f
 # text = hic enim uenit
-# regles = PAR-2
+# regles = PAR-2, PAR-7
 # note = enim et autem : PART discourse
 1	hic	hic	DET	_	_	3	nsubj	_	_
-2	enim	enim	PART	_	_	3	discourse	_	Proba=PAR-2:HDU
+2	enim	enim	PART	_	_	3	discourse	_	Proba=PAR-2:HDU,PAR-7:U
 3	uenit	venio	VERB	_	_	0	root	_	_
 
 # sent_id = par-03a
@@ -2738,9 +2738,9 @@
 
 # sent_id = par-04
 # text = tamen certe uenit
-# regles = PAR-4
+# regles = PAR-4, PAR-7
 # note = adverbes de liaison et d'attitude : ADV advmod
-1	tamen	tamen	ADV	_	_	3	advmod	_	Proba=PAR-4:HDU
+1	tamen	tamen	ADV	_	_	3	advmod	_	Proba=PAR-4:HDU,PAR-7:U
 2	certe	certe	ADV	_	_	3	advmod	_	Proba=PAR-4:HDU
 3	uenit	venio	VERB	_	_	0	root	_	_
 

@@ -17,12 +17,12 @@ The [list of tests](tests.md) describes every sentence, probe and injected fault
 
 | | |
 |---|---|
-| Sentences | 698, 1 to 10 words, Classical and Late Latin, plus 4 alternative trees |
-| Words | 2,233 excluding punctuation |
-| Probes | 1,377, on all 370 rules, each checked by at least two sentences |
-| Contrastive pairs | 30 |
-| Injected faults | 42, on the checker's 27 rules |
-| Mutations | 2,756: each probe, falsified on each of its fields, must fail |
+| Sentences | 711, 1 to 10 words, Classical and Late Latin, plus 5 alternative trees |
+| Words | 2,271 excluding punctuation |
+| Probes | 1,410, on all 371 rules, at least two per rule |
+| Contrastive pairs | 35 |
+| Injected faults | 56, on 32 of the checker's rules, plus the inventory and function words |
+| Mutations | 2,821: each probe, falsified on each of its fields, must fail |
 
 Each sentence illustrates one or more rules ([Rules](regulae.md) and [Lemmatisation](lemmatisatio/index.md)). Cases are written in `tests/benchmark/cas/*.txt`, one file per group of phenomena. `valider` derives three files from them:
 

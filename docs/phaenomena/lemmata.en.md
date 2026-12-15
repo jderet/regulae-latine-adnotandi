@@ -62,6 +62,8 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
     - `VERB`, `AUX`: `VerbForm` (Fin, Inf, Part, Ger, Gdv, Sup);
         - finite forms add `Mood` (Ind, Sub, Imp), `Tense`, `Aspect`, `Voice` (Act, Pass), `Person` and `Number`;
         - participles and infinitives add `Aspect` and `Voice` with no `Tense`, and participles also add `Case`, `Gender` and `Number`;
+        - the gerundive takes the participle's features (`Aspect=Prosp`); the gerund and the supine take `Case` (and `Voice`, [LEM-9](#rule));
+    - `ADP`: `AdpType` (Prep, Post) ([PRE-1](praepositiones.md#rule), [PRE-2](praepositiones.md#rule));
     - `ADV`: `Degree` where there is degree, `NumType=Mult` ([NUM-6](numeri.md#rule)), `PronType=Neg` for negative adverbs ([NEG-6](negatio.md#rule));
     - any category: `Polarity=Neg` for negators ([NEG-1](negatio.md#rule)), `Abbr=Yes`, `NumForm=Roman`, `Foreign=Yes`, `Typo=Yes` ([LG-9](../lemmatisatio/graphia.md)).
 
@@ -77,7 +79,7 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
     | perfect | Past | Perf |
     | pluperfect | Pqp | Perf |
     | future perfect | Fut | Perf |
-    | present participle | — | Imp |
+    | present participle, present infinitive | — | Imp |
     | perfect participle, perfect infinitive | — | Perf |
     | future participle, gerundive | — | Prosp |
 

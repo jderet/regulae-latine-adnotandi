@@ -33,7 +33,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
 | [Questions](#questions) | 9 | 29 | 45 |
 | [Negation](#negation) | 9 | 30 | 42 |
-| [Particles and connectives](#particles-and-connectives) | 7 | 21 | 30 |
+| [Particles and connectives](#particles-and-connectives) | 7 | 21 | 32 |
 | [Prepositions](#prepositions) | 8 | 28 | 36 |
 | [The noun phrase](#the-noun-phrase) | 7 | 22 | 26 |
 | [Vocatives and interjections](#vocatives-and-interjections) | 6 | 15 | 20 |
@@ -65,7 +65,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **716** | **1408** |
+| **Total** | **371** | **716** | **1410** |
 
 Sentences count the 711 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
@@ -2530,6 +2530,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `par-02d` *ergo uenit*
     - *ergo* : `PART`
     - *ergo : particule d'interaction, PART discourse comme igitur*
+- `par-02f` *hic enim uenit*
+    - *enim* : `PART`
+    - *enim et autem : PART discourse*
+- `par-04` *tamen certe uenit*
+    - *tamen* : `ADV`
+    - *adverbes de liaison et d'attitude : ADV advmod*
 
 ### Prepositions
 

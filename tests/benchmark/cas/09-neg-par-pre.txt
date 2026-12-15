@@ -189,7 +189,7 @@ considerate considero VERB 0 root
 § par-02f PAR-2
 # note = enim et autem : PART discourse
 hic hic DET 3 nsubj
-enim enim PART 3 discourse @PAR-2:HDU
+enim enim PART 3 discourse @PAR-2:HDU @PAR-7:U
 uenit venio VERB 0 root
 
 § par-03a PAR-3
@@ -220,7 +220,7 @@ enim enim PART 6 discourse @PAR-3
 
 § par-04 PAR-4
 # note = adverbes de liaison et d'attitude : ADV advmod
-tamen tamen ADV 3 advmod @PAR-4:HDU
+tamen tamen ADV 3 advmod @PAR-4:HDU @PAR-7:U
 certe certe ADV 3 advmod @PAR-4:HDU
 uenit venio VERB 0 root
 

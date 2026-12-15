@@ -31,7 +31,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
 | [Interrogation](#interrogation) | 9 | 29 | 45 |
 | [Négation](#negation) | 9 | 30 | 42 |
-| [Particules et connecteurs](#particules-et-connecteurs) | 7 | 21 | 30 |
+| [Particules et connecteurs](#particules-et-connecteurs) | 7 | 21 | 32 |
 | [Prépositions](#prepositions) | 8 | 28 | 36 |
 | [Groupe nominal](#groupe-nominal) | 7 | 22 | 26 |
 | [Vocatif et interjections](#vocatif-et-interjections) | 6 | 15 | 20 |
@@ -63,7 +63,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **716** | **1408** |
+| **Total** | **371** | **716** | **1410** |
 
 Les phrases comptent les 711 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
@@ -2528,6 +2528,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `par-02d` *ergo uenit*
     - *ergo* : `PART`
     - *ergo : particule d'interaction, PART discourse comme igitur*
+- `par-02f` *hic enim uenit*
+    - *enim* : `PART`
+    - *enim et autem : PART discourse*
+- `par-04` *tamen certe uenit*
+    - *tamen* : `ADV`
+    - *adverbes de liaison et d'attitude : ADV advmod*
 
 ### Prépositions
 

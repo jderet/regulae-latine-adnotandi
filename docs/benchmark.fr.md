@@ -17,12 +17,12 @@ La [liste des tests](tests.md) décrit chaque phrase, chaque sonde et chaque fau
 
 | | |
 |---|---|
-| Phrases | 698, de 1 à 10 mots, classiques et tardives, et 4 arbres alternatifs |
-| Mots | 2 233 hors ponctuation |
-| Sondes | 1 377, sur les 370 règles, chacune vérifiée par au moins deux phrases |
-| Paires contrastives | 30 |
-| Fautes injectées | 42, sur les 27 règles du vérificateur |
-| Mutations | 2 756 : chaque sonde, faussée sur chacun de ses champs, doit échouer |
+| Phrases | 711, de 1 à 10 mots, classiques et tardives, et 5 arbres alternatifs |
+| Mots | 2 271 hors ponctuation |
+| Sondes | 1 410, sur les 371 règles, au moins deux par règle |
+| Paires contrastives | 35 |
+| Fautes injectées | 56, sur 32 règles du vérificateur, plus l'inventaire et les mots-outils |
+| Mutations | 2 821 : chaque sonde, faussée sur chacun de ses champs, doit échouer |
 
 Chaque phrase illustre une ou plusieurs règles de la norme ([Règles](regulae.md) et [Lemmatisation](lemmatisatio/index.md)). Les cas sont rédigés dans `tests/benchmark/cas/*.txt`, un fichier par groupe de fiches. `valider` en tire trois fichiers :
 
