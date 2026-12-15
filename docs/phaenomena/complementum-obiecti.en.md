@@ -30,7 +30,7 @@
 - Every UD treebank follows this analysis, CIRCSE included in 17 cases out of 21.
 - The presence of *esse* is the formal criterion that separates the object complement from the AcI (OC-4).
 
-**Compared with adnotationes-latinae.** The rule is the same (decision 28). It also rules out `advcl:pred`, which CIRCSE uses 4 times with *reddo*, *praesto* and *habeo*.
+**Compared with adnotationes-latinae.** The rule is the same (decision 28). **Validated departure** (11 December 2026): it also rules out `advcl:pred`, which CIRCSE uses 4 times with *reddo*, *praesto* and *habeo*.
 
 ## At a glance
 

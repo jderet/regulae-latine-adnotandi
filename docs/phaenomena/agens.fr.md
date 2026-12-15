@@ -17,7 +17,7 @@
 
 **Fondements.** Pinkster (I, § 5.8) oppose l'agent, marqué par *ab* + ablatif et, avec des restrictions, par le datif, à la cause, marquée par l'ablatif sans préposition : *ventisque fluctibusque iactatae*, *interierint fame*. L'origine (*natus*) relève pour lui des verbes de descendance (I, § 4.45). UD propose le sous-type `obl:agent` pour l'agent du passif. PROIEL et ITTB le réservent à *a/ab* (et au datif) : ils suivent ainsi la distinction de Pinkster.
 
-**Par rapport à adnotationes-latinae.** La norme est la même pour AG-1 et AG-2 (décision 34). Elle s'en écarte pour AG-3 et AG-4. CIRCSE et la décision 105 donnent `obl:agent` à l'ablatif d'une force et au parent après *natus*. La norme proposée suit Pinkster : l'ablatif sans préposition est une cause (`obl`). C'est aussi un critère formel, alors que la frontière entre force et instrument dépendait du sens.
+**Par rapport à adnotationes-latinae.** La norme est la même pour AG-1 et AG-2 (décision 34). **Écart validé** (11 décembre 2026) : elle s'en écarte pour AG-3 et AG-4. CIRCSE et la décision 105 donnent `obl:agent` à l'ablatif d'une force et au parent après *natus*. La présente norme suit Pinkster : l'ablatif sans préposition est une cause (`obl`). C'est aussi un critère formel, alors que la frontière entre force et instrument dépendait du sens.
 
 ## En bref
 

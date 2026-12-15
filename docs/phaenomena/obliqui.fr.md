@@ -24,7 +24,7 @@ Sinon, le complément est `obl`. Un doute entre `obl:arg` et `obl` se règle par
 
 **Fondements.** Pinkster (I, § 4.23–4.36) traite ces compléments comme les objets de verbes à deux places qui régissent un autre cas que l'accusatif : datif (§ 4.24–4.25), ablatif (§ 4.28–4.32), génitif (§ 4.34–4.36). Il traite le destinataire comme le troisième argument des verbes à trois places (§ 4.52), et le complément de l'adjectif comme un argument (§ 4.92 : *dignus verberibus*). UD réserve `obj` à l'objet direct et range les autres arguments parmi les obliques. Le sous-type `obl:arg` est celui de CIRCSE, PROIEL, ITTB et UDante. Perseus met `obj` sur les ablatifs et les génitifs. C'est un reste de la relation `OBJ` du LDT, qui ne distinguait pas les cas, et la norme ne le suit pas.
 
-**Par rapport à adnotationes-latinae.** La norme est la même (décision 21). Elle s'en écarte sur un point : les compléments des adjectifs, que la norme laissait en `obl` ou en `nmod`, sont ici `obl:arg` (OBQ-4).
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 21). **Écart validé** (11 décembre 2026) sur un point : les compléments des adjectifs, que la norme laissait en `obl` ou en `nmod`, sont ici `obl:arg` (OBQ-4).
 
 ## En bref
 

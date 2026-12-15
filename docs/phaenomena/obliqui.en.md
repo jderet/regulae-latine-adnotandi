@@ -34,7 +34,7 @@ Otherwise the complement is `obl`. A doubt between `obl:arg` and `obl` is settle
 - The subtype `obl:arg` is used by CIRCSE, PROIEL, ITTB and UDante.
 - Perseus uses `obj` for ablatives and genitives. This is a leftover of the LDT's `OBJ` relation, which did not distinguish cases, and the standard does not follow it.
 
-**Compared with adnotationes-latinae.** The rule is the same (decision 21), except on one point: complements of adjectives, which the norm left as `obl` or `nmod`, are `obl:arg` here (OBQ-4).
+**Compared with adnotationes-latinae.** The rule is the same (decision 21), with one **validated departure** (11 December 2026): complements of adjectives, which the norm left as `obl` or `nmod`, are `obl:arg` here (OBQ-4).
 
 ## At a glance
 

@@ -23,7 +23,7 @@
 
 **Fondements.** Pinkster (I, § 4.87–4.89) fait de l'attribut de l'objet un troisième argument du verbe (« object complement »). Il note l'ambiguïté avec l'infinitive sans *esse* après *puto* (§ 4.87). La catégorie qui peut être attribut de l'objet est donnée au tableau 9.7 (§ 9.20). UD rend l'attribut obligatoire par `xcomp` (page `xcomp` : *I consider her honest*). C'est l'analyse de tous les treebanks UD, CIRCSE compris dans 17 cas sur 21. La présence de *esse* est le critère formel qui sépare l'attribut de l'objet de l'infinitive (OC-4).
 
-**Par rapport à adnotationes-latinae.** La norme est la même (décision 28). Elle exclut en plus `advcl:pred`, que CIRCSE emploie 4 fois avec *reddo*, *praesto* et *habeo*.
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 28). **Écart validé** (11 décembre 2026) : elle exclut en plus `advcl:pred`, que CIRCSE emploie 4 fois avec *reddo*, *praesto* et *habeo*.
 
 ## En bref
 

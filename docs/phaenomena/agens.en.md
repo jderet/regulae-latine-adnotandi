@@ -24,7 +24,7 @@
 - UD offers the subtype `obl:agent` for the agent of a passive.
 - PROIEL and ITTB reserve it for *a/ab* (and the dative), and so follow Pinkster's distinction.
 
-**Compared with adnotationes-latinae.** The rule is the same for AG-1 and AG-2 (decision 34). It departs from the norm for AG-3 and AG-4. CIRCSE and decision 105 give `obl:agent` to the ablative of a force and to the parent after *natus*. The proposed standard follows Pinkster: the bare ablative is a cause (`obl`). This is also a formal criterion, whereas the line between force and instrument depended on meaning.
+**Compared with adnotationes-latinae.** The rule is the same for AG-1 and AG-2 (decision 34). **Validated departure** (11 December 2026): it departs from the norm for AG-3 and AG-4. CIRCSE and decision 105 give `obl:agent` to the ablative of a force and to the parent after *natus*. The present standard follows Pinkster: the bare ablative is a cause (`obl`). This is also a formal criterion, whereas the line between force and instrument depended on meaning.
 
 ## At a glance
 

@@ -43,7 +43,7 @@ UD must fit direct speech into the tree. Two pages give the rule:
 
 The standard follows the Latin page. The `:reported` subtype signals that this complement is not an ordinary object, which matches Pinkster's remark. It is also the only option that does not depend on where the verb stands, which cannot always be decided (*audior, uates ait, rata uerba fudi*: inserted, or following?). This is the practice of CIRCSE (9 of 9) and UDante (77 %).
 
-**Compared with adnotationes-latinae.** OR-1 departs from decision 35. That decision makes inserted *inquit* and *ait* a `parataxis:reporting` of the speech, which is not CIRCSE's practice. Decision 36 (a preceding verb: `ccomp:reported`) is kept and extended to every position. OR-4 gives `parataxis:reporting` the meaning it has in CIRCSE and on UD's Latin page: a parenthesis.
+**Compared with adnotationes-latinae.** **Validated departure** (11 December 2026): OR-1 departs from decision 35. That decision makes inserted *inquit* and *ait* a `parataxis:reporting` of the speech, which is not CIRCSE's practice. Decision 36 (a preceding verb: `ccomp:reported`) is kept and extended to every position. OR-4 gives `parataxis:reporting` the meaning it has in CIRCSE and on UD's Latin page: a parenthesis.
 
 ## Summary
 

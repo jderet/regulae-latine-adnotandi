@@ -52,7 +52,7 @@ In the Latin UD treebanks, *hic* followed by a nominative masculine singular nou
 - A complete tree, rather than a list of differences in MISC, can be validated and queried as it is. It also stays consistent when a reading changes several words (ablative absolute or `obl`, relative or indirect question).
 - The state of the art (on the French page) shows how other projects keep or discard ambiguity: one analysis in UD and in all Latin treebanks; all analyses with the chosen one in LinGO Redwoods (HPSG); multiple tags on a word in the Penn Treebank.
 
-**Compared with adnotationes-latinae.** **Validated departure**: adnotationes-latinae chooses "the most probable reading" and records the doubt in NOTE (`doute:`), without keeping the other reading. Of the corpus's 173,599 `Doute=` marks, almost all concern the lemma or the state of the text. Reading ambiguities are recorded only in free text and rarely (42 `lecture_incertaine`, 4 `construction_ambiguë`). AMB-2 keeps adnotationes-latinae's choice as the reference, and AMB-3 adds the tree of the other reading.
+**Compared with adnotationes-latinae.** **Validated departure** (12 December 2026): adnotationes-latinae chooses "the most probable reading" and records the doubt in NOTE (`doute:`), without keeping the other reading. Of the corpus's 173,599 `Doute=` marks, almost all concern the lemma or the state of the text. Reading ambiguities are recorded only in free text and rarely (42 `lecture_incertaine`, 4 `construction_ambiguë`). AMB-2 keeps adnotationes-latinae's choice as the reference, and AMB-3 adds the tree of the other reading.
 
 ## See also
 

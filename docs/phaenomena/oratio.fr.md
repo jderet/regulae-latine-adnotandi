@@ -43,7 +43,7 @@ UD doit faire entrer le discours direct dans l'arbre. Deux pages donnent la règ
 
 La norme suit la page latine : le sous-type `:reported` signale que ce complément n'est pas un objet ordinaire, ce qui rejoint la remarque de Pinkster. C'est aussi le seul choix qui ne dépend pas de la place du verbe, qui ne se décide pas toujours (*audior, uates ait, rata uerba fudi* : incise ou verbe qui suit ?). C'est la pratique de CIRCSE (9 sur 9) et d'UDante (77 %).
 
-**Par rapport à adnotationes-latinae.** OR-1 s'écarte de la décision 35. Elle fait d'*inquit* et d'*ait* en incise une `parataxis:reporting` du discours, ce qui n'est pas la pratique de CIRCSE. La décision 36 (verbe qui précède : `ccomp:reported`) est reprise et étendue à toutes les positions. OR-4 donne à `parataxis:reporting` le sens que lui donnent CIRCSE et la page latine d'UD : la parenthèse.
+**Par rapport à adnotationes-latinae.** **Écart validé** (11 décembre 2026) : OR-1 s'écarte de la décision 35. Elle fait d'*inquit* et d'*ait* en incise une `parataxis:reporting` du discours, ce qui n'est pas la pratique de CIRCSE. La décision 36 (verbe qui précède : `ccomp:reported`) est reprise et étendue à toutes les positions. OR-4 donne à `parataxis:reporting` le sens que lui donnent CIRCSE et la page latine d'UD : la parenthèse.
 
 ## En bref
 
