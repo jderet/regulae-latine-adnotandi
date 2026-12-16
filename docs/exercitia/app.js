@@ -107,7 +107,7 @@ function el(tag, attrs, ...enfants) {
   for (const c of enfants.flat()) if (c != null && c !== false) e.append(c instanceof Node ? c : document.createTextNode(c));
   return e;
 }
-/* Mini-markdown : *latin*, **gras**, `code`, listes « - », paragraphes. */
+/* Mini-markdown : *latin*, **gras**, `code`, listes « - », paragraphes, blocs ``` … ```. */
 function fmtLigne(s, liens = true) {
   const r = esc(s)
     .replace(/`([^`]+)`/g, '<code>$1</code>')
@@ -117,8 +117,12 @@ function fmtLigne(s, liens = true) {
 }
 function fmt(s) {
   if (!s) return '';
-  const blocs = String(s).trim().split(/\n\s*\n/);
+  const codes = [];
+  const src = String(s).trim().replace(/```\n?([\s\S]*?)\n?```/g, (m, c) => `\n\n\u0000${codes.push(c) - 1}\u0000\n\n`);
+  const blocs = src.trim().split(/\n\s*\n/).filter(b => b.trim());
   return blocs.map(b => {
+    const k = b.trim().match(/^\u0000(\d+)\u0000$/);
+    if (k) return '<pre class="code">' + esc(codes[+k[1]]) + '</pre>';
     const lignes = b.split('\n');
     if (lignes.every(l => /^\s*- /.test(l))) return '<ul>' + lignes.map(l => '<li>' + fmtLigne(l.replace(/^\s*- /, '')) + '</li>').join('') + '</ul>';
     return '<p>' + lignes.map(fmtLigne).join('<br>') + '</p>';
@@ -152,8 +156,10 @@ function texte(toks) {
 
 /* ---------- Développement des items ---------- */
 
-const DUREES = { qcm: 25, vf: 12, rel: 20, head: 15, upos: 12, lemme: 15, err: 35 };
+const DUREES = { qcm: 25, vf: 12, rel: 20, head: 15, upos: 12, lemme: 15, err: 35, saisie: 30 };
 function estimer(it) {
+  if (it.type === 'ordre') return 8 * it.lignes.length + 10;
+  if (it.type === 'trous') return 10 * it.trous.length + 12;
   if (it.type === 'arbre') return it.tokens.filter(t => t.upos !== 'PUNCT').length * (it.avecUpos ? 20 : 14);
   if (it.type === 'tri') return 6 * it.lignes.length + 8;
   if (it.type === 'feats') return 8 * it.traits.length + 6;
@@ -195,6 +201,9 @@ function developper() {
         } else if (raw.t === 'qcm') push({ type: 'qcm', q: raw.q, o: raw.o, a: raw.a }, 0);
         else if (raw.t === 'vf') push({ type: 'vf', q: raw.q, a: raw.a }, 0);
         else if (raw.t === 'tri') push({ type: 'tri', q: raw.q, cats: raw.cats, lignes: raw.l }, 0);
+        else if (raw.t === 'ordre') push({ type: 'ordre', q: raw.q, lignes: raw.l }, 0);
+        else if (raw.t === 'saisie') push({ type: 'saisie', q: raw.q, a: raw.a, ph: raw.ph }, 0);
+        else if (raw.t === 'trous') push({ type: 'trous', q: raw.q, code: raw.code, trous: raw.b }, 0);
         else console.warn('item inconnu', raw);
       });
     });
@@ -718,12 +727,91 @@ const RENDUS = {
         return { ok: j === rangs.length, detail: `${j} sur ${rangs.length} bien classés.`, score: j / rangs.length };
       }
     };
+  },
+
+  /* Remettre des lignes dans l'ordre : it.lignes est donné dans le bon ordre. */
+  ordre(it) {
+    const n = it.lignes.length;
+    let ordre = melange([...Array(n).keys()], hash(it.id));
+    if (ordre.every((v, i) => v === i)) ordre.reverse();
+    const liste = el('ol', { class: 'ordre' });
+    const dessiner = () => {
+      liste.innerHTML = '';
+      ordre.forEach((k, i) => {
+        const monter = el('button', { type: 'button', class: 'fleche', title: 'Monter', disabled: i === 0 || null }, '↑');
+        const descendre = el('button', { type: 'button', class: 'fleche', title: 'Descendre', disabled: i === n - 1 || null }, '↓');
+        monter.addEventListener('click', () => { if (e.dataset.fige) return; [ordre[i - 1], ordre[i]] = [ordre[i], ordre[i - 1]]; dessiner(); });
+        descendre.addEventListener('click', () => { if (e.dataset.fige) return; [ordre[i + 1], ordre[i]] = [ordre[i], ordre[i + 1]]; dessiner(); });
+        const cls = e.dataset.fige ? (k === i ? ' juste' : ' faux') : '';
+        liste.append(el('li', { class: 'ordre-ligne' + cls }, el('span', { class: 'lib', html: fmtLigne(it.lignes[k], false) }),
+          e.dataset.fige ? null : el('span', { class: 'fleches' }, monter, descendre)));
+      });
+    };
+    const e = el('div', null, el('div', { class: 'consigne', html: fmt(it.q) }),
+      el('p', { class: 'doux petit' }, 'Déplace les lignes avec les flèches.'), liste);
+    dessiner();
+    return {
+      el: e,
+      verifier() {
+        e.dataset.fige = '1';
+        const j = ordre.filter((k, i) => k === i).length;
+        dessiner();
+        const ok = j === n;
+        const detail = ok ? '' : 'Ordre attendu :<ol>' + it.lignes.map(l => '<li>' + fmtLigne(l, false) + '</li>').join('') + '</ol>';
+        return { ok, detail };
+      }
+    };
+  },
+
+  /* Réponse tapée : it.a liste les réponses admises (casse, espaces et chevrons ignorés). */
+  saisie(it) {
+    const norm = v => String(v).trim().toLowerCase().replace(/^<|>$/g, '').replace(/\s+/g, ' ');
+    const inp = el('input', { type: 'text', class: 'saisie-libre', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', placeholder: it.ph || 'réponse…' });
+    const e = el('div', null, el('div', { class: 'consigne', html: fmt(it.q) }), inp);
+    setTimeout(() => inp.focus(), 30);
+    return {
+      el: e,
+      verifier() {
+        if (!inp.value.trim()) return null;
+        inp.disabled = true;
+        const ok = it.a.some(a => norm(a) === norm(inp.value));
+        inp.classList.add(ok ? 'juste' : 'faux');
+        return { ok, detail: ok ? '' : `Réponse attendue : <code>${esc(it.a[0])}</code>.` };
+      }
+    };
+  },
+
+  /* Code à compléter : {{0}}, {{1}}… sont des menus ; le premier choix de chaque it.trous[i] est le bon. */
+  trous(it) {
+    const sels = [];
+    const pre = el('pre', { class: 'code trous' });
+    String(it.code).split(/(\{\{\d+\}\})/).forEach(bout => {
+      const m = bout.match(/^\{\{(\d+)\}\}$/);
+      if (!m) { pre.append(bout); return; }
+      const opts = it.trous[+m[1]];
+      const s = el('select', null, el('option', { value: '' }, '……'), ...melange(opts, hash(it.id + m[1])).map(o => el('option', { value: o }, o)));
+      sels[+m[1]] = s;
+      pre.append(s);
+    });
+    const e = el('div', null, el('div', { class: 'consigne', html: fmt(it.q) }), pre);
+    return {
+      el: e,
+      verifier() {
+        if (sels.some(s => !s.value)) return null;
+        let j = 0;
+        sels.forEach((s, i) => { const ok = s.value === it.trous[i][0]; if (ok) j++; s.classList.add(ok ? 'juste' : 'faux'); s.disabled = true; });
+        const ok = j === sels.length;
+        const detail = ok ? '' : 'Réponses attendues : ' + it.trous.map(t => `<code>${esc(t[0])}</code>`).join(', ') + '.';
+        return { ok, detail };
+      }
+    };
   }
 };
 
 const NOMS_TYPES = {
   rel: 'Relation', head: 'Tête', upos: 'Catégorie', lemme: 'Lemme', feats: 'Traits', arbre: 'Arbre complet',
-  err: 'Trouver l\'erreur', qcm: 'Question', vf: 'Vrai ou faux', tri: 'Classement'
+  err: 'Trouver l\'erreur', qcm: 'Question', vf: 'Vrai ou faux', tri: 'Classement',
+  ordre: 'Remettre en ordre', saisie: 'Réponse libre', trous: 'Compléter le code'
 };
 
 /* ---------- Vues ---------- */
@@ -745,7 +833,7 @@ function vueAccueil() {
       el('div', null, el('b', null, `${b.faits}`), 'déjà faits'),
       el('div', null, el('b', null, b.faits ? Math.round(100 * b.justes / b.faits) + ' %' : '—'), 'de réussite')
     ));
-  const etages = [['Fondations', 0, 3], ['La proposition simple', 4, 8], ['Phrase complexe', 9, 14], ['Marges de la phrase et révision', 15, 99]];
+  const etages = [['Fondations', 0, 3], ['La proposition simple', 4, 8], ['Phrase complexe', 9, 14], ['Marges de la phrase et révision', 15, 17], ['Ressources liées', 18, 99]];
   for (const [nom, a, z] of etages) {
     const ps = EXERCITIA.parts.filter(p => p.num >= a && p.num <= z);
     if (!ps.length) continue;

@@ -233,3 +233,21 @@ svg.arbre .zone-mot:hover, svg.arbre .zone-mot.survol { stroke: var(--accent); s
 svg.arbre .zone-mot.choisi { stroke: var(--accent); stroke-width: 2.2; fill: var(--accent-clair); fill-opacity: 1; }
 svg.arbre .zone-mot.fige { cursor: default; stroke-dasharray: 2 3; }
 svg.arbre .trait-souris { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 5 4; pointer-events: none; }
+
+/* Blocs de code (Turtle, SPARQL) et exercices de mise en ordre */
+pre.code {
+  font-family: var(--mono); font-size: .86rem; line-height: 1.5; white-space: pre-wrap; word-break: break-word;
+  background: var(--fond); border: 1px solid var(--ligne); border-radius: 8px; padding: .7rem .9rem; margin: .6rem 0;
+}
+.lecon pre.code { background: var(--carte); }
+pre.code.trous select { font-family: var(--mono); font-size: .86rem; padding: .1rem .3rem; margin: .1rem 0; }
+.consigne pre.code { font-weight: 400; }
+input.saisie-libre { font-family: var(--mono); font-size: 1rem; min-width: min(28rem, 100%); }
+ol.ordre { padding-left: 1.6rem; margin: .6rem 0; }
+.ordre-ligne { padding: .2rem .4rem; margin: .3rem 0; border: 1.5px solid var(--ligne); border-radius: 8px; background: var(--fond); }
+.ordre-ligne { display: list-item; }
+.ordre-ligne .lib { display: inline; }
+.ordre-ligne .fleches { float: right; display: inline-flex; gap: .25rem; }
+.ordre-ligne.juste { border-color: var(--juste); background: var(--juste-fond); }
+.ordre-ligne.faux { border-color: var(--faux); background: var(--faux-fond); }
+button.fleche { padding: .05rem .5rem; font-size: .85rem; background: transparent; color: var(--accent); }

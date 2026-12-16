@@ -3,7 +3,8 @@
  *
  *   node scripts/exercitia.mjs regles    écrit docs/exercitia/data/regles.js à partir de docs/regulae.fr.md
  *                                         et des chapitres de docs/lemmatisatio
- *   node scripts/exercitia.mjs verifier  contrôle les données : arbres bien formés, inventaires, réponses,
+ *   node scripts/exercitia.mjs verifier  contrôle les données : arbres bien formés, inventaires, réponses
+ *                                         (QCM, vrai/faux, classements, mises en ordre, réponses libres, code à compléter),
  *                                         règles citées, lemmes présents dans le Vocabularium ; exporte
  *                                         toutes les phrases en CoNLL-U et les passe à scripts/verifier.py
  */
@@ -117,7 +118,7 @@ function verifier() {
   const pb = [], avert = [], conllu = [], vus = new Set(), lemmesInconnus = new Map();
   let nItems = 0, secondes = 0;
   const stats = [];
-  const DUREES = { qcm: 25, vf: 12, rel: 20, head: 15, upos: 12, lemme: 15, err: 35 };
+  const DUREES = { qcm: 25, vf: 12, rel: 20, head: 15, upos: 12, lemme: 15, err: 35, saisie: 30 };
   EX.parts.sort((a, b) => a.num - b.num);
   for (const p of EX.parts) {
     let np = 0, sp = 0;
@@ -130,7 +131,7 @@ function verifier() {
           if (EXCLUES.includes(id)) pb.push(`${ou} : règle en débat citée (${id})`);
           else if (!R[id]) pb.push(`${ou} : règle inconnue ${id}`);
         }
-        if (!raw.r) avert.push(`${ou} : pas de règle citée`);
+        if (!raw.r && !p.horsNorme) avert.push(`${ou} : pas de règle citée`);
         if (raw.s) {
           const T = parseS(raw.s);
           if (raw.ask && !raw.ask.length) pb.push(`${ou} : phrase sans exercice`);
@@ -233,6 +234,21 @@ function verifier() {
         } else if (raw.t === 'tri') {
           raw.l.forEach(([, c]) => { if (!(c >= 0 && c < raw.cats.length)) pb.push(`${ou} : catégorie de tri invalide`); });
           compte('tri', 6 * raw.l.length + 8);
+        } else if (raw.t === 'ordre') {
+          if (!Array.isArray(raw.l) || raw.l.length < 3) pb.push(`${ou} : mise en ordre de moins de trois lignes`);
+          else if (new Set(raw.l).size !== raw.l.length) pb.push(`${ou} : lignes en double`);
+          if (!raw.e) avert.push(`${ou} : mise en ordre sans explication`);
+          compte('ordre', 8 * raw.l.length + 10);
+        } else if (raw.t === 'saisie') {
+          if (!Array.isArray(raw.a) || !raw.a.length) pb.push(`${ou} : réponse libre sans réponse admise`);
+          if (!raw.e) avert.push(`${ou} : réponse libre sans explication`);
+          compte('saisie', DUREES.saisie);
+        } else if (raw.t === 'trous') {
+          const n = [...String(raw.code).matchAll(/\{\{(\d+)\}\}/g)].map(m => +m[1]);
+          if (!Array.isArray(raw.b) || n.length !== raw.b.length || n.some((k, i) => k !== i)) pb.push(`${ou} : trous et menus ne correspondent pas`);
+          else raw.b.forEach((o, i) => { if (o.length < 2 || new Set(o).size !== o.length) pb.push(`${ou} : menu ${i} invalide`); });
+          if (!raw.e) avert.push(`${ou} : code à compléter sans explication`);
+          compte('trous', 10 * (raw.b || []).length + 12);
         } else pb.push(`${ou} : item sans type`);
       });
     });
