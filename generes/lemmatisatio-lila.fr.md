@@ -6,14 +6,16 @@ Pondération : 1 838 335 mots du LASLA, dont 1 722 483 (93.7 %) ont pour
 |---|---|---:|---:|---:|
 | lemme | un seul lemme LiLa de même graphie et de même catégorie | 54 959 | 76.9 % | 87.5 % |
 | flexion | plusieurs lemmes, un seul de même flexion (déclinaison, genre, conjugaison) | 1 062 | 1.5 % | 4.6 % |
-| circse | plusieurs lemmes, départagés par la correspondance Lewis & Short → LiLa du CIRCSE | 691 | 1.0 % | 2.7 % |
-| elimination | plusieurs lemmes, départagés par élimination (l'homonyme a pris l'autre nœud) | 96 | 0.1 % | 0.4 % |
+| circse | plusieurs lemmes, départagés par la correspondance Lewis & Short → LiLa du CIRCSE | 683 | 1.0 % | 2.5 % |
+| elimination | plusieurs lemmes, départagés par élimination (l'homonyme a pris l'autre nœud) | 97 | 0.1 % | 0.2 % |
 | hypolemme | pas de lemme, mais un hypolemme de même catégorie (LD-8) | 4 147 | 5.8 % | 3.5 % |
 | categorie | même graphie, mais dans une autre catégorie seulement | 3 991 | 5.6 % | 1.3 % |
-| ambigu | plusieurs lemmes que rien ne départage | 178 | 0.2 % | 0.2 % |
+| ambigu | plusieurs lemmes que rien ne départage | 185 | 0.3 % | 0.5 % |
 | absent | aucun nœud de même graphie | 6 354 | 8.9 % | 0.0 % |
 
-Contrôle : là où la graphie et la flexion suffisent et où le CIRCSE relie l'article du Lewis & Short, les deux méthodes donnent le même lemme dans 36 733 cas sur 36 857 (99.7 %).
+Contrôle : là où la graphie et la flexion suffisent et où le CIRCSE relie l'article du Lewis & Short à un seul lemme, les deux méthodes donnent le même lemme dans 36 712 cas sur 36 819 (99.7 %).
+
+Le CIRCSE relie à plusieurs lemmes LiLa les articles du Lewis & Short de 83 entrées (un seul article *tempus* pour « temps » et « tempe ») ; ces liens ne départagent que si un seul des nœuds est candidat.
 
 Hypolemmes par type : `POS_ADV` 2 145, `PERF_PART` 1 330, `PRES_PART` 380, `GERDV` 41, `FUT_PART` 27, `SUP_ADV` 26, `COMP_ADV` 15, `COMP` 9, `PRON` 3, `SUP` 2.
 
@@ -21,10 +23,14 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 
 ### Entrées ambiguës
 
-178 entrées, de la plus fréquente dans le LASLA à la moins fréquente.
+185 entrées, de la plus fréquente dans le LASLA à la moins fréquente.
 
 | Entrée | Lemme | UPOS | Mots du LASLA | Candidats LiLa |
 |---|---|---|---:|---|
+| `L070129` | *tempus* | NOUN | 1 490 | lemma/127522 *tempus* NOUN n3n<br>lemma/127796 *tempus* NOUN n3n |
+| `L070130` | *tempus* | NOUN | 1 490 | lemma/127522 *tempus* NOUN n3n<br>lemma/127796 *tempus* NOUN n3n |
+| `L071815` | *totus* | ADJ | 1 148 | lemma/128484 *totus* DET n6p<br>lemma/129429 *totus* DET n6 |
+| `L071816` | *totus* | ADJ | 1 148 | lemma/128484 *totus* DET n6p<br>lemma/129429 *totus* DET n6 |
 | `L068399` | *super* | ADV,ADP | 546 | lemma/126718 *super* ADP i<br>lemma/126719 *super* ADV i |
 | `L001667` | *adversus* | ADV,ADP | 540 | lemma/87680 *aduersus* ADP i<br>lemma/87681 *aduersus* ADV i |
 | `L014468` | *claudo* | VERB | 402 | lemma/94459 *claudo* VERB v3r<br>lemma/97555 *claudo* VERB v3r |
@@ -42,7 +48,9 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 | `L071471` | *Titan* | PROPN | 63 | lemma/133568 *titan* PROPN n3e<br>lemma/23786 *titan* PROPN n3 |
 | `L052065` | *Perdiccas* | PROPN | 55 | lemma/140498 *perdiccas* PROPN n1e<br>lemma/18009 *perdicca* PROPN n1 |
 | `L042672` | *mas* | NOUN | 49 | lemma/111653 *mas* NOUN n3<br>lemma/156432 *mas* NOUN n3 |
+| `L071309` | *tigris* | NOUN | 49 | lemma/128255 *tigris* NOUN n3<br>lemma/128256 *tigris* NOUN n3e<br>lemma/133365 *tigris* NOUN n3 |
 | `L011635` | *cardo* | NOUN | 38 | lemma/156428 *cardo* NOUN n3<br>lemma/167048 *cardo* NOUN n3<br>lemma/92844 *cardo* NOUN n3 |
+| `L028355` | *ficus* | NOUN | 38 | lemma/103243 *ficus* NOUN n2e<br>lemma/103245 *ficus* NOUN n4 |
 | `L015217` | *collegium* | NOUN | 36 | lemma/94806 *collegium* NOUN n2n<br>lemma/94834 *collegium* NOUN n2n |
 | `L015218` | *collegium* | NOUN | 36 | lemma/94806 *collegium* NOUN n2n<br>lemma/94834 *collegium* NOUN n2n |
 | `L018506` | *Cous* | ADJ | 28 | lemma/138602 *coi* ADJ n6<br>lemma/44781 *cous* ADJ n6 |
@@ -60,8 +68,6 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 | `L063567` | *scrupulus* | NOUN | 7 | lemma/123859 *scriptulus* NOUN n2e<br>lemma/123875 *scrupulus* NOUN n2 |
 | `L045578` | *Mutinensis* | ADJ | 6 | lemma/140034 *mutinensis* ADJ n7<br>lemma/140965 *mutinensis* ADJ n7 |
 | `L074253` | *verisimilis* | ADJ | 6 | lemma/131065 *uerisimilis* ADJ n7<br>lemma/84628 *uerisimilis* ADJ n7 |
-| `L043029` | *Medicus* | ADJ | 6 | lemma/111809 *medicus* ADJ n6<br>lemma/111926 *medicus* ADJ n6 |
-| `L043031` | *medicus* | ADJ | 6 | lemma/111809 *medicus* ADJ n6<br>lemma/111926 *medicus* ADJ n6 |
 | `L032200` | *Hiberus* | ADJ | 5 | lemma/9242 *hiberus* ADJ n6<br>lemma/9865 *iberus* ADJ n6 |
 | `L041312` | *Lupercalia* | PROPN | 5 | lemma/12468 *lupercalia* PROPN n2n<br>lemma/12469 *lupercalia* PROPN n3n |
 | `L019066` | *cucullus* | NOUN | 4 | lemma/97116 *cucullus* NOUN n2<br>lemma/97122 *cucullus* NOUN n2<br>lemma/97123 *cuculus* NOUN n2 |
@@ -117,6 +123,7 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 | `L011645` | *carensis* |  | 0 | lemma/39318 *carensis* NOUN n3<br>lemma/92847 *carensis* NOUN n |
 | `L011865` | *carum* | NOUN | 0 | lemma/104279 *garum* NOUN n2n<br>lemma/92940 *carum* NOUN n2n |
 | `L011866` | *carum* | NOUN | 0 | lemma/104279 *garum* NOUN n2n<br>lemma/92940 *carum* NOUN n2n |
+| `L012624` | *cenchris* | NOUN | 0 | lemma/93378 *cenchris* NOUN n3<br>lemma/93379 *cenchris* NOUN n3e |
 | `L013837` | *cinus* | NOUN | 0 | lemma/41611 *cinus* NOUN n2<br>lemma/94017 *cinis* NOUN n3 |
 | `L014895` | *coclearium* | NOUN | 0 | lemma/94669 *cochlearium* NOUN n2n<br>lemma/97603 *cochlearium* NOUN n2n |
 | `L015338` | *colon* | NOUN | 0 | lemma/97826 *colon* NOUN n2ne<br>lemma/97828 *colon* NOUN n2ne |
@@ -127,6 +134,7 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 | `L018332` | *corus* | NOUN | 0 | lemma/93252 *caurus* NOUN n2<br>lemma/93846 *chorus* NOUN n2<br>lemma/96732 *corus* NOUN n2 |
 | `L019313` | *cuprum* | NOUN | 0 | lemma/97500 *cyprum* NOUN n2n<br>lemma/97604 *cyprum* NOUN n2n |
 | `L019601` | *cynara* | NOUN | 0 | lemma/93989 *cinara* NOUN n1<br>lemma/94028 *cinyra* NOUN n1 |
+| `L020854` | *deluo* | VERB | 0 | lemma/100349 *deluo* VERB v3r<br>lemma/98512 *deluo* VERB v3r |
 | `L021802` | *dia* |  | 0 | lemma/47183 *dia* NOUN n1<br>lemma/4834 *dia* PROPN n1<br>lemma/99150 *dia* ADP i |
 | `L021976` | *diatessaron* | NOUN | 0 | lemma/47254 *diatessaron* NOUN n2ne<br>lemma/99260 *diatessaron* NOUN n |
 | `L024510` | *elegus* | ADJ | 0 | lemma/156616 *elegus* ADJ n6<br>lemma/156655 *elegus* ADJ n6 |
@@ -168,6 +176,7 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 | `L045443` | *murra* | NOUN | 0 | lemma/112276 *murra* NOUN n1<br>lemma/112277 *murra* NOUN n1 |
 | `L045682` | *myosota* | NOUN | 0 | lemma/113205 *myosota* NOUN n1<br>lemma/113207 *myosota* NOUN n3n |
 | `L046170` | *ne* |  | 0 | lemma/113490 *ne* ADV i<br>lemma/113491 *ne* SCONJ i<br>lemma/113492 *ne* PART i |
+| `L047003` | *nomos* | NOUN | 0 | lemma/113745 *nomos* NOUN n2e<br>lemma/113812 *nomos* NOUN n2e |
 | `L048923` | *Oncheus* | PROPN | 0 | lemma/16585 *oncheus* PROPN n2<br>lemma/16586 *oncheus* PROPN n3e |
 | `L049472` | *Orios* |  | 0 | lemma/115266 *orios* ADJ n6i<br>lemma/16894 *orios* PROPN n2e |
 | `L049618` | *orum* | NOUN | 0 | lemma/115174 *orum* NOUN n2n<br>lemma/90802 *aurum* NOUN n2n |
@@ -208,26 +217,26 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 
 166 entrées n'ont aucun nœud de même graphie, mais l'article du Lewis & Short qui porte leur vedette est relié à un lemme LiLa. Ce sont des formes fléchies prises pour des lemmes (*abambulantes* pour *abambulo*), des variantes de graphie, ou des erreurs de la correspondance.
 
-| Entrée | Lemme | UPOS | Lemme LiLa du CIRCSE |
+| Entrée | Lemme | UPOS | Lemmes LiLa du CIRCSE |
 |---|---|---|---|
 | `L000033` | *abambulantes* | VERB | lemma/86843 *abambulo* VERB v1r |
 | `L000040` | *abarcet* | VERB | lemma/86847 *abarceo* VERB v2r |
 | `L000117` | *abercet* | VERB | lemma/86847 *abarceo* VERB v2r |
 | `L000123` | *abgregare* | VERB | lemma/86877 *abgrego* VERB v1r |
-| `L001411` | *admissivae* | ADJ | lemma/90710 *auis* NOUN n3 |
+| `L001411` | *admissivae* | ADJ | lemma/87548 *admissiuus* ADJ n6<br>lemma/90710 *auis* NOUN n3 |
 | `L001911` | *aemidum* | ADJ | lemma/87798 *aemidus* ADJ n6 |
 | `L002105` | *aerificium* | NOUN | lemma/141660 *aerificius* ADJ n6i |
 | `L003516` | *ambaxio* | ADV | lemma/88606 *ambiaxio* ADV i |
-| `L003611` | *amburbiales* | ADJ | lemma/105745 *hostia* NOUN n1 |
+| `L003611` | *amburbiales* | ADJ | lemma/105745 *hostia* NOUN n1<br>lemma/88644 *amburbialis* ADJ n7 |
 | `L003803` | *ampendices* | NOUN | lemma/89586 *appendix* NOUN n3 |
 | `L003922` | *amtermini* | NOUN | lemma/88802 *ampterminus* NOUN n2 |
 | `L004274` | *andruare* | VERB | lemma/88982 *andruo* VERB v1r |
 | `L004923` | *antroare* | VERB | lemma/88788 *amptruo* VERB v1r |
-| `L006340` | *Armuzia* | PROPN | lemma/121675 *regio* NOUN n3 |
+| `L006340` | *Armuzia* | PROPN | lemma/121675 *regio* NOUN n3<br>lemma/142152 *amuzius* ADJ n6i |
 | `L007380` | *attegrare* | VERB | lemma/90527 *attegro* VERB v1r |
 | `L007569` | *auditavi* |  | lemma/90644 *audito* VERB v1r |
 | `L008035` | *axare* | VERB | lemma/90887 *axo* VERB v1r |
-| `L008075` | *azaniae* | ADJ | lemma/114044 *nux* NOUN n3 |
+| `L008075` | *azaniae* | ADJ | lemma/114044 *nux* NOUN n3<br>lemma/348 *azanius* ADJ n6i |
 | `L008858` | *berber* |  | lemma/103166 *feruo* VERB v3r |
 | `L009202` | *biseta* | NOUN | lemma/91656 *bisaetus* ADJ n6 |
 | `L009325` | *blateas* |  | lemma/91717 *blatea* NOUN n1 |
@@ -260,24 +269,24 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 | `L021219` | *depotitur* | VERB | lemma/141774 *depotior* VERB v4d |
 | `L021272` | *depubes* | ADJ | lemma/98798 *depubis* ADJ n7 |
 | `L021462` | *desivare* | VERB | lemma/98915 *desiuo* VERB v1r |
-| `L021904` | *dialutense* | ADJ | lemma/104504 *genus* NOUN n3n |
+| `L021904` | *dialutense* | ADJ | lemma/104504 *genus* NOUN n3n<br>lemma/120557 *purpura* NOUN n1<br>lemma/99216 *dialutensis* ADJ n7 |
 | `L022240` | *dignorant* | VERB | lemma/99406 *dignoro* VERB v1r |
-| `L022359` | *dimissoriaelitterae* |  | lemma/110668 *littera* NOUN n1 |
+| `L022359` | *dimissoriaelitterae* |  | lemma/110668 *littera* NOUN n1<br>lemma/99507 *dimissorius* ADJ n6i |
 | `L022709` | *disertiones* | NOUN | lemma/99683 *disertio* NOUN n3 |
 | `L023004` | *distrigilla* |  | lemma/141791 *distrigillo* VERB v1r |
-| `L023831` | *Dusaritis* | PROPN | lemma/112276 *murra* NOUN n1 |
+| `L023831` | *Dusaritis* | PROPN | lemma/112276 *murra* NOUN n1<br>lemma/5503 *dusaris* PROPN n3 |
 | `L024446` | *elaudare* | VERB | lemma/100764 *elaudo* VERB v1r |
 | `L025127` | *enubro* |  | lemma/101167 *enuber* ADJ n6 |
 | `L025438` | *eporedias* | NOUN | lemma/102623 *eporediae* NOUN n1 |
-| `L026715` | *exesto* | ADV | lemma/102447 *extra* ADV i |
-| `L026785` | *exilica* | ADJ | lemma/93253 *causa* NOUN n1 |
+| `L026715` | *exesto* | ADV | lemma/102447 *extra* ADV i<br>lemma/126689 *sum* VERB v6r |
+| `L026785` | *exilica* | ADJ | lemma/102042 *exilicus* ADJ n6<br>lemma/93253 *causa* NOUN n1 |
 | `L026798` | *exinfulabat* | VERB | lemma/102053 *exinfulo* VERB v1r |
 | `L026839` | *exomides* | NOUN | lemma/102079 *exomis* NOUN n3 |
 | `L026910` | *expatare* | VERB | lemma/141800 *expato* VERB v1r |
 | `L026958` | *experitos* | ADJ | lemma/102167 *experitus* ADJ n6 |
 | `L027117` | *exrogare* | VERB | lemma/101448 *erogo* VERB v1r |
 | `L027765` | *famicosam* | ADJ | lemma/102879 *famicosus* ADJ n6 |
-| `L028110` | *Fenectani* | ADJ | lemma/142172 *fenectanus* ADJ n6 |
+| `L028110` | *Fenectani* | ADJ | lemma/142172 *fenectanus* ADJ n6<br>lemma/93945 *campus* NOUN n2 |
 | `L028941` | *forbeam* | NOUN | lemma/103611 *forbea* NOUN n1 |
 | `L029130` | *fracebunt* | VERB | lemma/103719 *fraceo* VERB v2r |
 | `L029209` | *fraxare* | VERB | lemma/103765 *fraxo* VERB v1r |
@@ -293,7 +302,7 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 | `L032455` | *hirtipili* |  | lemma/105551 *hirtipilus* ADJ n6 |
 | `L033868` | *imbarbescere* | VERB | lemma/106322 *imbarbesco* VERB v3r |
 | `L034108` | *imparentem* |  | lemma/106476 *imparens* ADJ n71 |
-| `L034158` | *impennatae* | ADJ | lemma/88137 *agna* NOUN n1e |
+| `L034158` | *impennatae* | ADJ | lemma/106507 *impennatus* ADJ n6<br>lemma/88137 *agna* NOUN n1e |
 | `L034684` | *incalanto* |  | lemma/106872 *incalo* VERB v1r |
 | `L034925` | *incomitem* |  | lemma/107031 *incomis* ADJ n7 |
 | `L035317` | *indepisci* | VERB | lemma/107369 *indipiscor* VERB v3d |
@@ -314,9 +323,9 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 | `L044299` | *minurritiones* | NOUN | lemma/112410 *minurritio* NOUN n3 |
 | `L045347` | *munica* |  | lemma/113042 *munico* VERB v1r |
 | `L046122` | *nauscit* | VERB | lemma/113470 *nausco* VERB v3r |
-| `L046220` | *necerim* |  | lemma/109083 *is* DET p |
-| `L046232` | *neceunt* | VERB | lemma/114108 *non* ADV i |
-| `L046262` | *necunquem* |  | lemma/121315 *quisquam* PRON p |
+| `L046220` | *necerim* |  | lemma/109083 *is* DET p<br>lemma/113512 *nec* CCONJ i |
+| `L046232` | *neceunt* | VERB | lemma/101183 *eo* VERB v6r<br>lemma/114108 *non* ADV i |
+| `L046262` | *necunquem* |  | lemma/114095 *necumquem* ADV i<br>lemma/121315 *quisquam* PRON p |
 | `L046906` | *noctipugam* |  | lemma/113765 *noctiluca* NOUN n1 |
 | `L047593` | *obacerbat* | VERB | lemma/114174 *obacerbo* VERB v1r |
 | `L047665` | *obherbescere* | VERB | lemma/114223 *obherbesco* VERB v3r |
@@ -329,7 +338,7 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 | `L048666` | *oinuorsei* | ADJ | lemma/139535 *uniuersi* NOUN n2 |
 | `L049397` | *Orestiades* | PROPN | lemma/16838 *orestias* PROPN n3 |
 | `L051610` | *pellecebrae* | NOUN | lemma/116438 *pellecebra* NOUN n1 |
-| `L051816` | *pentastichoe* | ADJ | lemma/116537 *pentastichos* ADJ n6 |
+| `L051816` | *pentastichoe* | ADJ | lemma/116537 *pentastichos* ADJ n6<br>lemma/118524 *porticus* NOUN n4 |
 | `L055875` | *praedopiont* |  | lemma/142038 *praedopio* VERB v4r |
 | `L056919` | *priveras* | ADJ | lemma/119523 *priuera* NOUN n1 |
 | `L056925` | *privicloes* |  | lemma/142046 *priuiclus* ADJ n6 |
@@ -341,34 +350,34 @@ Catégories divergentes (Vocabularium → LiLa) : PROPN → ADJ 1 737, PROPN �
 | `L057387` | *promenervat* | VERB | lemma/119826 *promeneruo* VERB v1r |
 | `L057554` | *propetrare* | VERB | lemma/119938 *propetro* VERB v1r |
 | `L057741` | *prosferari* | VERB | lemma/142055 *prosferor* VERB v1d |
-| `L058060` | *pseudodecimiana* | ADJ | lemma/71567 *pira* NOUN n1 |
+| `L058060` | *pseudodecimiana* | ADJ | lemma/120269 *pseudodecimianus* ADJ n6<br>lemma/71567 *pira* NOUN n1 |
 | `L058438` | *punctatoriolas* | NOUN | lemma/120510 *punctatoriola* NOUN n1 |
 | `L058627` | *puvire* | VERB | lemma/116285 *pauio* VERB v4r |
 | `L058867` | *quadrigulae* | NOUN | lemma/120997 *quadrigula* NOUN n1 |
 | `L058899` | *quadriplatores* |  | lemma/121035 *quadruplator* NOUN n3 |
 | `L058932` | *quadrurbem* |  | lemma/121043 *quadrurbs* NOUN n3 |
 | `L059113` | *quaxare* | VERB | lemma/94652 *coaxo* VERB v1r |
-| `L059469` | *rabulana* | ADJ | lemma/121365 *rabulanus* ADJ n6 |
-| `L059475` | *rabuscula* | ADJ | lemma/130430 *uitis* NOUN n3 |
+| `L059469` | *rabulana* | ADJ | lemma/120535 *pix* NOUN n3<br>lemma/121365 *rabulanus* ADJ n6 |
+| `L059475` | *rabuscula* | ADJ | lemma/121367 *rabusculus* ADJ n6<br>lemma/130430 *uitis* NOUN n3 |
 | `L059632` | *rasores* | NOUN | lemma/121450 *rasor* NOUN n3 |
 | `L060024` | *redimiculat* | VERB | lemma/142071 *redimiculo* VERB v1r |
 | `L060411` | *remillum* | ADJ | lemma/121744 *remillus* ADJ n6 |
 | `L060447` | *remores* | NOUN | lemma/121759 *remoris* ADJ n7 |
-| `L060507` | *renovativum* | ADJ | lemma/103945 *fulgur* NOUN n3n |
+| `L060507` | *renovativum* | ADJ | lemma/103945 *fulgur* NOUN n3n<br>lemma/121775 *renouatiuus* ADJ n6 |
 | `L062279` | *salisatores* | NOUN | lemma/123212 *salisator* NOUN n3 |
 | `L062605` | *sannat* |  | lemma/78286 *sanno* VERB v1r |
 | `L063625` | *scutilum* | ADJ | lemma/127407 *scutilus* ADJ n6 |
 | `L063719` | *secessiones* | NOUN | lemma/123949 *secessio* NOUN n3 |
 | `L063724` | *secivum* | ADJ | lemma/123950 *seciuus* ADJ n6 |
 | `L064664` | *sermonari* | VERB | lemma/124500 *sermonor* VERB v1d |
-| `L065416` | *Singentiana* |  | lemma/142151 *singentianus* ADJ n6 |
+| `L065416` | *Singentiana* |  | lemma/121384 *radix* NOUN n3<br>lemma/142151 *singentianus* ADJ n6 |
 | `L065848` | *sollicuria* |  | lemma/142102 *solicurius* ADJ n6i |
 | `L066207` | *spectamenta* | NOUN | lemma/125292 *spectamentum* NOUN n2n |
 | `L067093` | *strittare* | VERB | lemma/125843 *stritto* VERB v1r |
 | `L067734` | *subsipere* | VERB | lemma/126378 *subsipio* VERB v5r |
 | `L067905` | *subumbilicus* | NOUN | lemma/138540 *subumbiculus* NOUN n2 |
 | `L068367` | *summussi* | NOUN | lemma/126235 *submussus* NOUN n2 |
-| `L069247` | *Synicense* | ADJ | lemma/92999 *castellum* NOUN n2ne |
+| `L069247` | *Synicense* | ADJ | lemma/142171 *synicensis* ADJ n7<br>lemma/92999 *castellum* NOUN n2ne |
 | `L069466` | *taedulum* | ADJ | lemma/127569 *taedulus* ADJ n6 |
 | `L069659` | *tapullam* |  | lemma/142121 *tapulius* ADJ n6i |
 | `L071641` | *tongere* | VERB | lemma/128374 *tongeo* VERB v2r |

@@ -639,12 +639,17 @@ class LemmaBank:
 
 
 def ls_vers_lila(archive):
-    """Article du Lewis & Short → premier lemme LiLa de sa forme canonique (correspondance du CIRCSE)."""
+    """Article du Lewis & Short → tous les lemmes LiLa de sa forme canonique (correspondance du CIRCSE).
+
+    Un article peut être relié à plusieurs lemmes : le Lewis & Short traite *tempus* « temps » et
+    *tempus* « tempe » dans un seul article, que le CIRCSE relie aux deux nœuds."""
     import json
     import tarfile
     chemin = os.path.join(os.path.dirname(archive), "ls-lila.json")
     if os.path.exists(chemin) and os.path.getmtime(chemin) >= os.path.getmtime(archive):
-        return json.load(open(chemin))
+        donnees = json.load(open(chemin))
+        if donnees.get("version") == 2:
+            return donnees["liens"]
     with tarfile.open(archive) as t:
         membre = next(m for m in t.getmembers() if m.name.endswith(".ttl") and "Lexicon" not in m.name)
         texte = t.extractfile(membre).read().decode("utf-8")
@@ -652,10 +657,12 @@ def ls_vers_lila(archive):
     for bloc in texte.split("\n\n"):
         m = re.match(r"\s*ls_lexical_entry:(n\d+)\b", bloc)
         if m:
-            lemmes = re.findall(r"canonicalForm\s+<http://lila-erc\.eu/data/id/lemma/(\d+)>", bloc)
+            # Objets de ontolex:canonicalForm, jusqu'au « ; » ou au « . » qui clôt la propriété.
+            objets = re.search(r"ontolex:canonicalForm\s+((?:<[^>]+>\s*,?\s*)+)", bloc)
+            lemmes = re.findall(r"<http://lila-erc\.eu/data/id/lemma/(\d+)>", objets.group(1)) if objets else []
             if lemmes:
-                out[m.group(1)] = lemmes[0]
-    json.dump(out, open(chemin, "w"))
+                out[m.group(1)] = lemmes
+    json.dump({"version": 2, "liens": out}, open(chemin, "w"))
     return out
 
 
@@ -717,7 +724,8 @@ def lila(V, lasla):
         ok = sorted(n for n in cands if compat is None or B.noeud(n)["upos"] in compat)
         lem = [n for n in ok if n.startswith("lemma/")]
         hyp = [n for n in ok if n.startswith("hypolemma/")]
-        circ = next((c for c in (B.actuel(ls[a]) for a in articles[i] if a in ls) if c), None)
+        # Nœuds que le CIRCSE donne aux articles du Lewis & Short de l'entrée (parfois plusieurs : *tempus*).
+        circ = sorted({c for a in articles[i] for c in map(B.actuel, ls.get(a, [])) if c})
         if not cands:
             res[i] = ["absent", [], None, circ]
         elif len(lem) == 1:
@@ -726,8 +734,8 @@ def lila(V, lasla):
             bons = [n for n in lem if lila_morpho(e, B.noeud(n)) is not False]
             if len(bons) == 1:
                 res[i] = ["flexion", lem, bons[0], circ]
-            elif circ in (bons or lem) and "," not in e["upos"]:
-                res[i] = ["circse", lem, circ, circ]
+            elif len(pris := [n for n in (bons or lem) if n in circ]) == 1 and "," not in e["upos"]:
+                res[i] = ["circse", lem, pris[0], circ]
             else:
                 res[i] = ["ambigu", bons or lem, None, circ]
         elif hyp:
@@ -771,7 +779,7 @@ def lila(V, lasla):
         for i, (c, cands, n, circ) in res.items():
             sup = " ".join(sorted("lemma/" + x for x in B.lemme_de.get(n.split("/")[1], ()))) \
                 if n and n.startswith("hypolemma/") else ""
-            f.write(f"{i}\t{V.L[i]['lemme']}\t{V.L[i]['upos']}\t{c}\t{n or ''}\t{' '.join(cands)}\t{circ or ''}\t{sup}\n")
+            f.write(f"{i}\t{V.L[i]['lemme']}\t{V.L[i]['upos']}\t{c}\t{n or ''}\t{' '.join(cands)}\t{' '.join(circ)}\t{sup}\n")
 
     par_classe = collections.Counter(c for c, *_ in res.values())
     pond = collections.Counter()
@@ -787,11 +795,16 @@ def lila(V, lasla):
         p = f"{100*pond[c]/couvert:.1f} %" if couvert else "—"
         out.append(f"| {c} | {d} | {nb(par_classe[c])} | {100*par_classe[c]/len(res):.1f} % | {p} |")
     # Contrôle : là où l'appariement par graphie a déjà tranché, la correspondance du CIRCSE dit-elle la même chose ?
-    ctrl = [(n, circ) for c, _, n, circ in res.values() if c in ("lemme", "flexion") and circ]
+    ctrl = [(n, circ[0]) for c, _, n, circ in res.values() if c in ("lemme", "flexion") and len(circ) == 1]
     accord = sum(1 for n, circ in ctrl if n == circ)
-    out += ["", f"Contrôle : là où la graphie et la flexion suffisent et où le CIRCSE relie l'article du Lewis & Short, "
-            f"les deux méthodes donnent le même lemme dans {nb(accord)} cas sur {nb(len(ctrl))} "
-            f"({100*accord/len(ctrl):.1f} %)."]
+    multiples = [i for i, r in res.items() if len(r[3]) > 1]
+    if ctrl:
+        out += ["", f"Contrôle : là où la graphie et la flexion suffisent et où le CIRCSE relie l'article du Lewis & Short "
+                f"à un seul lemme, les deux méthodes donnent le même lemme dans {nb(accord)} cas sur {nb(len(ctrl))} "
+                f"({100*accord/len(ctrl):.1f} %)."]
+    out += ["", f"Le CIRCSE relie à plusieurs lemmes LiLa les articles du Lewis & Short de {nb(len(multiples))} entrées "
+            "(un seul article *tempus* pour « temps » et « tempe ») ; ces liens ne départagent que si un seul "
+            "des nœuds est candidat."]
     types = collections.Counter(B.noeud(n)["type"] for c, _, n, _ in res.values() if c == "hypolemme" and n)
     out += ["", "Hypolemmes par type : " + ", ".join(f"`{t}` {nb(v)}" for t, v in types.most_common()) + "."]
     cats = collections.Counter((V.L[i]["upos"], ",".join(sorted({B.noeud(n)["upos"] for n in r[1]})))
@@ -810,11 +823,11 @@ def lila(V, lasla):
             f"{nb(len(abs_circ))} entrées n'ont aucun nœud de même graphie, mais l'article du Lewis & Short qui "
             "porte leur vedette est relié à un lemme LiLa. Ce sont des formes fléchies prises pour des lemmes "
             "(*abambulantes* pour *abambulo*), des variantes de graphie, ou des erreurs de la correspondance.", "",
-            "| Entrée | Lemme | UPOS | Lemme LiLa du CIRCSE |", "|---|---|---|---|"]
+            "| Entrée | Lemme | UPOS | Lemmes LiLa du CIRCSE |", "|---|---|---|---|"]
     for i in sorted(abs_circ, key=lambda i: cle(V.L[i]["lemme"])):
-        out.append(f"| `{i}` | *{V.L[i]['lemme']}* | {V.L[i]['upos']} | {B.decrire(res[i][3])} |")
+        out.append(f"| `{i}` | *{V.L[i]['lemme']}* | {V.L[i]['upos']} | {'<br>'.join(B.decrire(n) for n in res[i][3])} |")
     ecrire("lemmatisatio-lila.fr.md", "\n".join(out))
-    print("LiLa :", dict(par_classe), f"contrôle {accord}/{len(ctrl)}")
+    print("LiLa :", dict(par_classe), f"contrôle {accord}/{len(ctrl)}, liens multiples {len(multiples)}")
 
 
 def echapper(s):
