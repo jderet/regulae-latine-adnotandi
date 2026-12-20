@@ -338,7 +338,7 @@ EXERCITIA.regles = {
  },
  "AG-1": {
   "f": "Complément d'agent",
-  "t": "Le complément en *a/ab* + ablatif d'un verbe passif est `obl:agent` s'il désigne celui qui serait le sujet du verbe actif (*a me factum*, *a Caesare uictus*). *a/ab* est `case`."
+  "t": "Le complément en *a/ab* + ablatif d'un verbe passif ou d'un adjectif verbal (*a te faciendum*) est `obl:agent` s'il désigne celui qui serait le sujet du verbe actif (*a me factum*, *a Caesare uictus*). *a/ab* est `case`."
  },
  "AG-2": {
   "f": "Complément d'agent",
@@ -366,7 +366,7 @@ EXERCITIA.regles = {
  },
  "CMP-3": {
   "f": "Comparaison : quam et ablatif de comparaison",
-  "t": "Un second terme qui contient un verbe (fini, infinitif ou participe) est `advcl:cmp` : *maior quam putabam*. Il en va de même d'un second terme sans verbe qui garde deux constituants qui seraient chacun dépendants du verbe : *plus Caesar equitibus quam Pompeius peditibus ualebat* donne `advcl:cmp`, avec le premier reste promu et les autres en `orphan` (ELL-1)."
+  "t": "Un second terme qui contient un verbe (fini, infinitif ou participe) est `advcl:cmp` : *maior quam putabam*. Il en va de même d'un second terme sans verbe qui garde deux constituants qui seraient chacun dépendants du verbe : *plus Caesar equitibus quam Pompeius peditibus ualebat* donne `advcl:cmp`, avec le reste promu selon l'ordre d'ELL-1 et les autres en `orphan`."
  },
  "CMP-4": {
   "f": "Comparaison : quam et ablatif de comparaison",
@@ -610,7 +610,7 @@ EXERCITIA.regles = {
  },
  "NEG-7": {
   "f": "Négation",
-  "t": "Une négation reste seule quand le reste de la proposition est sous-entendu : *an non ?*, *si non*, *uel non*, *non ego*. Le négateur est alors le reste promu selon ELL-1. Il prend la relation de la proposition absente (`conj`, `advcl`…), et ses éventuels autres restes en dépendent en `orphan`. *necne* relève de INT-4."
+  "t": "Une négation reste seule quand le reste de la proposition est sous-entendu : *an non ?*, *si non*, *uel non*, *non ego*. Seul reste, le négateur est promu : il prend la relation de la proposition absente (`conj`, `advcl`…). S'il reste d'autres constituants (*non ego*), le reste promu est choisi selon l'ordre d'ELL-1 (*ego*), et le négateur en dépend en `orphan`, comme les autres restes. *necne* relève de INT-4."
  },
  "NEG-8": {
   "f": "Négation",
@@ -622,7 +622,7 @@ EXERCITIA.regles = {
  },
  "NEG-10": {
   "f": "Négation",
-  "t": "*minus* employé comme négation atténuée (*minus probari* « ne pas être approuvé ») reste l'adverbe *minus* (lemme *parum*, `ADV`) en `advmod` du mot qu'il modifie, sans `Polarity=Neg` : seuls *non*, *haud* et *ne* adverbe sont `advmod:neg` (NEG-1). Dans *si minus* « sinon », *minus* est le reste promu (NEG-7) : `advcl`, avec *si* pour `mark`. *quominus* relève de UT-1."
+  "t": "*minus* employé comme négation atténuée (*minus probari* « ne pas être approuvé ») reste l'adverbe *minus* (lemme *parum*, `ADV`) en `advmod` du mot qu'il modifie, sans `Polarity=Neg` : seuls les négateurs de NEG-1 (*non*, *haud*, *ne* adverbe) et *nec* « pas même » (NEG-5) sont `advmod:neg`. Dans *si minus* « sinon », *minus* est le reste promu (NEG-7) : `advcl`, avec *si* pour `mark`. *quominus* relève de UT-1."
  },
  "PAR-1": {
   "f": "Particules et connecteurs",
@@ -706,7 +706,7 @@ EXERCITIA.regles = {
  },
  "NOM-6": {
   "f": "Groupe nominal",
-  "t": "Un adverbe qui modifie un nom ou un groupe nominal (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) en dépend en `advmod`. Un adjectif est `amod`, un participe `acl` (PTC-1)."
+  "t": "Un adverbe qui modifie un nom, un quantificateur ou un nombre dans un groupe nominal (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) dépend en `advmod` du mot qu'il modifie : *multi*, *mille* (PRE-4), *omnes*, *pauci*. Un adjectif est `amod`, un participe `acl` (PTC-1)."
  },
  "NOM-7": {
   "f": "Groupe nominal",
@@ -746,7 +746,7 @@ EXERCITIA.regles = {
  },
  "NUM-2": {
   "f": "Nombres",
-  "t": "*milia* (pluriel) est un nom de nombre : `NUM` (`NumType=Card`), tête de son groupe. Le multiplicateur en dépend en `nummod` (*duo milia*), et la chose comptée, au génitif, en `nmod` (NOM-2) : *duo milia passuum*. *mille* au singulier, accordé ou indéclinable, est `nummod` du nom (*mille passus*)."
+  "t": "*milia* (pluriel) est un nom de nombre : `NUM` (`NumType=Card`), tête de son groupe. Le multiplicateur en dépend en `nummod` (*duo milia*), et la chose comptée, au génitif, en `nmod` (NOM-2) : *duo milia passuum*. *mille* au singulier, accordé ou indéclinable, est `nummod` du nom (*mille passus*). Avec un génitif (*mille passuum*), il est la tête de son groupe, comme *milia* (test 1), et le génitif est son `nmod`."
  },
  "NUM-3": {
   "f": "Nombres",

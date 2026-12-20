@@ -93,6 +93,14 @@ hostibus hostis NOUN 3 obl:agent @AG-1
 occisus occido VERB 0 root VerbForm=Part|Voice=Pass
 est sum AUX 3 aux:pass
 
+§ ag-01c AG-1 GER-5
+# note = a/ab + ablatif avec l'adjectif verbal : obl:agent
+hoc hic DET 4 nsubj:pass
+a ab ADP 3 case
+te tu PRON 4 obl:agent @AG-1
+faciendum facio VERB 0 root VerbForm=Gdv|Case=Nom
+est sum AUX 4 aux:pass
+
 § ag-02 AG-2
 # note = datif d'agent avec le parfait passif
 mihi ego PRON 3 obl:agent Case=Dat @AG-2

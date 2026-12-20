@@ -42,7 +42,7 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
 
     Adverbial *nihil* ("in no respect": *nihil moror*, *nihil profecit*) is `obl` of the verb, like other adverbial accusatives ([DA-9](accusatiuus-duplex.md#rule)). *nonnulli*, *nonnumquam*, *nonnihil*, *nihilominus* and *nondum* are single words. *non nemo* and *non nulli*, written as two words, are local negations (NEG-2).
 
-    **NEG-7.** A negation can stand alone when the rest of the clause is understood: *an non?*, *si non*, *uel non*, *non ego*. The negator is then the remnant promoted by [ELL-1](ellipsis.md#rule). It takes the relation of the missing clause (`conj`, `advcl`…), and any other remnants depend on it as `orphan`. *necne* falls under [INT-4](interrogatio.md#rule).
+    **NEG-7.** A negation can stand alone when the rest of the clause is understood: *an non?*, *si non*, *uel non*, *non ego*. As the only remnant, the negator is promoted: it takes the relation of the missing clause (`conj`, `advcl`…). If other constituents remain (*non ego*), the promoted remnant is chosen by the order of [ELL-1](ellipsis.md#rule) (*ego*), and the negator depends on it as `orphan`, like the other remnants. *necne* falls under [INT-4](interrogatio.md#rule).
 
     **NEG-8.** When a clause has several negators (*non nihil*, *nemo non*, *non nescio*, *neque… non*), each one gets its own analysis under NEG-1 to NEG-6. None are merged, even when the meaning is positive.
 
@@ -52,7 +52,7 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
     - In *caue* + subjunctive without a subordinator (*caue facias*), the subjunctive clause is `ccomp` of *caue*.
     - In *haud scio an*, *haud* negates *scio*, and *an* is `mark` of the question ([INT-5](interrogatio.md#rule)).
 
-    **NEG-10.** *minus* used as a mild negation (*minus probari* "not to be approved") remains the adverb *minus* (lemma *parum*, `ADV`), `advmod` of the word it modifies, without `Polarity=Neg`: only *non*, *haud* and adverbial *ne* are `advmod:neg` (NEG-1). In *si minus* "otherwise", *minus* is the promoted remnant (NEG-7): `advcl`, with *si* as `mark`. *quominus* falls under [UT-1](ut-completiva.md#rule).
+    **NEG-10.** *minus* used as a mild negation (*minus probari* "not to be approved") remains the adverb *minus* (lemma *parum*, `ADV`), `advmod` of the word it modifies, without `Polarity=Neg`: only the negators of NEG-1 (*non*, *haud*, adverbial *ne*) and *nec* "not even" (NEG-5) are `advmod:neg`. In *si minus* "otherwise", *minus* is the promoted remnant (NEG-7): `advcl`, with *si* as `mark`. *quominus* falls under [UT-1](ut-completiva.md#rule).
 
 **Tests.**
 

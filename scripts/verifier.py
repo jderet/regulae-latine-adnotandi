@@ -291,9 +291,10 @@ def verifier(mots):
             E.append(("INT-5", m["id"], f"{lem} discourse dans une question indirecte"))
         if lem == "an" and (r == "cc") != (up == "CCONJ"):
             E.append(("INT-4", m["id"], f"an {up} {r}"))
-        # NEG-7 : la négation promue (si non, an non, non ego) porte des dépendants et la relation de la proposition absente
+        # NEG-7 : la négation seule promue (si non, an non) prend la relation de la proposition absente ; avec un
+        # autre reste (non ego), ce reste est promu selon ELL-1 et la négation en dépend en orphan
         promue = enfants[m["id"]] and all(e["rel"].split(":")[0] in RESTES_NEG for e in enfants[m["id"]])
-        if lem in ("non", "haud") and (up != "PART" or (r not in ("advmod:neg", "fixed", "conj") and not promue)):
+        if lem in ("non", "haud") and (up != "PART" or (r not in ("advmod:neg", "fixed", "conj", "orphan") and not promue)):
             E.append(("NEG-1", m["id"], f"{lem} {up} {r}"))
         if forme in LEMMES and lem != LEMMES[forme] and not (forme == "e" and up != "ADP"):
             E.append(("LEM-5", m["id"], f"{forme} lemmatisé {lem}"))

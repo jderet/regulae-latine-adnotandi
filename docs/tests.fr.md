@@ -22,7 +22,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Adjectif prédicatif](#adjectif-predicatif) | 3 | 11 | 11 |
 | [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 10 | 10 |
 | [Génitif possessif : *eius*, *illius*](#genitif-possessif-eius-illius) | 4 | 10 | 11 |
-| [Complément d'agent](#complement-dagent) | 5 | 12 | 14 |
+| [Complément d'agent](#complement-dagent) | 5 | 13 | 15 |
 | [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 18 | 29 |
 | [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
 | [Lieu et temps](#lieu-et-temps) | 7 | 30 | 33 |
@@ -31,12 +31,12 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Discours rapporté](#discours-rapporte) | 7 | 15 | 22 |
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
 | [Interrogation](#interrogation) | 10 | 30 | 47 |
-| [Négation](#negation) | 10 | 32 | 44 |
+| [Négation](#negation) | 10 | 33 | 46 |
 | [Particules et connecteurs](#particules-et-connecteurs) | 7 | 21 | 32 |
 | [Prépositions](#prepositions) | 8 | 30 | 38 |
 | [Groupe nominal](#groupe-nominal) | 8 | 24 | 29 |
 | [Vocatif et interjections](#vocatif-et-interjections) | 6 | 15 | 20 |
-| [Nombres](#nombres) | 7 | 15 | 21 |
+| [Nombres](#nombres) | 7 | 16 | 23 |
 | [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 15 | 25 |
 | [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 23 | 30 |
 | [Double accusatif](#double-accusatif) | 9 | 16 | 26 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **781** | **1520** |
+| **Total** | **395** | **784** | **1525** |
 
-Les phrases comptent les 776 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 779 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -1548,6 +1548,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `ag-01b` *ab hostibus occisus est*
     - *hostibus* : tête *occisus*, `obl:agent`
     - *ab devant voyelle*
+- `ag-01c` *hoc a te faciendum est*
+    - *te* : tête *faciendum*, `obl:agent`
+    - *a/ab + ablatif avec l'adjectif verbal : obl:agent*
 - `ag-05b` *dictum est a Domino per prophetam*
     - *Domino* : tête *dictum*, `obl:agent`
     - *l'agent en a/ab et l'intermédiaire en per dans la même proposition (Mt 1.22) : obl:agent et obl*
@@ -2704,6 +2707,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `neg-07a` *uenies an non?*
     - *non* : tête *uenies*, `conj`
     - *négation seule, reste promu : non conj du premier prédicat, an son cc*
+- `neg-07c` *non ego*
+    - *non* : tête *ego*, `orphan`
+    - *ego* : racine
+    - *non ego : ego promu selon ELL-1, non orphan*
 - `neg-07b` *si non, abibo*
     - *non* : tête *abibo*, `advcl`
     - *si non : non promu prend la relation advcl de la proposition absente*
@@ -3247,6 +3254,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `num-02b` *mille passus ambulauit*
     - *mille* : tête *passus*, `nummod`, `NUM`
     - *mille au singulier : nummod du nom*
+- `num-02c` *mille passuum ambulauit*
+    - *mille* : tête *ambulauit*, `obl`, `NUM`
+    - *passuum* : tête *mille*, `nmod`
+    - *mille + génitif : mille tête du groupe, le génitif nmod*
 
 #### NUM-3
 

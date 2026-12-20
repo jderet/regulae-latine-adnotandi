@@ -5,7 +5,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **AG-1.** An *a/ab* + ablative complement of a passive verb is `obl:agent` if it names the entity that would be the subject of the active verb (*a me factum*, *a Caesare uictus*). *a/ab* is `case`.
+    **AG-1.** An *a/ab* + ablative complement of a passive verb or of a gerundive (*a te faciendum*) is `obl:agent` if it names the entity that would be the subject of the active verb (*a me factum*, *a Caesare uictus*). *a/ab* is `case`.
 
     **AG-2.** The dative of agent is `obl:agent`, with the gerundive (*mihi faciendum est*) and with the perfect passive (*mihi consilium captum est*).
 

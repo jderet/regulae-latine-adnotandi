@@ -783,6 +783,14 @@
 3	occisus	_	_	_	_	_	_	_	_
 4	est	_	_	_	_	_	_	_	_
 
+# sent_id = ag-01c
+# text = hoc a te faciendum est
+1	hoc	_	_	_	_	_	_	_	_
+2	a	_	_	_	_	_	_	_	_
+3	te	_	_	_	_	_	_	_	_
+4	faciendum	_	_	_	_	_	_	_	_
+5	est	_	_	_	_	_	_	_	_
+
 # sent_id = ag-02
 # text = mihi consilium captum est
 1	mihi	_	_	_	_	_	_	_	_
@@ -2089,6 +2097,11 @@
 3	non	_	_	_	_	_	_	_	_
 4	?	_	_	_	_	_	_	_	_
 
+# sent_id = neg-07c
+# text = non ego
+1	non	_	_	_	_	_	_	_	_
+2	ego	_	_	_	_	_	_	_	_
+
 # sent_id = neg-07b
 # text = si non, abibo
 1	si	_	_	_	_	_	_	_	_
@@ -2600,6 +2613,12 @@
 # text = mille passus ambulauit
 1	mille	_	_	_	_	_	_	_	_
 2	passus	_	_	_	_	_	_	_	_
+3	ambulauit	_	_	_	_	_	_	_	_
+
+# sent_id = num-02c
+# text = mille passuum ambulauit
+1	mille	_	_	_	_	_	_	_	_
+2	passuum	_	_	_	_	_	_	_	_
 3	ambulauit	_	_	_	_	_	_	_	_
 
 # sent_id = num-03a

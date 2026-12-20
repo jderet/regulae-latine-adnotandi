@@ -114,6 +114,7 @@ obq-05a	magni aestimo
 obq-05b	uendo decem denariis
 ag-01	a Caesare uicti sunt
 ag-01b	ab hostibus occisus est
+ag-01c	hoc a te faciendum est
 ag-02	mihi consilium captum est
 ag-03a	uentis agitata est
 ag-03b	fame interierunt
@@ -311,6 +312,7 @@ neg-06c	nulla spes erat
 neg-06f	nequaquam cessit
 neg-06d	nonnulli uenerunt
 neg-07a	uenies an non?
+neg-07c	non ego
 neg-07b	si non, abibo
 neg-08a	nemo non uenit
 neg-08b	non nihil profecit
@@ -389,6 +391,7 @@ num-01a	tres milites uenerunt
 num-01b	tres uenerunt
 num-02a	duo milia passuum abest
 num-02b	mille passus ambulauit
+num-02c	mille passuum ambulauit
 num-03a	uiginti tres naues uenerunt
 num-03b	tres et uiginti naues uidit
 num-04a	primus dies uenit

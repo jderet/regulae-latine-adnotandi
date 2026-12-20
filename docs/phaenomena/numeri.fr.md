@@ -7,7 +7,7 @@
 !!! abstract "Norme"
     **NUM-1.** Les cardinaux (*unus* à *nongenti*, *mille* au singulier) sont `NUM`, avec le trait `NumType=Card`. Avec un nom, ils en dépendent en `nummod`. Employés seuls, ils prennent la relation de leur fonction (`nsubj`, `obj`, `obl`…). *unus* relève de [DET-4](determinans.md#regle).
 
-    **NUM-2.** *milia* (pluriel) est un nom de nombre : `NUM` (`NumType=Card`), tête de son groupe. Le multiplicateur en dépend en `nummod` (*duo milia*), et la chose comptée, au génitif, en `nmod` ([NOM-2](nomen.md#regle)) : *duo milia passuum*. *mille* au singulier, accordé ou indéclinable, est `nummod` du nom (*mille passus*).
+    **NUM-2.** *milia* (pluriel) est un nom de nombre : `NUM` (`NumType=Card`), tête de son groupe. Le multiplicateur en dépend en `nummod` (*duo milia*), et la chose comptée, au génitif, en `nmod` ([NOM-2](nomen.md#regle)) : *duo milia passuum*. *mille* au singulier, accordé ou indéclinable, est `nummod` du nom (*mille passus*). Avec un génitif (*mille passuum*), il est la tête de son groupe, comme *milia* (test 1), et le génitif est son `nmod`.
 
     **NUM-3.** Un nombre composé écrit en plusieurs mots est une unité. Sans conjonction (*uiginti tres*, *septuaginta duo*, *centum quinquaginta*), le premier mot est la tête et les suivants en dépendent en `flat`. Avec *et* (*tres et uiginti*), les nombres sont coordonnés : `conj` et `cc` ([CO-1](coordinatio.md#regle)). La tête du nombre porte la relation du groupe (`nummod` du nom compté, ou la fonction).
 

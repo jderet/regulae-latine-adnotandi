@@ -24,7 +24,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Predicative adjectives](#predicative-adjectives) | 3 | 11 | 11 |
 | [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 10 | 10 |
 | [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 10 | 11 |
-| [Agent complement](#agent-complement) | 5 | 12 | 14 |
+| [Agent complement](#agent-complement) | 5 | 13 | 15 |
 | [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 18 | 29 |
 | [Object complement](#object-complement) | 7 | 16 | 25 |
 | [Place and time](#place-and-time) | 7 | 30 | 33 |
@@ -33,12 +33,12 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Reported speech](#reported-speech) | 7 | 15 | 22 |
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
 | [Questions](#questions) | 10 | 30 | 47 |
-| [Negation](#negation) | 10 | 32 | 44 |
+| [Negation](#negation) | 10 | 33 | 46 |
 | [Particles and connectives](#particles-and-connectives) | 7 | 21 | 32 |
 | [Prepositions](#prepositions) | 8 | 30 | 38 |
 | [The noun phrase](#the-noun-phrase) | 8 | 24 | 29 |
 | [Vocatives and interjections](#vocatives-and-interjections) | 6 | 15 | 20 |
-| [Numbers](#numbers) | 7 | 15 | 21 |
+| [Numbers](#numbers) | 7 | 16 | 23 |
 | [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 23 | 30 |
 | [The double accusative](#the-double-accusative) | 9 | 16 | 26 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **781** | **1520** |
+| **Total** | **395** | **784** | **1525** |
 
-Sentences count the 776 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 779 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -1550,6 +1550,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ag-01b` *ab hostibus occisus est*
     - *hostibus* : head *occisus*, `obl:agent`
     - *ab devant voyelle*
+- `ag-01c` *hoc a te faciendum est*
+    - *te* : head *faciendum*, `obl:agent`
+    - *a/ab + ablatif avec l'adjectif verbal : obl:agent*
 - `ag-05b` *dictum est a Domino per prophetam*
     - *Domino* : head *dictum*, `obl:agent`
     - *l'agent en a/ab et l'intermédiaire en per dans la même proposition (Mt 1.22) : obl:agent et obl*
@@ -2706,6 +2709,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `neg-07a` *uenies an non?*
     - *non* : head *uenies*, `conj`
     - *négation seule, reste promu : non conj du premier prédicat, an son cc*
+- `neg-07c` *non ego*
+    - *non* : head *ego*, `orphan`
+    - *ego* : root
+    - *non ego : ego promu selon ELL-1, non orphan*
 - `neg-07b` *si non, abibo*
     - *non* : head *abibo*, `advcl`
     - *si non : non promu prend la relation advcl de la proposition absente*
@@ -3249,6 +3256,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `num-02b` *mille passus ambulauit*
     - *mille* : head *passus*, `nummod`, `NUM`
     - *mille au singulier : nummod du nom*
+- `num-02c` *mille passuum ambulauit*
+    - *mille* : head *ambulauit*, `obl`, `NUM`
+    - *passuum* : head *mille*, `nmod`
+    - *mille + génitif : mille tête du groupe, le génitif nmod*
 
 #### NUM-3
 

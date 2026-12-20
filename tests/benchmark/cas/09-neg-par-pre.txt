@@ -103,6 +103,11 @@ an an CCONJ 3 cc
 non non PART 1 conj Polarity=Neg @NEG-7
 ? ? PUNCT 1 punct
 
+§ neg-07c NEG-7 ELL-1
+# note = non ego : ego promu selon ELL-1, non orphan
+non non PART 2 orphan Polarity=Neg @NEG-7
+ego ego PRON 0 root @NEG-7
+
 § neg-07b NEG-7 CIR-6
 # note = si non : non promu prend la relation advcl de la proposition absente
 si si SCONJ 2 mark

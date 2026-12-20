@@ -19,7 +19,7 @@
 
     **NOM-5.** Un nom accordé avec un pronom personnel exprimé (*nos consules*, *ego Lemiso*, *uos philosophi*) suit la même alternative. S'il identifie le référent, il est `appos` du pronom. S'il est borné au temps de l'action (*nos consules perferemus*, « en tant que consuls »), il est `advcl:pred`. Avec un sujet non exprimé, le même test s'applique : le nom au nominatif est `nsubj` s'il identifie le référent (*philosophi sumus exorti*, *Themistocles ueni*), et `advcl:pred` s'il est borné au temps de l'action (*quaestorem consul ornaram*, [PRD-1](praedicatiuum.md#regle)).
 
-    **NOM-6.** Un adverbe qui modifie un nom ou un groupe nominal (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) en dépend en `advmod`. Un adjectif est `amod`, un participe `acl` ([PTC-1](participium.md#regle)).
+    **NOM-6.** Un adverbe qui modifie un nom, un quantificateur ou un nombre dans un groupe nominal (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) dépend en `advmod` du mot qu'il modifie : *multi*, *mille* ([PRE-4](praepositiones.md#regle)), *omnes*, *pauci*. Un adjectif est `amod`, un participe `acl` ([PTC-1](participium.md#regle)).
 
     **NOM-7.** Une apposition de proposition, c'est-à-dire un groupe nominal qui juge toute la proposition précédente (*rem non difficilem*, *id quod*), dépend du prédicat de cette proposition en `appos`. Une relative autonome dans ce rôle relève de [REL-2](relativa.md#regle).
 

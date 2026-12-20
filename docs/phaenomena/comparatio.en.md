@@ -9,7 +9,7 @@
 
     **CMP-2.** A verbless second term is `obl:cmp`, whether it is a nominal (noun, pronoun, substantivized adjective) or a prepositional phrase: *melior quam reditus*, *plus quam semel*. It keeps the case it would have in the clause, and its own dependents stay attached to it. There is no `orphan`.
 
-    **CMP-3.** A second term that contains a verb (finite, infinitive or participle) is `advcl:cmp`: *maior quam putabam*. So is a verbless second term that keeps two constituents, each of which would depend on the verb: *plus Caesar equitibus quam Pompeius peditibus ualebat*. It is `advcl:cmp`, with the first remnant promoted and the others as `orphan` ([ELL-1](ellipsis.md#rule)).
+    **CMP-3.** A second term that contains a verb (finite, infinitive or participle) is `advcl:cmp`: *maior quam putabam*. So is a verbless second term that keeps two constituents, each of which would depend on the verb: *plus Caesar equitibus quam Pompeius peditibus ualebat*. It is `advcl:cmp`, with the remnant promoted by the order of [ELL-1](ellipsis.md#rule) and the others as `orphan`.
 
     **CMP-4.** The ablative of comparison (*bove latior*, *luce clarius*) is `obl:cmp` of the comparative.
 

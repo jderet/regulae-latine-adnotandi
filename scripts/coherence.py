@@ -14,7 +14,12 @@ Familles (toutes par défaut) :
   mots     subordonnants et mots à plusieurs emplois : quam, ut, cum, quo, ubi, quod, ne, si, licet… ;
   cmp      comparaison : CMP, COR, CIR-5 ;
   pred     prédicat secondaire, attribut, apposition : PRD, NOM-3 à 5, OC ;
-  adv      adverbes de temps et de lieu : LT-3, PRE-4, CIR-2 à 5, CO-6, INT-1, COR-6.
+  adv      adverbes de temps et de lieu : LT-3, PRE-4, CIR-2 à 5, CO-6, INT-1, COR-6 ;
+  neg      négation : NEG-1 à 6, NEG-10 ;
+  ell      ellipse : ELL, CMP-2/3, COR-2, CIR-6, NEG-7 ;
+  intj     interjections et formules : VOC-3 à 6, MOD-1 à 3, OR-4 ;
+  num      nombres : NUM, DET-4, PRE-4, NOM-6 ;
+  ag       agent et compléments voisins : AG, OBQ, IMP-5.
 
 Le modèle ne représente pas des phrases entières mais des configurations : pour DET, un mot (lexème, emploi,
 fonction, accord) et ce que la norme doit lui donner (catégorie, relation, lemme) ; pour COP, une proposition
@@ -35,7 +40,7 @@ Les listes de lexèmes de DET-1, DET-2 et DET-3 sont lues dans scripts/verifier.
 linguistiques des lexèmes (interrogatif, relatif, opposition quid / quod) sont fixées dans LEXEMES.
 
 --ancienne encode le texte des fiches avant les corrections du 15 décembre 2026 (commit 2ae8497 pour DET et
-COP, fa9842a pour ptc, dat et par) et du 20 décembre 2026 (prop, cmp, adv ; acc, mots et pred n'ont pas changé), lu à la lettre : le solveur y retrouve les contradictions qui ont
+COP, fa9842a pour ptc, dat et par) et du 20 décembre 2026 (prop, cmp, adv, neg, ell, num, ag ; acc, mots, pred et intj n'ont pas changé), lu à la lettre : le solveur y retrouve les contradictions qui ont
 motivé les corrections. Code de sortie :
 1 si la norme actuelle présente une contradiction, un trou ou un désaccord. La priorité de GEN-1 est
 appliquée : l'ablatif absolu et le substantivé ont leur règle propre.
@@ -45,7 +50,7 @@ from itertools import product
 from pathlib import Path
 
 try:
-    from z3 import EnumSort, Const, Bool, BoolVal, And, Or, Not, Implies, If, Solver, PbLe, PbEq, sat, unsat
+    from z3 import EnumSort, Const, Bool, BoolVal, And, Or, Not, Implies, If, Sum, Solver, PbLe, PbEq, sat, unsat
 except ImportError:
     sys.exit("Ce script demande le solveur Z3 : pip install z3-solver")
 
@@ -1257,6 +1262,378 @@ def regles_adv(ancienne):
             ("INT-1", r_int1), ("CIR-2/3", r_cir23), ("COR-6", r_cor6)]
 
 
+# ============================================================================================== NEG
+# Négateurs et mots négatifs (NEG-1 à NEG-6, NEG-10) ; la négation seule (NEG-7) relève de la famille ell.
+EMPLOIS_NEG = {
+    "non": "PROP LOCAL", "haud": "PROP LOCAL", "ne": "PROHIB NE_QUIDEM SUBORD", "nec": "COORD PAS_MEME",
+    "minus": "ATTENUE", "nihil": "PRONOM ADVERBIAL", "nemo": "PRONOM", "nullus": "DETERMINANT",
+    "numquam": "TEMPS", "nusquam": "LIEU", "nequaquam": "ADVERBE",
+}
+LexN, LXN = enum("LexN", list(EMPLOIS_NEG))
+EmploiN, EMN = enum("EmploiN", sorted({u for v in EMPLOIS_NEG.values() for u in v.split()}))
+UposN, UPN = enum("UposN", ["PART", "ADV", "CCONJ", "SCONJ", "PRON", "DET"])
+RelN, RLN = enum("RelN", ["advmod_neg", "advmod", "advmod_tmod", "advmod_lmod", "cc", "mark", "fonction", "obl",
+                          "det"])
+TeteN, TN = enum("TeteN", ["PREDICAT", "MOT", "CONJOINT", "PREDICAT_SUBORDONNEE"])
+
+
+def neg_entree():
+    return dict(lex=Const("lex_n", LexN), emploi=Const("emploi_n", EmploiN))
+
+
+def neg_sortie(s=""):
+    return dict(upos=Const("upos_n" + s, UposN), rel=Const("rel_n" + s, RelN), tete=Const("tete_n" + s, TeteN))
+
+
+def neg_domaine(e):
+    return Or([And(e["lex"] == LXN[l], un(e["emploi"], EMN, u.split())) for l, u in EMPLOIS_NEG.items()])
+
+
+def regles_neg(ancienne):
+    corrige = not ancienne
+
+    def m(e, *ls):
+        return un(e["lex"], LXN, ls)
+
+    def em(e, *us):
+        return un(e["emploi"], EMN, us)
+
+    def a(s, up, rel, tete):
+        return And(s["upos"] == UPN[up], s["rel"] == RLN[rel], s["tete"] == TN[tete])
+
+    def r_neg12(e, s):     # NEG-1 : non, haud, ne adverbe : PART advmod:neg ; NEG-2 : proposition ou constituant
+        return And(Implies(And(m(e, "non", "haud"), em(e, "PROP")), a(s, "PART", "advmod_neg", "PREDICAT")),
+                   Implies(And(m(e, "non", "haud"), em(e, "LOCAL")), a(s, "PART", "advmod_neg", "MOT")))
+
+    def r_neg34(e, s):     # NEG-3 : ne prohibitif PART advmod:neg, ne subordonnant SCONJ mark ; NEG-4 : ne… quidem
+        return And(Implies(em(e, "PROHIB"), a(s, "PART", "advmod_neg", "PREDICAT")),
+                   Implies(em(e, "SUBORD"), a(s, "SCONJ", "mark", "PREDICAT_SUBORDONNEE")),
+                   Implies(em(e, "NE_QUIDEM"), a(s, "PART", "advmod_neg", "MOT")))
+
+    def r_neg5(e, s):      # NEG-5 : nec CCONJ ; cc du conjoint ; « pas même » advmod:neg du mot mis en relief
+        return And(Implies(m(e, "nec"), s["upos"] == UPN["CCONJ"]),
+                   Implies(em(e, "COORD"), a(s, "CCONJ", "cc", "CONJOINT")),
+                   Implies(em(e, "PAS_MEME"), a(s, "CCONJ", "advmod_neg", "MOT")))
+
+    def r_neg6(e, s):      # NEG-6 : nemo, nihil PRON ; nullus DET ; numquam, nusquam, nequaquam ADV ; nihil adverbial obl
+        # (ces mots gardent leur fonction : leur tête est celle de la fonction, notée PREDICAT par convention)
+        return And(Implies(em(e, "PRONOM", "TEMPS", "LIEU", "ADVERBE"), s["tete"] == TN["PREDICAT"]),Implies(em(e, "PRONOM"), And(s["upos"] == UPN["PRON"], s["rel"] == RLN["fonction"])),
+                   Implies(em(e, "ADVERBIAL"), a(s, "PRON", "obl", "PREDICAT")),
+                   Implies(em(e, "DETERMINANT"), a(s, "DET", "det", "MOT")),
+                   Implies(em(e, "TEMPS"), And(s["upos"] == UPN["ADV"], s["rel"] == RLN["advmod_tmod"])),
+                   Implies(em(e, "LIEU"), And(s["upos"] == UPN["ADV"], s["rel"] == RLN["advmod_lmod"])),
+                   Implies(em(e, "ADVERBE"), And(s["upos"] == UPN["ADV"], s["rel"] == RLN["advmod"])))
+
+    def r_neg10(e, s):     # NEG-10 : minus ADV advmod ; « seuls non, haud et ne adverbe sont advmod:neg (NEG-1) »
+        seuls = And(Not(m(e, "non", "haud", "ne")), Not(And(m(e, "nec"), em(e, "PAS_MEME"))) if corrige  # 20 déc.
+                    else BoolVal(True))
+        return And(Implies(em(e, "ATTENUE"), a(s, "ADV", "advmod", "MOT")),
+                   Implies(And(Not(m(e, "non", "haud", "ne")), seuls), s["rel"] != RLN["advmod_neg"]))
+
+    return [("NEG-1/2", r_neg12), ("NEG-3/4", r_neg34), ("NEG-5", r_neg5), ("NEG-6", r_neg6), ("NEG-10", r_neg10)]
+
+
+# ============================================================================================== ELL
+# Ellipse : quel reste est promu quand le verbe manque ? Rangs d'ELL-1 : nsubj > obj > obl > advmod.
+ContexteE, CE = enum("ContexteE", ["COORD", "REPONSE", "MANIERE", "DEGRE_UN", "DEGRE_DEUX", "SUBORD", "NEG_SEULE",
+                                   "SUM_ABSENT"])
+ResteE, RE = enum("ResteE", ["NSUBJ", "OBJ", "OBL", "NEG", "ADVMOD", "AUCUN"])   # NEG : non, haud ; AUCUN : rien promu
+RANGS = ["NSUBJ", "OBJ", "OBL", "NEG", "ADVMOD"]   # NEG et ADVMOD sont tous deux advmod : la gauche décide
+
+
+def ell_entree():
+    d = {r: Bool("reste_" + r.lower()) for r in RANGS}
+    d.update(contexte=Const("contexte_e", ContexteE), premier=Const("premier_e", ResteE))
+    return d
+
+
+def ell_sortie(s=""):
+    return dict(promu=Const("promu_e" + s, ResteE))
+
+
+def ell_domaine(e):
+    c = e["contexte"]
+    n = Sum([If(e[r], 1, 0) for r in RANGS])
+    return And(
+        n >= 1, n <= 2,
+        Or([And(e["premier"] == RE[r], e[r]) for r in RANGS]),           # le reste le plus à gauche est présent
+        Implies(c == CE["DEGRE_UN"], n == 1), Implies(c == CE["DEGRE_DEUX"], n == 2),
+        Implies(c == CE["NEG_SEULE"], e["NEG"]),
+        Implies(c != CE["NEG_SEULE"], Not(e["NEG"])),
+    )
+
+
+def regles_ell(ancienne):
+    corrige = not ancienne
+
+    def co(e, *cs):
+        return un(e["contexte"], CE, cs)
+
+    def rang_elle1(e, s):  # le premier disponible dans l'ordre ; à rang égal (NEG, ADVMOD), le plus à gauche
+        conds, deja = [], []
+        for r in RANGS:
+            if r in ("NEG", "ADVMOD"):
+                break
+            conds.append(Implies(And(e[r], *[Not(e[d]) for d in deja]), s["promu"] == RE[r]))
+            deja.append(r)
+        aucun_haut = And(*[Not(e[d]) for d in deja])
+        conds.append(Implies(aucun_haut, s["promu"] == e["premier"]))
+        return And(conds)
+
+    def r_ell1(e, s):      # ELL-1, ELL-3, CIR-6, COR-2 : promotion selon l'ordre des relations
+        return Implies(co(e, "COORD", "REPONSE", "MANIERE", "SUBORD"), rang_elle1(e, s))
+
+    def r_cmp(e, s):       # CMP-2 : un seul terme, pas d'ellipse ; CMP-3 : « avec le premier reste promu » (ELL-1)
+        # avant le 20 décembre : « le premier reste promu » et le renvoi à ELL-1, lus ensemble ; depuis : l'ordre d'ELL-1
+        deux = rang_elle1(e, s) if corrige else And(s["promu"] == e["premier"], rang_elle1(e, s))
+        return And(Implies(co(e, "DEGRE_UN"), s["promu"] == RE["AUCUN"]), Implies(co(e, "DEGRE_DEUX"), deux))
+
+    def r_neg7(e, s):      # NEG-7 : « Le négateur est alors le reste promu selon ELL-1 » ; ses autres restes orphan
+        # avant le 20 décembre : le négateur est promu, « selon ELL-1 » ; depuis : seul, il est promu ; avec un autre reste
+        # (non ego), ELL-1 choisit, et le négateur est orphan
+        if corrige:
+            return Implies(co(e, "NEG_SEULE"), rang_elle1(e, s))
+        return Implies(co(e, "NEG_SEULE"), And(s["promu"] == RE["NEG"], rang_elle1(e, s)))
+
+    def r_ell4(e, s):      # ELL-4 : sum absent : SV-1, pas de promotion
+        return Implies(co(e, "SUM_ABSENT"), s["promu"] == RE["AUCUN"])
+
+    return [("ELL-1/3, CIR-6, COR-2", r_ell1), ("CMP-2/3", r_cmp), ("NEG-7", r_neg7), ("ELL-4", r_ell4)]
+
+
+# ============================================================================================= INTJ
+# Interjections, formules et verbes en incise (VOC-3 à VOC-6, MOD-1 à MOD-3, OR-4).
+EMPLOIS_INTJ = {
+    "o": "DEVANT_NOM SEULE INCISE O_SI", "heu": "INCISE SEULE DATIF_SANS_VERBE DATIF_AVEC_VERBE",
+    "uae": "DATIF_SANS_VERBE DATIF_AVEC_VERBE", "ecce": "NOM_SANS_VERBE INCISE", "hercle": "INCISE",
+    "age": "DEVANT_IMPER", "sis": "FORMULE", "quaeso": "PARENTHESE", "amabo": "PARENTHESE",
+    "credo": "PARENTHESE REGIT_PROP", "uide": "PARENTHESE REGIT_SUBJ", "fac": "REGIT_SUBJ",
+    "utinam": "SOUHAIT", "salue": "IMPERATIF",
+}
+LexI, LXI = enum("LexI", list(EMPLOIS_INTJ))
+EmploiI, EMI = enum("EmploiI", sorted({u for v in EMPLOIS_INTJ.values() for u in v.split()}))
+UposI, UPI = enum("UposI", ["INTJ", "VERB", "ADV"])
+RelI, RLI = enum("RelI", ["discourse", "root", "parataxis_reporting", "advmod", "tete_ccomp"])
+TeteI, TI = enum("TeteI", ["NOM_SUIVANT", "PREDICAT", "AUCUNE"])
+
+
+def intj_entree():
+    return dict(lex=Const("lex_i", LexI), emploi=Const("emploi_i", EmploiI))
+
+
+def intj_sortie(s=""):
+    return dict(upos=Const("upos_i" + s, UposI), rel=Const("rel_i" + s, RelI), tete=Const("tete_i" + s, TeteI))
+
+
+def intj_domaine(e):
+    return Or([And(e["lex"] == LXI[l], un(e["emploi"], EMI, u.split())) for l, u in EMPLOIS_INTJ.items()])
+
+
+def regles_intj(ancienne):
+    def m(e, *ls):
+        return un(e["lex"], LXI, ls)
+
+    def em(e, *us):
+        return un(e["emploi"], EMI, us)
+
+    def a(s, up, rel, tete):
+        return And(s["upos"] == UPI[up], s["rel"] == RLI[rel], s["tete"] == TI[tete])
+
+    interj = ["o", "heu", "uae", "ecce", "hercle"]
+
+    def r_voc3(e, s):      # VOC-3 : INTJ ; discourse du prédicat ; o devant le nom : du nom ; seule : racine
+        i = m(e, *interj)
+        return And(Implies(i, s["upos"] == UPI["INTJ"]),
+                   Implies(And(i, em(e, "INCISE", "O_SI")), a(s, "INTJ", "discourse", "PREDICAT")),
+                   Implies(And(i, em(e, "DEVANT_NOM")), a(s, "INTJ", "discourse", "NOM_SUIVANT")),
+                   Implies(And(i, em(e, "SEULE")), a(s, "INTJ", "root", "AUCUNE")))
+
+    def r_voc4(e, s):      # VOC-4 : ecce + nom : le nom est la racine, ecce discourse du nom
+        return Implies(em(e, "NOM_SANS_VERBE"), a(s, "INTJ", "discourse", "NOM_SUIVANT"))
+
+    def r_voc5(e, s):      # VOC-5 : uae uictis : l'interjection racine ; avec un verbe, discourse du verbe
+        return And(Implies(em(e, "DATIF_SANS_VERBE"), a(s, "INTJ", "root", "AUCUNE")),
+                   Implies(em(e, "DATIF_AVEC_VERBE"), a(s, "INTJ", "discourse", "PREDICAT")))
+
+    def r_voc6_mod2(e, s):  # VOC-6, MOD-2 : age VERB discourse ; sis ADV discourse ; quaeso, amabo : OR-4 ; salue
+        return And(Implies(em(e, "DEVANT_IMPER"), a(s, "VERB", "discourse", "PREDICAT")),
+                   Implies(em(e, "FORMULE"), a(s, "ADV", "discourse", "PREDICAT")),
+                   Implies(And(m(e, "quaeso", "amabo"), em(e, "PARENTHESE")),
+                           a(s, "VERB", "parataxis_reporting", "PREDICAT")),
+                   Implies(em(e, "IMPERATIF"), a(s, "VERB", "root", "AUCUNE")))
+
+    def r_or4(e, s):       # OR-4 : credo, uideo… en parenthèse, sans proposition régie : parataxis:reporting
+        return Implies(And(m(e, "credo", "uide"), em(e, "PARENTHESE")),
+                       a(s, "VERB", "parataxis_reporting", "PREDICAT"))
+
+    def r_mod13(e, s):     # MOD-1 : utinam ADV advmod ; MOD-3 : fac, uide + subjonctif : ccomp ; ACI : credo + prop
+        # (un verbe qui régit une proposition est un prédicat : sa tête n'est pas en cause, notée AUCUNE)
+        return And(Implies(em(e, "SOUHAIT"), a(s, "ADV", "advmod", "PREDICAT")),
+                   Implies(em(e, "REGIT_SUBJ", "REGIT_PROP"), a(s, "VERB", "tete_ccomp", "AUCUNE")))
+
+    return [("VOC-3", r_voc3), ("VOC-4", r_voc4), ("VOC-5", r_voc5), ("VOC-6/MOD-2", r_voc6_mod2), ("OR-4", r_or4),
+            ("MOD-1/3", r_mod13)]
+
+
+# ============================================================================================== NUM
+EMPLOIS_NUM = {
+    "unus": "AVEC_NOM SEUL", "duo": "AVEC_NOM SEUL MULTIPLICATEUR COMPOSE_SUITE", "uiginti": "COMPOSE_TETE COMPOSE_ET",
+    "mille": "AVEC_NOM AVEC_GENITIF", "milia": "AVEC_GENITIF", "primus": "ORD_AVEC_NOM ORD_SEUL",
+    "primum": "ORDRE", "romain": "ROMAIN_CARD ROMAIN_ORD", "singuli": "AVEC_NOM", "bis": "MULT_NOMBRE MULT_VERBE",
+    "circiter": "DEVANT_NOMBRE", "ad": "DEVANT_NOMBRE", "plus": "DEVANT_NOMBRE",
+}
+LexU, LXU = enum("LexU", list(EMPLOIS_NUM))
+EmploiU, EMU = enum("EmploiU", sorted({u for v in EMPLOIS_NUM.values() for u in v.split()}))
+UposU, UPU = enum("UposU", ["NUM", "ADJ", "ADV"])
+RelU, RLU = enum("RelU", ["nummod", "fonction", "amod", "flat", "conj", "advmod"])
+TeteU, TU = enum("TeteU", ["NOM", "NOMBRE", "VERBE", "PREMIER", "PROPRE"])   # PROPRE : tête de son groupe
+
+
+def num_entree():
+    return dict(lex=Const("lex_u", LexU), emploi=Const("emploi_u", EmploiU))
+
+
+def num_sortie(s=""):
+    return dict(upos=Const("upos_u" + s, UposU), rel=Const("rel_u" + s, RelU), tete=Const("tete_u" + s, TeteU))
+
+
+def num_domaine(e):
+    return Or([And(e["lex"] == LXU[l], un(e["emploi"], EMU, u.split())) for l, u in EMPLOIS_NUM.items()])
+
+
+def regles_num(ancienne):
+    corrige = not ancienne
+
+    def m(e, *ls):
+        return un(e["lex"], LXU, ls)
+
+    def em(e, *us):
+        return un(e["emploi"], EMU, us)
+
+    def a(s, up, rel, tete):
+        return And(s["upos"] == UPU[up], s["rel"] == RLU[rel], s["tete"] == TU[tete])
+
+    cardinaux = ["unus", "duo", "uiginti", "mille", "milia"]
+
+    def r_num1(e, s):      # NUM-1, DET-4 : cardinal NUM ; avec un nom nummod ; seul, sa fonction
+        c = m(e, *cardinaux)
+        return And(Implies(c, s["upos"] == UPU["NUM"]),
+                   Implies(And(c, em(e, "AVEC_NOM")), a(s, "NUM", "nummod", "NOM")),
+                   Implies(And(c, em(e, "SEUL")), a(s, "NUM", "fonction", "PROPRE")))
+
+    def r_num2(e, s):      # NUM-2 : milia tête, multiplicateur nummod ; « mille au singulier, accordé ou
+        # indéclinable, est nummod du nom (mille passus) » ; test 1 : s'il régit un génitif, c'est la tête ;
+        # depuis le 20 décembre, NUM-2 le dit : mille passuum, mille tête
+        mille_nummod = em(e, "AVEC_NOM") if corrige else em(e, "AVEC_NOM", "AVEC_GENITIF")
+        return And(Implies(m(e, "milia"), a(s, "NUM", "fonction", "PROPRE")),
+                   Implies(em(e, "MULTIPLICATEUR"), a(s, "NUM", "nummod", "NOMBRE")),
+                   Implies(And(m(e, "mille"), mille_nummod), a(s, "NUM", "nummod", "NOM")))
+
+    def r_test1(e, s):
+        return Implies(em(e, "AVEC_GENITIF"), a(s, "NUM", "fonction", "PROPRE"))
+
+    def r_num3(e, s):      # NUM-3 : composé sans conjonction : premier tête, suivants flat ; avec et : conj
+        return And(Implies(em(e, "COMPOSE_TETE"), And(s["upos"] == UPU["NUM"], s["tete"] == TU["NOM"],
+                                                      s["rel"] == RLU["nummod"])),
+                   Implies(em(e, "COMPOSE_SUITE"), a(s, "NUM", "flat", "PREMIER")),
+                   Implies(em(e, "COMPOSE_ET"), a(s, "NUM", "conj", "PREMIER")))
+
+    def r_num4(e, s):      # NUM-4 : ordinaux ADJ amod ; seuls, leur fonction ; primum ADV advmod
+        return And(Implies(em(e, "ORD_AVEC_NOM"), a(s, "ADJ", "amod", "NOM")),
+                   Implies(em(e, "ORD_SEUL"), a(s, "ADJ", "fonction", "PROPRE")),
+                   Implies(em(e, "ORDRE"), a(s, "ADV", "advmod", "VERBE")))
+
+    def r_num56(e, s):     # NUM-5 : chiffre romain NUM, nummod ou amod ; NUM-6 : distributifs ADJ amod, bis ADV
+        return And(Implies(em(e, "ROMAIN_CARD"), a(s, "NUM", "nummod", "NOM")),
+                   Implies(em(e, "ROMAIN_ORD"), a(s, "NUM", "amod", "NOM")),
+                   Implies(m(e, "singuli"), a(s, "ADJ", "amod", "NOM")),
+                   Implies(em(e, "MULT_NOMBRE"), a(s, "ADV", "advmod", "NOMBRE")),
+                   Implies(em(e, "MULT_VERBE"), a(s, "ADV", "advmod", "VERBE")))
+
+    def r_pre4(e, s):      # PRE-4 : ad, circiter, plus devant un nombre : ADV advmod du nombre
+        return Implies(em(e, "DEVANT_NOMBRE"), a(s, "ADV", "advmod", "NOMBRE"))
+
+    def r_nom6(e, s):      # NOM-6 : un adverbe qui modifie « un nom ou un groupe nominal (circiter mille) » en dépend ;
+        # depuis le 20 décembre : du mot qu'il modifie, le nombre dans circiter mille (PRE-4)
+        return (BoolVal(True) if corrige else
+                Implies(And(m(e, "circiter"), em(e, "DEVANT_NOMBRE")), a(s, "ADV", "advmod", "NOM")))
+
+    return [("NUM-1/DET-4", r_num1), ("NUM-2", r_num2), ("NUM test 1", r_test1), ("NUM-3", r_num3),
+            ("NUM-4", r_num4), ("NUM-5/6", r_num56), ("PRE-4", r_pre4), ("NOM-6", r_nom6)]
+
+
+# =============================================================================================== AG
+# Complément d'un verbe passif ou d'une forme en -nd- : agent, cause, origine, intermédiaire.
+MarqueG, MG = enum("MarqueG", ["AB_ABL", "DAT", "ABL_SEUL", "PER_ACC"])
+VerbeG, VG = enum("VerbeG", ["PASSIF", "PARFAIT_PASSIF", "IMPERS_PASSIF", "GDV_SUM", "GDV_ACCORDE", "NATUS",
+                             "ACTIF"])
+SensG, SG = enum("SensG", ["AGENT", "CHOSE", "ORIGINE", "SEPARATION_LIEU", "SEPARATION_AUTRE", "INTERMEDIAIRE",
+                           "ARG_VERBE", "LIBRE"])
+RelG, RG = enum("RelG", ["obl_agent", "obl", "obl_lmod", "obl_arg"])
+
+
+def ag_entree():
+    return dict(marque=Const("marque_g", MarqueG), verbe=Const("verbe_g", VerbeG), sens=Const("sens_g", SensG))
+
+
+def ag_sortie(s=""):
+    return dict(rel=Const("rel_g" + s, RelG))
+
+
+def ag_domaine(e):
+    mq, v, se = e["marque"], e["verbe"], e["sens"]
+    return And(
+        Implies(se == SG["AGENT"], And(v != VG["ACTIF"], v != VG["NATUS"])),
+        Implies(se == SG["INTERMEDIAIRE"], mq == MG["PER_ACC"]),
+        Implies(mq == MG["PER_ACC"], se == SG["INTERMEDIAIRE"]),
+        Implies(se == SG["ORIGINE"], And(v == VG["NATUS"], un(mq, MG, ["AB_ABL", "ABL_SEUL"]))),
+        Implies(v == VG["NATUS"], se == SG["ORIGINE"]),
+        Implies(un(se, SG, ["SEPARATION_LIEU", "SEPARATION_AUTRE"]), mq == MG["AB_ABL"]),
+        Implies(se == SG["CHOSE"], mq == MG["ABL_SEUL"]),
+        Implies(mq == MG["DAT"], un(se, SG, ["AGENT", "ARG_VERBE", "LIBRE"])),
+        Implies(un(se, SG, ["ARG_VERBE", "LIBRE"]), mq == MG["DAT"]),
+        # AG-2 : le datif d'agent accompagne l'adjectif verbal et le parfait passif (IMP-5 : mihi deliberatum est)
+        Implies(And(mq == MG["DAT"], se == SG["AGENT"]), un(v, VG, ["GDV_SUM", "GDV_ACCORDE", "PARFAIT_PASSIF",
+                                                                    "IMPERS_PASSIF"])),
+    )
+
+
+def regles_ag(ancienne):
+    corrige = not ancienne
+
+    def mq(e, *xs):
+        return un(e["marque"], MG, xs)
+
+    def ve(e, *xs):
+        return un(e["verbe"], VG, xs)
+
+    def se(e, *xs):
+        return un(e["sens"], SG, xs)
+
+    passifs = ["PASSIF", "PARFAIT_PASSIF", "IMPERS_PASSIF"] + (["GDV_SUM", "GDV_ACCORDE"] if corrige else [])  # 20 déc. : adjectif verbal
+
+    def r_ag1(e, s):       # AG-1 : a/ab + ablatif d'un verbe passif, celui qui serait sujet : obl:agent
+        return Implies(And(mq(e, "AB_ABL"), se(e, "AGENT"), ve(e, *passifs)), s["rel"] == RG["obl_agent"])
+
+    def r_ag2(e, s):       # AG-2 : datif d'agent avec l'adjectif verbal et le parfait passif ; IMP-5
+        return Implies(And(mq(e, "DAT"), se(e, "AGENT")), s["rel"] == RG["obl_agent"])
+
+    def r_ag345(e, s):     # AG-3 chose obl ; AG-4 origine obl, séparation obl ou obl:lmod ; AG-5 per obl ; test
+        return And(Implies(se(e, "CHOSE"), s["rel"] == RG["obl"]),
+                   Implies(se(e, "ORIGINE"), s["rel"] == RG["obl"]),
+                   Implies(se(e, "SEPARATION_LIEU"), s["rel"] == RG["obl_lmod"]),
+                   Implies(se(e, "SEPARATION_AUTRE"), s["rel"] == RG["obl"]),
+                   Implies(se(e, "INTERMEDIAIRE"), s["rel"] == RG["obl"]),
+                   Implies(mq(e, "ABL_SEUL", "PER_ACC"), s["rel"] != RG["obl_agent"]),
+                   # test : l'ablatif seul d'une personne n'est jamais obl:agent ; il reste obl (AG-3)
+                   Implies(mq(e, "ABL_SEUL"), s["rel"] == RG["obl"]))
+
+    def r_obq(e, s):       # OBQ-1/2/3, IMP-5 : datif exigé obl:arg, libre obl
+        return And(Implies(se(e, "ARG_VERBE"), s["rel"] == RG["obl_arg"]), Implies(se(e, "LIBRE"), s["rel"] == RG["obl"]))
+
+    return [("AG-1", r_ag1), ("AG-2", r_ag2), ("AG-3/4/5", r_ag345), ("OBQ", r_obq)]
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -1471,6 +1848,43 @@ def famille_adv(ancienne, n):
                    dict(upos=UPA, rel=RA2, prop=PRA), adv_sortie, ["upos", "rel", "prop"], decrire_adv, n)
 
 
+def decrire_lex(v):
+    return f"{v['lex']} {v['emploi']}"
+
+
+def decrire_ell(v):
+    restes = [r.lower() for r in RANGS if vrai(v[r])]
+    return f"{v['contexte']}, restes {' '.join(restes)}, à gauche {str(v['premier']).lower()}"
+
+
+def decrire_ag(v):
+    return f"{v['marque']} {v['sens']} avec {v['verbe']}"
+
+
+def famille_neg(ancienne, n):
+    return famille("NEG", neg_entree, neg_domaine, regles_neg(ancienne), dict(upos=UPN, rel=RLN, tete=TN),
+                   neg_sortie, ["upos", "rel", "tete"], decrire_lex, n)
+
+
+def famille_ell(ancienne, n):
+    return famille("ELL", ell_entree, ell_domaine, regles_ell(ancienne), dict(promu=RE), ell_sortie, ["promu"],
+                   decrire_ell, n)
+
+
+def famille_intj(ancienne, n):
+    return famille("INTJ", intj_entree, intj_domaine, regles_intj(ancienne), dict(upos=UPI, rel=RLI, tete=TI),
+                   intj_sortie, ["upos", "rel", "tete"], decrire_lex, n)
+
+
+def famille_num(ancienne, n):
+    return famille("NUM", num_entree, num_domaine, regles_num(ancienne), dict(upos=UPU, rel=RLU, tete=TU),
+                   num_sortie, ["upos", "rel", "tete"], decrire_lex, n)
+
+
+def famille_ag(ancienne, n):
+    return famille("AG", ag_entree, ag_domaine, regles_ag(ancienne), dict(rel=RG), ag_sortie, ["rel"], decrire_ag, n)
+
+
 def famille_mots(ancienne, n):
     return famille("MOTS", mots_entree, mots_domaine, regles_mots(not ancienne), dict(upos=UPM, rel=RLM), mots_sortie,
                    ["upos", "rel"], decrire_mots, n)
@@ -1483,7 +1897,10 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "mots": "subordonnants et mots à plusieurs emplois (quam, ut, cum, quo, ubi, quod, ne, si…)",
             "cmp": "comparaison (CMP, COR, CIR-5)",
             "pred": "prédicat secondaire, attribut, apposition (PRD, NOM-3 à 5, OC)",
-            "adv": "adverbes de temps et de lieu (LT-3, PRE-4, CIR-2 à 5, CO-6, INT-1, COR-6)"}
+            "adv": "adverbes de temps et de lieu (LT-3, PRE-4, CIR-2 à 5, CO-6, INT-1, COR-6)",
+            "neg": "négation (NEG-1 à 6, NEG-10)", "ell": "ellipse (ELL, CMP-2/3, COR-2, CIR-6, NEG-7)",
+            "intj": "interjections et formules (VOC-3 à 6, MOD-1 à 3, OR-4)", "num": "nombres (NUM, DET-4, PRE-4, NOM-6)",
+            "ag": "agent et compléments voisins (AG, OBQ, IMP-5)"}
 
 
 def main():
@@ -1496,9 +1913,10 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
-                      "pred": famille_pred, "adv": famille_adv}[f](ancienne, n)
+                      "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
+                      "intj": famille_intj, "num": famille_num, "ag": famille_ag}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

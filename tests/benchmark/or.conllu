@@ -1014,6 +1014,16 @@
 3	occisus	occido	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
 4	est	sum	AUX	_	_	3	aux:pass	_	_
 
+# sent_id = ag-01c
+# text = hoc a te faciendum est
+# regles = AG-1, GER-5
+# note = a/ab + ablatif avec l'adjectif verbal : obl:agent
+1	hoc	hic	DET	_	_	4	nsubj:pass	_	_
+2	a	ab	ADP	_	_	3	case	_	_
+3	te	tu	PRON	_	_	4	obl:agent	_	Proba=AG-1
+4	faciendum	facio	VERB	_	VerbForm=Gdv|Case=Nom	0	root	_	_
+5	est	sum	AUX	_	_	4	aux:pass	_	_
+
 # sent_id = ag-02
 # text = mihi consilium captum est
 # regles = AG-2
@@ -2718,6 +2728,13 @@
 3	non	non	PART	_	Polarity=Neg	1	conj	_	Proba=NEG-7
 4	?	?	PUNCT	_	_	1	punct	_	_
 
+# sent_id = neg-07c
+# text = non ego
+# regles = NEG-7, ELL-1
+# note = non ego : ego promu selon ELL-1, non orphan
+1	non	non	PART	_	Polarity=Neg	2	orphan	_	Proba=NEG-7
+2	ego	ego	PRON	_	_	0	root	_	Proba=NEG-7
+
 # sent_id = neg-07b
 # text = si non, abibo
 # regles = NEG-7, CIR-6
@@ -3389,6 +3406,14 @@
 # note = mille au singulier : nummod du nom
 1	mille	mille	NUM	_	NumType=Card	2	nummod	_	Proba=NUM-2:HDU
 2	passus	passus	NOUN	_	_	3	obl	_	_
+3	ambulauit	ambulo	VERB	_	_	0	root	_	_
+
+# sent_id = num-02c
+# text = mille passuum ambulauit
+# regles = NUM-2
+# note = mille + génitif : mille tête du groupe, le génitif nmod
+1	mille	mille	NUM	_	NumType=Card	3	obl	_	Proba=NUM-2:HDU
+2	passuum	passus	NOUN	_	_	1	nmod	_	Proba=NUM-2
 3	ambulauit	ambulo	VERB	_	_	0	root	_	_
 
 # sent_id = num-03a

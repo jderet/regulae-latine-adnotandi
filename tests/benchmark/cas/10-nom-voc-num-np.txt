@@ -225,6 +225,12 @@ mille mille NUM 2 nummod NumType=Card @NUM-2:HDU
 passus passus NOUN 3 obl
 ambulauit ambulo VERB 0 root
 
+§ num-02c NUM-2
+# note = mille + génitif : mille tête du groupe, le génitif nmod
+mille mille NUM 3 obl NumType=Card @NUM-2:HDU
+passuum passus NOUN 1 nmod @NUM-2
+ambulauit ambulo VERB 0 root
+
 § num-03a NUM-3 LN-6
 # note = nombre composé sans conjonction : premier mot tête, les suivants flat
 uiginti viginti NUM 3 nummod NumType=Card @NUM-3 @LN-6:L

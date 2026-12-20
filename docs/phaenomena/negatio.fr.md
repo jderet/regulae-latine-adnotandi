@@ -25,13 +25,13 @@
 
     *nihil* adverbial (« en rien » : *nihil moror*, *nihil profecit*) est `obl` du verbe, comme les autres accusatifs adverbiaux ([DA-9](accusatiuus-duplex.md#regle)). *nonnulli*, *nonnumquam*, *nonnihil*, *nihilominus* et *nondum* sont des mots simples. *non nemo* et *non nulli*, écrits en deux mots, sont des négations locales (NEG-2).
 
-    **NEG-7.** Une négation reste seule quand le reste de la proposition est sous-entendu : *an non ?*, *si non*, *uel non*, *non ego*. Le négateur est alors le reste promu selon [ELL-1](ellipsis.md#regle). Il prend la relation de la proposition absente (`conj`, `advcl`…), et ses éventuels autres restes en dépendent en `orphan`. *necne* relève de [INT-4](interrogatio.md#regle).
+    **NEG-7.** Une négation reste seule quand le reste de la proposition est sous-entendu : *an non ?*, *si non*, *uel non*, *non ego*. Seul reste, le négateur est promu : il prend la relation de la proposition absente (`conj`, `advcl`…). S'il reste d'autres constituants (*non ego*), le reste promu est choisi selon l'ordre d'[ELL-1](ellipsis.md#regle) (*ego*), et le négateur en dépend en `orphan`, comme les autres restes. *necne* relève de [INT-4](interrogatio.md#regle).
 
     **NEG-8.** Plusieurs négations dans une proposition (*non nihil*, *nemo non*, *non nescio*, *neque… non*) : chaque négateur reçoit sa propre analyse selon NEG-1 à NEG-6. On n'en fusionne aucun, même quand le sens est positif.
 
     **NEG-9.** *nolo* est un verbe (`VERB`) : *noli* + infinitif suit la règle des verbes de volonté (infinitif `xcomp`, [ACI-2](accusativus-cum-infinitivo.md#regle)). *caue* + subjonctif sans subordonnant (*caue facias*) : la proposition au subjonctif est `ccomp` de *caue*. *haud scio an* : *haud* nie *scio*, et *an* est `mark` de la question ([INT-5](interrogatio.md#regle)).
 
-    **NEG-10.** *minus* employé comme négation atténuée (*minus probari* « ne pas être approuvé ») reste l'adverbe *minus* (lemme *parum*, `ADV`) en `advmod` du mot qu'il modifie, sans `Polarity=Neg` : seuls *non*, *haud* et *ne* adverbe sont `advmod:neg` (NEG-1). Dans *si minus* « sinon », *minus* est le reste promu (NEG-7) : `advcl`, avec *si* pour `mark`. *quominus* relève de [UT-1](ut-completiva.md#regle).
+    **NEG-10.** *minus* employé comme négation atténuée (*minus probari* « ne pas être approuvé ») reste l'adverbe *minus* (lemme *parum*, `ADV`) en `advmod` du mot qu'il modifie, sans `Polarity=Neg` : seuls les négateurs de NEG-1 (*non*, *haud*, *ne* adverbe) et *nec* « pas même » (NEG-5) sont `advmod:neg`. Dans *si minus* « sinon », *minus* est le reste promu (NEG-7) : `advcl`, avec *si* pour `mark`. *quominus* relève de [UT-1](ut-completiva.md#regle).
 
 **Tests.**
 

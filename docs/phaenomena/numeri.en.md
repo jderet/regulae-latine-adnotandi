@@ -14,7 +14,7 @@ The treebanks agree on simple cardinals (`NUM` `nummod`). They diverge on:
 !!! abstract "Standard"
     **NUM-1.** Cardinals (*unus* to *nongenti*, singular *mille*) are `NUM`, with the feature `NumType=Card`. With a noun, they depend on it as `nummod`. Used alone, they take the relation of their function (`nsubj`, `obj`, `obl`…). *unus* falls under [DET-4](determinans.md#rule).
 
-    **NUM-2.** Plural *milia* is a number noun: `NUM` (`NumType=Card`), the head of its phrase. The multiplier depends on it as `nummod` (*duo milia*), and the counted thing, in the genitive, as `nmod` ([NOM-2](nomen.md#rule)): *duo milia passuum*. Singular *mille*, whether it agrees or is indeclinable, is `nummod` of the noun (*mille passus*).
+    **NUM-2.** Plural *milia* is a number noun: `NUM` (`NumType=Card`), the head of its phrase. The multiplier depends on it as `nummod` (*duo milia*), and the counted thing, in the genitive, as `nmod` ([NOM-2](nomen.md#rule)): *duo milia passuum*. Singular *mille*, whether it agrees or is indeclinable, is `nummod` of the noun (*mille passus*). With a genitive (*mille passuum*), it is the head of its phrase, like *milia* (test 1), and the genitive is its `nmod`.
 
     **NUM-3.** A compound number written as several words is a unit:
 

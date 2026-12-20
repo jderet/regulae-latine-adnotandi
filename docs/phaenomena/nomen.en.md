@@ -40,7 +40,7 @@ UD gives `nmod` to every nominal dependent of a noun, and `appos` to the second 
 
     With an unexpressed subject the same test applies: the nominative noun is `nsubj` if it identifies the referent (*philosophi sumus exorti*, *Themistocles ueni*), and `advcl:pred` if it is limited to the time of the action (*quaestorem consul ornaram*, [PRD-1](praedicatiuum.md#rule)).
 
-    **NOM-6.** An adverb that modifies a noun or noun phrase (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) depends on it as `advmod`. An adjective is `amod`, a participle `acl` ([PTC-1](participium.md#rule)).
+    **NOM-6.** An adverb that modifies a noun, a quantifier or a number in a noun phrase (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) depends as `advmod` on the word it modifies: *multi*, *mille* ([PRE-4](praepositiones.md#rule)), *omnes*, *pauci*. An adjective is `amod`, a participle `acl` ([PTC-1](participium.md#rule)).
 
     **NOM-7.** A clausal apposition is a noun phrase that comments on the whole preceding clause (*rem non difficilem*, *id quod*). It depends on that clause's predicate as `appos`. An autonomous relative clause in this role falls under [REL-2](relativa.md#rule).
 
