@@ -25,7 +25,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 10 | 10 |
 | [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 10 | 11 |
 | [Agent complement](#agent-complement) | 5 | 12 | 14 |
-| [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 16 | 25 |
+| [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 18 | 29 |
 | [Object complement](#object-complement) | 7 | 16 | 25 |
 | [Place and time](#place-and-time) | 7 | 28 | 31 |
 | [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 17 | 20 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **779** | **1512** |
+| **Total** | **395** | **780** | **1516** |
 
-Sentences count the 774 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 775 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -1620,6 +1620,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cmp-02a` *hic est melior quam ille*
     - *quam* : head *ille*, `mark`, `SCONJ`
     - *second terme nominal sans verbe : obl:cmp, quam mark du terme*
+- `cmp-05c` *idem sentio atque tu*
+    - *atque* : head *tu*, `mark`, `SCONJ`, lemma *atque*
+    - *idem… atque : le second terme dépend de idem, obl:cmp*
 
 #### CMP-2
 
@@ -1634,6 +1637,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cmp-02b` *libentius Romae quam in agris uiuit*
     - *agris* : head *libentius*, `obl:cmp`
     - *second terme prépositionnel sans verbe : obl:cmp, pas d'orphan*
+- `cmp-05c` *idem sentio atque tu*
+    - *tu* : head *idem*, `obl:cmp`
+    - *idem… atque : le second terme dépend de idem, obl:cmp*
 - `gen-07b` *pater est maior quam filius*
     - *filius* : head *maior*, `obl:cmp`
     - *comparaison à un seul terme : pas de verbe restitué, le terme est obl:cmp du comparatif*
@@ -1686,6 +1692,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cmp-05b` *malo mori quam seruire*
     - *seruire* : head *malo*, `advcl:cmp`
     - *avec malo : le terme se rattache au verbe lui-même*
+- `cmp-05c` *idem sentio atque tu*
+    - *tu* : head *idem*, `obl:cmp`
+    - *idem… atque : le second terme dépend de idem, obl:cmp*
+- `cir-05b` *prius abiit quam uenimus*
+    - *uenimus* : head *abiit*, `advcl`
+    - *prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée*
 
 #### CMP-6
 

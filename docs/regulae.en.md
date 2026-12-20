@@ -220,11 +220,11 @@ No departure is still awaiting validation.
 
 | Rule | Statement |
 |---|---|
-| [CMP-1](phaenomena/comparatio.md#rule) | *quam* introducing the second term of a comparison is `SCONJ` `mark`. It depends on the second term of the comparison. So does *atque* / *ac* after *alius*, *idem*, *aeque*, *par*, *similis* and *contra*. |
+| [CMP-1](phaenomena/comparatio.md#rule) | *quam* introducing the second term of a comparison is `SCONJ` `mark`. It depends on the second term of the comparison. So does *atque* / *ac* after *alius*, *aliter*, *idem*, *aeque*, *par*, *similis* and *contra*. |
 | [CMP-2](phaenomena/comparatio.md#rule) | A verbless second term is `obl:cmp`, whether it is a nominal (noun, pronoun, substantivized adjective) or a prepositional phrase: *melior quam reditus*, *plus quam semel*. It keeps the case it would have in the clause, and its own dependents stay attached to it. There is no `orphan`. |
 | [CMP-3](phaenomena/comparatio.md#rule) | A second term that contains a verb (finite, infinitive or participle) is `advcl:cmp`: *maior quam putabam*. So is a verbless second term that keeps two constituents, each of which would depend on the verb: *plus Caesar equitibus quam Pompeius peditibus ualebat*. It is `advcl:cmp`, with the first remnant promoted and the others as `orphan` ([ELL-1](phaenomena/ellipsis.md#rule)). |
 | [CMP-4](phaenomena/comparatio.md#rule) | The ablative of comparison (*bove latior*, *luce clarius*) is `obl:cmp` of the comparative. |
-| [CMP-5](phaenomena/comparatio.md#rule) | The second term attaches to the word that carries the degree: |
+| [CMP-5](phaenomena/comparatio.md#rule) | The second term attaches to the word that carries the degree or the comparison: |
 | [CMP-6](phaenomena/comparatio.md#rule) | The measure of difference (*multo maior*, *paulo ante*, *eo magis*) is `obl` of the comparative, not `obl:cmp`. |
 | [CMP-7](phaenomena/comparatio.md#rule) | *quam* that introduces no second term is `ADV` `advmod` of the word it grades: *quam* + superlative (*quam maximas copias*, *quam primum*, *quam celerrime*), like exclamatory *quam* ([INT-9](phaenomena/interrogatio.md#rule)). *quamuis* and *quamlibet* "however … you like" before an adjective or adverb (*quamuis multi*) are also `ADV` `advmod` when they cannot be replaced by *quamquam* "although"; otherwise they are subordinators ([CIR-2](phaenomena/circumstantiales.md#rule)). *mirum quam*, *mirum quantum*, *sane quam*, *admodum quam* "extremely" are `fixed` ([FIX-2](phaenomena/fixed.md#rule)) and `advmod` of the graded word. |
 

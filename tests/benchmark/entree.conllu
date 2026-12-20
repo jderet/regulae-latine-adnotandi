@@ -1302,6 +1302,13 @@
 3	quam	_	_	_	_	_	_	_	_
 4	seruire	_	_	_	_	_	_	_	_
 
+# sent_id = cmp-05c
+# text = idem sentio atque tu
+1	idem	_	_	_	_	_	_	_	_
+2	sentio	_	_	_	_	_	_	_	_
+3	atque	_	_	_	_	_	_	_	_
+4	tu	_	_	_	_	_	_	_	_
+
 # sent_id = cmp-06a
 # text = multo maior est
 1	multo	_	_	_	_	_	_	_	_

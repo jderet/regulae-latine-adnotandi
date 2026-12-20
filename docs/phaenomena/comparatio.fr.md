@@ -5,7 +5,7 @@
 ## Règle
 
 !!! abstract "Norme"
-    **CMP-1.** *quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *idem*, *aeque*, *par*, *similis*, *contra*.
+    **CMP-1.** *quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *aliter*, *idem*, *aeque*, *par*, *similis*, *contra*.
 
     **CMP-2.** Un second terme sans verbe est `obl:cmp`, qu'il soit un nominal (nom, pronom, adjectif substantivé) ou un groupe prépositionnel : *melior quam reditus*, *plus quam semel*. Il garde le cas qu'il aurait dans la proposition. Les mots qui en dépendent lui restent rattachés. Pas d'`orphan`.
 
@@ -13,11 +13,14 @@
 
     **CMP-4.** L'ablatif de comparaison (*bove latior*, *luce clarius*) est `obl:cmp` du comparatif.
 
-    **CMP-5.** Le second terme se rattache au mot qui porte le degré :
+    **CMP-5.** Le second terme se rattache au mot qui porte le degré ou la comparaison :
 
     - le comparatif synthétique (*melior*, *latius*) ;
     - avec *magis*, *plus*, *minus*, *potius*, le mot que cet adverbe modifie (*magis idoneus quam…* : terme sous *idoneus*) ;
-    - avec *malo*, *praestat*, *prius*, *ante*, le verbe ou l'adverbe lui-même.
+    - avec *malo*, *praestat*, le verbe lui-même ;
+    - avec *alius*, *aliter*, *idem*, *par*, *similis*, *contra* + *atque* / *quam*, le mot qui exprime l'identité ou la différence (*aliter ac putabam*, *idem sentio atque tu*).
+
+    *prius… quam* et *ante… quam* ne relèvent pas de CMP-5 : ils introduisent une temporelle, `advcl` du prédicat principal, même séparés ([CIR-5](circumstantiales.md#regle)). Sans verbe, elle suit [CIR-6](circumstantiales.md#regle).
 
     **CMP-6.** La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif. Elle n'est pas `obl:cmp`.
 

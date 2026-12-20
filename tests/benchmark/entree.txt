@@ -193,6 +193,7 @@ cmp-03b	plus Caesar Gallis quam Pompeius Hispanis credebat
 cmp-04	luce clarior est
 cmp-05a	Marcus magis idoneus est quam Gaius
 cmp-05b	malo mori quam seruire
+cmp-05c	idem sentio atque tu
 cmp-06a	multo maior est
 cmp-06b	paulo ante uenit
 cor-01	ut sementem feceris, ita metes

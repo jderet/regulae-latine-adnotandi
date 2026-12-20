@@ -23,7 +23,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 10 | 10 |
 | [Génitif possessif : *eius*, *illius*](#genitif-possessif-eius-illius) | 4 | 10 | 11 |
 | [Complément d'agent](#complement-dagent) | 5 | 12 | 14 |
-| [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 16 | 25 |
+| [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 18 | 29 |
 | [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
 | [Lieu et temps](#lieu-et-temps) | 7 | 28 | 31 |
 | [Emplois des cas et des constructions](#emplois-des-cas-et-des-constructions) | 6 | 17 | 20 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **779** | **1512** |
+| **Total** | **395** | **780** | **1516** |
 
-Les phrases comptent les 774 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 775 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -1618,6 +1618,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cmp-02a` *hic est melior quam ille*
     - *quam* : tête *ille*, `mark`, `SCONJ`
     - *second terme nominal sans verbe : obl:cmp, quam mark du terme*
+- `cmp-05c` *idem sentio atque tu*
+    - *atque* : tête *tu*, `mark`, `SCONJ`, lemme *atque*
+    - *idem… atque : le second terme dépend de idem, obl:cmp*
 
 #### CMP-2
 
@@ -1632,6 +1635,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cmp-02b` *libentius Romae quam in agris uiuit*
     - *agris* : tête *libentius*, `obl:cmp`
     - *second terme prépositionnel sans verbe : obl:cmp, pas d'orphan*
+- `cmp-05c` *idem sentio atque tu*
+    - *tu* : tête *idem*, `obl:cmp`
+    - *idem… atque : le second terme dépend de idem, obl:cmp*
 - `gen-07b` *pater est maior quam filius*
     - *filius* : tête *maior*, `obl:cmp`
     - *comparaison à un seul terme : pas de verbe restitué, le terme est obl:cmp du comparatif*
@@ -1684,6 +1690,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cmp-05b` *malo mori quam seruire*
     - *seruire* : tête *malo*, `advcl:cmp`
     - *avec malo : le terme se rattache au verbe lui-même*
+- `cmp-05c` *idem sentio atque tu*
+    - *tu* : tête *idem*, `obl:cmp`
+    - *idem… atque : le second terme dépend de idem, obl:cmp*
+- `cir-05b` *prius abiit quam uenimus*
+    - *uenimus* : tête *abiit*, `advcl`
+    - *prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée*
 
 #### CMP-6
 

@@ -358,7 +358,7 @@ EXERCITIA.regles = {
  },
  "CMP-1": {
   "f": "Comparaison : quam et ablatif de comparaison",
-  "t": "*quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *idem*, *aeque*, *par*, *similis*, *contra*."
+  "t": "*quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *aliter*, *idem*, *aeque*, *par*, *similis*, *contra*."
  },
  "CMP-2": {
   "f": "Comparaison : quam et ablatif de comparaison",
@@ -374,7 +374,7 @@ EXERCITIA.regles = {
  },
  "CMP-5": {
   "f": "Comparaison : quam et ablatif de comparaison",
-  "t": "Le second terme se rattache au mot qui porte le degré :"
+  "t": "Le second terme se rattache au mot qui porte le degré ou la comparaison :"
  },
  "CMP-6": {
   "f": "Comparaison : quam et ablatif de comparaison",

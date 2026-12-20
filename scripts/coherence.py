@@ -11,7 +11,9 @@ Familles (toutes par défaut) :
   par      coordonnants, connecteurs et particules : CO-2, CO-6, PAR, NEG-4/5, FOC, SUB-3 ;
   prop     propositions subordonnées : ACI, UT, QQ, INT-5, REL-2/5, CN, IMP-1/5, MOD-3, OR ;
   acc      accusatif : OBQ-1/7, LT, DA, OC, IMP-3, ACI, INT-10 ;
-  mots     subordonnants et mots à plusieurs emplois : quam, ut, cum, quo, ubi, quod, ne, si, licet…
+  mots     subordonnants et mots à plusieurs emplois : quam, ut, cum, quo, ubi, quod, ne, si, licet… ;
+  cmp      comparaison : CMP, COR, CIR-5 ;
+  pred     prédicat secondaire, attribut, apposition : PRD, NOM-3 à 5, OC.
 
 Le modèle ne représente pas des phrases entières mais des configurations : pour DET, un mot (lexème, emploi,
 fonction, accord) et ce que la norme doit lui donner (catégorie, relation, lemme) ; pour COP, une proposition
@@ -32,7 +34,7 @@ Les listes de lexèmes de DET-1, DET-2 et DET-3 sont lues dans scripts/verifier.
 linguistiques des lexèmes (interrogatif, relatif, opposition quid / quod) sont fixées dans LEXEMES.
 
 --ancienne encode le texte des fiches avant les corrections du 15 décembre 2026 (commit 2ae8497 pour DET et
-COP, fa9842a pour ptc, dat et par) et du 20 décembre 2026 (prop ; acc et mots n'ont pas changé), lu à la lettre : le solveur y retrouve les contradictions qui ont
+COP, fa9842a pour ptc, dat et par) et du 20 décembre 2026 (prop, cmp ; acc, mots et pred n'ont pas changé), lu à la lettre : le solveur y retrouve les contradictions qui ont
 motivé les corrections. Code de sortie :
 1 si la norme actuelle présente une contradiction, un trou ou un désaccord. La priorité de GEN-1 est
 appliquée : l'ablatif absolu et le substantivé ont leur règle propre.
@@ -968,6 +970,201 @@ def regles_mots(corrige):
             ("REL-3/QQ-6/COR-7", r_rel), ("CO-2/CO-6/CIR", r_co), ("NEG-3/INT-2/FIX-4/QQ-5", r_neg), ("IMP-1", r_licet)]
 
 
+# ============================================================================================== CMP
+# Une comparaison : ce qui porte le degré ou la manière, la forme du second terme ; la norme doit dire où se
+# rattache le second terme, avec quelle relation, et ce qu'est le mot qui l'introduit.
+TypeC, TC = enum("TypeC", ["SYNTH", "ANALYT", "VERBE_PREF", "TEMPS", "EGAL", "IDENTITE", "CORREL", "SANS_CORREL",
+                           "MANIERE", "PROPORTION", "CONSEC", "TAM_QUAM_COORD"])
+# SYNTH melior ; ANALYT magis, plus, minus, potius + mot ; VERBE_PREF malo, praestat ; TEMPS prius, ante ;
+# EGAL tam, aeque + mot ; IDENTITE alius, aliter, idem, similis, par, contra + atque / quam ; CORREL tantus… quantus ;
+# SANS_CORREL quantum potest ; MANIERE ut, sicut ; PROPORTION quo… eo ; CONSEC ita… ut ; TAM_QUAM_COORD COR-5
+TermeC, TMC = enum("TermeC", ["ABL", "NOMINAL", "PREP", "VERBE", "DEUX"])
+RelC, RC = enum("RelC", ["obl_cmp", "advcl_cmp", "advcl", "conj"])
+TeteC, TTC = enum("TeteC", ["DEGRE", "MODIFIE", "PREDICAT", "CORRELATIF", "PREMIER_TERME"])
+# DEGRE : le mot qui porte le degré (comparatif, malo, prius, alius…) ; MODIFIE : le mot gradué par magis, tam
+IntroC, IC = enum("IntroC", ["SCONJ_mark", "CCONJ_cc", "relatif", "aucun"])
+
+
+def cmp_entree():
+    # separe : prius… quam séparés (CIR-5) ; correlatif : ita, sic dans la principale (COR-3)
+    return dict(type=Const("type_c", TypeC), terme=Const("terme_c", TermeC), separe=Bool("separe"),
+                correlatif=Bool("correlatif"))
+
+
+def cmp_sortie(s=""):
+    return dict(rel=Const("rel_c" + s, RelC), tete=Const("tete_c" + s, TeteC), intro=Const("intro_c" + s, IntroC))
+
+
+def cmp_domaine(e):
+    ty, te = e["type"], e["terme"]
+    return And(
+        Implies(te == TMC["ABL"], ty == TC["SYNTH"]),                      # CMP-4 : ablatif après un comparatif
+        Implies(un(ty, TC, ["CORREL", "SANS_CORREL", "PROPORTION", "CONSEC"]), te == TMC["VERBE"]),
+        Implies(ty == TC["TAM_QUAM_COORD"], un(te, TMC, ["NOMINAL", "PREP"])),
+        Implies(ty == TC["MANIERE"], te != TMC["DEUX"]),                    # COR-2 renvoie à ELL-3
+        e["separe"] == And(ty == TC["TEMPS"], e["separe"]),
+        Implies(And(ty == TC["TEMPS"], Not(e["separe"])), te == TMC["VERBE"]),   # prius quam contigus
+        Implies(e["correlatif"], ty == TC["MANIERE"]),
+    )
+
+
+def regles_cmp(ancienne):
+    corrige = not ancienne     # texte du 20 décembre 2026 : CMP-5 (prius, ante → CIR-5 ; alius, idem…)
+
+    def ty(e, *ts):
+        return un(e["type"], TC, ts)
+
+    def tm(e, *ts):
+        return un(e["terme"], TMC, ts)
+
+    degre = ["SYNTH", "ANALYT", "VERBE_PREF", "EGAL", "IDENTITE"] + ([] if corrige else ["TEMPS"])
+
+    def r_cmp1(e, s):      # CMP-1 : quam (atque après alius, idem…) qui introduit le second terme : SCONJ mark
+        return Implies(And(ty(e, *degre), Not(tm(e, "ABL"))), s["intro"] == IC["SCONJ_mark"])
+
+    def r_cmp23(e, s):     # CMP-2 : terme sans verbe obl:cmp ; CMP-3 : verbe ou deux constituants advcl:cmp
+        return And(Implies(And(ty(e, *degre), tm(e, "NOMINAL", "PREP")), s["rel"] == RC["obl_cmp"]),
+                   Implies(And(ty(e, *degre), tm(e, "VERBE", "DEUX")), s["rel"] == RC["advcl_cmp"]))
+
+    def r_cmp4(e, s):
+        return Implies(tm(e, "ABL"), And(s["rel"] == RC["obl_cmp"], s["tete"] == TTC["DEGRE"],
+                                         s["intro"] == IC["aucun"]))
+
+    def r_cmp5(e, s):      # CMP-5 : comparatif synthétique ; magis… : le mot modifié ; malo, praestat, prius, ante
+        temps = ["VERBE_PREF"] if corrige else ["VERBE_PREF", "TEMPS"]   # 20 décembre : prius, ante → CIR-5
+        return And(Implies(ty(e, "SYNTH"), s["tete"] == TTC["DEGRE"]),
+                   Implies(ty(e, "ANALYT"), s["tete"] == TTC["MODIFIE"]),
+                   Implies(ty(e, *temps), s["tete"] == TTC["DEGRE"]))
+
+    def r_cir5(e, s):      # CIR-5, CIR-2 : prius… quam : prius advmod du prédicat, quam mark ; la temporelle advcl ;
+        c = ty(e, "TEMPS")  # sans verbe, CIR-6 : le reste promu advcl
+        if not corrige:
+            c = And(c, tm(e, "VERBE"))
+        return Implies(c, And(s["tete"] == TTC["PREDICAT"], s["rel"] == RC["advcl"],
+                              s["intro"] == IC["SCONJ_mark"]))
+
+    def r_identite(e, s):  # 20 décembre : alius, idem, similis, par, contra : le terme dépend de ce mot (CMP-5)
+        return Implies(ty(e, "IDENTITE"), s["tete"] == TTC["DEGRE"]) if corrige else BoolVal(True)
+
+    def r_cor1(e, s):      # COR-1, COR-2 : manière : advcl:cmp du prédicat, subordonnant mark ; COR-3 corrélatif
+        return Implies(ty(e, "MANIERE"), And(s["rel"] == RC["advcl_cmp"], s["tete"] == TTC["PREDICAT"],
+                                            s["intro"] == IC["SCONJ_mark"]))
+
+    def r_cor4(e, s):      # COR-4 : tam… quam : terme sous le mot gradué, advcl:cmp ou obl:cmp
+        return Implies(ty(e, "EGAL"), s["tete"] == TTC["MODIFIE"])
+
+    def r_cor5(e, s):
+        return Implies(ty(e, "TAM_QUAM_COORD"), And(s["rel"] == RC["conj"], s["tete"] == TTC["PREMIER_TERME"],
+                                                   s["intro"] == IC["CCONJ_cc"]))
+
+    def r_cor6(e, s):      # COR-6 : advcl:cmp du corrélatif ; sans corrélatif, du prédicat ; le relatif garde sa fonction
+        return And(Implies(ty(e, "CORREL"), And(s["rel"] == RC["advcl_cmp"], s["tete"] == TTC["CORRELATIF"])),
+                   Implies(ty(e, "SANS_CORREL"), And(s["rel"] == RC["advcl_cmp"], s["tete"] == TTC["PREDICAT"])),
+                   Implies(ty(e, "CORREL", "SANS_CORREL", "PROPORTION"), s["intro"] == IC["relatif"]))
+
+    def r_cor7(e, s):
+        return Implies(ty(e, "PROPORTION"), And(s["rel"] == RC["advcl_cmp"], s["tete"] == TTC["PREDICAT"]))
+
+    def r_cor8(e, s):
+        return Implies(ty(e, "CONSEC"), And(s["rel"] == RC["advcl"], s["tete"] == TTC["PREDICAT"],
+                                           s["intro"] == IC["SCONJ_mark"]))
+
+    return [("CMP-1", r_cmp1), ("CMP-2/3", r_cmp23), ("CMP-4", r_cmp4), ("CMP-5", r_cmp5), ("CIR-5", r_cir5),
+            ("CMP-5 identité", r_identite), ("COR-1/2/3", r_cor1), ("COR-4", r_cor4), ("COR-5", r_cor5),
+            ("COR-6", r_cor6), ("COR-7", r_cor7), ("COR-8", r_cor8)]
+
+
+# ============================================================================================= PRED
+# Un adjectif, un nom ou un adverbe qui se rapporte à un autre constituant : prédicat secondaire, attribut,
+# apposition, épithète ? Les tests de PRD et NOM sont des questions de sens : leurs réponses sont des entrées.
+CatR, CR = enum("CatR", ["ADJ", "NOM", "QUANT", "ADV"])
+PorteurR, PR = enum("PorteurR", ["SUJET_EXPR", "SUJET_NON_EXPR", "OBJET", "PRONOM_PERS", "NOM_AUTRE"])
+VerbeR, VR = enum("VerbeR", ["ORDINAIRE", "COPULATIF", "FACTITIF", "FACTITIF_PASSIF", "OPINION", "SE_HABERE"])
+FormeR, FR = enum("FormeR", ["ACCORDE", "DAT_PRED", "GEN", "ADVERBE", "PRO_ABL", "MESURE"])
+SensR, SR = enum("SensR", ["BORNE", "IDENTIFIE", "OBLIGATOIRE"])
+RelR, RR = enum("RelR", ["advcl_pred", "xcomp", "appos", "amod", "nsubj", "advmod", "nmod", "ccomp"])
+TeteR, TR = enum("TeteR", ["VERBE", "PORTEUR"])
+
+
+def pred_entree():
+    return dict(cat=Const("cat_r", CatR), porteur=Const("porteur", PorteurR), verbe=Const("verbe_r", VerbeR),
+                forme=Const("forme_r", FormeR), sens=Const("sens_r", SensR), esse=Bool("esse"))
+
+
+def pred_sortie(s=""):
+    return dict(rel=Const("rel_r" + s, RelR), tete=Const("tete_r" + s, TeteR))
+
+
+def pred_domaine(e):
+    c, p, v, f, s = e["cat"], e["porteur"], e["verbe"], e["forme"], e["sens"]
+    attr_verbe = un(v, VR, ["COPULATIF", "FACTITIF", "FACTITIF_PASSIF", "OPINION", "SE_HABERE"])
+    return And(
+        (s == SR["OBLIGATOIRE"]) == attr_verbe,          # le verbe exige l'attribut, et seul lui
+        Implies(un(v, VR, ["COPULATIF", "FACTITIF_PASSIF"]), un(p, PR, ["SUJET_EXPR", "SUJET_NON_EXPR",
+                                                                         "PRONOM_PERS"])),
+        Implies(un(v, VR, ["FACTITIF", "OPINION", "SE_HABERE"]), p == PR["OBJET"]),
+        Implies(v == VR["SE_HABERE"], f == FR["ADVERBE"]),
+        Implies(f == FR["ADVERBE"], And(c == CR["ADV"], un(v, VR, ["FACTITIF", "SE_HABERE"]))),
+        Implies(c == CR["ADV"], f == FR["ADVERBE"]),
+        Implies(un(f, FR, ["DAT_PRED", "GEN", "PRO_ABL"]), And(c == CR["NOM"], s == SR["OBLIGATOIRE"])),
+        Implies(f == FR["MESURE"], And(c == CR["NOM"], p == PR["NOM_AUTRE"], s == SR["IDENTIFIE"])),
+        Implies(e["esse"], v == VR["OPINION"]),
+        Implies(p == PR["NOM_AUTRE"], s != SR["OBLIGATOIRE"]),
+        # un adjectif ou un quantificateur qui identifie sans porteur exprimé est substantivé (SUB-1, hors modèle) ;
+        # un quantificateur qui identifie relève de DET
+        Implies(s == SR["IDENTIFIE"], And(c != CR["QUANT"], Implies(c == CR["ADJ"], p != PR["SUJET_NON_EXPR"]))),
+    )
+
+
+def regles_pred(ancienne):
+    def ca(e, *xs):
+        return un(e["cat"], CR, xs)
+
+    def po(e, *xs):
+        return un(e["porteur"], PR, xs)
+
+    def ve(e, *xs):
+        return un(e["verbe"], VR, xs)
+
+    def fo(e, *xs):
+        return un(e["forme"], FR, xs)
+
+    def se(e, *xs):
+        return un(e["sens"], SR, xs)
+
+    def a(s, rel, tete):
+        return And(s["rel"] == RR[rel], s["tete"] == TR[tete])
+
+    def r_prd1(e, s):      # PRD-1 : prédicat secondaire advcl:pred du verbe, jamais du nom ; NOM-4, NOM-5
+        return Implies(And(se(e, "BORNE"), fo(e, "ACCORDE")), a(s, "advcl_pred", "VERBE"))
+
+    def r_test1(e, s):     # PRD, test 1 : un adjectif qui identifie le référent est épithète
+        return Implies(And(ca(e, "ADJ"), se(e, "IDENTIFIE")), a(s, "amod", "PORTEUR"))
+
+    def r_nom3(e, s):      # NOM-3, NOM-5 : nom qui identifie : appos ; sujet non exprimé : nsubj ; NOM-4 mesure nmod
+        nom = And(ca(e, "NOM"), se(e, "IDENTIFIE"), fo(e, "ACCORDE"))
+        return And(Implies(And(nom, Not(po(e, "SUJET_NON_EXPR"))), a(s, "appos", "PORTEUR")),
+                   Implies(And(nom, po(e, "SUJET_NON_EXPR")), a(s, "nsubj", "VERBE")),
+                   Implies(fo(e, "MESURE"), a(s, "nmod", "PORTEUR")))
+
+    def r_prd2(e, s):      # PRD-2 : attribut d'un verbe copulatif ; PRD-3, OC-1, OC-3, OC-5, OC-6 : xcomp
+        return Implies(And(se(e, "OBLIGATOIRE"), ve(e, "COPULATIF", "FACTITIF", "FACTITIF_PASSIF")),
+                       a(s, "xcomp", "VERBE"))
+
+    def r_oc2(e, s):       # OC-2 : l'attribut de l'objet n'est jamais advcl:pred
+        return Implies(And(po(e, "OBJET"), se(e, "OBLIGATOIRE")), s["rel"] != RR["advcl_pred"])
+
+    def r_oc4(e, s):       # OC-4 : sans esse obj + xcomp ; avec esse, infinitive : l'attribut est ccomp
+        return And(Implies(And(ve(e, "OPINION"), Not(e["esse"])), a(s, "xcomp", "VERBE")),
+                   Implies(And(ve(e, "OPINION"), e["esse"]), a(s, "ccomp", "VERBE")))
+
+    def r_oc7(e, s):       # OC-7 : se habere + adverbe : advmod ; OC-6 sinon
+        return Implies(ve(e, "SE_HABERE"), a(s, "advmod", "VERBE"))
+
+    return [("PRD-1/NOM-4/5", r_prd1), ("PRD test 1", r_test1), ("NOM-3/4/5", r_nom3), ("PRD-2/OC-1/3/5/6", r_prd2),
+            ("OC-2", r_oc2), ("OC-4", r_oc4), ("OC-7", r_oc7)]
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -1153,6 +1350,26 @@ def famille_acc(ancienne, n):
                    decrire_acc, n)
 
 
+def decrire_cmp(v):
+    traits = [k for k in ("separe", "correlatif") if vrai(v[k])]
+    return f"{v['type']}, second terme {v['terme']}" + (f" [{' '.join(traits)}]" if traits else "")
+
+
+def decrire_pred(v):
+    esse = " avec esse" if vrai(v["esse"]) else ""
+    return f"{v['cat']} {v['forme']} {v['sens']}, porteur {v['porteur']}, verbe {v['verbe']}{esse}"
+
+
+def famille_cmp(ancienne, n):
+    return famille("CMP", cmp_entree, cmp_domaine, regles_cmp(ancienne), dict(rel=RC, tete=TTC, intro=IC),
+                   cmp_sortie, ["rel", "tete", "intro"], decrire_cmp, n)
+
+
+def famille_pred(ancienne, n):
+    return famille("PRED", pred_entree, pred_domaine, regles_pred(ancienne), dict(rel=RR, tete=TR), pred_sortie,
+                   ["rel", "tete"], decrire_pred, n)
+
+
 def famille_mots(ancienne, n):
     return famille("MOTS", mots_entree, mots_domaine, regles_mots(not ancienne), dict(upos=UPM, rel=RLM), mots_sortie,
                    ["upos", "rel"], decrire_mots, n)
@@ -1162,7 +1379,9 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "dat": "datif (OBQ, AG-2, IMP-5, COP-1, VOC-5)", "par": "coordonnants et particules (CO, PAR, NEG, FOC)",
             "prop": "propositions subordonnées (ACI, UT, QQ, INT-5, REL-2/5, CN, IMP-1, MOD-3, OR)",
             "acc": "accusatif (OBQ-1/7, LT, DA, OC, IMP-3, ACI, INT-10)",
-            "mots": "subordonnants et mots à plusieurs emplois (quam, ut, cum, quo, ubi, quod, ne, si…)"}
+            "mots": "subordonnants et mots à plusieurs emplois (quam, ut, cum, quo, ubi, quod, ne, si…)",
+            "cmp": "comparaison (CMP, COR, CIR-5)",
+            "pred": "prédicat secondaire, attribut, apposition (PRD, NOM-3 à 5, OC)"}
 
 
 def main():
@@ -1175,8 +1394,9 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots"):
-            total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots}[f](ancienne, n)
+        elif f in ("prop", "acc", "mots", "cmp", "pred"):
+            total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
+                      "pred": famille_pred}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

@@ -1694,6 +1694,15 @@
 3	quam	quam	SCONJ	_	_	4	mark	_	_
 4	seruire	servio	VERB	_	VerbForm=Inf	1	advcl:cmp	_	Proba=CMP-5,CMP-3
 
+# sent_id = cmp-05c
+# text = idem sentio atque tu
+# regles = CMP-5, CMP-2, CMP-1
+# note = idem… atque : le second terme dépend de idem, obl:cmp
+1	idem	idem	DET	_	_	2	obj	_	_
+2	sentio	sentio	VERB	_	_	0	root	_	_
+3	atque	atque	SCONJ	_	_	4	mark	_	Proba=CMP-1:HDUL
+4	tu	tu	PRON	_	_	1	obl:cmp	_	Proba=CMP-5,CMP-2
+
 # sent_id = cmp-06a
 # text = multo maior est
 # regles = CMP-6
@@ -2283,12 +2292,12 @@
 
 # sent_id = cir-05b
 # text = prius abiit quam uenimus
-# regles = CIR-5
+# regles = CIR-5, CMP-5
 # note = prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée
 1	prius	prius	ADV	_	_	2	advmod	_	Proba=CIR-5
 2	abiit	abeo	VERB	_	_	0	root	_	_
 3	quam	quam	SCONJ	_	_	4	mark	_	Proba=CIR-5
-4	uenimus	venio	VERB	_	_	2	advcl	_	Proba=CIR-5
+4	uenimus	venio	VERB	_	_	2	advcl	_	Proba=CIR-5,CMP-5
 
 # sent_id = cir-05c
 # text = pro eo quod fecit, laudatur

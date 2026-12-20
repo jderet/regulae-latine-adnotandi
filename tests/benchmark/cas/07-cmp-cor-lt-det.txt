@@ -66,6 +66,13 @@ mori morior VERB 1 xcomp VerbForm=Inf
 quam quam SCONJ 4 mark
 seruire servio VERB 1 advcl:cmp VerbForm=Inf @CMP-5 @CMP-3
 
+§ cmp-05c CMP-5 CMP-2 CMP-1
+# note = idem… atque : le second terme dépend de idem, obl:cmp
+idem idem DET 2 obj
+sentio sentio VERB 0 root
+atque atque SCONJ 4 mark @CMP-1:HDUL
+tu tu PRON 1 obl:cmp @CMP-5 @CMP-2
+
 § cmp-06a CMP-6
 # note = mesure de la différence : obl du comparatif, non obl:cmp
 multo multus DET 2 obl Case=Abl @CMP-6

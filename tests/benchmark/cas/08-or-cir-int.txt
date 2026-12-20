@@ -145,12 +145,12 @@ uenit venio VERB 5 advcl
 , , PUNCT 3 punct
 abiit abeo VERB 0 root
 
-§ cir-05b CIR-5
+§ cir-05b CIR-5 CMP-5
 # note = prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée
 prius prius ADV 2 advmod @CIR-5
 abiit abeo VERB 0 root
 quam quam SCONJ 4 mark @CIR-5
-uenimus venio VERB 2 advcl @CIR-5
+uenimus venio VERB 2 advcl @CIR-5 @CMP-5
 
 § cir-05c CIR-5 QQ-3 PRE-7
 # note = pro eo quod : eo obl, la proposition en quod acl de eo

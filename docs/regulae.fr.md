@@ -220,11 +220,11 @@ Aucun écart ne reste en attente de validation.
 
 | Règle | Énoncé |
 |---|---|
-| [CMP-1](phaenomena/comparatio.md#regle) | *quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *idem*, *aeque*, *par*, *similis*, *contra*. |
+| [CMP-1](phaenomena/comparatio.md#regle) | *quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *aliter*, *idem*, *aeque*, *par*, *similis*, *contra*. |
 | [CMP-2](phaenomena/comparatio.md#regle) | Un second terme sans verbe est `obl:cmp`, qu'il soit un nominal (nom, pronom, adjectif substantivé) ou un groupe prépositionnel : *melior quam reditus*, *plus quam semel*. Il garde le cas qu'il aurait dans la proposition. Les mots qui en dépendent lui restent rattachés. Pas d'`orphan`. |
 | [CMP-3](phaenomena/comparatio.md#regle) | Un second terme qui contient un verbe (fini, infinitif ou participe) est `advcl:cmp` : *maior quam putabam*. Il en va de même d'un second terme sans verbe qui garde deux constituants qui seraient chacun dépendants du verbe : *plus Caesar equitibus quam Pompeius peditibus ualebat* donne `advcl:cmp`, avec le premier reste promu et les autres en `orphan` ([ELL-1](phaenomena/ellipsis.md#regle)). |
 | [CMP-4](phaenomena/comparatio.md#regle) | L'ablatif de comparaison (*bove latior*, *luce clarius*) est `obl:cmp` du comparatif. |
-| [CMP-5](phaenomena/comparatio.md#regle) | Le second terme se rattache au mot qui porte le degré : |
+| [CMP-5](phaenomena/comparatio.md#regle) | Le second terme se rattache au mot qui porte le degré ou la comparaison : |
 | [CMP-6](phaenomena/comparatio.md#regle) | La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif. Elle n'est pas `obl:cmp`. |
 | [CMP-7](phaenomena/comparatio.md#regle) | *quam* qui n'introduit pas de second terme est `ADV` `advmod` du mot qu'il gradue : *quam* + superlatif (*quam maximas copias*, *quam primum*, *quam celerrime*), comme *quam* exclamatif ([INT-9](phaenomena/interrogatio.md#regle)). *quamuis* et *quamlibet* « aussi … qu'on voudra » devant un adjectif ou un adverbe (*quamuis multi*) sont aussi `ADV` `advmod`, quand on ne peut pas les remplacer par *quamquam* « bien que » ; sinon ils sont subordonnants ([CIR-2](phaenomena/circumstantiales.md#regle)). *mirum quam*, *mirum quantum*, *sane quam*, *admodum quam* « extrêmement » sont `fixed` ([FIX-2](phaenomena/fixed.md#regle)), et `advmod` du mot gradué. |
 
