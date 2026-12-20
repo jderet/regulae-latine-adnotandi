@@ -13,6 +13,7 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 | Règle | Écart signalé |
 |---|---|
 | [AG-3](phaenomena/agens.md#regle) | `obl:agent` sans *a/ab* ni datif |
+| [AG-5](phaenomena/agens.md#regle) | `obl:agent` en *per* |
 | [CIR-1](phaenomena/circumstantiales.md#regle) | `SCONJ` hors de `mark` |
 | [CO-2](phaenomena/coordinatio.md#regle) | *-que*/*-ue* ou `CCONJ` hors de `cc` |
 | [COP-1](phaenomena/copula.md#regle) | *sum* non `AUX` |
@@ -52,14 +53,15 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 
 | Règle | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **22,7 (661)** | **30,3 (884)** | **111,2 (22867)** | **31,4 (14156)** | **48,5 (11751)** | **31,5 (1749)** |
+| **Total** | **22,7 (661)** | **30,3 (884)** | **111,4 (22901)** | **31,4 (14157)** | **48,5 (11751)** | **31,6 (1753)** |
 | AG-3 | 3,9 (112) | — | 0,2 (34) | 0,1 (35) | — | 1,9 (105) |
+| AG-5 | — | — | 0,1 (14) | 0,0 (1) | — | 0,1 (4) |
 | CIR-1 | 0,2 (7) | 0,8 (24) | 1,0 (207) | 0,1 (32) | 0,0 (9) | 0,2 (11) |
 | CO-2 | — | 0,1 (4) | 0,1 (15) | 2,6 (1164) | 0,7 (163) | 0,1 (3) |
 | COP-1 | — | 0,0 (1) | — | — | — | — |
 | COP-3 | — | — | 0,1 (12) | — | 0,1 (14) | — |
 | COP-4 | — | — | 0,1 (12) | — | 0,1 (14) | — |
-| DET-1 | 1,7 (49) | 8,0 (235) | 56,6 (11642) | 11,0 (4942) | 9,9 (2404) | 5,7 (315) |
+| DET-1 | 1,7 (49) | 8,0 (235) | 56,7 (11662) | 11,0 (4942) | 9,9 (2404) | 5,7 (315) |
 | DET-2 | 0,3 (9) | 1,4 (42) | 0,2 (44) | 0,0 (15) | 0,0 (6) | 0,3 (18) |
 | DET-3 | 4,2 (122) | 3,6 (104) | 1,9 (388) | 6,8 (3064) | 5,5 (1345) | 4,7 (263) |
 | DET-5 | 0,8 (24) | 0,1 (2) | 6,2 (1270) | 0,2 (83) | 23,2 (5622) | 0,3 (15) |
@@ -99,7 +101,7 @@ Toute modification de la norme ou du vérificateur doit laisser ce résultat à 
 
 ## Conversion automatique
 
-Le script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/convertir.py) applique les corrections qui ne demandent aucune interprétation : lemmes normalisés, catégories des listes fermées, *non*/*haud*, *et* « même », connecteurs, préposition d'un gérondif, `iobj`, participe `amod`, agent sans *a/ab*, sous-types hors norme ramenés à la relation de base, coordonnant en `mark`, les mots de DET-3 (*quis*, *aliquis*, *quidam*, *quisque*…) selon l'emploi (`DET` avec un nom, `PRON` seul) et *aliqui* ⇒ *aliquis* (DET-3), pluriels des quantifiants (SUB-3), *ergo*, *quippe*, *uero*, *ceterum* et *an* coordonnant (PAR-1, PAR-2, INT-4), *o* `INTJ` (VOC-3), particule d'une question indirecte en `mark` (INT-5), particules exclusives en `advmod:emph` (FOC-1), *iam* en `det`, *una*/*simul cum* et *usque* ([FIX-3](phaenomena/fixed.md#regle), [PRE-5](phaenomena/praepositiones.md#regle)). Il fait aussi deux corrections de structure, sans ambiguïté. L'apostrophe rattachée à un prédicat subordonné remonte au prédicat principal ([VOC-1](phaenomena/uocatiuus.md#regle)). Et le pronom personnel rattaché en `det` à un nom (*ego Lupus*, 5 100 cas dans LLCT) devient la tête, et le nom son `appos` ([NOM-5](phaenomena/nomen.md#regle)). Chaque mot modifié reçoit dans MISC la liste des règles appliquées (`Regula=DET-1,LEM-5`).
+Le script [`scripts/convertir.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/convertir.py) applique les corrections qui ne demandent aucune interprétation : lemmes normalisés, catégories des listes fermées, *non*/*haud*, *et* « même », connecteurs, préposition d'un gérondif, `iobj`, participe `amod`, agent sans *a/ab* ou en *per*, sous-types hors norme ramenés à la relation de base, coordonnant en `mark`, les mots de DET-3 (*quis*, *aliquis*, *quidam*, *quisque*…) selon l'emploi (`DET` avec un nom, `PRON` seul) et *aliqui* ⇒ *aliquis* (DET-3), pluriels des quantifiants (SUB-3), *ergo*, *quippe*, *uero*, *ceterum* et *an* coordonnant (PAR-1, PAR-2, INT-4), *o* `INTJ` (VOC-3), particule d'une question indirecte en `mark` (INT-5), particules exclusives en `advmod:emph` (FOC-1), *iam* en `det`, *una*/*simul cum* et *usque* ([FIX-3](phaenomena/fixed.md#regle), [PRE-5](phaenomena/praepositiones.md#regle)). Il fait aussi deux corrections de structure, sans ambiguïté. L'apostrophe rattachée à un prédicat subordonné remonte au prédicat principal ([VOC-1](phaenomena/uocatiuus.md#regle)). Et le pronom personnel rattaché en `det` à un nom (*ego Lupus*, 5 100 cas dans LLCT) devient la tête, et le nom son `appos` ([NOM-5](phaenomena/nomen.md#regle)). Chaque mot modifié reçoit dans MISC la liste des règles appliquées (`Regula=DET-1,LEM-5`).
 
 ```bash
 python3 scripts/convertir.py entree.conllu > sortie.conllu
@@ -109,10 +111,10 @@ python3 scripts/convertir.py entree.conllu > sortie.conllu
 |---|---|---|---|---|
 | [CIRCSE](normes/circse.md) | 646 | 661 | 20 | 97 % |
 | [Perseus](normes/perseus.md) | 779 | 884 | 99 | 89 % |
-| [PROIEL](normes/proiel-ud.md) | 21189 | 22867 | 463 | 98 % |
-| [ITTB](normes/ittb.md) | 13372 | 14156 | 521 | 96 % |
+| [PROIEL](normes/proiel-ud.md) | 21219 | 22901 | 463 | 98 % |
+| [ITTB](normes/ittb.md) | 13373 | 14157 | 521 | 96 % |
 | [LLCT](normes/llct.md) | 16320 | 11751 | 75 | 99 % |
-| [UDante](normes/udante.md) | 1620 | 1749 | 124 | 93 % |
+| [UDante](normes/udante.md) | 1624 | 1753 | 124 | 93 % |
 
 Les écarts restants demandent une relecture, car leur correction change la structure de l'arbre. Il s'agit surtout :
 
@@ -120,3 +122,31 @@ Les écarts restants demandent une relecture, car leur correction change la stru
 - des dépendants de mots-outils.
 
 Le corpus de référence passe par le convertisseur sans être modifié, et le vérificateur n'y trouve toujours aucun écart.
+
+## Incohérences internes
+
+Le vérificateur ne voit que les règles qu'on peut écrire. Le script [`scripts/variations.py`](https://github.com/jderet/regulae-latine-adnotandi/blob/main/scripts/variations.py) cherche une autre sorte d'erreur : les endroits où un corpus se contredit. Il applique la méthode des *variation n-grams* (Dickinson et Meurers 2003 ; Boyd, Dickinson et Meurers 2008). Une même suite de mots, dans le même contexte, devrait recevoir la même annotation. Le script relève donc chaque mot, ou chaque paire de mots, qui reçoit deux annotations différentes alors que ses voisins sont identiques.
+
+```bash
+python3 scripts/variations.py corpus.conllu --details 5
+```
+
+Le script ne connaît aucune règle de la norme et ne dit pas quelle annotation est la bonne : l'annotation minoritaire est seulement la suspecte la plus probable. Une variation n'est pas toujours une erreur, car une ambiguïté réelle ([AMB](phaenomena/ambiguitas.md#regle)) peut donner deux analyses justes d'une même suite de mots. Deux réglages permettent d'avoir moins d'alertes, mais plus sûres :
+
+- `--contexte K` exige K mots identiques de chaque côté du noyau. La valeur par défaut est 1 : une variation au bord du n-gram n'est jamais retenue, car le contexte qu'on ne voit pas l'explique souvent ;
+- en mode relations, les variations d'**étiquette** (deux relations différentes entre les mêmes mots) sont listées avant les variations de **rattachement** (mots reliés ici, non reliés là), qui sont moins sûres.
+
+Avec `--strict`, le code de sortie vaut 1 dès qu'une variation est trouvée.
+
+Noyaux variables dans les treebanks UD (contexte 1, portée 6) :
+
+| Treebank | catégories (UPOS, lemme) | relations : étiquette | relations : rattachement |
+|---|---|---|---|
+| [CIRCSE](normes/circse.md) | 4 | 0 | 1 |
+| [Perseus](normes/perseus.md) | 18 | 1 | 6 |
+| [PROIEL](normes/proiel-ud.md) | 263 | 80 | 150 |
+| [ITTB](normes/ittb.md) | 743 | 361 | 1 626 |
+| [LLCT](normes/llct.md) | 116 | 216 | 963 |
+| [UDante](normes/udante.md) | 27 | 7 | 35 |
+
+Les textes qui se répètent, comme les formules des chartes de LLCT ou les citations bibliques de PROIEL, donnent beaucoup de n-grams communs, et donc beaucoup de points de comparaison. Par exemple, PROIEL annote *quod dictum est per Esaiam prophetam* deux fois avec *Esaiam* en `obl` et une fois en `obl:agent`. Dans le corpus d'or du banc d'essai, le script a relevé *nobis* dans *magnum nobis attulit dolorem* : la phrase ord-02 l'annotait en `obl`, et la phrase norme-03-ord du corpus de référence en `obl:arg`. La phrase ord-02 a été corrigée selon [OBQ-2](phaenomena/obliqui.md#regle). Le cas *per Esaiam* a donné lieu à une règle nouvelle, [AG-5](phaenomena/agens.md#regle). Depuis, le corpus d'or et le corpus de référence passent `--strict`.

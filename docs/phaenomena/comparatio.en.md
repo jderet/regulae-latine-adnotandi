@@ -5,7 +5,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **CMP-1.** *quam* is `SCONJ` `mark`. It depends on the second term of the comparison. So does *atque* / *ac* after *alius*, *idem*, *aeque*, *par*, *similis* and *contra*.
+    **CMP-1.** *quam* introducing the second term of a comparison is `SCONJ` `mark`. It depends on the second term of the comparison. So does *atque* / *ac* after *alius*, *idem*, *aeque*, *par*, *similis* and *contra*.
 
     **CMP-2.** A verbless second term is `obl:cmp`, whether it is a nominal (noun, pronoun, substantivized adjective) or a prepositional phrase: *melior quam reditus*, *plus quam semel*. It keeps the case it would have in the clause, and its own dependents stay attached to it. There is no `orphan`.
 
@@ -21,6 +21,8 @@
 
     **CMP-6.** The measure of difference (*multo maior*, *paulo ante*, *eo magis*) is `obl` of the comparative, not `obl:cmp`.
 
+    **CMP-7.** *quam* that introduces no second term is `ADV` `advmod` of the word it grades: *quam* + superlative (*quam maximas copias*, *quam primum*, *quam celerrime*), like exclamatory *quam* ([INT-9](interrogatio.md#rule)). *quamuis* and *quamlibet* "however … you like" before an adjective or adverb (*quamuis multi*) are also `ADV` `advmod` when they cannot be replaced by *quamquam* "although"; otherwise they are subordinators ([CIR-2](circumstantiales.md#rule)). *mirum quam*, *mirum quantum*, *sane quam*, *admodum quam* "extremely" are `fixed` ([FIX-2](fixed.md#rule)) and `advmod` of the graded word.
+
 **Tests.** A verbless second term that could be a subject or an object (*quam Pompeius*) stays a single term, so CMP-2 applies. No clause is rebuilt. CMP-3 applies only when at least two constituents remain.
 
 **Grounds.**
@@ -31,6 +33,7 @@
 - A single term is therefore not a reduced clause: it is `obl:cmp`, not `advcl:cmp`.
 - UD attaches the second term to the word that carries the degree (in English, *than John* depends on *taller*, not on *more*).
 - The subtype `obl:cmp` is used by CIRCSE and UDante for the ablative.
+- For Pinkster, *quam* + superlative, *quamuis* and *quamlibet* "however", and expressions like *mirum quam* are degree modifiers of the adjective (I, § 11.97–11.98: *admodum quam saevos*, *mirum quam inimicus*). The concessive use of *quamuis* derives from this (§ 11.97). Hence CMP-7. PROIEL makes *quam* + superlative `ADV` `advmod` (29 times out of 37).
 
 **Compared with adnotationes-latinae.** The rule is the same (decision 33). This page settles the attachment after *magis* (CMP-5), on which CIRCSE (on the verb) and Perseus (on the comparative) disagree, and the threshold for an elliptical clause (CMP-3).
 

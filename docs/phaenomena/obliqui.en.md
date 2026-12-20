@@ -11,13 +11,17 @@
     - in the genitive: *obliuiscor*, *memini*, *misereor*;
     - in the dative: *parco*, *noceo*, *impero*, *pareo*, *faueo*, *studeo*, *credo*, and compounds such as *praesum* and *insto*.
 
-    **OBQ-2.** The dative recipient of three-place verbs (*do*, *dico*, *mitto*, *promitto*, *ostendo*) is `obl:arg`. `iobj` is not used for Latin.
+    **OBQ-2.** The dative recipient of three-place verbs (*do*, *dico*, *mitto*, *promitto*, *ostendo*, *affero*) is `obl:arg`. It stays so when the verb is used as a support verb (*magnum nobis attulit dolorem*, *spem alicui dare*): the dative is the verb's third argument, not a free dative. `iobj` is not used for Latin.
 
     **OBQ-3.** A free dative (interest, ethical, judgement) is `obl`. The possessive dative with *sum* is the predicate ([COP-1](copula.md#rule)), unless a subject complement or a place is present: it is then `obl` of that predicate (*mihi domus Romae est*: *Romae* is the head, *mihi* `obl`).
 
     **OBQ-4.** The complement that a two-place adjective requires is also `obl:arg`: *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*. The genitive of quantity (*satis pecuniae*) is `nmod`.
 
     **OBQ-5.** Price and value (*magni aestimo*, *uendo decem denariis*) are `obl:arg` of verbs of valuing, costing and buying.
+
+    **OBQ-6.** A prepositional phrase required by the verb is `obl:arg`, by the same test as OBQ-1. This covers the associative *cum* of verbs that need two participants (*coire cum*, *coniurare cum*, *communicare aliquid cum aliquo*), the *ab* of verbs of difference (*differre ab*, *dissentire ab*, *abhorrere ab*), and the other constructions that Lewis & Short or Latin-VALLEX give the verb (*pertinere ad*, *temperare a*). It also holds for a required figurative place (*pertinere ad*). A literal place, even when required, stays `obl:lmod` ([LT-5](loca-tempora.md#rule)).
+
+    **OBQ-7.** The accusative of an intransitive verb used transitively is `obj`. This covers the internal object, of the same root or meaning as the verb (*turbas turbare*, *fraudem frausus sit*, *uitam uiuere*), and the extended use of an intransitive verb (*flere aliquem*). The accusative of duration falls under [LT-2](loca-tempora.md#rule), and the adverbial neuter under [DA-9](accusatiuus-duplex.md#rule).
 
 **Tests.** A complement is required if either condition holds:
 
@@ -29,12 +33,14 @@ Otherwise the complement is `obl`. A doubt between `obl:arg` and `obl` is settle
 **Grounds.**
 
 - Pinkster (I, § 4.23–4.36) treats these complements as the objects of two-place verbs governing a case other than the accusative: dative (§ 4.24–4.25), ablative (§ 4.28–4.32), genitive (§ 4.34–4.36).
-- He treats the recipient as the third argument of three-place verbs (§ 4.52), and the adjective's complement as an argument (§ 4.92: *dignus verberibus*).
+- He treats the recipient as the third argument of three-place verbs (§ 4.52; for *affero*, § 4.52: *nisi mi huc argenti affert*, and § 4.82: *affer mihi arma*). Among support verbs, whose object names the event, he cites *affero* with this same dative (§ 4.4: *suspicionem multis attulit*).
+- He treats the adjective's complement as an argument (§ 4.92: *dignus verberibus*).
 - UD keeps `obj` for the direct object and classes the other arguments as obliques.
 - The subtype `obl:arg` is used by CIRCSE, PROIEL, ITTB and UDante.
 - Perseus uses `obj` for ablatives and genitives. This is a leftover of the LDT's `OBJ` relation, which did not distinguish cases, and the standard does not follow it.
+- Prepositional phrases are arguments for him just as cases are: associative *cum* (§ 4.38, table 4.8; with three places, § 4.69: *cum periculis nostris sua communicare*), the *ab* of verbs of difference (§ 4.39: *ab hac consuetudine differunt*), and other prepositions (§ 4.40, § 4.68–4.70); hence OBQ-6. He calls the accusatives of *turbas turbare* or *fraudem frausus sit* cognate objects (§ 4.21), and describes the transitive use of one-place verbs (§ 4.10: *fleo* + accusative); hence OBQ-7.
 
-**Compared with adnotationes-latinae.** The rule is the same (decision 21), with one **validated departure** (11 December 2026): complements of adjectives, which the norm left as `obl` or `nmod`, are `obl:arg` here (OBQ-4).
+**Compared with adnotationes-latinae.** The rule is the same (decision 21). It already gives `obl:arg` to prepositional arguments (*pertineo ad*), as OBQ-6 does. There is one **validated departure** (11 December 2026): complements of adjectives, which the norm left as `obl` or `nmod`, are `obl:arg` here (OBQ-4).
 
 ## At a glance
 

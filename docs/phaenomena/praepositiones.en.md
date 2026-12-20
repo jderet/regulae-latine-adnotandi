@@ -22,13 +22,13 @@
 
     In *mea causa* and *tua gratia*, the possessive is `det` ([POS-2](possessiuus.md#rule)). *ergo* (+ genitive, "because of") is `ADP` `case` (`AdpType=Post`).
 
-    **PRE-4.** The same word can be a preposition or an adverb: *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *secundum*, *usque*. Use decides. If it governs a case form, it is `ADP` `case`. Otherwise it is `ADV`, with the adverb relations:
+    **PRE-4.** The same word can be a preposition or an adverb: *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*. Use decides. If it governs a case form, it is `ADP` `case`. Otherwise it is `ADV`, with the adverb relations:
 
     - `advmod:tmod` in the sense of time (*paulo ante*, *post* "afterwards");
     - `advmod:lmod` in the sense of place (*circa*, *supra*, *infra*, *prope* "nearby");
     - `advmod` otherwise (*contra* "in return", *iuxta* "likewise").
 
-    In *multis post annis* and *paucis ante diebus*, the ablative of measure depends on the adverb *post* / *ante* as `obl`, and the adverb is `advmod:tmod` of the verb. *ad* and *circiter* before a number (*ad quadraginta*) are degree adverbs: `ADV` `advmod` of the number.
+    In *multis post annis* and *paucis ante diebus*, the ablative of measure depends on the adverb *post* / *ante* as `obl`, and the adverb is `advmod:tmod` of the verb. *ad* and *circiter* before a number (*ad quadraginta*, *occisis ad hominum milibus quattuor*) are degree adverbs: `ADV` `advmod` of the number. So are *plus*, *amplius* and *minus* before a number without *quam* (*cum equis plus quingentis*): they govern no case, and the number keeps the case of its function.
 
     **PRE-5.** *usque* before a preposition (*usque ad mortem*, *usque in finem*) is `ADV` `advmod` of the noun governed by that preposition. Before a noun without a preposition (*usque Romam*), it falls under PRE-4 and is `ADP` `case`. For *usque quaque*, *usquequo* and *adusque*, see the page on fixed expressions.
 
@@ -56,6 +56,7 @@
 - *ergo* + genitive is the only true preposition with the genitive (§ 12.27).
 - UD attaches prepositions and postpositions as `case` to the head of the noun phrase. The feature `AdpType` distinguishes `Prep` from `Post`.
 - The [adnotationes-latinae](../normes/adnotationes.md) standard gives `AdpType=Prep` and splits multiword tokens.
+- In *On Latin Adverbs* (1972, § 9.1), Pinkster makes the government of a case the only criterion separating prepositions from adverbs. *ad* "about" (*occisis ad hominum milibus quattuor*, where the ablative is that of the ablative absolute), *praeter*, *prope* and *iuxta* are therefore adverbs when they govern nothing. *plus* in *cum equis plus quingentis* is also an adverb, comparable with *fere* (n. 6).
 
 **Compared with adnotationes-latinae.** This page follows the standard (`case`, `AdpType`, multiword tokens) and settles its borderline cases (PRE-3 to PRE-8). It does not depart from it.
 

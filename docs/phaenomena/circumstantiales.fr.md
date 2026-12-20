@@ -12,7 +12,7 @@
     - temps : *cum*, *ubi*, *ut*, *quando*, *quotiens*, *postquam*, *posteaquam*, *antequam*, *priusquam*, *dum*, *donec*, *quoad*, *simul* (*ac*) ;
     - cause : *quia*, *quoniam*, *quod*, *quandoquidem*, *siquidem*, et *cum* ;
     - condition : *si*, *nisi*, *ni*, *sin*, *siue*, *seu*, et *dum*, *modo*, *dummodo* « pourvu que » ([FOC-4](focus.md#regle)) ;
-    - concession : *etsi*, *etiamsi*, *tametsi*, *quamquam*, *quamuis*, et *licet* employé comme conjonction ;
+    - concession : *etsi*, *etiamsi*, *tametsi*, *quamquam*, *quamuis* (sauf l'adverbe de degré, [CMP-7](comparatio.md#regle)), et *licet* employé comme conjonction ;
     - but et conséquence : *ut*, *ne*, *quo*, *quominus*, *quin* ([UT-2](ut-completiva.md#regle)).
 
     **CIR-3.** Au sens de lieu, *ubi*, *unde*, *quo* et *qua* sont des adverbes relatifs, non des subordonnants. Ils sont `ADV`, avec la relation `advmod:lmod` dans leur propre proposition. Leur proposition est `acl:relcl` de l'antécédent (*locus ubi…*), ou `advcl:relcl` s'il n'y en a pas (*ubi me recondam* interrogatif : voir REL-5). Au sens de temps (« quand », « dès que »), *ubi* relève de CIR-2.

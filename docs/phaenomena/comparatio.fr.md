@@ -5,7 +5,7 @@
 ## Règle
 
 !!! abstract "Norme"
-    **CMP-1.** *quam* est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *idem*, *aeque*, *par*, *similis*, *contra*.
+    **CMP-1.** *quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *idem*, *aeque*, *par*, *similis*, *contra*.
 
     **CMP-2.** Un second terme sans verbe est `obl:cmp`, qu'il soit un nominal (nom, pronom, adjectif substantivé) ou un groupe prépositionnel : *melior quam reditus*, *plus quam semel*. Il garde le cas qu'il aurait dans la proposition. Les mots qui en dépendent lui restent rattachés. Pas d'`orphan`.
 
@@ -21,9 +21,11 @@
 
     **CMP-6.** La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif. Elle n'est pas `obl:cmp`.
 
+    **CMP-7.** *quam* qui n'introduit pas de second terme est `ADV` `advmod` du mot qu'il gradue : *quam* + superlatif (*quam maximas copias*, *quam primum*, *quam celerrime*), comme *quam* exclamatif ([INT-9](interrogatio.md#regle)). *quamuis* et *quamlibet* « aussi … qu'on voudra » devant un adjectif ou un adverbe (*quamuis multi*) sont aussi `ADV` `advmod`, quand on ne peut pas les remplacer par *quamquam* « bien que » ; sinon ils sont subordonnants ([CIR-2](circumstantiales.md#regle)). *mirum quam*, *mirum quantum*, *sane quam*, *admodum quam* « extrêmement » sont `fixed` ([FIX-2](fixed.md#regle)), et `advmod` du mot gradué.
+
 **Tests.** Un second terme sans verbe qui pourrait être un sujet ou un objet (*quam Pompeius*) reste un seul terme, donc CMP-2. On ne recrée pas de proposition. CMP-3 ne s'applique que si au moins deux constituants subsistent.
 
-**Fondements.** Pinkster (II, ch. 20 ; § 14.1 (iii)) décrit la comparaison de degré comme une relation « entre deux constituants à l'intérieur de la même proposition ». Elle ressemble à la coordination, et le verbe est rarement exprimé après *quam* (§ 20.5). *atque* sert après les expressions d'identité et de différence (§ 20.6). L'ablatif de comparaison est réservé, pour l'essentiel, aux adjectifs et aux adverbes comparatifs (§ 20.7). Un terme seul n'est donc pas une proposition réduite : `obl:cmp`, et non `advcl:cmp`. UD rattache le second terme au mot qui porte le degré (en anglais, *than John* dépend de *taller*, et non de *more*). Le sous-type `obl:cmp` est celui de CIRCSE et d'UDante pour l'ablatif.
+**Fondements.** Pinkster (II, ch. 20 ; § 14.1 (iii)) décrit la comparaison de degré comme une relation « entre deux constituants à l'intérieur de la même proposition ». Elle ressemble à la coordination, et le verbe est rarement exprimé après *quam* (§ 20.5). *atque* sert après les expressions d'identité et de différence (§ 20.6). L'ablatif de comparaison est réservé, pour l'essentiel, aux adjectifs et aux adverbes comparatifs (§ 20.7). Un terme seul n'est donc pas une proposition réduite : `obl:cmp`, et non `advcl:cmp`. UD rattache le second terme au mot qui porte le degré (en anglais, *than John* dépend de *taller*, et non de *more*). Le sous-type `obl:cmp` est celui de CIRCSE et d'UDante pour l'ablatif. *quam* + superlatif, *quamuis* et *quamlibet* « si … que ce soit » et les expressions comme *mirum quam* sont pour Pinkster des modificateurs de degré de l'adjectif (I, § 11.97–11.98 : *admodum quam saevos*, *mirum quam inimicus*). L'emploi concessif de *quamuis* en dérive (§ 11.97). D'où CMP-7. PROIEL met *quam* + superlatif en `ADV` `advmod` (29 fois sur 37).
 
 **Par rapport à adnotationes-latinae.** La norme est la même (décision 33). Elle précise le rattachement après *magis* (CMP-5), sur lequel CIRCSE (sur le verbe) et Perseus (sur le comparatif) divergent, et le seuil de la proposition elliptique (CMP-3).
 

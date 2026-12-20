@@ -17,7 +17,7 @@
     - time: *cum*, *ubi*, *ut*, *quando*, *quotiens*, *postquam*, *posteaquam*, *antequam*, *priusquam*, *dum*, *donec*, *quoad*, *simul* (*ac*);
     - cause: *quia*, *quoniam*, *quod*, *quandoquidem*, *siquidem*, and *cum*;
     - condition: *si*, *nisi*, *ni*, *sin*, *siue*, *seu*, and *dum*, *modo*, *dummodo* "provided that" ([FOC-4](focus.md#rule));
-    - concession: *etsi*, *etiamsi*, *tametsi*, *quamquam*, *quamuis*, and *licet* used as a conjunction;
+    - concession: *etsi*, *etiamsi*, *tametsi*, *quamquam*, *quamuis* (except the degree adverb, [CMP-7](comparatio.md#rule)), and *licet* used as a conjunction;
     - purpose and result: *ut*, *ne*, *quo*, *quominus*, *quin* ([UT-2](ut-completiva.md#rule)).
 
     **CIR-3.** In the sense of place, *ubi*, *unde*, *quo* and *qua* are relative adverbs, not subordinators. They are `ADV`, with the relation `advmod:lmod` inside their own clause. Their clause is `acl:relcl` of the antecedent (*locus ubi…*), or `advcl:relcl` if there is none. Interrogative *ubi* (*ubi me recondam*) falls under REL-5. In the sense of time ("when", "as soon as"), *ubi* falls under CIR-2.

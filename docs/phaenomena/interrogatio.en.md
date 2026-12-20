@@ -48,6 +48,8 @@ UD gives question particles no relation of their own, and the Latin treebanks tr
 
     **INT-9.** An exclamation (*quam magnus!*, *ut…!*, *qualis artifex pereo!*) is treated like a direct question. Exclamatory *quam* and *ut* are `ADV` `advmod` of the word they modify, and *qualis* keeps its function.
 
+    **INT-10.** Proleptic accusative ("pseudo-object"): an accusative of the main verb that is at the same time the subject of the object clause (*nosti Marcellum quam tardus sit*) is `obj` of the main verb. The clause stays `ccomp` ([INT-5](interrogatio.md#rule), [UT-1](ut-completiva.md#rule)), and no subject is restored in it ([GEN-7](principia.md#rule)).
+
 **Tests.**
 
 1. Question or free relative?
@@ -77,6 +79,7 @@ UD gives question particles no relation of their own, and the Latin treebanks tr
 - Elliptical questions are described in § 6.25, exclamations in § 6.35.
 - UD reserves `mark` for words that introduce a subordinate clause, and `discourse` for particles that play no syntactic role in the clause. The general guidelines make question particles in an indirect question (such as English *whether* and *if*) `mark`.
 - Enclitics are split into multiword tokens in the [adnotationes-latinae](../normes/adnotationes.md) standard.
+- Pinkster calls the proleptic accusative a "pseudo-object": an argument of the main clause, while the subordinate clause is itself the object (I, § 9.17); hence INT-10.
 
 **Compared with adnotationes-latinae.** That standard makes interrogative *-ne* and *num* `PART` `discourse` and splits enclitics, like INT-2 and INT-3. **Validated departure** (12 December 2026): the adnotationes pipeline makes *an* `PART` in every case, whereas INT-4 makes it `CCONJ` when it is `cc`. **Validated departure** (12 December 2026): in an indirect question, INT-5 makes the particle (*-ne*, *num*, *utrum*, *an*) the `mark` of the clause, whereas that standard keeps `discourse` in every use. The treebanks are divided: for *num*, *utrum* and *an* in indirect questions, 23 `mark` (CIRCSE, Perseus, ITTB *an*, UDante *utrum*), 7 `discourse` (UDante, CIRCSE), 38 `advmod` (ITTB *utrum*, PROIEL). Pinkster treats these particles as the markers of indirect questions (§ 15.51–15.56), just like interrogative *si*, which is `SCONJ` `mark`.
 

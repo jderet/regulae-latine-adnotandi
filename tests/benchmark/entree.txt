@@ -120,6 +120,8 @@ ag-03b	fame interierunt
 ag-04a	Ioue natus
 ag-04b	ab Hercule ortus
 ag-04c	a Sarmatis separatur
+ag-05a	naues per Caesarem factae sunt
+ag-05b	dictum est a Domino per prophetam
 da-01a	magister pueros grammaticam docet
 da-01b	id te rogo
 da-02	hoc te moneo
@@ -719,3 +721,33 @@ le-07b	causat
 le-07c	suprascriptus locus
 lx-01b	negligit rem
 lx-02b	minime placet
+obq-06a	multum ab hac consuetudine differunt
+obq-06b	sua cum sociis communicant
+obq-07	beatam uitam uiuit
+lt-07a	flumen transierunt
+lt-07b	flumen transitur
+da-07	tremit artus
+da-08	togam indutus est
+da-09	dulce ridet
+oc-06a	hoc mihi uitio dant
+oc-06b	me ludibrio habuisti
+int-10	nosti hominem quam tardus sit
+imp-08a	scire est
+imp-08b	bene habet
+mod-07	egone ut te interpellem?
+ut-04a	spero fore ut uincas
+ut-04b	puto futurum esse ut uincas
+neg-10a	id minus probatur
+neg-10b	si minus, scribe
+ell-05	ad Dianae uenit
+cmp-07a	quam celerrime uenit
+cmp-07b	quamuis multi uenerunt
+cmp-07c	mirum quam inimicus ibat
+nom-08a	partim manent, partim abeunt
+nom-08b	eorum partim manent
+det-01j	ambo consules uenerunt
+det-01k	alterutram partem elige
+co-10a	recte atque ordine fecerunt
+co-10b	in urbe et extra sepulti sunt
+oc-07	semper parce ac duriter se habet
+pre-04p	cum equis plus quingentis uenit

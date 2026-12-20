@@ -44,6 +44,8 @@ UD gives `nmod` to every nominal dependent of a noun, and `appos` to the second 
 
     **NOM-7.** A clausal apposition is a noun phrase that comments on the whole preceding clause (*rem non difficilem*, *id quod*). It depends on that clause's predicate as `appos`. An autonomous relative clause in this role falls under [REL-2](relativa.md#rule).
 
+    **NOM-8.** *partim* is `ADV`, `advmod` of the predicate of each member (*partim in pompa, partim in acie*). Followed by a partitive genitive of which it names a part (*eorum partim … uoluerunt*), it heads the phrase ([NOM-2](nomen.md#rule)) and takes the relation of its function (`nsubj`). The genitive is its `nmod`.
+
 **Tests.**
 
 1. Apposition or complement? Pinkster's criteria (§ 11.80) are: same function, same case, same referent, and either noun can be removed without changing the structure. If all are met, it is `appos`. If the nouns differ in case, it is `nmod`.
@@ -63,6 +65,7 @@ UD gives `nmod` to every nominal dependent of a noun, and `appos` to the second 
 - Adnominal arguments of verbal nouns (*amor patriae*, *amor in patriam*) are described in § 11.70–11.74. The ambiguity between secondary predicate and apposition is discussed in § 21.19.
 - UD defines `appos` as a noun that immediately follows another noun and defines or modifies it. The relation always goes from left to right. `nmod` covers every other nominal dependent of a noun.
 - All six treebanks annotate the adnominal genitive as `nmod` (CIRCSE 1,044 out of 1,048, ITTB 15,895 out of 16,439).
+- For Pinkster, *partim* "partly" shares some features of the noun *pars*: it can take a partitive genitive and trigger plural agreement (I, § 13.38: *eorum partim … voluerunt*); hence NOM-8. The treebanks make it `ADV` `advmod` (ITTB 14 times, PROIEL 11).
 
 **Compared with adnotationes-latinae.** **Validated departure** (11 December 2026). That standard makes a noun agreeing with a pronoun or with an unexpressed subject `xcomp`, "never `appos`" (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). NOM-5 applies the secondary-predicate test instead, like [PRD-1](praedicatiuum.md#rule) and [OC-2](complementum-obiecti.md#rule): `advcl:pred` if the noun is limited to the time of the action; if it identifies the referent, `appos` of the pronoun or, without a pronoun, `nsubj`; never `xcomp`. Pinkster treats these nouns as appositions (§ 11.86) or secondary predicates, not as complements required by the verb.
 

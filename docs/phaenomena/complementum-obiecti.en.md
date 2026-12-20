@@ -19,6 +19,10 @@
 
     **OC-5.** A complement introduced by *pro* or *tamquam* (*pro hoste habere*) is still `xcomp`, with *pro* as its `case`.
 
+    **OC-6.** An object complement that is not in the accusative is also `xcomp` of the verb: predicative dative (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), genitive (*aliquid sui iuris facere*) or adverb (*tepide habere*, *ita habere*). The dative of the person (*mihi*, *tibi*) keeps its relation (`obl:arg` or `obl`, [OBQ-2](obliqui.md#rule), [OBQ-3](obliqui.md#rule)).
+
+    **OC-7.** *se habere* "to be in such a state, to behave" + manner adverb (*bene se habet*, *res sic se habet*, *parce ac duriter se habere*) is not an object complement: the adverb is `advmod` of the verb, even though it is required, and *se* is `obj` ([IMP-7](impersonalia.md#rule)). OC-6 applies only when the adverb qualifies an object other than the subject (*aliquem tepide habere* "to treat coldly").
+
 **Tests.** Object complement or free predicative? Remove the second accusative. If the meaning of the verb changes (*reddo* "render" → "give back"; *facio* "make (into)" → "do"), apply OC-1. If it does not, the word is a free predicative ([PRD-1](praedicatiuum.md#rule)).
 
 **Grounds.**
@@ -29,6 +33,8 @@
 - UD encodes the obligatory complement as `xcomp` (page `xcomp`: *I consider her honest*).
 - Every UD treebank follows this analysis, CIRCSE included in 17 cases out of 21.
 - The presence of *esse* is the formal criterion that separates the object complement from the AcI (OC-4).
+- Pinkster also counts as object complements the genitive (§ 9.42), the predicative dative (§ 9.43: *ludibrio … me habuisti*, *vitio dabis*), the ablative (§ 9.44), the adverb (§ 9.45: *tepide habeantur*) and the prepositional phrase (§ 9.46); hence OC-5 and OC-6.
+- With *se habere*, the manner adverb is obligatory (*parce ac duriter se habere*, Ter. *Ad.* 45–6), but it is an adjunct required by the verb, not a complement: Pinkster compares it with the object required by transitive verbs (*On Latin Adverbs*, 1972, § 6.1.2.2); hence OC-7. The treebanks agree: `advmod` in ITTB (60 times), UDante (20) and PROIEL (7 against 6 `xcomp`).
 
 **Compared with adnotationes-latinae.** The rule is the same (decision 28). **Validated departure** (11 December 2026): it also rules out `advcl:pred`, which CIRCSE uses 4 times with *reddo*, *praesto* and *habeo*.
 

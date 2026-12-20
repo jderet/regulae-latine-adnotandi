@@ -196,7 +196,7 @@ eamus eo VERB 0 root Mood=Sub @MOD-6:HDF
 § ord-02 ORD-2
 # note = hyperbate : le mot dépend de sa tête grammaticale, arbre non projectif
 magnum magnus ADJ 4 amod @ORD-2
-nobis nos PRON 3 obl
+nobis nos PRON 3 obl:arg Case=Dat @OBQ-2
 attulit affero VERB 0 root @LG-3:L @LV-6:L
 dolorem dolor NOUN 3 obj
 

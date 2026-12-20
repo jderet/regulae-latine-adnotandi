@@ -17,9 +17,11 @@
 
     **UT-3.** Une proposition en *ut* qui complète un nom (*spes ut…*, *consilium ne…*) est `acl`.
 
+    **UT-4.** *fore ut* et *futurum esse ut* + subjonctif, qui remplacent l'infinitif futur : *fore* ou *futurum* (lemme *sum*, `AUX`) est la tête, comme *sum* existentiel ([COP-2](copula.md#regle)), et la proposition en *ut* est son `csubj` ([IMP-1](impersonalia.md#regle)). *esse* est `aux` de *futurum* ([COP-3](copula.md#regle)). L'ensemble prend la relation de l'infinitive : `ccomp` de *spero*, *puto* ([ACI-1](accusativus-cum-infinitivo.md#regle)).
+
 **Tests.** On remplace la proposition par *id* ou *hoc*. Si le verbe peut prendre cet objet (*id rogo*, *id timeo*, *id efficio*), on applique UT-1. Si la proposition répond à « pour quoi faire ? » et que le verbe est complet sans elle, on applique UT-2.
 
-**Fondements.** Pinkster (II, § 15.64) appelle ces propositions « finite imperative argument clauses ». Il dit de la proposition en *ne* après *dico* qu'elle « functions as the object of the verb ». Les propositions en *ne* après les verbes de crainte sont pour lui des propositions arguments déclaratives (II, § 15.4 et suivants). Il en va de même des propositions en *ut* après *committo*, *efficio* et *accidit*. Les finales et les consécutives circonstancielles sont des satellites (ch. 16). La distinction d'UD (`ccomp` pour l'argument, `advcl` pour le circonstant) recouvre exactement celle de Pinkster. PROIEL (83 %) et LLCT (76 %) la suivent. CIRCSE annote d'après la forme et met ces propositions en `advcl`.
+**Fondements.** Pinkster (II, § 15.64) appelle ces propositions « finite imperative argument clauses ». Il dit de la proposition en *ne* après *dico* qu'elle « functions as the object of the verb ». Les propositions en *ne* après les verbes de crainte sont pour lui des propositions arguments déclaratives (II, § 15.4 et suivants). Il en va de même des propositions en *ut* après *committo*, *efficio* et *accidit*. Les finales et les consécutives circonstancielles sont des satellites (ch. 16). La distinction d'UD (`ccomp` pour l'argument, `advcl` pour le circonstant) recouvre exactement celle de Pinkster. PROIEL (83 %) et LLCT (76 %) la suivent. CIRCSE annote d'après la forme et met ces propositions en `advcl`. Pinkster décrit *fore ut* et *futurum esse ut* + subjonctif comme des substituts de l'infinitif futur, d'abord pour les verbes sans supin (I, § 7.73), d'où UT-4.
 
 **Par rapport à adnotationes-latinae.** La norme est la même. Elle tranche contre CIRCSE la question que la norme laissait ouverte.
 

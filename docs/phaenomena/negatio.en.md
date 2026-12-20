@@ -40,7 +40,7 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
     - *nusquam* is `ADV` `advmod:lmod`;
     - *nequaquam*, *neutiquam* and *minime* are `ADV` `advmod`.
 
-    Adverbial *nihil* ("in no respect": *nihil moror*, *nihil profecit*) is `obl` of the verb, like other adverbial accusatives. *nonnulli*, *nonnumquam*, *nonnihil*, *nihilominus* and *nondum* are single words. *non nemo* and *non nulli*, written as two words, are local negations (NEG-2).
+    Adverbial *nihil* ("in no respect": *nihil moror*, *nihil profecit*) is `obl` of the verb, like other adverbial accusatives ([DA-9](accusatiuus-duplex.md#rule)). *nonnulli*, *nonnumquam*, *nonnihil*, *nihilominus* and *nondum* are single words. *non nemo* and *non nulli*, written as two words, are local negations (NEG-2).
 
     **NEG-7.** A negation can stand alone when the rest of the clause is understood: *an non?*, *si non*, *uel non*, *non ego*. The negator is then the remnant promoted by [ELL-1](ellipsis.md#rule). It takes the relation of the missing clause (`conj`, `advcl`…), and any other remnants depend on it as `orphan`. *necne* falls under [INT-4](interrogatio.md#rule).
 
@@ -51,6 +51,8 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
     - *nolo* is a verb (`VERB`): *noli* + infinitive follows the rule for verbs of will (infinitive `xcomp`, [ACI-2](accusativus-cum-infinitivo.md#rule)).
     - In *caue* + subjunctive without a subordinator (*caue facias*), the subjunctive clause is `ccomp` of *caue*.
     - In *haud scio an*, *haud* negates *scio*, and *an* is `mark` of the question ([INT-5](interrogatio.md#rule)).
+
+    **NEG-10.** *minus* used as a mild negation (*minus probari* "not to be approved") remains the adverb *minus* (lemma *parum*, `ADV`), `advmod` of the word it modifies, without `Polarity=Neg`: only *non*, *haud* and adverbial *ne* are `advmod:neg` (NEG-1). In *si minus* "otherwise", *minus* is the promoted remnant (NEG-7): `advcl`, with *si* as `mark`. *quominus* falls under [UT-1](ut-completiva.md#rule).
 
 **Tests.**
 
@@ -76,6 +78,7 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
 - Multiple negation is described in § 8.41–8.47. Each negator keeps its own scope, hence NEG-8.
 - UD provides the feature `Polarity=Neg` for negation particles, and `PronType=Neg` for negative pronouns, determiners and adverbs.
 - Five Latin treebanks out of six use `PART` and `advmod:neg` for *non* (from 99 % in CIRCSE to 100 % in LLCT).
+- For Pinkster, *minus* is a mild negation, used at clause level, with an adjective or adverb, and in conditional and elliptical clauses (§ 8.20: *si minus*). It is not a negator in the sense of NEG-1: its lemma stays *parum* (LA-4); hence NEG-10. The treebanks make it `ADV` `advmod` (ITTB 81 times, PROIEL 63).
 
 **Compared with adnotationes-latinae.** That standard makes *non*, *haud* and adverbial *ne* `PART` `advmod:neg`, and *quidem* `PART` `discourse`. It treats *ne quidem* as a `fixed` expression, which NEG-4 adopts for *ne quidem* written side by side. This page does not depart from it and settles the rest.
 

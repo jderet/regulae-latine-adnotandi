@@ -12,33 +12,33 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Ablatif absolu](#ablatif-absolu) | 5 | 13 | 25 |
 | [Proposition infinitive](#proposition-infinitive) | 5 | 18 | 30 |
 | [Gérondif et adjectif verbal](#gerondif-et-adjectif-verbal) | 5 | 11 | 26 |
-| [Coordination par *-que*](#coordination-par-que) | 9 | 24 | 46 |
+| [Coordination par *-que*](#coordination-par-que) | 10 | 27 | 49 |
 | [Proposition sans verbe](#proposition-sans-verbe) | 3 | 8 | 13 |
-| [Ellipse du verbe](#ellipse-du-verbe) | 4 | 12 | 23 |
-| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 5 | 18 | 18 |
+| [Ellipse du verbe](#ellipse-du-verbe) | 5 | 13 | 24 |
+| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 7 | 22 | 22 |
 | [Participe](#participe) | 5 | 11 | 16 |
 | [Proposition relative](#proposition-relative) | 5 | 15 | 22 |
-| [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 3 | 11 | 14 |
+| [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 4 | 13 | 18 |
 | [Adjectif prédicatif](#adjectif-predicatif) | 3 | 11 | 11 |
 | [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 10 | 10 |
 | [Génitif possessif : *eius*, *illius*](#genitif-possessif-eius-illius) | 4 | 10 | 11 |
-| [Complément d'agent](#complement-dagent) | 4 | 10 | 11 |
-| [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 6 | 13 | 21 |
-| [Attribut de l'objet](#attribut-de-lobjet) | 5 | 13 | 21 |
-| [Lieu et temps](#lieu-et-temps) | 6 | 26 | 29 |
-| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 28 | 43 |
+| [Complément d'agent](#complement-dagent) | 5 | 12 | 14 |
+| [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 16 | 25 |
+| [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
+| [Lieu et temps](#lieu-et-temps) | 7 | 28 | 31 |
+| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 30 | 45 |
 | [Discours rapporté](#discours-rapporte) | 7 | 15 | 22 |
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
-| [Interrogation](#interrogation) | 9 | 29 | 45 |
-| [Négation](#negation) | 9 | 30 | 42 |
+| [Interrogation](#interrogation) | 10 | 30 | 47 |
+| [Négation](#negation) | 10 | 32 | 44 |
 | [Particules et connecteurs](#particules-et-connecteurs) | 7 | 21 | 32 |
-| [Prépositions](#prepositions) | 8 | 28 | 36 |
-| [Groupe nominal](#groupe-nominal) | 7 | 22 | 26 |
+| [Prépositions](#prepositions) | 8 | 30 | 38 |
+| [Groupe nominal](#groupe-nominal) | 8 | 24 | 29 |
 | [Vocatif et interjections](#vocatif-et-interjections) | 6 | 15 | 20 |
 | [Nombres](#nombres) | 7 | 15 | 21 |
 | [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 15 | 25 |
-| [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 7 | 21 | 27 |
-| [Double accusatif](#double-accusatif) | 6 | 12 | 22 |
+| [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 23 | 30 |
+| [Double accusatif](#double-accusatif) | 9 | 16 | 26 |
 | [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 13 | 19 |
 | [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 17 | 38 |
 | [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 26 | 35 |
@@ -47,7 +47,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Adverbes focalisants](#adverbes-focalisants) | 5 | 17 | 32 |
 | [Lemmes et traits morphologiques](#lemmes-et-traits-morphologiques) | 9 | 27 | 35 |
 | [Propositions compléments de nom et d'adjectif](#propositions-complements-de-nom-et-dadjectif) | 5 | 11 | 13 |
-| [Souhaits, injonctions et voix moyenne](#souhaits-injonctions-et-voix-moyenne) | 6 | 15 | 18 |
+| [Souhaits, injonctions et voix moyenne](#souhaits-injonctions-et-voix-moyenne) | 7 | 16 | 20 |
 | [Ordre des mots, hyperbate et tmèse](#ordre-des-mots-hyperbate-et-tmese) | 6 | 12 | 15 |
 | [Lemmatisation · Adjectifs et participes](#lemmatisation-adjectifs-et-participes) | 8 | 18 | 20 |
 | [Lemmatisation · Adverbes](#lemmatisation-adverbes) | 7 | 21 | 25 |
@@ -63,9 +63,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **371** | **726** | **1436** |
+| **Total** | **389** | **758** | **1481** |
 
-Les phrases comptent les 721 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 753 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -881,6 +881,20 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *panem* : tête *accepit*, `obj`, MISC `Doubt=Yes`, DEPS `1:obj|4:obj`
     - *l'arbre alternatif ne diffère que par DEPS*
 
+#### CO-10
+
+[CO-10](phaenomena/coordinatio.md#regle) : Les conjoints n'ont pas à être de même catégorie.
+
+- `co-10a` *recte atque ordine fecerunt*
+    - *ordine* : tête *recte*, `conj`
+    - *adverbe et nom coordonnés : même fonction, catégories différentes (Pinkster 1972, § 7.3.1.1)*
+- `co-10b` *in urbe et extra sepulti sunt*
+    - *extra* : tête *urbe*, `conj`
+    - *in urbe et extra : extra sans régime est un adverbe, conj du nom (Pinkster 1972, § 9.1)*
+- `oc-07` *semper parce ac duriter se habet*
+    - *duriter* : tête *parce*, `conj`
+    - *se habere + adverbe : advmod, pas attribut de l'objet (Pinkster 1972, § 6.1.2.2)*
+
 ### Proposition sans verbe
 
 [Proposition sans verbe](phaenomena/sine-verbo.md#regle)
@@ -1000,6 +1014,14 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *praetor* : tête *consul*, `conj`
     - *sum absent dans les deux membres : proposition sans verbe, le second prédicat conj du premier*
 
+#### ELL-5
+
+[ELL-5](phaenomena/ellipsis.md#regle) : Génitif d'un nom de divinité sans nom tête (*ad Dianae*, *a Vestae*, « au temple de ») : on ne restitue pas *aedem* ([GEN-7](phaenomena/principia.md#regle)).
+
+- `ell-05` *ad Dianae uenit*
+    - *Dianae* : tête *uenit*, `obl:lmod`, traits `Case=Gen`
+    - *génitif d'un nom de divinité sans aedem : tête du groupe, obl:lmod (Pinkster I, § 11.20)*
+
 ### Compléments régis à l'ablatif, au génitif et au datif
 
 [Compléments régis à l'ablatif, au génitif et au datif](phaenomena/obliqui.md#regle)
@@ -1029,11 +1051,14 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### OBQ-2
 
-[OBQ-2](phaenomena/obliqui.md#regle) : Le datif du destinataire des verbes à trois places (*do*, *dico*, *mitto*, *promitto*, *ostendo*) est `obl:arg`.
+[OBQ-2](phaenomena/obliqui.md#regle) : Le datif du destinataire des verbes à trois places (*do*, *dico*, *mitto*, *promitto*, *ostendo*, *affero*) est `obl:arg`.
 
 - `obq-02` *patri librum dat*
     - *patri* : tête *dat*, `obl:arg`
     - *datif du destinataire : obl:arg, jamais iobj*
+- `ord-02` *magnum nobis attulit dolorem*
+    - *nobis* : tête *attulit*, `obl:arg`
+    - *hyperbate : le mot dépend de sa tête grammaticale, arbre non projectif*
 - `obq-02b` *litteras amico misit*
     - *amico* : tête *misit*, `obl:arg`
     - *datif du destinataire de mitto : obl:arg, jamais iobj*
@@ -1079,6 +1104,25 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *prix et valeur : obl:arg*
 - `obq-05b` *uendo decem denariis*
     - *denariis* : tête *uendo*, `obl:arg`
+
+#### OBQ-6
+
+[OBQ-6](phaenomena/obliqui.md#regle) : Un groupe prépositionnel exigé par le verbe est `obl:arg`, selon le même test qu'OBQ-1.
+
+- `obq-06a` *multum ab hac consuetudine differunt*
+    - *consuetudine* : tête *differunt*, `obl:arg`
+    - *ab des verbes de différence : argument prépositionnel, obl:arg (Pinkster I, § 4.39) ; multum adverbe (§ 10.63)*
+- `obq-06b` *sua cum sociis communicant*
+    - *sociis* : tête *communicant*, `obl:arg`
+    - *cum associatif d'un verbe à trois places : obl:arg (Pinkster I, § 4.69)*
+
+#### OBQ-7
+
+[OBQ-7](phaenomena/obliqui.md#regle) : L'accusatif d'un verbe intransitif employé transitivement est `obj`.
+
+- `obq-07` *beatam uitam uiuit*
+    - *uitam* : tête *uiuit*, `obj`
+    - *objet interne d'un verbe intransitif : obj (Pinkster I, § 4.10, § 4.21)*
 
 ### Participe
 
@@ -1298,6 +1342,19 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *ueniret* : tête *timor*, `acl`
     - *proposition en ne complément d'un nom : acl*
 
+#### UT-4
+
+[UT-4](phaenomena/ut-completiva.md#regle) : *fore ut* et *futurum esse ut* + subjonctif, qui remplacent l'infinitif futur : *fore* ou *futurum* (lemme *sum*, `AUX`) est la tête, comme *sum* existentiel ([COP-2](phaenomena/copula.md#regle)), et la proposition en *ut* est son `csubj` ([IMP-1](phaenomena/impersonalia.md#regle)).
+
+- `ut-04a` *spero fore ut uincas*
+    - *fore* : tête *spero*, `ccomp`, `AUX`
+    - *uincas* : tête *fore*, `csubj`
+    - *fore ut : fore tête et ccomp, la proposition en ut csubj (Pinkster I, § 7.73)*
+- `ut-04b` *puto futurum esse ut uincas*
+    - *futurum* : tête *puto*, `ccomp`, `AUX`
+    - *esse* : tête *futurum*, `aux`
+    - *futurum esse ut : futurum tête, esse aux*
+
 ### Adjectif prédicatif
 
 [Adjectif prédicatif](phaenomena/praedicatiuum.md#regle)
@@ -1466,6 +1523,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `ag-01b` *ab hostibus occisus est*
     - *hostibus* : tête *occisus*, `obl:agent`
     - *ab devant voyelle*
+- `ag-05b` *dictum est a Domino per prophetam*
+    - *Domino* : tête *dictum*, `obl:agent`
+    - *l'agent en a/ab et l'intermédiaire en per dans la même proposition (Mt 1.22) : obl:agent et obl*
 
 #### AG-2
 
@@ -1505,13 +1565,24 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *Sarmatis* : tête *separatur*, `obl:lmod`
     - *séparation en a/ab sous un passif : lieu propre, obl:lmod*
 
+#### AG-5
+
+[AG-5](phaenomena/agens.md#regle) : *per* + accusatif d'une personne, qui désigne l'intermédiaire par lequel l'action se fait, est `obl`, jamais `obl:agent`, même sous un passif (*per exploratores Caesar certior factus est*, *quod dictum est a Domino per prophetam*).
+
+- `ag-05a` *naues per Caesarem factae sunt*
+    - *Caesarem* : tête *factae*, `obl`
+    - *per + accusatif d'une personne sous un passif : obl, même quand il désigne le responsable (Caes. Civ. 2.5.1)*
+- `ag-05b` *dictum est a Domino per prophetam*
+    - *prophetam* : tête *dictum*, `obl`
+    - *l'agent en a/ab et l'intermédiaire en per dans la même proposition (Mt 1.22) : obl:agent et obl*
+
 ### Comparaison : *quam* et ablatif de comparaison
 
 [Comparaison : *quam* et ablatif de comparaison](phaenomena/comparatio.md#regle)
 
 #### CMP-1
 
-[CMP-1](phaenomena/comparatio.md#regle) : *quam* est `SCONJ` `mark`.
+[CMP-1](phaenomena/comparatio.md#regle) : *quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`.
 
 - `gen-07` *nihil est melius quam otium*
     - *quam* : tête *otium*, `mark`, `SCONJ`
@@ -1600,6 +1671,21 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *paulo* : tête *ante*, `obl`
     - *paulo ante : ante adverbe de temps, paulo obl de ante*
 
+#### CMP-7
+
+[CMP-7](phaenomena/comparatio.md#regle) : *quam* qui n'introduit pas de second terme est `ADV` `advmod` du mot qu'il gradue : *quam* + superlatif (*quam maximas copias*, *quam primum*, *quam celerrime*), comme *quam* exclamatif ([INT-9](phaenomena/interrogatio.md#regle)).
+
+- `cmp-07a` *quam celerrime uenit*
+    - *quam* : tête *celerrime*, `advmod`, `ADV`
+    - *quam + superlatif : ADV advmod, pas de second terme (Pinkster I, § 11.98)*
+- `cmp-07b` *quamuis multi uenerunt*
+    - *quamuis* : tête *multi*, `advmod`, `ADV`
+    - *quamuis adverbe de degré « aussi nombreux qu'on voudra » (Pinkster I, § 11.97)*
+- `cmp-07c` *mirum quam inimicus ibat*
+    - *mirum* : tête *inimicus*, `advmod`
+    - *quam* : tête *mirum*, `fixed`
+    - *mirum quam « extrêmement » : fixed, advmod du mot gradué (Pinkster I, § 11.98)*
+
 ### Attribut de l'objet
 
 [Attribut de l'objet](phaenomena/complementum-obiecti.md#regle)
@@ -1673,6 +1759,26 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `oc-05b` *eum tamquam patrem colit*
     - *patrem* : tête *colit*, `xcomp`
     - *tamquam devant l'attribut : xcomp, tamquam mark*
+
+#### OC-6
+
+[OC-6](phaenomena/complementum-obiecti.md#regle) : Un attribut de l'objet qui n'est pas à l'accusatif est aussi `xcomp` du verbe : datif prédicatif (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), génitif (*aliquid sui iuris facere*) ou adverbe (*tepide habere*, *ita habere*).
+
+- `oc-06a` *hoc mihi uitio dant*
+    - *uitio* : tête *dant*, `xcomp`
+    - *datif prédicatif, attribut de l'objet : xcomp (Pinkster I, § 9.43)*
+- `oc-06b` *me ludibrio habuisti*
+    - *ludibrio* : tête *habuisti*, `xcomp`
+    - *ludibrio habere : datif prédicatif xcomp*
+
+#### OC-7
+
+[OC-7](phaenomena/complementum-obiecti.md#regle) : *se habere* « être dans tel état, se comporter » + adverbe de manière (*bene se habet*, *res sic se habet*, *parce ac duriter se habere*) n'est pas un attribut de l'objet : l'adverbe est `advmod` du verbe, même s'il est exigé, et *se* est `obj` ([IMP-7](phaenomena/impersonalia.md#regle)).
+
+- `oc-07` *semper parce ac duriter se habet*
+    - *parce* : tête *habet*, `advmod`
+    - *se* : tête *habet*, `obj`
+    - *se habere + adverbe : advmod, pas attribut de l'objet (Pinkster 1972, § 6.1.2.2)*
 
 ### Lieu et temps
 
@@ -1792,6 +1898,17 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *conuiuio* : racine
     - *groupe prépositionnel de lieu prédicat*
 
+#### LT-7
+
+[LT-7](phaenomena/loca-tempora.md#regle) : Un verbe de mouvement composé d'un préverbe qui régit l'accusatif du lieu sans préposition (*adeo*, *aggredior*, *circumeo*, *exeo*, *ineo*, *ingredior*, *obeo*, *praetereo*, *subeo*, *transeo*, *transgredior*) a cet accusatif pour objet, `obj` : *domum adire*, *flumen transire*, *limen exire*.
+
+- `lt-07a` *flumen transierunt*
+    - *flumen* : tête *transierunt*, `obj`
+    - *composé de mouvement + accusatif du lieu : obj (Pinkster I, § 4.22)*
+- `lt-07b` *flumen transitur*
+    - *flumen* : tête *transitur*, `nsubj:pass`
+    - *au passif, l'accusatif devient sujet : c'était bien l'objet*
+
 ### Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*
 
 [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](phaenomena/determinans.md#regle)
@@ -1836,6 +1953,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `lj-02b` *singulos denarios dedit paucis*
     - *paucis* : `DET`
     - *distributif publié au pluriel ; paucus au singulier, quantifiant DET (DET-1, LX-7)*
+- `det-01j` *ambo consules uenerunt*
+    - *ambo* : `DET`
+    - *ambo : DET, comme uterque (Pinkster I, § 11.35)*
+- `det-01k` *alterutram partem elige*
+    - *alterutram* : `DET`
+    - *alteruter : DET, comme uter (Pinkster I, § 11.116)*
 
 #### DET-2
 
@@ -2311,6 +2434,15 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *ut* : tête *fallit*, `advmod`, `ADV`
     - *ut exclamatif : ADV advmod du mot modifié*
 
+#### INT-10
+
+[INT-10](phaenomena/interrogatio.md#regle) : Accusatif proleptique (« pseudo-objet ») : un accusatif du verbe principal qui est en même temps le sujet de la proposition objet (*nosti Marcellum quam tardus sit*) est `obj` du verbe principal.
+
+- `int-10` *nosti hominem quam tardus sit*
+    - *hominem* : tête *nosti*, `obj`
+    - *tardus* : tête *nosti*, `ccomp`
+    - *accusatif proleptique : obj du verbe principal, la question indirecte reste ccomp (Pinkster I, § 9.17)*
+
 ### Négation
 
 [Négation](phaenomena/negatio.md#regle)
@@ -2469,6 +2601,17 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `neg-09b` *caue facias*
     - *facias* : tête *caue*, `ccomp`
     - *caue + subjonctif sans subordonnant : ccomp*
+
+#### NEG-10
+
+[NEG-10](phaenomena/negatio.md#regle) : *minus* employé comme négation atténuée (*minus probari* « ne pas être approuvé ») reste l'adverbe *minus* (lemme *parum*, `ADV`) en `advmod` du mot qu'il modifie, sans `Polarity=Neg` : seuls *non*, *haud* et *ne* adverbe sont `advmod:neg` (NEG-1).
+
+- `neg-10a` *id minus probatur*
+    - *minus* : tête *probatur*, `advmod`, `ADV`, lemme *parum*
+    - *minus, négation atténuée : ADV advmod sous le lemme parum, non advmod:neg (Pinkster I, § 8.20)*
+- `neg-10b` *si minus, scribe*
+    - *minus* : tête *scribe*, `advcl`
+    - *si minus « sinon » : minus reste promu, advcl*
 
 ### Particules et connecteurs
 
@@ -2648,7 +2791,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### PRE-4
 
-[PRE-4](phaenomena/praepositiones.md#regle) : Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *secundum*, *usque*.
+[PRE-4](phaenomena/praepositiones.md#regle) : Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*.
 
 - `cmp-06b` *paulo ante uenit*
     - *ante* : tête *uenit*, `advmod:tmod`, `ADV`
@@ -2672,6 +2815,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `gen-08b` *ante uenit*
     - *ante* : tête *uenit*, `advmod:tmod`, `ADV`
     - *préposition ou adverbe selon l'emploi : ante sans régime est ADV*
+- `co-10b` *in urbe et extra sepulti sunt*
+    - *extra* : tête *urbe*, `conj`, `ADV`
+    - *in urbe et extra : extra sans régime est un adverbe, conj du nom (Pinkster 1972, § 9.1)*
+- `pre-04p` *cum equis plus quingentis uenit*
+    - *plus* : tête *quingentis*, `advmod`, `ADV`, lemme *multum*
+    - *plus devant un nombre sans quam : ADV advmod, le nombre garde son cas (Pinkster 1972, § 9.1, n. 6)*
 
 #### PRE-5
 
@@ -2833,6 +2982,18 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `nom-07b` *uicit, id quod decuit*
     - *id* : tête *uicit*, `appos`
     - *id quod… en apposition de proposition : appos du prédicat*
+
+#### NOM-8
+
+[NOM-8](phaenomena/nomen.md#regle) : *partim* est `ADV`, en `advmod` du prédicat de chaque membre (*partim in pompa, partim in acie*).
+
+- `nom-08a` *partim manent, partim abeunt*
+    - *partim* : tête *manent*, `advmod`, `ADV`
+    - *partim* : tête *abeunt*, `advmod`
+    - *partim … partim : ADV advmod du prédicat de chaque membre (Pinkster I, § 13.38)*
+- `nom-08b` *eorum partim manent*
+    - *partim* : tête *manent*, `nsubj`, `ADV`
+    - *partim + génitif partitif : partim tête du groupe, le génitif nmod*
 
 ### Vocatif et interjections
 
@@ -3213,6 +3374,18 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *sibi* : tête *placet*, `obl:arg`, `PRON`, lemme *sui*
     - *sibi datif exigé : obl:arg*
 
+#### IMP-8
+
+[IMP-8](phaenomena/impersonalia.md#regle) : *est* impersonnel (« il est possible, il est permis, c'est un fait que ») + infinitif ou proposition (*scire est*, *est ut*) : *est* est la tête (`AUX`, [COP-2](phaenomena/copula.md#regle)), et l'infinitif ou la proposition est son `csubj` (IMP-1).
+
+- `imp-08a` *scire est*
+    - *scire* : tête *est*, `csubj`
+    - *est* : racine, `AUX`
+    - *est impersonnel + infinitif : est tête, l'infinitif csubj (Pinkster I, § 4.15)*
+- `imp-08b` *bene habet*
+    - *habet* : racine, `VERB`
+    - *bene habet : habeo sans sujet (Pinkster I, § 4.16)*
+
 ### Double accusatif
 
 [Double accusatif](phaenomena/accusatiuus-duplex.md#regle)
@@ -3290,6 +3463,33 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `da-06b` *me miserum facis*
     - *miserum* : tête *facis*, `xcomp`
     - *second accusatif attribut de l'objet : xcomp, pas un double accusatif*
+
+#### DA-7
+
+[DA-7](phaenomena/accusatiuus-duplex.md#regle) : L'accusatif de relation, qui désigne la partie du corps ou l'aspect concerné, est `obl` du verbe ou de l'adjectif qu'il précise, même auprès d'un participe passif : *tremit artus*, *os umerosque deo similis*, *nuda pedem*.
+
+- `da-07` *tremit artus*
+    - *artus* : tête *tremit*, `obl`
+    - *accusatif de relation : obl, ce n'est pas un objet (Pinkster I, § 10.92)*
+
+#### DA-8
+
+[DA-8](phaenomena/accusatiuus-duplex.md#regle) : Avec un verbe d'habillement au passif autocausatif (*induor*, *exuor*, *cingor*, *accingor*, *amicior*), l'accusatif du vêtement est `obj` : *indutus togam*, *galeam induitur*.
+
+- `da-08` *togam indutus est*
+    - *togam* : tête *indutus*, `obj`
+    - *passif autocausatif d'un verbe d'habillement : le vêtement est obj (Pinkster I, § 5.20)*
+
+#### DA-9
+
+[DA-9](phaenomena/accusatiuus-duplex.md#regle) : Un neutre à l'accusatif employé comme circonstant de manière ou de quantité (« accusatif adverbial ») :
+
+- `obq-06a` *multum ab hac consuetudine differunt*
+    - *multum* : tête *differunt*, `advmod`, `ADV`, lemme *multum*
+    - *ab des verbes de différence : argument prépositionnel, obl:arg (Pinkster I, § 4.39) ; multum adverbe (§ 10.63)*
+- `da-09` *dulce ridet*
+    - *dulce* : tête *ridet*, `obl`, `ADJ`, lemme *dulcis*
+    - *neutre adverbial sans entrée d'adverbe : ADJ obl (Pinkster I, § 10.45)*
 
 ### Complétives en *quod* et *quin*
 
@@ -4205,6 +4405,15 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `mod-06` *eamus*
     - *eamus* : racine, traits `Mood=Sub`
     - *subjonctif d'exhortation : racine, Mood=Sub*
+
+#### MOD-7
+
+[MOD-7](phaenomena/modus.md#regle) : Une proposition en *ut* employée comme question indignée (*tu ut umquam te corrigas ?*, *egone ut te interpellem ?*) est la racine de sa phrase.
+
+- `mod-07` *egone ut te interpellem?*
+    - *ut* : tête *interpellem*, `mark`, `SCONJ`
+    - *interpellem* : racine
+    - *question indignée en ut : la proposition est racine, ut mark (Pinkster I, § 6.26)*
 
 ### Ordre des mots, hyperbate et tmèse
 
@@ -5170,7 +5379,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `lp-07b` *ceteri abierunt ambo manserunt*
     - *ceteri* : lemme *ceterus*
     - *ambo* : lemme *ambo*
-    - *ceteri ⇒ ceterus ; ambo numéral*
+    - *ceteri ⇒ ceterus ; ambo ⇒ ambo (numéral au Vocabularium), mais DET par DET-1*
 
 #### LP-8
 
@@ -5853,12 +6062,16 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `lh-01b` *cum uenisset, discessit* | 1 *cum* | rel mark → advmod | CIR-1 |  |
 | `ag-01` *a Caesare uicti sunt* | 1 *a* | rel case → advmod | AG-3 |  |
 | `ag-01` *a Caesare uicti sunt* | 1 *a* | tete 2 → 3 | AG-3 |  |
+| `ag-05a` *naues per Caesarem factae sunt* | 3 *Caesarem* | rel obl → obl:agent | AG-5 | ✓ |
+| `ag-05b` *dictum est a Domino per prophetam* | 6 *prophetam* | rel obl → obl:agent | AG-5 | ✓ |
 | `fix-01a` *quam ob rem abiit* | 2 *ob* | rel fixed → case, tete 1 → 3 | FIX-1 |  |
 | `neg-07b` *si non, abibo* | 1 *si* | rel mark → nsubj | NEG-1 |  |
 | `neg-05` *nec Caesar uenit* | 1 *nec* | rel advmod:neg → advmod | FOC-2 |  |
 | `neg-05` *nec Caesar uenit* | 1 *nec* | lemme neque → et, traits Polarity=Neg → _ | FOC-2 |  |
 | `int-07c` *nescio qua dulcedine capitur* | 2 *qua* | rel fixed → obj, tete 1 → 4 | DET-5 |  |
 | `ex-09b` *et et Marcus uenit* | 1 *et* | rel reparandum → obj | CO-2 |  |
+| `det-01j` *ambo consules uenerunt* | 1 *ambo* | upos DET → ADJ | DET-1 | ✓ |
+| `det-01k` *alterutram partem elige* | 1 *alterutram* | upos DET → ADJ | DET-1 | ✓ |
 
 ## Contrôles du corpus d'or
 

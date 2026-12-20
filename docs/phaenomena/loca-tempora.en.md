@@ -18,11 +18,13 @@
 
     **LT-3.** Place adverbs (*ibi*, *hic*, *illuc*, *inde*, *ubi*) are `advmod:lmod`. Time adverbs (*tum*, *nunc*, *iam*, *postea*, *semper*, *cotidie*) are `advmod:tmod`. Both lists are closed; see the adnotationes-latinae norm.
 
-    **LT-4.** A figurative place (*in eo errore*; *ex eo* meaning "as a result") is `obl`, with `LocFig=Yes` in MISC.
+    **LT-4.** A figurative place (*in eo errore*; *ex eo* meaning "as a result") is `obl`, with `LocFig=Yes` in MISC. If the verb requires it (*pertinere ad*), it is `obl:arg` ([OBQ-6](obliqui.md#rule)), with the same feature.
 
-    **LT-5.** These subtypes also apply when the verb requires the place (*eo Romam*, *habito Romae*, *uenio ex urbe*). Direction is never `obj`, even without a preposition.
+    **LT-5.** These subtypes also apply when the verb requires the place (*eo Romam*, *habito Romae*, *uenio ex urbe*). Direction is never `obj`, even without a preposition, except after a compound verb of motion (LT-7).
 
     **LT-6.** A place or time that is the predicate of *sum* heads the clause ([COP-1](copula.md#rule)). It therefore has no `obl` relation.
+
+    **LT-7.** A compound verb of motion whose preverb governs the accusative of the place without a preposition (*adeo*, *aggredior*, *circumeo*, *exeo*, *ineo*, *ingredior*, *obeo*, *praetereo*, *subeo*, *transeo*, *transgredior*) takes that accusative as its object, `obj`: *domum adire*, *flumen transire*, *limen exire*. The accusative indeed becomes the subject of the passive (*flumen transitur*). If the verb also has a moved object (*milites flumen traducit*), apply [DA-3](accusatiuus-duplex.md#rule).
 
 **Tests.**
 
@@ -38,6 +40,7 @@
 - The ablative marks time (§ 10.28), the accusative extent (§ 10.32).
 - Nothing in Pinkster makes *Romam* an object: direction without a preposition has the same function as *in urbem*.
 - The subtypes `obl:lmod`, `obl:tmod`, `advmod:lmod` and `advmod:tmod` are UD's for Latin. CIRCSE, UDante and ITTB use them.
+- Compound verbs of motion that govern the accusative are another matter (*quam urbem adisti*, *limen exirem*): they can be passivized (I, § 4.22), so the accusative is their object; hence LT-7. The treebanks agree: the bare accusative of *transeo*, *adeo*, *praetereo*, *ineo* or *exeo* is `obj` 83 times in PROIEL, 54 in ITTB, 27 in CIRCSE and 24 in Perseus and in UDante; only LLCT makes it `obl` (13 times).
 
 **Compared with adnotationes-latinae.** The rule is the same (decision 37). It extends `obl:lmod` to town names, origin and route, and `obl:tmod` to the accusative of duration. These points were open in the norm.
 

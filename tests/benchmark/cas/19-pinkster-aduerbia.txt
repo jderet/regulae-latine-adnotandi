@@ -1,0 +1,34 @@
+// Règles ajoutées après l'audit de Pinkster, On Latin Adverbs (1972) (20 décembre 2026)
+
+§ co-10a CO-10
+# note = adverbe et nom coordonnés : même fonction, catégories différentes (Pinkster 1972, § 7.3.1.1)
+recte recte ADV 4 advmod
+atque atque CCONJ 3 cc
+ordine ordo NOUN 1 conj @CO-10
+fecerunt facio VERB 0 root
+
+§ co-10b CO-10 PRE-4
+# note = in urbe et extra : extra sans régime est un adverbe, conj du nom (Pinkster 1972, § 9.1)
+in in ADP 2 case
+urbe urbs NOUN 5 obl:lmod
+et et CCONJ 4 cc
+extra extra ADV 2 conj @CO-10 @PRE-4:HDU
+sepulti sepelio VERB 0 root VerbForm=Part|Voice=Pass
+sunt sum AUX 5 aux:pass
+
+§ oc-07 OC-7 IMP-7
+# note = se habere + adverbe : advmod, pas attribut de l'objet (Pinkster 1972, § 6.1.2.2)
+semper semper ADV 5 advmod:tmod
+parce parce ADV 6 advmod @OC-7
+ac atque CCONJ 4 cc
+duriter duriter ADV 2 conj @CO-10
+se sui PRON 6 obj Reflex=Yes @OC-7
+habet habeo VERB 0 root
+
+§ pre-04p PRE-4
+# note = plus devant un nombre sans quam : ADV advmod, le nombre garde son cas (Pinkster 1972, § 9.1, n. 6)
+cum cum ADP 2 case
+equis equus NOUN 5 obl
+plus multum ADV 4 advmod @PRE-4:HDUL
+quingentis quingenti NUM 2 nummod
+uenit venio VERB 0 root

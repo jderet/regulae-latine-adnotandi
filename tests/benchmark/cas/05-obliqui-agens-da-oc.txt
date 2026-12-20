@@ -127,6 +127,23 @@ a ab ADP 2 case
 Sarmatis Sarmata PROPN 3 obl:lmod @AG-4 @LS-4:L
 separatur separo VERB 0 root Voice=Pass
 
+§ ag-05a AG-5
+# note = per + accusatif d'une personne sous un passif : obl, même quand il désigne le responsable (Caes. Civ. 2.5.1)
+naues navis NOUN 4 nsubj:pass
+per per ADP 3 case
+Caesarem Caesar PROPN 4 obl @AG-5
+factae facio VERB 0 root VerbForm=Part|Voice=Pass
+sunt sum AUX 4 aux:pass
+
+§ ag-05b AG-5 AG-1
+# note = l'agent en a/ab et l'intermédiaire en per dans la même proposition (Mt 1.22) : obl:agent et obl
+dictum dico VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 1 aux:pass
+a ab ADP 4 case
+Domino dominus NOUN 1 obl:agent @AG-1
+per per ADP 6 case
+prophetam propheta NOUN 1 obl @AG-5
+
 § da-01a DA-1
 # note = doceo : personne obj, chose obl:arg
 magister magister NOUN 4 nsubj

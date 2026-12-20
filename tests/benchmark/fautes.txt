@@ -65,6 +65,8 @@ cn-05 2 rel=case                       -> GER-3 conv
 lh-01b 1 rel=advmod                    -> CIR-1
 ag-01 1 rel=advmod                     -> AG-3
 ag-01 1 tete=3                         -> AG-3
+ag-05a 3 rel=obl:agent                 -> AG-5 conv
+ag-05b 6 rel=obl:agent                 -> AG-5 conv
 fix-01a 2 rel=case,tete=3              -> FIX-1
 
 // Bornes des exemptions : une négation promue ne porte que des restes (NEG-7), nec « pas même » seul est admis en advmod:neg (NEG-5), nescio en det seulement s'il est figé (INT-7)
@@ -75,3 +77,7 @@ int-07c 2 rel=obj,tete=4               -> DET-5
 
 // Borne de l'exemption reparandum (EX-9) : un coordonnant hors de cc, fixed, conj et reparandum reste signalé
 ex-09b 1 rel=obj                       -> CO-2
+
+// Règles ajoutées après l'audit de Pinkster I
+det-01j 1 upos=ADJ                     -> DET-1 conv
+det-01k 1 upos=ADJ                     -> DET-1 conv

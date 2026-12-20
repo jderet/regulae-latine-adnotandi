@@ -17,6 +17,8 @@
 
     **UT-3.** An *ut* clause that complements a noun (*spes ut…*, *consilium ne…*) is `acl`.
 
+    **UT-4.** *fore ut* and *futurum esse ut* + subjunctive, standing in for the future infinitive: *fore* or *futurum* (lemma *sum*, `AUX`) is the head, like existential *sum* ([COP-2](copula.md#rule)), and the *ut* clause is its `csubj` ([IMP-1](impersonalia.md#rule)). *esse* is `aux` of *futurum* ([COP-3](copula.md#rule)). The whole takes the relation of the infinitive clause: `ccomp` of *spero*, *puto* ([ACI-1](accusativus-cum-infinitivo.md#rule)).
+
 **Tests.** Replace the clause with *id* or *hoc*. If the verb can take that object (*id rogo*, *id timeo*, *id efficio*), apply UT-1. If the clause answers "in order to do what?" and the verb is complete without it, apply UT-2.
 
 **Grounds.**
@@ -26,6 +28,7 @@
 - Adverbial purpose and result clauses are satellites (ch. 16).
 - UD's distinction (`ccomp` for an argument, `advcl` for an adjunct) matches Pinkster's exactly.
 - PROIEL (83 %) and LLCT (76 %) follow it. CIRCSE annotates by form and makes these clauses `advcl`.
+- Pinkster describes *fore ut* and *futurum esse ut* + subjunctive as substitutes for the future infinitive, first for verbs without a supine (I, § 7.73); hence UT-4.
 
 **Compared with adnotationes-latinae.** The rule is the same. It settles, against CIRCSE, the question the norm left open.
 

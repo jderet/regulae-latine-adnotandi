@@ -1060,6 +1060,27 @@
 2	Sarmatis	Sarmata	PROPN	_	_	3	obl:lmod	_	Proba=AG-4,LS-4:L
 3	separatur	separo	VERB	_	Voice=Pass	0	root	_	_
 
+# sent_id = ag-05a
+# text = naues per Caesarem factae sunt
+# regles = AG-5
+# note = per + accusatif d'une personne sous un passif : obl, même quand il désigne le responsable (Caes. Civ. 2.5.1)
+1	naues	navis	NOUN	_	_	4	nsubj:pass	_	_
+2	per	per	ADP	_	_	3	case	_	_
+3	Caesarem	Caesar	PROPN	_	_	4	obl	_	Proba=AG-5
+4	factae	facio	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+5	sunt	sum	AUX	_	_	4	aux:pass	_	_
+
+# sent_id = ag-05b
+# text = dictum est a Domino per prophetam
+# regles = AG-5, AG-1
+# note = l'agent en a/ab et l'intermédiaire en per dans la même proposition (Mt 1.22) : obl:agent et obl
+1	dictum	dico	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+2	est	sum	AUX	_	_	1	aux:pass	_	_
+3	a	ab	ADP	_	_	4	case	_	_
+4	Domino	dominus	NOUN	_	_	1	obl:agent	_	Proba=AG-1
+5	per	per	ADP	_	_	6	case	_	_
+6	prophetam	propheta	NOUN	_	_	1	obl	_	Proba=AG-5
+
 # sent_id = da-01a
 # text = magister pueros grammaticam docet
 # regles = DA-1
@@ -4229,10 +4250,10 @@
 
 # sent_id = ord-02
 # text = magnum nobis attulit dolorem
-# regles = ORD-2, LG-3, LV-6
+# regles = ORD-2, OBQ-2, LG-3, LV-6
 # note = hyperbate : le mot dépend de sa tête grammaticale, arbre non projectif
 1	magnum	magnus	ADJ	_	_	4	amod	_	Proba=ORD-2
-2	nobis	nos	PRON	_	_	3	obl	_	_
+2	nobis	nos	PRON	_	Case=Dat	3	obl:arg	_	Proba=OBQ-2
 3	attulit	affero	VERB	_	_	0	root	_	Proba=LG-3:L,LV-6:L
 4	dolorem	dolor	NOUN	_	_	3	obj	_	_
 
@@ -5791,10 +5812,10 @@
 # sent_id = lp-07b
 # text = ceteri abierunt ambo manserunt
 # regles = LP-7
-# note = ceteri ⇒ ceterus ; ambo numéral
+# note = ceteri ⇒ ceterus ; ambo ⇒ ambo (numéral au Vocabularium), mais DET par DET-1
 1	ceteri	ceterus	DET	_	_	2	nsubj	_	Proba=LP-7:L
 2	abierunt	abeo	VERB	_	_	0	root	_	_
-3	ambo	ambo	NUM	_	_	4	nsubj	_	Proba=LP-7:L
+3	ambo	ambo	DET	_	_	4	nsubj	_	Proba=LP-7:L
 4	manserunt	maneo	VERB	_	_	2	conj	_	_
 
 # sent_id = lr-03b
@@ -6070,3 +6091,263 @@
 # note = liste fermée avant le Vocabularium : minime ⇒ parum
 1	minime	parum	ADV	_	_	2	advmod	_	Lemme=L050996|Proba=LX-2:LM
 2	placet	placeo	VERB	_	_	0	root	_	_
+
+# sent_id = obq-06a
+# text = multum ab hac consuetudine differunt
+# regles = OBQ-6, DA-9
+# note = ab des verbes de différence : argument prépositionnel, obl:arg (Pinkster I, § 4.39) ; multum adverbe (§ 10.63)
+1	multum	multum	ADV	_	_	5	advmod	_	Proba=DA-9:HDUL
+2	ab	ab	ADP	_	_	4	case	_	_
+3	hac	hic	DET	_	_	4	det	_	_
+4	consuetudine	consuetudo	NOUN	_	_	5	obl:arg	_	Proba=OBQ-6
+5	differunt	differo	VERB	_	_	0	root	_	_
+
+# sent_id = obq-06b
+# text = sua cum sociis communicant
+# regles = OBQ-6
+# note = cum associatif d'un verbe à trois places : obl:arg (Pinkster I, § 4.69)
+1	sua	suus	DET	_	_	4	obj	_	_
+2	cum	cum	ADP	_	_	3	case	_	_
+3	sociis	socius	NOUN	_	_	4	obl:arg	_	Proba=OBQ-6
+4	communicant	communico	VERB	_	_	0	root	_	_
+
+# sent_id = obq-07
+# text = beatam uitam uiuit
+# regles = OBQ-7
+# note = objet interne d'un verbe intransitif : obj (Pinkster I, § 4.10, § 4.21)
+1	beatam	beatus	ADJ	_	_	2	amod	_	_
+2	uitam	vita	NOUN	_	_	3	obj	_	Proba=OBQ-7
+3	uiuit	vivo	VERB	_	_	0	root	_	_
+
+# sent_id = lt-07a
+# text = flumen transierunt
+# regles = LT-7
+# note = composé de mouvement + accusatif du lieu : obj (Pinkster I, § 4.22)
+1	flumen	flumen	NOUN	_	_	2	obj	_	Proba=LT-7
+2	transierunt	transeo	VERB	_	_	0	root	_	_
+
+# sent_id = lt-07b
+# text = flumen transitur
+# regles = LT-7
+# note = au passif, l'accusatif devient sujet : c'était bien l'objet
+1	flumen	flumen	NOUN	_	_	2	nsubj:pass	_	Proba=LT-7
+2	transitur	transeo	VERB	_	Voice=Pass	0	root	_	_
+
+# sent_id = da-07
+# text = tremit artus
+# regles = DA-7
+# note = accusatif de relation : obl, ce n'est pas un objet (Pinkster I, § 10.92)
+1	tremit	tremo	VERB	_	_	0	root	_	_
+2	artus	artus	NOUN	_	Case=Acc	1	obl	_	Proba=DA-7
+
+# sent_id = da-08
+# text = togam indutus est
+# regles = DA-8
+# note = passif autocausatif d'un verbe d'habillement : le vêtement est obj (Pinkster I, § 5.20)
+1	togam	toga	NOUN	_	_	2	obj	_	Proba=DA-8
+2	indutus	induo	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+3	est	sum	AUX	_	_	2	aux:pass	_	_
+
+# sent_id = da-09
+# text = dulce ridet
+# regles = DA-9
+# note = neutre adverbial sans entrée d'adverbe : ADJ obl (Pinkster I, § 10.45)
+1	dulce	dulcis	ADJ	_	Case=Acc	2	obl	_	Proba=DA-9:HDUL
+2	ridet	rideo	VERB	_	_	0	root	_	_
+
+# sent_id = oc-06a
+# text = hoc mihi uitio dant
+# regles = OC-6, OBQ-2
+# note = datif prédicatif, attribut de l'objet : xcomp (Pinkster I, § 9.43)
+1	hoc	hic	DET	_	_	4	obj	_	_
+2	mihi	ego	PRON	_	_	4	obl:arg	_	_
+3	uitio	vitium	NOUN	_	Case=Dat	4	xcomp	_	Proba=OC-6
+4	dant	do	VERB	_	_	0	root	_	_
+
+# sent_id = oc-06b
+# text = me ludibrio habuisti
+# regles = OC-6
+# note = ludibrio habere : datif prédicatif xcomp
+1	me	ego	PRON	_	_	3	obj	_	_
+2	ludibrio	ludibrium	NOUN	_	Case=Dat	3	xcomp	_	Proba=OC-6
+3	habuisti	habeo	VERB	_	_	0	root	_	_
+
+# sent_id = int-10
+# text = nosti hominem quam tardus sit
+# regles = INT-10, INT-9
+# note = accusatif proleptique : obj du verbe principal, la question indirecte reste ccomp (Pinkster I, § 9.17)
+1	nosti	nosco	VERB	_	_	0	root	_	_
+2	hominem	homo	NOUN	_	_	1	obj	_	Proba=INT-10
+3	quam	quam	ADV	_	_	4	advmod	_	_
+4	tardus	tardus	ADJ	_	_	1	ccomp	_	Proba=INT-10
+5	sit	sum	AUX	_	Mood=Sub	4	cop	_	_
+
+# sent_id = imp-08a
+# text = scire est
+# regles = IMP-8
+# note = est impersonnel + infinitif : est tête, l'infinitif csubj (Pinkster I, § 4.15)
+1	scire	scio	VERB	_	_	2	csubj	_	Proba=IMP-8
+2	est	sum	AUX	_	_	0	root	_	Proba=IMP-8:HDU
+
+# sent_id = imp-08b
+# text = bene habet
+# regles = IMP-8
+# note = bene habet : habeo sans sujet (Pinkster I, § 4.16)
+1	bene	bene	ADV	_	_	2	advmod	_	_
+2	habet	habeo	VERB	_	_	0	root	_	Proba=IMP-8:HDU
+
+# sent_id = mod-07
+# text = egone ut te interpellem?
+# regles = MOD-7, INT-2
+# note = question indignée en ut : la proposition est racine, ut mark (Pinkster I, § 6.26)
+1-2	egone	_	_	_	_	_	_	_	_
+1	ego	ego	PRON	_	_	5	nsubj	_	_
+2	ne	ne	PART	_	_	5	discourse	_	_
+3	ut	ut	SCONJ	_	_	5	mark	_	Proba=MOD-7:HDU
+4	te	tu	PRON	_	_	5	obj	_	_
+5	interpellem	interpello	VERB	_	Mood=Sub	0	root	_	Proba=MOD-7
+6	?	?	PUNCT	_	_	5	punct	_	_
+
+# sent_id = ut-04a
+# text = spero fore ut uincas
+# regles = UT-4
+# note = fore ut : fore tête et ccomp, la proposition en ut csubj (Pinkster I, § 7.73)
+1	spero	spero	VERB	_	_	0	root	_	_
+2	fore	sum	AUX	_	VerbForm=Inf	1	ccomp	_	Proba=UT-4:HDU
+3	ut	ut	SCONJ	_	_	4	mark	_	_
+4	uincas	vinco	VERB	_	Mood=Sub	2	csubj	_	Proba=UT-4
+
+# sent_id = ut-04b
+# text = puto futurum esse ut uincas
+# regles = UT-4
+# note = futurum esse ut : futurum tête, esse aux
+1	puto	puto	VERB	_	_	0	root	_	_
+2	futurum	sum	AUX	_	VerbForm=Part	1	ccomp	_	Proba=UT-4:HDU
+3	esse	sum	AUX	_	_	2	aux	_	Proba=UT-4
+4	ut	ut	SCONJ	_	_	5	mark	_	_
+5	uincas	vinco	VERB	_	Mood=Sub	2	csubj	_	_
+
+# sent_id = neg-10a
+# text = id minus probatur
+# regles = NEG-10
+# note = minus, négation atténuée : ADV advmod sous le lemme parum, non advmod:neg (Pinkster I, § 8.20)
+1	id	is	DET	_	_	3	nsubj:pass	_	_
+2	minus	parum	ADV	_	_	3	advmod	_	Proba=NEG-10:HDUL
+3	probatur	probo	VERB	_	Voice=Pass	0	root	_	_
+
+# sent_id = neg-10b
+# text = si minus, scribe
+# regles = NEG-10, NEG-7
+# note = si minus « sinon » : minus reste promu, advcl
+1	si	si	SCONJ	_	_	2	mark	_	_
+2	minus	parum	ADV	_	_	4	advcl	_	Proba=NEG-10
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	scribe	scribo	VERB	_	Mood=Imp	0	root	_	_
+
+# sent_id = ell-05
+# text = ad Dianae uenit
+# regles = ELL-5
+# note = génitif d'un nom de divinité sans aedem : tête du groupe, obl:lmod (Pinkster I, § 11.20)
+1	ad	ad	ADP	_	_	2	case	_	_
+2	Dianae	Diana	PROPN	_	Case=Gen	3	obl:lmod	_	Proba=ELL-5:HDF
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = cmp-07a
+# text = quam celerrime uenit
+# regles = CMP-7
+# note = quam + superlatif : ADV advmod, pas de second terme (Pinkster I, § 11.98)
+1	quam	quam	ADV	_	_	2	advmod	_	Proba=CMP-7:HDU
+2	celerrime	celeriter	ADV	_	Degree=Sup	3	advmod	_	_
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = cmp-07b
+# text = quamuis multi uenerunt
+# regles = CMP-7
+# note = quamuis adverbe de degré « aussi nombreux qu'on voudra » (Pinkster I, § 11.97)
+1	quamuis	quamvis	ADV	_	_	2	advmod	_	Proba=CMP-7:HDU
+2	multi	multus	DET	_	_	3	nsubj	_	_
+3	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = cmp-07c
+# text = mirum quam inimicus ibat
+# regles = CMP-7, FIX-2
+# note = mirum quam « extrêmement » : fixed, advmod du mot gradué (Pinkster I, § 11.98)
+1	mirum	mirus	ADJ	_	_	3	advmod	_	Proba=CMP-7
+2	quam	quam	ADV	_	_	1	fixed	_	Proba=CMP-7
+3	inimicus	inimicus	ADJ	_	_	4	advcl:pred	_	_
+4	ibat	eo	VERB	_	_	0	root	_	_
+
+# sent_id = nom-08a
+# text = partim manent, partim abeunt
+# regles = NOM-8, CO-5
+# note = partim … partim : ADV advmod du prédicat de chaque membre (Pinkster I, § 13.38)
+1	partim	partim	ADV	_	_	2	advmod	_	Proba=NOM-8:HDU
+2	manent	maneo	VERB	_	_	0	root	_	_
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	partim	partim	ADV	_	_	5	advmod	_	Proba=NOM-8
+5	abeunt	abeo	VERB	_	_	2	conj	_	_
+
+# sent_id = nom-08b
+# text = eorum partim manent
+# regles = NOM-8, NOM-2
+# note = partim + génitif partitif : partim tête du groupe, le génitif nmod
+1	eorum	is	DET	_	_	2	nmod	_	_
+2	partim	partim	ADV	_	_	3	nsubj	_	Proba=NOM-8:HDU
+3	manent	maneo	VERB	_	_	0	root	_	_
+
+# sent_id = det-01j
+# text = ambo consules uenerunt
+# regles = DET-1
+# note = ambo : DET, comme uterque (Pinkster I, § 11.35)
+1	ambo	ambo	DET	_	_	2	det	_	Proba=DET-1:U
+2	consules	consul	NOUN	_	_	3	nsubj	_	_
+3	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = det-01k
+# text = alterutram partem elige
+# regles = DET-1
+# note = alteruter : DET, comme uter (Pinkster I, § 11.116)
+1	alterutram	alteruter	DET	_	_	2	det	_	Proba=DET-1:U
+2	partem	pars	NOUN	_	_	3	obj	_	_
+3	elige	eligo	VERB	_	Mood=Imp	0	root	_	_
+
+# sent_id = co-10a
+# text = recte atque ordine fecerunt
+# regles = CO-10
+# note = adverbe et nom coordonnés : même fonction, catégories différentes (Pinkster 1972, § 7.3.1.1)
+1	recte	recte	ADV	_	_	4	advmod	_	_
+2	atque	atque	CCONJ	_	_	3	cc	_	_
+3	ordine	ordo	NOUN	_	_	1	conj	_	Proba=CO-10
+4	fecerunt	facio	VERB	_	_	0	root	_	_
+
+# sent_id = co-10b
+# text = in urbe et extra sepulti sunt
+# regles = CO-10, PRE-4
+# note = in urbe et extra : extra sans régime est un adverbe, conj du nom (Pinkster 1972, § 9.1)
+1	in	in	ADP	_	_	2	case	_	_
+2	urbe	urbs	NOUN	_	_	5	obl:lmod	_	_
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	extra	extra	ADV	_	_	2	conj	_	Proba=CO-10,PRE-4:HDU
+5	sepulti	sepelio	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+6	sunt	sum	AUX	_	_	5	aux:pass	_	_
+
+# sent_id = oc-07
+# text = semper parce ac duriter se habet
+# regles = OC-7, IMP-7, CO-10
+# note = se habere + adverbe : advmod, pas attribut de l'objet (Pinkster 1972, § 6.1.2.2)
+1	semper	semper	ADV	_	_	5	advmod:tmod	_	_
+2	parce	parce	ADV	_	_	6	advmod	_	Proba=OC-7
+3	ac	atque	CCONJ	_	_	4	cc	_	_
+4	duriter	duriter	ADV	_	_	2	conj	_	Proba=CO-10
+5	se	sui	PRON	_	Reflex=Yes	6	obj	_	Proba=OC-7
+6	habet	habeo	VERB	_	_	0	root	_	_
+
+# sent_id = pre-04p
+# text = cum equis plus quingentis uenit
+# regles = PRE-4
+# note = plus devant un nombre sans quam : ADV advmod, le nombre garde son cas (Pinkster 1972, § 9.1, n. 6)
+1	cum	cum	ADP	_	_	2	case	_	_
+2	equis	equus	NOUN	_	_	5	obl	_	_
+3	plus	multum	ADV	_	_	4	advmod	_	Proba=PRE-4:HDUL
+4	quingentis	quingenti	NUM	_	_	2	nummod	_	_
+5	uenit	venio	VERB	_	_	0	root	_	_

@@ -17,7 +17,7 @@ La présente fiche donne le critère et la liste fermée.
     **FIX-2.** Liste fermée des expressions `fixed` :
 
     - adverbes relatifs ou interrogatifs écrits en plusieurs mots : *quam ob rem*, *qua re*, *qua propter*, *quo modo*, *quem ad modum*, avec la relation du mot unique correspondant (*quare* `advmod`, *quemadmodum* `mark` selon [COR-1](correlatiuae.md#regle)) ;
-    - adverbes et connecteurs : *nihilo minus*, *nihilo setius*, *id est*, *hoc est* « c'est-à-dire » ([PAR-5](particulae.md#regle)), *ut puta*, *uerbi gratia*, *exempli gratia*, *exempli causa* « par exemple », *usque quaque*, *ad usque* ([PRE-5](praepositiones.md#regle)) ;
+    - adverbes et connecteurs : *nihilo minus*, *nihilo setius*, *id est*, *hoc est* « c'est-à-dire » ([PAR-5](particulae.md#regle)), *ut puta*, *uerbi gratia*, *exempli gratia*, *exempli causa* « par exemple », *usque quaque*, *ad usque* ([PRE-5](praepositiones.md#regle)), *mirum quam*, *mirum quantum*, *sane quam*, *admodum quam* « extrêmement » ([CMP-7](comparatio.md#regle)) ;
     - jurons écrits en deux mots : *me hercule*, *me hercle*, *me dius fidius* (relation `discourse`, [VOC-3](uocatiuus.md#regle)) ;
     - subordonnants composés écrits en plusieurs mots : *simul ac*, *simul atque*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi* ([CIR-5](circumstantiales.md#regle)) ;
     - *ne quidem* écrit en contact ([NEG-4](negatio.md#regle)) ;

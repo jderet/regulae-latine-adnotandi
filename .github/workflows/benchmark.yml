@@ -19,9 +19,12 @@ jobs:
           python-version: "3.12"
       # Le Vocabularium (dépôt adnotationes-latinae) et le Du Cange sont absents ici : lemmes et LE-7 non contrôlés en CI.
       - run: python3 -m unittest -v tests/test_benchmark.py
+      - run: python3 -m unittest -v tests/test_variations.py
       - run: python3 scripts/benchmark.py valider
       - run: python3 scripts/benchmark.py fautes
       - run: python3 scripts/benchmark.py mutations
+      - name: Le corpus d'or ne se contredit pas (variation n-grams)
+        run: python3 scripts/variations.py tests/benchmark/or.conllu tests/reference.conllu --strict --details 0
       - name: Cohérence des règles COP et DET (Z3)
         run: pip install z3-solver && python3 scripts/coherence.py
       - name: Les fichiers générés sont à jour

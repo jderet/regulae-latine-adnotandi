@@ -196,10 +196,10 @@ quicquam quisquam PRON 5 obj @LP-6:L
 facit facio VERB 2 conj
 
 § lp-07b LP-7
-# note = ceteri ⇒ ceterus ; ambo numéral
+# note = ceteri ⇒ ceterus ; ambo ⇒ ambo (numéral au Vocabularium), mais DET par DET-1
 ceteri ceterus DET 2 nsubj @LP-7:L
 abierunt abeo VERB 0 root
-ambo ambo NUM 4 nsubj @LP-7:L
+ambo ambo DET 4 nsubj @LP-7:L
 manserunt maneo VERB 2 conj
 
 § lr-03b LR-3 LD-6

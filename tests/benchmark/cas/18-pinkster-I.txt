@@ -1,0 +1,167 @@
+// Règles ajoutées après l'audit de couverture de Pinkster, Oxford Latin Syntax I (20 décembre 2026)
+
+§ obq-06a OBQ-6 DA-9
+# note = ab des verbes de différence : argument prépositionnel, obl:arg (Pinkster I, § 4.39) ; multum adverbe (§ 10.63)
+multum multum ADV 5 advmod @DA-9:HDUL
+ab ab ADP 4 case
+hac hic DET 4 det
+consuetudine consuetudo NOUN 5 obl:arg @OBQ-6
+differunt differo VERB 0 root
+
+§ obq-06b OBQ-6
+# note = cum associatif d'un verbe à trois places : obl:arg (Pinkster I, § 4.69)
+sua suus DET 4 obj
+cum cum ADP 3 case
+sociis socius NOUN 4 obl:arg @OBQ-6
+communicant communico VERB 0 root
+
+§ obq-07 OBQ-7
+# note = objet interne d'un verbe intransitif : obj (Pinkster I, § 4.10, § 4.21)
+beatam beatus ADJ 2 amod
+uitam vita NOUN 3 obj @OBQ-7
+uiuit vivo VERB 0 root
+
+§ lt-07a LT-7
+# note = composé de mouvement + accusatif du lieu : obj (Pinkster I, § 4.22)
+flumen flumen NOUN 2 obj @LT-7
+transierunt transeo VERB 0 root
+
+§ lt-07b LT-7
+# note = au passif, l'accusatif devient sujet : c'était bien l'objet
+flumen flumen NOUN 2 nsubj:pass @LT-7
+transitur transeo VERB 0 root Voice=Pass
+
+§ da-07 DA-7
+# note = accusatif de relation : obl, ce n'est pas un objet (Pinkster I, § 10.92)
+tremit tremo VERB 0 root
+artus artus NOUN 1 obl Case=Acc @DA-7
+
+§ da-08 DA-8
+# note = passif autocausatif d'un verbe d'habillement : le vêtement est obj (Pinkster I, § 5.20)
+togam toga NOUN 2 obj @DA-8
+indutus induo VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 2 aux:pass
+
+§ da-09 DA-9
+# note = neutre adverbial sans entrée d'adverbe : ADJ obl (Pinkster I, § 10.45)
+dulce dulcis ADJ 2 obl Case=Acc @DA-9:HDUL
+ridet rideo VERB 0 root
+
+§ oc-06a OC-6 OBQ-2
+# note = datif prédicatif, attribut de l'objet : xcomp (Pinkster I, § 9.43)
+hoc hic DET 4 obj
+mihi ego PRON 4 obl:arg
+uitio vitium NOUN 4 xcomp Case=Dat @OC-6
+dant do VERB 0 root
+
+§ oc-06b OC-6
+# note = ludibrio habere : datif prédicatif xcomp
+me ego PRON 3 obj
+ludibrio ludibrium NOUN 3 xcomp Case=Dat @OC-6
+habuisti habeo VERB 0 root
+
+§ int-10 INT-10 INT-9
+# note = accusatif proleptique : obj du verbe principal, la question indirecte reste ccomp (Pinkster I, § 9.17)
+nosti nosco VERB 0 root
+hominem homo NOUN 1 obj @INT-10
+quam quam ADV 4 advmod
+tardus tardus ADJ 1 ccomp @INT-10
+sit sum AUX 4 cop Mood=Sub
+
+§ imp-08a IMP-8
+# note = est impersonnel + infinitif : est tête, l'infinitif csubj (Pinkster I, § 4.15)
+scire scio VERB 2 csubj @IMP-8
+est sum AUX 0 root @IMP-8:HDU
+
+§ imp-08b IMP-8
+# note = bene habet : habeo sans sujet (Pinkster I, § 4.16)
+bene bene ADV 2 advmod
+habet habeo VERB 0 root @IMP-8:HDU
+
+§ mod-07 MOD-7 INT-2
+# note = question indignée en ut : la proposition est racine, ut mark (Pinkster I, § 6.26)
+ego ego PRON 5 nsubj
+~ne ne PART 5 discourse
+ut ut SCONJ 5 mark @MOD-7:HDU
+te tu PRON 5 obj
+interpellem interpello VERB 0 root Mood=Sub @MOD-7
+? ? PUNCT 5 punct
+
+§ ut-04a UT-4
+# note = fore ut : fore tête et ccomp, la proposition en ut csubj (Pinkster I, § 7.73)
+spero spero VERB 0 root
+fore sum AUX 1 ccomp VerbForm=Inf @UT-4:HDU
+ut ut SCONJ 4 mark
+uincas vinco VERB 2 csubj Mood=Sub @UT-4
+
+§ ut-04b UT-4
+# note = futurum esse ut : futurum tête, esse aux
+puto puto VERB 0 root
+futurum sum AUX 1 ccomp VerbForm=Part @UT-4:HDU
+esse sum AUX 2 aux @UT-4
+ut ut SCONJ 5 mark
+uincas vinco VERB 2 csubj Mood=Sub
+
+§ neg-10a NEG-10
+# note = minus, négation atténuée : ADV advmod sous le lemme parum, non advmod:neg (Pinkster I, § 8.20)
+id is DET 3 nsubj:pass
+minus parum ADV 3 advmod @NEG-10:HDUL
+probatur probo VERB 0 root Voice=Pass
+
+§ neg-10b NEG-10 NEG-7
+# note = si minus « sinon » : minus reste promu, advcl
+si si SCONJ 2 mark
+minus parum ADV 4 advcl @NEG-10
+, , PUNCT 2 punct
+scribe scribo VERB 0 root Mood=Imp
+
+§ ell-05 ELL-5
+# note = génitif d'un nom de divinité sans aedem : tête du groupe, obl:lmod (Pinkster I, § 11.20)
+ad ad ADP 2 case
+Dianae Diana PROPN 3 obl:lmod Case=Gen @ELL-5:HDF
+uenit venio VERB 0 root
+
+§ cmp-07a CMP-7
+# note = quam + superlatif : ADV advmod, pas de second terme (Pinkster I, § 11.98)
+quam quam ADV 2 advmod @CMP-7:HDU
+celerrime celeriter ADV 3 advmod Degree=Sup
+uenit venio VERB 0 root
+
+§ cmp-07b CMP-7
+# note = quamuis adverbe de degré « aussi nombreux qu'on voudra » (Pinkster I, § 11.97)
+quamuis quamvis ADV 2 advmod @CMP-7:HDU
+multi multus DET 3 nsubj
+uenerunt venio VERB 0 root
+
+§ cmp-07c CMP-7 FIX-2
+# note = mirum quam « extrêmement » : fixed, advmod du mot gradué (Pinkster I, § 11.98)
+mirum mirus ADJ 3 advmod @CMP-7
+quam quam ADV 1 fixed @CMP-7
+inimicus inimicus ADJ 4 advcl:pred
+ibat eo VERB 0 root
+
+§ nom-08a NOM-8 CO-5
+# note = partim … partim : ADV advmod du prédicat de chaque membre (Pinkster I, § 13.38)
+partim partim ADV 2 advmod @NOM-8:HDU
+manent maneo VERB 0 root
+, , PUNCT 5 punct
+partim partim ADV 5 advmod @NOM-8
+abeunt abeo VERB 2 conj
+
+§ nom-08b NOM-8 NOM-2
+# note = partim + génitif partitif : partim tête du groupe, le génitif nmod
+eorum is DET 2 nmod
+partim partim ADV 3 nsubj @NOM-8:HDU
+manent maneo VERB 0 root
+
+§ det-01j DET-1
+# note = ambo : DET, comme uterque (Pinkster I, § 11.35)
+ambo ambo DET 2 det @DET-1:U
+consules consul NOUN 3 nsubj
+uenerunt venio VERB 0 root
+
+§ det-01k DET-1
+# note = alteruter : DET, comme uter (Pinkster I, § 11.116)
+alterutram alteruter DET 2 det @DET-1:U
+partem pars NOUN 3 obj
+elige eligo VERB 0 root Mood=Imp

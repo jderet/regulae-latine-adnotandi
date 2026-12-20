@@ -17,12 +17,25 @@
 
     **DA-6.** Ce n'est pas un double accusatif quand le second accusatif est l'attribut de l'objet (*eum consulem creant*, *me miserum facis*). Il relève de [OC-1](complementum-obiecti.md#regle) (`xcomp`), et les deux accusatifs deviennent nominatifs au passif.
 
+    **DA-7.** L'accusatif de relation, qui désigne la partie du corps ou l'aspect concerné, est `obl` du verbe ou de l'adjectif qu'il précise, même auprès d'un participe passif : *tremit artus*, *os umerosque deo similis*, *nuda pedem*. Ce n'est pas un objet.
+
+    **DA-8.** Avec un verbe d'habillement au passif autocausatif (*induor*, *exuor*, *cingor*, *accingor*, *amicior*), l'accusatif du vêtement est `obj` : *indutus togam*, *galeam induitur*. Le sujet reste `nsubj:pass` ([MOD-5](modus.md#regle)).
+
+    **DA-9.** Un neutre à l'accusatif employé comme circonstant de manière ou de quantité (« accusatif adverbial ») :
+
+    - si le Vocabularium a pour cette forme une entrée d'adverbe (*multum*, *plurimum*, *paulum*, *nimium*, *tantum*, *facile*), c'est cet adverbe, `ADV` `advmod` ([LA-2](../lemmatisatio/aduerbia.md#regles)) ;
+    - sinon, le neutre garde sa catégorie et son lemme (`ADJ`, `DET`) et dépend du verbe en `obl`, comme *nihil* adverbial ([NEG-6](negatio.md#regle)) : *dulce ridentem*, *acerba tuens*, *horrendum stridens*.
+
+    Un neutre que le verbe exige reste `obj` (*pauca loquitur*) ou `obl:arg` (DA-2).
+
 **Tests.**
 
 1. Lequel est `obj` ? On met la phrase au passif. L'accusatif qui devient nominatif est `obj`, l'autre est `obl:arg` (ou `obl:lmod`).
 2. Double accusatif ou attribut ? Si au passif les deux accusatifs deviennent nominatifs (*consul creatus est*), c'est un attribut (DA-6).
 
 **Fondements.** Pinkster (I, § 4.71–4.79) distingue les verbes d'enseignement et de demande (§ 4.72–4.74) et les composés de préverbes « bitransitivés » (§ 4.78). Il décrit aussi les pronoms neutres à l'accusatif (§ 4.76). Dans les deux classes, seul le deuxième argument, la personne ou l'objet déplacé, peut devenir sujet du passif, et le troisième reste à l'accusatif (§ 4.71). Ce critère fonde DA-1, DA-3 et le test 1. Pinkster appelle la personne « l'objet » (§ 4.72). Les verbes dont les deux accusatifs deviennent nominatifs au passif sont d'un autre type (§ 4.87), d'où DA-6.
+
+Pinkster range l'accusatif de relation parmi les circonstants de relation (I, § 10.92 : *tremit artus*), y compris auprès d'un participe passif, dont le statut est « très discuté » (§ 5.7), d'où DA-7. Avec les verbes d'habillement, il parle au contraire d'un passif autocausatif « qui régit un objet à l'accusatif » (§ 5.20 : *indutus*), d'où DA-8. Il traite enfin les neutres à l'accusatif comme des circonstants de manière (§ 10.45, « *inner objects* » ou « accusatifs adverbiaux ») ou de quantité (§ 10.63 : *multum*, *plurimum*), d'où DA-9. Les treebanks font de *multum*, *plurimum* et *nimium* des `ADV` `advmod` (PROIEL 31 fois pour *multum*).
 
 UD n'admet qu'un `obj` par prédicat et réserve `iobj` au second objet nu. Notre règle OBQ-2 n'emploie pas `iobj` en latin, et le troisième argument prend donc la relation des autres arguments non objets, `obl:arg` ([OBQ-1](obliqui.md#regle)).
 

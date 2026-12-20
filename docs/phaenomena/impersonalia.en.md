@@ -38,6 +38,8 @@ UD attaches a subject clause as `csubj`. The treebanks diverge:
 
     It is never `expl`, even with a middle meaning (*se mouere*, *se recipere*). *inter se* "mutually" is `obl`. The possessive *suus* is `DET` with `Reflex=Yes` ([POS-2](possessiuus.md#rule)).
 
+    **IMP-8.** Impersonal *est* ("it is possible, it is allowed, it is the case that") + infinitive or clause (*scire est*, *est ut*): *est* is the head (`AUX`, [COP-2](copula.md#rule)), and the infinitive or clause is its `csubj` (IMP-1). Impersonal *habet* (*bene habet* "that's good") is `VERB` with no subject. In Late Latin, *habet* "there is" (and *facit*) takes an accusative: it is `obj`, unless it is an extent of space or time (`obl:lmod`, `obl:tmod`, [LT-5](loca-tempora.md#rule)).
+
 **Tests.**
 
 1. Subject or complement? Replace the clause with *hoc*. If *hoc oportet*, *hoc licet*, *hoc accidit* work, the clause is the subject (`csubj`). If you must say *hoc dico*, it is the object (`ccomp`).
@@ -52,6 +54,7 @@ UD attaches a subject clause as `csubj`. The treebanks diverge:
 - Verbs with no argument, such as *pluit*, are described in § 4.90, and the impersonal passive in § 5.21.
 - UD defines `csubj` for a subject clause, and reserves `expl` for languages with an empty subject. Latin has none.
 - Four treebanks out of six use `csubj` under *licet* and *oportet* (CIRCSE, Perseus, LLCT, UDante).
+- He also describes existential *est* with an infinitive or a clause as subject (§ 4.15: *scire est*), and impersonal *habet* (§ 4.16: *bene habet*; in Late Latin, *habet* and *facit* as "one-place verbs with an accusative argument", close to the *sujet réel* of French *il y a*); hence IMP-8.
 
 **Compared with adnotationes-latinae.** That standard does not detail impersonal verbs. This page extends rule [ACI-1](accusativus-cum-infinitivo.md#rule) (`csubj`) and does not depart from it.
 

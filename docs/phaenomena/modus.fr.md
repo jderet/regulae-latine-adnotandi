@@ -17,12 +17,14 @@
 
     **MOD-6.** Le subjonctif de souhait, d'exhortation, de délibération ou de possibilité dans une indépendante (*eamus*, *quid faciam ?*, *dicat aliquis*) n'a pas de structure propre. Le mode est porté par le trait `Mood=Sub`, et la proposition est la racine.
 
+    **MOD-7.** Une proposition en *ut* employée comme question indignée (*tu ut umquam te corrigas ?*, *egone ut te interpellem ?*) est la racine de sa phrase. *ut* est `SCONJ` `mark` de son prédicat, comme *quamquam* en tête de phrase ([CIR-7](circumstantiales.md#regle)), et *-ne* suit [INT-2](interrogatio.md#regle).
+
 **Tests.**
 
 1. Coordination ou complément ? Si le second verbe au subjonctif dit le contenu de la volonté du premier (*fac uenias* = « fais en sorte que tu viennes »), c'est MOD-3. S'il ajoute une seconde action, c'est une coordination.
 2. Passif ou moyen ? L'annotation est la même dans les deux cas (`nsubj:pass`). Seule la présence d'un complément d'agent ([AG-1](agens.md#regle)) distingue le passif, et elle ne change pas la relation du sujet.
 
-**Fondements.** Pinkster (I, § 6.27–6.33) décrit les phrases impératives et leurs modulateurs. Des formes verbales comme *age* ou *amabo* modulent la force directive sans régir de proposition (§ 6.29), d'où MOD-2. Il traite *utinam* comme le marqueur du souhait dans les phrases au subjonctif, et note qu'il ne se combine pas avec l'impératif (§ 6.30), d'où MOD-1. Les verbes de volonté au subjonctif construits avec un subjonctif sans *ut* sont des propositions arguments (II, § 15.64), d'où MOD-3. Le chapitre 5 (I) décrit l'intransitivation par le passif et le réfléchi : la forme passive sans agent exprime le moyen, d'où MOD-5.
+**Fondements.** Pinkster (I, § 6.27–6.33) décrit les phrases impératives et leurs modulateurs. Des formes verbales comme *age* ou *amabo* modulent la force directive sans régir de proposition (§ 6.29), d'où MOD-2. Il traite *utinam* comme le marqueur du souhait dans les phrases au subjonctif, et note qu'il ne se combine pas avec l'impératif (§ 6.30), d'où MOD-1. Les verbes de volonté au subjonctif construits avec un subjonctif sans *ut* sont des propositions arguments (II, § 15.64), d'où MOD-3. Le chapitre 5 (I) décrit l'intransitivation par le passif et le réfléchi : la forme passive sans agent exprime le moyen, d'où MOD-5. Pinkster décrit les propositions en *ut* employées seules comme questions indignées, souvent avec *-ne* sur *ego* ou *tu* (§ 6.26), d'où MOD-7.
 
 **Par rapport à adnotationes-latinae.** La norme fait de tout verbe autre que *sum* un `VERB` (*age*), et du sujet d'un verbe passif, mais non d'un déponent, un `nsubj:pass`. La présente fiche reprend ces choix et ne s'en écarte pas.
 

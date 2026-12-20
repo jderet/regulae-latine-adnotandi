@@ -17,7 +17,7 @@ This page gives the criterion and the closed list.
     **FIX-2.** Closed list of `fixed` expressions:
 
     - relative or interrogative adverbs written as several words: *quam ob rem*, *qua re*, *qua propter*, *quo modo*, *quem ad modum*, with the relation of the matching single word (*quare* `advmod`, *quemadmodum* `mark` under [COR-1](correlatiuae.md#rule));
-    - adverbs and connectives: *nihilo minus*, *nihilo setius*, *id est*, *hoc est* "that is" ([PAR-5](particulae.md#rule)), *ut puta*, *uerbi gratia*, *exempli gratia*, *exempli causa* "for example", *usque quaque*, *ad usque* ([PRE-5](praepositiones.md#rule));
+    - adverbs and connectives: *nihilo minus*, *nihilo setius*, *id est*, *hoc est* "that is" ([PAR-5](particulae.md#rule)), *ut puta*, *uerbi gratia*, *exempli gratia*, *exempli causa* "for example", *usque quaque*, *ad usque* ([PRE-5](praepositiones.md#rule)), *mirum quam*, *mirum quantum*, *sane quam*, *admodum quam* "extremely" ([CMP-7](comparatio.md#rule));
     - oaths written as two words: *me hercule*, *me hercle*, *me dius fidius* (relation `discourse`, [VOC-3](uocatiuus.md#rule));
     - compound subordinators written as several words: *simul ac*, *simul atque*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi* ([CIR-5](circumstantiales.md#rule));
     - *ne quidem* written side by side ([NEG-4](negatio.md#rule));

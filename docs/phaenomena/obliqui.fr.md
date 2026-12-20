@@ -7,13 +7,17 @@
 !!! abstract "Norme"
     **OBQ-1.** Seul l'objet à l'accusatif est `obj`. Un complément exigé par le verbe à un autre cas est `obl:arg`, qu'il soit à l'ablatif (*utor*, *fruor*, *potior*, *careo*, *egeo*, *abundo*), au génitif (*obliuiscor*, *memini*, *misereor*) ou au datif (*parco*, *noceo*, *impero*, *pareo*, *faueo*, *studeo*, *credo*, et les composés : *praesum*, *insto*).
 
-    **OBQ-2.** Le datif du destinataire des verbes à trois places (*do*, *dico*, *mitto*, *promitto*, *ostendo*) est `obl:arg`. `iobj` n'est pas employé en latin.
+    **OBQ-2.** Le datif du destinataire des verbes à trois places (*do*, *dico*, *mitto*, *promitto*, *ostendo*, *affero*) est `obl:arg`. Il le reste quand le verbe sert de verbe support (*magnum nobis attulit dolorem*, *spem alicui dare*) : le datif est le troisième argument du verbe, et non un datif libre. `iobj` n'est pas employé en latin.
 
     **OBQ-3.** Le datif libre (intérêt, éthique, jugement) est `obl`. Le datif de possession avec *sum* est le prédicat ([COP-1](copula.md#regle)), sauf si un attribut ou un lieu est présent : il est alors `obl` de ce prédicat (*mihi domus Romae est* : *Romae* tête, *mihi* `obl`).
 
     **OBQ-4.** Le complément exigé par un adjectif à deux places est aussi `obl:arg` : *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*. Le génitif de quantité (*satis pecuniae*) est `nmod`.
 
     **OBQ-5.** Le prix et la valeur (*magni aestimo*, *uendo decem denariis*) sont `obl:arg` des verbes d'estimation, de prix et d'achat.
+
+    **OBQ-6.** Un groupe prépositionnel exigé par le verbe est `obl:arg`, selon le même test qu'OBQ-1. C'est le cas du *cum* associatif des verbes qui supposent deux participants (*coire cum*, *coniurare cum*, *communicare aliquid cum aliquo*), de l'*ab* des verbes de différence (*differre ab*, *dissentire ab*, *abhorrere ab*), et des autres constructions que le Lewis & Short ou Latin-VALLEX donnent au verbe (*pertinere ad*, *temperare a*). Cela vaut aussi pour un lieu figuré exigé (*pertinere ad*). Un lieu au sens propre, même exigé, reste `obl:lmod` ([LT-5](loca-tempora.md#regle)).
+
+    **OBQ-7.** L'accusatif d'un verbe intransitif employé transitivement est `obj`. C'est le cas de l'objet interne, de même racine que le verbe ou de même sens (*turbas turbare*, *fraudem frausus sit*, *uitam uiuere*), et de l'emploi étendu d'un verbe intransitif (*flere aliquem*). L'accusatif de durée relève de [LT-2](loca-tempora.md#regle), et le neutre adverbial de [DA-9](accusatiuus-duplex.md#regle).
 
 **Tests.** Un complément est exigé s'il remplit l'une de ces conditions :
 
@@ -22,9 +26,9 @@
 
 Sinon, le complément est `obl`. Un doute entre `obl:arg` et `obl` se règle par la liste de valence, et non par l'intuition.
 
-**Fondements.** Pinkster (I, § 4.23–4.36) traite ces compléments comme les objets de verbes à deux places qui régissent un autre cas que l'accusatif : datif (§ 4.24–4.25), ablatif (§ 4.28–4.32), génitif (§ 4.34–4.36). Il traite le destinataire comme le troisième argument des verbes à trois places (§ 4.52), et le complément de l'adjectif comme un argument (§ 4.92 : *dignus verberibus*). UD réserve `obj` à l'objet direct et range les autres arguments parmi les obliques. Le sous-type `obl:arg` est celui de CIRCSE, PROIEL, ITTB et UDante. Perseus met `obj` sur les ablatifs et les génitifs. C'est un reste de la relation `OBJ` du LDT, qui ne distinguait pas les cas, et la norme ne le suit pas.
+**Fondements.** Pinkster (I, § 4.23–4.36) traite ces compléments comme les objets de verbes à deux places qui régissent un autre cas que l'accusatif : datif (§ 4.24–4.25), ablatif (§ 4.28–4.32), génitif (§ 4.34–4.36). Il traite le destinataire comme le troisième argument des verbes à trois places (§ 4.52 ; pour *affero*, § 4.52 : *nisi mi huc argenti affert*, et § 4.82 : *affer mihi arma*). Parmi les verbes supports, dont l'objet désigne l'événement, il cite *affero* avec ce même datif (§ 4.4 : *suspicionem multis attulit*). Il traite enfin le complément de l'adjectif comme un argument (§ 4.92 : *dignus verberibus*). Les groupes prépositionnels sont pour lui des arguments au même titre que les cas : *cum* associatif (§ 4.38, tableau 4.8 ; avec trois places, § 4.69 : *cum periculis nostris sua communicare*), *ab* des verbes de différence (§ 4.39 : *ab hac consuetudine differunt*), et d'autres prépositions (§ 4.40, § 4.68–4.70), d'où OBQ-6. Il appelle « objets internes » (*cognate objects*) les accusatifs de *turbas turbare* ou *fraudem frausus sit* (§ 4.21), et décrit l'emploi transitif des verbes à une place (§ 4.10 : *fleo* + accusatif), d'où OBQ-7. UD réserve `obj` à l'objet direct et range les autres arguments parmi les obliques. Le sous-type `obl:arg` est celui de CIRCSE, PROIEL, ITTB et UDante. Perseus met `obj` sur les ablatifs et les génitifs. C'est un reste de la relation `OBJ` du LDT, qui ne distinguait pas les cas, et la norme ne le suit pas.
 
-**Par rapport à adnotationes-latinae.** La norme est la même (décision 21). **Écart validé** (11 décembre 2026) sur un point : les compléments des adjectifs, que la norme laissait en `obl` ou en `nmod`, sont ici `obl:arg` (OBQ-4).
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 21). Elle donne déjà `obl:arg` aux arguments prépositionnels (*pertineo ad*), comme OBQ-6. **Écart validé** (11 décembre 2026) sur un point : les compléments des adjectifs, que la norme laissait en `obl` ou en `nmod`, sont ici `obl:arg` (OBQ-4).
 
 ## En bref
 

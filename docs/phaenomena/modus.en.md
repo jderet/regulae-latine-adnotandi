@@ -23,6 +23,8 @@ The middle voice (*lauor* "I wash myself", *uertitur* "it turns") has passive fo
 
     **MOD-6.** A subjunctive of wish, exhortation, deliberation or possibility in an independent clause (*eamus*, *quid faciam?*, *dicat aliquis*) has no structure of its own. The mood is carried by the feature `Mood=Sub`, and the clause is the root.
 
+    **MOD-7.** An *ut* clause used as an indignant question (*tu ut umquam te corrigas?*, *egone ut te interpellem?*) is the root of its sentence. *ut* is `SCONJ` `mark` of its predicate, like sentence-initial *quamquam* ([CIR-7](circumstantiales.md#rule)), and *-ne* follows [INT-2](interrogatio.md#rule).
+
 **Tests.**
 
 1. Coordination or complement? If the second verb in the subjunctive states the content of the first verb's will (*fac uenias* = "see to it that you come"), it is MOD-3. If it adds a second action, it is a coordination.
@@ -34,6 +36,7 @@ The middle voice (*lauor* "I wash myself", *uertitur* "it turns") has passive fo
 - He treats *utinam* as the marker of wishes in subjunctive sentences, and notes that it does not combine with the imperative (§ 6.30). Hence MOD-1.
 - Verbs of will in the subjunctive construed with a subjunctive without *ut* take argument clauses (II, § 15.64). Hence MOD-3.
 - Chapter 5 (I) describes intransitivisation through the passive and the reflexive: the passive form without an agent expresses the middle. Hence MOD-5.
+- Pinkster describes *ut* clauses used on their own as indignant questions, often with *-ne* on *ego* or *tu* (§ 6.26); hence MOD-7.
 
 **Compared with adnotationes-latinae.** That standard makes every verb other than *sum* a `VERB` (*age*), and the subject of a passive verb, but not of a deponent, an `nsubj:pass`. This page keeps those choices and does not depart from it.
 

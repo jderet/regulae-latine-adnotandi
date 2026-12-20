@@ -26,7 +26,7 @@ DEP_FEUILLES = {"fixed", "conj", "punct", "reparandum"}
 DET = {"hic", "ille", "iste", "ipse", "idem", "is", "omnis", "totus", "cunctus", "solus", "alius", "alter",
        "ceterus", "reliquus", "nullus", "ullus", "uter", "uterque", "neuter", "quicumque",
        "multus", "paucus", "tantus", "talis", "quantus", "qualis", "tot", "quot", "meus", "tuus", "suus",
-       "noster", "uester", "nonnullus", "plerusque"}
+       "noster", "uester", "nonnullus", "plerusque", "ambo", "alteruter", "uterlibet", "utervis"}
 PRON = {"ego", "tu", "nos", "uos", "sui", "quisquam", "nemo", "nihil"}
 # DET-3 : un mot, un lemme ; PRON seul, DET avec un nom
 QU = {"qui", "quis", "aliquis", "quispiam", "quidam", "quisque", "unusquisque", "quilibet", "quiuis"}
@@ -173,6 +173,8 @@ def verifier(mots):
             prep = [e for e in enfants[m["id"]] if e["rel"] == "case"]
             if not prep and m["feats"].get("Case") != "Dat":
                 E.append(("AG-3", m["id"], "obl:agent sans a/ab ni datif"))
+            elif any(u_i(e["lemme"]) == "per" for e in prep):
+                E.append(("AG-5", m["id"], "obl:agent en per"))
         if r == "fixed" and h and abs(m["id"] - h["id"]) > 1 and forme not in ("cumque", "libet", "uis"):
             entre = range(min(m["id"], h["id"]) + 1, max(m["id"], h["id"]))
             if any(par[i]["rel"] != "fixed" or par[i]["tete"] != h["id"] for i in entre if i in par):

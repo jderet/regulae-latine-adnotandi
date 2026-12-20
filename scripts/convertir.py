@@ -112,6 +112,8 @@ def corriger(mots):
         if m["rel"] == "obl:agent" and m["feats"].get("Case") != "Dat" \
                 and not any(e["rel"] == "case" for e in enfants[m["id"]]):
             fixer("rel", "obl", "AG-3")
+        if m["rel"] == "obl:agent" and any(e["rel"] == "case" and u_i(e["lemme"]) == "per" for e in enfants[m["id"]]):
+            fixer("rel", "obl", "AG-5")
         if m["upos"] == "PUNCT" and m["rel"] != "punct" and not enfants[m["id"]]:
             fixer("rel", "punct", "EX-6")
         if m["rel"] not in RELATIONS and m["rel"].split(":")[0] in RELATIONS:

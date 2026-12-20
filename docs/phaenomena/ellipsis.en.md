@@ -13,6 +13,8 @@
 
     **ELL-4.** If the missing verb is *sum*, the verbless-clause rule applies ([SV-1](sine-verbo.md#rule)), not ELL-1.
 
+    **ELL-5.** Genitive of a god's name without a head noun (*ad Dianae*, *a Vestae*, "to the temple of"): *aedem* is not restored ([GEN-7](principia.md#rule)). The genitive heads the phrase and keeps `Case=Gen`. It takes the relation the missing noun would have (`obl:lmod` for a place, [LT-1](loca-tempora.md#rule)), and the preposition is its `case`.
+
 **Tests.** A word is a remnant only if it would depend on the missing verb. A dependent of a remnant keeps its head: in *partem tributorum*, *tributorum* stays `nmod` of *partem*. A coordinating conjunction (`cc`) attaches to the promoted remnant of its member.
 
 **Grounds.**
@@ -20,6 +22,7 @@
 - These are UD's ellipsis rules: promotion along the function hierarchy, and `orphan` for the other remnants.
 - Pinkster (II, ch. 19) describes coordination as joining constituents of the same level, the second of which may be reduced.
 - The standard does not rebuild the verb, as PROIEL does in its native format. Nor does it record it in a label, like the LDT's `ExD` suffix. UD requires a tree without empty nodes.
+- Pinkster describes genitives of gods' names used without the word for the temple, mostly after a preposition (I, § 11.20: *ubi ad Dianae veneris*); hence ELL-5.
 
 **Compared with adnotationes-latinae.** The rule is the same (decision 50). This page adds the full promotion order and the exception for comparison.
 
