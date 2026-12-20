@@ -8,7 +8,10 @@ Familles (toutes par défaut) :
   det-cop  DET-1 à DET-5 et COP-1 à COP-3 ;
   ptc      participe et formes en -nd- : PTC, ABS, GER, SUB-1/2 ;
   dat      datif : OBQ, AG-2, IMP-5, rangs de COP-1, VOC-5 ;
-  par      coordonnants, connecteurs et particules : CO-2, CO-6, PAR, NEG-4/5, FOC, SUB-3.
+  par      coordonnants, connecteurs et particules : CO-2, CO-6, PAR, NEG-4/5, FOC, SUB-3 ;
+  prop     propositions subordonnées : ACI, UT, QQ, INT-5, REL-2/5, CN, IMP-1/5, MOD-3, OR ;
+  acc      accusatif : OBQ-1/7, LT, DA, OC, IMP-3, ACI, INT-10 ;
+  mots     subordonnants et mots à plusieurs emplois : quam, ut, cum, quo, ubi, quod, ne, si, licet…
 
 Le modèle ne représente pas des phrases entières mais des configurations : pour DET, un mot (lexème, emploi,
 fonction, accord) et ce que la norme doit lui donner (catégorie, relation, lemme) ; pour COP, une proposition
@@ -29,7 +32,7 @@ Les listes de lexèmes de DET-1, DET-2 et DET-3 sont lues dans scripts/verifier.
 linguistiques des lexèmes (interrogatif, relatif, opposition quid / quod) sont fixées dans LEXEMES.
 
 --ancienne encode le texte des fiches avant les corrections du 15 décembre 2026 (commit 2ae8497 pour DET et
-COP, fa9842a pour les autres familles), lu à la lettre : le solveur y retrouve les contradictions qui ont
+COP, fa9842a pour ptc, dat et par) et du 20 décembre 2026 (prop ; acc et mots n'ont pas changé), lu à la lettre : le solveur y retrouve les contradictions qui ont
 motivé les corrections. Code de sortie :
 1 si la norme actuelle présente une contradiction, un trou ou un désaccord. La priorité de GEN-1 est
 appliquée : l'ablatif absolu et le substantivé ont leur règle propre.
@@ -618,6 +621,353 @@ def verificateur_par(e, s):
     )
 
 
+# ============================================================================================= PROP
+# Une proposition subordonnée, ce qui la régit et sa fonction : quelle relation reçoit-elle ?
+TypeP, TP = enum("TypeP", ["INF", "ACI", "NOM_INF", "UT", "QUOD", "INTERR", "REL_AUTONOME", "SUBJ_NU", "DIRECT"])
+# INF : infinitif sans accusatif ; SUBJ_NU : subjonctif sans subordonnant (fac uenias) ; DIRECT : discours direct
+TeteP, TE = enum("TeteP", ["VERBE", "VERBE_PASSIF", "IMPERSONNEL", "SUM_PRED", "SUM_SEUL", "COPULATIF", "NOM",
+                           "ADJ", "ADVERBE"])
+# SUM_PRED : nom ou adjectif prédicat de sum sans sujet propre (facile est, tempus est) ; SUM_SEUL : sum sans
+# prédicat (hoc est quod uolo : le sujet est hoc) ; COPULATIF : fio, uideor, maneo
+FonctionP, FP = enum("FonctionP", ["ARG", "SUJET", "CIRC", "ATTRIBUT"])
+ClasseV, CV = enum("ClasseV", ["ORDINAIRE", "VOLONTE", "PAROLE"])   # VOLONTE : patior, uolo, nolo, malo, cupio
+RelPr, RP = enum("RelPr", ["ccomp", "csubj", "csubj_pass", "xcomp", "acl", "advcl", "ccomp_relcl", "csubj_relcl",
+                           "advcl_relcl", "xcomp_relcl", "acl_relcl", "ccomp_reported", "csubj_reported"])
+
+
+def prop_entree():
+    # meme_sujet : l'infinitif a pour sujet celui du verbe principal (ou de l'adjectif) ;
+    # annonce : un pronom de la principale annonce la proposition (hoc… quod, id… ut)
+    return dict(type=Const("type", TypeP), tete=Const("tete", TeteP), fonction=Const("fonction", FonctionP),
+                classe=Const("classe", ClasseV), meme_sujet=Bool("meme_sujet"), annonce=Bool("annonce"))
+
+
+def prop_sortie(s=""):
+    return dict(rel=Const("rel_pr" + s, RelPr))
+
+
+def prop_domaine(e):
+    t, h, f = e["type"], e["tete"], e["fonction"]
+    return And(
+        Implies(h == TE["IMPERSONNEL"], f == FP["SUJET"]),
+        Implies(h == TE["SUM_PRED"], f == FP["SUJET"]),                      # CN-4 : sans sujet propre
+        Implies(un(h, TE, ["NOM", "ADJ", "ADVERBE"]), f == FP["ARG"]),       # complément du nom, de l'adjectif
+        Implies(h == TE["ADVERBE"], un(t, TP, ["INF", "UT"])),                # CN-5 : apte ad dicendum, satis ut
+        Implies(f == FP["ATTRIBUT"], un(h, TE, ["SUM_SEUL", "COPULATIF"])),
+        Implies(h == TE["SUM_SEUL"], And(f == FP["ATTRIBUT"], t == TP["REL_AUTONOME"])),
+        Implies(h == TE["COPULATIF"], And(f == FP["ATTRIBUT"], t == TP["REL_AUTONOME"])),
+        Implies(e["meme_sujet"], And(t == TP["INF"], un(h, TE, ["VERBE", "ADJ"]))),
+        Implies(t == TP["NOM_INF"], And(h == TE["VERBE_PASSIF"], f == FP["SUJET"])),   # dicitur esse
+        Implies(t == TP["DIRECT"], And(un(h, TE, ["VERBE", "VERBE_PASSIF"]), e["classe"] == CV["PAROLE"],
+                                       f != FP["CIRC"])),
+        Implies(e["classe"] == CV["PAROLE"], un(h, TE, ["VERBE", "VERBE_PASSIF"])),
+        Implies(e["classe"] == CV["VOLONTE"], And(h == TE["VERBE"], f == FP["ARG"])),
+        Implies(t == TP["SUBJ_NU"], f == FP["ARG"]),
+        Implies(f == FP["CIRC"], And(un(t, TP, ["UT", "QUOD", "REL_AUTONOME"]), un(h, TE, ["VERBE", "VERBE_PASSIF"]))),
+        Implies(un(t, TP, ["INF", "ACI"]), f != FP["CIRC"]),
+        Implies(e["annonce"], And(un(t, TP, ["UT", "QUOD", "ACI"]), un(f, FP, ["ARG", "SUJET"]),
+                                  un(h, TE, ["VERBE", "VERBE_PASSIF", "SUM_PRED"]))),
+        Implies(And(h == TE["VERBE_PASSIF"], f == FP["ARG"]), BoolVal(False)),    # le passif n'a pas d'objet
+    )
+
+
+def regles_prop(ancienne):
+    corrige = not ancienne     # texte du 20 décembre 2026 : ACI-1, ACI-3, REL-2, REL-5, QQ-3
+    def ty(e, *ts):
+        return un(e["type"], TP, ts)
+
+    def te(e, *hs):
+        return un(e["tete"], TE, hs)
+
+    def fo(e, *fs):
+        return un(e["fonction"], FP, fs)
+
+    def sujet(e, s):       # ccomp objet ; csubj sujet ; csubj:pass sujet d'un passif
+        return And(Implies(fo(e, "ARG"), s["rel"] == RP["ccomp"]),
+                   Implies(And(fo(e, "SUJET"), Not(te(e, "VERBE_PASSIF"))), s["rel"] == RP["csubj"]),
+                   Implies(And(fo(e, "SUJET"), te(e, "VERBE_PASSIF")), s["rel"] == RP["csubj_pass"]))
+
+    def verbal(e):
+        return te(e, "VERBE", "VERBE_PASSIF", "IMPERSONNEL")
+
+    def annoncee(e):       # QQ-3 : proposition en quod (depuis le 20 décembre : ou ut, ne, infinitive) annoncée
+        return And(e["annonce"], BoolVal(True) if corrige else ty(e, "QUOD"))
+
+    def r_aci1(e, s):      # ACI-1 : infinitive ccomp, csubj, csubj:pass
+        return Implies(And(ty(e, "ACI"), verbal(e), Not(annoncee(e))), sujet(e, s))
+
+    def r_aci2(e, s):      # ACI-2 : infinitif dont le sujet est celui du verbe principal : xcomp
+        return Implies(And(ty(e, "INF"), e["meme_sujet"], te(e, "VERBE")), s["rel"] == RP["xcomp"])
+
+    def r_aci3(e, s):      # ACI-3 : patior, uolo, nolo, malo, cupio (+ infinitif) : « toujours » ccomp ;
+        cond = And(e["classe"] == CV["VOLONTE"], ty(e, "INF", "ACI"))
+        if corrige:        # depuis le 20 décembre : avec accusatif ; sans, xcomp si même sujet (ACI-2), sinon ccomp
+            cond = And(cond, Not(e["meme_sujet"]), Not(annoncee(e)))   # « toujours » retiré : QQ-3 s'applique
+        return Implies(cond, s["rel"] == RP["ccomp"])
+
+    def r_aci4(e, s):
+        return Implies(ty(e, "NOM_INF"), s["rel"] == RP["xcomp"])
+
+    def r_ut(e, s):        # UT-1 argument ; UT-2 circonstant ; UT-3 complément du nom
+        return And(Implies(And(ty(e, "UT"), verbal(e), fo(e, "ARG", "SUJET"), Not(annoncee(e))), sujet(e, s)),
+                   Implies(And(ty(e, "UT"), fo(e, "CIRC")), s["rel"] == RP["advcl"]))
+
+    def r_qq(e, s):        # QQ-1, QQ-2, QQ-3, QQ-4
+        q = ty(e, "QUOD")
+        return And(Implies(And(q, verbal(e), fo(e, "ARG", "SUJET"), Not(e["annonce"])), sujet(e, s)),
+                   Implies(annoncee(e), s["rel"] == RP["acl"]),
+                   Implies(And(q, fo(e, "CIRC")), s["rel"] == RP["advcl"]))
+
+    def r_int5(e, s):      # INT-5 : question indirecte ccomp, csubj, csubj:pass du verbe
+        return Implies(And(ty(e, "INTERR"), verbal(e)), sujet(e, s))
+
+    def r_rel5(e, s):      # REL-5 : « Une interrogative indirecte est ccomp (ou csubj) » ;
+        # depuis le 20 décembre : ou csubj:pass (INT-5), ou acl d'un nom (CN-1)
+        permis = ["ccomp", "csubj"] + (["csubj_pass", "acl"] if corrige else [])
+        return Implies(ty(e, "INTERR"), un(s["rel"], RP, permis))
+
+    def r_rel2(e, s):      # REL-2 : relative autonome, relation de sa fonction + :relcl
+        r = ty(e, "REL_AUTONOME")
+        attr_sum = s["rel"] == RP["xcomp_relcl"]   # depuis le 20 décembre : attribut de sum (COP-2), xcomp:relcl
+        return And(Implies(And(r, fo(e, "SUJET")), s["rel"] == RP["csubj_relcl"]),
+                   Implies(And(r, fo(e, "ARG"), verbal(e)), s["rel"] == RP["ccomp_relcl"]),
+                   Implies(And(r, fo(e, "CIRC")), s["rel"] == RP["advcl_relcl"]),
+                   Implies(And(r, te(e, "COPULATIF")), s["rel"] == RP["xcomp_relcl"]),
+                   Implies(And(r, te(e, "SUM_SEUL"), corrige), attr_sum),
+                   Implies(And(r, te(e, "NOM")), s["rel"] == RP["acl_relcl"]),
+                   Implies(And(r, te(e, "ADJ")), s["rel"] == RP["ccomp_relcl"]))
+
+    def r_cn(e, s):        # CN-1 nom ; CN-2 adjectif ; CN-3 relative et adjectif ; CN-4 prédicat de sum ; CN-5
+        return And(Implies(And(te(e, "NOM"), Not(ty(e, "REL_AUTONOME"))), s["rel"] == RP["acl"]),
+                   Implies(And(te(e, "ADJ"), ty(e, "INF"), e["meme_sujet"]), s["rel"] == RP["xcomp"]),
+                   Implies(And(te(e, "ADJ"), Not(ty(e, "REL_AUTONOME")), Not(And(ty(e, "INF"), e["meme_sujet"]))),
+                           s["rel"] == RP["ccomp"]),
+                   # CN-4 : « la proposition en est le sujet » : non si un pronom l'annonce (il est alors le sujet,
+                   # QQ-3) ; la relative autonome garde son sous-type csubj:relcl (REL-2, GEN-1)
+                   Implies(And(te(e, "SUM_PRED"), fo(e, "SUJET"), Not(e["annonce"]), Not(ty(e, "REL_AUTONOME"))),
+                           s["rel"] == RP["csubj"]),
+                   Implies(te(e, "ADVERBE"), s["rel"] == RP["advcl"]))
+
+    def r_imp1(e, s):      # IMP-1 : la proposition d'un impersonnel est csubj
+        return Implies(And(te(e, "IMPERSONNEL"), ty(e, "INF", "ACI", "UT", "QUOD", "SUBJ_NU"), Not(annoncee(e))),
+                       s["rel"] == RP["csubj"])
+
+    def r_mod3(e, s):
+        return Implies(And(ty(e, "SUBJ_NU"), te(e, "VERBE")), s["rel"] == RP["ccomp"])
+
+    def r_imp5(e, s):      # IMP-5 : la proposition qui dépend d'un passif impersonnel (sans sujet) est csubj:pass
+        return Implies(And(te(e, "VERBE_PASSIF"), fo(e, "SUJET"), Not(e["annonce"]),
+                           ty(e, "INF", "ACI", "UT", "QUOD", "SUBJ_NU")),
+                       s["rel"] == RP["csubj_pass"])
+
+    def r_inf(e, s):       # ACI-1, depuis le 20 décembre : sans accusatif, sujet autre que celui du verbe principal
+        return (Implies(And(ty(e, "INF"), Not(e["meme_sujet"]), verbal(e), Not(annoncee(e))), sujet(e, s))
+                if corrige else BoolVal(True))
+
+    def r_or(e, s):        # OR-1, OR-2
+        return And(Implies(And(ty(e, "DIRECT"), te(e, "VERBE")), s["rel"] == RP["ccomp_reported"]),
+                   Implies(And(ty(e, "DIRECT"), te(e, "VERBE_PASSIF")), s["rel"] == RP["csubj_reported"]))
+
+    return [("ACI-1", r_aci1), ("ACI-2", r_aci2), ("ACI-3", r_aci3), ("ACI-4", r_aci4), ("UT-1/2", r_ut),
+            ("QQ-1 à 4", r_qq), ("INT-5", r_int5), ("REL-5", r_rel5), ("REL-2", r_rel2),
+            ("CN-1 à 5", r_cn), ("IMP-1", r_imp1), ("MOD-3", r_mod3), ("IMP-5", r_imp5), ("ACI-1 étendue", r_inf),
+            ("OR-1/2", r_or)]
+
+
+# ============================================================================================== ACC
+# Un accusatif sans préposition, le verbe qui le régit et son rôle.
+ClasseA, CLA = enum("ClasseA", ["TRANSITIF", "INTRANSITIF", "MOUV_SIMPLE", "MOUV_COMPOSE", "DOCEO", "MONEO",
+                                "TRANS_CAUSATIF", "FACTITIF", "HABILLEMENT", "SENTIMENT", "ORDRE", "VOLONTE",
+                                "ADJECTIF"])
+RoleA, RA = enum("RoleA", ["PATIENT", "PERSONNE", "CHOSE", "DIRECTION", "FRANCHI", "DUREE", "TEMPS_SANS_NUM",
+                           "PARTIE", "VETEMENT", "NEUTRE_ADV", "OBJET_INTERNE", "ATTRIBUT", "SUJET_INF",
+                           "EPROUVEUR", "PROLEPTIQUE"])
+RelA, RLA = enum("RelA", ["obj", "obl_arg", "obl_lmod", "obl_tmod", "obl", "xcomp", "nsubj", "nsubj_pass", "advmod"])
+
+
+def acc_entree():
+    # passif : le verbe est au passif (l'accusatif est alors conservé, ou devient sujet) ;
+    # inf_passif : l'infinitif dont l'accusatif est le sujet est passif ; entree_adv : DA-9
+    return dict(classe=Const("classe_a", ClasseA), role=Const("role", RoleA), passif=Bool("passif"),
+                inf_passif=Bool("inf_passif"), entree_adv=Bool("entree_adverbe"), devient_sujet=Bool("sujet_au_passif"))
+
+
+def acc_sortie(s=""):
+    return dict(rel=Const("rel_a" + s, RelA))
+
+
+ROLES = {   # rôles possibles pour chaque classe de verbes
+    "TRANSITIF": "PATIENT TEMPS_SANS_NUM DUREE PARTIE NEUTRE_ADV SUJET_INF PROLEPTIQUE",
+    "INTRANSITIF": "OBJET_INTERNE TEMPS_SANS_NUM DUREE PARTIE NEUTRE_ADV",
+    "MOUV_SIMPLE": "DIRECTION DUREE NEUTRE_ADV", "MOUV_COMPOSE": "DIRECTION FRANCHI DUREE",
+    "DOCEO": "PERSONNE CHOSE", "MONEO": "PERSONNE CHOSE", "TRANS_CAUSATIF": "PATIENT FRANCHI",
+    "FACTITIF": "PATIENT ATTRIBUT", "HABILLEMENT": "VETEMENT PARTIE", "SENTIMENT": "EPROUVEUR",
+    "ORDRE": "PATIENT SUJET_INF", "VOLONTE": "SUJET_INF", "ADJECTIF": "PARTIE NEUTRE_ADV",
+}
+
+
+def acc_domaine(e):
+    c, r = e["classe"], e["role"]
+    return And(
+        Or([And(c == CLA[k], un(r, RA, v.split())) for k, v in ROLES.items()]),
+        Implies(e["entree_adv"], r == RA["NEUTRE_ADV"]),
+        Implies(e["inf_passif"], r == RA["SUJET_INF"]),
+        Implies(c == CLA["HABILLEMENT"], e["passif"]),                        # DA-8 : passif autocausatif
+        Implies(c == CLA["ADJECTIF"], Not(e["passif"])),
+        Implies(r == RA["SUJET_INF"], Not(e["passif"])),
+        Implies(c == CLA["SENTIMENT"], Not(e["passif"])),
+        # au passif, l'accusatif qui était objet devient sujet ; les autres sont conservés (DA, test 1)
+        e["devient_sujet"] == And(e["passif"], c != CLA["HABILLEMENT"],
+                                  Or(r == RA["PATIENT"], And(c == CLA["DOCEO"], r == RA["PERSONNE"]),
+                                     And(c == CLA["MONEO"], r == RA["PERSONNE"]),
+                                     And(c == CLA["MOUV_COMPOSE"], un(r, RA, ["DIRECTION", "FRANCHI"])))),
+    )
+
+
+def regles_acc(corrige):
+    def cl(e, *cs):
+        return un(e["classe"], CLA, cs)
+
+    def ro(e, *rs):
+        return un(e["role"], RA, rs)
+
+    def actif(e):
+        return Not(e["passif"])
+
+    def r_obq1(e, s):      # OBQ-1 : seul l'objet à l'accusatif est obj
+        return Implies(And(ro(e, "PATIENT"), actif(e), cl(e, "TRANSITIF", "TRANS_CAUSATIF", "FACTITIF", "ORDRE")),
+                       s["rel"] == RLA["obj"])
+
+    def r_obq7(e, s):
+        return Implies(ro(e, "OBJET_INTERNE"), s["rel"] == RLA["obj"])
+
+    def r_lt(e, s):        # LT-1, LT-5 : la direction n'est jamais obj, sauf après un composé (LT-7) ; LT-2, test 3
+        return And(Implies(And(ro(e, "DIRECTION"), Not(cl(e, "MOUV_COMPOSE"))), s["rel"] == RLA["obl_lmod"]),
+                   Implies(ro(e, "DUREE"), s["rel"] == RLA["obl_tmod"]),
+                   Implies(And(ro(e, "TEMPS_SANS_NUM"), cl(e, "TRANSITIF")), s["rel"] == RLA["obj"]),
+                   Implies(And(ro(e, "TEMPS_SANS_NUM"), cl(e, "INTRANSITIF")), s["rel"] == RLA["obl_tmod"]))
+
+    def r_lt7(e, s):       # LT-7 : composé de mouvement : obj, sujet au passif
+        c = And(cl(e, "MOUV_COMPOSE"), ro(e, "DIRECTION", "FRANCHI"))
+        return And(Implies(And(c, actif(e)), s["rel"] == RLA["obj"]), Implies(And(c, e["passif"]),
+                                                                              s["rel"] == RLA["nsubj_pass"]))
+
+    def r_da(e, s):        # DA-1 à DA-4, DA-6 (OC-1, OC-3), DA-7, DA-8, DA-9
+        return And(
+            Implies(And(cl(e, "DOCEO", "MONEO"), ro(e, "PERSONNE"), actif(e)), s["rel"] == RLA["obj"]),
+            Implies(And(cl(e, "DOCEO", "MONEO"), ro(e, "CHOSE")), s["rel"] == RLA["obl_arg"]),
+            Implies(And(cl(e, "TRANS_CAUSATIF"), ro(e, "FRANCHI")), s["rel"] == RLA["obl_lmod"]),
+            Implies(e["devient_sujet"], s["rel"] == RLA["nsubj_pass"]),
+            Implies(ro(e, "ATTRIBUT"), s["rel"] == RLA["xcomp"]),
+            Implies(ro(e, "PARTIE"), s["rel"] == RLA["obl"]),
+            Implies(ro(e, "VETEMENT"), s["rel"] == RLA["obj"]),
+            Implies(And(ro(e, "NEUTRE_ADV"), e["entree_adv"]), s["rel"] == RLA["advmod"]),
+            Implies(And(ro(e, "NEUTRE_ADV"), Not(e["entree_adv"])), s["rel"] == RLA["obl"]))
+
+    def r_imp3(e, s):
+        return Implies(ro(e, "EPROUVEUR"), s["rel"] == RLA["obj"])
+
+    def r_aci(e, s):       # ACI-1 sujet de l'infinitive ; ACI-3 : iubeo + infinitif actif : obj
+        sujet = If(e["inf_passif"], RLA["nsubj_pass"], RLA["nsubj"])
+        return And(Implies(And(ro(e, "SUJET_INF"), Not(cl(e, "ORDRE"))), s["rel"] == sujet),
+                   Implies(And(ro(e, "SUJET_INF"), cl(e, "ORDRE"), Not(e["inf_passif"])), s["rel"] == RLA["obj"]),
+                   Implies(And(ro(e, "SUJET_INF"), cl(e, "ORDRE"), e["inf_passif"]), s["rel"] == RLA["nsubj_pass"]))
+
+    def r_int10(e, s):
+        return Implies(ro(e, "PROLEPTIQUE"), s["rel"] == RLA["obj"])
+
+    def r_obl_arg_passif(e, s):   # DA-4 : l'accusatif conservé garde sa relation
+        return Implies(And(e["passif"], Not(e["devient_sujet"]), ro(e, "PATIENT")), BoolVal(False))
+
+    return [("OBQ-1", r_obq1), ("OBQ-7", r_obq7), ("LT-1/2/5", r_lt), ("LT-7", r_lt7), ("DA", r_da),
+            ("IMP-3", r_imp3), ("ACI-1/3", r_aci), ("INT-10", r_int10), ("DA-4", r_obl_arg_passif)]
+
+
+# ============================================================================================= MOTS
+# Mots qui changent de catégorie selon l'emploi : quam, ut, cum, quo, ubi, quod, ne, si, licet, atque, quin,
+# tam, quamuis. Chaque emploi est une entrée ; la norme doit en donner la catégorie et la relation.
+EMPLOIS = {
+    "quam": "SECOND_TERME SUPERLATIF EXCLAMATIF INTERROGATIF COORD_TAM PRIUS_QUAM RELATIF FIGE",
+    "ut": "COMPLETIVE FINALE COMPARATIVE TEMPOREL EXCLAMATIF QUESTION_INDIGNEE",
+    "cum": "TEMPOREL CAUSAL PREPOSITION CUM_TUM", "quo": "FINALE LIEU_RELATIF INTERROGATIF PROPORTIONNEL RELATIF",
+    "ubi": "TEMPOREL LIEU_RELATIF INTERROGATIF", "quod": "COMPLETIVE CAUSAL RELATIF CONNECTEUR",
+    "ne": "ADVERBE COMPLETIVE FINALE ENCLITIQUE_DIRECT ENCLITIQUE_INDIRECT", "si": "CONDITION INTERROGATIF SOUHAIT",
+    "licet": "VERBE CONCESSIF", "atque": "COORD COMPARATIF", "quin": "COMPLETIVE SANS_QUE POURQUOI_PAS",
+    "tam": "DEGRE COORD_TAM", "quamuis": "CONCESSIF DEGRE",
+}
+LexM, LXM = enum("LexM", list(EMPLOIS))
+EmploiM, EMM = enum("EmploiM", sorted({u for v in EMPLOIS.values() for u in v.split()}))
+UposM, UPM = enum("UposM", ["SCONJ", "ADV", "CCONJ", "ADP", "PRON", "PART", "VERB"])
+RelM, RLM = enum("RelM", ["mark", "advmod", "advmod_lmod", "cc", "case", "fonction", "advmod_neg", "discourse",
+                          "fixed", "tete"])
+
+
+def mots_entree():
+    return dict(lex=Const("lex_m", LexM), emploi=Const("emploi_m", EmploiM))
+
+
+def mots_sortie(s=""):
+    return dict(upos=Const("upos_m" + s, UposM), rel=Const("rel_m" + s, RelM))
+
+
+def mots_domaine(e):
+    return Or([And(e["lex"] == LXM[l], un(e["emploi"], EMM, u.split())) for l, u in EMPLOIS.items()])
+
+
+def regles_mots(corrige):
+    def m(e, *ls):
+        return un(e["lex"], LXM, ls)
+
+    def em(e, *us):
+        return un(e["emploi"], EMM, us)
+
+    def a(s, up, rel):
+        return And(s["upos"] == UPM[up], s["rel"] == RLM[rel])
+
+    sub = ["TEMPOREL", "CAUSAL", "CONDITION", "CONCESSIF", "FINALE", "COMPLETIVE"]
+
+    def r_cir2(e, s):      # CIR-2 : SCONJ ; UT-1, QQ-1, QQ-5, NEG-3, INT-6, COR-1, MOD-7 : mark
+        return And(Implies(And(m(e, "cum", "ubi", "ut", "quod", "si", "licet", "quo", "ne", "quin", "quamuis"),
+                               em(e, *sub)), a(s, "SCONJ", "mark")),
+                   Implies(And(m(e, "si"), em(e, "INTERROGATIF", "SOUHAIT")), a(s, "SCONJ", "mark")),
+                   Implies(And(m(e, "ut"), em(e, "COMPARATIVE", "QUESTION_INDIGNEE")), a(s, "SCONJ", "mark")),
+                   Implies(And(m(e, "quin"), em(e, "SANS_QUE")), a(s, "SCONJ", "mark")))
+
+    def r_cmp(e, s):       # CMP-1, CMP-7, INT-1, INT-9, COR-4, COR-5, CIR-5
+        return And(Implies(And(m(e, "quam"), em(e, "SECOND_TERME", "PRIUS_QUAM")), a(s, "SCONJ", "mark")),
+                   Implies(And(m(e, "atque"), em(e, "COMPARATIF")), a(s, "SCONJ", "mark")),
+                   Implies(And(m(e, "quam"), em(e, "SUPERLATIF", "EXCLAMATIF", "INTERROGATIF")), a(s, "ADV", "advmod")),
+                   Implies(And(m(e, "quam"), em(e, "FIGE")), a(s, "ADV", "fixed")),   # CMP-7 : ADV ; FIX-2
+                   Implies(And(m(e, "quamuis"), em(e, "DEGRE")), a(s, "ADV", "advmod")),
+                   Implies(And(m(e, "tam", "quam"), em(e, "COORD_TAM")), a(s, "CCONJ", "cc")),
+                   Implies(And(m(e, "tam"), em(e, "DEGRE")), a(s, "ADV", "advmod")),
+                   Implies(And(m(e, "ut"), em(e, "EXCLAMATIF")), a(s, "ADV", "advmod")))
+
+    def r_lieu(e, s):      # CIR-3, INT-1 : ubi, quo de lieu : ADV advmod:lmod
+        return Implies(And(m(e, "ubi", "quo"), em(e, "LIEU_RELATIF", "INTERROGATIF")), a(s, "ADV", "advmod_lmod"))
+
+    def r_rel(e, s):       # REL-3, QQ-6, COR-7 : relatif PRON, garde sa fonction
+        return Implies(em(e, "RELATIF", "PROPORTIONNEL"), a(s, "PRON", "fonction"))
+
+    def r_co(e, s):        # CO-2, CO-6, CIR, test 2 : cum… tum cc ; cum + ablatif ADP case
+        return And(Implies(And(m(e, "atque"), em(e, "COORD")), a(s, "CCONJ", "cc")),
+                   Implies(And(m(e, "cum"), em(e, "CUM_TUM")), a(s, "CCONJ", "cc")),
+                   Implies(And(m(e, "cum"), em(e, "PREPOSITION")), a(s, "ADP", "case")))
+
+    def r_neg(e, s):       # NEG-3, INT-2 ; FIX-4, PAR-7 : quod connecteur PART ; QQ-5 quin « pourquoi ne… pas » ADV
+        return And(Implies(And(m(e, "ne"), em(e, "ADVERBE")), a(s, "PART", "advmod_neg")),
+                   Implies(And(m(e, "ne"), em(e, "ENCLITIQUE_DIRECT")), a(s, "PART", "discourse")),
+                   Implies(And(m(e, "ne"), em(e, "ENCLITIQUE_INDIRECT")), a(s, "PART", "mark")),
+                   Implies(And(m(e, "quod"), em(e, "CONNECTEUR")), a(s, "PART", "discourse")),
+                   Implies(And(m(e, "quin"), em(e, "POURQUOI_PAS")), a(s, "ADV", "advmod")))
+
+    def r_licet(e, s):     # IMP-1 : licet verbe impersonnel
+        return Implies(And(m(e, "licet"), em(e, "VERBE")), And(s["upos"] == UPM["VERB"], s["rel"] == RLM["tete"]))
+
+    return [("CIR-2 et subordonnants", r_cir2), ("CMP/COR/INT-9", r_cmp), ("CIR-3/INT-1", r_lieu),
+            ("REL-3/QQ-6/COR-7", r_rel), ("CO-2/CO-6/CIR", r_co), ("NEG-3/INT-2/FIX-4/QQ-5", r_neg), ("IMP-1", r_licet)]
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -778,20 +1128,55 @@ def famille_par(ancienne, n):
                    ["upos", "rel"], decrire_par, n, verif=verificateur_par)
 
 
+def decrire_prop(v):
+    traits = [k for k in ("meme_sujet", "annonce") if vrai(v[k])]
+    classe = "" if str(v["classe"]) == "ORDINAIRE" else f" ({v['classe']})"
+    return f"{v['type']} {v['fonction']} de {v['tete']}{classe}" + (f" [{' '.join(traits)}]" if traits else "")
+
+
+def decrire_acc(v):
+    traits = [k for k in ("passif", "inf_passif", "entree_adv") if vrai(v[k])]
+    return f"accusatif {v['role']} de {v['classe']}" + (f" [{' '.join(traits)}]" if traits else "")
+
+
+def decrire_mots(v):
+    return f"{v['lex']} {v['emploi']}"
+
+
+def famille_prop(ancienne, n):
+    return famille("PROP", prop_entree, prop_domaine, regles_prop(ancienne), dict(rel=RP), prop_sortie, ["rel"],
+                   decrire_prop, n)
+
+
+def famille_acc(ancienne, n):
+    return famille("ACC", acc_entree, acc_domaine, regles_acc(not ancienne), dict(rel=RLA), acc_sortie, ["rel"],
+                   decrire_acc, n)
+
+
+def famille_mots(ancienne, n):
+    return famille("MOTS", mots_entree, mots_domaine, regles_mots(not ancienne), dict(upos=UPM, rel=RLM), mots_sortie,
+                   ["upos", "rel"], decrire_mots, n)
+
+
 FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, ABS, GER, SUB)",
-            "dat": "datif (OBQ, AG-2, IMP-5, COP-1, VOC-5)", "par": "coordonnants et particules (CO, PAR, NEG, FOC)"}
+            "dat": "datif (OBQ, AG-2, IMP-5, COP-1, VOC-5)", "par": "coordonnants et particules (CO, PAR, NEG, FOC)",
+            "prop": "propositions subordonnées (ACI, UT, QQ, INT-5, REL-2/5, CN, IMP-1, MOD-3, OR)",
+            "acc": "accusatif (OBQ-1/7, LT, DA, OC, IMP-3, ACI, INT-10)",
+            "mots": "subordonnants et mots à plusieurs emplois (quam, ut, cum, quo, ubi, quod, ne, si…)"}
 
 
 def main():
     ancienne = "--ancienne" in sys.argv
     n = int(sys.argv[sys.argv.index("--exemples") + 1]) if "--exemples" in sys.argv else 5
     noms = [a for a in sys.argv[1:] if a in FAMILLES] or list(FAMILLES)
-    print("Norme avant les corrections du 15 décembre 2026, lue à la lettre" if ancienne else "Norme actuelle")
+    print("Norme avant les corrections du 15 et du 20 décembre 2026, lue à la lettre" if ancienne else "Norme actuelle")
     total = 0
     for f in noms:
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
+        elif f in ("prop", "acc", "mots"):
+            total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

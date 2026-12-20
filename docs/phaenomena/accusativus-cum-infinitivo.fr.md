@@ -5,7 +5,7 @@
 ## Règle
 
 !!! abstract "Norme"
-    **ACI-1.** La proposition infinitive (accusatif + infinitif) a pour tête l'infinitif. Celui-ci dépend du verbe principal en `ccomp` si la proposition est objet, en `csubj` si elle est sujet (*necesse est*, *oportet*, *constat*), et en `csubj:pass` si elle est sujet d'un verbe passif (*traditur*, *dicitur*, *creditur*), comme en [IMP-5](impersonalia.md#regle). L'accusatif est le sujet de l'infinitif : `nsubj`, ou `nsubj:pass` si l'infinitif est passif.
+    **ACI-1.** La proposition infinitive (accusatif + infinitif) a pour tête l'infinitif. Celui-ci dépend du verbe principal en `ccomp` si la proposition est objet, en `csubj` si elle est sujet (*necesse est*, *oportet*, *constat*), et en `csubj:pass` si elle est sujet d'un verbe passif (*traditur*, *dicitur*, *creditur*), comme en [IMP-5](impersonalia.md#regle). L'accusatif est le sujet de l'infinitif : `nsubj`, ou `nsubj:pass` si l'infinitif est passif. Cela vaut aussi sans accusatif exprimé, quand le sujet de l'infinitif n'est pas celui du verbe principal : sujet laissé au contexte (*iubet abire*, ACI-3) ou infinitif sans sujet (*spero fore ut uincas*, [UT-4](ut-completiva.md#regle)). Si le sujet est celui du verbe principal, ACI-2 s'applique. Si un pronom annonce l'infinitive (*illud scio, te errare*), elle dépend de ce pronom en `acl` ([QQ-3](quod-quin.md#regle)).
 
     **ACI-2.** Un infinitif sans sujet propre, dont le sujet est celui du verbe principal (*possum*, *uolo* sans accusatif, *incipio*, *debeo*, *statuo*), est `xcomp`.
 
@@ -13,7 +13,7 @@
 
     - *iubeo*, *ueto*, *sino* : si l'infinitif est actif, l'accusatif est `obj` et l'infinitif `xcomp` (*iubet eos castra munire*). Si l'infinitif est passif (*pontem rescindi iubet*), ou s'il n'y a pas d'accusatif, la proposition est une infinitive en `ccomp`.
     - *cogo*, *prohibeo*, *doceo*, *adigo*, *impello* : toujours `obj` + `xcomp`.
-    - *patior*, *uolo*, *nolo*, *malo*, *cupio*, *postulo*, *impero* (+ infinitif) : toujours une infinitive en `ccomp`.
+    - *patior*, *uolo*, *nolo*, *malo*, *cupio*, *postulo*, *impero* + accusatif + infinitif : une infinitive en `ccomp`, que l'infinitif soit actif ou passif (*uolo te uenire*). Sans accusatif, l'infinitif dont le sujet est celui du verbe principal est `xcomp` (ACI-2 : *uolo abire*, *malo mori*, *noli abire*). Sinon, la proposition est une infinitive en `ccomp` (ACI-1).
 
     **ACI-4.** Nominatif + infinitif (*dicitur esse*, *uidetur fecisse*) : le nominatif est le sujet du verbe principal (`nsubj:pass` de *dicitur*, `nsubj` de *uidetur*), et l'infinitif est `xcomp`.
 

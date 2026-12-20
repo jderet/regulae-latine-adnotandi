@@ -102,6 +102,13 @@ fio fio VERB 0 root
 quod qui PRON 1 xcomp:relcl @REL-2
 es sum AUX 2 cop
 
+§ rel-02e REL-2 COP-2
+# note = relative autonome attribut de sum : sum tête, la relative xcomp:relcl
+hoc hic DET 2 nsubj
+est sum AUX 0 root @COP-2:HDU
+quod qui PRON 4 obj @REL-3
+uolo volo VERB 2 xcomp:relcl @REL-2
+
 § rel-03 REL-3 DET-3 EX-6
 # note = relatif déterminant : DET det sous le lemme qui
 diem dies NOUN 2 obj
@@ -125,6 +132,13 @@ fugit fugio VERB 0 root @REL-4
 nescio nescio VERB 0 root
 quid quis PRON 3 obj @INT-1 @DET-3:UL
 dicas dico VERB 1 ccomp Mood=Sub @REL-5
+
+§ rel-05c REL-5 CN-1
+# note = interrogative indirecte complément d'un nom : acl
+quaestionem quaestio NOUN 2 obj
+habeo habeo VERB 0 root
+utrum utrum PART 4 mark
+ueniat venio VERB 1 acl Mood=Sub @REL-5 @CN-1
 
 § rel-05b REL-2
 # paire = rel-2/5

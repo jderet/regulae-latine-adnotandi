@@ -12,7 +12,7 @@
     - subject: `csubj:relcl` (*qui bene amat, bene castigat*);
     - object: `ccomp:relcl` (*quae mente agitaui, audistis*);
     - adjunct: `advcl:relcl`;
-    - complement of a copular verb other than *sum*, or object complement: `xcomp:relcl` (*fio quod es*);
+    - complement of a copular verb, or object complement: `xcomp:relcl` (*fio quod es*). With *sum*, a relative subject complement is not a predicate under [COP-1](copula.md#rule): *sum* is the head, and the relative depends on it as `xcomp:relcl` (*hoc est quod uolo*; [COP-2](copula.md#rule));
     - complement of a noun: `acl:relcl`;
     - complement of an adjective (*dignus qui imperet*): `ccomp:relcl` ([CN-3](complementa.md#rule)).
 
@@ -20,7 +20,7 @@
 
     **REL-4.** A connective relative starts a sentence of the edition (*Quae cum ita sint…*, *Quibus rebus cognitis…*). Its clause is the root of that sentence, and the relative keeps its function.
 
-    **REL-5.** An indirect question (*nescio quid dicas*) is `ccomp` (or `csubj`). It is not a relative clause.
+    **REL-5.** An indirect question (*nescio quid dicas*) is `ccomp` of the verb that governs it, `csubj` if it is the subject, and `csubj:pass` after a passive verb ([INT-5](interrogatio.md#rule)). It is `acl` if it complements a noun (*quaestio utrum*: [CN-1](complementa.md#rule)). It is not a relative clause.
 
 **Tests.**
 

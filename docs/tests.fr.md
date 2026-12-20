@@ -8,17 +8,17 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 |---|---:|---:|---:|
 | [Principes de décision](#principes-de-decision) | 9 | 19 | 19 |
 | [Ambiguïté du texte : arbres alternatifs](#ambiguite-du-texte-arbres-alternatifs) | 7 | 12 | 40 |
-| [Copule : *sum*](#copule-sum) | 4 | 28 | 50 |
+| [Copule : *sum*](#copule-sum) | 4 | 29 | 51 |
 | [Ablatif absolu](#ablatif-absolu) | 5 | 13 | 25 |
-| [Proposition infinitive](#proposition-infinitive) | 5 | 18 | 30 |
+| [Proposition infinitive](#proposition-infinitive) | 5 | 19 | 33 |
 | [Gérondif et adjectif verbal](#gerondif-et-adjectif-verbal) | 5 | 11 | 26 |
 | [Coordination par *-que*](#coordination-par-que) | 10 | 27 | 49 |
 | [Proposition sans verbe](#proposition-sans-verbe) | 3 | 8 | 13 |
 | [Ellipse du verbe](#ellipse-du-verbe) | 5 | 13 | 24 |
 | [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 7 | 22 | 22 |
 | [Participe](#participe) | 5 | 11 | 16 |
-| [Proposition relative](#proposition-relative) | 5 | 15 | 22 |
-| [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 4 | 13 | 18 |
+| [Proposition relative](#proposition-relative) | 5 | 17 | 25 |
+| [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 4 | 14 | 19 |
 | [Adjectif prédicatif](#adjectif-predicatif) | 3 | 11 | 11 |
 | [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 10 | 10 |
 | [Génitif possessif : *eius*, *illius*](#genitif-possessif-eius-illius) | 4 | 10 | 11 |
@@ -40,14 +40,14 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 15 | 25 |
 | [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 23 | 30 |
 | [Double accusatif](#double-accusatif) | 9 | 16 | 26 |
-| [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 13 | 19 |
+| [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 15 | 21 |
 | [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 17 | 38 |
 | [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 26 | 35 |
 | [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 17 | 30 |
 | [Supin](#supin) | 5 | 9 | 17 |
 | [Adverbes focalisants](#adverbes-focalisants) | 5 | 17 | 32 |
 | [Lemmes et traits morphologiques](#lemmes-et-traits-morphologiques) | 9 | 27 | 35 |
-| [Propositions compléments de nom et d'adjectif](#propositions-complements-de-nom-et-dadjectif) | 5 | 11 | 13 |
+| [Propositions compléments de nom et d'adjectif](#propositions-complements-de-nom-et-dadjectif) | 5 | 12 | 14 |
 | [Souhaits, injonctions et voix moyenne](#souhaits-injonctions-et-voix-moyenne) | 7 | 16 | 20 |
 | [Ordre des mots, hyperbate et tmèse](#ordre-des-mots-hyperbate-et-tmese) | 6 | 12 | 15 |
 | [Lemmatisation · Adjectifs et participes](#lemmatisation-adjectifs-et-participes) | 8 | 18 | 20 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **775** | **1501** |
+| **Total** | **395** | **779** | **1512** |
 
-Les phrases comptent les 770 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 774 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -399,6 +399,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cop-02b` *sunt qui dicant*
     - *sunt* : racine, `AUX`
     - *sunt qui dicant : sum existentiel, relative sans antécédent sujet*
+- `rel-02e` *hoc est quod uolo*
+    - *est* : racine, `AUX`
+    - *relative autonome attribut de sum : sum tête, la relative xcomp:relcl*
 
 #### COP-3
 
@@ -559,6 +562,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *Romulum* : tête *condidisse*, `nsubj`
     - *condidisse* : tête *traditur*, `csubj:pass`
     - *infinitive sujet d'un verbe passif : csubj:pass*
+- `aci-03c` *iubet abire*
+    - *abire* : tête *iubet*, `ccomp`
+    - *iubeo sans accusatif : infinitive ccomp*
+- `qq-03d` *illud scio, te errare*
+    - *te* : tête *errare*, `nsubj`
+    - *illud… te errare : l'infinitive développe illud, acl de illud*
 
 #### ACI-2
 
@@ -580,6 +589,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [ACI-3](phaenomena/accusativus-cum-infinitivo.md#regle) : Verbes d'ordre et de permission.
 
+- `aci-02c` *uolo abire*
+    - *abire* : tête *uolo*, `xcomp`
+    - *uolo sans accusatif : xcomp*
 - `aci-03a` *iubet eos castra munire*
     - *eos* : tête *iubet*, `obj`
     - *munire* : tête *iubet*, `xcomp`
@@ -598,7 +610,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `aci-03e` *patior te abire*
     - *te* : tête *abire*, `nsubj`
     - *abire* : tête *patior*, `ccomp`
-    - *patior : toujours une infinitive ccomp*
+    - *patior + accusatif : infinitive ccomp*
 - `aci-03f` *uolo te uenire*
     - *te* : tête *uenire*, `nsubj`
     - *uenire* : tête *uolo*, `ccomp`
@@ -1233,6 +1245,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `rel-02d` *fio quod es*
     - *quod* : tête *fio*, `xcomp:relcl`
     - *relative autonome attribut d'un verbe copulatif autre que sum : xcomp:relcl*
+- `rel-02e` *hoc est quod uolo*
+    - *uolo* : tête *est*, `xcomp:relcl`
+    - *relative autonome attribut de sum : sum tête, la relative xcomp:relcl*
 - `rel-05b` *audio quae dicis*
     - *dicis* : tête *audio*, `ccomp:relcl`
     - *relative autonome objet à l'indicatif : ccomp:relcl*
@@ -1256,6 +1271,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `rel-02b` *quae mente agitaui audistis*
     - *quae* : tête *agitaui*, `obj`, `PRON`
     - *relative autonome objet : ccomp:relcl*
+- `rel-02e` *hoc est quod uolo*
+    - *quod* : tête *uolo*, `obj`
+    - *relative autonome attribut de sum : sum tête, la relative xcomp:relcl*
 - `rel-03` *diem dicit, qua die conueniant*
     - *qua* : tête *die*, `det`, `DET`
     - *relatif déterminant : DET det sous le lemme qui*
@@ -1277,7 +1295,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### REL-5
 
-[REL-5](phaenomena/relativa.md#regle) : Une interrogative indirecte (*nescio quid dicas*) est `ccomp` (ou `csubj`).
+[REL-5](phaenomena/relativa.md#regle) : Une interrogative indirecte (*nescio quid dicas*) est `ccomp` du verbe qui la régit, `csubj` si elle est sujet et `csubj:pass` après un verbe passif ([INT-5](phaenomena/interrogatio.md#regle)).
 
 - `da-05a` *rogo te quid facias*
     - *facias* : tête *rogo*, `ccomp`
@@ -1285,6 +1303,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `rel-05` *nescio quid dicas*
     - *dicas* : tête *nescio*, `ccomp`
     - *interrogative indirecte : ccomp, pas de :relcl*
+- `rel-05c` *quaestionem habeo utrum ueniat*
+    - *ueniat* : tête *quaestionem*, `acl`
+    - *interrogative indirecte complément d'un nom : acl*
 - `int-05d` *scio ubi sit*
     - *sit* : tête *scio*, `ccomp`
     - *l'adverbe interrogatif garde sa fonction : pas de mark*
@@ -1320,6 +1341,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `ut-01f` *efficit ut non timeam*
     - *timeam* : tête *efficit*, `ccomp`
     - *ut non : ccomp, non nie le verbe de la complétive*
+- `qq-03c` *id ago ut ueniat*
+    - *ueniat* : tête *id*, `acl`
+    - *id… ut : la proposition en ut développe id, acl de id*
 
 #### UT-2
 
@@ -3626,6 +3650,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *hoc* : tête *leue*, `nsubj`
     - *nocens* : tête *hoc*, `acl`
     - *hoc… quod : hoc garde sa fonction, la proposition acl de hoc*
+- `qq-03c` *id ago ut ueniat*
+    - *ueniat* : tête *id*, `acl`
+    - *id… ut : la proposition en ut développe id, acl de id*
+- `qq-03d` *illud scio, te errare*
+    - *errare* : tête *illud*, `acl`
+    - *illud… te errare : l'infinitive développe illud, acl de illud*
 
 #### QQ-4
 
@@ -4364,6 +4394,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [CN-1](phaenomena/complementa.md#regle) : Une proposition qui complète un nom est `acl` de ce nom, quel que soit son type.
 
+- `rel-05c` *quaestionem habeo utrum ueniat*
+    - *ueniat* : tête *quaestionem*, `acl`
+    - *interrogative indirecte complément d'un nom : acl*
 - `ut-03` *spem habebat ut hostes cederent*
     - *cederent* : tête *spem*, `acl`
     - *proposition en ut complément d'un nom : acl*

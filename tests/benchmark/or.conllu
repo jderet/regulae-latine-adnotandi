@@ -563,10 +563,10 @@
 
 # sent_id = aci-02c
 # text = uolo abire
-# regles = ACI-2, LG-2
+# regles = ACI-2, LG-2, ACI-3
 # note = uolo sans accusatif : xcomp
 1	uolo	volo	VERB	_	_	0	root	_	Proba=LG-2:L
-2	abire	abeo	VERB	_	VerbForm=Inf	1	xcomp	_	Proba=ACI-2
+2	abire	abeo	VERB	_	VerbForm=Inf	1	xcomp	_	Proba=ACI-2,ACI-3
 
 # sent_id = aci-03a
 # text = iubet eos castra munire
@@ -588,11 +588,11 @@
 
 # sent_id = aci-03c
 # text = iubet abire
-# regles = ACI-3
+# regles = ACI-3, ACI-1
 # paire = aci-3
 # note = iubeo sans accusatif : infinitive ccomp
 1	iubet	jubeo	VERB	_	_	0	root	_	_
-2	abire	abeo	VERB	_	VerbForm=Inf	1	ccomp	_	Proba=ACI-3
+2	abire	abeo	VERB	_	VerbForm=Inf	1	ccomp	_	Proba=ACI-3,ACI-1
 
 # sent_id = aci-03d
 # text = hostes cogit cedere
@@ -605,7 +605,7 @@
 # sent_id = aci-03e
 # text = patior te abire
 # regles = ACI-3
-# note = patior : toujours une infinitive ccomp
+# note = patior + accusatif : infinitive ccomp
 1	patior	patior	VERB	_	_	0	root	_	_
 2	te	tu	PRON	_	_	3	nsubj	_	Proba=ACI-3
 3	abire	abeo	VERB	_	VerbForm=Inf	1	ccomp	_	Proba=ACI-3
@@ -1345,6 +1345,15 @@
 2	quod	qui	PRON	_	_	1	xcomp:relcl	_	Proba=REL-2
 3	es	sum	AUX	_	_	2	cop	_	_
 
+# sent_id = rel-02e
+# text = hoc est quod uolo
+# regles = REL-2, COP-2, REL-3
+# note = relative autonome attribut de sum : sum tête, la relative xcomp:relcl
+1	hoc	hic	DET	_	_	2	nsubj	_	_
+2	est	sum	AUX	_	_	0	root	_	Proba=COP-2:HDU
+3	quod	qui	PRON	_	_	4	obj	_	Proba=REL-3
+4	uolo	volo	VERB	_	_	2	xcomp:relcl	_	Proba=REL-2
+
 # sent_id = rel-03
 # text = diem dicit, qua die conueniant
 # regles = REL-3, DET-3, EX-6, LT-2, REL-1
@@ -1374,6 +1383,15 @@
 1	nescio	nescio	VERB	_	_	0	root	_	_
 2	quid	quis	PRON	_	_	3	obj	_	Proba=INT-1,DET-3:UL
 3	dicas	dico	VERB	_	Mood=Sub	1	ccomp	_	Proba=REL-5
+
+# sent_id = rel-05c
+# text = quaestionem habeo utrum ueniat
+# regles = REL-5, CN-1
+# note = interrogative indirecte complément d'un nom : acl
+1	quaestionem	quaestio	NOUN	_	_	2	obj	_	_
+2	habeo	habeo	VERB	_	_	0	root	_	_
+3	utrum	utrum	PART	_	_	4	mark	_	_
+4	ueniat	venio	VERB	_	Mood=Sub	1	acl	_	Proba=REL-5,CN-1
 
 # sent_id = rel-05b
 # text = audio quae dicis
@@ -3690,6 +3708,25 @@
 4	quod	quod	SCONJ	_	_	6	mark	_	_
 5	sum	sum	AUX	_	_	6	cop	_	_
 6	nocens	nocens	ADJ	_	_	1	acl	_	Proba=QQ-3
+
+# sent_id = qq-03c
+# text = id ago ut ueniat
+# regles = QQ-3, UT-1
+# note = id… ut : la proposition en ut développe id, acl de id
+1	id	is	DET	_	_	2	obj	_	_
+2	ago	ago	VERB	_	_	0	root	_	_
+3	ut	ut	SCONJ	_	_	4	mark	_	_
+4	ueniat	venio	VERB	_	Mood=Sub	1	acl	_	Proba=QQ-3,UT-1
+
+# sent_id = qq-03d
+# text = illud scio, te errare
+# regles = QQ-3, ACI-1
+# note = illud… te errare : l'infinitive développe illud, acl de illud
+1	illud	ille	DET	_	_	2	obj	_	_
+2	scio	scio	VERB	_	_	0	root	_	_
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	te	tu	PRON	_	_	5	nsubj	_	Proba=ACI-1
+5	errare	erro	VERB	_	VerbForm=Inf	1	acl	_	Proba=QQ-3
 
 # sent_id = qq-04a
 # text = laudo te quod uenisti

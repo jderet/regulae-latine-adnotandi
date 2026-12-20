@@ -1037,6 +1037,13 @@
 2	quod	_	_	_	_	_	_	_	_
 3	es	_	_	_	_	_	_	_	_
 
+# sent_id = rel-02e
+# text = hoc est quod uolo
+1	hoc	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+3	quod	_	_	_	_	_	_	_	_
+4	uolo	_	_	_	_	_	_	_	_
+
 # sent_id = rel-03
 # text = diem dicit, qua die conueniant
 1	diem	_	_	_	_	_	_	_	_
@@ -1059,6 +1066,13 @@
 1	nescio	_	_	_	_	_	_	_	_
 2	quid	_	_	_	_	_	_	_	_
 3	dicas	_	_	_	_	_	_	_	_
+
+# sent_id = rel-05c
+# text = quaestionem habeo utrum ueniat
+1	quaestionem	_	_	_	_	_	_	_	_
+2	habeo	_	_	_	_	_	_	_	_
+3	utrum	_	_	_	_	_	_	_	_
+4	ueniat	_	_	_	_	_	_	_	_
 
 # sent_id = rel-05b
 # text = audio quae dicis
@@ -2827,6 +2841,21 @@
 4	quod	_	_	_	_	_	_	_	_
 5	sum	_	_	_	_	_	_	_	_
 6	nocens	_	_	_	_	_	_	_	_
+
+# sent_id = qq-03c
+# text = id ago ut ueniat
+1	id	_	_	_	_	_	_	_	_
+2	ago	_	_	_	_	_	_	_	_
+3	ut	_	_	_	_	_	_	_	_
+4	ueniat	_	_	_	_	_	_	_	_
+
+# sent_id = qq-03d
+# text = illud scio, te errare
+1	illud	_	_	_	_	_	_	_	_
+2	scio	_	_	_	_	_	_	_	_
+3	,	_	_	_	_	_	_	_	_
+4	te	_	_	_	_	_	_	_	_
+5	errare	_	_	_	_	_	_	_	_
 
 # sent_id = qq-04a
 # text = laudo te quod uenisti

@@ -25,7 +25,7 @@
 
     A possessive dative that is not the predicate is `obl` of the predicate ([OBQ-3](obliqui.md#rule)). A candidate that depends on another one is not the predicate: a genitive or ablative complementing a noun (*uir magni ingenii est*: *uir* is the head), a dative required by an adjective. Between an agreeing adjective (or adjectival participle) and noun, the adjective is the predicate. Between two nouns in the nominative, the subject is the definite one (proper name, pronoun, noun with a determiner); failing that, the first of the two is the predicate (as in [SV](sine-verbo.md#rule), test 2).
 
-    **COP-2.** *sum* is the head (still `AUX`) only when it has no predicate at all. This is the existential use: *fuit olim senex*, *est deus*, *sunt qui dicant*. A time adjunct (*olim*) does not count as a predicate.
+    **COP-2.** *sum* is the head (still `AUX`) only when it has no predicate at all. This is the existential use: *fuit olim senex*, *est deus*, *sunt qui dicant*. A time adjunct (*olim*) does not count as a predicate. *sum* is also the head when its subject complement is a relative clause without an antecedent (*hoc est quod uolo*): the relative depends on it as `xcomp:relcl` ([REL-2](relativa.md#rule)).
 
     **COP-3.** Auxiliary *sum*. It is `aux:pass` in the perfect passive (*laudatus est*) and in the obligative periphrasis (*delenda est*). It is `aux` in the perfect of deponents (*locutus est*) and in the periphrastic future (*facturus est*). The verb form is the head. COP-3 overrides COP-1: when *sum* is an auxiliary, a place expression, an ablative or a dative depends on the verb form and is not a predicate (*Romae occisus est*: *occisus* is the head, *Romae* depends on *occisus*).
 

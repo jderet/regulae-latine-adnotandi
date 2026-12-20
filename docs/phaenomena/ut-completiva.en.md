@@ -5,7 +5,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **UT-1.** A clause in *ut*, *ne*, *ut non* or *quominus* with the subjunctive is `ccomp` of the verb whose argument it is, or `csubj` if it is the subject, and `csubj:pass` if it is the subject of a passive verb (*imperatum est ut*, *persuasum est ut*). *ut* / *ne* is `SCONJ` `mark`. This applies to verbs of:
+    **UT-1.** A clause in *ut*, *ne*, *ut non* or *quominus* with the subjunctive is `ccomp` of the verb whose argument it is, or `csubj` if it is the subject, and `csubj:pass` if it is the subject of a passive verb (*imperatum est ut*, *persuasum est ut*). *ut* / *ne* is `SCONJ` `mark`. If a pronoun announces it (*id ago ut…*), it depends on that pronoun as `acl` ([QQ-3](quod-quin.md#rule)). This applies to verbs of:
 
     - asking, ordering, advising and striving (*rogo*, *oro*, *impero*, *hortor*, *curo*, *operam do*, *decerno*);
     - fearing (*timeo ne*, *uereor ut*);

@@ -153,9 +153,11 @@ rel-02a	qui bene amat bene castigat
 rel-02b	quae mente agitaui audistis
 rel-02c	ibo quo uoles
 rel-02d	fio quod es
+rel-02e	hoc est quod uolo
 rel-03	diem dicit, qua die conueniant
 rel-04	quem cum uidisset, fugit
 rel-05	nescio quid dicas
+rel-05c	quaestionem habeo utrum ueniat
 rel-05b	audio quae dicis
 ut-01a	timeo ne ueniat
 ut-01b	accidit ut Caesar abesset
@@ -425,6 +427,8 @@ qq-01b	scio quia filius uenit
 qq-02a	accedit quod Caesar abest
 qq-02b	dicitur quod uenit
 qq-03	hoc leue est quod sum nocens
+qq-03c	id ago ut ueniat
+qq-03d	illud scio, te errare
 qq-04a	laudo te quod uenisti
 qq-04b	quod scribis, gaudeo
 qq-05a	non dubito quin ueniat

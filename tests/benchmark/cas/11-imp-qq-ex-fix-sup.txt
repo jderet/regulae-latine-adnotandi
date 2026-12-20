@@ -121,6 +121,21 @@ quod quod SCONJ 6 mark
 sum sum AUX 6 cop
 nocens nocens ADJ 1 acl @QQ-3
 
+§ qq-03c QQ-3 UT-1
+# note = id… ut : la proposition en ut développe id, acl de id
+id is DET 2 obj
+ago ago VERB 0 root
+ut ut SCONJ 4 mark
+ueniat venio VERB 1 acl Mood=Sub @QQ-3 @UT-1
+
+§ qq-03d QQ-3 ACI-1
+# note = illud… te errare : l'infinitive développe illud, acl de illud
+illud ille DET 2 obj
+scio scio VERB 0 root
+, , PUNCT 5 punct
+te tu PRON 5 nsubj @ACI-1
+errare erro VERB 1 acl VerbForm=Inf @QQ-3
+
 § qq-04a QQ-4
 # note = quod causal : advcl
 laudo laudo VERB 0 root

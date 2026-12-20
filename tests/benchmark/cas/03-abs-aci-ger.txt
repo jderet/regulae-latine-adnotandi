@@ -120,7 +120,7 @@ incipit incipio VERB 0 root
 § aci-02c ACI-2
 # note = uolo sans accusatif : xcomp
 uolo volo VERB 0 root @LG-2:L
-abire abeo VERB 1 xcomp VerbForm=Inf @ACI-2
+abire abeo VERB 1 xcomp VerbForm=Inf @ACI-2 @ACI-3
 
 § aci-03a ACI-3
 # note = iubeo + accusatif + infinitif actif : obj + xcomp
@@ -140,7 +140,7 @@ iubet jubeo VERB 0 root
 # paire = aci-3
 # note = iubeo sans accusatif : infinitive ccomp
 iubet jubeo VERB 0 root
-abire abeo VERB 1 ccomp VerbForm=Inf @ACI-3
+abire abeo VERB 1 ccomp VerbForm=Inf @ACI-3 @ACI-1
 
 § aci-03d ACI-3
 # note = cogo : toujours obj + xcomp
@@ -149,7 +149,7 @@ cogit cogo VERB 0 root
 cedere cedo VERB 2 xcomp VerbForm=Inf @ACI-3
 
 § aci-03e ACI-3
-# note = patior : toujours une infinitive ccomp
+# note = patior + accusatif : infinitive ccomp
 patior patior VERB 0 root
 te tu PRON 3 nsubj @ACI-3
 abire abeo VERB 1 ccomp VerbForm=Inf @ACI-3

@@ -25,7 +25,7 @@
 
     Un datif de possession qui n'est pas prédicat est `obl` du prédicat ([OBQ-3](obliqui.md#regle)). Un candidat qui dépend d'un autre n'est pas prédicat : génitif ou ablatif complément d'un nom (*uir magni ingenii est* : *uir* tête), datif exigé par un adjectif. Entre un adjectif (ou un participe adjectival) et un nom accordés, l'adjectif est le prédicat. Entre deux noms au nominatif, le sujet est celui qui est défini (nom propre, pronom, nom accompagné d'un déterminant) ; à défaut, le premier des deux est le prédicat (comme en [SV](sine-verbo.md#regle), test 2).
 
-    **COP-2.** *sum* n'est tête (toujours `AUX`) que s'il n'a aucun prédicat : emploi existentiel (*fuit olim senex*, *est deus*, *sunt qui dicant*). Un circonstant de temps (*olim*) ne compte pas comme prédicat.
+    **COP-2.** *sum* n'est tête (toujours `AUX`) que s'il n'a aucun prédicat : emploi existentiel (*fuit olim senex*, *est deus*, *sunt qui dicant*). Un circonstant de temps (*olim*) ne compte pas comme prédicat. *sum* est aussi tête quand son attribut est une relative sans antécédent (*hoc est quod uolo*) : la relative en dépend en `xcomp:relcl` ([REL-2](relativa.md#regle)).
 
     **COP-3.** *sum* auxiliaire. Il est `aux:pass` au parfait passif (*laudatus est*) et dans la périphrase obligative (*delenda est*). Il est `aux` au parfait des déponents (*locutus est*) et au futur périphrastique (*facturus est*). La forme verbale est la tête. COP-3 l'emporte sur COP-1 : quand *sum* est auxiliaire, un lieu, un ablatif ou un datif dépend de la forme verbale et n'est pas prédicat (*Romae occisus est* : *occisus* tête, *Romae* dépendant d'*occisus*).
 

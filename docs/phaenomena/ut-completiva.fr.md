@@ -5,7 +5,7 @@
 ## Règle
 
 !!! abstract "Norme"
-    **UT-1.** Une proposition en *ut*, *ne*, *ut non* ou *quominus* au subjonctif est `ccomp` du verbe dont elle est l'argument, ou `csubj` si elle est sujet, et `csubj:pass` si elle est sujet d'un verbe passif (*imperatum est ut*, *persuasum est ut*). *ut* / *ne* est `SCONJ` `mark`. Cela vaut pour les verbes de :
+    **UT-1.** Une proposition en *ut*, *ne*, *ut non* ou *quominus* au subjonctif est `ccomp` du verbe dont elle est l'argument, ou `csubj` si elle est sujet, et `csubj:pass` si elle est sujet d'un verbe passif (*imperatum est ut*, *persuasum est ut*). *ut* / *ne* est `SCONJ` `mark`. Si un pronom l'annonce (*id ago ut…*), elle dépend du pronom en `acl` ([QQ-3](quod-quin.md#regle)). Cela vaut pour les verbes de :
 
     - demande, ordre, conseil, effort (*rogo*, *oro*, *impero*, *hortor*, *curo*, *operam do*, *decerno*) ;
     - crainte (*timeo ne*, *uereor ut*) ;

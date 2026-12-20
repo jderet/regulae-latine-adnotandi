@@ -18,7 +18,7 @@ UD attaches an argument clause as `ccomp` or `csubj`, and a clause that explains
 
     **QQ-2.** A *quod* clause that is the subject is `csubj`: *accedit quod*, *fit quod*, *bene accidit quod*, *apparet quod*, *constat quod*. After a passive verb (*dicitur quod*, *non dicitur quod*), it is `csubj:pass`.
 
-    **QQ-3.** A *quod* clause that develops a preparatory pronoun or a noun of fact (*hoc… quod*, *illud… quod*, *ex eo quod*, *in hoc quod*, *ea res quod*) depends on that pronoun or noun as `acl`. The pronoun keeps its function: `nsubj`, `obj`, `obl`…
+    **QQ-3.** A *quod* clause that develops a preparatory pronoun or a noun of fact (*hoc… quod*, *illud… quod*, *ex eo quod*, *in hoc quod*, *ea res quod*) depends on that pronoun or noun as `acl`. The pronoun keeps its function: `nsubj`, `obj`, `obl`… The same holds for an *ut* or *ne* clause or an infinitive clause that develops a preparatory pronoun (*hoc utile est, ut…*, *id ago ut…*, *illud scio, te errare*): it depends on the pronoun as `acl`, not on the verb as `ccomp` or `csubj` ([UT-1](ut-completiva.md#rule), [ACI-1](accusativus-cum-infinitivo.md#rule)).
 
     So in *hoc leue est quod sum nocens*, *hoc* is `nsubj` of *leue*, and the clause is `acl` of *hoc*. This also applies to the compound subordinators of [CIR-5](circumstantiales.md#rule).
 

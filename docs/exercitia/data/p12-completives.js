@@ -27,7 +27,7 @@ L'**accusatif est le sujet de l'infinitif** : \`nsubj\`, ou \`nsubj:pass\` si l'
     {
       titre: 'xcomp : infinitif sans sujet propre',
       lecon: `- Un infinitif dont le sujet est **celui du verbe principal** (*possum*, *uolo* sans accusatif, *incipio*, *debeo*, *statuo*) est \`xcomp\` (ACI-2).
-- **Verbes d'ordre** (ACI-3) : *cogo*, *prohibeo*, *doceo* → toujours \`obj\` + \`xcomp\` ; *iubeo*, *ueto*, *sino* → \`obj\` + \`xcomp\` si l'infinitif est actif, infinitive \`ccomp\` s'il est passif ou sans accusatif ; *uolo*, *cupio*, *patior*, *impero* → toujours infinitive \`ccomp\`. **Test** : le verbe a-t-il un sens avec l'accusatif seul (*cogo te*) ? Alors \`obj\` + \`xcomp\`.
+- **Verbes d'ordre** (ACI-3) : *cogo*, *prohibeo*, *doceo* → toujours \`obj\` + \`xcomp\` ; *iubeo*, *ueto*, *sino* → \`obj\` + \`xcomp\` si l'infinitif est actif, infinitive \`ccomp\` s'il est passif ou sans accusatif ; *uolo*, *cupio*, *patior*, *impero* + accusatif → infinitive \`ccomp\` (sans accusatif et avec le même sujet : \`xcomp\`, ACI-2). **Test** : le verbe a-t-il un sens avec l'accusatif seul (*cogo te*) ? Alors \`obj\` + \`xcomp\`.
 - **Nominatif + infinitif** (*dicitur uenisse*, *uidetur fecisse*) : le nominatif est sujet du verbe principal (\`nsubj:pass\` de *dicitur*, \`nsubj\` de *uidetur*), et l'infinitif est \`xcomp\` (ACI-4).`,
       ex: [
         { s: 'Marcus Marcus PROPN 3 nsubj; ire eo VERB 3 xcomp; potest possum VERB 0 root', fr: 'Marcus peut partir.', ask: [['rel', 2, ['ccomp', 'obj', 'csubj']], ['upos', 3]], n: { 2: 'Infinitif sans sujet propre, de même sujet que *potest* : `xcomp` (ACI-2).', 3: '*possum* est un verbe plein : `VERB` (COP-4).' }, r: 'ACI-2' },

@@ -12,7 +12,7 @@
     - sujet : `csubj:relcl` (*qui bene amat, bene castigat*) ;
     - objet : `ccomp:relcl` (*quae mente agitaui, audistis*) ;
     - complément circonstanciel : `advcl:relcl` ;
-    - attribut d'un verbe copulatif autre que *sum* ou de l'objet : `xcomp:relcl` (*fio quod es*) ;
+    - attribut d'un verbe copulatif ou de l'objet : `xcomp:relcl` (*fio quod es*). Avec *sum*, la relative attribut n'est pas un prédicat de [COP-1](copula.md#regle) : *sum* est la tête, et la relative en dépend en `xcomp:relcl` (*hoc est quod uolo* ; [COP-2](copula.md#regle)) ;
     - complément d'un nom : `acl:relcl` ;
     - complément d'un adjectif (*dignus qui imperet*) : `ccomp:relcl` ([CN-3](complementa.md#regle)).
 
@@ -20,7 +20,7 @@
 
     **REL-4.** Un relatif de liaison commence une phrase de l'édition (*Quae cum ita sint…*, *Quibus rebus cognitis…*). Sa proposition est la racine de cette phrase, et le relatif garde sa fonction.
 
-    **REL-5.** Une interrogative indirecte (*nescio quid dicas*) est `ccomp` (ou `csubj`). Ce n'est pas une relative.
+    **REL-5.** Une interrogative indirecte (*nescio quid dicas*) est `ccomp` du verbe qui la régit, `csubj` si elle est sujet et `csubj:pass` après un verbe passif ([INT-5](interrogatio.md#regle)). Elle est `acl` si elle complète un nom (*quaestio utrum* : [CN-1](complementa.md#regle)). Ce n'est pas une relative.
 
 **Tests.**
 

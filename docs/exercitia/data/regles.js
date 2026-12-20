@@ -70,7 +70,7 @@ EXERCITIA.regles = {
  },
  "COP-2": {
   "f": "Copule : sum",
-  "t": "*sum* n'est tête (toujours `AUX`) que s'il n'a aucun prédicat : emploi existentiel (*fuit olim senex*, *est deus*, *sunt qui dicant*). Un circonstant de temps (*olim*) ne compte pas comme prédicat."
+  "t": "*sum* n'est tête (toujours `AUX`) que s'il n'a aucun prédicat : emploi existentiel (*fuit olim senex*, *est deus*, *sunt qui dicant*). Un circonstant de temps (*olim*) ne compte pas comme prédicat. *sum* est aussi tête quand son attribut est une relative sans antécédent (*hoc est quod uolo*) : la relative en dépend en `xcomp:relcl` (REL-2)."
  },
  "COP-3": {
   "f": "Copule : sum",
@@ -102,7 +102,7 @@ EXERCITIA.regles = {
  },
  "ACI-1": {
   "f": "Proposition infinitive",
-  "t": "La proposition infinitive (accusatif + infinitif) a pour tête l'infinitif. Celui-ci dépend du verbe principal en `ccomp` si la proposition est objet, en `csubj` si elle est sujet (*necesse est*, *oportet*, *constat*), et en `csubj:pass` si elle est sujet d'un verbe passif (*traditur*, *dicitur*, *creditur*), comme en IMP-5. L'accusatif est le sujet de l'infinitif : `nsubj`, ou `nsubj:pass` si l'infinitif est passif."
+  "t": "La proposition infinitive (accusatif + infinitif) a pour tête l'infinitif. Celui-ci dépend du verbe principal en `ccomp` si la proposition est objet, en `csubj` si elle est sujet (*necesse est*, *oportet*, *constat*), et en `csubj:pass` si elle est sujet d'un verbe passif (*traditur*, *dicitur*, *creditur*), comme en IMP-5. L'accusatif est le sujet de l'infinitif : `nsubj`, ou `nsubj:pass` si l'infinitif est passif. Cela vaut aussi sans accusatif exprimé, quand le sujet de l'infinitif n'est pas celui du verbe principal : sujet laissé au contexte (*iubet abire*, ACI-3) ou infinitif sans sujet (*spero fore ut uincas*, UT-4). Si le sujet est celui du verbe principal, ACI-2 s'applique. Si un pronom annonce l'infinitive (*illud scio, te errare*), elle dépend de ce pronom en `acl` (QQ-3)."
  },
  "ACI-2": {
   "f": "Proposition infinitive",
@@ -176,6 +176,10 @@ EXERCITIA.regles = {
   "f": "Coordination par -que",
   "t": "Un argument partagé par des prédicats coordonnés est noté dans la couche enrichie (colonne `DEPS`). Cela concerne `nsubj`, `nsubj:pass`, `csubj`, `obj`, `ccomp`, `xcomp` et `obl:arg`. L'arbre de base reste celui de CO-4. Dans `DEPS`, l'argument reçoit sa relation à chacun des conjoints qui le partagent (*bellum indixit aut intulit* : *bellum* a `obj` vers *indixit* et `obj` vers *intulit*). Un dépendant sans cette propagation est propre au premier conjoint. Dans une phrase où l'on propage, la colonne `DEPS` de chaque mot reprend sa tête et sa relation de base (`HEAD:DEPREL`), et les relations propagées s'y ajoutent. Dans les autres phrases, `DEPS` vaut `_`. Si le partage dépend de l'interprétation (*accepit panem et benedixit* : bénir le pain, ou bénir Dieu), c'est une ambiguïté du texte (AMB-1 à AMB-7). L'arbre de référence suit la lecture que choisit GEN-3, et à défaut ne propage pas. L'autre lecture est un arbre alternatif qui ne diffère de la référence que par la colonne `DEPS`. L'argument partagé porte `Doubt=Yes` dans les deux arbres. Les circonstants (`obl`, `advmod`, `advcl`) ne sont pas propagés."
  },
+ "CO-10": {
+  "f": "Coordination par -que",
+  "t": "Les conjoints n'ont pas à être de même catégorie. Il suffit qu'ils aient la même fonction au même niveau : adverbe et nom (*recte atque ordine*), groupe prépositionnel et adverbe (*ex animo ac uere*), adverbe et proposition (*nunc et dum nocte premuntur*), nom et proposition (*consanguinitate et quod…*). Chaque conjoint garde sa catégorie et ses dépendants (`case`, `mark`), et le second est `conj` du premier (CO-1). Une préposition employée sans régime après un groupe prépositionnel (*in urbe et extra*) est un adverbe (PRE-4), `conj` du nom. En revanche, deux mots juxtaposés à des niveaux différents (*ibi tum*, *multi ciues boni*) ne sont pas coordonnés : chacun dépend de sa tête."
+ },
  "SV-1": {
   "f": "Proposition sans verbe",
   "t": "Une proposition sans verbe ni copule s'analyse comme si *sum* était écrit, et la règle COP-1 en désigne la tête. Le prédicat est tête, quelle que soit sa forme : nominatif, génitif, datif, ablatif, groupe prépositionnel ou adverbe (*hic Suebiae finis* : *hic* tête, *finis* `nsubj`). Aucun nœud vide n'est ajouté."
@@ -204,13 +208,17 @@ EXERCITIA.regles = {
   "f": "Ellipse du verbe",
   "t": "Si le verbe absent est *sum*, on applique la règle de la proposition sans verbe (SV-1), et non ELL-1."
  },
+ "ELL-5": {
+  "f": "Ellipse du verbe",
+  "t": "Génitif d'un nom de divinité sans nom tête (*ad Dianae*, *a Vestae*, « au temple de ») : on ne restitue pas *aedem* (GEN-7). Le génitif est la tête du groupe et garde `Case=Gen`. Il prend la relation qu'aurait le nom absent (`obl:lmod` pour un lieu, LT-1), et la préposition est son `case`."
+ },
  "OBQ-1": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
   "t": "Seul l'objet à l'accusatif est `obj`. Un complément exigé par le verbe à un autre cas est `obl:arg`, qu'il soit à l'ablatif (*utor*, *fruor*, *potior*, *careo*, *egeo*, *abundo*), au génitif (*obliuiscor*, *memini*, *misereor*) ou au datif (*parco*, *noceo*, *impero*, *pareo*, *faueo*, *studeo*, *credo*, et les composés : *praesum*, *insto*)."
  },
  "OBQ-2": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
-  "t": "Le datif du destinataire des verbes à trois places (*do*, *dico*, *mitto*, *promitto*, *ostendo*) est `obl:arg`. `iobj` n'est pas employé en latin."
+  "t": "Le datif du destinataire des verbes à trois places (*do*, *dico*, *mitto*, *promitto*, *ostendo*, *affero*) est `obl:arg`. Il le reste quand le verbe sert de verbe support (*magnum nobis attulit dolorem*, *spem alicui dare*) : le datif est le troisième argument du verbe, et non un datif libre. `iobj` n'est pas employé en latin."
  },
  "OBQ-3": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
@@ -223,6 +231,14 @@ EXERCITIA.regles = {
  "OBQ-5": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
   "t": "Le prix et la valeur (*magni aestimo*, *uendo decem denariis*) sont `obl:arg` des verbes d'estimation, de prix et d'achat."
+ },
+ "OBQ-6": {
+  "f": "Compléments régis à l'ablatif, au génitif et au datif",
+  "t": "Un groupe prépositionnel exigé par le verbe est `obl:arg`, selon le même test qu'OBQ-1. C'est le cas du *cum* associatif des verbes qui supposent deux participants (*coire cum*, *coniurare cum*, *communicare aliquid cum aliquo*), de l'*ab* des verbes de différence (*differre ab*, *dissentire ab*, *abhorrere ab*), et des autres constructions que le Lewis & Short ou Latin-VALLEX donnent au verbe (*pertinere ad*, *temperare a*). Cela vaut aussi pour un lieu figuré exigé (*pertinere ad*). Un lieu au sens propre, même exigé, reste `obl:lmod` (LT-5)."
+ },
+ "OBQ-7": {
+  "f": "Compléments régis à l'ablatif, au génitif et au datif",
+  "t": "L'accusatif d'un verbe intransitif employé transitivement est `obj`. C'est le cas de l'objet interne, de même racine que le verbe ou de même sens (*turbas turbare*, *fraudem frausus sit*, *uitam uiuere*), et de l'emploi étendu d'un verbe intransitif (*flere aliquem*). L'accusatif de durée relève de LT-2, et le neutre adverbial de DA-9."
  },
  "PTC-1": {
   "f": "Participe",
@@ -262,11 +278,11 @@ EXERCITIA.regles = {
  },
  "REL-5": {
   "f": "Proposition relative",
-  "t": "Une interrogative indirecte (*nescio quid dicas*) est `ccomp` (ou `csubj`). Ce n'est pas une relative."
+  "t": "Une interrogative indirecte (*nescio quid dicas*) est `ccomp` du verbe qui la régit, `csubj` si elle est sujet et `csubj:pass` après un verbe passif (INT-5). Elle est `acl` si elle complète un nom (*quaestio utrum* : CN-1). Ce n'est pas une relative."
  },
  "UT-1": {
   "f": "Complétive en ut et ne",
-  "t": "Une proposition en *ut*, *ne*, *ut non* ou *quominus* au subjonctif est `ccomp` du verbe dont elle est l'argument, ou `csubj` si elle est sujet, et `csubj:pass` si elle est sujet d'un verbe passif (*imperatum est ut*, *persuasum est ut*). *ut* / *ne* est `SCONJ` `mark`. Cela vaut pour les verbes de :"
+  "t": "Une proposition en *ut*, *ne*, *ut non* ou *quominus* au subjonctif est `ccomp` du verbe dont elle est l'argument, ou `csubj` si elle est sujet, et `csubj:pass` si elle est sujet d'un verbe passif (*imperatum est ut*, *persuasum est ut*). *ut* / *ne* est `SCONJ` `mark`. Si un pronom l'annonce (*id ago ut…*), elle dépend du pronom en `acl` (QQ-3). Cela vaut pour les verbes de :"
  },
  "UT-2": {
   "f": "Complétive en ut et ne",
@@ -275,6 +291,10 @@ EXERCITIA.regles = {
  "UT-3": {
   "f": "Complétive en ut et ne",
   "t": "Une proposition en *ut* qui complète un nom (*spes ut…*, *consilium ne…*) est `acl`."
+ },
+ "UT-4": {
+  "f": "Complétive en ut et ne",
+  "t": "*fore ut* et *futurum esse ut* + subjonctif, qui remplacent l'infinitif futur : *fore* ou *futurum* (lemme *sum*, `AUX`) est la tête, comme *sum* existentiel (COP-2), et la proposition en *ut* est son `csubj` (IMP-1). *esse* est `aux` de *futurum* (COP-3). L'ensemble prend la relation de l'infinitive : `ccomp` de *spero*, *puto* (ACI-1)."
  },
  "PRD-1": {
   "f": "Adjectif prédicatif",
@@ -332,9 +352,13 @@ EXERCITIA.regles = {
   "f": "Complément d'agent",
   "t": "L'origine après *natus*, *ortus* ou *genitus* (*Ioue natus*, *ab Hercule ortus*) est `obl`. L'éloignement ou la séparation en *a/ab* sous un passif (*a Sarmatis separatur*) est `obl` ou `obl:lmod` (LT-1)."
  },
+ "AG-5": {
+  "f": "Complément d'agent",
+  "t": "*per* + accusatif d'une personne, qui désigne l'intermédiaire par lequel l'action se fait, est `obl`, jamais `obl:agent`, même sous un passif (*per exploratores Caesar certior factus est*, *quod dictum est a Domino per prophetam*). Cela vaut aussi quand le groupe en *per* désigne le responsable de l'action (*factae per Caesarem*). *per* est `case`."
+ },
  "CMP-1": {
   "f": "Comparaison : quam et ablatif de comparaison",
-  "t": "*quam* est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *idem*, *aeque*, *par*, *similis*, *contra*."
+  "t": "*quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *idem*, *aeque*, *par*, *similis*, *contra*."
  },
  "CMP-2": {
   "f": "Comparaison : quam et ablatif de comparaison",
@@ -356,6 +380,10 @@ EXERCITIA.regles = {
   "f": "Comparaison : quam et ablatif de comparaison",
   "t": "La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif. Elle n'est pas `obl:cmp`."
  },
+ "CMP-7": {
+  "f": "Comparaison : quam et ablatif de comparaison",
+  "t": "*quam* qui n'introduit pas de second terme est `ADV` `advmod` du mot qu'il gradue : *quam* + superlatif (*quam maximas copias*, *quam primum*, *quam celerrime*), comme *quam* exclamatif (INT-9). *quamuis* et *quamlibet* « aussi … qu'on voudra » devant un adjectif ou un adverbe (*quamuis multi*) sont aussi `ADV` `advmod`, quand on ne peut pas les remplacer par *quamquam* « bien que » ; sinon ils sont subordonnants (CIR-2). *mirum quam*, *mirum quantum*, *sane quam*, *admodum quam* « extrêmement » sont `fixed` (FIX-2), et `advmod` du mot gradué."
+ },
  "OC-1": {
   "f": "Attribut de l'objet",
   "t": "Avec les verbes qui signifient faire, rendre, élire, désigner, estimer, tenir pour, appeler, l'objet est `obj`. Le second accusatif, qui dit ce qu'est ou ce que devient l'objet, est `xcomp` du verbe. C'est le cas pour *facio*, *efficio*, *reddo*, *creo*, *declaro*, *eligo*, *puto*, *existimo*, *duco*, *iudico*, *habeo*, *appello*, *uoco*, *nomino*, *dico*, *praesto*, *praebeo*. Exemples : *consulem eum creant*, *te felicem puto*, *irritum facitis praeceptum*."
@@ -376,6 +404,14 @@ EXERCITIA.regles = {
   "f": "Attribut de l'objet",
   "t": "Un attribut introduit par *pro* ou *tamquam* (*pro hoste habere*) est encore `xcomp`. *pro* est son `case`."
  },
+ "OC-6": {
+  "f": "Attribut de l'objet",
+  "t": "Un attribut de l'objet qui n'est pas à l'accusatif est aussi `xcomp` du verbe : datif prédicatif (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), génitif (*aliquid sui iuris facere*) ou adverbe (*tepide habere*, *ita habere*). Le datif de la personne (*mihi*, *tibi*) garde sa relation (`obl:arg` ou `obl`, OBQ-2, OBQ-3)."
+ },
+ "OC-7": {
+  "f": "Attribut de l'objet",
+  "t": "*se habere* « être dans tel état, se comporter » + adverbe de manière (*bene se habet*, *res sic se habet*, *parce ac duriter se habere*) n'est pas un attribut de l'objet : l'adverbe est `advmod` du verbe, même s'il est exigé, et *se* est `obj` (IMP-7). OC-6 ne s'applique que si l'adverbe qualifie un objet autre que le sujet (*aliquem tepide habere* « traiter froidement »)."
+ },
  "LT-1": {
   "f": "Lieu et temps",
   "t": "Un complément de lieu au sens propre est `obl:lmod`, avec ou sans préposition : situation (*in Italia*), direction (*in urbem*, *Romam*, *domum*, *rus*), origine (*ex urbe*, *Roma*, *domo*), passage (*per agros*, *ea uia*). Le locatif (*Romae*, *domi*, *ruri*, *humi*) est aussi `obl:lmod`, avec `Case=Loc`."
@@ -390,15 +426,43 @@ EXERCITIA.regles = {
  },
  "LT-4": {
   "f": "Lieu et temps",
-  "t": "Un lieu figuré (*in eo errore*, *ex eo*, « de là » au sens de « par suite ») est `obl`, avec `LocFig=Yes` dans MISC."
+  "t": "Un lieu figuré (*in eo errore*, *ex eo*, « de là » au sens de « par suite ») est `obl`, avec `LocFig=Yes` dans MISC. S'il est exigé par le verbe (*pertinere ad*), il est `obl:arg` (OBQ-6), avec le même trait."
  },
  "LT-5": {
   "f": "Lieu et temps",
-  "t": "Ces sous-types s'appliquent aussi quand le lieu est exigé par le verbe (*eo Romam*, *habito Romae*, *uenio ex urbe*). La direction n'est jamais `obj`, même sans préposition."
+  "t": "Ces sous-types s'appliquent aussi quand le lieu est exigé par le verbe (*eo Romam*, *habito Romae*, *uenio ex urbe*). La direction n'est jamais `obj`, même sans préposition, sauf après un composé de mouvement (LT-7)."
  },
  "LT-6": {
   "f": "Lieu et temps",
   "t": "Un lieu ou un temps prédicat de *sum* est la tête de la proposition (COP-1). Il n'a donc pas de relation `obl`."
+ },
+ "LT-7": {
+  "f": "Lieu et temps",
+  "t": "Un verbe de mouvement composé d'un préverbe qui régit l'accusatif du lieu sans préposition (*adeo*, *aggredior*, *circumeo*, *exeo*, *ineo*, *ingredior*, *obeo*, *praetereo*, *subeo*, *transeo*, *transgredior*) a cet accusatif pour objet, `obj` : *domum adire*, *flumen transire*, *limen exire*. L'accusatif devient en effet le sujet du passif (*flumen transitur*). Si le verbe a aussi un objet déplacé (*milites flumen traducit*), on applique DA-3."
+ },
+ "US-1": {
+  "f": "Emplois des cas et des constructions",
+  "t": "Couche facultative. La clé `Usus` de MISC note l'emploi d'un constituant quand ni la relation UD ni le cas ne permettent de le retrouver. Un corpus peut ne pas la remplir ; s'il la remplit, il suit US-1 à US-5. La valeur se met sur la tête du constituant : le nom ou le pronom d'un groupe nominal, le nom régi d'un groupe prépositionnel (*in urbem* : sur *urbem*), l'adverbe, le prédicat pour la voix (US-5). Jamais sur un mot-outil (`case`, `det`, `amod`, `mark`). Si deux valeurs conviennent également (cause ou motif : *odio*), on n'en met pas."
+ },
+ "US-2": {
+  "f": "Emplois des cas et des constructions",
+  "t": "La valeur est prise dans la liste fermée ci-dessous. Elle nomme la fonction, non le cas : le cas se lit dans `Case`, la préposition dans le `case` de la tête. *Romam*, *in urbem* et *huc* sont tous trois `Usus=Dir` ; *gladio* et *per exploratores* sont `Usus=Instr` (AG-5)."
+ },
+ "US-3": {
+  "f": "Emplois des cas et des constructions",
+  "t": "On ne note rien là où l'arbre suffit : sujet, objet (`obj`), complément d'agent (`obl:agent`), second terme de comparaison (`obl:cmp`), ablatif absolu (`advcl:abs`), apostrophe (`vocative`), proposition. Deux exceptions : l'objet interne, qui est `obj` mais que l'arbre ne distingue pas de l'objet (`Usus=Int`, OBQ-7) ; le génitif, le datif ou l'ablatif attribut, tête de la proposition avec *sum* ou `xcomp` (OC-6), qui reçoit sa valeur (*hoc regis est* : `Usus=Poss`). Les relations admises sont donc `obl`, ses sous-types `obl:arg`, `obl:lmod`, `obl:tmod`, `nmod`, `advmod`, `advmod:lmod`, `advmod:tmod`, `root`, `xcomp`, et, pour un mot qui reprend la fonction d'un autre, `conj`, `appos`, `orphan`, `dislocated`."
+ },
+ "US-4": {
+  "f": "Emplois des cas et des constructions",
+  "t": "La valeur s'accorde avec le reste de l'annotation. Une valeur de lieu (`Loc`, `Dir`, `Src`, `Path`, `ExtL`) n'est jamais sur un `obl:tmod` ou un `advmod:tmod`, ni une valeur de temps (`Temp`, `Dur`, `Intra`) sur un `obl:lmod` ou un `advmod:lmod`. Sans préposition, le cas du nom doit être l'un de ceux que la liste admet pour la valeur (`Resp` : accusatif, ablatif ou génitif ; `Benef` : datif)."
+ },
+ "US-5": {
+  "f": "Emplois des cas et des constructions",
+  "t": "Voix. Un verbe passif (`Voice=Pass`) dont le sujet n'a pas d'agent extérieur reçoit `Usus=Decaus` si aucun agent n'est concevable (*Gallia est omnis diuisa in partes tres*) et `Usus=Autocaus` si le sujet prend part activement au procès (*lauor*, *uertor*, *togam induitur*, DA-8). Le vrai passif, qui admet un agent, ne reçoit rien."
+ },
+ "US-6": {
+  "f": "Emplois des cas et des constructions",
+  "t": "Valeurs fixées par la forme. Dans les configurations suivantes, la valeur est imposée. `scripts/usus.py` les remplit, et le vérificateur refuse toute autre valeur à leur place :"
  },
  "DET-1": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
@@ -516,6 +580,10 @@ EXERCITIA.regles = {
   "f": "Interrogation",
   "t": "Une exclamation (*quam magnus !*, *ut…!*, *qualis artifex pereo !*) se traite comme une question directe : *quam* et *ut* exclamatifs sont `ADV` `advmod` du mot qu'ils modifient, et *qualis* garde sa fonction."
  },
+ "INT-10": {
+  "f": "Interrogation",
+  "t": "Accusatif proleptique (« pseudo-objet ») : un accusatif du verbe principal qui est en même temps le sujet de la proposition objet (*nosti Marcellum quam tardus sit*) est `obj` du verbe principal. La proposition reste `ccomp` (INT-5, UT-1), et on ne lui restitue pas de sujet (GEN-7)."
+ },
  "NEG-1": {
   "f": "Négation",
   "t": "*non*, *haud* et l'adverbe *nē* (prohibitif, et premier élément de *ne… quidem*) sont `PART`, avec le trait `Polarity=Neg`, et dépendent du mot qu'ils nient en `advmod:neg`."
@@ -551,6 +619,10 @@ EXERCITIA.regles = {
  "NEG-9": {
   "f": "Négation",
   "t": "*nolo* est un verbe (`VERB`) : *noli* + infinitif suit la règle des verbes de volonté (infinitif `xcomp`, ACI-2). *caue* + subjonctif sans subordonnant (*caue facias*) : la proposition au subjonctif est `ccomp` de *caue*. *haud scio an* : *haud* nie *scio*, et *an* est `mark` de la question (INT-5)."
+ },
+ "NEG-10": {
+  "f": "Négation",
+  "t": "*minus* employé comme négation atténuée (*minus probari* « ne pas être approuvé ») reste l'adverbe *minus* (lemme *parum*, `ADV`) en `advmod` du mot qu'il modifie, sans `Polarity=Neg` : seuls *non*, *haud* et *ne* adverbe sont `advmod:neg` (NEG-1). Dans *si minus* « sinon », *minus* est le reste promu (NEG-7) : `advcl`, avec *si* pour `mark`. *quominus* relève de UT-1."
  },
  "PAR-1": {
   "f": "Particules et connecteurs",
@@ -594,7 +666,7 @@ EXERCITIA.regles = {
  },
  "PRE-4": {
   "f": "Prépositions",
-  "t": "Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *secundum*, *usque*. On tranche par l'emploi. S'il régit une forme casuelle, il est `ADP` `case`. Sinon il est `ADV`, avec la relation des adverbes :"
+  "t": "Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*. On tranche par l'emploi. S'il régit une forme casuelle, il est `ADP` `case`. Sinon il est `ADV`, avec la relation des adverbes :"
  },
  "PRE-5": {
   "f": "Prépositions",
@@ -639,6 +711,10 @@ EXERCITIA.regles = {
  "NOM-7": {
   "f": "Groupe nominal",
   "t": "Une apposition de proposition, c'est-à-dire un groupe nominal qui juge toute la proposition précédente (*rem non difficilem*, *id quod*), dépend du prédicat de cette proposition en `appos`. Une relative autonome dans ce rôle relève de REL-2."
+ },
+ "NOM-8": {
+  "f": "Groupe nominal",
+  "t": "*partim* est `ADV`, en `advmod` du prédicat de chaque membre (*partim in pompa, partim in acie*). Suivi d'un génitif partitif dont il désigne une partie (*eorum partim … uoluerunt*), il est la tête du groupe (NOM-2) et prend la relation de sa fonction (`nsubj`). Le génitif est son `nmod`."
  },
  "VOC-1": {
   "f": "Vocatif et interjections",
@@ -744,6 +820,10 @@ EXERCITIA.regles = {
   "f": "Verbes impersonnels et réfléchi",
   "t": "Le réfléchi *sui* / *sibi* / *se* est `PRON`, avec `Reflex=Yes`. Il prend toujours la relation de sa fonction : `obj` (*se torquet*), `obl:arg` (*sibi*, datif exigé), `obl` (*secum*, *inter se*), et `nsubj` dans une infinitive (*dixit se uenturum*, ACI-1). Il n'est jamais `expl`, même quand le sens est moyen (*se mouere*, *se recipere*). *inter se* « mutuellement » est `obl`. Le possessif *suus* est `DET` avec `Reflex=Yes` (POS-2)."
  },
+ "IMP-8": {
+  "f": "Verbes impersonnels et réfléchi",
+  "t": "*est* impersonnel (« il est possible, il est permis, c'est un fait que ») + infinitif ou proposition (*scire est*, *est ut*) : *est* est la tête (`AUX`, COP-2), et l'infinitif ou la proposition est son `csubj` (IMP-1). *habet* impersonnel (*bene habet* « c'est bien ») est `VERB` sans sujet. En latin tardif, *habet* « il y a » (et *facit*) prend un accusatif : il est `obj`, sauf s'il est une étendue de lieu ou de temps (`obl:lmod`, `obl:tmod`, LT-5)."
+ },
  "DA-1": {
   "f": "Double accusatif",
   "t": "Avec les verbes d'enseignement et de demande (*doceo*, *edoceo*, *dedoceo*, *rogo*, *interrogo*, *oro*, *posco*, *reposco*, *flagito*, *postulo*, *celo*), la personne est `obj` : c'est l'accusatif qui devient sujet au passif (*doceor*, *rogatus sum*). La chose enseignée, demandée ou cachée est `obl:arg`, qu'elle soit un nom (*sapientiam*, *modium tritici*) ou un pronom neutre (*quicquam*, *hoc*, *id*)."
@@ -768,6 +848,18 @@ EXERCITIA.regles = {
   "f": "Double accusatif",
   "t": "Ce n'est pas un double accusatif quand le second accusatif est l'attribut de l'objet (*eum consulem creant*, *me miserum facis*). Il relève de OC-1 (`xcomp`), et les deux accusatifs deviennent nominatifs au passif."
  },
+ "DA-7": {
+  "f": "Double accusatif",
+  "t": "L'accusatif de relation, qui désigne la partie du corps ou l'aspect concerné, est `obl` du verbe ou de l'adjectif qu'il précise, même auprès d'un participe passif : *tremit artus*, *os umerosque deo similis*, *nuda pedem*. Ce n'est pas un objet."
+ },
+ "DA-8": {
+  "f": "Double accusatif",
+  "t": "Avec un verbe d'habillement au passif autocausatif (*induor*, *exuor*, *cingor*, *accingor*, *amicior*), l'accusatif du vêtement est `obj` : *indutus togam*, *galeam induitur*. Le sujet reste `nsubj:pass` (MOD-5)."
+ },
+ "DA-9": {
+  "f": "Double accusatif",
+  "t": "Un neutre à l'accusatif employé comme circonstant de manière ou de quantité (« accusatif adverbial ») :"
+ },
  "QQ-1": {
   "f": "Complétives en quod et quin",
   "t": "Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que ») et après les verbes de sentiment et d'éloge ou de blâme (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*, *laudo*, *accuso*, *gratulor*)."
@@ -778,7 +870,7 @@ EXERCITIA.regles = {
  },
  "QQ-3": {
   "f": "Complétives en quod et quin",
-  "t": "Une proposition en *quod* qui développe un pronom préparatoire ou un nom de fait (*hoc… quod*, *illud… quod*, *ex eo quod*, *in hoc quod*, *ea res quod*) dépend de ce pronom ou de ce nom en `acl`. Le pronom garde sa fonction : `nsubj`, `obj`, `obl`… Ainsi, dans *hoc leue est quod sum nocens*, *hoc* est `nsubj` de *leue*, et la proposition est `acl` de *hoc*. Cela vaut aussi pour les subordonnants composés de CIR-5."
+  "t": "Une proposition en *quod* qui développe un pronom préparatoire ou un nom de fait (*hoc… quod*, *illud… quod*, *ex eo quod*, *in hoc quod*, *ea res quod*) dépend de ce pronom ou de ce nom en `acl`. Le pronom garde sa fonction : `nsubj`, `obj`, `obl`… Ainsi, dans *hoc leue est quod sum nocens*, *hoc* est `nsubj` de *leue*, et la proposition est `acl` de *hoc*. Cela vaut aussi pour les subordonnants composés de CIR-5, et pour une proposition en *ut* ou *ne* ou une infinitive qui développe un pronom préparatoire (*hoc utile est, ut…*, *id ago ut…*, *illud scio, te errare*) : elle dépend du pronom en `acl`, et non du verbe en `ccomp` ou `csubj` (UT-1, ACI-1)."
  },
  "QQ-4": {
   "f": "Complétives en quod et quin",
@@ -1003,6 +1095,10 @@ EXERCITIA.regles = {
  "MOD-6": {
   "f": "Souhaits, injonctions et voix moyenne",
   "t": "Le subjonctif de souhait, d'exhortation, de délibération ou de possibilité dans une indépendante (*eamus*, *quid faciam ?*, *dicat aliquis*) n'a pas de structure propre. Le mode est porté par le trait `Mood=Sub`, et la proposition est la racine."
+ },
+ "MOD-7": {
+  "f": "Souhaits, injonctions et voix moyenne",
+  "t": "Une proposition en *ut* employée comme question indignée (*tu ut umquam te corrigas ?*, *egone ut te interpellem ?*) est la racine de sa phrase. *ut* est `SCONJ` `mark` de son prédicat, comme *quamquam* en tête de phrase (CIR-7), et *-ne* suit INT-2."
  },
  "ORD-1": {
   "f": "Ordre des mots, hyperbate et tmèse",

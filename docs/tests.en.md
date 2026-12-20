@@ -10,17 +10,17 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 |---|---:|---:|---:|
 | [Decision principles](#decision-principles) | 9 | 19 | 19 |
 | [Textual ambiguity: alternative trees](#textual-ambiguity-alternative-trees) | 7 | 12 | 40 |
-| [Copula: *sum*](#copula-sum) | 4 | 28 | 50 |
+| [Copula: *sum*](#copula-sum) | 4 | 29 | 51 |
 | [Ablative absolute](#ablative-absolute) | 5 | 13 | 25 |
-| [Accusative and infinitive](#accusative-and-infinitive) | 5 | 18 | 30 |
+| [Accusative and infinitive](#accusative-and-infinitive) | 5 | 19 | 33 |
 | [Gerund and gerundive](#gerund-and-gerundive) | 5 | 11 | 26 |
 | [Coordination with *-que*](#coordination-with-que) | 10 | 27 | 49 |
 | [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
 | [Verb ellipsis](#verb-ellipsis) | 5 | 13 | 24 |
 | [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 7 | 22 | 22 |
 | [Participles](#participles) | 5 | 11 | 16 |
-| [Relative clauses](#relative-clauses) | 5 | 15 | 22 |
-| [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 4 | 13 | 18 |
+| [Relative clauses](#relative-clauses) | 5 | 17 | 25 |
+| [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 4 | 14 | 19 |
 | [Predicative adjectives](#predicative-adjectives) | 3 | 11 | 11 |
 | [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 10 | 10 |
 | [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 10 | 11 |
@@ -42,14 +42,14 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 23 | 30 |
 | [The double accusative](#the-double-accusative) | 9 | 16 | 26 |
-| [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 13 | 19 |
+| [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 15 | 21 |
 | [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 17 | 38 |
 | [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 26 | 35 |
 | [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 17 | 30 |
 | [The supine](#the-supine) | 5 | 9 | 17 |
 | [Focus adverbs](#focus-adverbs) | 5 | 17 | 32 |
 | [Lemmas and morphological features](#lemmas-and-morphological-features) | 9 | 27 | 35 |
-| [Noun and adjective complement clauses](#noun-and-adjective-complement-clauses) | 5 | 11 | 13 |
+| [Noun and adjective complement clauses](#noun-and-adjective-complement-clauses) | 5 | 12 | 14 |
 | [Wishes, injunctions and the middle voice](#wishes-injunctions-and-the-middle-voice) | 7 | 16 | 20 |
 | [Word order, hyperbaton and tmesis](#word-order-hyperbaton-and-tmesis) | 6 | 12 | 15 |
 | [Lemmatisation · Adjectifs et participes](#lemmatisation-adjectifs-et-participes) | 8 | 18 | 20 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **775** | **1501** |
+| **Total** | **395** | **779** | **1512** |
 
-Sentences count the 770 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 774 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -401,6 +401,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cop-02b` *sunt qui dicant*
     - *sunt* : root, `AUX`
     - *sunt qui dicant : sum existentiel, relative sans antécédent sujet*
+- `rel-02e` *hoc est quod uolo*
+    - *est* : root, `AUX`
+    - *relative autonome attribut de sum : sum tête, la relative xcomp:relcl*
 
 #### COP-3
 
@@ -561,6 +564,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *Romulum* : head *condidisse*, `nsubj`
     - *condidisse* : head *traditur*, `csubj:pass`
     - *infinitive sujet d'un verbe passif : csubj:pass*
+- `aci-03c` *iubet abire*
+    - *abire* : head *iubet*, `ccomp`
+    - *iubeo sans accusatif : infinitive ccomp*
+- `qq-03d` *illud scio, te errare*
+    - *te* : head *errare*, `nsubj`
+    - *illud… te errare : l'infinitive développe illud, acl de illud*
 
 #### ACI-2
 
@@ -582,6 +591,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [ACI-3](phaenomena/accusativus-cum-infinitivo.md#rule): Verbs of ordering and allowing.
 
+- `aci-02c` *uolo abire*
+    - *abire* : head *uolo*, `xcomp`
+    - *uolo sans accusatif : xcomp*
 - `aci-03a` *iubet eos castra munire*
     - *eos* : head *iubet*, `obj`
     - *munire* : head *iubet*, `xcomp`
@@ -600,7 +612,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `aci-03e` *patior te abire*
     - *te* : head *abire*, `nsubj`
     - *abire* : head *patior*, `ccomp`
-    - *patior : toujours une infinitive ccomp*
+    - *patior + accusatif : infinitive ccomp*
 - `aci-03f` *uolo te uenire*
     - *te* : head *uenire*, `nsubj`
     - *uenire* : head *uolo*, `ccomp`
@@ -1235,6 +1247,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `rel-02d` *fio quod es*
     - *quod* : head *fio*, `xcomp:relcl`
     - *relative autonome attribut d'un verbe copulatif autre que sum : xcomp:relcl*
+- `rel-02e` *hoc est quod uolo*
+    - *uolo* : head *est*, `xcomp:relcl`
+    - *relative autonome attribut de sum : sum tête, la relative xcomp:relcl*
 - `rel-05b` *audio quae dicis*
     - *dicis* : head *audio*, `ccomp:relcl`
     - *relative autonome objet à l'indicatif : ccomp:relcl*
@@ -1258,6 +1273,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `rel-02b` *quae mente agitaui audistis*
     - *quae* : head *agitaui*, `obj`, `PRON`
     - *relative autonome objet : ccomp:relcl*
+- `rel-02e` *hoc est quod uolo*
+    - *quod* : head *uolo*, `obj`
+    - *relative autonome attribut de sum : sum tête, la relative xcomp:relcl*
 - `rel-03` *diem dicit, qua die conueniant*
     - *qua* : head *die*, `det`, `DET`
     - *relatif déterminant : DET det sous le lemme qui*
@@ -1279,7 +1297,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### REL-5
 
-[REL-5](phaenomena/relativa.md#rule): An indirect question (*nescio quid dicas*) is `ccomp` (or `csubj`).
+[REL-5](phaenomena/relativa.md#rule): An indirect question (*nescio quid dicas*) is `ccomp` of the verb that governs it, `csubj` if it is the subject, and `csubj:pass` after a passive verb ([INT-5](phaenomena/interrogatio.md#rule)).
 
 - `da-05a` *rogo te quid facias*
     - *facias* : head *rogo*, `ccomp`
@@ -1287,6 +1305,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `rel-05` *nescio quid dicas*
     - *dicas* : head *nescio*, `ccomp`
     - *interrogative indirecte : ccomp, pas de :relcl*
+- `rel-05c` *quaestionem habeo utrum ueniat*
+    - *ueniat* : head *quaestionem*, `acl`
+    - *interrogative indirecte complément d'un nom : acl*
 - `int-05d` *scio ubi sit*
     - *sit* : head *scio*, `ccomp`
     - *l'adverbe interrogatif garde sa fonction : pas de mark*
@@ -1322,6 +1343,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ut-01f` *efficit ut non timeam*
     - *timeam* : head *efficit*, `ccomp`
     - *ut non : ccomp, non nie le verbe de la complétive*
+- `qq-03c` *id ago ut ueniat*
+    - *ueniat* : head *id*, `acl`
+    - *id… ut : la proposition en ut développe id, acl de id*
 
 #### UT-2
 
@@ -3628,6 +3652,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *hoc* : head *leue*, `nsubj`
     - *nocens* : head *hoc*, `acl`
     - *hoc… quod : hoc garde sa fonction, la proposition acl de hoc*
+- `qq-03c` *id ago ut ueniat*
+    - *ueniat* : head *id*, `acl`
+    - *id… ut : la proposition en ut développe id, acl de id*
+- `qq-03d` *illud scio, te errare*
+    - *errare* : head *illud*, `acl`
+    - *illud… te errare : l'infinitive développe illud, acl de illud*
 
 #### QQ-4
 
@@ -4366,6 +4396,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [CN-1](phaenomena/complementa.md#rule): A clause that complements a noun is `acl` of that noun, whatever its type.
 
+- `rel-05c` *quaestionem habeo utrum ueniat*
+    - *ueniat* : head *quaestionem*, `acl`
+    - *interrogative indirecte complément d'un nom : acl*
 - `ut-03` *spem habebat ut hostes cederent*
     - *cederent* : head *spem*, `acl`
     - *proposition en ut complément d'un nom : acl*

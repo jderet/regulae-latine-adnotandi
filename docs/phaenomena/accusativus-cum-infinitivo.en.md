@@ -5,7 +5,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **ACI-1.** The infinitive clause (accusative + infinitive) is headed by the infinitive. The infinitive depends on the main verb as `ccomp` if the clause is the object, as `csubj` if it is the subject (*necesse est*, *oportet*, *constat*), and as `csubj:pass` if it is the subject of a passive verb (*traditur*, *dicitur*, *creditur*), as in [IMP-5](impersonalia.md#rule). The accusative is the subject of the infinitive: `nsubj`, or `nsubj:pass` if the infinitive is passive.
+    **ACI-1.** The infinitive clause (accusative + infinitive) is headed by the infinitive. The infinitive depends on the main verb as `ccomp` if the clause is the object, as `csubj` if it is the subject (*necesse est*, *oportet*, *constat*), and as `csubj:pass` if it is the subject of a passive verb (*traditur*, *dicitur*, *creditur*), as in [IMP-5](impersonalia.md#rule). The accusative is the subject of the infinitive: `nsubj`, or `nsubj:pass` if the infinitive is passive. This also holds with no expressed accusative, when the subject of the infinitive is not that of the main verb: a subject left to the context (*iubet abire*, ACI-3) or an infinitive with no subject (*spero fore ut uincas*, [UT-4](ut-completiva.md#rule)). If the subject is that of the main verb, ACI-2 applies. If a pronoun announces the infinitive clause (*illud scio, te errare*), the clause depends on that pronoun as `acl` ([QQ-3](quod-quin.md#rule)).
 
     **ACI-2.** An infinitive with no subject of its own, whose subject is the subject of the main verb, is `xcomp`. This is the case after *possum*, *uolo* without an accusative, *incipio*, *debeo* and *statuo*.
 
@@ -13,7 +13,7 @@
 
     - *iubeo*, *ueto*, *sino*: with an active infinitive, the accusative is `obj` and the infinitive `xcomp` (*iubet eos castra munire*). With a passive infinitive (*pontem rescindi iubet*), or with no accusative, the clause is an infinitive clause, `ccomp`.
     - *cogo*, *prohibeo*, *doceo*, *adigo*, *impello*: always `obj` + `xcomp`.
-    - *patior*, *uolo*, *nolo*, *malo*, *cupio*, *postulo*, *impero* (+ infinitive): always an infinitive clause, `ccomp`.
+    - *patior*, *uolo*, *nolo*, *malo*, *cupio*, *postulo*, *impero* + accusative + infinitive: an infinitive clause, `ccomp`, whether the infinitive is active or passive (*uolo te uenire*). With no accusative, an infinitive whose subject is that of the main verb is `xcomp` (ACI-2: *uolo abire*, *malo mori*, *noli abire*). Otherwise the clause is an infinitive clause, `ccomp` (ACI-1).
 
     **ACI-4.** Nominative + infinitive (*dicitur esse*, *uidetur fecisse*). The nominative is the subject of the main verb (`nsubj:pass` of *dicitur*, `nsubj` of *uidetur*), and the infinitive is `xcomp`.
 
