@@ -4821,3 +4821,101 @@
 3	plus	_	_	_	_	_	_	_	_
 4	quingentis	_	_	_	_	_	_	_	_
 5	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = us-01
+# text = in urbem uenit
+1	in	_	_	_	_	_	_	_	_
+2	urbem	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = us-02a
+# text = huc uenit
+1	huc	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = us-02b
+# text = gladio hostem occidit
+1	gladio	_	_	_	_	_	_	_	_
+2	hostem	_	_	_	_	_	_	_	_
+3	occidit	_	_	_	_	_	_	_	_
+
+# sent_id = us-02c
+# text = ex agris uenerunt
+1	ex	_	_	_	_	_	_	_	_
+2	agris	_	_	_	_	_	_	_	_
+3	uenerunt	_	_	_	_	_	_	_	_
+
+# sent_id = us-02d
+# text = pars militum fugit
+1	pars	_	_	_	_	_	_	_	_
+2	militum	_	_	_	_	_	_	_	_
+3	fugit	_	_	_	_	_	_	_	_
+
+# sent_id = us-03a
+# text = longam uitam uiuit
+1	longam	_	_	_	_	_	_	_	_
+2	uitam	_	_	_	_	_	_	_	_
+3	uiuit	_	_	_	_	_	_	_	_
+
+# sent_id = us-03b
+# text = hoc regis est
+1	hoc	_	_	_	_	_	_	_	_
+2	regis	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
+
+# sent_id = us-04a
+# text = tres annos regnauit
+1	tres	_	_	_	_	_	_	_	_
+2	annos	_	_	_	_	_	_	_	_
+3	regnauit	_	_	_	_	_	_	_	_
+
+# sent_id = us-04b
+# text = tremunt artus
+1	tremunt	_	_	_	_	_	_	_	_
+2	artus	_	_	_	_	_	_	_	_
+
+# sent_id = us-04c
+# text = eo die uenit
+1	eo	_	_	_	_	_	_	_	_
+2	die	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = us-05a
+# text = galeam induitur
+1	galeam	_	_	_	_	_	_	_	_
+2	induitur	_	_	_	_	_	_	_	_
+
+# sent_id = us-05b
+# text = Gallia diuisa est in partes tres
+1	Gallia	_	_	_	_	_	_	_	_
+2	diuisa	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
+4	in	_	_	_	_	_	_	_	_
+5	partes	_	_	_	_	_	_	_	_
+6	tres	_	_	_	_	_	_	_	_
+
+# sent_id = us-06a
+# text = magni aestimat
+1	magni	_	_	_	_	_	_	_	_
+2	aestimat	_	_	_	_	_	_	_	_
+
+# sent_id = us-06b
+# text = multo melior
+1	multo	_	_	_	_	_	_	_	_
+2	melior	_	_	_	_	_	_	_	_
+
+# sent_id = us-06c
+# text = misereor tui
+1	misereor	_	_	_	_	_	_	_	_
+2	tui	_	_	_	_	_	_	_	_
+
+# sent_id = us-06d
+# text = furti accusat
+1	furti	_	_	_	_	_	_	_	_
+2	accusat	_	_	_	_	_	_	_	_
+
+# sent_id = us-06e
+# text = capitis damnatus est
+1	capitis	_	_	_	_	_	_	_	_
+2	damnatus	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_

@@ -33,6 +33,7 @@ Every page opens with a **Rule** section. It gives the single analysis this site
 | [Determiners and pronouns](determinans.md) | fixed `DET` or `PRON` by use; *is* as `PRON`; *multus*, *totus* as `ADJ` in PROIEL |
 | [Reported speech](oratio.md) | speech `ccomp:reported` of the verb in any position, or inserted verb as `parataxis`; speech outside the sentence in PROIEL |
 | [Place and time](loca-tempora.md) | `obl:lmod`, `obl:tmod` used or not; accusative of direction `obj`, `obl:arg` or `obl:lmod` |
+| [Uses of cases and constructions](usus.md) | optional `Usus` layer in MISC; no UD treebank records the use; Harrington tags (Perseids) |
 | [Adverbial clauses](circumstantiales.md) | *ubi* and *quando* as `SCONJ` or adverbs; *nisi* "except" as `advcl:cmp` (PROIEL) or `CCONJ` (LLCT) |
 | [Questions](interrogatio.md) | *-ne* split or joined; particles as `PART` `discourse` or `ADV` `advmod`; *an* as `cc`, `mark` or `discourse` |
 | [Negation](negatio.md) | `PART` `advmod:neg` or `ADV` `advmod`; local negation; prohibitive *ne*; *nec* "not even" |

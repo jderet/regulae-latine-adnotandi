@@ -751,3 +751,20 @@ co-10a	recte atque ordine fecerunt
 co-10b	in urbe et extra sepulti sunt
 oc-07	semper parce ac duriter se habet
 pre-04p	cum equis plus quingentis uenit
+us-01	in urbem uenit
+us-02a	huc uenit
+us-02b	gladio hostem occidit
+us-02c	ex agris uenerunt
+us-02d	pars militum fugit
+us-03a	longam uitam uiuit
+us-03b	hoc regis est
+us-04a	tres annos regnauit
+us-04b	tremunt artus
+us-04c	eo die uenit
+us-05a	galeam induitur
+us-05b	Gallia diuisa est in partes tres
+us-06a	magni aestimat
+us-06b	multo melior
+us-06c	misereor tui
+us-06d	furti accusat
+us-06e	capitis damnatus est

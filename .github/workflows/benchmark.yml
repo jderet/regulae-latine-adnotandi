@@ -20,6 +20,7 @@ jobs:
       # Le Vocabularium (dépôt adnotationes-latinae) et le Du Cange sont absents ici : lemmes et LE-7 non contrôlés en CI.
       - run: python3 -m unittest -v tests/test_benchmark.py
       - run: python3 -m unittest -v tests/test_variations.py
+      - run: python3 -m unittest -v tests/test_usus.py
       - run: python3 scripts/benchmark.py valider
       - run: python3 scripts/benchmark.py fautes
       - run: python3 scripts/benchmark.py mutations

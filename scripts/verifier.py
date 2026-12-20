@@ -46,6 +46,145 @@ Q_PART = {"ne", "num", "utrum", "an", "anne", "nonne", "numquid", "ecquid"}
 PARTICULES = {"nam", "namque", "enim", "etenim", "autem", "igitur", "itaque", "ergo", "quippe", "nempe", "quidem",
               "equidem"}
 # NEG-7 : dépendants possibles d'une négation promue (si non, an non ?, non ego)
+# Couche facultative Usus (fiche usus) : valeur -> cas admis sans préposition (US-4)
+USUS = {"Loc": {"Abl", "Loc"}, "Dir": {"Acc", "Dat"}, "Src": {"Abl"}, "Path": {"Abl"}, "ExtL": {"Acc", "Abl"},
+        "Temp": {"Abl"}, "Dur": {"Acc", "Abl"}, "Intra": {"Abl"}, "Mann": {"Abl", "Acc"}, "Norm": {"Abl"},
+        "Instr": {"Abl"}, "Pret": {"Abl", "Gen"}, "Quant": {"Acc", "Abl"}, "Mens": {"Abl"}, "Benef": {"Dat"},
+        "Assoc": set(), "Circ": {"Abl"}, "Caus": {"Abl", "Gen"}, "Rat": {"Abl"}, "Fin": {"Dat", "Gen"},
+        "Resp": {"Acc", "Abl", "Gen"}, "Symp": {"Dat"}, "Iud": {"Dat"}, "Poss": {"Gen", "Dat"},
+        "Desc": {"Gen", "Abl"}, "Part": {"Gen"}, "Def": {"Gen"}, "ArgObj": {"Gen"}, "ArgSubj": {"Gen"},
+        "Crim": {"Gen", "Abl"}, "Poena": {"Gen", "Abl"}, "Int": {"Acc"}, "Excl": {"Acc", "Nom"}}
+USUS_VOIX = {"Decaus", "Autocaus"}
+USUS_LIEU = {"Loc", "Dir", "Src", "Path", "ExtL"}
+USUS_TEMPS = {"Temp", "Dur", "Intra"}
+USUS_REL = {"obl", "obl:arg", "obl:lmod", "obl:tmod", "nmod", "advmod", "advmod:lmod", "advmod:tmod", "root",
+            "xcomp", "conj", "appos", "orphan", "dislocated"}
+NOMINAUX = {"NOUN", "PROPN", "PRON", "DET", "ADJ", "NUM"}
+
+
+# US-6 : valeurs que la forme suffit à fixer. scripts/usus.py les remplit, et le vérificateur contrôle qu'une valeur
+# notée ne les contredit pas.
+USUS_PREP_LIEU = {("in", "Acc"): "Dir", ("sub", "Acc"): "Dir", ("in", "Abl"): "Loc", ("sub", "Abl"): "Loc",
+                  ("apud", None): "Loc", ("ab", None): "Src", ("ex", None): "Src", ("de", None): "Src",
+                  ("uersus", None): "Dir"}
+USUS_POSITION = {"frons", "tergum", "latus", "dexter", "dextera", "sinister", "sinistra", "pars", "regio"}
+USUS_PREP_TEMPS = {("per", "Acc"): "Dur", ("intra", "Acc"): "Intra", ("ante", "Acc"): "Temp",
+                   ("post", "Acc"): "Temp"}
+USUS_ADV = {**dict.fromkeys(("huc", "illuc", "istuc", "intro", "foras", "quo", "aliquo", "quoquo", "eo",
+                             "eodem"), "Dir"),
+            **dict.fromkeys(("hinc", "illinc", "istinc", "inde", "unde", "aliunde", "alicunde", "undique",
+                             "utrimque", "indidem"), "Src"),
+            **dict.fromkeys(("ibi", "hic", "illic", "istic", "ubi", "ubique", "alibi", "ibidem", "intus", "foris",
+                             "usquam", "nusquam"), "Loc"),
+            **dict.fromkeys(("qua", "hac", "illac", "istac"), "Path")}
+USUS_PART = {"nemo", "quis", "quisque", "aliquis", "quisquam", "quidam", "nihil", "uter", "uterque", "neuter",
+             "alter", "alteruter", "unus", "nullus", "ullus", "pars", "satis", "nimis", "parum", "plus", "multum",
+             "minus", "tantum", "quantum", "multus", "paucus", "plerusque", "plerique", "primus", "mille"}
+USUS_PRET = {"magnus", "paruus", "tantus", "quantus", "multus", "plurimus", "nihilum", "nihil", "floccus", "pilus",
+             "as", "hilum", "naucum", "teruncius"}
+USUS_MENS = {"multus", "paulus", "tantus", "quantus", "aliquantus", "nihilum", "nihil"}
+USUS_MENS_ADV = {"multo", "paulo", "tanto", "quanto", "aliquanto", "nihilo"}
+USUS_EMOTION = {"misereor", "miseret", "miseresco", "piget", "pudet", "paenitet", "taedet"}
+USUS_JUDICIAIRE = {"accuso", "arguo", "insimulo", "damno", "condemno", "absoluo", "postulo", "coarguo", "conuinco",
+                   "multo"}
+
+
+def usus_deduit(m, par, enfants):
+    """Valeur Usus imposée par la forme (US-6), ou None si la forme ne suffit pas."""
+    r, up, f, lem = m["rel"], m["upos"], m["feats"], u_i(m["lemme"]).lower()
+    cas = f.get("Case")
+    preps = [u_i(e["lemme"]).lower() for e in enfants[m["id"]] if e["rel"] == "case"]
+    h = par.get(m["tete"])
+    hl = u_i(h["lemme"]).lower() if h else ""
+    if up == "ADV":
+        if r == "advmod:lmod":
+            return USUS_ADV.get(lem)
+        if r == "advmod" and lem in USUS_MENS_ADV and h and h["feats"].get("Degree") == "Cmp":
+            return "Mens"
+        return None
+    if up not in NOMINAUX or not cas:
+        return None
+    if r == "obl:lmod":
+        if len(preps) == 1:
+            v = USUS_PREP_LIEU.get((preps[0], cas)) or USUS_PREP_LIEU.get((preps[0], None))
+            if v == "Src" and lem in USUS_POSITION:
+                return None
+            return v
+        if not preps:
+            if cas == "Loc":
+                return "Loc"
+            if cas == "Acc" and (up == "PROPN" or lem in ("domus", "rus")):
+                return "Dir"
+            if cas == "Abl" and lem in ("domus", "rus"):
+                return "Src"
+        return None
+    if r == "obl:tmod":
+        if len(preps) == 1:
+            return USUS_PREP_TEMPS.get((preps[0], cas))
+        return "Dur" if not preps and cas == "Acc" else None
+    if preps:
+        if h and hl in USUS_JUDICIAIRE and preps == ["de"] and cas == "Abl" and r in ("obl", "obl:arg"):
+            return "Crim"
+        return None
+    if cas == "Gen":
+        if r == "nmod" and h and (hl in USUS_PART or h["upos"] == "NUM"
+                                  or (h["feats"].get("Degree") == "Sup" and f.get("Number") == "Plur")):
+            return "Part"
+        if lem in USUS_PRET and up in ("ADJ", "DET", "NOUN", "PRON") and (
+                (r in ("obl", "obl:arg") and h and h["upos"] in ("VERB", "AUX"))
+                or (r in ("root", "xcomp") and any(e["rel"] == "cop" for e in enfants[m["id"]]))):
+            return "Pret"
+        if r in ("obl", "obl:arg") and h:
+            if lem == "animus" and h["upos"] in ("ADJ", "VERB"):
+                return "Resp"
+            if hl in USUS_EMOTION:
+                return "Caus"
+            if hl in USUS_JUDICIAIRE and h["upos"] == "VERB":
+                return "Poena" if lem == "caput" else "Crim"
+        return None
+    if cas == "Abl" and r in ("obl", "obl:arg", "nmod") and h:
+        if lem in USUS_MENS and (h["feats"].get("Degree") == "Cmp" or hl in ("ante", "post")):
+            return "Mens"
+        if h["upos"] == "ADV" and hl in ("ante", "post"):
+            return "Mens"
+        if hl in USUS_JUDICIAIRE and h["upos"] == "VERB" and lem == "caput":
+            return "Poena"
+    return None
+
+
+def misc_dico(m):
+    v = m.get("misc", "_")
+    if isinstance(v, dict):
+        return v
+    return dict(x.split("=", 1) if "=" in x else (x, "") for x in v.split("|")) if v and v != "_" else {}
+
+
+def verifier_usus(m, par, enfants, E):
+    """US-1 à US-6 : la clé Usus de MISC, si elle est présente."""
+    u = misc_dico(m).get("Usus")
+    if u is None:
+        return
+    d = usus_deduit(m, par, enfants)
+    if d is not None and d != u:
+        E.append(("US-6", m["id"], f"Usus={u} au lieu de {d}"))
+    r, up, f = m["rel"], m["upos"], m["feats"]
+    if u in USUS_VOIX:
+        if up not in ("VERB", "AUX") or f.get("Voice") != "Pass":
+            E.append(("US-5", m["id"], f"Usus={u} sur un mot qui n'est pas un verbe passif"))
+        return
+    if u not in USUS:
+        E.append(("US-2", m["id"], f"Usus={u} hors liste"))
+        return
+    if up not in NOMINAUX | {"ADV", "VERB"} or (r not in USUS_REL and not (r == "obj" and u == "Int")):
+        E.append(("US-3", m["id"], f"Usus={u} sur un {up} {r}"))
+        return
+    if (u in USUS_LIEU and r.endswith(":tmod")) or (u in USUS_TEMPS and r.endswith(":lmod")):
+        E.append(("US-4", m["id"], f"Usus={u} sur un {r}"))
+    elif up in NOMINAUX and "Case" in f and not any(e["rel"] == "case" for e in enfants[m["id"]]) \
+            and f["Case"] not in USUS[u]:
+        E.append(("US-4", m["id"], f"Usus={u} avec Case={f['Case']} sans préposition"))
+
+
 RESTES_NEG = {"mark", "cc", "orphan", "discourse", "punct"}
 
 
@@ -71,7 +210,7 @@ def phrases(chemin):
                 continue
             feats = dict(x.split("=", 1) for x in c[5].split("|")) if c[5] != "_" else {}
             mots.append({"id": int(c[0]), "forme": c[1], "lemme": c[2], "upos": c[3], "feats": feats,
-                         "tete": int(c[6]), "rel": c[7]})
+                         "tete": int(c[6]), "rel": c[7], "misc": c[9] if len(c) > 9 else "_"})
     if mots:
         yield meta, mots
 
@@ -179,6 +318,8 @@ def verifier(mots):
             entre = range(min(m["id"], h["id"]) + 1, max(m["id"], h["id"]))
             if any(par[i]["rel"] != "fixed" or par[i]["tete"] != h["id"] for i in entre if i in par):
                 E.append(("FIX-1", m["id"], "fixed non contigu"))
+    for m in mots:
+        verifier_usus(m, par, enfants, E)
     return E
 
 

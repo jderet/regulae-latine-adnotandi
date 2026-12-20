@@ -81,3 +81,15 @@ ex-09b 1 rel=obj                       -> CO-2
 // Règles ajoutées après l'audit de Pinkster I
 det-01j 1 upos=ADJ                     -> DET-1 conv
 det-01k 1 upos=ADJ                     -> DET-1 conv
+
+// Couche Usus
+us-02b 1 misc=Usus=Gladius                -> US-2
+us-02b 2 misc=Usus=Instr                  -> US-3
+us-02a 1 misc=Usus=Temp                   -> US-4
+us-04a 2 misc=Usus=Loc                    -> US-4
+us-04b 2 misc=Usus=Benef                  -> US-4
+us-02b 3 misc=Usus=Autocaus               -> US-5
+us-01 2 misc=Usus=Loc                     -> US-6
+us-02d 2 misc=Usus=Desc                   -> US-6
+us-06a 1 misc=Usus=Desc                   -> US-6
+us-06e 1 misc=Usus=Crim                   -> US-6

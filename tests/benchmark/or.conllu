@@ -6351,3 +6351,135 @@
 3	plus	multum	ADV	_	_	4	advmod	_	Proba=PRE-4:HDUL
 4	quingentis	quingenti	NUM	_	_	2	nummod	_	_
 5	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = us-01
+# text = in urbem uenit
+# regles = US-1, US-2, US-6, PRE-1
+# note = Usus sur le nom régi, non sur la préposition ; direction (Pinkster I, § 10.7–10.9)
+1	in	in	ADP	_	_	2	case	_	_
+2	urbem	urbs	NOUN	_	Case=Acc	3	obl:lmod	_	Usus=Dir|Proba=US-1:M,US-2:M,US-6:M
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = us-02a
+# text = huc uenit
+# regles = US-2, LT-3
+# note = la valeur nomme la fonction, non le cas : l'adverbe huc est aussi Dir (Pinkster I, § 10.10)
+1	huc	huc	ADV	_	_	2	advmod:lmod	_	Usus=Dir|Proba=US-2:M
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = us-02b
+# text = gladio hostem occidit
+# regles = US-2
+# note = ablatif de moyen : obl, Usus=Instr (Pinkster I, § 10.54)
+1	gladio	gladius	NOUN	_	Case=Abl	3	obl	_	Usus=Instr|Proba=US-2:M
+2	hostem	hostis	NOUN	_	Case=Acc	3	obj	_	_
+3	occidit	occido	VERB	_	_	0	root	_	_
+
+# sent_id = us-02c
+# text = ex agris uenerunt
+# regles = US-2
+# note = origine avec préposition : Usus=Src (Pinkster I, § 10.15)
+1	ex	ex	ADP	_	_	2	case	_	_
+2	agris	ager	NOUN	_	Case=Abl	3	obl:lmod	_	Usus=Src|Proba=US-2:M
+3	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = us-02d
+# text = pars militum fugit
+# regles = US-2, US-6, NOM-2
+# note = génitif partitif : nmod, Usus=Part (Pinkster I, § 11.55)
+1	pars	pars	NOUN	_	_	3	nsubj	_	_
+2	militum	miles	NOUN	_	Case=Gen	1	nmod	_	Usus=Part|Proba=US-2:M,US-6:M
+3	fugit	fugio	VERB	_	_	0	root	_	_
+
+# sent_id = us-03a
+# text = longam uitam uiuit
+# regles = US-3, OBQ-7
+# note = objet interne : seule valeur admise sur un obj (Pinkster I, § 4.21)
+1	longam	longus	ADJ	_	_	2	amod	_	_
+2	uitam	vita	NOUN	_	Case=Acc	3	obj	_	Usus=Int|Proba=US-3:M
+3	uiuit	vivo	VERB	_	_	0	root	_	_
+
+# sent_id = us-03b
+# text = hoc regis est
+# regles = US-3, COP-1
+# note = génitif possessif attribut, tête de la proposition (Pinkster I, § 9.30)
+1	hoc	hic	DET	_	_	2	nsubj	_	_
+2	regis	rex	NOUN	_	Case=Gen	0	root	_	Usus=Poss|Proba=US-3:M
+3	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = us-04a
+# text = tres annos regnauit
+# regles = US-4, LT-2
+# note = accusatif de durée : valeur de temps sur obl:tmod (Pinkster I, § 10.32)
+1	tres	tres	NUM	_	_	2	nummod	_	_
+2	annos	annus	NOUN	_	Case=Acc	3	obl:tmod	_	Usus=Dur|Proba=US-4:M
+3	regnauit	regno	VERB	_	_	0	root	_	_
+
+# sent_id = us-04b
+# text = tremunt artus
+# regles = US-4, DA-7
+# note = accusatif de relation : Resp admet l'accusatif (Pinkster I, § 10.92)
+1	tremunt	tremo	VERB	_	_	0	root	_	_
+2	artus	artus	NOUN	_	Case=Acc	1	obl	_	Usus=Resp|Proba=US-4:M
+
+# sent_id = us-04c
+# text = eo die uenit
+# regles = US-4, LT-2
+# note = ablatif de temps : Temp sur obl:tmod (Pinkster I, § 10.28)
+1	eo	is	DET	_	_	2	det	_	_
+2	die	dies	NOUN	_	Case=Abl	3	obl:tmod	_	Usus=Temp|Proba=US-4:M
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = us-05a
+# text = galeam induitur
+# regles = US-5, DA-8
+# note = passif autocausatif : Usus sur le verbe ; le vêtement reste obj sans valeur (Pinkster I, § 5.20)
+1	galeam	galea	NOUN	_	Case=Acc	2	obj	_	_
+2	induitur	induo	VERB	_	Voice=Pass	0	root	_	Usus=Autocaus|Proba=US-5:M
+
+# sent_id = us-05b
+# text = Gallia diuisa est in partes tres
+# regles = US-5
+# note = passif décausatif : aucun agent concevable (Pinkster I, § 5.18)
+1	Gallia	Gallia	PROPN	_	_	2	nsubj:pass	_	_
+2	diuisa	divido	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	Usus=Decaus|Proba=US-5:M
+3	est	sum	AUX	_	_	2	aux:pass	_	_
+4	in	in	ADP	_	_	5	case	_	_
+5	partes	pars	NOUN	_	Case=Acc	2	obl	_	_
+6	tres	tres	NUM	_	_	5	nummod	_	_
+
+# sent_id = us-06a
+# text = magni aestimat
+# regles = US-6
+# note = génitif de prix : fixé par la forme (Pinkster I, § 4.65, § 10.59)
+1	magni	magnus	ADJ	_	Case=Gen	2	obl:arg	_	Usus=Pret|Proba=US-6:M
+2	aestimat	aestimo	VERB	_	_	0	root	_	_
+
+# sent_id = us-06b
+# text = multo melior
+# regles = US-6, CMP-6
+# note = ablatif de mesure de la différence auprès d'un comparatif (Pinkster I, § 10.67)
+1	multo	multus	DET	_	Case=Abl	2	obl	_	Usus=Mens|Proba=US-6:M
+2	melior	bonus	ADJ	_	Degree=Cmp	0	root	_	_
+
+# sent_id = us-06c
+# text = misereor tui
+# regles = US-6
+# note = génitif d'un verbe d'émotion : cause (Pinkster I, § 4.35)
+1	misereor	misereor	VERB	_	_	0	root	_	_
+2	tui	tu	PRON	_	Case=Gen	1	obl:arg	_	Usus=Caus|Proba=US-6:M
+
+# sent_id = us-06d
+# text = furti accusat
+# regles = US-6
+# note = verbe judiciaire : génitif du chef d'accusation, capitis peine (Pinkster I, § 4.63–4.64)
+1	furti	furtum	NOUN	_	Case=Gen	2	obl:arg	_	Usus=Crim|Proba=US-6:M
+2	accusat	accuso	VERB	_	_	0	root	_	_
+
+# sent_id = us-06e
+# text = capitis damnatus est
+# regles = US-6
+# note = capitis après damnare : peine (Pinkster I, § 4.64)
+1	capitis	caput	NOUN	_	Case=Gen	2	obl:arg	_	Usus=Poena|Proba=US-6:M
+2	damnatus	damno	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+3	est	sum	AUX	_	_	2	aux:pass	_	_

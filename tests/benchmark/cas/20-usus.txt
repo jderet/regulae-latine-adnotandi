@@ -1,0 +1,99 @@
+// Couche facultative Usus : emplois des cas et des constructions (fiche usus, 20 décembre 2026)
+
+§ us-01 US-1 US-2 US-6 PRE-1
+# note = Usus sur le nom régi, non sur la préposition ; direction (Pinkster I, § 10.7–10.9)
+in in ADP 2 case
+urbem urbs NOUN 3 obl:lmod Case=Acc Usus=Dir @US-1:M @US-2:M @US-6:M
+uenit venio VERB 0 root
+
+§ us-02a US-2 LT-3
+# note = la valeur nomme la fonction, non le cas : l'adverbe huc est aussi Dir (Pinkster I, § 10.10)
+huc huc ADV 2 advmod:lmod _ Usus=Dir @US-2:M
+uenit venio VERB 0 root
+
+§ us-02b US-2
+# note = ablatif de moyen : obl, Usus=Instr (Pinkster I, § 10.54)
+gladio gladius NOUN 3 obl Case=Abl Usus=Instr @US-2:M
+hostem hostis NOUN 3 obj Case=Acc
+occidit occido VERB 0 root
+
+§ us-02c US-2
+# note = origine avec préposition : Usus=Src (Pinkster I, § 10.15)
+ex ex ADP 2 case
+agris ager NOUN 3 obl:lmod Case=Abl Usus=Src @US-2:M
+uenerunt venio VERB 0 root
+
+§ us-02d US-2 US-6 NOM-2
+# note = génitif partitif : nmod, Usus=Part (Pinkster I, § 11.55)
+pars pars NOUN 3 nsubj
+militum miles NOUN 1 nmod Case=Gen Usus=Part @US-2:M @US-6:M
+fugit fugio VERB 0 root
+
+§ us-03a US-3 OBQ-7
+# note = objet interne : seule valeur admise sur un obj (Pinkster I, § 4.21)
+longam longus ADJ 2 amod
+uitam vita NOUN 3 obj Case=Acc Usus=Int @US-3:M
+uiuit vivo VERB 0 root
+
+§ us-03b US-3 COP-1
+# note = génitif possessif attribut, tête de la proposition (Pinkster I, § 9.30)
+hoc hic DET 2 nsubj
+regis rex NOUN 0 root Case=Gen Usus=Poss @US-3:M
+est sum AUX 2 cop
+
+§ us-04a US-4 LT-2
+# note = accusatif de durée : valeur de temps sur obl:tmod (Pinkster I, § 10.32)
+tres tres NUM 2 nummod
+annos annus NOUN 3 obl:tmod Case=Acc Usus=Dur @US-4:M
+regnauit regno VERB 0 root
+
+§ us-04b US-4 DA-7
+# note = accusatif de relation : Resp admet l'accusatif (Pinkster I, § 10.92)
+tremunt tremo VERB 0 root
+artus artus NOUN 1 obl Case=Acc Usus=Resp @US-4:M
+
+§ us-04c US-4 LT-2
+# note = ablatif de temps : Temp sur obl:tmod (Pinkster I, § 10.28)
+eo is DET 2 det
+die dies NOUN 3 obl:tmod Case=Abl Usus=Temp @US-4:M
+uenit venio VERB 0 root
+
+§ us-05a US-5 DA-8
+# note = passif autocausatif : Usus sur le verbe ; le vêtement reste obj sans valeur (Pinkster I, § 5.20)
+galeam galea NOUN 2 obj Case=Acc
+induitur induo VERB 0 root Voice=Pass Usus=Autocaus @US-5:M
+
+§ us-05b US-5
+# note = passif décausatif : aucun agent concevable (Pinkster I, § 5.18)
+Gallia Gallia PROPN 2 nsubj:pass
+diuisa divido VERB 0 root VerbForm=Part|Voice=Pass Usus=Decaus @US-5:M
+est sum AUX 2 aux:pass
+in in ADP 5 case
+partes pars NOUN 2 obl Case=Acc
+tres tres NUM 5 nummod
+
+§ us-06a US-6
+# note = génitif de prix : fixé par la forme (Pinkster I, § 4.65, § 10.59)
+magni magnus ADJ 2 obl:arg Case=Gen Usus=Pret @US-6:M
+aestimat aestimo VERB 0 root
+
+§ us-06b US-6 CMP-6
+# note = ablatif de mesure de la différence auprès d'un comparatif (Pinkster I, § 10.67)
+multo multus DET 2 obl Case=Abl Usus=Mens @US-6:M
+melior bonus ADJ 0 root Degree=Cmp
+
+§ us-06c US-6
+# note = génitif d'un verbe d'émotion : cause (Pinkster I, § 4.35)
+misereor misereor VERB 0 root
+tui tu PRON 1 obl:arg Case=Gen Usus=Caus @US-6:M
+
+§ us-06d US-6
+# note = verbe judiciaire : génitif du chef d'accusation, capitis peine (Pinkster I, § 4.63–4.64)
+furti furtum NOUN 2 obl:arg Case=Gen Usus=Crim @US-6:M
+accusat accuso VERB 0 root
+
+§ us-06e US-6
+# note = capitis après damnare : peine (Pinkster I, § 4.64)
+capitis caput NOUN 2 obl:arg Case=Gen Usus=Poena @US-6:M
+damnatus damno VERB 0 root VerbForm=Part|Voice=Pass
+est sum AUX 2 aux:pass

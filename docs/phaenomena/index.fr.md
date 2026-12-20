@@ -33,6 +33,7 @@ Chaque fiche commence par une section **Règle**. Elle donne l'analyse unique qu
 | [Déterminants et pronoms](determinans.md) | `DET` fixe ou `PRON` selon l'emploi ; *is* `PRON` ; *multus*, *totus* `ADJ` dans PROIEL |
 | [Discours rapporté](oratio.md) | discours `ccomp:reported` du verbe en toute position, ou verbe en incise `parataxis` ; discours hors de la phrase dans PROIEL |
 | [Lieu et temps](loca-tempora.md) | `obl:lmod`, `obl:tmod` employés ou non ; accusatif de direction `obj`, `obl:arg` ou `obl:lmod` |
+| [Emplois des cas et des constructions](usus.md) | couche facultative `Usus` en MISC ; aucun treebank UD ne note l'emploi ; étiquettes Harrington (Perseids) |
 | [Subordonnées circonstancielles](circumstantiales.md) | *ubi* et *quando* `SCONJ` ou adverbes ; *nisi* « sauf » en `advcl:cmp` (PROIEL) ou `CCONJ` (LLCT) |
 | [Interrogation](interrogatio.md) | *-ne* découpé ou soudé ; particules `PART` `discourse` ou `ADV` `advmod` ; *an* `cc`, `mark` ou `discourse` |
 | [Négation](negatio.md) | `PART` `advmod:neg` ou `ADV` `advmod` ; négation locale ; *ne* prohibitif ; *nec* « pas même » |

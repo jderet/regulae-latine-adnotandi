@@ -28,6 +28,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 16 | 25 |
 | [Object complement](#object-complement) | 7 | 16 | 25 |
 | [Place and time](#place-and-time) | 7 | 28 | 31 |
+| [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 17 | 20 |
 | [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 30 | 45 |
 | [Reported speech](#reported-speech) | 7 | 15 | 22 |
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
@@ -65,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **389** | **758** | **1481** |
+| **Total** | **395** | **775** | **1501** |
 
-Sentences count the 753 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 770 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -1910,6 +1911,100 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lt-07b` *flumen transitur*
     - *flumen* : head *transitur*, `nsubj:pass`
     - *au passif, l'accusatif devient sujet : c'était bien l'objet*
+
+### Uses of cases and constructions
+
+[Uses of cases and constructions](phaenomena/usus.md#rule)
+
+#### US-1
+
+[US-1](phaenomena/usus.md#rule): Optional layer.
+
+- `us-01` *in urbem uenit*
+    - *urbem* : MISC `Usus=Dir`
+    - *Usus sur le nom régi, non sur la préposition ; direction (Pinkster I, § 10.7–10.9)*
+
+#### US-2
+
+[US-2](phaenomena/usus.md#rule): The value comes from the closed list below.
+
+- `us-01` *in urbem uenit*
+    - *urbem* : MISC `Usus=Dir`
+    - *Usus sur le nom régi, non sur la préposition ; direction (Pinkster I, § 10.7–10.9)*
+- `us-02a` *huc uenit*
+    - *huc* : MISC `Usus=Dir`
+    - *la valeur nomme la fonction, non le cas : l'adverbe huc est aussi Dir (Pinkster I, § 10.10)*
+- `us-02b` *gladio hostem occidit*
+    - *gladio* : MISC `Usus=Instr`
+    - *ablatif de moyen : obl, Usus=Instr (Pinkster I, § 10.54)*
+- `us-02c` *ex agris uenerunt*
+    - *agris* : MISC `Usus=Src`
+    - *origine avec préposition : Usus=Src (Pinkster I, § 10.15)*
+- `us-02d` *pars militum fugit*
+    - *militum* : MISC `Usus=Part`
+    - *génitif partitif : nmod, Usus=Part (Pinkster I, § 11.55)*
+
+#### US-3
+
+[US-3](phaenomena/usus.md#rule): Nothing is recorded where the tree already says it: subject, object (`obj`), agent (`obl:agent`), standard of comparison (`obl:cmp`), ablative absolute (`advcl:abs`), address (`vocative`), clause.
+
+- `us-03a` *longam uitam uiuit*
+    - *uitam* : MISC `Usus=Int`
+    - *objet interne : seule valeur admise sur un obj (Pinkster I, § 4.21)*
+- `us-03b` *hoc regis est*
+    - *regis* : MISC `Usus=Poss`
+    - *génitif possessif attribut, tête de la proposition (Pinkster I, § 9.30)*
+
+#### US-4
+
+[US-4](phaenomena/usus.md#rule): The value agrees with the rest of the annotation.
+
+- `us-04a` *tres annos regnauit*
+    - *annos* : MISC `Usus=Dur`
+    - *accusatif de durée : valeur de temps sur obl:tmod (Pinkster I, § 10.32)*
+- `us-04b` *tremunt artus*
+    - *artus* : MISC `Usus=Resp`
+    - *accusatif de relation : Resp admet l'accusatif (Pinkster I, § 10.92)*
+- `us-04c` *eo die uenit*
+    - *die* : MISC `Usus=Temp`
+    - *ablatif de temps : Temp sur obl:tmod (Pinkster I, § 10.28)*
+
+#### US-5
+
+[US-5](phaenomena/usus.md#rule): Voice.
+
+- `us-05a` *galeam induitur*
+    - *induitur* : MISC `Usus=Autocaus`
+    - *passif autocausatif : Usus sur le verbe ; le vêtement reste obj sans valeur (Pinkster I, § 5.20)*
+- `us-05b` *Gallia diuisa est in partes tres*
+    - *diuisa* : MISC `Usus=Decaus`
+    - *passif décausatif : aucun agent concevable (Pinkster I, § 5.18)*
+
+#### US-6
+
+[US-6](phaenomena/usus.md#rule): Values fixed by form.
+
+- `us-01` *in urbem uenit*
+    - *urbem* : MISC `Usus=Dir`
+    - *Usus sur le nom régi, non sur la préposition ; direction (Pinkster I, § 10.7–10.9)*
+- `us-02d` *pars militum fugit*
+    - *militum* : MISC `Usus=Part`
+    - *génitif partitif : nmod, Usus=Part (Pinkster I, § 11.55)*
+- `us-06a` *magni aestimat*
+    - *magni* : MISC `Usus=Pret`
+    - *génitif de prix : fixé par la forme (Pinkster I, § 4.65, § 10.59)*
+- `us-06b` *multo melior*
+    - *multo* : MISC `Usus=Mens`
+    - *ablatif de mesure de la différence auprès d'un comparatif (Pinkster I, § 10.67)*
+- `us-06c` *misereor tui*
+    - *tui* : MISC `Usus=Caus`
+    - *génitif d'un verbe d'émotion : cause (Pinkster I, § 4.35)*
+- `us-06d` *furti accusat*
+    - *furti* : MISC `Usus=Crim`
+    - *verbe judiciaire : génitif du chef d'accusation, capitis peine (Pinkster I, § 4.63–4.64)*
+- `us-06e` *capitis damnatus est*
+    - *capitis* : MISC `Usus=Poena`
+    - *capitis après damnare : peine (Pinkster I, § 4.64)*
 
 ### Determiners and pronouns: *hic*, *ille*, *is*, *omnis*
 
@@ -6074,6 +6169,16 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `ex-09b` *et et Marcus uenit* | 1 *et* | rel reparandum → obj | CO-2 |  |
 | `det-01j` *ambo consules uenerunt* | 1 *ambo* | upos DET → ADJ | DET-1 | ✓ |
 | `det-01k` *alterutram partem elige* | 1 *alterutram* | upos DET → ADJ | DET-1 | ✓ |
+| `us-02b` *gladio hostem occidit* | 1 *gladio* | misc Usus=Instr → Usus=Gladius | US-2 |  |
+| `us-02b` *gladio hostem occidit* | 2 *hostem* | misc _ → Usus=Instr | US-3 |  |
+| `us-02a` *huc uenit* | 1 *huc* | misc Usus=Dir → Usus=Temp | US-4 |  |
+| `us-04a` *tres annos regnauit* | 2 *annos* | misc Usus=Dur → Usus=Loc | US-4 |  |
+| `us-04b` *tremunt artus* | 2 *artus* | misc Usus=Resp → Usus=Benef | US-4 |  |
+| `us-02b` *gladio hostem occidit* | 3 *occidit* | misc _ → Usus=Autocaus | US-5 |  |
+| `us-01` *in urbem uenit* | 2 *urbem* | misc Usus=Dir → Usus=Loc | US-6 |  |
+| `us-02d` *pars militum fugit* | 2 *militum* | misc Usus=Part → Usus=Desc | US-6 |  |
+| `us-06a` *magni aestimat* | 1 *magni* | misc Usus=Pret → Usus=Desc | US-6 |  |
+| `us-06e` *capitis damnatus est* | 1 *capitis* | misc Usus=Poena → Usus=Crim | US-6 |  |
 
 ## Checks on the gold corpus
 

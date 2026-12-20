@@ -406,7 +406,8 @@ def valider():
                     for x in l.split(" = ", 1)[1].split(",")}
         for regle, i, msg in verifier_phrase([{"id": m["id"], "forme": m["forme"], "lemme": m["lemme"],
                                                "upos": m["upos"], "feats": dico(m["traits"]),
-                                               "tete": m["tete"], "rel": m["rel"]} for m in mots]):
+                                               "tete": m["tete"], "rel": m["rel"], "misc": m["misc"]}
+                                              for m in mots]):
             if regle in attendus:
                 faux_positifs.append(f"{ou} : {regle} sur #{i} ({msg})")
             else:
@@ -415,7 +416,7 @@ def valider():
         conv_attendus = {x.strip() for l in p["meta"] if l.startswith("# convertir = ")
                          for x in l.split(" = ", 1)[1].split(",")}
         copie = [{"id": m["id"], "forme": m["forme"], "lemme": m["lemme"], "upos": m["upos"],
-                  "feats": dico(m["traits"]), "tete": m["tete"], "rel": m["rel"]} for m in mots]
+                  "feats": dico(m["traits"]), "tete": m["tete"], "rel": m["rel"], "misc": m["misc"]} for m in mots]
         corriger(copie)
         for a, c in zip(mots, copie):
             for k in ("lemme", "upos", "tete", "rel"):
@@ -739,7 +740,7 @@ def evaluer(chemin, details=0, sortie_json=None, prefixe=None):
 def lire_fautes():
     """Chaque ligne : id_phrase  mot  champ=valeur[,champ=valeur]  -> RÈGLE [conv]
 
-    champ : lemme, upos, tete, rel, traits. `conv` : le convertisseur doit restaurer l'or."""
+    champ : lemme, upos, tete, rel, traits, misc. `conv` : le convertisseur doit restaurer l'or."""
     fautes = []
     for n, l in enumerate(FAUTES.read_text(encoding="utf-8").split("\n"), 1):
         l = l.split("//")[0].strip()
@@ -767,7 +768,7 @@ def fautes():
             pb.append(f"fautes.txt:{f['ligne']} : phrase ou mot introuvable")
             continue
         mots = [{"id": m["id"], "forme": m["forme"], "lemme": m["lemme"], "upos": m["upos"],
-                 "feats": dico(m["traits"]), "tete": m["tete"], "rel": m["rel"]} for m in p["mots"]]
+                 "feats": dico(m["traits"]), "tete": m["tete"], "rel": m["rel"], "misc": m["misc"]} for m in p["mots"]]
         cible = mots[f["mot"] - 1]
         for k, v in f["modifs"].items():
             k = {"traits": "feats"}.get(k, k)
