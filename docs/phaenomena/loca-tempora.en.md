@@ -16,7 +16,7 @@
 
     **LT-2.** A time expression is `obl:tmod`, with or without a preposition: point in time (*eo die*, *hieme*, *in tempore*), duration (*tres annos*, *per triennium*), time within which (*paucis diebus*).
 
-    **LT-3.** Place adverbs (*ibi*, *hic*, *illuc*, *inde*, *ubi*) are `advmod:lmod`. Time adverbs (*tum*, *nunc*, *iam*, *postea*, *semper*, *cotidie*) are `advmod:tmod`. Both lists are closed; see the adnotationes-latinae norm.
+    **LT-3.** Place adverbs (*ibi*, *hic*, *illuc*, *inde*, *ubi*) are `advmod:lmod`. Time adverbs are `advmod:tmod`: any adverb that places the action in time, measures its duration or gives its frequency, in the positive as in the comparative (*tum*, *nunc*, *iam*, *mox*, *postea*, *antea*, *prius*, *ante*, *post*, *deinde*, *olim*, *hodie*, *semper*, *cotidie*, *saepe*, *diu*, *diutius*, *saepius*). *primum*, *primo* "firstly", which mark an order, remain `advmod` ([NUM-4](numeri.md#rule)).
 
     **LT-4.** A figurative place (*in eo errore*; *ex eo* meaning "as a result") is `obl`, with `LocFig=Yes` in MISC. If the verb requires it (*pertinere ad*), it is `obl:arg` ([OBQ-6](obliqui.md#rule)), with the same feature.
 
@@ -42,7 +42,7 @@
 - The subtypes `obl:lmod`, `obl:tmod`, `advmod:lmod` and `advmod:tmod` are UD's for Latin. CIRCSE, UDante and ITTB use them.
 - Compound verbs of motion that govern the accusative are another matter (*quam urbem adisti*, *limen exirem*): they can be passivized (I, § 4.22), so the accusative is their object; hence LT-7. The treebanks agree: the bare accusative of *transeo*, *adeo*, *praetereo*, *ineo* or *exeo* is `obj` 83 times in PROIEL, 54 in ITTB, 27 in CIRCSE and 24 in Perseus and in UDante; only LLCT makes it `obl` (13 times).
 
-**Compared with adnotationes-latinae.** The rule is the same (decision 37). It extends `obl:lmod` to town names, origin and route, and `obl:tmod` to the accusative of duration. These points were open in the norm.
+**Compared with adnotationes-latinae.** The rule is the same (decision 37). It extends `obl:lmod` to town names, origin and route, and `obl:tmod` to the accusative of duration. These points were open in the norm. Finally, it defines the time adverb by its meaning (LT-3): the norm referred to closed lists that it does not give, and cites only six adverbs.
 
 ## At a glance
 

@@ -203,6 +203,7 @@ cor-04	tam fortis erat quam Caesar
 cor-05	tam clerici quam laici uenerunt
 cor-06a	talis est qualis semper fuit
 cor-06b	quantum potest laborat
+cor-06c	quotiens uenit gaudeo
 cor-07	quo plura habent, eo plura cupiunt
 cor-09	uenerunt quasi decem milites
 lt-01a	in Italia uixit

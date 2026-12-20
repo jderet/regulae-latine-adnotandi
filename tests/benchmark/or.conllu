@@ -1785,6 +1785,14 @@
 2	potest	possum	VERB	_	_	3	advcl:cmp	_	Proba=COR-6
 3	laborat	laboro	VERB	_	_	0	root	_	_
 
+# sent_id = cor-06c
+# text = quotiens uenit gaudeo
+# regles = COR-6, CIR-2
+# note = quotiens sans totiens : subordonnant temporel, SCONJ mark, advcl
+1	quotiens	quotiens	SCONJ	_	_	2	mark	_	Proba=COR-6:HDU
+2	uenit	venio	VERB	_	_	3	advcl	_	Proba=COR-6
+3	gaudeo	gaudeo	VERB	_	_	0	root	_	_
+
 # sent_id = cor-07
 # text = quo plura habent, eo plura cupiunt
 # regles = COR-7, CMP-6
@@ -2292,9 +2300,9 @@
 
 # sent_id = cir-05b
 # text = prius abiit quam uenimus
-# regles = CIR-5, CMP-5
-# note = prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée
-1	prius	prius	ADV	_	_	2	advmod	_	Proba=CIR-5
+# regles = CIR-5, CMP-5, LT-3
+# note = prius… quam séparés : prius advmod:tmod du prédicat principal, quam mark de la subordonnée
+1	prius	prius	ADV	_	_	2	advmod:tmod	_	Proba=CIR-5,LT-3
 2	abiit	abeo	VERB	_	_	0	root	_	_
 3	quam	quam	SCONJ	_	_	4	mark	_	Proba=CIR-5
 4	uenimus	venio	VERB	_	_	2	advcl	_	Proba=CIR-5,CMP-5
@@ -4602,7 +4610,7 @@
 # text = uti ante dixi
 # regles = LI-2
 1	uti	ut	SCONJ	_	_	3	mark	_	Proba=LI-2:L
-2	ante	ante	ADV	_	_	3	advmod	_	_
+2	ante	ante	ADV	_	_	3	advmod:tmod	_	_
 3	dixi	dico	VERB	_	_	0	root	_	_
 
 # sent_id = li-03
@@ -5413,10 +5421,10 @@
 
 # sent_id = cor-07b
 # text = quanto diutius manet, tanto magis timet
-# regles = COR-7
+# regles = COR-7, LT-3
 # note = quanto… tanto : quanto obl de sa proposition advcl:cmp, tanto obl du comparatif
 1	quanto	quantus	DET	_	_	3	obl	_	Proba=COR-7
-2	diutius	diu	ADV	_	Degree=Cmp	3	advmod	_	_
+2	diutius	diu	ADV	_	Degree=Cmp	3	advmod:tmod	_	Proba=LT-3
 3	manet	maneo	VERB	_	_	7	advcl:cmp	_	Proba=COR-7
 4	,	,	PUNCT	_	_	3	punct	_	_
 5	tanto	tantus	DET	_	_	6	obl	_	Proba=COR-7

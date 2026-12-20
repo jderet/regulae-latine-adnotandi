@@ -22,7 +22,7 @@
     **CIR-5.** Subordonnants composés :
 
     - Écrits en deux mots contigus (*simul ac*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi*) : le premier mot est `SCONJ` `mark`, et les suivants en dépendent en `fixed`.
-    - Séparés (*prius… quam*, *ante… quam*) : le premier mot est `advmod` du prédicat principal, et *quam* est `mark` de la subordonnée.
+    - Séparés (*prius… quam*, *ante… quam*) : le premier mot est `advmod:tmod` du prédicat principal ([LT-3](loca-tempora.md#regle)), et *quam* est `mark` de la subordonnée.
     - Préposition + pronom + *quod* (*pro eo quod*, *ex eo quod*, *in eo quod*) : *eo* garde sa relation (`obl`), et la proposition en *quod* est `acl` de *eo*.
 
     **CIR-6.** Une subordonnée sans verbe (*si quis*, *si forte*, *quamquam fessus*, *etsi iratus*, *nemo nisi Petrus*) prend pour tête le reste promu selon [ELL-1](ellipsis.md#regle). Ce reste est `advcl`, et le subordonnant est son `mark`. *nisi* « sauf », après une négation ou une interrogation (*non… nisi*, *nemo nisi*, *nihil nisi*), relève de cette règle : `advcl`, et non `advcl:cmp`, car ce n'est pas une comparaison de degré.

@@ -9,7 +9,7 @@
 
     **LT-2.** Un complément de temps est `obl:tmod`, avec ou sans préposition : date (*eo die*, *hieme*, *in tempore*), durée (*tres annos*, *per triennium*), délai (*paucis diebus*).
 
-    **LT-3.** Un adverbe de lieu (*ibi*, *hic*, *illuc*, *inde*, *ubi*) est `advmod:lmod`. Un adverbe de temps (*tum*, *nunc*, *iam*, *postea*, *semper*, *cotidie*) est `advmod:tmod`. Les listes sont fermées, voir la norme adnotationes-latinae.
+    **LT-3.** Un adverbe de lieu (*ibi*, *hic*, *illuc*, *inde*, *ubi*) est `advmod:lmod`. Un adverbe de temps est `advmod:tmod` : tout adverbe qui situe l'action dans le temps, en mesure la durée ou en dit la fréquence, au positif comme au comparatif (*tum*, *nunc*, *iam*, *mox*, *postea*, *antea*, *prius*, *ante*, *post*, *deinde*, *olim*, *hodie*, *semper*, *cotidie*, *saepe*, *diu*, *diutius*, *saepius*). *primum*, *primo* « premièrement », qui marquent un ordre, restent `advmod` ([NUM-4](numeri.md#regle)).
 
     **LT-4.** Un lieu figuré (*in eo errore*, *ex eo*, « de là » au sens de « par suite ») est `obl`, avec `LocFig=Yes` dans MISC. S'il est exigé par le verbe (*pertinere ad*), il est `obl:arg` ([OBQ-6](obliqui.md#regle)), avec le même trait.
 
@@ -27,7 +27,7 @@
 
 **Fondements.** Pinkster (I, ch. 10) traite ensemble les compléments de lieu et de temps, qu'ils soient arguments ou satellites. La direction et l'origine peuvent être des arguments (§ 10.7 ; I, § 4.41–4.45). L'accusatif sans préposition de *domus*, *rus* et des noms de ville marque la direction (§ 10.8, § 10.17), et le locatif la situation (§ 10.4). L'ablatif marque le temps (§ 10.28), l'accusatif l'étendue (§ 10.32). Rien chez Pinkster ne fait de *Romam* un objet : la direction sans préposition a la même fonction que *in urbem*. Il en va autrement des composés de mouvement qui régissent l'accusatif (*quam urbem adisti*, *limen exirem*) : ils sont passivables (I, § 4.22), et l'accusatif est donc leur objet, d'où LT-7. Les treebanks le traitent ainsi : l'accusatif sans préposition de *transeo*, *adeo*, *praetereo*, *ineo* ou *exeo* est `obj` 83 fois dans PROIEL, 54 fois dans ITTB, 27 fois dans CIRCSE et 24 fois dans Perseus et dans UDante ; seul LLCT le met en `obl` (13 fois). Les sous-types `obl:lmod`, `obl:tmod`, `advmod:lmod` et `advmod:tmod` sont ceux d'UD pour le latin, employés par CIRCSE, UDante et ITTB.
 
-**Par rapport à adnotationes-latinae.** La norme est la même (décision 37). Elle étend `obl:lmod` aux noms de ville, à l'origine et au passage. Elle étend `obl:tmod` à l'accusatif de durée. Ces points étaient ouverts dans la norme.
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 37). Elle étend `obl:lmod` aux noms de ville, à l'origine et au passage. Elle étend `obl:tmod` à l'accusatif de durée. Ces points étaient ouverts dans la norme. Elle définit enfin l'adverbe de temps par le sens (LT-3) : la norme renvoyait à des listes fermées qu'elle ne donne pas, et ne cite que six adverbes.
 
 ## En bref
 

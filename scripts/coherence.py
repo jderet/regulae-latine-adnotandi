@@ -13,7 +13,8 @@ Familles (toutes par défaut) :
   acc      accusatif : OBQ-1/7, LT, DA, OC, IMP-3, ACI, INT-10 ;
   mots     subordonnants et mots à plusieurs emplois : quam, ut, cum, quo, ubi, quod, ne, si, licet… ;
   cmp      comparaison : CMP, COR, CIR-5 ;
-  pred     prédicat secondaire, attribut, apposition : PRD, NOM-3 à 5, OC.
+  pred     prédicat secondaire, attribut, apposition : PRD, NOM-3 à 5, OC ;
+  adv      adverbes de temps et de lieu : LT-3, PRE-4, CIR-2 à 5, CO-6, INT-1, COR-6.
 
 Le modèle ne représente pas des phrases entières mais des configurations : pour DET, un mot (lexème, emploi,
 fonction, accord) et ce que la norme doit lui donner (catégorie, relation, lemme) ; pour COP, une proposition
@@ -34,7 +35,7 @@ Les listes de lexèmes de DET-1, DET-2 et DET-3 sont lues dans scripts/verifier.
 linguistiques des lexèmes (interrogatif, relatif, opposition quid / quod) sont fixées dans LEXEMES.
 
 --ancienne encode le texte des fiches avant les corrections du 15 décembre 2026 (commit 2ae8497 pour DET et
-COP, fa9842a pour ptc, dat et par) et du 20 décembre 2026 (prop, cmp ; acc, mots et pred n'ont pas changé), lu à la lettre : le solveur y retrouve les contradictions qui ont
+COP, fa9842a pour ptc, dat et par) et du 20 décembre 2026 (prop, cmp, adv ; acc, mots et pred n'ont pas changé), lu à la lettre : le solveur y retrouve les contradictions qui ont
 motivé les corrections. Code de sortie :
 1 si la norme actuelle présente une contradiction, un trou ou un désaccord. La priorité de GEN-1 est
 appliquée : l'ablatif absolu et le substantivé ont leur règle propre.
@@ -1165,6 +1166,97 @@ def regles_pred(ancienne):
             ("OC-2", r_oc2), ("OC-4", r_oc4), ("OC-7", r_oc7)]
 
 
+# ============================================================================================== ADV
+# Adverbes de temps et de lieu, et mots qui sont tour à tour adverbe, préposition, subordonnant ou coordonnant.
+EMPLOIS_ADV = {
+    "tum": "TEMPS CORREL_CIR4 CUM_TUM", "iam": "TEMPS", "postea": "TEMPS SEPARE_QUAM", "diu": "TEMPS COMPARATIF",
+    "saepe": "TEMPS COMPARATIF", "olim": "TEMPS", "deinde": "TEMPS", "prius": "TEMPS SEPARE_QUAM",
+    "ante": "TEMPS LIEU REGIT_CAS SEPARE_QUAM CONTIGU_QUAM MESURE", "post": "TEMPS REGIT_CAS MESURE",
+    "circa": "LIEU REGIT_CAS", "ibi": "LIEU", "ubi": "LIEU_RELATIF INTERR SUBORD",
+    "quando": "INTERR SUBORD", "quotiens": "INTERR SUBORD AVEC_TOTIENS", "numquam": "TEMPS",
+}
+LexA, LXA = enum("LexA", list(EMPLOIS_ADV))
+EmploiA, EMA = enum("EmploiA", sorted({u for v in EMPLOIS_ADV.values() for u in v.split()}))
+UposA, UPA = enum("UposA", ["ADV", "ADP", "SCONJ", "CCONJ"])
+RelA2, RA2 = enum("RelA2", ["advmod", "advmod_tmod", "advmod_lmod", "case", "mark", "cc", "fixed"])
+PropA, PRA = enum("PropA", ["aucune", "advcl", "advcl_cmp"])      # relation de la proposition qu'il introduit
+
+
+def adv_entree():
+    return dict(lex=Const("lex_a", LexA), emploi=Const("emploi_a", EmploiA))
+
+
+def adv_sortie(s=""):
+    return dict(upos=Const("upos_a" + s, UposA), rel=Const("rel_a2" + s, RelA2), prop=Const("prop_a" + s, PropA))
+
+
+def adv_domaine(e):
+    return Or([And(e["lex"] == LXA[l], un(e["emploi"], EMA, u.split())) for l, u in EMPLOIS_ADV.items()])
+
+
+def regles_adv(ancienne):
+    corrige = not ancienne
+
+    def m(e, *ls):
+        return un(e["lex"], LXA, ls)
+
+    def em(e, *us):
+        return un(e["emploi"], EMA, us)
+
+    def a(s, up, rel, prop="aucune"):
+        return And(s["upos"] == UPA[up], s["rel"] == RA2[rel], s["prop"] == PRA[prop])
+
+    # LT-3 : « Un adverbe de temps (tum, nunc, iam, postea, semper, cotidie) est advmod:tmod. Les listes sont
+    # fermées, voir la norme adnotationes-latinae » (qui donne iam, nunc, tum, semper, diu, mox) ; depuis le
+    # 20 décembre 2026, tout adverbe qui situe dans le temps, au positif comme au comparatif
+    liste_temps = ["tum", "iam", "postea", "diu"]
+    temps = list(EMPLOIS_ADV) if corrige else liste_temps       # 20 décembre : tout adverbe de temps
+
+    def r_lt3(e, s):
+        c = And(m(e, *temps), em(e, "TEMPS", "CORREL_CIR4", "COMPARATIF" if corrige else "TEMPS"))
+        return And(Implies(c, a(s, "ADV", "advmod_tmod")),
+                   Implies(And(m(e, "ibi"), em(e, "LIEU")), a(s, "ADV", "advmod_lmod")),
+                   Implies(em(e, "TEMPS", "LIEU", "COMPARATIF", "CORREL_CIR4"), s["upos"] == UPA["ADV"]),
+                   Implies(em(e, "TEMPS", "LIEU", "COMPARATIF", "CORREL_CIR4"), s["prop"] == PRA["aucune"]),
+                   Implies(em(e, "TEMPS", "COMPARATIF"), un(s["rel"], RA2, ["advmod", "advmod_tmod"])))
+
+    def r_pre4(e, s):      # PRE-4 : régit un cas : ADP case ; sinon ADV, advmod:tmod (temps), advmod:lmod (lieu)
+        p = m(e, "ante", "post", "circa")
+        return And(Implies(And(p, em(e, "REGIT_CAS")), a(s, "ADP", "case")),
+                   Implies(And(p, em(e, "TEMPS", "MESURE", "SEPARE_QUAM")), a(s, "ADV", "advmod_tmod")),
+                   Implies(And(p, em(e, "LIEU")), a(s, "ADV", "advmod_lmod")))
+
+    def r_cir5(e, s):      # CIR-5 : séparés, le premier mot advmod du prédicat ; contigus, SCONJ mark + fixed
+        sep = "advmod_tmod" if corrige else "advmod"            # 20 décembre : advmod:tmod (LT-3)
+        return And(Implies(em(e, "SEPARE_QUAM"), a(s, "ADV", sep)),
+                   Implies(em(e, "CONTIGU_QUAM"), a(s, "SCONJ", "mark", "advcl")))
+
+    def r_cir4(e, s):      # CIR-4 : tum corrélatif advmod:tmod ; CO-6 : cum… tum, tum cc
+        return And(Implies(em(e, "CORREL_CIR4"), a(s, "ADV", "advmod_tmod")),
+                   Implies(em(e, "CUM_TUM"), a(s, "CCONJ", "cc")))
+
+    def r_neg(e, s):       # NEG : numquam advmod:tmod
+        return Implies(m(e, "numquam"), a(s, "ADV", "advmod_tmod"))
+
+    def r_int1(e, s):      # INT-1 : quando, quotiens advmod:tmod ; ubi advmod:lmod
+        return And(Implies(And(m(e, "quando", "quotiens"), em(e, "INTERR")), a(s, "ADV", "advmod_tmod")),
+                   Implies(And(m(e, "ubi"), em(e, "INTERR")), a(s, "ADV", "advmod_lmod")))
+
+    def r_cir23(e, s):     # CIR-2 : temps : cum, ubi, quando, quotiens… SCONJ mark ; CIR-3 : ubi de lieu ADV
+        return And(Implies(em(e, "SUBORD"), a(s, "SCONJ", "mark", "advcl")),
+                   # la relation de la relative (acl:relcl, advcl:relcl) relève de REL-2, hors de ce modèle
+                   Implies(em(e, "LIEU_RELATIF"), a(s, "ADV", "advmod_lmod")))
+
+    def r_cor6(e, s):      # COR-6 : totiens… quotiens : la proposition est comparative, advcl:cmp ; le relatif garde
+        # sa fonction (REL-3) ; « sans corrélatif », advcl:cmp du prédicat (20 décembre : quantus, qualis, quot)
+        cond = And(m(e, "quotiens"), em(e, "AVEC_TOTIENS") if corrige else em(e, "AVEC_TOTIENS", "SUBORD"))
+        return Implies(cond, And(s["upos"] == UPA["ADV"], s["rel"] == RA2["advmod_tmod"],
+                                 s["prop"] == PRA["advcl_cmp"]))
+
+    return [("LT-3", r_lt3), ("PRE-4", r_pre4), ("CIR-5", r_cir5), ("CIR-4/CO-6", r_cir4), ("NEG", r_neg),
+            ("INT-1", r_int1), ("CIR-2/3", r_cir23), ("COR-6", r_cor6)]
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -1370,6 +1462,15 @@ def famille_pred(ancienne, n):
                    ["rel", "tete"], decrire_pred, n)
 
 
+def decrire_adv(v):
+    return f"{v['lex']} {v['emploi']}"
+
+
+def famille_adv(ancienne, n):
+    return famille("ADV", adv_entree, adv_domaine, regles_adv(ancienne),
+                   dict(upos=UPA, rel=RA2, prop=PRA), adv_sortie, ["upos", "rel", "prop"], decrire_adv, n)
+
+
 def famille_mots(ancienne, n):
     return famille("MOTS", mots_entree, mots_domaine, regles_mots(not ancienne), dict(upos=UPM, rel=RLM), mots_sortie,
                    ["upos", "rel"], decrire_mots, n)
@@ -1381,7 +1482,8 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "acc": "accusatif (OBQ-1/7, LT, DA, OC, IMP-3, ACI, INT-10)",
             "mots": "subordonnants et mots à plusieurs emplois (quam, ut, cum, quo, ubi, quod, ne, si…)",
             "cmp": "comparaison (CMP, COR, CIR-5)",
-            "pred": "prédicat secondaire, attribut, apposition (PRD, NOM-3 à 5, OC)"}
+            "pred": "prédicat secondaire, attribut, apposition (PRD, NOM-3 à 5, OC)",
+            "adv": "adverbes de temps et de lieu (LT-3, PRE-4, CIR-2 à 5, CO-6, INT-1, COR-6)"}
 
 
 def main():
@@ -1394,9 +1496,9 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
-                      "pred": famille_pred}[f](ancienne, n)
+                      "pred": famille_pred, "adv": famille_adv}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

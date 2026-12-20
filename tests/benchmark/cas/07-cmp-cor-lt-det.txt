@@ -137,6 +137,12 @@ quantum quantus DET 2 obj @COR-6:U
 potest possum VERB 3 advcl:cmp @COR-6
 laborat laboro VERB 0 root
 
+§ cor-06c COR-6 CIR-2
+# note = quotiens sans totiens : subordonnant temporel, SCONJ mark, advcl
+quotiens quotiens SCONJ 2 mark @COR-6:HDU
+uenit venio VERB 3 advcl @COR-6
+gaudeo gaudeo VERB 0 root
+
 § cor-07 COR-7 CMP-6
 # note = quo… eo : mesures de la différence obl ; la proposition de quo advcl:cmp du prédicat principal
 quo qui PRON 2 obl @COR-7

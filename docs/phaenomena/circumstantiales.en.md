@@ -27,7 +27,7 @@
     **CIR-5.** Compound subordinators:
 
     - Written as two adjacent words (*simul ac*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi*): the first word is `SCONJ` `mark`, and the following ones depend on it as `fixed`.
-    - Separated (*prius… quam*, *ante… quam*): the first word is `advmod` of the main predicate, and *quam* is `mark` of the subordinate clause.
+    - Separated (*prius… quam*, *ante… quam*): the first word is `advmod:tmod` of the main predicate ([LT-3](loca-tempora.md#rule)), and *quam* is `mark` of the subordinate clause.
     - Preposition + pronoun + *quod* (*pro eo quod*, *ex eo quod*, *in eo quod*): *eo* keeps its relation (`obl`), and the *quod* clause is `acl` of *eo*.
 
     **CIR-6.** A verbless subordinate clause (*si quis*, *si forte*, *quamquam fessus*, *etsi iratus*, *nemo nisi Petrus*) is headed by the remnant promoted by [ELL-1](ellipsis.md#rule). That remnant is `advcl`, and the subordinator is its `mark`. *nisi* "except" after a negation or a question (*non… nisi*, *nemo nisi*, *nihil nisi*) falls under this rule. It is `advcl`, not `advcl:cmp`, because it is not a comparison of degree.

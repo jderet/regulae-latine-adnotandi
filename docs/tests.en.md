@@ -27,7 +27,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Agent complement](#agent-complement) | 5 | 12 | 14 |
 | [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 18 | 29 |
 | [Object complement](#object-complement) | 7 | 16 | 25 |
-| [Place and time](#place-and-time) | 7 | 28 | 31 |
+| [Place and time](#place-and-time) | 7 | 30 | 33 |
 | [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 17 | 20 |
 | [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 30 | 45 |
 | [Reported speech](#reported-speech) | 7 | 15 | 22 |
@@ -43,7 +43,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 23 | 30 |
 | [The double accusative](#the-double-accusative) | 9 | 16 | 26 |
 | [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 15 | 21 |
-| [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 17 | 38 |
+| [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 18 | 40 |
 | [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 26 | 35 |
 | [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 17 | 30 |
 | [The supine](#the-supine) | 5 | 9 | 17 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **780** | **1516** |
+| **Total** | **395** | **781** | **1520** |
 
-Sentences count the 775 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 776 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -1675,7 +1675,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### CMP-5
 
-[CMP-5](phaenomena/comparatio.md#rule): The second term attaches to the word that carries the degree:
+[CMP-5](phaenomena/comparatio.md#rule): The second term attaches to the word that carries the degree or the comparison:
 
 - `cmp-01` *res aliter euenit ac putabam*
     - *putabam* : head *aliter*, `advcl:cmp`
@@ -1697,7 +1697,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *idem… atque : le second terme dépend de idem, obl:cmp*
 - `cir-05b` *prius abiit quam uenimus*
     - *uenimus* : head *abiit*, `advcl`
-    - *prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée*
+    - *prius… quam séparés : prius advmod:tmod du prédicat principal, quam mark de la subordonnée*
 
 #### CMP-6
 
@@ -1891,6 +1891,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *cotidie : lemme cottidie*
 - `lt-03d` *inde profectus est*
     - *inde* : head *profectus*, `advmod:lmod`
+- `cir-05b` *prius abiit quam uenimus*
+    - *prius* : head *abiit*, `advmod:tmod`
+    - *prius… quam séparés : prius advmod:tmod du prédicat principal, quam mark de la subordonnée*
+- `cor-07b` *quanto diutius manet, tanto magis timet*
+    - *diutius* : head *manet*, `advmod:tmod`
+    - *quanto… tanto : quanto obl de sa proposition advcl:cmp, tanto obl du comparatif*
 
 #### LT-4
 
@@ -2358,10 +2364,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *ac* : head *simul*, `fixed`
     - *subordonnant composé contigu : premier mot mark, les suivants fixed*
 - `cir-05b` *prius abiit quam uenimus*
-    - *prius* : head *abiit*, `advmod`
+    - *prius* : head *abiit*, `advmod:tmod`
     - *quam* : head *uenimus*, `mark`
     - *uenimus* : head *abiit*, `advcl`
-    - *prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée*
+    - *prius… quam séparés : prius advmod:tmod du prédicat principal, quam mark de la subordonnée*
 - `cir-05c` *pro eo quod fecit, laudatur*
     - *eo* : head *laudatur*, `obl`
     - *fecit* : head *eo*, `acl`
@@ -3798,6 +3804,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *quantum* : `DET`
     - *potest* : head *laborat*, `advcl:cmp`
     - *sans corrélatif : advcl:cmp du prédicat*
+- `cor-06c` *quotiens uenit gaudeo*
+    - *quotiens* : head *uenit*, `mark`, `SCONJ`
+    - *uenit* : head *gaudeo*, `advcl`
+    - *quotiens sans totiens : subordonnant temporel, SCONJ mark, advcl*
 
 #### COR-7
 

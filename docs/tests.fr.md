@@ -25,7 +25,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Complément d'agent](#complement-dagent) | 5 | 12 | 14 |
 | [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 18 | 29 |
 | [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
-| [Lieu et temps](#lieu-et-temps) | 7 | 28 | 31 |
+| [Lieu et temps](#lieu-et-temps) | 7 | 30 | 33 |
 | [Emplois des cas et des constructions](#emplois-des-cas-et-des-constructions) | 6 | 17 | 20 |
 | [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 30 | 45 |
 | [Discours rapporté](#discours-rapporte) | 7 | 15 | 22 |
@@ -41,7 +41,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 23 | 30 |
 | [Double accusatif](#double-accusatif) | 9 | 16 | 26 |
 | [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 15 | 21 |
-| [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 17 | 38 |
+| [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 18 | 40 |
 | [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 26 | 35 |
 | [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 17 | 30 |
 | [Supin](#supin) | 5 | 9 | 17 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **780** | **1516** |
+| **Total** | **395** | **781** | **1520** |
 
-Les phrases comptent les 775 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 776 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -1673,7 +1673,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### CMP-5
 
-[CMP-5](phaenomena/comparatio.md#regle) : Le second terme se rattache au mot qui porte le degré :
+[CMP-5](phaenomena/comparatio.md#regle) : Le second terme se rattache au mot qui porte le degré ou la comparaison :
 
 - `cmp-01` *res aliter euenit ac putabam*
     - *putabam* : tête *aliter*, `advcl:cmp`
@@ -1695,7 +1695,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *idem… atque : le second terme dépend de idem, obl:cmp*
 - `cir-05b` *prius abiit quam uenimus*
     - *uenimus* : tête *abiit*, `advcl`
-    - *prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée*
+    - *prius… quam séparés : prius advmod:tmod du prédicat principal, quam mark de la subordonnée*
 
 #### CMP-6
 
@@ -1889,6 +1889,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *cotidie : lemme cottidie*
 - `lt-03d` *inde profectus est*
     - *inde* : tête *profectus*, `advmod:lmod`
+- `cir-05b` *prius abiit quam uenimus*
+    - *prius* : tête *abiit*, `advmod:tmod`
+    - *prius… quam séparés : prius advmod:tmod du prédicat principal, quam mark de la subordonnée*
+- `cor-07b` *quanto diutius manet, tanto magis timet*
+    - *diutius* : tête *manet*, `advmod:tmod`
+    - *quanto… tanto : quanto obl de sa proposition advcl:cmp, tanto obl du comparatif*
 
 #### LT-4
 
@@ -2356,10 +2362,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *ac* : tête *simul*, `fixed`
     - *subordonnant composé contigu : premier mot mark, les suivants fixed*
 - `cir-05b` *prius abiit quam uenimus*
-    - *prius* : tête *abiit*, `advmod`
+    - *prius* : tête *abiit*, `advmod:tmod`
     - *quam* : tête *uenimus*, `mark`
     - *uenimus* : tête *abiit*, `advcl`
-    - *prius… quam séparés : prius advmod du prédicat principal, quam mark de la subordonnée*
+    - *prius… quam séparés : prius advmod:tmod du prédicat principal, quam mark de la subordonnée*
 - `cir-05c` *pro eo quod fecit, laudatur*
     - *eo* : tête *laudatur*, `obl`
     - *fecit* : tête *eo*, `acl`
@@ -3796,6 +3802,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *quantum* : `DET`
     - *potest* : tête *laborat*, `advcl:cmp`
     - *sans corrélatif : advcl:cmp du prédicat*
+- `cor-06c` *quotiens uenit gaudeo*
+    - *quotiens* : tête *uenit*, `mark`, `SCONJ`
+    - *uenit* : tête *gaudeo*, `advcl`
+    - *quotiens sans totiens : subordonnant temporel, SCONJ mark, advcl*
 
 #### COR-7
 

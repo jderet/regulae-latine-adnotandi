@@ -169,7 +169,7 @@ uenit venio VERB 2 conj
 
 § li-02c LI-2
 uti ut SCONJ 3 mark @LI-2:L
-ante ante ADV 3 advmod
+ante ante ADV 3 advmod:tmod
 dixi dico VERB 0 root
 
 § li-03 LI-3

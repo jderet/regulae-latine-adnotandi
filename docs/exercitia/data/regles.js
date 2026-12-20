@@ -422,7 +422,7 @@ EXERCITIA.regles = {
  },
  "LT-3": {
   "f": "Lieu et temps",
-  "t": "Un adverbe de lieu (*ibi*, *hic*, *illuc*, *inde*, *ubi*) est `advmod:lmod`. Un adverbe de temps (*tum*, *nunc*, *iam*, *postea*, *semper*, *cotidie*) est `advmod:tmod`. Les listes sont fermées, voir la norme adnotationes-latinae."
+  "t": "Un adverbe de lieu (*ibi*, *hic*, *illuc*, *inde*, *ubi*) est `advmod:lmod`. Un adverbe de temps est `advmod:tmod` : tout adverbe qui situe l'action dans le temps, en mesure la durée ou en dit la fréquence, au positif comme au comparatif (*tum*, *nunc*, *iam*, *mox*, *postea*, *antea*, *prius*, *ante*, *post*, *deinde*, *olim*, *hodie*, *semper*, *cotidie*, *saepe*, *diu*, *diutius*, *saepius*). *primum*, *primo* « premièrement », qui marquent un ordre, restent `advmod` (NUM-4)."
  },
  "LT-4": {
   "f": "Lieu et temps",
@@ -906,7 +906,7 @@ EXERCITIA.regles = {
  },
  "COR-6": {
   "f": "Corrélatives et comparatives de manière",
-  "t": "*tantus… quantus*, *talis… qualis*, *tot… quot*, *totiens… quotiens* : la proposition de *quantus*, *qualis*, *quot* ou *quotiens* est comparative. Elle est `advcl:cmp` du corrélatif, qui porte le degré ou la qualité (CMP-5). Le relatif garde sa fonction dans sa proposition (REL-3). Le corrélatif garde la sienne : `det` d'un nom, attribut, `obj`… *tantus*, *talis*, *quantus* et *qualis* sont `DET` (DET-1). Sans corrélatif (*qualis erat*, *quantum potest*), la proposition est `advcl:cmp` du prédicat qu'elle modifie."
+  "t": "*tantus… quantus*, *talis… qualis*, *tot… quot*, *totiens… quotiens* : la proposition de *quantus*, *qualis*, *quot* ou *quotiens* est comparative. Elle est `advcl:cmp` du corrélatif, qui porte le degré ou la qualité (CMP-5). Le relatif garde sa fonction dans sa proposition (REL-3). Le corrélatif garde la sienne : `det` d'un nom, attribut, `obj`… *tantus*, *talis*, *quantus* et *qualis* sont `DET` (DET-1). Sans corrélatif (*qualis erat*, *quantum potest*), la proposition de *quantus*, *qualis* ou *quot* est `advcl:cmp` du prédicat qu'elle modifie. *quotiens* sans *totiens* est un subordonnant temporel « chaque fois que » : `SCONJ` `mark`, proposition `advcl` (CIR-2)."
  },
  "COR-7": {
   "f": "Corrélatives et comparatives de manière",

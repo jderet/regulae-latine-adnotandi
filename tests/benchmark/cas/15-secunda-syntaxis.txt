@@ -331,7 +331,7 @@ frater frater NOUN 2 obl:cmp @COR-4
 § cor-07b COR-7
 # note = quanto… tanto : quanto obl de sa proposition advcl:cmp, tanto obl du comparatif
 quanto quantus DET 3 obl @COR-7
-diutius diu ADV 3 advmod Degree=Cmp
+diutius diu ADV 3 advmod:tmod Degree=Cmp @LT-3
 manet maneo VERB 7 advcl:cmp @COR-7
 , , PUNCT 3 punct
 tanto tantus DET 6 obl @COR-7

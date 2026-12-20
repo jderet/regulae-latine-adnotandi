@@ -1373,6 +1373,12 @@
 2	potest	_	_	_	_	_	_	_	_
 3	laborat	_	_	_	_	_	_	_	_
 
+# sent_id = cor-06c
+# text = quotiens uenit gaudeo
+1	quotiens	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+3	gaudeo	_	_	_	_	_	_	_	_
+
 # sent_id = cor-07
 # text = quo plura habent, eo plura cupiunt
 1	quo	_	_	_	_	_	_	_	_
