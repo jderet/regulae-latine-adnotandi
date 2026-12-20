@@ -1,4 +1,4 @@
-716 lemmes.
+712 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -161,8 +161,6 @@
 | **pecus** | 1 | `L051445` | NOUN | nom n. 3e décl. | pecus, pecoris, n. | bétail ; troupeau |
 | **pecus** | 2 | `L051446` | NOUN | nom f. 3e décl. | pecus, udis | tête de bétail ; bête |
 | **pecus** | 3 | `L051447` | NOUN | nom m. 4e décl. | pecus, ūs, m. | bétail (= pecus, oris) |
-| **pedale** | 1 | `L051450` | NOUN | nom n. 3e décl. | pedāle, is, n. | chaussure ; mesure d'un pied |
-| **pedale** | 2 | `L051451` | NOUN | nom n. 3e décl. | pedāle | mesure d'un pied |
 | **pedalis** | 1 | `L051455` | ADJ | adjectif 2e cl. | pedālis, e | d'un pied ; long d'un pied |
 | **pedalis** | 2 | `L051456` | NOUN | nom f. 3e décl. | pedālis, is, f. | pantoufle |
 | **pedalis** | 3 | `L051457` | NOUN | nom f. 3e décl. | pedālis, is, f. | mesure (d'un pied) |
@@ -343,8 +341,6 @@
 | **Phylaceis** | 2 | `L053978` | PROPN | nom propre f. 3e décl. | Phylacēis | Laodamie, femme de Protésilas |
 | **physica** | 1 | `L054004` | NOUN | nom f. 1re décl. | physica, ae, f. | philosophie naturelle ; physique |
 | **physica** | 2 | `L054005` | NOUN | nom n. pl. 2e décl. | physica, ōrum, n. | physique ; sciences naturelles |
-| **physice** | 1 | `L054006` | ADV | adverbe | physicē | physiquement ; en naturaliste |
-| **physice** | 2 | `L054007` | NOUN | nom f. | physicē, ēs | science de la nature |
 | **physicus** | 1 | `L054009` | ADJ | adjectif 1re cl. | physicus, a, um | naturel ; physique |
 | **physicus** | 2 | `L054010` | NOUN | nom m. 2e décl. | physicus, ī, m. | philosophe de la nature ; physicien |
 | **picatus** | 1 | `L054040` | ADJ | participe adj. 1re cl. | picātus, a, um | enduit de poix ; qui sent la poix |

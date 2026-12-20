@@ -1,4 +1,4 @@
-447 entrées.
+446 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -277,7 +277,6 @@
 | **glutio** | VERB | `L030721` | 2 |  |  | gluttio 1, glutio 1 |  |  |  |
 | **Glycon** | PROPN | `L030731` | 4 |  | Glyco 4 |  |  |  |  |
 | **Gnaius** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  | Gnaius 3 |  |  |  |
-| **gnata** | NOUN | `L030752` | 1 |  | nascor 1 |  |  |  |  |
 | **Gneus** | NOUN | `L030760` | 1 |  |  | Gnaeus 1 |  |  |  |
 | **Gneus** | PROPN | `L030760` | 19 |  | Gnaeus 1 | Gnaeus 18 |  |  |  |
 | **Gnidus** | PROPN | `L030764` | 1 |  |  | Cnidus 1 |  |  |  |

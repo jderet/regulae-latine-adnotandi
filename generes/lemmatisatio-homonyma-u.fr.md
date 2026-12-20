@@ -1,4 +1,4 @@
-244 lemmes.
+242 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -45,8 +45,6 @@
 | **uberto** | 2 | `L073747` | VERB | verbe 1re conj. intr. | ūberto, īre | abonder |
 | **Ubius** | 1 | `L073757` | PROPN | nom propre m. pl. 2e décl. | Ubius, ī, m. | les Ubiens, peuple germain |
 | **Ubius** | 2 | `L073758` | ADJ | adjectif (nom propre) 1re cl. | Ubius, a, um | des Ubiens |
-| **udo** | 1 | `L073768` | VERB | verbe 1re conj. tr. | ūdō, āvī, āre | mouiller ; humecter |
-| **udo** | 2 | `L073769` | NOUN | nom m. 3e décl. | ūdō, ōnis, m. | chausson de feutre |
 | **ve** | 1 | `L073774` | SCONJ | conjonction | ve | ou (enclitique) |
 | **ve** | 2 | `L076736` | — |  | vē | ve- (particule inséparable : trop ou trop peu) |
 | **Vedius** | 1 | `L073812` | ADJ | adjectif (nom propre) 1re cl. | Vēdius, a, um | Védius, gens romaine (Vedius Pollion) |

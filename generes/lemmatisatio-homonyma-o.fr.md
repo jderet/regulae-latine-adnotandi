@@ -1,4 +1,4 @@
-171 lemmes.
+169 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -165,8 +165,6 @@
 | **ostentus** | 2 | `L049731` | NOUN | nom m. 4e décl. | ostentus, ūs, m. | étalage ; montre ; feinte |
 | **ostiarius** | 1 | `L049738` | ADJ | adjectif 1re cl. | ostiārius, a, um | de la porte |
 | **ostiarius** | 2 | `L049739` | NOUN | nom m. 2e décl. | ostiārius, ii, m. | portier |
-| **osus** | 1 | `L049776` | ADJ | participe adj. 1re cl. | ōsus | haïssant |
-| **osus** | 2 | `L049777` | ADJ | adjectif 1re cl. | ōsus, a, um | haïssant ; haï |
 | **otiosus** | 1 | `L049806` | ADJ | adjectif 1re cl. | ōtiōsus, a, um | de loisir ; oisif |
 | **otiosus** | 2 | `L049807` | NOUN | nom m. 2e décl. | ōtiōsus, ī, m. | simple particulier ; civil |
 | **ovatus** | 1 | `L049823` | ADJ | adjectif 1re cl. | ōvātus, a, um | ovale |

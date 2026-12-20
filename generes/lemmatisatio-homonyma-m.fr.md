@@ -1,4 +1,4 @@
-388 lemmes.
+386 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -273,8 +273,6 @@
 | **minimum** | 2 | `L044235` | NOUN | nom n. 2e décl. | minimum, ī | la plus petite quantité |
 | **minister** | 1 | `L044241` | ADJ | adjectif 1re cl. | minister, tra, trum | qui sert ; serviable |
 | **minister** | 2 | `L044242` | NOUN | nom m. 2e décl. | minister, trī, m. | serviteur ; aide ; assistant |
-| **mino** | 1 | `L044266` | VERB | verbe 1re conj. tr. et intr. | minō, āvī, ātum, āre | conduire (le bétail) ; menacer |
-| **mino** | 2 | `L044267` | VERB | verbe 1re conj. | minō, āre | menacer (= minor) |
 | **minor** | 1 | `L044273` | VERB | verbe dép. 1re conj. | minor, ātus sum, ārī | menacer ; faire saillie |
 | **minor** | 2 | `L044275` | ADJ | adjectif 1re cl. | minor, us | plus petit ; moindre ; inférieur |
 | **Minucius** | 1 | `L044292` | PROPN | nom propre m. 2e décl. | Minucius, ī, m. | Minucius, nom d'une gens romaine (M. Minucius Rufus) |

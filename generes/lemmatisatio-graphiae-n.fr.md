@@ -1,4 +1,4 @@
-426 renvois.
+431 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@
 | *nae* | **ne** | `L046171` | interjection | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *naenia* | **Nenia** | `L046381` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *naenia* | **nenia** | `L046382` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *Naevia porta* | **Naevius** | `L045825` | nom propre m. 2e décl. | doublon (gaffiot), genre-nombre (ls), graphie (ls) |
+| *Naevia porta* | **Naevius** | `L045825` | nom propre m. 2e décl. | doublon (gaffiot), genre-nombre (ls) |
 | *Naharvali* | **Nahanarvalus** | `L045833` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Naides* | **Naiades** | `L045834` | nom propre f. pl. 3e décl. | graphie (gaffiot) |
 | *Nais* | **Naias** | `L045835` | nom propre f. 3e décl. | forme (ls), graphie (georges) |
@@ -43,6 +43,7 @@
 | *Naresi* | **Nareri** | `L045901` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *narica* | **narita** | `L045911` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *nariputrens* | **nariputens** | `L045908` | nom m. 3e décl. | graphie (ls) |
+| *naritas* | **gnaritas** | `L030746` | nom f. 3e décl. | graphie (georges), graphie (ls) |
 | *Narmalchar* | **Narmalcha** | `L045913` | nom propre m. indécl. | graphie (gaffiot) |
 | *Naron* | **Naro** | `L045918` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *narratus* | **narro** | `L045930` | verbe 1re conj. tr. | forme (gaffiot), forme (ls) |
@@ -57,6 +58,7 @@
 | *Nascio* | **natio** | `L046013` | nom f. 3e décl. | graphie (ls) |
 | *nasciturus* | **nascor** | `L045959` | verbe dép. 3e conj. intr. | forme (gaffiot) |
 | *nasco* | **nascor** | `L045959` | verbe dép. 3e conj. intr. | forme (gaffiot), forme (georges), forme (ls) |
+| *nascor* | **nata** | `L045982` | nom f. 1re décl. | graphie (georges) |
 | *nasiterna* | **nassiterna** | `L045974` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *Nasus* | **Nasos** | `L045970` | nom propre f. 2e décl. | graphie (georges), graphie (ls) |
 | *natalis* | **natalis** | `L045995` | nom m. 3e décl. | doublon (gaffiot) |
@@ -73,6 +75,7 @@
 | *naucella* | **navicella** | `L046075` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *nauci* | **naucum** | `L046061` | nom n. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *nauclerius* | **nauclericus** | `L046051` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
+| *naucula* | **navicula** | `L046076` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *nauculor* | **naviculor** | `L046081` | verbe dép. 1re conj. intr. | graphie (ls) |
 | *naufragor* | **naufrago** | `L046069` | verbe 1re conj. intr. | genre-nombre (georges), graphie (gaffiot) |
 | *naufragosus* | **naufragiosus** | `L046067` | adjectif 1re cl. | genre-nombre (georges), graphie (gaffiot), graphie (georges) |
@@ -172,6 +175,7 @@
 | *nequinont* | **nequeo** | `L046467` | verbe 4e conj. intr. | forme (gaffiot) |
 | *nequities* | **nequitia** | `L046478` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *nequitur* | **nequeo** | `L046467` | verbe 4e conj. intr. | forme (gaffiot) |
+| *Nereine* | **Nerine** | `L046498` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Nereius* | **Nereis** | `L046488` | nom propre f. 3e décl. | graphie (georges) |
 | *Neria* | **Nerio** | `L046500` | nom propre f. 1re décl. | genre-nombre (georges), graphie (georges), graphie (ls) |
 | *Neriene* | **Nerio** | `L046500` | nom propre f. 1re décl. | graphie (gaffiot) |
@@ -265,7 +269,7 @@
 | *nitito* | **nitor** | `L046835` | verbe dép. 3e conj. intr. | forme (gaffiot) |
 | *nive* | **neve** | `L046586` | adverbe | graphie (georges) |
 | *nive* | **ni** | `L046623` | adverbe | forme (gaffiot), forme (georges), forme (ls), graphie (gaffiot) |
-| *nixus* | **nisus** | `L046807` | nom m. 4e décl. | graphie (georges) |
+| *nixus* | **nisus** | `L046807` | nom m. 4e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *nobilitatus* | **nobilito** | `L046882` | verbe 1re conj. tr. | forme (gaffiot) |
 | *nocio* | **noceo** | `L046889` | verbe 2e conj. intr. | genre-nombre (georges) |
 | *noctiluga* | **noctiluca** | `L046903` | nom f. 1re décl. | graphie (ls) |
@@ -330,10 +334,10 @@
 | *Notos* | **Notus** | `L047141` | nom propre m. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *notos* | **Notus** | `L047141` | nom propre m. 2e décl. | graphie (georges) |
 | *notrix* | **nutrix** | `L047526` | nom f. 3e décl. | graphie (georges), graphie (ls) |
-| *novaclum* | **novaculum** | `L047148` | nom n. 2e décl. | graphie (georges) |
 | *Novaesium* | **Novesium** | `L047207` | nom propre n. 2e décl. | graphie (georges) |
 | *Novapolis* | **Neapolis** | `L046184` | nom propre f. 3e décl. | graphie (georges) |
 | *novatus* | **novo** | `L047232` | verbe 1re conj. tr. | forme (gaffiot) |
+| *novembris* | **November** | `L047181` | adjectif (nom propre) 2e cl. | graphie (gaffiot) |
 | *novemdecim* | **novendecim** | `L047192` | numéral | graphie (ls) |
 | *novemdialis* | **novendialis** | `L047194` | adjectif 2e cl. | graphie (georges) |
 | *novendialia* | **novendial** | `L047193` | nom n. 3e décl. | genre-nombre (gaffiot) |
@@ -395,6 +399,7 @@
 | *nunquam* | **numquam** | `L047420` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *nunquid* | **numquid** | `L047425` | adverbe | graphie (ls) |
 | *nunquis* | **numquis** | `L047427` | pronom | graphie (ls) |
+| *nuntius* | **nuntia** | `L047455` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *nuperrime* | **nuper** | `L047464` | adverbe | graphie (georges) |
 | *Nupsis* | **Nupsia** | `L047467` | nom propre f. | genre-nombre (gaffiot) |
 | *nuptuo* | **nupturio** | `L047479` | verbe 4e conj. intr. | genre-nombre (georges) |

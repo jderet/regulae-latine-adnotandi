@@ -464,10 +464,15 @@ def lire_lasla():
                     PARTICIPES["LASLA"][(t[1], t[3], t[2])] += 1
                 if t[3] == "ADJ" and len(t) > 13 and "IpoLemma" in t[13]:
                     LASLA_HYPO[cle(t[2])] += 1     # participe-adjectif (hypolemme de LiLa)
+                if len(t) > 13:
+                    for p in t[13].split("|"):
+                        if p.startswith("lilaLemma:"):
+                            LASLA_LILA[cle(t[2])]["lemma/" + p[10:]] += 1
     return data
 
 
 LASLA_HYPO = collections.Counter()
+LASLA_LILA = collections.defaultdict(collections.Counter)   # clé du lemme LASLA -> lemmes LiLa auxquels il est relié
 FINS_PART = {"us": ("us", "a", "um", "i", "ae", "o", "am", "os", "as", "is", "e", "orum", "arum"),
              "ns": ("ns", "ntis", "nti", "ntem", "nte", "ntes", "ntium", "ntibus", "ntia", "ntum")}
 
@@ -657,7 +662,8 @@ def ls_vers_lila(archive):
     import tarfile
     chemin = os.path.join(os.path.dirname(archive), "ls-lila.json")
     if os.path.exists(chemin) and os.path.getmtime(chemin) >= os.path.getmtime(archive):
-        donnees = json.load(open(chemin))
+        with open(chemin) as f:
+            donnees = json.load(f)
         if donnees.get("version") == 2:
             return donnees["liens"]
     with tarfile.open(archive) as t:
@@ -672,7 +678,8 @@ def ls_vers_lila(archive):
             lemmes = re.findall(r"<http://lila-erc\.eu/data/id/lemma/(\d+)>", objets.group(1)) if objets else []
             if lemmes:
                 out[m.group(1)] = lemmes
-    json.dump({"version": 2, "liens": out}, open(chemin, "w"))
+    with open(chemin, "w") as f:
+        json.dump({"version": 2, "liens": out}, f)
     return out
 
 
@@ -697,14 +704,10 @@ LILA_BASES = {
     "L063567": "3015",    # scrupulus « petite pierre pointue » : famille de scrupus, scrupulosus
     "L009951": "559",     # bucula « génisse » : famille de bos
     "L036694": "1249",    # insipio « n'être pas dans son bon sens » : famille de desipio, insipiens
-    "L006939": "400",     # assis « as » : famille de as (assarius, centussis)
-    "L006940": "430",     # assis « essieu, planche » : famille de axis (assula, axiculus)
-    "L008989": "539",     # bibio « moucheron du vin » : famille de bibo
     "L015655": "926",     # commeto « aller souvent » : famille de commeo
     "L016532": "972",     # conditum « vin aromatisé » : famille de condio
     "L027203": "1014",    # exsolesco « se désaccoutumer » : famille de soleo (insolens)
     "L029327": "1632",    # frivusculum « petite bagatelle » : famille de frivolus
-    "L029407": "1634",    # frus « feuillage » : famille de frons, frondis
     "L040294": "156",     # libraria « fileuse en chef » : famille de libra
     "L040295": "2088",    # libraria « copiste ; librairie » : famille de liber « livre »
     "L043339": "2226",    # mellina « hydromel » : famille de mel
@@ -712,7 +715,31 @@ LILA_BASES = {
     "L050433": "2519",    # panicula « panicule ; tumeur » : famille de panus
     "L071815": "3291",    # totus « tout entier » : famille de totalis
     "L071816": "3305",    # totus « si grand » : famille de tot
-    "L076431": "1271",    # zaconus « diacre » : famille de diaconus
+    "L014468": "860",     # claudo « fermer » : famille de clausa, circumcludo (non claudus « boiteux »)
+    "L011635": "686",     # cardo « gond, pivot » : famille de cardinalis, cardineus
+    "L059668": "2850",    # ratis « radeau » : famille de ratiaria, ratiarius
+    "L039479": "2022",    # latex « cachette » : famille de lateo (latebra, delitisco)
+    "L029301": "1630",    # frigo « griller » : famille de frixorium, confrigo
+    "L040539": "1393",    # limo « limer » : famille de lima (delimo, elimatio)
+    "L054373": "2647",    # pistrix « boulangère » : famille de pinso, pinsitor
+    "L055038": "2693",    # polygonium « renouée » : famille de polygonos (la plante)
+    "L055039": "2694",    # polygonium « polygone » : famille de polygonus, polygona
+    "L008161": "496",     # Bacchius « de Bacchus » : famille de baccho, bacchatio
+    # Le CIRCSE relie l'article du Lewis & Short au mauvais homonyme : la base l'emporte sur lui.
+    "L023265": "1317",    # dolium « jarre » : famille de doliarium, doliolum (le CIRCSE donne le nœud de doleo)
+    "L023266": "975",     # dolium « chagrin » (= dolor) : famille de doleo, dolor
+    "L028132": "",        # feralis « funèbre » : nœud sans base (le CIRCSE donne celui de ferus)
+    "L028133": "1371",    # feralis « sauvage » : famille de ferus, fera, ferinus
+    "L029347": "1634",    # frons « feuillage » : famille de frondeo, frondosus (le CIRCSE donne celui de bifrons)
+    "L029348": "1635",    # frons « front » : famille de bifrons, frontale
+    "L011188": "664",     # canna « roseau » : famille de cannetum, canniciae, cannula (le CIRCSE donne l'autre nœud)
+    "L011189": "663",     # canna « bidon, cruche » : famille de canale, cannatus
+}
+# Nœud choisi à la main, avant le CIRCSE : homonymes de même base, que seul l'usage du LASLA départage, et liens
+# du CIRCSE vers un autre mot.
+LILA_NOEUDS = {
+    "L049208": "lemma/115142",   # oppugno « attaquer, assiéger » : le nœud des 173 mots du LASLA (César, Tite-Live)
+    "L059366": "lemma/121320",   # quisque : le CIRCSE relie l'article du Lewis & Short au nœud de quis
 }
 LILA_CLASSES = [
     ("lemme", "un seul lemme LiLa de même graphie et de même catégorie"),
@@ -720,6 +747,9 @@ LILA_CLASSES = [
     ("circse", "plusieurs lemmes, départagés par la correspondance Lewis & Short → LiLa du CIRCSE"),
     ("base", "plusieurs lemmes, départagés par la famille de mots (base LiLa) que la norme attribue à l'entrée"),
     ("elimination", "plusieurs lemmes, départagés par élimination (l'homonyme a pris l'autre nœud)"),
+    ("lasla", "plusieurs lemmes, dont un seul est relié par le LASLA au lemme de même graphie"),
+    ("manuel", "plusieurs lemmes, nœud choisi à la main (usage du LASLA, lien erroné du CIRCSE)"),
+    ("double", "entrée de deux catégories (ADV et ADP) : un lemme LiLa pour chacune"),
     ("hypolemme", "pas de lemme, mais un hypolemme de même catégorie (LD-8)"),
     ("categorie", "même graphie, mais dans une autre catégorie seulement"),
     ("ambigu", "plusieurs lemmes que rien ne départage"),
@@ -780,11 +810,19 @@ def lila(V, lasla):
             bons = [n for n in lem if lila_morpho(e, B.noeud(n)) is not False]
             if len(bons) == 1:
                 res[i] = ["flexion", lem, bons[0], circ]
+            elif i in LILA_BASES and len(pris := [n for n in (bons or lem) if n.startswith("lemma/") and (
+                    LILA_BASES[i] in B.bases[n.split("/")[1]] if LILA_BASES[i] else not B.bases[n.split("/")[1]])]) == 1:
+                # Choix de la norme d'après la famille de mots (« » : le seul candidat sans famille).
+                res[i] = ["base", lem, pris[0], circ]
+            elif LILA_NOEUDS.get(i) in lem:
+                res[i] = ["manuel", lem, LILA_NOEUDS[i], circ]
             elif len(pris := [n for n in (bons or lem) if n in circ]) == 1 and "," not in e["upos"]:
                 res[i] = ["circse", lem, pris[0], circ]
-            elif i in LILA_BASES and len(pris := [n for n in (bons or lem) if n.startswith("lemma/")
-                                                  and LILA_BASES[i] in B.bases[n.split("/")[1]]]) == 1:
-                res[i] = ["base", lem, pris[0], circ]
+            elif "," in e["upos"] and all(len(par := [n for n in lem if B.noeud(n)["upos"] in LILA_COMPAT.get(u, {u})]) == 1
+                                          for u in sorted(ups)):
+                # Entrée de deux catégories (*super* ADV et ADP) : un nœud par catégorie, choisi d'après l'UPOS du mot.
+                res[i] = ["double", lem, " ".join(f"{u}:{[n for n in lem if B.noeud(n)['upos'] in LILA_COMPAT.get(u, {u})][0]}"
+                                                  for u in sorted(ups)), circ]
             else:
                 res[i] = ["ambigu", bons or lem, None, circ]
         elif hyp:
@@ -796,13 +834,32 @@ def lila(V, lasla):
     groupes = collections.defaultdict(list)
     for i in res:
         groupes[(cle(V.L[i]["lemme"]), V.L[i]["upos"])].append(i)
+
+    def noeuds(r):
+        return [x.split(":")[-1] for x in r[2].split()] if r[2] else []
+
+    def eliminer():
+        for g in groupes.values():
+            reste = [i for i in g if res[i][0] == "ambigu"]
+            pris = {n for i in g for n in noeuds(res[i])}
+            if len(reste) == 1 and pris:
+                libres = [n for n in res[reste[0]][1] if n not in pris]
+                if len(libres) == 1:
+                    res[reste[0]][0], res[reste[0]][2] = "elimination", libres[0]
+    eliminer()
+    # Usage du LASLA : la seule entrée ambiguë d'un groupe reçoit le seul candidat que le LASLA relie à un lemme de
+    # même graphie, s'il n'est retenu par aucune autre entrée (le *scena* « hache » ne prend pas le nœud de *scaena*).
+    retenus = {n for r in res.values() for n in noeuds(r)}
     for g in groupes.values():
         reste = [i for i in g if res[i][0] == "ambigu"]
-        pris = {res[i][2] for i in g if res[i][2]}
-        if len(reste) == 1 and pris:
-            libres = [n for n in res[reste[0]][1] if n not in pris]
-            if len(libres) == 1:
-                res[reste[0]][0], res[reste[0]][2] = "elimination", libres[0]
+        if len(reste) == 1:
+            i = reste[0]
+            usage = LASLA_LILA.get(cle(V.L[i]["lemme"]), {})
+            utilises = [n for n in res[i][1] if usage.get(n) and n not in retenus]
+            if len(utilises) == 1:
+                res[i][0], res[i][2] = "lasla", utilises[0]
+                retenus.add(utilises[0])
+    eliminer()
 
     # Pondération par l'usage du LASLA : (clé du lemme, UPOS) → entrées de même clé et de même UPOS.
     par_cle = collections.defaultdict(list)
@@ -877,10 +934,27 @@ def lila(V, lasla):
             "| Entrée | Lemme | Glose | Nœud retenu | Sa famille | Autres candidats |", "|---|---|---|---|---|---|"]
     for i in par_base:
         n = res[i][2]
-        out.append(f"| `{i}` | *{V.L[i]['lemme']}* | {echapper(V.L[i].get('glose_fr', ''))} | {n} (base {LILA_BASES[i]}) | "
-                   f"{B.famille(LILA_BASES[i], sauf=res[i][1])} | "
+        out.append(f"| `{i}` | *{V.L[i]['lemme']}* | {echapper(V.L[i].get('glose_fr', ''))} | {n} ({'base ' + LILA_BASES[i] if LILA_BASES[i] else 'sans base'}) | "
+                   f"{B.famille(LILA_BASES[i], sauf=res[i][1]) if LILA_BASES[i] else '—'} | "
                    + "<br>".join(f"{c} (base {', '.join(sorted(B.bases[c.split('/')[1]])) or '—'})"
                                  for c in res[i][1] if c != n) + " |")
+    # Nœuds pris par plusieurs entrées : les graphies d'un même mot ont été fondues au Vocabularium (décision 119
+    # d'adnotationes-latinae) ; il reste des homonymes que LiLa réunit sous un seul lemme.
+    par_noeud = collections.defaultdict(list)
+    for i, r in res.items():
+        for n in noeuds(r):
+            par_noeud[n].append(i)
+    partages = sorted((n for n, ids in par_noeud.items() if len(ids) > 1), key=lambda n: cle(V.L[par_noeud[n][0]]["lemme"]))
+    out += ["", "### Homonymes que LiLa confond", "",
+            f"{nb(len(partages))} nœuds de LiLa sont pris par plusieurs entrées du Vocabularium "
+            f"({nb(sum(len(par_noeud[n]) for n in partages))} entrées). Les graphies d'un même mot ont été fondues au "
+            "Vocabularium (décision 119 d'adnotationes-latinae) ; restent des mots distincts que LiLa réunit : "
+            "homonymes, noms propres de référents différents, paires majuscule / minuscule, formations voisines. "
+            "Pour eux, `LiLa=` ne distingue pas ce que `Lemme=` distingue.", "",
+            "| Nœud | Entrées |", "|---|---|"]
+    for n in partages:
+        out.append(f"| {B.decrire(n)} | " + "<br>".join(
+            f"`{i}` *{V.L[i]['lemme']}* {V.L[i]['upos']} « {echapper(V.L[i].get('glose_fr', ''))} »" for i in par_noeud[n]) + " |")
     abs_circ = [i for i, r in res.items() if r[0] == "absent" and r[3]]
     out += ["", "### Entrées absentes que le CIRCSE relie à LiLa", "",
             f"{nb(len(abs_circ))} entrées n'ont aucun nœud de même graphie, mais l'article du Lewis & Short qui "

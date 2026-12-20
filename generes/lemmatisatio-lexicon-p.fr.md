@@ -373,7 +373,7 @@
 | **Peneius** | ADJ | `L051706` | 1 |  | Peneius 1 |  |  |  |  |
 | **penes** | ADP | `L051714` | 11 | penes 7 |  | penes 1 | penes 3 |  |  |
 | **penetrabilis** | ADJ | `L051720` | 1 |  |  | penetrabilis 1 |  |  |  |
-| **penetrale** | NOUN | `L051723` | 1 | penetrale 1 |  |  |  |  |  |
+| **penetral** | NOUN | `L051722` | 1 | penetrale 1 |  |  |  |  |  |
 | **penetralis** | ADJ | `L051725` | 4 | penetralis 2 | penetralis 2 |  |  |  |  |
 | **penetratio** | NOUN | `L051728` | 1 |  |  |  | penetratio 1 |  |  |
 | **penetro** | VERB | `L051730` | 11 | penetro 4 |  | penetro 3 | penetro 1 |  | penetro 3 |
@@ -1141,7 +1141,7 @@
 | **posterus** | NOUN | `L055455` | 2 |  |  |  | posterus 2 |  |  |
 | **posthac** | ADV | `L055463` | 12 | posthac 1 |  | posthac 11 |  |  |  |
 | **postis** | NOUN | `L055483` | 5 | postis 2 | postis 2 | postis 1 |  |  |  |
-| **postmodum** | ADV | `L055489` | 48 |  |  |  | postmodum 46 |  | postmodum 2 |
+| **postmodo** | ADV | `L055488` | 48 |  |  |  | postmodum 46 |  | postmodum 2 |
 | **postpono** | VERB | `L055493` | 9 |  |  | postpono 2 | postpono 1 |  | postpono 6 |
 | **postquam** | ADV | `L055497` | 1 |  | postquam 1 |  |  |  |  |
 | **postquam** | SCONJ | `L055497` | 251 | postquam 3 | postquam 14 | postquam 35 | postquam 43 | postquam 143 | postquam 13 |

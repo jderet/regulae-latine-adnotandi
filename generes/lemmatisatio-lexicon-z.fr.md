@@ -1,4 +1,4 @@
-31 entrées.
+32 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -8,6 +8,7 @@
 | **Zaccheus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  | Zaccheus 3 |  |  |  |
 | **zacharia** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | zacharia 1 |  |  |
 | **Zacharias** | PROPN | `L076428` | 4 |  |  |  | zacharias 4 |  |  |
+| **zacon** | NOUN | `L076430` | 4 |  |  |  | diacon 4 |  |  |
 | **zacritus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  | zacritus 1 |  |  |  |  |
 | **Zalacus** (LX-8, hors Vocabularium) | PROPN | — | 1 | zalacus 1 |  |  |  |  |  |
 | **Zaleucus** | PROPN | `L076440` | 1 |  |  | Zaleucus 1 |  |  |  |

@@ -1,9 +1,10 @@
-553 renvois.
+561 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
 | *Ra* | **Rha** | `L061110` | nom propre m. indécl. | graphie (gaffiot) |
 | *rabia* | **rabies** | `L059457` | nom f. | graphie (georges) |
+| *rabo* | **arrabo** | `L006382` | nom m. 3e décl. | graphie (gaffiot) |
 | *rabo* | **rhabo** | `L061112` | nom m. 3e décl. | graphie (gaffiot) |
 | *raca* | **racana** | `L059478` | nom f. 1re décl. | forme (gaffiot), forme (georges), graphie (georges) |
 | *racena* | **racana** | `L059478` | nom f. 1re décl. | graphie (georges) |
@@ -92,6 +93,7 @@
 | *reconditus* | **reconditus** | `L059897` | participe adj. 1re cl. | doublon (ls) |
 | *reconligo* | **recolligo** | `L059874` | verbe 3e conj. tr. | graphie (georges) |
 | *reconmentor* | **recommentor** | `L059878` | verbe dép. 1re conj. tr. | graphie (gaffiot), graphie (georges) |
+| *recordatus* | **recordatus** | `L059919` | participe adj. 1re cl. | doublon (gaffiot) |
 | *recordo* | **recordor** | `L059921` | verbe dép. 1re conj. tr. et intr. | forme (gaffiot), forme (georges), forme (ls) |
 | *recreatus* | **recreo** | `L059934` | verbe 1re conj. tr. | forme (gaffiot) |
 | *rectilinius* | **rectilineus** | `L059947` | adjectif 1re cl. | graphie (georges) |
@@ -108,6 +110,7 @@
 | *recusatus* | **recuso** | `L059977` | verbe 1re conj. tr. | forme (gaffiot) |
 | *recussus* | **recutio** | `L059980` | verbe 3e mixte conj. tr. | forme (gaffiot), forme (ls) |
 | *reda* | **raeda** | `L059517` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *redaccendo* | **reaccendo** | `L059725` | verbe 3e conj. tr. | graphie (georges), graphie (ls) |
 | *redactus* | **redigo** | `L060022` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *redaedifico* | **reaedifico** | `L059727` | verbe 1re conj. tr. | graphie (georges) |
 | *redamptruo* | **redamtruo** | `L059989` | verbe 1re conj. intr. | graphie (gaffiot), graphie (georges) |
@@ -156,8 +159,8 @@
 | *refossus* | **refodio** | `L060130` | verbe 3e mixte conj. tr. | forme (gaffiot), forme (ls) |
 | *refotus* | **refoveo** | `L060138` | verbe 2e conj. tr. | forme (gaffiot), forme (ls) |
 | *refractus* | **refringo** | `L060164` | verbe 3e conj. tr. | doublon (gaffiot), doublon (georges), forme (gaffiot), forme (ls) |
-| *refraenatio* | **refrenatio** | `L060149` | nom f. 3e décl. | graphie (ls) |
-| *refraeno* | **refraenatio** | `L060144` | nom f. 3e décl. | graphie (georges) |
+| *refraenatio* | **refrenatio** | `L060149` | nom f. 3e décl. | graphie (georges), graphie (ls) |
+| *refraeno* | **refrenatio** | `L060149` | nom f. 3e décl. | graphie (georges) |
 | *refraeno* | **refreno** | `L060150` | verbe 1re conj. tr. | graphie (ls) |
 | *refrago* | **refragor** | `L060148` | verbe dép. 1re conj. intr. | genre-nombre (georges) |
 | *refricaturus* | **refrico** | `L060152` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
@@ -330,11 +333,13 @@
 | *retrorsus* | **retrorsum** | `L061016` | adverbe | genre-nombre (gaffiot) |
 | *retrorsus* | **retroversus** | `L061020` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *retrorsus* | **retroversus** | `L061021` | adverbe | graphie (gaffiot) |
-| *retroversum* | **retrovorsum** | `L061024` | adverbe | genre-nombre (georges) |
+| *retroversum* | **retroversus** | `L061021` | adverbe | genre-nombre (georges), graphie (gaffiot) |
 | *retroversus* | **retroversus** | `L061022` | adjectif 1re cl. | doublon (georges) |
+| *retrovorsum* | **retroversus** | `L061021` | adverbe | graphie (ls) |
 | *retrouorsus* | **retroversus** | `L061020` | adjectif 1re cl. | graphie (ls) |
 | *rettudi* | **retundo** | `L061028` | verbe 3e conj. tr. | forme (gaffiot) |
-| *retunsus* | **retusus** | `L061031` | participe adj. 1re cl. | graphie (gaffiot) |
+| *retundo* | **retusus** | `L061031` | participe adj. 1re cl. | graphie (gaffiot) |
+| *retunsus* | **retusus** | `L061031` | participe adj. 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *retusus* | **retusus** | `L061031` | participe adj. 1re cl. | doublon (ls) |
 | *reu* | **rheu** | `L061178` | nom n. indécl. | graphie (gaffiot) |
 | *revelatus* | **revelo** | `L061041` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -396,6 +401,7 @@
 | *Rhetus* | **Rhaetus** | `L061120` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *rheubarbarum* | **reuponticum** | `L061105` | nom n. 2e décl. | graphie (georges) |
 | *rheuma* | **rheuma** | `L061180` | nom n. 3e décl. | doublon (gaffiot) |
+| *rheuponticum* | **reuponticum** | `L061105` | nom n. 2e décl. | graphie (gaffiot) |
 | *Rhimetalces* | **Rhemetalces** | `L061155` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *rhinthon* | **Rhinton** | `L061201` | nom propre m. 3e décl. | graphie (ls) |
 | *Rhipeus* | **Ripheus** | `L061384` | nom propre m. 3e décl. | graphie (gaffiot) |
@@ -425,7 +431,7 @@
 | *Rhoxane* | **Roxane** | `L061586` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Rhoxolani* | **Roxolanus** | `L061587` | nom propre m. pl. 2e décl. | graphie (ls) |
 | *rhoxolani* | **Roxolanus** | `L061587` | nom propre m. pl. 2e décl. | graphie (ls) |
-| *rhythmica* | **rhythmice** | `L061297` | nom f. 1re décl. | graphie (gaffiot) |
+| *rhythmica* | **rhythmice** | `L061297` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *rictum* | **rictus** | `L061318` | nom m. 4e décl. | genre-nombre (georges), genre-nombre (ls), graphie (gaffiot) |
 | *rideor* | **rideo** | `L061323` | verbe 2e conj. tr. et intr. | forme (gaffiot) |
 | *ridiclus* | **ridiculus** | `L061336` | adjectif 1re cl. | graphie (georges) |
@@ -511,6 +517,7 @@
 | *rubrus* | **ruber** | `L061598` | adjectif 1re cl. | doublon (gaffiot), graphie (georges), graphie (ls) |
 | *ructatio* | **ructamen** | `L061640` | nom n. 3e décl. | graphie (gaffiot) |
 | *ructor* | **ructo** | `L061645` | verbe dép. 1re conj. tr. et intr. | forme (gaffiot), forme (georges), forme (ls) |
+| *ructuo* | **ructo** | `L061645` | verbe dép. 1re conj. tr. et intr. | graphie (georges), graphie (ls) |
 | *ructuor* | **ructo** | `L061645` | verbe dép. 1re conj. tr. et intr. | doublon (georges) |
 | *rudens* | **rudo** | `L061670` | verbe 3e conj. tr. et intr. | forme (gaffiot), forme (georges), forme (ls) |
 | *ruderatus* | **rudero** | `L061657` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -526,6 +533,7 @@
 | *Rumia* | **Rumina** | `L061731` | nom propre f. 1re décl. | graphie (georges) |
 | *Rumina* | **Rumia** | `L061724` | nom propre f. 1re décl. | forme (gaffiot) |
 | *Rumina* | **Rumina** | `L061731` | nom propre f. 1re décl. | doublon (georges), doublon (ls) |
+| *rumpia* | **rhomphaea** | `L061271` | nom f. 1re décl. | graphie (gaffiot) |
 | *rupa* | **rupes** | `L061765` | nom f. 3e décl. | graphie (ls) |
 | *ruptus* | **rumpo** | `L061748` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *ruri* | **rus** | `L061790` | nom n. 3e décl. | forme (gaffiot) |

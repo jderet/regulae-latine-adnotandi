@@ -1,4 +1,4 @@
-167 lemmes.
+165 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -129,8 +129,6 @@
 | **frequentatus** | 2 | `L029249` | NOUN | nom m. 4e décl. | frequentātus, ūs, m. | fréquentation |
 | **fretus** | 1 | `L029260` | ADJ | adjectif 1re cl. | frētus, a, um | confiant en ; comptant sur |
 | **fretus** | 2 | `L029261` | NOUN | nom m. 4e décl. | frētus, ūs, m. | confiance |
-| **frictus** | 1 | `L029276` | ADJ | participe adj. 1re cl. | frictus, a | frotté ; grillé |
-| **frictus** | 2 | `L029277` | NOUN | nom m. 4e décl. | frictus, ūs, m. | frottement |
 | **frigo** | 1 | `L029301` | VERB | verbe 3e conj. tr. | frīgo, frīxī, frīctum, ere | griller ; frire |
 | **frigo** | 2 | `L029302` | VERB | verbe 3e conj. intr. | frigō, ere | pousser des cris aigus |
 | **frigo** | 3 | `L029303` | VERB | verbe 3e conj. tr. | frigō, ere | dresser (= erigo) |

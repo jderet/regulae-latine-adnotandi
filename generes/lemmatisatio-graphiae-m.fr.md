@@ -1,4 +1,4 @@
-1036 renvois.
+1053 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@
 | *madefio* | **madefacio** | `L041773` | verbe dép. 3e mixte conj. tr. | graphie (georges) |
 | *madidatus* | **madido** | `L041786` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
 | *madon* | **mados** | `L041789` | nom f. 2e décl. | genre-nombre (ls) |
-| *maea* | **maia** | `L041987` | nom f. 1re décl. | graphie (gaffiot) |
+| *maea* | **maia** | `L041987` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *Maeandros* | **Maeander** | `L041795` | nom propre m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Maeandrus* | **Maeander** | `L041795` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *Maecia* | **Metia** | `L043941` | nom propre f. 1re décl. | graphie (ls) |
@@ -50,7 +50,7 @@
 | *Maeones* | **Maeon** | `L041830` | nom propre m. pl. 3e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *Maeoni* | **Maeon** | `L041830` | nom propre m. pl. 3e décl. | graphie (gaffiot) |
 | *Maeotius* | **Maeoticus** | `L041839` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
-| *maerens* | **moerens** | `L044616` | participe adj. 2e cl. | graphie (ls) |
+| *maereo* | **maerens** | `L041844` | participe adj. 2e cl. | graphie (ls) |
 | *maereor* | **maereo** | `L041845` | verbe 2e conj. tr. et intr. | forme (ls), genre-nombre (georges) |
 | *Maesuli* | **Massylus** | `L042728` | nom propre m. pl. 2e décl. | graphie (georges) |
 | *Maevia* | **Maevius** | `L041861` | nom propre m. 2e décl. | genre-nombre (georges) |
@@ -126,8 +126,9 @@
 | *Maltinus* | **Malthinus** | `L042141` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *maltinus* | **Malthinus** | `L042141` | nom propre m. 2e décl. | graphie (ls) |
 | *malvacius* | **malvaceus** | `L042144` | adjectif 1re cl. | graphie (georges) |
+| *malum* | **malogranatum** | `L042135` | nom n. 2e décl. | graphie (georges) |
 | *malum* | **malum** | `L042151` | nom n. 2e décl. | doublon (gaffiot) |
-| *malusgranata* | **malumgranatum** | `L042152` |  | graphie (georges) |
+| *malusgranata* | **malogranatum** | `L042135` | nom n. 2e décl. | graphie (georges) |
 | *Mamaea* | **Mammaea** | `L042176` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Mamaeanus* | **Mammaea** | `L042176` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Mambre* | **Mambra** | `L042159` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
@@ -160,6 +161,7 @@
 | *maniciolum* | **manuciolum** | `L042403` | nom n. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *manicium* | **manucium** | `L042404` | nom n. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *manicla* | **manicula** | `L042299` | nom f. 1re décl. | graphie (gaffiot) |
+| *manicleatus* | **manicatus** | `L042292` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *manicola* | **manicula** | `L042299` | nom f. 1re décl. | graphie (georges) |
 | *manifestatus* | **manifesto** | `L042306` | verbe 1re conj. tr. | forme (gaffiot) |
 | *maniplaris* | **manipularis** | `L042318` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -198,7 +200,6 @@
 | *maratum* | **marathrus** | `L042442` | nom m. 2e décl. | graphie (georges) |
 | *Marcellina* | **Marcellinus** | `L042450` | nom propre m. 2e décl. | genre-nombre (gaffiot) |
 | *marcellus* | **marculus** | `L042491` | nom m. 2e décl. | graphie (gaffiot) |
-| *Marcia aqua* | **Marcia** | `L042460` | adjectif (nom propre) | graphie (ls) |
 | *Marcianus* | **Martianus** | `L042644` | nom propre m. 2e décl. | graphie (georges), graphie (ls) |
 | *Marcomanni* | **Marcomanus** | `L042486` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *marcomanni* | **Marcomanus** | `L042486` | nom propre m. pl. 2e décl. | graphie (ls) |
@@ -301,7 +302,7 @@
 | *mavolo* | **malo** | `L042130` | verbe irrég. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *mavorte* | **mavortis** | `L042884` | nom m. 3e décl. | genre-nombre (gaffiot) |
 | *Mavortius* | **Martius** | `L042656` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *Mauretania* | **Mauritania** | `L042895` | nom propre f. 1re décl. | graphie (gaffiot) |
+| *Mauritania* | **Mauretania** | `L042889` | nom propre f. 1re décl. | graphie (georges), graphie (ls) |
 | *mauritania* | **Mauretania** | `L042889` | nom propre f. 1re décl. | graphie (ls) |
 | *Maurus* | **Maurus** | `L042897` | nom propre m. pl. 2e décl. | doublon (ls) |
 | *maxime* | **maxime** | `L042916` | adverbe | doublon (ls) |
@@ -432,6 +433,7 @@
 | *membranacius* | **membranaceus** | `L043387` | adjectif 1re cl. | graphie (ls) |
 | *Membressa* | **Membresa** | `L043397` | nom propre f. | graphie (gaffiot) |
 | *memet* | **ego** | `L024322` | adjectif | forme (ls) |
+| *memor* | **memoriter** | `L043447` | adverbe | graphie (ls) |
 | *memoradum* | **memoro** | `L043449` | verbe 1re conj. tr. | doublon (gaffiot) |
 | *memorandus* | **memorandus** | `L043428` | participe adj. 1re cl. | doublon (ls) |
 | *memorativus* | **memoralius** | `L043427` | nom m. 2e décl. | graphie (gaffiot) |
@@ -503,6 +505,7 @@
 | *Merobriga* | **Merobrica** | `L043746` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Meroiticus* | **Meroitanus** | `L043753` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *Meros* | **Merus** | `L043776` | nom propre m. 2e décl. | graphie (gaffiot) |
+| *mers* | **merx** | `L043778` | nom f. 3e décl. | graphie (ls) |
 | *mersatus* | **merso** | `L043764` | verbe 1re conj. tr. | forme (gaffiot) |
 | *mersus* | **mergo** | `L043706` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *merulus* | **merula** | `L043770` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
@@ -618,9 +621,11 @@
 | *miluus* | **miluinus** | `L044154` | adjectif 1re cl. | graphie (gaffiot) |
 | *Milyades* | **Milyas** | `L044159` | nom propre f. 3e décl. | genre-nombre (gaffiot) |
 | *min* | **minium** | `L044259` | nom n. 2e décl. | forme (gaffiot), forme (georges), forme (ls) |
+| *minctus* | **mictus** | `L044049` | nom m. 4e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *mineides* | **Minyeides** | `L044326` | nom propre f. 3e décl. | graphie (ls) |
 | *Minervium* | **Minervium** | `L044218` | nom propre n. 2e décl. | doublon (gaffiot) |
 | *Mineus* | **Minius** | `L044260` | nom propre m. 2e décl. | graphie (gaffiot) |
+| *mineus* | **minius** | `L044261` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *miniacius* | **miniaceus** | `L044222` | adjectif 1re cl. | graphie (georges) |
 | *miniarium* | **miniaria** | `L044225` | nom f. 1re décl. | genre-nombre (ls) |
 | *Minicia* | **Minucia** | `L044290` | adjectif (nom propre) pl. 1re cl. | graphie (gaffiot) |
@@ -633,9 +638,11 @@
 | *minito* | **minitor** | `L044258` | verbe dép. 1re conj. | forme (georges), forme (ls), graphie (gaffiot) |
 | *Minnaei* | **Minaeus** | `L044196` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *minnaei* | **Minaeus** | `L044196` | nom propre m. pl. 2e décl. | graphie (ls) |
+| *mino* | **mino** | `L044266` | verbe 1re conj. tr. et intr. | doublon (gaffiot), doublon (georges) |
 | *minor* | **minor** | `L044275` | adjectif 1re cl. | doublon (ls) |
 | *Minoum* | **Minoium** | `L044270` | nom propre n. 2e décl. | graphie (gaffiot) |
-| *minthe* | **mintha** | `L044283` | nom f. 1re décl. | genre-nombre (gaffiot) |
+| *mintha* | **menta** | `L043604` | nom f. 1re décl. | graphie (georges), graphie (ls) |
+| *minthe* | **menta** | `L043604` | nom f. 1re décl. | genre-nombre (gaffiot) |
 | *minurrio* | **minurio** | `L044298` | verbe 4e conj. intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *minus* | **mina** | `L044189` | nom f. 1re décl. | genre-nombre (ls) |
 | *minuties* | **minutia** | `L044312` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -676,6 +683,7 @@
 | *Mithradates* | **Mithridates** | `L044466` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *Mithres* | **Mithras** | `L044463` | nom propre m. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Mithridatius* | **Mithridatium** | `L044470` | nom propre n. 2e décl. | genre-nombre (georges) |
+| *mithridax* | **mithrax** | `L044464` | nom m. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *mitificatus* | **mitifico** | `L044472` | verbe 1re conj. tr. | forme (gaffiot) |
 | *mitigatus* | **mitigo** | `L044479` | verbe 1re conj. tr. | forme (gaffiot) |
 | *mitisco* | **mitesco** | `L044460` | verbe 3e conj. intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -695,6 +703,7 @@
 | *mixtim* | **mistim** | `L044445` | adverbe | graphie (ls) |
 | *mixtissimus* | **mistus** | `L044449` | participe adj. 1re cl. | graphie (georges) |
 | *mixtura* | **mistura** | `L044447` | nom f. 1re décl. | graphie (georges) |
+| *mixturatus* | **misturatus** | `L044448` | adjectif 1re cl. | graphie (georges) |
 | *mna* | **mina** | `L044188` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *mnasiterna* | **nassiterna** | `L045974` | nom f. 1re décl. | graphie (georges) |
 | *Mnason* | **Mnaso** | `L044504` | nom propre m. 3e décl. | graphie (gaffiot) |
@@ -710,7 +719,8 @@
 | *moenero* | **munero** | `L045343` | verbe dép. 1re conj. tr. | graphie (ls) |
 | *moenia* | **munia** | `L045346` | nom n. pl. 2e décl. | graphie (georges), graphie (ls) |
 | *moenimentum* | **munimentum** | `L045370` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *moenio* | **munio** | `L045371` | verbe 4e conj. tr. | graphie (georges) |
+| *moenio* | **munio** | `L045371` | verbe 4e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *moenitus* | **munitus** | `L045382` | participe adj. 1re cl. | graphie (georges) |
 | *Moenus* | **Moenis** | `L044610` | nom propre m. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *moenus* | **munus** | `L045383` | nom n. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *moerens* | **maerens** | `L041844` | participe adj. 2e cl. | graphie (ls) |
@@ -718,6 +728,7 @@
 | *moereor* | **maereo** | `L041845` | verbe 2e conj. tr. et intr. | graphie (ls) |
 | *moerica* | **merica** | `L043713` |  | graphie (ls) |
 | *moeror* | **maeror** | `L041846` | nom m. 3e décl. | graphie (gaffiot), graphie (ls) |
+| *moerus* | **murus** | `L045469` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *moeste* | **maeste** | `L041851` | adverbe | graphie (georges), graphie (ls) |
 | *moestifico* | **maestifico** | `L041852` | verbe 1re conj. tr. | graphie (ls) |
 | *moestiter* | **maestiter** | `L041854` | adverbe | graphie (ls) |
@@ -727,7 +738,7 @@
 | *moestus* | **maestitia** | `L041855` | nom f. 1re décl. | graphie (gaffiot) |
 | *moestus* | **maestus** | `L041858` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *moeta* | **meta** | `L043857` | nom f. 1re décl. | graphie (ls) |
-| *moetacismus* | **myotacismus** | `L045684` | nom m. 2e décl. | graphie (ls) |
+| *moetacismus* | **metacismus** | `L043861` | nom m. 2e décl. | graphie (ls) |
 | *Mogetianae* | **Mogetiana** | `L044629` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
 | *Mogontiacum* | **Mogontiacum** | `L044631` | nom propre n. 2e décl. | doublon (ls) |
 | *Mogontiacus* | **Magontiacus** | `L041971` | nom propre f. 2e décl. | graphie (georges) |
@@ -736,7 +747,7 @@
 | *Mola* | **mola** | `L044635` | nom f. 1re décl. | doublon (gaffiot) |
 | *molaxo* | **malaxo** | `L042024` | verbe 1re conj. tr. | graphie (gaffiot), graphie (ls) |
 | *molicina* | **molochina** | `L044707` | nom f. 1re décl. | graphie (georges), graphie (ls) |
-| *molis* | **moles** | `L044650` | nom f. 3e décl. | genre-nombre (georges) |
+| *molis* | **moles** | `L044650` | nom f. 3e décl. | genre-nombre (georges), graphie (gaffiot) |
 | *molitus* | **molior** | `L044667` | verbe dép. 4e conj. tr. et intr. | forme (gaffiot), forme (ls) |
 | *molitus* | **molo** | `L044704` | verbe 3e conj. tr. | doublon (gaffiot), forme (ls) |
 | *mollia* | **mollia** | `L044681` | nom n. pl. 3e décl. | doublon (georges) |
@@ -813,9 +824,10 @@
 | *Moseus* | **Moses** | `L045064` | nom propre m. | graphie (georges) |
 | *mostellum* | **Mostellaria** | `L045069` | nom propre f. 1re décl. | doublon (gaffiot), forme (ls) |
 | *mostro* | **monstro** | `L044873` | verbe 1re conj. tr. | graphie (georges) |
+| *Mosula* | **Mosella** | `L045062` | nom propre m. et f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *Mosyni* | **Mossyni** | `L045068` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *Mosynoeci* | **Mossyni** | `L045068` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
-| *motacismus* | **myotacismus** | `L045684` | nom m. 2e décl. | graphie (georges) |
+| *motacismus* | **metacismus** | `L043861` | nom m. 2e décl. | graphie (georges) |
 | *motatus* | **moto** | `L045088` | verbe 1re conj. tr. | forme (gaffiot) |
 | *Moyses* | **Moses** | `L045064` | nom propre m. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Moyseus* | **Moses** | `L045064` | nom propre m. | graphie (georges) |
@@ -842,7 +854,7 @@
 | *mulctus* | **mulgeo** | `L045155` | verbe 2e conj. tr. | forme (gaffiot) |
 | *muliebritas* | **mulieritas** | `L045167` | nom f. 3e décl. | graphie (ls) |
 | *muliebrosus* | **mulierosus** | `L045170` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *mulier* | **decimana** | `L020199` | nom f. 1re décl. | graphie (gaffiot) |
+| *mulier* | **decumana** | `L020323` | nom f. 1re décl. | graphie (gaffiot) |
 | *mulionius* | **mulionicus** | `L045175` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
 | *mullus* | **mulleus calceus** | `L045178` | nom m. 2e décl. | graphie (georges) |
 | *multa* | **multa** | `L045192` | nom f. 1re décl. | doublon (ls) |
@@ -850,6 +862,7 @@
 | *multatius* | **multaticius** | `L045197` | adjectif 1re cl. | graphie (ls) |
 | *multatus* | **mulctatus** | `L045147` | participe adj. | graphie (gaffiot) |
 | *multiangulus* | **multangulus** | `L045193` | adjectif 1re cl. | genre-nombre (georges), graphie (gaffiot), graphie (ls) |
+| *multicoloris* | **multicolor** | `L045213` | adjectif 2e cl. | graphie (georges) |
 | *multiforatilis* | **multiforabilis** | `L045228` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *multigenerus* | **multigenus** | `L045237` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *multigenus* | **multigeneris** | `L045236` | adjectif 2e cl. | graphie (gaffiot) |
@@ -863,6 +876,7 @@
 | *multotiens* | **multoties** | `L045293` | adverbe | graphie (gaffiot) |
 | *multum* | **multus** | `L045294` | adjectif 1re cl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *multunummus* | **multinummus** | `L045257` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
+| *multus* | **plurimus** | `L054793` | adjectif 1re cl. | graphie (ls) |
 | *Mundenses* | **Mundensis** | `L045315` | adjectif (nom propre) 2e cl. | genre-nombre (georges) |
 | *mundicia* | **munditia** | `L045325` | nom f. 5e décl. | graphie (gaffiot) |
 | *mundities* | **munditia** | `L045325` | nom f. 5e décl. | graphie (georges) |
@@ -871,6 +885,7 @@
 | *Munichius* | **Munychius** | `L045386` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *municipes* | **municeps** | `L045348` | nom m. et f. 3e décl. | forme (georges) |
 | *Munio* | **Minio** | `L044238` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
+| *munio* | **munitus** | `L045382` | participe adj. 1re cl. | graphie (ls) |
 | *Muraena* | **Murena** | `L045403` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Muraena* | **murena** | `L045402` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *muraena* | **murena** | `L045402` | nom f. 1re décl. | graphie (georges), graphie (ls) |
@@ -937,6 +952,7 @@
 | *Musia* | **Mysia** | `L045759` | nom propre f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *musice* | **musica** | `L045505` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *musinor* | **muginor** | `L045130` | verbe dép. 1re conj. intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *musivarius* | **museiarius** | `L045498` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Musium* | **Museum** | `L045500` | nom propre n. 2e décl. | graphie (ls) |
 | *musium* | **Museum** | `L045500` | nom propre n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *musmo* | **musimo** | `L045515` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -993,6 +1009,7 @@
 | *Myndos* | **Myndus** | `L045673` | nom propre f. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Myonnesos* | **Myonnesus** | `L045677` | nom propre f. 2e décl. | graphie (gaffiot) |
 | *myosotis* | **myosota** | `L045682` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
+| *myotacismus* | **metacismus** | `L043861` | nom m. 2e décl. | graphie (georges), graphie (ls) |
 | *Myriandrus* | **Myriandros** | `L045688` | nom propre f. 2e décl. | graphie (gaffiot) |
 | *myrica* | **myrice** | `L045691` | nom f. 1re décl. | genre-nombre (georges) |
 | *myrmecion* | **myrmecium** | `L045705` | nom n. 2e décl. | graphie (gaffiot) |
@@ -1030,11 +1047,11 @@
 | *mysteria* | **mysterium** | `L045768` | nom n. 2e décl. | genre-nombre (gaffiot) |
 | *mystes* | **mysta** | `L045762` | nom m. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *Mysticus* | **mysticus** | `L045774` | adjectif 1re cl. | doublon (gaffiot) |
-| *mytacismus* | **myotacismus** | `L045684` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *mytacismus* | **metacismus** | `L043861` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Mytilenae* | **Mytilene** | `L045790` | nom propre f. 1re décl. | graphie (georges) |
 | *mytilenae* | **Mytilene** | `L045790` | nom propre f. 1re décl. | graphie (ls) |
 | *Mytilenaeus* | **Mytilenaeus** | `L045789` | adjectif (nom propre) 1re cl. | doublon (georges) |
 | *mytilus* | **mitulus** | `L044490` | nom m. et n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *mytulus* | **mitulus** | `L044490` | nom m. et n. 2e décl. | graphie (ls) |
 | *myxon* | **myxo** | `L045795` | nom m. 3e décl. | graphie (gaffiot) |
-| *myytacismus* | **myotacismus** | `L045684` | nom m. 2e décl. | graphie (georges) |
+| *myytacismus* | **metacismus** | `L043861` | nom m. 2e décl. | graphie (georges) |

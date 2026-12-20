@@ -1,11 +1,9 @@
-140 lemmes.
+137 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
 | **Rabirianus** | 1 | `L059462` | ADJ | adjectif (nom propre) 1re cl. | Rabīriānus, a, um | de Rabirius |
 | **Rabirianus** | 2 | `L059463` | PROPN | nom propre m. 2e décl. | Rabīriānus, ī, m. | nom d'homme |
-| **rabo** | 1 | `L059465` | VERB | verbe 3e conj. intr. | rabō, ere | être furieux ; être enragé |
-| **rabo** | 2 | `L059466` | NOUN | nom m. 3e décl. | rabo, ōnis | arrhes |
 | **raedarius** | 1 | `L059518` | ADJ | adjectif 1re cl. | raedārius, a, um | de voiture |
 | **raedarius** | 2 | `L059519` | NOUN | nom m. 2e décl. | raedārius, ī, m. | cocher ; carrossier |
 | **Raetus** | 1 | `L059524` | PROPN | nom propre m. pl. 2e décl. | Raetus | les Rhètes, peuple alpin |
@@ -38,7 +36,6 @@
 | **recolo** | 2 | `L059877` | VERB | verbe 1re conj. tr. | recōlō, āre | filtrer de nouveau |
 | **recordatus** | 1 | `L059918` | NOUN | nom m. 4e décl. | recordātus, ūs, m. | souvenir |
 | **recordatus** | 2 | `L059919` | ADJ | participe adj. 1re cl. | recordātus, a, um | s'étant rappelé |
-| **recordatus** | 3 | `L059920` | ADJ | participe adj. 1re cl. | recordātus, a, um | rappelé ; remémoré |
 | **refectus** | 1 | `L060091` | NOUN | nom m. 4e décl. | refectus, ūs, m. | rétablissement ; réconfort |
 | **refectus** | 2 | `L060092` | ADJ | participe adj. 1re cl. | refectus, a, um | réconforté ; rétabli |
 | **refugus** | 1 | `L060172` | ADJ | adjectif 1re cl. | refugus, a, um | qui fuit ; qui recule |

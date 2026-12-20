@@ -1,4 +1,4 @@
-464 entrées.
+463 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -153,7 +153,7 @@
 | **ochiover** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | ochiouer 1 |
 | **ocimum** | NOUN | `L048282` | 1 |  |  | ocimum 1 |  |  |  |
 | **ocior** | ADJ | `L048285` | 2 |  | ocior 2 |  |  |  |  |
-| **ocius** | ADV | — | 4 | ociter 3 | ocior 1 |  |  |  |  |
+| **ociter** | ADV | `L048288` | 4 | ociter 3 | ocior 1 |  |  |  |  |
 | **oclo** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | oclo 1 |
 | **ocrea** | NOUN | `L048294` | 1 |  |  | ocrea 1 |  |  |  |
 | **Octarus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Octarus 1 |  |
@@ -243,7 +243,6 @@
 | **olivetum** | NOUN | `L048760` | 58 |  |  | olivetum 7 |  | oliuetum 51 |  |
 | **olivetum** | PROPN | `L048760` | 9 |  |  | Olivetum 1 |  | oliuetum 8 |  |
 | **olivum** | NOUN | `L048765` | 1 |  | olivum 1 |  |  |  |  |
-| **olla** | NOUN | `L048767` | 1 |  |  | olla 1 |  |  |  |
 | **Ollulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ollulus 1 |  |
 | **olor** | NOUN | `L048790,L048791` | 2 | olor 1 |  |  |  |  | olor 1 |
 | **Olus** | NOUN | `L048801` | 1 |  |  |  | olus 1 |  |  |

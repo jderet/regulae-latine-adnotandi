@@ -1,4 +1,4 @@
-742 renvois.
+757 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@
 | *Valesium* | **Balesium** | `L008295` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *Valesius* | **Valerius** | `L073497` | nom propre m. 2e décl. | graphie (ls) |
 | *valete* | **valeo** | `L073489` | verbe 2e conj. intr. | forme (gaffiot), graphie (gaffiot) |
+| *Valetium* | **Balesium** | `L008295` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *Valis* | **Vahalis** | `L073466` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *ualitudo* | **valetudo** | `L073506` | nom f. 3e décl. | graphie (ls) |
 | *valitudo* | **valetudo** | `L073506` | nom f. 3e décl. | graphie (gaffiot) |
@@ -89,8 +90,8 @@
 | *vaticino* | **vaticinor** | `L073721` | verbe dép. 1re conj. tr. et intr. | forme (georges), graphie (gaffiot) |
 | *vatillum* | **batillum** | `L008601` | nom n. 2e décl. | graphie (gaffiot) |
 | *vatinius* | **Vatinius** | `L073725` | nom propre m. 2e décl. | doublon (gaffiot) |
-| *vatiola* | **batioca** | `L008603` | nom f. 1re décl. | graphie (georges) |
-| *vatis* | **vates** | `L073710` | nom m. et f. 3e décl. | genre-nombre (georges) |
+| *vatiola* | **batiaca** | `L008600` | nom f. 1re décl. | graphie (georges) |
+| *vatis* | **vates** | `L073710` | nom m. et f. 3e décl. | genre-nombre (georges), graphie (gaffiot) |
 | *vatricosus* | **vatrax** | `L073730` | adjectif 2e cl. | graphie (gaffiot) |
 | *uba* | **uva** | `L076227` | nom f. 1re décl. | forme (gaffiot) |
 | *ubei* | **ubi** | `L073749` | adverbe | graphie (georges) |
@@ -104,6 +105,7 @@
 | *Ucenni* | **Uceni** | `L073761` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *Ucia* | **Ugia** | `L074649` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Ucubi* | **Ucubis** | `L073765` | nom propre f. 3e décl. | graphie (gaffiot) |
+| *udo* | **odo** | `L048432` | nom m. 3e décl. | graphie (georges) |
 | *vea* | **via** | `L074650` | nom f. 1re décl. | graphie (gaffiot) |
 | *veces* | **vicis** | `L074761` | nom f. | doublon (georges) |
 | *Vecta* | **Vecta** | `L073783` | nom propre f. 3e décl. | doublon (ls) |
@@ -199,6 +201,7 @@
 | *verbex* | **vervex** | `L074415` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *verbigenus* | **verbigena** | `L074185` | nom m. 1re décl. | genre-nombre (georges) |
 | *verbix* | **vervex** | `L074415` | nom m. 3e décl. | graphie (georges) |
+| *verdiarium* | **viridarium** | `L075102` | nom n. 2e décl. | graphie (gaffiot) |
 | *veredicus* | **veridicus** | `L074248` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *Vergilianus* | **Virgilianus** | `L075070` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *Vergilienses* | **Virgilienses** | `L075071` | nom propre m. pl. 3e décl. | graphie (gaffiot) |
@@ -208,6 +211,7 @@
 | *Verginia* | **Virginius** | `L075084` | nom propre m. 2e décl. | genre-nombre (georges) |
 | *Verginius* | **Virginia** | `L075080` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Verginius* | **Virginius** | `L075084` | nom propre m. 2e décl. | graphie (gaffiot) |
+| *Vergium* | **Bergium** | `L008882` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *vergor* | **vergo** | `L074238` | verbe 3e conj. tr. et intr. | forme (gaffiot), forme (georges) |
 | *vericulatus* | **veruculatus** | `L074409` | adjectif 1re cl. | graphie (gaffiot) |
 | *veritus* | **vereor** | `L074222` | verbe dép. 2e conj. tr. et intr. | forme (gaffiot), forme (ls) |
@@ -270,8 +274,8 @@
 | *veteresco* | **veterasco** | `L074560` | verbe 3e conj. intr. | graphie (gaffiot), graphie (georges) |
 | *veterinae* | **veterinus** | `L074577` | adjectif 1re cl. | graphie (gaffiot) |
 | *vetitus* | **veto** | `L074588` | verbe 1re conj. tr. | doublon (gaffiot), forme (ls) |
-| *vetonica* | **betonica** | `L008963` | nom f. 1re décl. | graphie (gaffiot) |
 | *vetonica* | **vettonica** | `L074604` | nom f. 1re décl. | graphie (gaffiot) |
+| *vetranus* | **veteranus** | `L074555` | adjectif 1re cl. | graphie (georges) |
 | *Vettones* | **Vecto** | `L073802` | nom propre m. pl. 3e décl. | graphie (ls) |
 | *Vettoniana* | **Vetoniana** | `L074589` | nom propre n. pl. | graphie (gaffiot) |
 | *Vetuloniensis* | **Vetulonienses** | `L074608` | nom propre m. pl. 3e décl. | genre-nombre (gaffiot) |
@@ -283,6 +287,7 @@
 | *vexatus* | **vexo** | `L074643` | verbe 1re conj. tr. | forme (gaffiot), forme (ls) |
 | *Viabilia* | **Vibilia** | `L074680` | nom propre f. 1re décl. | graphie (georges) |
 | *vibex* | **vitex** | `L075235` | nom f. 3e décl. | graphie (gaffiot) |
+| *vibix* | **vibex** | `L074674` | nom f. 3e décl. | graphie (gaffiot) |
 | *vibratus* | **vibratus** | `L074695` | participe adj. 1re cl. | doublon (ls) |
 | *vicaneus* | **vicanus** | `L074711` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
 | *vicapervica* | **vinca pervinca** | `L074916` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -332,6 +337,7 @@
 | *vigulo* | **vigilo** | `L074852` | verbe 1re conj. tr. et intr. | graphie (georges) |
 | *vila* | **villa** | `L074883` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *vile* | **vilis** | `L074879` | adjectif 2e cl. | genre-nombre (georges) |
+| *vilica* | **villica** | `L074886` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *vilicor* | **vilicor** | `L074873` | verbe dép. 1re conj. intr. | doublon (ls) |
 | *vilisco* | **vilesco** | `L074867` | verbe 3e conj. intr. | graphie (gaffiot), graphie (georges) |
 | *villicatio* | **vilicatio** | `L074869` | nom f. 3e décl. | graphie (georges), graphie (ls) |
@@ -374,6 +380,7 @@
 | *viratus* | **viratus** | `L075046` | nom m. 4e décl. | doublon (georges) |
 | *virdesco* | **viridesco** | `L075107` | verbe 3e conj. intr. | graphie (gaffiot), graphie (georges) |
 | *virdiarium* | **viridarium** | `L075102` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *virdicatus* | **viridicatus** | `L075112` | participe adj. 1re cl. | graphie (ls) |
 | *virdico* | **viridicans** | `L075111` | participe adj. 2e cl. | graphie (georges) |
 | *virdico* | **viridicatus** | `L075112` | participe adj. 1re cl. | graphie (georges) |
 | *Virdomarus* | **Viridomarus** | `L075117` | nom propre m. 2e décl. | graphie (georges), graphie (ls) |
@@ -399,7 +406,6 @@
 | *Virodunum* | **Verodunum** | `L074309` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *Viromandui* | **Veromanduus** | `L074310` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *Viromanduus* | **Veromanduus** | `L074310` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
-| *visabundus* | **visibundus** | `L075184` | adjectif 1re cl. | graphie (georges) |
 | *viscera* | **viscus** | `L075175` | nom n. pl. 3e décl. | forme (gaffiot), graphie (gaffiot) |
 | *viscus* | **viscum** | `L075173` | nom n. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *visibundus* | **visabundus** | `L075155` | adjectif 1re cl. | graphie (gaffiot) |
@@ -407,6 +413,7 @@
 | *Visigothi* | **Visigothae** | `L075186` | nom propre m. pl. 1re décl. | graphie (gaffiot) |
 | *vison* | **bison** | `L009212` | nom m. 3e décl. | graphie (georges) |
 | *Visontio* | **Vesontio** | `L074466` | nom propre m. 3e décl. | graphie (gaffiot) |
+| *vispellio* | **vespillo** | `L074492` | nom m. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *vispillo* | **vespillo** | `L074492` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *visso* | **viso** | `L075193` | verbe 3e conj. tr. et intr. | graphie (georges) |
 | *Vistla* | **Vistula** | `L075201` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -416,6 +423,7 @@
 | *vitecula* | **viticula** | `L075247` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *vitelliani* | **Vitelliani** | `L075228` | nom propre m. pl. 2e décl. | doublon (gaffiot) |
 | *Vitellianus* | **Vitelliani** | `L075228` | nom propre m. pl. 2e décl. | genre-nombre (gaffiot) |
+| *vitellina* | **vitulina** | `L075295` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *vitellum* | **vitellus** | `L075233` | nom m. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *vitiatus* | **vitio** | `L075260` | verbe 1re conj. tr. | forme (gaffiot) |
 | *Viticini* | **Viticinus** | `L075244` | nom propre m. pl. 2e décl. | genre-nombre (gaffiot) |
@@ -429,6 +437,7 @@
 | *vitrius* | **vitreus** | `L075281` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *vitrix* | **vietrix** | `L074830` | nom f. 3e décl. | graphie (gaffiot) |
 | *vitula* | **vitulus** | `L075301` | nom m. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
+| *vitulinus* | **vitulina** | `L075295` | nom f. 1re décl. | graphie (georges) |
 | *vivebo* | **vivo** | `L075340` | verbe 3e conj. intr. | forme (gaffiot) |
 | *Viventani* | **Visuentani** | `L075207` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *viveradix* | **viviradix** | `L075337` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
@@ -478,6 +487,7 @@
 | *ungula* | **ungula** | `L075615` | nom f. 1re décl. | doublon (gaffiot), doublon (georges) |
 | *ungulus* | **ungulus** | `L075619` | nom m. 2e décl. | doublon (gaffiot) |
 | *unguo* | **ungo** | `L075599` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *unianimis* | **unanimis** | `L075501` | adjectif 2e cl. | graphie (georges), graphie (ls) |
 | *Unimammia* | **Unomammia** | `L075686` | nom propre f. 1re décl. | graphie (georges) |
 | *Unimanus* | **unimanus** | `L075644` | adjectif 1re cl. | doublon (gaffiot) |
 | *unioculus* | **unoculus** | `L075684` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
@@ -595,6 +605,8 @@
 | *volvus* | **bulbus** | `L009976` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Volux* | **Volunx** | `L075845` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *Vomanum* | **Vomanus** | `L075877` | nom propre m. 2e décl. | genre-nombre (gaffiot) |
+| *vomex* | **vomax** | `L075878` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
+| *vomis* | **vomer** | `L075879` | nom m. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *vomitus* | **vomo** | `L075896` | verbe 3e conj. tr. et intr. | forme (gaffiot) |
 | *Voroangus* | **Vorocingus** | `L075915` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *vorrunco* | **verrunco** | `L074339` | verbe 1re conj. intr. | graphie (georges) |
@@ -609,7 +621,6 @@
 | *vorsoria* | **versoria** | `L074364` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *uorsum* | **versus** | `L074369` | adverbe | graphie (ls) |
 | *vorsum* | **verso** | `L074362` | verbe 1re conj. tr. | graphie (georges) |
-| *vorsum* | **versum** | `L074365` | adverbe | graphie (gaffiot), graphie (georges) |
 | *vorsum* | **versus** | `L074369` | adverbe | graphie (gaffiot), graphie (georges) |
 | *uorsura* | **versura** | `L074366` | nom f. 1re décl. | graphie (ls) |
 | *vorsura* | **verso** | `L074362` | verbe 1re conj. tr. | graphie (georges) |
@@ -618,7 +629,6 @@
 | *uorsus* | **versus** | `L074368` | nom m. 4e décl. | graphie (ls) |
 | *uorsus* | **versus** | `L074369` | adverbe | graphie (ls) |
 | *vorsus* | **verso** | `L074362` | verbe 1re conj. tr. | graphie (georges) |
-| *vorsus* | **versum** | `L074365` | adverbe | graphie (gaffiot) |
 | *vorsus* | **versus** | `L074368` | nom m. 4e décl. | graphie (georges) |
 | *vorsus* | **versus** | `L074369` | adverbe | graphie (gaffiot), graphie (georges) |
 | *vorsute* | **versute** | `L074370` | adverbe | graphie (georges) |
@@ -643,7 +653,7 @@
 | *votus* | **voveo** | `L075935` | verbe 2e conj. tr. et intr. | forme (gaffiot), forme (ls) |
 | *voxor* | **uxor** | `L076317` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *VP* | **cogito** | `L015020` | verbe 1re conj. tr. | doublon (georges) |
-| *upilio* | **opilio** | `L049074` | nom m. 3e décl. | graphie (georges) |
+| *upilio* | **opilio** | `L049074` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Uranie* | **Urania** | `L075947` | nom propre f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *Uranius* | **Uranio** | `L075948` | nom propre m. | graphie (gaffiot) |
 | *uranoscopos* | **uranoscopus** | `L075952` | nom m. 2e décl. | graphie (georges) |
@@ -654,6 +664,7 @@
 | *urbis* | **orbis** | `L049318` | nom m. 3e décl. | graphie (georges) |
 | *urbo* | **urvo** | `L076079` | verbe 1re conj. intr. | graphie (gaffiot), graphie (georges) |
 | *urbum* | **urvum** | `L076081` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *urceola* | **urciola** | `L076000` | nom f. 1re décl. | graphie (georges) |
 | *urceum* | **urceus** | `L075998` | nom m. 2e décl. | genre-nombre (gaffiot), genre-nombre (ls) |
 | *Urci* | **Urgi** | `L076015` | nom propre n. | forme (gaffiot) |
 | *urciolaria herba* | **urceolaris herba** | `L075996` | nom f. | graphie (gaffiot) |
@@ -662,12 +673,15 @@
 | *urguentia* | **urgens** | `L076010` | participe adj. 2e cl. | graphie (gaffiot) |
 | *urgueo* | **urgeo** | `L076014` | verbe 2e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Uria* | **Varia** | `L073611` | nom propre f. 1re décl. | graphie (gaffiot) |
+| *urica* | **eruca** | `L025692` | nom f. 1re décl. | graphie (ls) |
 | *urino* | **urinor** | `L076029` | verbe dép. 1re conj. intr. | forme (georges), forme (ls) |
 | *urnator* | **urinator** | `L076028` | nom m. 3e décl. | graphie (gaffiot) |
 | *urnatura* | **ornatura** | `L049502` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
+| *uropygium* | **orthopygium** | `L049595` | nom n. 2e décl. | graphie (gaffiot) |
 | *urpex* | **irpex** | `L037985` | nom m. 3e décl. | graphie (georges) |
 | *Ursao* | **Urso** | `L076068` | nom propre f. 3e décl. | forme (gaffiot), graphie (gaffiot) |
 | *Ursolae* | **Ursoli** | `L076069` | nom propre m. et f. pl. | graphie (gaffiot) |
+| *uruca* | **eruca** | `L025692` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *Urvinum* | **Urbinum** | `L075986` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *usitatus* | **usitatus** | `L076100` | participe adj. 1re cl. | doublon (ls) |
 | *usquin* | **usque** | `L076106` | adverbe | doublon (gaffiot), forme (georges) |
@@ -706,6 +720,7 @@
 | *utrinque* | **utrimque** | `L076208` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *utrinquesecus* | **utrimquesecus** | `L076209` | adverbe | graphie (gaffiot) |
 | *utrique* | **uterque** | `L076172` | pronom | graphie (gaffiot) |
+| *utris* | **uter** | `L076165` | nom m. 3e décl. | graphie (gaffiot) |
 | *utrobi* | **utrubi** | `L076219` | adverbe | graphie (ls) |
 | *utrobidem* | **utrubidem** | `L076220` | adverbe | graphie (ls) |
 | *utroquevorsum* | **utroqueversum** | `L076218` | adverbe | graphie (gaffiot) |

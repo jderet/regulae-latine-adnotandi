@@ -1,4 +1,4 @@
-1053 renvois.
+1070 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@
 | *eburobritium* | **Eburobrittium** | `L023944` | nom propre n. 2e décl. | graphie (ls) |
 | *ebus* | **eborarius** | `L023909` | nom m. 2e décl. | graphie (gaffiot) |
 | *Ebusos* | **Ebusus** | `L023951` | nom propre f. 2e décl. | graphie (gaffiot), graphie (georges) |
+| *ec* | **ex** | `L026295` | préposition | graphie (georges) |
 | *ecastor* | **ecastor** | `L023956` | interjection | doublon (ls) |
 | *Ecbatanae* | **Ecbatana** | `L023960` | nom propre n. pl. 2e décl. | genre-nombre (gaffiot) |
 | *ecbibo* | **ebibo** | `L023900` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges) |
@@ -127,6 +128,7 @@
 | *effuse* | **effuse** | `L024266` | adverbe | doublon (ls) |
 | *effusus* | **effusus** | `L024272` | participe adj. 1re cl. | doublon (ls) |
 | *effutius* | **effuticius** | `L024273` | adjectif 1re cl. | graphie (ls) |
+| *Egaleos* | **Aegaleos** | `L001819` | nom propre m. | graphie (gaffiot) |
 | *egens* | **egens** | `L024288` | participe adj. 2e cl. | doublon (ls) |
 | *egero* | **ago** | `L002550` | verbe 3e conj. tr. | doublon (gaffiot) |
 | *egestosuosus* | **egestosus** | `L024308` | adjectif 1re cl. | forme (gaffiot) |
@@ -151,7 +153,8 @@
 | *eiei* | **is** | `L038149` | pronom | doublon (gaffiot) |
 | *eieis* | **is** | `L038149` | pronom | graphie (gaffiot) |
 | *eieratio* | **ejuratio** | `L024382` | nom f. 3e décl. | graphie (georges) |
-| *eiero* | **ejeratio** | `L024368` | nom f. 3e décl. | graphie (georges) |
+| *ejeratio* | **ejuratio** | `L024382` | nom f. 3e décl. | graphie (gaffiot), graphie (ls) |
+| *eiero* | **ejuratio** | `L024382` | nom f. 3e décl. | graphie (georges) |
 | *eiero* | **ejuro** | `L024383` | verbe 1re conj. tr. | graphie (georges) |
 | *ejero* | **ejuro** | `L024383` | verbe 1re conj. tr. | graphie (gaffiot), graphie (ls) |
 | *ejicio* | **eicio** | `L024353` | verbe 3e mixte conj. tr. | graphie (ls) |
@@ -183,6 +186,7 @@
 | *elegeia* | **elegia** | `L024498` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *elegeion* | **elegion** | `L024505` | nom n. 2e décl. | graphie (gaffiot) |
 | *elegeon* | **elegion** | `L024505` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *elegeum* | **elegion** | `L024505` | nom n. 2e décl. | graphie (georges) |
 | *elegium* | **elegion** | `L024505` | nom n. 2e décl. | graphie (gaffiot) |
 | *elegius* | **elegeus** | `L024496` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *elego* | **eligo** | `L024579` | verbe 3e conj. tr. | graphie (georges) |
@@ -306,6 +310,8 @@
 | *encomma* | **incomma** | `L034929` | nom n. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *encudo* | **incus** | `L035228` | nom f. 3e décl. | doublon (georges) |
 | *endelechia* | **entelechia** | `L025108` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
+| *endo* | **in** | `L034505` | préposition | graphie (gaffiot), graphie (georges) |
+| *endoploro* | **imploro** | `L034315` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges) |
 | *enecasso* | **eneco** | `L025003` | verbe 1re conj. tr. | forme (gaffiot) |
 | *enectus* | **eneco** | `L025003` | verbe 1re conj. tr. | doublon (gaffiot), forme (ls) |
 | *energima* | **energema** | `L025008` | nom n. 3e décl. | graphie (gaffiot), graphie (georges) |
@@ -321,6 +327,7 @@
 | *enhygros* | **enhydros** | `L025033` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Eniandos* | **Oeniandos** | `L048508` | nom propre f. 2e décl. | graphie (gaffiot) |
 | *enico* | **eneco** | `L025003` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *enigma* | **aenigma** | `L001954` | nom n. 3e décl. | graphie (gaffiot) |
 | *enisus* | **enixus** | `L025053` | nom m. 4e décl. | graphie (gaffiot) |
 | *enixe* | **enixe** | `L025048` | adverbe | doublon (ls) |
 | *enixus* | **enixus** | `L025052` | participe adj. 1re cl. | doublon (ls) |
@@ -364,7 +371,7 @@
 | *Ephyre* | **Ephyra** | `L025232` | nom propre f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *Ephyreus* | **Ephyraeus** | `L025233` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
 | *ephyreus* | **Ephyraeus** | `L025233` | adjectif (nom propre) 1re cl. | graphie (ls) |
-| *Epia* | **Epiphanea** | `L025341` | nom propre f. 1re décl. | graphie (gaffiot) |
+| *Epia* | **Epiphania** | `L025345` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *epibates* | **epibata** | `L025239` | nom m. 1re décl. | graphie (gaffiot) |
 | *epicactis* | **epipactis** | `L025337` | nom f. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *Epicureios* | **Epicureus** | `L025269` | adjectif (nom propre) 1re cl. | forme (georges), graphie (georges) |
@@ -431,6 +438,8 @@
 | *ergo* | **erga** | `L025576` | préposition | graphie (georges) |
 | *ergo* | **ergo** | `L025596` | adverbe | doublon (gaffiot) |
 | *Erichtheus* | **Erechtheus** | `L025537` | nom propre m. 3e décl. | graphie (gaffiot) |
+| *Erichthonius* | **Erichthonius** | `L025603` | adjectif (nom propre) 1re cl. | doublon (gaffiot), doublon (georges) |
+| *erichthonius* | **Erichthonius** | `L025603` | adjectif (nom propre) 1re cl. | doublon (ls) |
 | *erinacius* | **erinaceus** | `L025621` | nom m. 2e décl. | graphie (georges) |
 | *erineus* | **erineos** | `L025625` | nom f. 2e décl. | graphie (georges) |
 | *Erinnys* | **Erinys** | `L025629` | nom propre f. 3e décl. | graphie (georges), graphie (ls) |
@@ -496,6 +505,7 @@
 | *esto* | **sum** | `L068292` | verbe irrég. | forme (gaffiot) |
 | *estur* | **edo** | `L024085` | verbe tr. | doublon (ls) |
 | *Esturri* | **Esturi** | `L025835` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
+| *estus* | **esus** | `L025855` | participe adj. 1re cl. | graphie (gaffiot) |
 | *esudatio* | **exsudatio** | `L027270` | nom f. 3e décl. | graphie (georges) |
 | *esudo* | **exsudo** | `L027271` | verbe 1re conj. tr. et intr. | graphie (ls) |
 | *Esula* | **Aesula** | `L002211` | nom propre f. 1re décl. | graphie (gaffiot) |
@@ -588,6 +598,7 @@
 | *Euippia* | **Euhippia** | `L026057` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *eviratus* | **eviratus** | `L026080` | participe adj. 1re cl. | doublon (ls) |
 | *evisceratus* | **eviscero** | `L026084` | verbe 1re conj. tr. | forme (gaffiot) |
+| *eviscum* | **ebiscum** | `L023902` | nom n. 2e décl. | graphie (georges) |
 | *evitatus* | **evito** | `L026089` | verbe 1re conj. tr. | forme (gaffiot) |
 | *Euius* | **Euhius** | `L026058` | nom propre m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Evius* | **Euhius** | `L026058` | nom propre m. 2e décl. | graphie (georges), graphie (ls) |
@@ -737,6 +748,7 @@
 | *executor* | **exsecutor** | `L027162` | nom m. 3e décl. | graphie (ls) |
 | *executus* | **exsecutus** | `L027166` | adjectif 1re cl. | graphie (ls) |
 | *exedim* | **exedo** | `L026668` | verbe 3e conj. tr. | forme (gaffiot) |
+| *exemplare* | **exemplar** | `L026676` | nom n. 3e décl. | graphie (gaffiot) |
 | *exemptus* | **eximo** | `L026793` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *exensus* | **exsensus** | `L027167` | adjectif 1re cl. | graphie (ls) |
 | *exentero* | **exintero** | `L026800` | verbe 1re conj. tr. | graphie (ls) |
@@ -795,6 +807,7 @@
 | *exiguum* | **exiguus** | `L026783` | adjectif 1re cl. | genre-nombre (ls) |
 | *exilio* | **exsilio** | `L027191` | verbe 4e conj. intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *exilium* | **exsilium** | `L027193` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *exim* | **exinde** | `L026797` | adverbe | graphie (gaffiot), graphie (ls) |
 | *exin* | **exinde** | `L026797` | adverbe | forme (gaffiot), forme (georges), forme (ls), graphie (gaffiot), graphie (georges) |
 | *exinanitus* | **exinanio** | `L026794` | verbe 4e conj. tr. | forme (gaffiot) |
 | *existentia* | **exsistentia** | `L027197` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -830,9 +843,11 @@
 | *exorsus* | **exordior** | `L026870` | verbe dép. 4e conj. tr. | forme (gaffiot), forme (ls) |
 | *exortus* | **exorior** | `L026873` | verbe dép. 4e conj. intr. | forme (gaffiot), forme (ls) |
 | *exossatus* | **exosso** | `L026891` | verbe 1re conj. tr. | forme (gaffiot) |
-| *exossus* | **exossis** | `L026890` | adjectif 2e cl. | graphie (gaffiot) |
+| *exossis* | **exos** | `L026886` | adjectif 2e cl. | graphie (gaffiot), graphie (ls) |
+| *exossus* | **exos** | `L026886` | adjectif 2e cl. | graphie (gaffiot) |
 | *expalpor* | **expalpo** | `L026902` | verbe dép. 1re conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
 | *expansus* | **expando** | `L026904` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
+| *expars* | **expers** | `L026960` | adjectif 2e cl. | graphie (gaffiot) |
 | *expassus* | **expando** | `L026904` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *expatior* | **exspatior** | `L027215` | verbe dép. 1re conj. intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *expectabilis* | **exspectabilis** | `L027216` | adjectif 2e cl. | graphie (ls) |
@@ -874,6 +889,7 @@
 | *expoliator* | **exspoliator** | `L027231` | nom m. 3e décl. | graphie (georges), graphie (ls) |
 | *expolio* | **exspolio** | `L027232` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *expolitus* | **expolitus** | `L027032` | participe adj. 1re cl. | doublon (ls) |
+| *expono* | **expositus** | `L027047` | participe adj. 1re cl. | graphie (gaffiot) |
 | *exporgi* | **exporrigo** | `L027037` | verbe 3e conj. tr. | graphie (georges) |
 | *exporgo* | **exporrigo** | `L027037` | verbe 3e conj. tr. | graphie (gaffiot) |
 | *exporrectus* | **exporrigo** | `L027037` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
@@ -987,6 +1003,7 @@
 | *extortus* | **extorqueo** | `L027388` | verbe 2e conj. tr. | forme (gaffiot), forme (ls) |
 | *extractus* | **extraho** | `L027399` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *extrad* | **extra** | `L027393` | adverbe | graphie (georges) |
+| *extranius* | **extraneus** | `L027407` | adjectif 1re cl. | graphie (georges) |
 | *extremum* | **extremum** | `L027419` | nom n. 2e décl. | doublon (georges) |
 | *extricatus* | **extrico** | `L027424` | verbe 1re conj. tr. | forme (gaffiot) |
 | *extricor* | **extrico** | `L027424` | verbe 1re conj. tr. | forme (ls) |

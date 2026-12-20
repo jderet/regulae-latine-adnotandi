@@ -1,4 +1,4 @@
-1891 entrées.
+1890 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -192,7 +192,7 @@
 | **acinaticius** | ADJ | `L000814` | 1 |  |  | acinaticius 1 |  |  |  |
 | **acinus** | NOUN | `L000822` | 1 |  |  | acinus 1 |  |  |  |
 | **Acis** | PROPN | `L000826,L000827` | 1 |  |  |  |  |  | acis 1 |
-| **acolythus** | NOUN | `L000848` | 2 |  |  |  | acolythus 2 |  |  |
+| **acoluthus** | NOUN | `L000847` | 2 |  |  |  | acolythus 2 |  |  |
 | **acolytus** (LE-7, Du Cange : ACOLYTUS) | NOUN | — | 32 |  |  |  |  | acolytus 32 |  |
 | **acquiesco** | VERB | `L000870` | 6 |  |  | acquiesco 3, adquiesco 1 | acquiesco 1 |  | acquiesco 1 |
 | **acquiro** | VERB | `L000871` | 150 | acquiro 1 | acquiro 1 | acquiro 5 | acquiro 123 | acquiro 9 | acquiro 11 |
@@ -447,7 +447,7 @@
 | **Aeneis** | PROPN | `L001945` | 2 |  |  |  |  |  | aeneis 2 |
 | **aeneolus** | ADJ | `L001947` | 1 |  | aeneolus 1 |  |  |  |  |
 | **aeneus** | ADJ | `L001950` | 2 |  |  | aeneus 1 | aeneus 1 |  |  |
-| **aenigma** | NOUN | `L001954` | 3 |  |  |  | aenigma 3 |  |  |
+| **aenigma** | NOUN | `L001954` | 4 |  |  | enigma 1 | aenigma 3 |  |  |
 | **Aenobarbus** | PROPN | `L001963` | 26 |  |  | Domitius 26 |  |  |  |
 | **Aenon** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Aenon 1 |  |  |  |
 | **Aeolius** | ADJ | `L001984` | 1 |  | Aeolius 1 |  |  |  |  |
@@ -482,7 +482,7 @@
 | **aerarius** | ADJ | `L002089` | 1 |  | aerarius 1 |  |  |  |  |
 | **aerarius** | NOUN | `L002090` | 2 |  |  | aerarius 2 |  |  |  |
 | **aeratus** | ADJ | `L002093` | 1 |  |  | aeratus 1 |  |  |  |
-| **aereus** | ADJ | `L002097,L002099` | 13 |  | aereus 1 | aereus 1 | aereus 11 |  |  |
+| **aereus** | ADJ | `L002097` | 13 |  | aereus 1 | aereus 1 | aereus 11 |  |  |
 | **aerumna** | NOUN | `L002128` | 12 | aerumna 7 |  | aerumna 5 |  |  |  |
 | **aerumnosus** | ADJ | `L002131` | 2 |  |  | aerumnosus 2 |  |  |  |
 | **aes** | NOUN | `L002135` | 23 | aes 2 | aes 3 | aes 11 | aes 6 |  | aes 1 |
@@ -1269,6 +1269,7 @@
 | **Aquitanus** | ADJ | `L005603` | 1 |  |  | Aquitanus 1 |  |  |  |
 | **aquosus** | ADJ | `L005607` | 1 |  |  | aquosus 1 |  |  |  |
 | **ara** | NOUN | `L005610,L005611` | 37 | ara 27 | ara 7 | ara 1 | ara 1 |  | ara 1 |
+| **ara** | PROPN | `L005610,L005611` | 2 |  |  | Asa 2 |  |  |  |
 | **ara** | X | `L005610,L005611` | 1 |  |  |  |  |  | ara 1 |
 | **arabarches** | PROPN | `L005613` | 1 |  |  | Arabarches 1 |  |  |  |
 | **Arabes** (LX-8, hors Vocabularium) | PROPN | — | 2 | arabes 2 |  |  |  |  |  |
@@ -1336,8 +1337,8 @@
 | **arctatio** | ADV | `L005905` | 1 |  |  |  | arctus 1 |  |  |
 | **arctatio** | NOUN | `L005905` | 1 |  |  |  | arctatio 1 |  |  |
 | **arcticus** | ADJ | `L005906` | 1 |  |  |  |  |  | arcticus 1 |
+| **Arctos** | PROPN | `L005913` | 2 | arctus 2 |  |  |  |  |  |
 | **arctous** | ADJ | `L005914` | 2 | arctous 2 |  |  |  |  |  |
-| **arctus** | PROPN | `L005918` | 2 | arctus 2 |  |  |  |  |  |
 | **arcula** | NOUN | `L005930` | 1 |  |  | arcula 1 |  |  |  |
 | **arcus** | NOUN | `L005938` | 13 | arcus 8 | arcus 2 | arcus 3 |  |  |  |
 | **ardens** | ADJ | `L005947` | 3 | ardens 1 |  |  |  |  | ardens 2 |
@@ -1504,8 +1505,7 @@
 | **Arvernus** | NOUN | `L006564` | 1 |  |  | Arverni 1 |  |  |  |
 | **arvum** | NOUN | `L006589` | 14 | aruum 12 | arvum 1 |  |  |  | aruum 1 |
 | **arx** | NOUN | `L006591` | 15 | arx 8 | arx 3 | arx 1 | arx 1 |  | arx 2 |
-| **as** | NOUN | `L006597` | 3 |  | as 1 | as 1 | as 1 |  |  |
-| **asa** | PROPN | `L006598` | 2 |  |  | Asa 2 |  |  |  |
+| **as** | NOUN | `L006597` | 9 |  | assis 6, as 1 | as 1 | as 1 |  |  |
 | **Asaldus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Asaldus 1 |  |
 | **Asanicum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Asanicum 1 |  |
 | **Ascanius** | PROPN | `L006631` | 6 |  | Ascanius 2 |  |  |  | ascanius 4 |
@@ -1576,7 +1576,6 @@
 | **assimulatio** | NOUN | `L006933` | 27 |  |  |  | assimilatio 27 |  |  |
 | **assimulo** | VERB | `L006935` | 74 | assimulo 1 |  | assimulo 4 | assimulo 65 |  | assimilo 4 |
 | **assirus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | assirus 1 |
-| **assis** | NOUN | `L006939,L006940` | 6 |  | assis 6 |  |  |  |  |
 | **assisto** | VERB | `L006942` | 16 |  | assisto 1 | assisto 12 | assisto 1 |  | assisto 2 |
 | **associatio** (LE-7, Du Cange : ASSOCIATIO) | NOUN | — | 2 |  |  |  | associatio 2 |  |  |
 | **associo** | VERB | `L006947` | 2 |  |  |  | associo 1 |  | adsocio 1 |
@@ -1788,7 +1787,7 @@
 | **Avitus** | PROPN | `L007745` | 1 |  |  |  |  | Auitus 1 |  |
 | **avitus** | ADJ | `L007746` | 1 |  |  |  |  |  | auitus 1 |
 | **avius** | ADJ | `L007748` | 1 | auius 1 |  |  |  |  |  |
-| **aula** | NOUN | `L007749,L007750,L007751` | 8 | aula 1 |  |  |  |  | aula 7 |
+| **aula** | NOUN | `L007749,L007750,L007751` | 9 | aula 1 |  | olla 1 |  |  | aula 7 |
 | **Aulercus** | NOUN | `L007756` | 3 |  |  | Aulerci 3 |  |  |  |
 | **aulice** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  |  |  |  | aulice 1 |
 | **aulicus** | ADJ | `L007764,L007765` | 8 |  |  |  |  |  | aulicus 8 |

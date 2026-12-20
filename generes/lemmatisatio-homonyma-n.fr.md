@@ -1,4 +1,4 @@
-119 lemmes.
+117 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -71,8 +71,6 @@
 | **nisus** | 2 | `L046808` | NOUN | nom m. 2e décl. | nīsus, ī, m. | épervier |
 | **nitor** | 1 | `L046835` | VERB | verbe dép. 3e conj. intr. | nītor, nīsus et nixus sum | s'appuyer sur ; s'efforcer |
 | **nitor** | 2 | `L046836` | NOUN | nom m. 3e décl. | nitor, ōris, m. | éclat ; splendeur ; élégance |
-| **nixus** | 1 | `L046871` | ADJ | participe adj. | nixus | appuyé ; se fiant à |
-| **nixus** | 2 | `L046872` | NOUN | nom m. 4e décl. | nixus, ūs, m. | pression ; effort |
 | **nobilis** | 1 | `L046878` | ADJ | adjectif 2e cl. | nōbilis, e | noble ; célèbre |
 | **nobilis** | 2 | `L046879` | NOUN | nom m. 3e décl. | nōbilis, is, m. | noble |
 | **Nola** | 1 | `L046957` | PROPN | nom propre f. 1re décl. | Nōla, ae, f. | « la Récalcitrante », surnom de Clodia |

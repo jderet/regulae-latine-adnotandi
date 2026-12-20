@@ -1,4 +1,4 @@
-2630 renvois.
+2664 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -48,8 +48,9 @@
 | *Abgarus* | **Acbarus** | `L000497` | nom propre m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *abibitur* | **abeo** | `L000114` | verbe irrég. intr. | doublon (gaffiot) |
 | *abidum* | **abeo** | `L000114` | verbe irrég. intr. | doublon (gaffiot) |
-| *abiegneus* | **abiegineus** | `L000139` | adjectif 1re cl. | graphie (gaffiot) |
-| *abiegnius* | **abiegineus** | `L000139` | adjectif 1re cl. | graphie (gaffiot) |
+| *abiegineus* | **abiegnus** | `L000142` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
+| *abiegneus* | **abiegnus** | `L000142` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
+| *abiegnius* | **abiegnus** | `L000142` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *abiens* | **abeo** | `L000114` | verbe irrég. intr. | forme (gaffiot), forme (ls) |
 | *abiicio* | **abicio** | `L000134` | verbe 3e mixte conj. tr. | graphie (ls) |
 | *abjicio* | **abicio** | `L000134` | verbe 3e mixte conj. tr. | graphie (ls) |
@@ -80,7 +81,9 @@
 | *abolui* | **aboleo** | `L000230` | verbe 2e conj. tr. | forme (gaffiot) |
 | *abomino* | **abominor** | `L000245` | verbe dép. 1re conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
 | *abominor* | **abominor** | `L000245` | verbe dép. 1re conj. tr. | doublon (ls) |
+| *aborsus* | **abortus** | `L000262` | nom m. 4e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *abortivum* | **abortivum** | `L000258` | nom n. 2e décl. | doublon (georges) |
+| *abortus* | **aborsus** | `L000253` | adjectif 1re cl. | graphie (gaffiot) |
 | *Abracura* | **Habracura** | `L031331` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Abrahamus* | **Abraham** | `L000269` | nom propre m. indécl. | graphie (georges) |
 | *Abram* | **Abraham** | `L000269` | nom propre m. indécl. | graphie (georges), graphie (ls) |
@@ -101,6 +104,7 @@
 | *Absarus* | **Absarrum** | `L000303` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *abscessurus* | **abscedo** | `L000305` | verbe 3e conj. intr. | forme (gaffiot) |
 | *abscissus* | **abscindo** | `L000309` | verbe 3e conj. tr. | doublon (georges), forme (gaffiot), forme (ls) |
+| *absconsus* | **absconditus** | `L000320` | participe adj. 1re cl. | graphie (gaffiot), graphie (georges) |
 | *absens* | **absens** | `L000329` | participe adj. 2e cl. | doublon (ls) |
 | *absentium* | **absinthium** | `L000348` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *absinthius* | **absinthium** | `L000348` | nom n. 2e décl. | genre-nombre (gaffiot) |
@@ -162,12 +166,14 @@
 | *acclivus* | **acclivis** | `L000593` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *accommodatus* | **accommodatus** | `L000607` | participe adj. 1re cl. | doublon (ls) |
 | *accreduas* | **accredo** | `L000613` | verbe 3e conj. tr. | forme (gaffiot) |
+| *accubatio* | **accubitio** | `L000625` | nom f. 3e décl. | graphie (georges), graphie (ls) |
 | *accumbitorium* | **accubitorium** | `L000628` | nom n. 2e décl. | graphie (georges) |
 | *accurasso* | **accuro** | `L000645` | verbe 1re conj. tr. | forme (gaffiot) |
 | *accuratus* | **accuratus** | `L000644` | participe adj. 1re cl. | doublon (ls) |
 | *accusatorius* | **accusatorie** | `L000652` | adverbe | graphie (georges) |
 | *accusatus* | **accuso** | `L000656` | verbe 1re conj. tr. | forme (gaffiot) |
 | *accusso* | **accuso** | `L000656` | verbe 1re conj. tr. | graphie (georges) |
+| *acerneus* | **acernus** | `L000682` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *acervatus* | **acervo** | `L000695` | verbe 1re conj. tr. | forme (gaffiot) |
 | *Acesinus* | **Acesinus** | `L000700` | adjectif (nom propre) 1re cl. | doublon (gaffiot), doublon (georges) |
 | *Achaei* | **Achaeus** | `L000723` | adjectif (nom propre) 1re cl. | genre-nombre (gaffiot), genre-nombre (georges) |
@@ -204,6 +210,7 @@
 | *acoenonetus* | **acoenonoetus** | `L000844` | nom m. 2e décl. | graphie (ls) |
 | *acoetum* | **acetum** | `L000714` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *acolus* | **acoluthus** | `L000847` | nom m. 2e décl. | graphie (georges) |
+| *acolythus* | **acoluthus** | `L000847` | nom m. 2e décl. | graphie (gaffiot) |
 | *acona* | **aconae** | `L000849` | nom f. pl. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *acopon* | **acopos** | `L000860` | nom m. 2e décl. | genre-nombre (gaffiot) |
 | *acora* | **achor** | `L000782` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
@@ -235,6 +242,8 @@
 | *actuarium* | **actuaria** | `L000984` | nom f. 1re décl. | genre-nombre (ls) |
 | *actuose* | **actuose** | `L000990` | adverbe | doublon (ls) |
 | *actus* | **actus** | `L000994` | participe adj. 1re cl. | doublon (ls) |
+| *acua* | **aqua** | `L005520` | nom f. 1re décl. | graphie (georges) |
+| *acva* | **aqua** | `L005520` | nom f. 1re décl. | graphie (ls) |
 | *acula* | **aquula** | `L005608` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *aculos* | **acylos** | `L001035` | nom f. 2e décl. | graphie (georges) |
 | *acupenser* | **acipenser** | `L000824` | nom m. 3e décl. | graphie (gaffiot) |
@@ -242,6 +251,7 @@
 | *Acylla* | **Acholla** | `L000780` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Acys* | **Acis** | `L000826` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *Acys* | **Acis** | `L000827` | nom propre f. 3e décl. | graphie (gaffiot) |
+| *ad* | **adveho** | `L001624` | verbe 3e conj. tr. | graphie (ls) |
 | *ad* | **at** | `L007160` | conjonction | doublon (georges) |
 | *adactus* | **adigo** | `L001266` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *Adadus* | **Adad** | `L001042` | nom propre m. 2e décl. | graphie (gaffiot) |
@@ -313,6 +323,7 @@
 | *adfaber* | **affaber** | `L002276` | adjectif 1re cl. | graphie (ls) |
 | *adfabilis* | **affabilis** | `L002277` | adjectif 2e cl. | graphie (ls) |
 | *adfabilitas* | **affabilitas** | `L002278` | nom f. 3e décl. | graphie (ls) |
+| *adfabre* | **affabre** | `L002280` | adverbe | graphie (ls) |
 | *adfabricatus* | **affabricatus** | `L002281` | adjectif 1re cl. | graphie (ls) |
 | *adfabricor* | **alfabricor** | `L002964` | verbe dép. 1re conj. | graphie (georges) |
 | *adfamen* | **affamen** | `L002282` | nom n. 3e décl. | graphie (ls) |
@@ -382,7 +393,6 @@
 | *adfundo* | **affundo** | `L002354` | verbe 3e conj. tr. | graphie (georges), graphie (ls) |
 | *adfusus* | **affundo** | `L002354` | verbe 3e conj. tr. | forme (gaffiot) |
 | *Adgar* | **Agar** | `L002394` | nom propre f. | graphie (gaffiot) |
-| *adgarrio* | **aggarrio** | `L002444` | verbe 4e conj. | graphie (georges) |
 | *adgaudeo* | **aggaudeo** | `L002446` | verbe 2e conj. intr. | graphie (georges), graphie (ls) |
 | *adgemo* | **aggemo** | `L002447` | verbe 3e conj. intr. | graphie (georges), graphie (ls) |
 | *adgenero* | **aggenero** | `L002448` | verbe 1re conj. tr. | graphie (georges), graphie (ls) |
@@ -555,9 +565,10 @@
 | *adnihilo* | **annihilo** | `L004475` | verbe 1re conj. tr. | graphie (georges), graphie (ls) |
 | *adnisus* | **annisus** | `L004476` | participe adj. 1re cl. | graphie (ls) |
 | *adnisus* | **annisus** | `L004477` | nom m. 4e décl. | graphie (georges), graphie (ls) |
+| *adnitor* | **annisus** | `L004476` | participe adj. 1re cl. | graphie (gaffiot) |
 | *adnitor* | **annitor** | `L004478` | verbe dép. 3e conj. intr. | graphie (georges), graphie (ls) |
+| *adnixus* | **annisus** | `L004476` | participe adj. 1re cl. | forme (gaffiot), graphie (ls) |
 | *adnixus* | **annisus** | `L004477` | nom m. 4e décl. | graphie (ls) |
-| *adnixus* | **annixus** | `L004482` | participe adj. 1re cl. | forme (gaffiot), graphie (ls) |
 | *adno* | **anno** | `L004483` | verbe 1re conj. intr. | graphie (georges), graphie (ls) |
 | *adnodo* | **annodo** | `L004485` | verbe 1re conj. tr. | graphie (ls) |
 | *adnomen* | **agnomen** | `L002538` | nom n. 3e décl. | graphie (ls) |
@@ -573,7 +584,7 @@
 | *adnoto* | **annoto** | `L004500` | verbe 1re conj. tr. | graphie (georges), graphie (ls) |
 | *adnubilo* | **annubilo** | `L004504` | verbe 1re conj. tr. | graphie (georges), graphie (ls) |
 | *adnuiturus* | **annuo** | `L004518` | verbe 3e conj. intr. | forme (gaffiot) |
-| *adnullatio* | **annullatio** | `L004508` | nom f. 3e décl. | graphie (georges) |
+| *adnullatio* | **annullatio** | `L004508` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *adnullo* | **annullo** | `L004509` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *adnumeratio* | **annumeratio** | `L004510` | nom f. 3e décl. | graphie (georges), graphie (ls) |
 | *adnumeratus* | **annumero** | `L004512` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -660,11 +671,11 @@
 | *adplicaturus* | **applicaturus** | `L005376` | participe adj. 1re cl. | graphie (gaffiot) |
 | *adplicatus* | **applicatus** | `L005377` | participe adj. 1re cl. | graphie (gaffiot), graphie (ls) |
 | *adpliciturus* | **applico** | `L005382` | verbe 1re conj. tr. | graphie (gaffiot) |
-| *adplicitus* | **applicitus** | `L005381` | participe adj. 1re cl. | graphie (gaffiot), graphie (ls) |
+| *adplicitus* | **applicatus** | `L005377` | participe adj. 1re cl. | graphie (gaffiot), graphie (ls) |
 | *adplico* | **applico** | `L005382` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *adplodo* | **applaudo** | `L005369` | verbe 3e conj. tr. | graphie (ls) |
 | *adploro* | **apploro** | `L005384` | verbe 1re conj. intr. | graphie (gaffiot), graphie (georges) |
-| *adplosus* | **applosus** | `L005385` | participe adj. 1re cl. | graphie (ls) |
+| *adplosus* | **applausus** | `L005371` | participe adj. 1re cl. | graphie (ls) |
 | *adplumbatus* | **applumbo** | `L005386` | verbe 1re conj. tr. | graphie (gaffiot) |
 | *adplumbo* | **applumbo** | `L005386` | verbe 1re conj. tr. | graphie (ls) |
 | *adpono* | **appono** | `L005387` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -724,7 +735,6 @@
 | *Adrastius* | **Adrasteus** | `L001538` | adjectif (nom propre) 1re cl. | graphie (ls) |
 | *adrasus* | **adrado** | `L001532` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *adrectarius* | **arrectarius** | `L006385` | adjectif 1re cl. | graphie (georges), graphie (ls) |
-| *adrectus* | **arrectus** | `L006386` | participe adj. 1re cl. | graphie (ls) |
 | *adrepo* | **arrepo** | `L006389` | verbe 3e conj. intr. | graphie (georges), graphie (ls) |
 | *adrepticius* | **arrepticius** | `L006390` | adjectif 1re cl. | graphie (ls) |
 | *adreptus* | **arreptus** | `L006392` | participe adj. 1re cl. | graphie (ls) |
@@ -759,7 +769,6 @@
 | *adsacrificium* | **assacrificium** | `L006853` | nom n. 2e décl. | graphie (georges) |
 | *adsalio* | **assilio** | `L006926` | verbe 4e conj. intr. | graphie (gaffiot) |
 | *adsaltus* | **assultus** | `L006969` | nom m. 4e décl. | graphie (gaffiot) |
-| *adsaluto* | **assaluto** | `L006854` | verbe 1re conj. | graphie (georges) |
 | *adsannae* | **afannae** | `L002273` | nom f. pl. 1re décl. | graphie (georges) |
 | *adscalpo* | **ascalpo** | `L006627` | verbe 3e conj. intr. | graphie (georges), graphie (ls) |
 | *adscendens* | **ascendens** | `L006636` | participe adj. 2e cl. | graphie (ls) |
@@ -824,7 +833,7 @@
 | *adsessus* | **assessus** | `L006901` | participe adj. 1re cl. | graphie (ls) |
 | *adsessus* | **assessus** | `L006902` | nom m. 4e décl. | graphie (georges), graphie (ls) |
 | *adsestrix* | **assestrix** | `L006903` | nom f. 3e décl. | graphie (georges), graphie (ls) |
-| *adseueranter* | **asseveranter** | `L006904` | adverbe | graphie (ls) |
+| *adseueranter* | **adseveranter** | `L001566` | adverbe | graphie (ls) |
 | *adseveranter* | **adseveranter** | `L001566` | adverbe | doublon (ls) |
 | *adseverantior* | **asseverantior** | `L006905` | adjectif | graphie (georges) |
 | *adseverate* | **adseverate** | `L001568` | adverbe | doublon (ls) |
@@ -910,6 +919,7 @@
 | *adstruo* | **astruo** | `L007110` | verbe 3e conj. tr. | graphie (georges), graphie (ls) |
 | *adstupeo* | **astupeo** | `L007114` | verbe 2e conj. intr. | graphie (georges), graphie (ls) |
 | *adsuctus* | **assugo** | `L006963` | verbe 3e conj. tr. | forme (gaffiot) |
+| *adsudasco* | **assudesco** | `L006957` | verbe 3e conj. intr. | graphie (gaffiot) |
 | *adsudasso* | **assudasso** | `L006956` | verbe 3e conj. intr. | graphie (ls) |
 | *adsudesco* | **assudesco** | `L006957` | verbe 3e conj. intr. | graphie (georges), graphie (ls) |
 | *adsuefacio* | **assuefacio** | `L006958` | verbe 3e mixte conj. tr. | graphie (georges), graphie (ls) |
@@ -1016,7 +1026,7 @@
 | *adulteror* | **adultero** | `L001704` | verbe 1re conj. tr. et intr. | genre-nombre (georges) |
 | *adultus* | **adultus** | `L001705` | participe adj. 1re cl. | doublon (ls) |
 | *adunatus* | **aduno** | `L001720` | verbe 1re conj. tr. | forme (gaffiot), forme (ls) |
-| *advocito* | **arvocito** | `L006581` | verbe 1re conj. | graphie (georges) |
+| *advocito* | **arvocito** | `L006581` | verbe 1re conj. | graphie (gaffiot), graphie (georges) |
 | *advolutus* | **advolvo** | `L001731` | verbe 3e conj. tr. | forme (gaffiot) |
 | *advorsabilis* | **adversabilis** | `L001647` | adjectif 2e cl. | graphie (georges) |
 | *aduorsatrix* | **adversatrix** | `L001655` | nom f. 3e décl. | graphie (ls) |
@@ -1066,8 +1076,8 @@
 | *Aefulum* | **Aesula** | `L002211` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Aegaeae* | **Aegae** | `L001814` | nom propre f. pl. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Aegaeus* | **Aegaeus** | `L001818` | adjectif (nom propre) 1re cl. | doublon (ls) |
-| *Aegaleos* | **Egaleos** | `L024278` | nom propre f. 2e décl. | graphie (gaffiot) |
 | *Aegatae* | **Aegates** | `L001820` | nom propre f. pl. 3e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
+| *Aegeades* | **Aegeates** | `L001823` | nom propre m. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Aegeae* | **Aegae** | `L001814` | nom propre f. pl. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Aegeria* | **Egeria** | `L024295` | nom propre f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *aegeria* | **Egeria** | `L024295` | nom propre f. 1re décl. | graphie (ls) |
@@ -1102,7 +1112,7 @@
 | *aemulatus* | **aemulor** | `L001928` | verbe dép. 1re conj. tr. | forme (gaffiot) |
 | *Aemus* | **Haemus** | `L031401` | nom propre m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *aemus* | **Haemus** | `L031401` | nom propre m. 2e décl. | graphie (ls) |
-| *aena* | **aenus** | `L001969` | adjectif 1re cl. | genre-nombre (georges) |
+| *aena* | **aeneus** | `L001950` | adjectif 1re cl. | genre-nombre (georges) |
 | *Aenea* | **Aeneas** | `L001939` | nom propre m. 1re décl. | genre-nombre (georges), genre-nombre (ls) |
 | *Aeneadae* | **Aeneades** | `L001936` | nom propre m. 1re décl. | genre-nombre (gaffiot) |
 | *Aenesii* | **Aenesi** | `L001948` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (georges) |
@@ -1113,6 +1123,7 @@
 | *aenius* | **aeneus** | `L001950` | adjectif 1re cl. | graphie (georges) |
 | *Aenos* | **Aenus** | `L001967` | nom propre f. 2e décl. | graphie (georges) |
 | *Aenos* | **Aenus** | `L001968` | nom propre m. 2e décl. | graphie (georges) |
+| *aenus* | **aeneus** | `L001950` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Aeolius* | **Aeolii** | `L001980` | nom propre m. pl. 2e décl. | genre-nombre (georges) |
 | *Aeolius* | **Aeolius** | `L001984` | adjectif (nom propre) 1re cl. | doublon (georges) |
 | *Aeolos* | **Aeolus** | `L001985` | nom propre m. 2e décl. | graphie (georges) |
@@ -1140,7 +1151,7 @@
 | *aera* | **aera** | `L002080` | nom f. 1re décl. | doublon (ls) |
 | *aeraneus* | **aeranis** | `L002086` | adjectif | forme (gaffiot) |
 | *aeratius* | **aeracius** | `L002081` | adjectif 1re cl. | graphie (georges) |
-| *aereus* | **aerius** | `L002112` | adjectif 1re cl. | graphie (georges), graphie (ls) |
+| *aereus* | **aerius** | `L002112` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *aerima* | **aerumaeruma** | `L002127` | nom n. | graphie (georges) |
 | *aero* | **aeratus** | `L002093` | participe adj. 1re cl. | forme (gaffiot), forme (georges), forme (ls) |
 | *aeronalis* | **eronalis** | `L025661` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
@@ -1177,6 +1188,8 @@
 | *Aeum* | **Aennum** | `L001962` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *aevos* | **aevum** | `L002270` | nom n. 2e décl. | genre-nombre (georges) |
 | *aevus* | **aevum** | `L002270` | nom n. 2e décl. | genre-nombre (gaffiot) |
+| *af* | **ab** | `L000006` | préposition | graphie (gaffiot), graphie (georges) |
+| *affabilis* | **adfabiliter** | `L001180` | adverbe | graphie (ls) |
 | *affectatus* | **adfectatus** | `L001188` | participe adj. 1re cl. | forme (georges), graphie (ls) |
 | *affecto* | **adfectate** | `L001185` | adverbe | graphie (georges) |
 | *affectus* | **affectus** | `L002299` | participe adj. 1re cl. | doublon (ls) |
@@ -1251,12 +1264,13 @@
 | *Agyrinus* | **agyrini** | `L002655` | adjectif 1re cl. | genre-nombre (georges) |
 | *aheator* | **aeneator** | `L001942` | nom m. 3e décl. | graphie (gaffiot) |
 | *ahena* | **aena** | `L001931` | nom f. 1re décl. | graphie (gaffiot) |
+| *ahenator* | **aeneator** | `L001942` | nom m. 3e décl. | graphie (ls) |
 | *aheneus* | **aeneus** | `L001950` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *ahenipes* | **aenipes** | `L001960` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Ahenobarbus* | **Aenobarbus** | `L001963` | nom propre m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *ahenobarbus* | **Aenobarbus** | `L001963` | nom propre m. 2e décl. | graphie (ls) |
 | *ahenum* | **aenum** | `L001966` | nom n. 2e décl. | graphie (gaffiot) |
-| *ahenus* | **aenus** | `L001969` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *ahenus* | **aeneus** | `L001950` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *ai* | **ai** | `L002665` | interjection | doublon (ls) |
 | *ai* | **aio** | `L002681` | participe adj. | forme (gaffiot), forme (ls) |
 | *aiam* | **aio** | `L002681` | participe adj. | forme (gaffiot) |
@@ -1265,6 +1279,7 @@
 | *aiere* | **aio** | `L002681` | participe adj. | forme (gaffiot) |
 | *aieret* | **aio** | `L002681` | participe adj. | forme (gaffiot) |
 | *aierunt* | **aio** | `L002681` | participe adj. | forme (gaffiot) |
+| *aiquus* | **aequus** | `L002077` | adjectif 1re cl. | graphie (georges) |
 | *aisti* | **aio** | `L002681` | participe adj. | forme (gaffiot) |
 | *aizoum* | **aizoon** | `L002689` | nom n. 2e décl. | graphie (gaffiot) |
 | *Alabandus* | **Alabanda** | `L002692` | nom propre n. pl. 2e décl. | genre-nombre (georges) |
@@ -1365,7 +1380,7 @@
 | *aliorsus* | **aliorsum** | `L003046` | adverbe | genre-nombre (georges) |
 | *alioversum* | **aliorsum** | `L003046` | adverbe | graphie (georges) |
 | *alioversus* | **aliorsum** | `L003046` | adverbe | doublon (ls), graphie (georges) |
-| *aliovorsum* | **aliorsum** | `L003046` | adverbe | graphie (georges), graphie (ls) |
+| *aliovorsum* | **aliorsum** | `L003046` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Aliphae* | **Allifae** | `L003169` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *aliphae* | **Allifae** | `L003169` | nom propre f. 1re décl. | graphie (ls) |
 | *Aliphanus* | **Allifae** | `L003169` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -1407,7 +1422,7 @@
 | *allectus* | **allicio** | `L003166` | verbe 3e mixte conj. tr. | forme (ls) |
 | *alleluia* | **alleluja** | `L003149` | interjection | graphie (ls) |
 | *alleum* | **allium** | `L003183` | nom n. 2e décl. | graphie (georges) |
-| *allex* | **alec** | `L002913` | nom n. 3e décl. | graphie (gaffiot), graphie (georges) |
+| *allex* | **alec** | `L002913` | nom n. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *alliatus* | **aliatus** | `L002994` | adjectif 1re cl. | graphie (georges) |
 | *allibesco* | **allubesco** | `L003196` | verbe 3e conj. intr. | graphie (georges) |
 | *alliceo* | **allicio** | `L003166` | verbe 3e mixte conj. tr. | graphie (georges) |
@@ -1424,7 +1439,7 @@
 | *allucinor* | **alucinatio** | `L003365` | nom f. 3e décl. | graphie (georges) |
 | *allucinor* | **alucinor** | `L003367` | verbe dép. 1re conj. | graphie (ls) |
 | *alo* | **alte** | `L003282` | adverbe | doublon (ls) |
-| *aloa* | **aloe** | `L003224` | nom f. 1re décl. | genre-nombre (georges) |
+| *aloa* | **aloe** | `L003224` | nom f. 1re décl. | genre-nombre (georges), graphie (gaffiot) |
 | *Alopecea* | **Alopece** | `L003234` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Alorus* | **Aloros** | `L003243` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *alosa* | **alausa** | `L002756` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
@@ -1461,9 +1476,10 @@
 | *altrim secus* | **altrinsecus** | `L003354` | adverbe | graphie (gaffiot), graphie (georges) |
 | *altriplex* | **alterplex** | `L003312` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
 | *altroversum* | **altrorsus** | `L003356` | adverbe | graphie (gaffiot) |
+| *altrovorsus* | **altrovorsum** | `L003357` | adverbe | graphie (georges) |
 | *altum* | **altum** | `L003360` | nom n. 2e décl. | doublon (gaffiot), doublon (georges), doublon (ls) |
 | *alvarium* | **alvearium** | `L003372` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
-| *alucus* | **ulucus** | `L075426` | nom m. 2e décl. | graphie (georges) |
+| *alucus* | **ulucus** | `L075426` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *alveolum* | **alveolus** | `L003375` | nom m. 2e décl. | genre-nombre (gaffiot) |
 | *Alumento* | **Laomedon** | `L039258` | nom propre m. 3e décl. | doublon (ls) |
 | *alumeto* | **Laomedon** | `L039258` | nom propre m. 3e décl. | graphie (ls) |
@@ -1504,11 +1520,13 @@
 | *Ambivius* | **Ambivius** | `L003571` | nom propre m. 2e décl. | doublon (ls) |
 | *Ambluareti* | **Ambivareti** | `L003568` | nom propre m. pl. 2e décl. | graphie (ls) |
 | *Ambracienses* | **Ambraciensis** | `L003578` | adjectif (nom propre) 2e cl. | genre-nombre (georges) |
+| *ambroseus* | **ambrosius** | `L003592` | adjectif 1re cl. | graphie (georges) |
 | *Ambrosia* | **Ambrosie** | `L003590` | nom propre f. 1re décl. | genre-nombre (ls), graphie (gaffiot) |
 | *ambubia* | **ambubaia** | `L003595` | nom f. pl. 1re décl. | graphie (gaffiot) |
 | *ambubia* | **ambubeia** | `L003597` | nom f. indécl. | graphie (gaffiot) |
 | *amburbiale* | **amburbale** | `L003610` | nom n. 3e décl. | graphie (georges) |
 | *ambustus* | **amburo** | `L003614` | verbe 3e conj. tr. | forme (gaffiot) |
+| *ambuvia* | **ambubeia** | `L003597` | nom f. indécl. | graphie (gaffiot), graphie (georges) |
 | *amcisus* | **ancisus** | `L004179` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *ameci* | **amicus** | `L003690` | nom m. 2e décl. | doublon (ls) |
 | *amecus* | **amicus** | `L003689` | adjectif 1re cl. | graphie (ls) |
@@ -1551,11 +1569,10 @@
 | *ammitto* | **admiror** | `L001405` | verbe dép. 1re conj. tr. | graphie (gaffiot) |
 | *ammitto* | **admitto** | `L001417` | verbe 3e conj. tr. | graphie (georges) |
 | *ammium* | **ammi** | `L003727` | nom n. 2e décl. | forme (georges), forme (ls) |
-| *ammmochrysos* | **hammochrysos** | `L031515` | nom m. 2e décl. | graphie (ls) |
+| *ammmochrysos* | **ammochrysus** | `L003731` | nom m. 2e décl. | graphie (ls) |
 | *ammmodytes* | **hammodytes** | `L031516` | nom m. 1re décl. | graphie (ls) |
 | *ammmon* | **Ammon** | `L003734` | nom propre m. 3e décl. | graphie (ls) |
 | *ammochrysos* | **ammochrysus** | `L003731` | nom m. 2e décl. | graphie (georges) |
-| *ammochrysos* | **hammochrysos** | `L031515` | nom m. 2e décl. | graphie (georges) |
 | *ammodum* | **admodum** | `L001427` | adverbe | graphie (gaffiot), graphie (georges) |
 | *ammodytes* | **hammodytes** | `L031516` | nom m. 1re décl. | graphie (georges), graphie (ls) |
 | *ammon* | **ammonitrum** | `L003742` | nom n. 2e décl. | graphie (gaffiot) |
@@ -1578,12 +1595,13 @@
 | *amomon* | **amomum** | `L003775` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *amos* | **amor** | `L003776` | nom m. 3e décl. | forme (ls) |
 | *amotus* | **amoveo** | `L003790` | verbe 2e conj. tr. | doublon (gaffiot), forme (ls) |
+| *ampendices* | **appendix** | `L005326` | nom m. 3e décl. | forme (ls) |
 | *ampendix* | **appendix** | `L005326` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *amphibologia* | **amphibolia** | `L003813` | nom f. 1re décl. | graphie (ls) |
 | *Amphilochicus* | **Amphilochius** | `L003831` | adjectif (nom propre) | graphie (gaffiot), graphie (ls) |
 | *amphimallium* | **amphimallum** | `L003835` | nom n. 2e décl. | graphie (gaffiot) |
 | *Amphisa* | **Amphissa** | `L003847` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges) |
-| *amphitanes* | **amphidanes** | `L003826` | nom m. 1re décl. | graphie (georges) |
+| *amphitanes* | **amphitane** | `L003851` | nom f. 1re décl. | graphie (georges) |
 | *amphitheater* | **amphitheatrum** | `L003859` | nom n. 2e décl. | genre-nombre (georges) |
 | *Amphitruo* | **Amphitryo** | `L003862` | nom propre m. 3e décl. | graphie (georges) |
 | *Amphitryon* | **Amphitryo** | `L003862` | nom propre m. 3e décl. | graphie (gaffiot) |
@@ -1604,6 +1622,7 @@
 | *amputatus* | **amputo** | `L003915` | verbe 1re conj. tr. | forme (gaffiot) |
 | *Amsancti* | **Amsaga** | `L003919` | nom propre m. 2e décl. | graphie (georges) |
 | *Amsanctus* | **Ampsanctus** | `L003904` | nom propre m. 2e décl. | graphie (gaffiot) |
+| *amula* | **emola** | `L024842` | nom f. 1re décl. | graphie (gaffiot) |
 | *amulum* | **amylum** | `L003956` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Amunclae* | **Amyclae** | `L003939` | nom propre f. pl. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Amunclanus* | **Amyclae** | `L003939` | nom propre f. pl. 1re décl. | graphie (gaffiot) |
@@ -1628,14 +1647,13 @@
 | *anathematizatus* | **anathematizo** | `L004105` | verbe 1re conj. tr. | forme (gaffiot) |
 | *anatomica* | **anatomia** | `L004122` | nom f. 1re décl. | doublon (georges), graphie (gaffiot), graphie (georges) |
 | *Anaus* | **Anaurus** | `L004129` | nom propre m. 2e décl. | graphie (gaffiot) |
-| *anaxo* | **anxo** | `L004964` | verbe 1re conj. tr. | graphie (georges) |
+| *anaxo* | **anxo** | `L004964` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges) |
 | *Anaxum* | **Anassum** | `L004089` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *ancale* | **ancala** | `L004148` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *ancarius* | **angarius** | `L004310` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Anchialum* | **Anchialos** | `L004159` | nom propre f. 2e décl. | genre-nombre (gaffiot) |
 | *Anchialus* | **Anchialos** | `L004159` | nom propre f. 2e décl. | graphie (gaffiot) |
-| *anchistrum* | **ancistron** | `L004177` | nom n. 2e décl. | graphie (georges) |
-| *anchistrum* | **ancistrum** | `L004178` | nom n. 2e décl. | graphie (gaffiot) |
+| *anchistrum* | **ancistron** | `L004177` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *anchora* | **ancora** | `L004189` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *anchoralis* | **ancora** | `L004189` | nom f. 1re décl. | graphie (georges) |
 | *ancido* | **ancisus** | `L004179` | adjectif 1re cl. | forme (georges) |
@@ -1675,7 +1693,7 @@
 | *anetum* | **anethum** | `L004294` | nom n. 2e décl. | graphie (gaffiot) |
 | *angarizo* | **angario** | `L004307` | verbe 1re conj. tr. | forme (gaffiot), forme (georges), graphie (gaffiot), graphie (georges) |
 | *Angeronia* | **Angerona** | `L004320` | nom propre f. 1re décl. | graphie (gaffiot) |
-| *angistrum* | **ancistrum** | `L004178` | nom n. 2e décl. | graphie (gaffiot) |
+| *angistrum* | **ancistron** | `L004177` | nom n. 2e décl. | graphie (gaffiot) |
 | *Anglii* | **Anglus** | `L004328` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *angobatae* | **engibata** | `L025023` | nom n. pl. 3e décl. | doublon (georges) |
 | *angrae* | **ancrae** | `L004195` | nom f. pl. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -1709,6 +1727,7 @@
 | *Annibal* | **Hannibal** | `L031526` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *annibal* | **Hannibal** | `L031526` | nom propre m. 3e décl. | graphie (ls) |
 | *Annius* | **Annianus** | `L004468` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *annixus* | **annisus** | `L004476` | participe adj. 1re cl. | graphie (ls) |
 | *annixus* | **annisus** | `L004477` | nom m. 4e décl. | graphie (georges), graphie (ls) |
 | *Anno* | **Hanno** | `L031527` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *anno* | **Hanno** | `L031527` | nom propre m. 3e décl. | graphie (ls) |
@@ -1892,8 +1911,12 @@
 | *Appianus* | **Appianus** | `L005354` | adjectif (nom propre) 1re cl. | doublon (georges) |
 | *Appianus* | **Appianus** | `L005355` | adjectif (nom propre) 1re cl. | doublon (georges) |
 | *Appion* | **Apion** | `L005137` | nom propre m. 3e décl. | graphie (georges) |
+| *applaudo* | **applausus** | `L005371` | participe adj. 1re cl. | graphie (ls) |
 | *appliciturus* | **applico** | `L005382` | verbe 1re conj. tr. | forme (gaffiot) |
+| *applicitus* | **applicatus** | `L005377` | participe adj. 1re cl. | graphie (georges), graphie (ls) |
+| *applico* | **applicatus** | `L005377` | participe adj. 1re cl. | graphie (gaffiot) |
 | *applodo* | **applaudo** | `L005369` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *applosus* | **applausus** | `L005371` | participe adj. 1re cl. | graphie (gaffiot) |
 | *appluda* | **apluda** | `L005151` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *apposivi* | **appono** | `L005387` | verbe 3e conj. tr. | forme (gaffiot) |
 | *apprecio* | **appretio** | `L005409` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -2009,7 +2032,8 @@
 | *arctus* | **Arctos** | `L005913` | nom propre f. 2e décl. | graphie (ls) |
 | *arctus* | **arctatio** | `L005905` |  | graphie (gaffiot) |
 | *arctus* | **artatus** | `L006469` | participe adj. 1re cl. | graphie (ls) |
-| *arctus* | **artus** | `L006548` | adjectif 1re cl. | graphie (ls) |
+| *arctus* | **artus** | `L006548` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
+| *arctus* | **artus** | `L006549` | nom m. 4e décl. | graphie (georges) |
 | *arculus* | **arculum** | `L005934` | nom n. 2e décl. | genre-nombre (gaffiot) |
 | *arcuma* | **arcirma** | `L005897` | nom f. 1re décl. | graphie (ls) |
 | *arcupotens* | **Arcipotens** | `L005896` | adjectif (nom propre) 2e cl. | graphie (gaffiot) |
@@ -2120,7 +2144,9 @@
 | *Ariston* | **Aristo** | `L006229` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *Aristophanius* | **Aristophanicus** | `L006250` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
 | *Aristorides* | **Arestorides** | `L005994` | nom propre m. 1re décl. | graphie (gaffiot) |
+| *Aristoteleus* | **Aristotelius** | `L006257` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
 | *arithmetica* | **arithmetica** | `L006261` | nom f. 1re décl. | doublon (gaffiot), doublon (ls) |
+| *arithmetice* | **arithmetica** | `L006261` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Arius* | **Areus** | `L006012` | adjectif (nom propre) 1re cl. | graphie (georges) |
 | *Arius* | **Arii** | `L006182` | nom propre m. pl. 2e décl. | genre-nombre (georges) |
 | *armamentum* | **armamenta** | `L006276` | nom n. pl. 2e décl. | genre-nombre (georges) |
@@ -2161,8 +2187,7 @@
 | *arrabo* | **arrha** | `L006395` | nom f. 1re décl. | graphie (georges) |
 | *arrado* | **adrado** | `L001532` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges) |
 | *arralis* | **arrhalis** | `L006397` | adjectif 2e cl. | graphie (ls) |
-| *arrectus* | **adrectus** | `L001541` | participe adj. 1re cl. | graphie (georges), graphie (ls) |
-| *arrectus* | **arrectus** | `L006386` | participe adj. 1re cl. | doublon (ls) |
+| *arrectus* | **adrectus** | `L001541` | participe adj. 1re cl. | doublon (ls), graphie (gaffiot), graphie (georges), graphie (ls) |
 | *arremigo* | **adremigo** | `L001542` | verbe 1re conj. intr. | graphie (gaffiot), graphie (georges) |
 | *arreptans* | **adreptans** | `L001543` | participe adj. 2e cl. | graphie (gaffiot) |
 | *arreptius* | **arrepticius** | `L006390` | adjectif 1re cl. | graphie (ls) |
@@ -2171,6 +2196,7 @@
 | *arretinus* | **Aretinus** | `L006006` | adjectif (nom propre) 1re cl. | graphie (ls) |
 | *Arretium* | **Aretium** | `L006008` | nom propre n. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *arrexi* | **arrideo** | `L006402` | verbe 2e conj. intr. | forme (gaffiot) |
+| *arrhabo* | **arrabo** | `L006382` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *arrhalis* | **arrha** | `L006395` | nom f. 1re décl. | graphie (gaffiot) |
 | *arrhenicum* | **arrenicum** | `L006388` | nom n. 2e décl. | graphie (ls) |
 | *Arriani* | **Ariani** | `L006147` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
@@ -2212,8 +2238,10 @@
 | *artua* | **artus** | `L006548` | adjectif 1re cl. | genre-nombre (gaffiot), genre-nombre (ls) |
 | *artuo* | **artuatus** | `L006546` | participe adj. 1re cl. | forme (gaffiot) |
 | *arvectus* | **advectus** | `L001623` | nom m. 4e décl. | graphie (gaffiot) |
+| *arveho* | **adveho** | `L001624` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges) |
 | *arvena* | **advectus** | `L001623` | nom m. 4e décl. | graphie (gaffiot) |
 | *arvenio* | **advectus** | `L001623` | nom m. 4e décl. | graphie (gaffiot) |
+| *arvenio* | **advenio** | `L001631` | verbe 4e conj. tr. | graphie (georges) |
 | *aruga* | **arviga** | `L006567` | adjectif pl. 1re cl. | graphie (georges) |
 | *Arvisius* | **Ariusius** | `L006271` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *arum* | **aros** | `L006367` | nom f. 2e décl. | forme (georges) |
@@ -2228,7 +2256,6 @@
 | *arundo* | **harundo** | `L031601` | nom f. 3e décl. | graphie (ls) |
 | *arundulatio* | **harundinatio** | `L031597` | nom f. 3e décl. | graphie (ls) |
 | *Aruntius* | **Aruns** | `L006580` | nom propre m. 3e décl. | graphie (gaffiot) |
-| *arvocito* | **advocito** | `L001726` | verbe 1re conj. tr. | graphie (gaffiot) |
 | *arvoco* | **advoco** | `L001727` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges) |
 | *arvolo* | **advoco** | `L001727` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges) |
 | *aruspex* | **haruspex** | `L031603` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -2308,9 +2335,12 @@
 | *assertrix* | **adsertrix** | `L001563` | nom f. 3e décl. | graphie (gaffiot) |
 | *asservatus* | **adservatus** | `L001564` | participe adj. 1re cl. | graphie (gaffiot) |
 | *asseverans* | **adseverans** | `L001565` | participe adj. 2e cl. | graphie (gaffiot) |
+| *asseveranter* | **adseveranter** | `L001566` | adverbe | graphie (gaffiot) |
 | *asseverate* | **adseverate** | `L001568` | adverbe | graphie (gaffiot) |
 | *asseverativus* | **adseverativus** | `L001570` | adjectif 1re cl. | graphie (gaffiot) |
+| *assevero* | **adseveranter** | `L001566` | adverbe | graphie (ls) |
 | *assiculus* | **axiculus** | `L008047` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *assidarius* | **essedarius** | `L025819` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *assiduo* | **assiduo** | `L006918` | verbe 1re conj. tr. | doublon (georges), doublon (ls) |
 | *assifolium* | **assefolium** | `L006868` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *assignatus* | **adsignatus** | `L001572` | participe adj. 1re cl. | graphie (gaffiot) |
@@ -2321,8 +2351,8 @@
 | *assimilo* | **assimulo** | `L006935` | verbe 1re conj. tr. et intr. | graphie (gaffiot), graphie (georges) |
 | *assimulativus* | **adsimulativus** | `L001575` | adjectif 1re cl. | graphie (gaffiot) |
 | *assimulator* | **adsimulator** | `L001576` | nom m. 3e décl. | graphie (gaffiot) |
-| *assir* | **assyr** | `L006987` | nom | graphie (gaffiot) |
-| *assis* | **axis** | `L008057` | nom m. 3e décl. | graphie (georges) |
+| *assis* | **as** | `L006597` | nom m. 3e décl. | graphie (gaffiot) |
+| *assis* | **axis** | `L008057` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Assisium* | **Asisium** | `L006750` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *assistrix* | **assestrix** | `L006903` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *assitus* | **assero** | `L006888` | verbe 3e conj. tr. | forme (ls), graphie (gaffiot) |
@@ -2332,6 +2362,7 @@
 | *assonatio* | **adsonatio** | `L001580` | nom f. 3e décl. | graphie (gaffiot) |
 | *assonus* | **adsonus** | `L001581` | adjectif 1re cl. | graphie (gaffiot) |
 | *assuctus* | **assugo** | `L006963` | verbe 3e conj. tr. | forme (ls) |
+| *assudasco* | **assudesco** | `L006957` | verbe 3e conj. intr. | graphie (georges) |
 | *assuetus* | **assuetus** | `L006962` | participe adj. 1re cl. | doublon (ls) |
 | *assum* | **adsum** | `L001591` | verbe irrég. intr. | graphie (gaffiot), graphie (ls) |
 | *assumptor* | **adsumptor** | `L001592` | nom m. 3e décl. | graphie (gaffiot) |
@@ -2365,6 +2396,7 @@
 | *Astragon* | **Astragos** | `L007065` | nom propre m. et n. | genre-nombre (gaffiot) |
 | *astrictus* | **astrepo** | `L007074` | verbe 3e conj. tr. et intr. | graphie (gaffiot) |
 | *astridens* | **adstridens** | `L001584` | participe adj. | graphie (gaffiot) |
+| *astrites* | **asterites** | `L007033` | nom m. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *astrolapsum* | **astrolapsus** | `L007095` | nom m. 4e décl. | genre-nombre (gaffiot) |
 | *astula* | **assula** | `L006964` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *astus* | **astutus** | `L007129` | adjectif 1re cl. | graphie (ls) |
@@ -2517,6 +2549,7 @@
 | *aventiniensis* | **Aventinensis** | `L007602` | adjectif (nom propre) 2e cl. | graphie (ls) |
 | *Aventinus* | **Aventinum** | `L007603` | nom propre m. 2e décl. | genre-nombre (georges) |
 | *Avernus* | **Avernus** | `L007612` | adjectif (nom propre) 1re cl. | doublon (gaffiot), doublon (georges) |
+| *avernus* | **Avernus** | `L007612` | adjectif (nom propre) 1re cl. | doublon (ls) |
 | *averruncassere* | **averrunco** | `L007616` | verbe 1re conj. intr. | graphie (gaffiot) |
 | *averruncassint* | **averrunco** | `L007616` | verbe 1re conj. intr. | forme (gaffiot) |
 | *aversa* | **aversum** | `L007625` | nom n. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
@@ -2560,6 +2593,7 @@
 | *avos* | **avus** | `L008007` | nom m. 2e décl. | forme (gaffiot), forme (georges), graphie (gaffiot), graphie (georges) |
 | *aurarius* | **aurarius** | `L007796` | nom m. 2e décl. | doublon (ls) |
 | *Aurata* | **orata** | `L049285` | nom m. 1re décl. | graphie (gaffiot) |
+| *aurata* | **orata** | `L049285` | nom m. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *aureae* | **auriga** | `L007836` | nom m. et f. 1re décl. | graphie (georges) |
 | *aureax* | **auriga** | `L007836` | nom m. et f. 1re décl. | doublon (gaffiot), doublon (georges), forme (ls) |
 | *Aureliani* | **Aureliana civitas** | `L007808` |  | graphie (gaffiot) |

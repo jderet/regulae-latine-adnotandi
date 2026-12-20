@@ -1,4 +1,4 @@
-393 lemmes.
+389 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -212,8 +212,6 @@
 | **inquies** | 2 | `L036473` | ADJ | adjectif 2e cl. | inquies, ētis | agité ; sans repos |
 | **inquilinus** | 1 | `L036486` | NOUN | nom m. et f. 2e décl. | inquilīnus, a, m. | locataire ; habitant |
 | **inquilinus** | 2 | `L036487` | ADJ | adjectif 1re cl. | inquilīnus, a, um | d'origine étrangère |
-| **inquisitus** | 1 | `L036501` | ADJ | participe adj. 1re cl. | inquīsītus, a, um | recherché |
-| **inquisitus** | 2 | `L036502` | ADJ | adjectif 1re cl. | inquīsītus, a, um | non examiné |
 | **inseco** | 1 | `L036568` | VERB | verbe 1re conj. tr. | insecō, cuī, ctum, āre | couper ; disséquer |
 | **inseco** | 2 | `L036569` | VERB | verbe 4e conj. | insecō | raconter ; dire |
 | **insequenter** | 1 | `L036616` | ADV | adverbe | insequenter | sans liaison |
@@ -262,8 +260,6 @@
 | **interminatus** | 2 | `L037255` | ADJ | adjectif 1re cl. | interminātus, a | défendu avec menaces |
 | **intermissus** | 1 | `L037263` | NOUN | nom m. 4e décl. | intermissus, ūs, m. | interruption |
 | **intermissus** | 2 | `L037264` | ADJ | participe adj. 1re cl. | intermissus, a, um | laissé libre ; intermédiaire |
-| **intero** | 1 | `L037308` | VERB | verbe 3e conj. tr. | interō, trīvī, trītum, ere | broyer dans ; émietter dans |
-| **intero** | 2 | `L037309` | VERB | verbe 1re conj. | interō, āre | entrer (= intro) |
 | **interpositus** | 1 | `L037333` | ADJ | participe adj. 1re cl. | interpositus, a, um | placé entre |
 | **interpositus** | 2 | `L037334` | NOUN | nom m. 4e décl. | interpositus, ūs, m. | interposition |
 | **intersero** | 1 | `L037398` | VERB | verbe 3e conj. tr. | interserō, sēvī, situm, ere | semer entre ; planter entre |

@@ -1,4 +1,4 @@
-235 renvois.
+239 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | *quadrigenti* | **quadringenti** | `L058889` | adjectif pl. 1re cl. | graphie (georges) |
 | *quadrimanis* | **quadrimanus** | `L058876` | adjectif 1re cl. | graphie (gaffiot) |
 | *quadringentiens* | **quadringenties** | `L058890` | adverbe | graphie (gaffiot), graphie (georges) |
+| *quadripartio* | **quadripartitus** | `L058896` | participe adj. 1re cl. | graphie (ls) |
 | *quadripartitus* | **quadripartitus** | `L058896` | participe adj. 1re cl. | doublon (ls) |
 | *quadripedans* | **quadrupedans** | `L058913` | participe adj. 2e cl. | graphie (georges) |
 | *quadripedus* | **quadrupedus** | `L058916` | adjectif 1re cl. | graphie (georges), graphie (ls) |
@@ -24,13 +25,13 @@
 | *quadripes* | **quadrupes** | `L058917` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *quadriplator* | **quadruplator** | `L058920` | nom m. 3e décl. | graphie (georges), graphie (ls) |
 | *quadriplator* | **quadruplator** | `L058921` | nom m. 3e décl. | graphie (georges) |
+| *quadriplatores* | **quadruplator** | `L058921` | nom m. 3e décl. | forme (ls) |
 | *quadriplex* | **quadruplex** | `L058923` | adjectif 2e cl. | graphie (georges) |
 | *quadriplicato* | **quadruplicato** | `L058926` | adverbe | graphie (georges) |
 | *quadriplico* | **quadruplico** | `L058927` | verbe 1re conj. tr. | graphie (georges) |
 | *quadrumanis* | **quadrimanus** | `L058876` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *quadrumanus* | **quadrimanus** | `L058876` | adjectif 1re cl. | graphie (gaffiot) |
 | *quadrupertitus* | **quadripartitus** | `L058896` | participe adj. 1re cl. | graphie (georges) |
-| *quadrupertitus* | **quadripertitus** | `L058898` | participe adj. 1re cl. | graphie (georges) |
 | *quadrupulator* | **quadruplator** | `L058920` | nom m. 3e décl. | graphie (georges), graphie (ls) |
 | *quadrupulator* | **quadruplator** | `L058921` | nom m. 3e décl. | graphie (georges) |
 | *quadrupulor* | **quadruplor** | `L058929` | verbe dép. 1re conj. intr. | graphie (georges) |
@@ -89,7 +90,8 @@
 | *quatuor* | **quattuor** | `L059101` | numéral | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *quatus* | **cyathus** | `L019502` | nom m. 2e décl. | graphie (georges) |
 | *quavis* | **quivis** | `L059371` | pronom | graphie (gaffiot) |
-| *quaxo* | **quaxare** | `L059113` | verbe 1re conj. | graphie (georges) |
+| *quaxare* | **coaxo** | `L014852` | verbe 1re conj. intr. | forme (ls) |
+| *quaxo* | **coaxo** | `L014852` | verbe 1re conj. intr. | forme (gaffiot), graphie (georges) |
 | *queens* | **queo** | `L059124` | verbe irrég. intr. | forme (gaffiot), forme (georges) |
 | *quei* | **qui** | `L059160` | pronom | forme (gaffiot) |
 | *quein* | **quin** | `L059206` | conjonction | graphie (georges) |
@@ -152,8 +154,7 @@
 | *quinctilius* | **Quintilius** | `L059321` | nom propre m. 2e décl. | graphie (ls) |
 | *Quinctius* | **Quintius** | `L059326` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *quinctius* | **Quintius** | `L059326` | nom propre m. 2e décl. | graphie (ls) |
-| *quinctus* | **quintus** | `L059334` | adjectif 1re cl. | graphie (ls) |
-| *quincuplex* | **quintuplex** | `L059331` | adjectif 2e cl. | graphie (gaffiot) |
+| *quinctus* | **quintus** | `L059334` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *quindeciens* | **quindecies** | `L059222` | adverbe | graphie (georges) |
 | *quindecimviri* | **quindecimvir** | `L059225` | nom m. 2e décl. | graphie (georges) |
 | *quindeni* | **quinideni** | `L059241` | numéral | graphie (gaffiot), graphie (ls) |
@@ -168,24 +169,26 @@
 | *quinquemenstris* | **quinquemestris** | `L059272` | adjectif 2e cl. | graphie (georges) |
 | *quinquennia* | **quinquennalia** | `L059274` | nom n. pl. 3e décl. | graphie (ls) |
 | *quinquepertitus* | **quinquepartitus** | `L059284` | adjectif 1re cl. | graphie (ls) |
+| *quinqueplex* | **quincuplex** | `L059217` | adjectif 2e cl. | graphie (gaffiot), graphie (ls) |
 | *quinqueplico* | **quinquiplico** | `L059305` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *quinqueviri* | **quinquevir** | `L059297` | nom m. 2e décl. | forme (georges), graphie (gaffiot) |
 | *quinquipars* | **quinquepars** | `L059282` | adjectif 2e cl. | graphie (gaffiot) |
 | *quinquiplex* | **quincuplex** | `L059217` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
-| *quinquiplex* | **quintuplex** | `L059331` | adjectif 2e cl. | graphie (gaffiot) |
 | *quinquiplum* | **quinqueplum** | `L059288` | nom n. 2e décl. | graphie (georges) |
 | *Quinta* | **Quintus** | `L059333` | nom propre m. 2e décl. | genre-nombre (georges) |
 | *Quintianus* | **Quinctianus** | `L059212` | adjectif (nom propre) 1re cl. | graphie (ls) |
 | *Quintinus* | **Quintina** | `L059324` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
 | *Quintio* | **Quintina** | `L059324` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Quintulus* | **Quintula** | `L059329` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
+| *quintuplex* | **quincuplex** | `L059217` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *quintupliciter* | **quincupliciter** | `L059218` | adverbe | graphie (gaffiot), graphie (georges) |
 | *quintuplico* | **quinquiplico** | `L059305` | verbe 1re conj. tr. | graphie (ls) |
 | *quinus* | **quini** | `L059240` | adjectif pl. 1re cl. | genre-nombre (georges), genre-nombre (ls) |
 | *quippeni* | **quippini** | `L059338` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *quippiam* | **quidpiam** | `L059176` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *quiquam* | **quisquam** | `L059365` | pronom | graphie (georges) |
-| *Quiriana mala* | **Quiriniana** | `L059346` | adjectif (nom propre) 1re cl. | forme (ls), graphie (ls) |
+| *quiqui* | **quisquis** | `L059368` | pronom | graphie (ls) |
+| *Quiriana mala* | **Quiriniana** | `L059346` | adjectif (nom propre) 1re cl. | forme (ls) |
 | *Quirianus* | **Quiriniana** | `L059346` | adjectif (nom propre) 1re cl. | graphie (georges) |
 | *Quirina* | **Quirinus** | `L059349` | nom propre m. 2e décl. | genre-nombre (georges), genre-nombre (ls) |
 | *quiris* | **curis** | `L019384` | nom f. 3e décl. | graphie (ls) |
@@ -213,7 +216,7 @@
 | *quoiusquemodi* | **cujusquemodi** | `L019107` |  | graphie (ls) |
 | *quoiusvismodi* | **cujusvismodi** | `L019109` |  | graphie (georges) |
 | *quolonia* | **colonia** | `L015346` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
-| *quom* | **cum** | `L019180` | conjonction | graphie (gaffiot), graphie (georges) |
+| *quom* | **cum** | `L019180` | conjonction | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *quomodocunque* | **quomodocumque** | `L059403` | adverbe | graphie (gaffiot), graphie (ls) |
 | *quomplures* | **complures** | `L016005` | adjectif | graphie (georges) |
 | *quomque* | **cumque** | `L019210` | adverbe | graphie (gaffiot), graphie (ls) |
@@ -228,9 +231,10 @@
 | *quoquus* | **coquus** | `L017979` | nom m. 2e décl. | graphie (georges) |
 | *quorsus* | **quorsum** | `L059419` | adverbe | genre-nombre (gaffiot) |
 | *quoservus* | **conservus** | `L017151` | nom m. 2e décl. | graphie (georges) |
+| *quotidiano* | **cottidiano** | `L018475` | adverbe | graphie (gaffiot) |
 | *quotidianus* | **cottidianus** | `L018477` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *quotidie* | **cottidie** | `L018478` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *quotienslibet* | **quotieslibet** | `L059436` | adverbe | graphie (georges) |
+| *quotidio* | **cottidio** | `L018479` | adverbe | graphie (gaffiot), graphie (ls) |
 | *quoties* | **quotiens** | `L059431` | adverbe | graphie (gaffiot) |
 | *quotiesque* | **quotiensque** | `L059434` | adverbe | graphie (ls) |
 | *quro* | **curo** | `L019393` | verbe 1re conj. tr. | doublon (georges) |

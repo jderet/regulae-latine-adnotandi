@@ -1,4 +1,4 @@
-2129 renvois.
+2155 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -34,8 +34,8 @@
 | *sacra* | **sacer** | `L061987` | adjectif 1re cl. | genre-nombre (gaffiot) |
 | *sacres* | **sacer** | `L061987` | adjectif 1re cl. | forme (ls) |
 | *sacrificialis* | **sacrificalis** | `L062031` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
-| *sacrificiolus* | **sacrificulus** | `L062041` | nom m. 2e décl. | graphie (gaffiot) |
 | *sacrificor* | **sacrifico** | `L062039` | verbe 1re conj. tr. et intr. | graphie (gaffiot) |
+| *sacrificulus* | **sacrificiolus** | `L062037` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *sacris* | **sacer** | `L061987` | adjectif 1re cl. | forme (gaffiot) |
 | *sacruficium* | **sacrificium** | `L062038` | nom n. 2e décl. | graphie (georges) |
 | *sacrufico* | **sacrifico** | `L062039` | verbe 1re conj. tr. et intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -140,6 +140,7 @@
 | *salus* | **salum** | `L062417` | nom n. 2e décl. | genre-nombre (gaffiot) |
 | *Salustianus* | **Sallustius** | `L062304` | nom propre m. 2e décl. | graphie (georges), graphie (ls) |
 | *Salustius* | **Sallustius** | `L062304` | nom propre m. 2e décl. | graphie (georges), graphie (ls) |
+| *salutare* | **salutare** | `L062421` | nom n. 3e décl. | doublon (ls) |
 | *Salutaris* | **salutaris** | `L062425` | adjectif 2e cl. | doublon (gaffiot) |
 | *salutatus* | **saluto** | `L062439` | verbe 1re conj. tr. | forme (gaffiot) |
 | *Saluvii* | **Salluvii** | `L062305` | nom propre m. pl. 3e décl. | graphie (gaffiot), graphie (ls) |
@@ -201,6 +202,7 @@
 | *sappinius* | **sapineus** | `L062648` | adjectif 1re cl. | graphie (georges) |
 | *sappinus* | **sapinus** | `L062651` | nom f. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *sappiratus* | **sapphiratus** | `L062667` | adjectif 1re cl. | graphie (ls) |
+| *Sappirinus* | **sapphirinus** | `L062668` | adjectif 1re cl. | graphie (gaffiot) |
 | *sappirus* | **sapphiratus** | `L062667` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
 | *sapui* | **sapio** | `L062652` | verbe 3e mixte conj. tr. et intr. | forme (gaffiot) |
 | *Sara* | **Saravus** | `L062694` | nom propre m. 2e décl. | forme (georges) |
@@ -266,6 +268,7 @@
 | *satin* | **satis** | `L062889` | adverbe | graphie (georges) |
 | *satin'* | **satis** | `L062889` | adverbe | doublon (gaffiot) |
 | *satine* | **satis** | `L062889` | adverbe | graphie (gaffiot), graphie (georges) |
+| *satira* | **satura** | `L062932` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *satis* | **satis** | `L062889` | adverbe | doublon (ls) |
 | *satisdatum* | **satisdo** | `L062903` | verbe 1re conj. intr. | forme (georges) |
 | *satisfactum* | **satisfio** | `L062909` | verbe dép. 2e conj. | forme (gaffiot) |
@@ -275,7 +278,6 @@
 | *satraps* | **satrapes** | `L062918` | nom m. 1re décl. | forme (ls), graphie (gaffiot), graphie (georges) |
 | *satt* | **satis** | `L062889` | adverbe | graphie (georges) |
 | *Satullio* | **Satullinus** | `L062927` | nom propre m. 2e décl. | graphie (gaffiot) |
-| *satura* | **satira** | `L062883` | nom f. 1re décl. | graphie (georges) |
 | *satura* | **satura** | `L062932` | nom f. 1re décl. | doublon (ls) |
 | *saturatus* | **saturatus** | `L062941` | participe adj. 1re cl. | doublon (ls) |
 | *satureia* | **satureia** | `L062942` | nom f. 1re décl. | doublon (ls) |
@@ -288,9 +290,10 @@
 | *Saturnius* | **Saturnius** | `L062961` | nom propre m. 2e décl. | doublon (georges), doublon (ls) |
 | *Saturnus* | **Saturnus** | `L062962` | nom propre m. 2e décl. | doublon (ls) |
 | *satus* | **sero** | `L064668` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
-| *satyra* | **satira** | `L062883` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *satyra* | **satura** | `L062932` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *satyrice* | **satirice** | `L062884` | adverbe | graphie (gaffiot), graphie (georges) |
 | *Satyricus* | **Satyrus** | `L062975` | nom propre m. 2e décl. | graphie (georges) |
+| *Satyricus* | **satiricus** | `L062886` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *satyricus* | **satiricus** | `L062886` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *satyrographus* | **satirographus** | `L062888` | nom m. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *Savadia* | **Sabazia** | `L061905` | nom propre n. pl. 2e décl. | graphie (georges) |
@@ -325,12 +328,14 @@
 | *savrix* | **sorix** | `L066023` | nom m. 3e décl. | graphie (ls) |
 | *Sauromatae* | **Sarmatae** | `L062780` | nom propre m. pl. 1re décl. | graphie (ls) |
 | *saurus* | **saura** | `L062999` | nom f. 1re décl. | genre-nombre (georges) |
+| *saurus* | **sorus** | `L066050` | nom m. 2e décl. | graphie (gaffiot) |
 | *Saus* | **Savus** | `L063011` | nom propre m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *saus* | **Savus** | `L063011` | nom propre m. 2e décl. | graphie (ls) |
 | *Saxetanus* | **Sexitanus** | `L064943` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
 | *saxetanus* | **Sexitanus** | `L064943` | adjectif (nom propre) 1re cl. | graphie (ls) |
 | *saxifraga* | **saxifragus** | `L063026` | adjectif 1re cl. | genre-nombre (georges) |
-| *saxifragum* | **saxifraga** | `L063025` | nom f. 1re décl. | genre-nombre (gaffiot) |
+| *saxifraga* | **saxifrica** | `L063027` | nom f. 1re décl. | graphie (gaffiot) |
+| *saxifragum* | **saxifrica** | `L063027` | nom f. 1re décl. | genre-nombre (gaffiot) |
 | *Saxon* | **Saxo** | `L063032` | nom propre m. 3e décl. | graphie (georges) |
 | *Saxon* | **Saxones** | `L063033` | nom propre f. 1re décl. | genre-nombre (georges) |
 | *saxuosus* | **saxosus** | `L063038` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -352,6 +357,7 @@
 | *scamillarii* | **scabillarii** | `L063050` | nom m. pl. 2e décl. | graphie (georges) |
 | *scamillarius* | **scabillarius** | `L063051` | nom m. 2e décl. | graphie (gaffiot) |
 | *scamillum* | **scamellum** | `L063113` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
+| *scammoneum* | **scammonium** | `L063121` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *scammonia* | **scammonea** | `L063117` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *scamnulum* | **scamnellum** | `L063126` | nom n. 2e décl. | graphie (gaffiot) |
 | *scamonia* | **scammonea** | `L063117` | nom f. 1re décl. | graphie (georges) |
@@ -364,7 +370,7 @@
 | *Scandile* | **Scandila** | `L063138` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
 | *Scandira* | **Scandila** | `L063138` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Scantia* | **Scantius** | `L063157` | nom propre m. 2e décl. | genre-nombre (gaffiot) |
-| *Scantia silva* | **Scantius** | `L076723` | adjectif (nom propre) 1re cl. | genre-nombre (ls), graphie (ls) |
+| *Scantia silva* | **Scantius** | `L076723` | adjectif (nom propre) 1re cl. | genre-nombre (ls) |
 | *scapium* | **scaphium** | `L063163` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *scapreo* | **scabreo** | `L063060` | verbe 2e conj. intr. | graphie (georges) |
 | *scapres* | **scabres** | `L063061` | nom f. 3e décl. | graphie (gaffiot) |
@@ -444,6 +450,7 @@
 | *Sciritae* | **Scyrita** | `L063659` | nom propre m. pl. 1re décl. | graphie (gaffiot) |
 | *sciron* | **Sciron** | `L063350` | nom propre m. 3e décl. | doublon (gaffiot) |
 | *sciros* | **scirros** | `L063363` | nom m. 2e décl. | graphie (gaffiot) |
+| *scirpeus* | **scirpea** | `L063355` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *scirrhosis* | **scirrosis** | `L063364` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *sciscito* | **sciscitor** | `L063370` | verbe dép. 1re conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
 | *sciscor* | **scisco** | `L063371` | verbe 3e conj. tr. | forme (ls) |
@@ -467,10 +474,10 @@
 | *scopos* | **scopus** | `L063447` | nom m. 2e décl. | graphie (ls) |
 | *scopus* | **scopius** | `L063439` | nom m. 2e décl. | graphie (gaffiot) |
 | *scordium* | **scordion** | `L063452` | nom n. 2e décl. | graphie (georges) |
+| *scorisco* | **corusco** | `L018338` | verbe 1re conj. tr. et intr. | graphie (gaffiot) |
 | *scorofio* | **scorpio** | `L063466` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *scorpiuros* | **scorpiurus** | `L063473` | nom m. 2e décl. | graphie (georges) |
 | *scorpius* | **scorpio** | `L063466` | nom m. 3e décl. | graphie (georges) |
-| *scorpius* | **scorpios** | `L063470` | nom m. 2e décl. | graphie (gaffiot) |
 | *scortiscum* | **scordiscum** | `L063454` | nom n. 2e décl. | graphie (gaffiot) |
 | *Scothri* | **Scodri** | `L063412` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *Scotti* | **Scotus** | `L063498` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (georges) |
@@ -496,16 +503,18 @@
 | *scrophinus* | **scrofinus** | `L063555` | adjectif 1re cl. | graphie (georges) |
 | *scrupipeda* | **scrupeda** | `L063560` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *scruplosus* | **scrupulosus** | `L063566` | adjectif 1re cl. | graphie (gaffiot) |
-| *scrupularis* | **scripularis** | `L063545` | adjectif 2e cl. | graphie (gaffiot), graphie (ls) |
+| *scrupularis* | **scripularis** | `L063545` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *scrupulatim* | **scripularis** | `L063545` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
 | *scrupulatim* | **scripulatim** | `L063546` | adverbe | graphie (ls) |
-| *scrupulatim* | **scrupularis** | `L063563` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
 | *scrupulum* | **scriptulum** | `L063535` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *scrutatus* | **scrutor** | `L063585` | verbe dép. 1re conj. tr. | forme (gaffiot), forme (ls) |
 | *scruto* | **scrutans** | `L063572` | adverbe | forme (gaffiot), forme (georges), forme (ls), genre-nombre (georges) |
 | *scrutor* | **scrutor** | `L063585` | verbe dép. 1re conj. tr. | doublon (ls) |
 | *scrutulus* | **scrutillus** | `L063582` | nom m. 2e décl. | graphie (gaffiot) |
+| *scultor* | **sculptor** | `L063595` | nom m. 3e décl. | graphie (georges) |
 | *scurrulitas* | **scurrilitas** | `L063609` | nom f. 3e décl. | graphie (georges) |
 | *scurruliter* | **scurriliter** | `L063610` | adverbe | graphie (georges) |
+| *scuta* | **scutra** | `L063627` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *scutulata* | **scutulatus** | `L063633` | adjectif 1re cl. | genre-nombre (georges), genre-nombre (ls) |
 | *scutus* | **scutum** | `L063635` | nom n. 2e décl. | genre-nombre (georges), genre-nombre (ls), graphie (gaffiot) |
 | *scyfus* | **scyphus** | `L063653` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
@@ -532,7 +541,7 @@
 | *Scython* | **Sithon** | `L076689` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *scytica* | **scutica** | `L063623` | nom f. 1re décl. | graphie (georges) |
 | *Scytopolis* | **Scythopolis** | `L063677` | nom propre f. 3e décl. | graphie (georges) |
-| *se* | **se** | `L063684` | préposition | doublon (georges) |
+| *se* | **sed** | `L063809` | préposition | doublon (georges), graphie (ls) |
 | *se* | **sui** | `L068232` | pronom | doublon (georges), graphie (gaffiot) |
 | *Sebadia* | **Sabazia** | `L061905` | nom propre n. pl. 2e décl. | graphie (georges) |
 | *Sebadius* | **Sabazius** | `L061906` | nom propre m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -561,11 +570,11 @@
 | *seculum* | **saecularis** | `L062065` | adjectif 2e cl. | graphie (gaffiot) |
 | *seculum* | **saeculum** | `L062068` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *secundae* | **secundae** | `L063767` | nom f. pl. 1re décl. | doublon (gaffiot) |
+| *secus* | **sectius** | `L063749` | adverbe | graphie (georges) |
 | *secus* | **secus** | `L063799` | adverbe | doublon (gaffiot), doublon (georges) |
 | *secus* | **sexus** | `L064983` | nom m. indécl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Secusiavi* | **Segusiavus** | `L063925` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *secutus* | **sequor** | `L064578` | verbe dép. 3e conj. tr. | forme (gaffiot) |
-| *sed* | **se** | `L063684` | préposition | graphie (georges) |
 | *sedatus* | **sedatus** | `L063814` | participe adj. 1re cl. | doublon (ls) |
 | *sedda* | **sella** | `L063985` | nom f. 1re décl. | graphie (ls) |
 | *sedens* | **sedeo** | `L063826` | verbe 2e conj. intr. | forme (gaffiot) |
@@ -654,7 +663,9 @@
 | *semiustulatus* | **semustulo** | `L064291` | verbe 1re conj. tr. | graphie (georges) |
 | *semiustulo* | **semustulo** | `L064291` | verbe 1re conj. tr. | graphie (gaffiot), graphie (ls) |
 | *semiustus* | **semustus** | `L064292` | adjectif 1re cl. | graphie (ls) |
+| *semol* | **simul** | `L065361` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *semotus* | **semotus** | `L064266` | participe adj. 1re cl. | doublon (ls) |
+| *semperum* | **semper** | `L064268` | adverbe | graphie (georges) |
 | *semul* | **simul** | `L065361` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *semulcus* | **semihiulcus** | `L064111` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *semustilatus* | **semustulo** | `L064291` | verbe 1re conj. tr. | graphie (georges) |
@@ -695,6 +706,7 @@
 | *sepioticum* | **sepioticon** | `L064429` | nom n. 2e décl. | graphie (gaffiot) |
 | *sepositus* | **sepositus** | `L064437` | participe adj. 1re cl. | doublon (ls) |
 | *sepostus* | **sepono** | `L064435` | verbe 3e conj. tr. | forme (gaffiot) |
+| *seps* | **saepes** | `L062072` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *sepsi* | **saepio** | `L062079` | verbe 4e conj. tr. | forme (gaffiot) |
 | *septatus* | **saeptatus** | `L062087` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *septemcordis* | **septemchordis** | `L064453` | adjectif 2e cl. | graphie (gaffiot), graphie (ls) |
@@ -796,6 +808,7 @@
 | *sesamon* | **sesamum** | `L064772` | nom n. 2e décl. | graphie (georges) |
 | *sesceni* | **sescenteni** | `L064776` | numéral | doublon (georges), forme (ls) |
 | *sescentiens* | **sescenties** | `L064779` | adverbe | graphie (georges) |
+| *sescla* | **sextula** | `L064974` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *sesconcia* | **sescuncia** | `L064782` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Sesculixes* | **Sesquiulixes** | `L064835` | nom propre m. 3e décl. | forme (ls) |
 | *Sesculysses* | **Sesquiulixes** | `L064835` | nom propre m. 3e décl. | graphie (gaffiot) |
@@ -1016,8 +1029,9 @@
 | *siritis* | **sino** | `L065460` | verbe 3e conj. tr. | graphie (gaffiot) |
 | *Siron* | **Sciron** | `L063350` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *Siron* | **Sciron** | `L063351` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
+| *sirpea* | **scirpea** | `L063355` | nom f. 1re décl. | graphie (gaffiot) |
 | *sirpeus* | **scirpeus** | `L063356` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *sirpia* | **sirpea** | `L065551` | nom f. 1re décl. | graphie (gaffiot) |
+| *sirpia* | **scirpea** | `L063355` | nom f. 1re décl. | graphie (gaffiot) |
 | *sirpiculus* | **scirpiculus** | `L063357` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *sirpiculus* | **scirpiculus** | `L063358` | nom m. 2e décl. | graphie (gaffiot) |
 | *sirpo* | **scirpo** | `L063359` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -1058,12 +1072,13 @@
 | *sobolesco* | **suboles** | `L067639` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *sobreus* | **sobrius** | `L065679` | adjectif 1re cl. | graphie (ls) |
 | *soccellus* | **socculus** | `L065684` | nom m. 2e décl. | graphie (georges) |
+| *socerus* | **socer** | `L065686` | nom m. 2e décl. | graphie (gaffiot) |
 | *sociatus* | **socio** | `L065702` | verbe 1re conj. tr. | forme (gaffiot) |
 | *socondios* | **sacondios** | `L062006` | nom m. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *socos* | **sacos** | `L062008` | nom n. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *socra* | **socrus** | `L065714` | nom f. 4e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *sodalicium* | **sodalicium** | `L065720` | nom n. 2e décl. | doublon (ls) |
-| *sodalicium* | **sodalitium** | `L065725` | nom n. 2e décl. | graphie (georges) |
+| *sodalicius* | **sodalicium** | `L065720` | nom n. 2e décl. | graphie (ls) |
 | *sodalis* | **sodalis** | `L065723` | nom m. et f. 3e décl. | doublon (gaffiot) |
 | *sodalitiarius* | **sodaliciarius** | `L065719` | nom m. 2e décl. | graphie (ls) |
 | *Sodoma* | **Sodoma** | `L065729` | nom propre n. pl. 2e décl. | doublon (ls) |
@@ -1105,7 +1120,8 @@
 | *soliferreum* | **solliferreum** | `L065850` | nom n. 2e décl. | graphie (georges), graphie (ls) |
 | *Solimus* | **Solymus** | `L065896` | nom propre m. 2e décl. | graphie (ls) |
 | *solinunt* | **soleo** | `L065775` | verbe dép. 2e conj. intr. | forme (gaffiot) |
-| *solipugna* | **solipuga** | `L065808` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
+| *solipuga* | **salpuga** | `L062344` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
+| *solipugna* | **salpuga** | `L062344` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *solistimum* | **sollistimus** | `L065851` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *solistimus* | **sollistimus** | `L065851` | adjectif 1re cl. | graphie (ls) |
 | *solistitium* | **solstitium** | `L065873` | nom n. 2e décl. | graphie (gaffiot) |
@@ -1125,7 +1141,8 @@
 | *Soloe* | **Soli** | `L065778` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Solomon* | **Salomon** | `L062322` | nom propre m. 3e décl. | graphie (georges) |
 | *solomon* | **Salomon** | `L062322` | nom propre m. 3e décl. | graphie (ls) |
-| *solpuga* | **solipuga** | `L065808` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *solporeus* | **sulfureus** | `L068271` | adjectif 1re cl. | graphie (gaffiot) |
+| *solpuga* | **salpuga** | `L062344` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *solsequia* | **solsequium** | `L065871` | nom n. 2e décl. | genre-nombre (gaffiot) |
 | *solui* | **soleo** | `L065775` | verbe dép. 2e conj. intr. | forme (gaffiot) |
 | *solui* | **solvo** | `L065882` | verbe 3e conj. tr. | forme (gaffiot) |
@@ -1169,13 +1186,14 @@
 | *Sottiates* | **Sotiates** | `L066097` | nom propre m. pl. 3e décl. | graphie (gaffiot) |
 | *sottiates* | **Sotiates** | `L066097` | nom propre m. pl. 3e décl. | graphie (ls) |
 | *soubtilis* | **subtilis** | `L067849` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
-| *sovom* | **sovos** | `L066100` | adjectif 1re cl. | graphie (georges) |
+| *sovom* | **suus** | `L069104` | adjectif 1re cl. | graphie (georges) |
+| *sovos* | **suus** | `L069104` | adjectif 1re cl. | graphie (georges) |
 | *spacior* | **spatior** | `L066173` | verbe dép. 1re conj. intr. | graphie (gaffiot) |
 | *spacium* | **spatior** | `L066173` | verbe dép. 1re conj. intr. | graphie (gaffiot) |
 | *spadix* | **spadix** | `L066107` | nom m. et f. 3e décl. | doublon (gaffiot) |
 | *spaera* | **sphaera** | `L066278` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *spaerita* | **sphaera** | `L066278` | nom f. 1re décl. | graphie (gaffiot) |
-| *sparagus* | **asparagus** | `L006775` | nom m. 2e décl. | graphie (georges) |
+| *sparagus* | **asparagus** | `L006775` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *sparsus* | **sparsus** | `L066132` | participe adj. 1re cl. | doublon (ls) |
 | *Sparte* | **Sparta** | `L066133` | nom propre f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *Spartoe* | **Sparti** | `L066143` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (georges) |
@@ -1235,6 +1253,7 @@
 | *spinthria* | **sphinthria** | `L066338` | nom m. 1re décl. | graphie (georges) |
 | *spintria* | **sphinthria** | `L066338` | nom m. 1re décl. | graphie (ls) |
 | *spinus* | **spinus** | `L066344` | nom f. 2e décl. | doublon (gaffiot) |
+| *spionia* | **spinea** | `L066320` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *spirans* | **spiro** | `L066365` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
 | *spiritualis* | **spiritalis** | `L066360` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *spiritualitas* | **spiritalitas** | `L066362` | nom f. 3e décl. | graphie (ls) |
@@ -1284,7 +1303,7 @@
 | *squammatio* | **squamatio** | `L066535` | nom f. 3e décl. | graphie (georges) |
 | *squamossus* | **squamosus** | `L066543` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *squilla* | **scilla** | `L063313` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *squinantus* | **squinantium** | `L066548` | nom n. 2e décl. | graphie (gaffiot) |
+| *squinantus* | **schoinuanthos** | `L063280` | nom n. 2e décl. | graphie (gaffiot) |
 | *squinuanthos* | **schoinuanthos** | `L063280` | nom n. 2e décl. | graphie (georges) |
 | *stabilitus* | **stabilio** | `L066559` | verbe 4e conj. tr. | forme (gaffiot) |
 | *stabulo* | **stabulor** | `L066570` | verbe dép. 1re conj. intr. | forme (gaffiot), forme (georges), forme (ls) |
@@ -1298,9 +1317,8 @@
 | *stagnatus* | **stannatus** | `L066619` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *stagneus* | **stanneus** | `L066620` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
 | *stagno* | **stagno** | `L066599` | verbe 1re conj. tr. et intr. | doublon (georges) |
-| *stagnum* | **stannum** | `L066621` | nom n. 2e décl. | graphie (ls) |
 | *stagnus* | **stagnum** | `L066602` | nom n. 2e décl. | genre-nombre (georges) |
-| *stannum* | **stagnum** | `L066603` | nom n. 2e décl. | graphie (georges) |
+| *stannum* | **stagnum** | `L066603` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Statelli* | **Statiellus** | `L066659` | nom propre m. pl. 2e décl. | graphie (ls) |
 | *statelli* | **Statiellus** | `L066659` | nom propre m. pl. 2e décl. | graphie (ls) |
 | *statibus* | **stativus** | `L066674` | adjectif 1re cl. | graphie (georges) |
@@ -1334,7 +1352,9 @@
 | *Sterculius* | **Stercutus** | `L066772` | nom propre m. 2e décl. | graphie (georges), graphie (ls) |
 | *Sterculus* | **Stercutus** | `L066772` | nom propre m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Stercutius* | **Stercutus** | `L066772` | nom propre m. 2e décl. | graphie (ls) |
+| *sterelytis* | **scirerytis** | `L063348` | nom f. 3e décl. | graphie (ls) |
 | *steres* | **stereobata** | `L066774` | nom f. 1re décl. | graphie (gaffiot) |
+| *stericula* | **sterilicula** | `L066784` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *sterilus* | **sterilis** | `L066785` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *sterquilinum* | **sterquilinium** | `L066799` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Sthenoboea* | **Stheneboea** | `L066807` | nom propre f. 1re décl. | graphie (georges), graphie (ls) |
@@ -1346,7 +1366,7 @@
 | *stillatus* | **stillo** | `L066841` | verbe 1re conj. intr. | forme (gaffiot) |
 | *Stilpon* | **Stilpo** | `L066844` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *stimulatus* | **stimulo** | `L066855` | verbe 1re conj. tr. | forme (gaffiot) |
-| *stinchus* | **stingus** | `L066860` | nom m. 2e décl. | graphie (georges) |
+| *stinchus* | **stingus** | `L066860` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *stinguo* | **stinguo** | `L066859` | verbe 3e conj. tr. | doublon (georges) |
 | *stipa* | **stuppa** | `L067189` | nom f. 1re décl. | graphie (ls) |
 | *stipatus* | **stipatus** | `L066865` | participe adj. 1re cl. | doublon (ls) |
@@ -1363,6 +1383,8 @@
 | *stlataris* | **stlatarius** | `L066906` | adjectif 1re cl. | genre-nombre (georges), graphie (gaffiot) |
 | *stlatta* | **stlata** | `L066903` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *stlattarius* | **stlatarius** | `L066906` | adjectif 1re cl. | graphie (ls) |
+| *stlis* | **lis** | `L040726` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
+| *stlocus* | **locus** | `L040878` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Stoici* | **Stoicus** | `L066925` | nom propre m. 2e décl. | genre-nombre (georges) |
 | *Stoides* | **Stoidis** | `L066926` | nom propre f. 3e décl. | genre-nombre (gaffiot) |
 | *Stolo* | **stolo** | `L066934` | nom m. 3e décl. | doublon (gaffiot) |
@@ -1373,6 +1395,7 @@
 | *storax* | **styrax** | `L067221` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *storbus* | **stobrus** | `L066915` | nom f. 2e décl. | graphie (ls) |
 | *storbus* | **strobus** | `L067099` | nom m. 2e décl. | graphie (ls) |
+| *storia* | **historia** | `L032490` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *storia* | **storea** | `L066951` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *straba* | **strabus** | `L066961` | adjectif 1re cl. | genre-nombre (georges) |
 | *straba* | **strava** | `L067033` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -1460,7 +1483,7 @@
 | *subcingo* | **succingo** | `L067974` | verbe 3e conj. tr. | graphie (georges), graphie (ls) |
 | *subcingulum* | **succingulum** | `L067975` | nom n. 2e décl. | graphie (ls) |
 | *subcino* | **succino** | `L067976` | verbe 3e conj. tr. et intr. | graphie (ls) |
-| *subcisivus* | **subsicivus** | `L067717` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *subcisivus* | **subsecivus** | `L067695` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *subclamo* | **succlamo** | `L067981` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *subclino* | **succlino** | `L067983` | verbe 1re conj. intr. | graphie (georges) |
 | *subcoelestis* | **succaelestis** | `L067932` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
@@ -1693,9 +1716,9 @@
 | *subpressor* | **suppressor** | `L068866` | nom m. 3e décl. | graphie (ls) |
 | *subpressus* | **suppressus** | `L068867` | participe adj. 1re cl. | graphie (ls) |
 | *subprimo* | **supprimo** | `L068868` | verbe 3e conj. tr. | graphie (gaffiot), graphie (ls) |
-| *subprinceps* | **supprinceps** | `L068869` | nom m. 3e décl. | graphie (georges) |
+| *subprinceps* | **supprinceps** | `L068869` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *subprincipalis* | **supprincipalis** | `L068870` | adjectif 2e cl. | graphie (ls) |
-| *subprocurator* | **supprocurator** | `L068871` | nom m. 3e décl. | graphie (georges) |
+| *subprocurator* | **supprocurator** | `L068871` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *subpromus* | **suppromus** | `L068872` | nom m. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *subpudet* | **suppudet** | `L068873` | verbe 2e conj. impers. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *subpuratio* | **suppuratio** | `L068877` | nom f. 3e décl. | graphie (ls) |
@@ -1762,13 +1785,13 @@
 | *subs* | **sub** | `L067282` | préposition | graphie (gaffiot) |
 | *subsanium* | **subsannium** | `L067681` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *subscriptus* | **subscribo** | `L067688` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
-| *subsecivus* | **subsicivus** | `L067717` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *subsectus* | **subseco** | `L067696` | verbe 1re conj. tr. | forme (ls) |
 | *subsecutus* | **subsequor** | `L067705` | verbe dép. 3e conj. tr. et intr. | forme (gaffiot) |
 | *subsertus* | **subsero** | `L067709` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *subsesquiquartus* | **subsesquialter** | `L067711` | adjectif 1re cl. | graphie (gaffiot) |
 | *subsesquiquintus* | **subsesquialter** | `L067711` | adjectif 1re cl. | graphie (gaffiot) |
 | *subsesquitertius* | **subsesquialter** | `L067711` | adjectif 1re cl. | graphie (gaffiot) |
+| *subsicivus* | **subsecivus** | `L067695` | adjectif 1re cl. | graphie (ls) |
 | *subsicuus* | **subsequus** | `L067706` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *subsideo* | **subsido** | `L067725` | verbe 3e conj. tr. et intr. | graphie (ls) |
 | *substineo* | **sustineo** | `L069072` | verbe 2e conj. tr. | graphie (gaffiot) |
@@ -1918,7 +1941,7 @@
 | *suovilia* | **suovetaurilia** | `L068395` | nom n. pl. 3e décl. | graphie (gaffiot) |
 | *suovitaurilia* | **suovetaurilia** | `L068395` | nom n. pl. 3e décl. | graphie (georges) |
 | *supelex* | **supellex** | `L068398` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
-| *super* | **superus** | `L068781` | adjectif 1re cl. | graphie (georges) |
+| *super* | **superus** | `L068781` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *supera* | **supra** | `L068885` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *superadligo* | **superalligo** | `L068426` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges) |
 | *superadluo* | **superabluo** | `L068403` | verbe 3e conj. tr. | graphie (gaffiot) |
@@ -1968,7 +1991,7 @@
 | *superpositus* | **superpono** | `L068685` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *superquadriquintus* | **superquadripartiens** | `L068689` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
 | *superrumus* | **superrimus** | `L068696` | adverbe | graphie (georges) |
-| *superscendo* | **superscando** | `L068700` | verbe 3e conj. tr. | graphie (ls) |
+| *superscendo* | **superscando** | `L068700` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *supersessus* | **supersedeo** | `L068704` | verbe 2e conj. tr. et intr. | forme (gaffiot), forme (ls) |
 | *superspergo* | **superspargo** | `L068715` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges) |
 | *superstens* | **superstes** | `L068723` | adjectif 2e cl. | graphie (georges) |
@@ -1977,6 +2000,7 @@
 | *superstructus* | **superstruo** | `L068731` | verbe 3e conj. tr. | forme (ls) |
 | *supertectus* | **supertego** | `L068737` | verbe 3e conj. tr. | forme (ls) |
 | *supertriquartus* | **supertripartiens** | `L068747` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
+| *supervacuaneus* | **supervacaneus** | `L068749` | adjectif 1re cl. | graphie (georges) |
 | *superumerale* | **superhumerale** | `L068560` | nom n. 3e décl. | graphie (ls) |
 | *superunctus* | **superungo** | `L068776` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *supinatus* | **supino** | `L068786` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -2005,6 +2029,7 @@
 | *supputatus* | **supputo** | `L068884` | verbe 1re conj. tr. | forme (gaffiot) |
 | *suprad* | **supra** | `L068885` | adverbe | graphie (georges) |
 | *supralatio* | **superlatio** | `L068622` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
+| *supralatus* | **superlatus** | `L068626` | participe adj. 1re cl. | graphie (georges) |
 | *supremum* | **supremum** | `L068903` | adverbe | doublon (ls) |
 | *supter* | **subter** | `L067796` | adverbe | graphie (georges), graphie (ls) |
 | *suptilio* | **subtilio** | `L067848` | verbe 1re conj. tr. | graphie (georges) |
@@ -2070,6 +2095,7 @@
 | *Sybaris* | **Sybaris** | `L069108` | nom propre f. 3e décl. | doublon (gaffiot) |
 | *Sybaritani* | **Sybaritanus** | `L069110` | adjectif (nom propre) 1re cl. | genre-nombre (georges) |
 | *sybina* | **sibina** | `L065005` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
+| *Sybota* | **Subota** | `L067652` | nom propre n. pl. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *sycaminon* | **sycaminus** | `L069120` | nom f. 2e décl. | genre-nombre (gaffiot), genre-nombre (ls) |
 | *Sychaeus* | **Sychaeus** | `L069123` | nom propre m. 2e décl. | doublon (georges) |
 | *sydus* | **sidus** | `L065120` | nom n. 3e décl. | graphie (gaffiot), graphie (georges) |

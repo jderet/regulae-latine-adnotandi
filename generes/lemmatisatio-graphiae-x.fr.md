@@ -1,4 +1,4 @@
-11 renvois.
+12 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -12,4 +12,5 @@
 | *Xristus* | **Christus** | `L013512` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *Xylenopolis* | **Xylenepolis** | `L076391` | nom propre f. 3e décl. | graphie (gaffiot) |
 | *xylocasia* | **xylocassia** | `L076396` | nom f. 1re décl. | graphie (gaffiot) |
+| *xylocinnamum* | **xylocinnamomum** | `L076397` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *xylos* | **xylolychnuchus** | `L076400` | nom m. 2e décl. | graphie (gaffiot) |

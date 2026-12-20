@@ -1,4 +1,4 @@
-524 lemmes.
+511 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -12,12 +12,8 @@
 | **ablativus** | 2 | `L000184` | ADJ | adjectif 1re cl. | ablātīvus, a, um | qui régit l'ablatif |
 | **aboleo** | 1 | `L000230` | VERB | verbe 2e conj. tr. | aboleō, ēvī | détruire ; effacer ; abolir |
 | **aboleo** | 2 | `L000231` | VERB | verbe 2e conj. | aboleō | exhaler une odeur |
-| **aborsus** | 1 | `L000253` | ADJ | adjectif 1re cl. | aborsus, a, um | avorté |
-| **aborsus** | 2 | `L000254` | NOUN | nom m. 4e décl. | aborsus, ūs, m. | fausse couche |
 | **abortio** | 1 | `L000255` | NOUN | nom f. 3e décl. | abortio, ōnis, f. | fausse couche ; accouchement prématuré |
 | **abortio** | 2 | `L000256` | VERB | verbe 4e conj. intr. | abortiō, īre | avorter |
-| **abortus** | 1 | `L000262` | NOUN | nom m. 4e décl. | abortus, ūs, m. | fausse couche ; avortement |
-| **abortus** | 2 | `L000263` | ADJ | participe adj. 1re cl. | abortus, a, um | avorté ; né avant terme |
 | **absque** | 1 | `L000376` | ADP | préposition | absque | sans |
 | **absque** | 2 | `L000377` | — |  | absque | et de (= et abs) |
 | **Absyrtus** | 1 | `L000416` | PROPN | nom propre m. 2e décl. | Absyrtus, ī, m. | fils d'Éétès ; frère de Médée |
@@ -125,7 +121,6 @@
 | **aerarius** | 2 | `L002090` | NOUN | nom m. 2e décl. | aerārius, ī, m. | chaudronnier ; citoyen de la dernière classe |
 | **aereus** | 1 | `L002097` | ADJ | adjectif 1re cl. | aereus, a, um | de cuivre ; de bronze |
 | **aereus** | 2 | `L002098` | NOUN | nom m. 2e décl. | aereus, ī, m. | pièce de bronze |
-| **aereus** | 3 | `L002099` | ADJ | adjectif 1re cl. | āereus, a, um | de l'air ; aérien |
 | **aerinus** | 1 | `L002107` | ADJ | adjectif 1re cl. | aerinus, a, um | d'ivraie |
 | **aerinus** | 2 | `L002108` | ADJ | adjectif 1re cl. | āerinus, a, um | d'air ; bleu ciel |
 | **Aesis** | 1 | `L002166` | PROPN | nom propre m. 3e décl. | Aesis, is, m. | fleuve d'Ombrie |
@@ -192,8 +187,6 @@
 | **allego** | 2 | `L003142` | VERB | verbe 3e conj. tr. | allegō, ēgī, ectum, ere | choisir ; élire ; admettre |
 | **allevo** | 1 | `L003156` | VERB | verbe 1re conj. tr. | allevō, āvī, ātum, āre | soulever ; relever ; soulager |
 | **allevo** | 2 | `L003157` | VERB | verbe 1re conj. tr. | allēvō | polir ; lisser |
-| **allex** | 1 | `L003158` | NOUN | nom m. 3e décl. | allex, icis, m. | gros orteil ; petit homme |
-| **allex** | 2 | `L003159` | NOUN | nom n. 3e décl. | allex | sauce de poisson (= alec) |
 | **Alpheus** | 1 | `L003252` | PROPN | nom propre m. 2e décl. | Alphēus | l'Alphée, principal fleuve du Péloponnèse |
 | **Alpheus** | 2 | `L003253` | ADJ | adjectif (nom propre) 1re cl. | Alphēus, a | de l'Alphée |
 | **Alpinus** | 1 | `L003260` | ADJ | adjectif (nom propre) 1re cl. | Alpīnus, a, um | des Alpes ; alpin |
@@ -369,8 +362,6 @@
 | **Arche** | 2 | `L005806` | PROPN | nom propre f. 1re décl. | Archē, ēs, f. | l'un des éons de Valentin |
 | **architector** | 1 | `L005875` | VERB | verbe dép. 1re conj. tr. | architector, ātus sum, ārī | bâtir ; imaginer |
 | **architector** | 2 | `L005876` | NOUN | nom m. 3e décl. | architector, ōris, m. | architecte |
-| **arctus** | 1 | `L005917` | ADJ | adjectif 1re cl. | arctus, a, um | serré ; étroit |
-| **arctus** | 2 | `L005918` | NOUN | nom 4e décl. | arctus, ūs | membre |
 | **arcuarius** | 1 | `L005919` | ADJ | adjectif 1re cl. | arcuārius, a, um | d'arc ; pour les arcs |
 | **arcuarius** | 2 | `L005920` | NOUN | nom m. 2e décl. | arcuārius, ii, m. | fabricant d'arcs |
 | **Arete** | 1 | `L005996` | PROPN | nom propre f. 1re décl. | Ārētē, ēs, f. | Arété, femme d'Alcinoos |
@@ -442,8 +433,6 @@
 | **assessus** | 2 | `L006902` | NOUN | nom m. 4e décl. | assessus, ūs, m. | fait d'être assis auprès |
 | **assiduus** | 1 | `L006919` | NOUN | nom m. 2e décl. | assiduus, ī, m. | contribuable ; citoyen des classes aisées |
 | **assiduus** | 2 | `L006920` | ADJ | adjectif 1re cl. | assiduus, a, um | constant ; continuel ; assidu |
-| **assis** | 1 | `L006939` | NOUN | nom m. 3e décl. | assis, is, m. | as (= as) |
-| **assis** | 2 | `L006940` | NOUN | nom m. et f. 3e décl. | assis, is, m. | essieu ; planche (= axis) |
 | **Astacus** | 1 | `L007002` | PROPN | nom propre m. 2e décl. | Astacus, ī, m. | père de Mélanippe |
 | **Astacus** | 2 | `L007003` | PROPN | nom propre f. 2e décl. | Astacus, ī, f. | ville de Bithynie |
 | **astrologus** | 1 | `L007099` | NOUN | nom m. 2e décl. | astrologus, ī, m. | astronome ; astrologue |
@@ -478,8 +467,6 @@
 | **Aventinus** | 2 | `L007605` | ADJ | adjectif (nom propre) 1re cl. | Aventīnus, a, um | de l'Aventin |
 | **aveo** | 1 | `L007607` | VERB | verbe 2e conj. tr. | aveō, ēre | désirer ; avoir envie de |
 | **aveo** | 2 | `L007608` | VERB | verbe 2e conj. intr. | aveō | se bien porter ; salut ! (ave) |
-| **Avernus** | 1 | `L007612` | ADJ | adjectif (nom propre) 1re cl. | Avernus, a, um | sans oiseaux ; le lac Averne |
-| **Avernus** | 2 | `L007613` | ADJ | adjectif (nom propre) 1re cl. | Avernus, a | de l'Averne ; infernal |
 | **aversor** | 1 | `L007623` | VERB | verbe dép. 1re conj. | āversor, ātus sum, ārī | se détourner de ; fuir |
 | **aversor** | 2 | `L007624` | NOUN | nom m. 3e décl. | āversor, ōris, m. | détourneur de fonds |
 | **Aufidus** | 1 | `L007642` | PROPN | nom propre m. 2e décl. | Aufidus, ī, m. | fleuve d'Apulie |

@@ -1,10 +1,12 @@
-1936 entrées.
+1935 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
 | **C** | CCONJ | `L010161,L010162` | 1 |  |  |  |  | c 1 |  |
 | **C** | X | `L010161,L010162` | 1 |  |  |  |  |  | c 1 |
 | **caballus** | NOUN | `L010175` | 2 |  |  |  |  | caballus 2 |  |
+| **cabanna** | NOUN | `L010176` | 66 |  |  |  |  | capanna 66 |  |
+| **cabanna** | PROPN | `L010176` | 1 |  |  |  |  | capanna 1 |  |
 | **Cabbianum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cabbianum 1 |  |
 | **Cabilis** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cabilis 1 |  |
 | **Caburus** | PROPN | `L010188` | 1 |  |  | Caburus 1 |  |  |  |
@@ -83,6 +85,7 @@
 | **calculo** | VERB | `L010640` | 1 |  |  |  |  |  | calculo 1 |
 | **calculosus** | ADJ | `L010642` | 2 |  |  | calculosus 2 |  |  |  |
 | **calculus** | NOUN | `L010643` | 6 |  | calculus 3 | calculus 2 |  |  | calculus 1 |
+| **calda** | NOUN | `L010645` | 1 |  |  | calida 1 |  |  |  |
 | **caldarius** | ADJ | `L010650` | 2 |  |  | calidarius 2 |  |  |  |
 | **caldicerebrius** | ADJ | `L010652` | 2 |  | caldicerebrius 2 |  |  |  |  |
 | **calefacio** | VERB | `L010665` | 70 |  | calefactus 1, calfacio 1 | calefacio 4, calefio 2 | calefacio 62 |  |  |
@@ -96,7 +99,6 @@
 | **caleo** | VERB | `L010681` | 7 | caleo 1 | caleo 1 | caleo 4 | caleo 1 |  |  |
 | **calesco** | VERB | `L010683` | 3 |  |  |  | calesco 2 |  | calesco 1 |
 | **Caletes** | NOUN | `L010684` | 1 |  |  | Caleti 1 |  |  |  |
-| **calida** | NOUN | `L010693` | 1 |  |  | calida 1 |  |  |  |
 | **caliditas** (LX-8, hors Vocabularium) | NOUN | — | 9 |  |  |  | caliditas 9 |  |  |
 | **Calidus** | NOUN | `L010701` | 3 |  |  |  | calidus 3 |  |  |
 | **calidus** | ADJ | `L010702` | 68 | calidus 3 | calidus 3 | calidus 23 | calidus 38 |  | calidus 1 |
@@ -200,8 +202,6 @@
 | **Canusinus** | ADJ | `L011305` | 1 |  |  | Canusinus 1 |  |  |  |
 | **Canusium** | PROPN | `L011307` | 3 |  |  | Canusium 3 |  |  |  |
 | **capacitas** | NOUN | `L011310` | 20 |  |  |  | capacitas 18 |  | capacitas 2 |
-| **capanna** | NOUN | `L011315` | 66 |  |  |  |  | capanna 66 |  |
-| **capanna** | PROPN | `L011315` | 1 |  |  |  |  | capanna 1 |  |
 | **Capannula** (LX-8, hors Vocabularium) | PROPN | — | 12 |  |  |  |  | Capannula 12 |  |
 | **capannum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | capannum 1 |  |
 | **capax** | ADJ | `L011316` | 23 | capax 7 |  |  | capax 14 |  | capax 2 |
@@ -278,9 +278,8 @@
 | **carnalis** | NOUN | `L011720` | 1 |  |  |  | carnalis 1 |  |  |
 | **carnaliter** | ADV | `L011722` | 3 |  |  |  | carnaliter 3 |  |  |
 | **carnifex** | NOUN | `L011738` | 1 |  |  |  |  |  | carnifex 1 |
-| **carnis** | NOUN | `L011748` | 1 |  | carnis 1 |  |  |  |  |
 | **Carnutes** | NOUN | `L011762` | 6 |  |  | Carnutes 6 |  |  |  |
-| **caro** | NOUN | `L011764` | 352 |  | caro 2 | caro 116 | caro 233 |  | caro 1 |
+| **caro** | NOUN | `L011764` | 353 |  | caro 2, carnis 1 | caro 116 | caro 233 |  | caro 1 |
 | **Carofine** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Carofine 3 |  |
 | **Carolus** (LE-7, Du Cange : CAROLUS) | PROPN | — | 223 |  |  |  |  | Carolus 221 | carolus 2 |
 | **carpentarius** | NOUN | `L011781` | 1 |  |  |  | carpentarius 1 |  |  |
@@ -399,6 +398,7 @@
 | **caulis** | NOUN | `L012359` | 5 |  |  | caulis 5 |  |  |  |
 | **caunea** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | caunea 1 |  |  |  |  |
 | **cavo** | VERB | `L012372` | 2 |  |  | cavo 2 |  |  |  |
+| **caupo** | NOUN | `L012374` | 1 |  | copo 1 |  |  |  |  |
 | **cauponor** | VERB | `L012381` | 1 |  |  |  |  |  | cauponor 1 |
 | **caurus** | NOUN | `L012391` | 2 | caurus 1 |  | Caurus 1 |  |  |  |
 | **caurus** | PROPN | `L012391` | 2 | caurus 1 |  | Caurus 1 |  |  |  |
@@ -860,7 +860,7 @@
 | **coartatio** | NOUN | `L014842` | 1 |  |  |  | coarctatio 1 |  |  |
 | **coarto** | VERB | `L014844` | 16 |  | coarto 1 | coarto 3 | coarto 9 |  | coarto 3 |
 | **coathleta** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | coathleta 1 |
-| **coaxo** | VERB | `L014851,L014852` | 1 |  |  |  |  |  | coaxo 1 |
+| **coaxo** | VERB | `L014852` | 1 |  |  |  |  |  | coaxo 1 |
 | **coccineus** | ADJ | `L014870` | 5 |  | coccineus 3 | coccineus 2 |  |  |  |
 | **coccinum** | NOUN | `L014871` | 1 |  |  | coccinum 1 |  |  |  |
 | **coccinus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | coccinus 1 |  |  |
@@ -1589,7 +1589,6 @@
 | **copia** | NOUN | `L017919` | 130 | copia 1 | copia 20 | copia 108 | copia 1 |  |  |
 | **copiose** | ADV | `L017924` | 4 |  |  | copiose 3 | copiose 1 |  |  |
 | **copiosus** | ADJ | `L017926` | 14 |  | copiosus 1 | copiosus 12 | copiosus 1 |  |  |
-| **copo** | NOUN | `L017931` | 1 |  | copo 1 |  |  |  |  |
 | **copula** | NOUN | `L017948` | 2 |  |  | copula 1 | copula 1 |  |  |
 | **copulatio** | NOUN | `L017952` | 1 |  |  |  | copulatio 1 |  |  |
 | **copulatus** | ADJ | `L017960` | 1 |  |  | copulatus 1 |  |  |  |
@@ -1851,7 +1850,7 @@
 | **Cuniradus** (LX-8, hors Vocabularium) | PROPN | — | 40 |  |  |  |  | Cuniradus 40 |  |
 | **Cunius** (LE-7, Du Cange : CUNIUS) | PROPN | — | 2 |  |  |  |  | Cunius 2 |  |
 | **Cunulus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Cunulus 3 |  |
-| **cupa** | NOUN | `L019273,L019274,L019275` | 6 |  | cupa 1 | cupa 5 |  |  |  |
+| **cupa** | NOUN | `L019273,L019274` | 6 |  | cupa 1 | cupa 5 |  |  |  |
 | **cupide** | ADV | `L019281` | 6 |  | cupidus 1 | cupide 5 |  |  |  |
 | **cupiditas** | NOUN | `L019284` | 51 | cupiditas 2 | cupiditas 3 | cupiditas 26 |  |  | cupiditas 20 |
 | **Cupido** | PROPN | `L019285` | 1 | cupido 1 |  |  |  |  |  |
@@ -1925,7 +1924,7 @@
 | **cynocephalus** | NOUN | `L019620` | 1 |  |  | cynocephalus 1 |  |  |  |
 | **Cynos** | PROPN | `L019632` | 7 |  |  |  |  |  | cynus 7 |
 | **Cynthia** | PROPN | `L019645` | 21 |  | Cynthia 21 |  |  |  |  |
-| **Cyprius** | ADJ | `L019676,L019677` | 6 |  |  | Cyprius 6 |  |  |  |
+| **Cyprius** | ADJ | `L019676` | 6 |  |  | Cyprius 6 |  |  |  |
 | **Cyprus** | PROPN | `L019679` | 8 |  |  | Cyprus 8 |  |  |  |
 | **Cyrea** | ADJ | `L019689` | 1 |  |  | Cyreus 1 |  |  |  |
 | **Cyrenaeus** | ADJ | `L019692` | 3 |  |  | Cyrenaeus 3 |  |  |  |

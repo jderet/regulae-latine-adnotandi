@@ -1,4 +1,4 @@
-1420 entrées.
+1419 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -1051,7 +1051,7 @@
 | **internecio** | NOUN | `L037288` | 3 |  |  | internecio 3 |  |  |  |
 | **internodium** | NOUN | `L037298` | 3 |  |  | internodium 1 | internodium 2 |  |  |
 | **internus** | ADJ | `L037307` | 2 |  |  | internus 1 |  |  | internus 1 |
-| **intero** | VERB | `L037308,L037309` | 1 |  | intero 1 |  |  |  |  |
+| **intero** | VERB | `L037308` | 1 |  | intero 1 |  |  |  |  |
 | **interpello** | VERB | `L037319` | 8 |  | interpello 2 | interpello 6 |  |  |  |
 | **interpolatio** | NOUN | `L037325` | 1 |  |  |  |  |  | interpolatio 1 |
 | **interpolo** | VERB | `L037329` | 1 |  |  |  | interpolo 1 |  |  |
@@ -1293,8 +1293,7 @@
 | **Isthmus** | PROPN | `L038258` | 3 | isthmus 3 |  |  |  |  |  |
 | **istic** | ADV | `L038261` | 5 |  |  | istic 5 |  |  |  |
 | **istic** | DET | `L038260` | 1 | istic 1 |  |  |  |  |  |
-| **istim** | ADV | `L038264` | 1 |  |  | istim 1 |  |  |  |
-| **istinc** | ADV | `L038265` | 3 |  |  | istinc 3 |  |  |  |
+| **istinc** | ADV | `L038265` | 4 |  |  | istinc 3, istim 1 |  |  |  |
 | **Istinitulum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Istinitulum 1 |  |
 | **istuc** | ADV | `L038279` | 6 | istuc 1 |  | istuc 5 |  |  |  |
 | **ita** | ADV | `L038284` | 1155 | ita 13 | ita 38 | ita 355 | ita 637 | ita 87 | ita 25 |

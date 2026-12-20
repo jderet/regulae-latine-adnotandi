@@ -1,4 +1,4 @@
-841 entrées.
+839 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -590,7 +590,7 @@
 | **un** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | un 1 |
 | **una** | ADV | `L075497` | 631 | una 2 |  | una 29 |  | una 599 | una 1 |
 | **una** | X | `L075497` | 1 |  |  |  |  |  | una 1 |
-| **unanimis** | ADJ | `L075501` | 1 |  |  |  |  |  | unanimis 1 |
+| **unanimis** | ADJ | `L075501` | 5 |  |  | unianimis 4 |  |  | unanimis 1 |
 | **unanimiter** | ADV | `L075503` | 2 |  | unanimiter 1 |  |  | unanimiter 1 |  |
 | **unanimus** | ADJ | `L075504` | 1 | unanimus 1 |  |  |  |  |  |
 | **uncia** | NOUN | `L075510` | 3 |  |  | uncia 3 |  |  |  |
@@ -615,7 +615,6 @@
 | **unguentum** | NOUN | `L075609` | 21 |  | unguentum 7 | unguentum 14 |  |  |  |
 | **unguis** | NOUN | `L075614` | 13 | unguis 3 | unguis 6 | unguis 2 | unguis 1 |  | unguis 1 |
 | **ungula** | NOUN | `L075615` | 4 |  | ungula 1 | ungula 3 |  |  |  |
-| **unianimis** | ADJ | `L075622` | 4 |  |  | unianimis 4 |  |  |  |
 | **unianimiter** (LX-8, hors Vocabularium) | ADV | — | 6 |  |  | unianimiter 6 |  |  |  |
 | **unibilis** (LX-8, hors Vocabularium) | ADJ | — | 5 |  |  |  | unibilis 5 |  |  |
 | **unibilitas** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | unibilitas 1 |  |  |
@@ -772,7 +771,7 @@
 | **utensilia** | NOUN | `L076162` | 1 |  |  |  |  |  | utensilia 1 |
 | **uter** | ADJ | `L076166` | 2 |  | uter 2 |  |  |  |  |
 | **uter** | DET | `L076166` | 4 | uter 3 | uter 1 |  |  |  |  |
-| **uter** | NOUN | `L076165` | 13 |  | uter 1 | uter 12 |  |  |  |
+| **uter** | NOUN | `L076165` | 14 |  | uter 1, utris 1 | uter 12 |  |  |  |
 | **uter** | PRON | `L076166` | 5 |  |  | uter 5 |  |  |  |
 | **uterlibet** | DET | `L076170` | 15 |  |  |  | uterlibet 15 |  |  |
 | **uterque** | ADJ | `L076172` | 1 |  | uterque, 1 |  |  |  |  |
@@ -793,7 +792,6 @@
 | **utputa** | ADV | `L076196` | 1 |  |  |  | utputa 1 |  |  |
 | **utputa** | SCONJ | `L076196` | 4 |  |  |  | utputa 4 |  |  |
 | **utrimque** | ADV | `L076208` | 13 | utrimque 8 | utrimque 1 | utrimque 3 |  |  | utrimque 1 |
-| **utris** | NOUN | `L076212` | 1 |  | utris 1 |  |  |  |  |
 | **utrobique** | ADV | `L076215` | 10 |  |  |  | utrubique 9 |  | utrobique 1 |
 | **utroque** | ADV | `L076217` | 1 |  |  | utroque 1 |  |  |  |
 | **utrum** | ADV | `L076221` | 72 | utrumne 4, utrum 1 |  | utrum 10 | utrum 56 |  | utrum 1 |

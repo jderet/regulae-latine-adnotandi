@@ -137,8 +137,8 @@
 | **mallo** | VERB | `L042121` | 2 |  |  |  |  | mallo 2 |  |
 | **malo** | VERB | `L042130` | 57 | malo 3 | malo 11 | malo 37 | malo 1 |  | malo 5 |
 | **maltha** | NOUN | `L042139` | 3 |  |  | maltha 3 |  |  |  |
+| **malum** | ADJ | `L042150,L042151` | 1 |  |  |  | malum 1 |  |  |
 | **malum** | NOUN | `L042150,L042151` | 630 | malum 70 | malum 6 | malum 12 | malum 538 |  | malum 4 |
-| **malumgranatum** | ADJ | `L042152` | 1 |  |  |  | malum 1 |  |  |
 | **malus** | ADJ | `L042154` | 281 | malus 10 | malus 34 | malus 117 | malus 106 |  | malus 14 |
 | **malus** | NOUN | `L042155,L042156` | 92 | malus 1 | malus 2 | malus 1 | malus 87 |  | malus 1 |
 | **Mamilianus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Mamilianus 1 |  |
@@ -590,7 +590,7 @@
 | **ministro** | VERB | `L044254` | 67 | ministro 2 | ministro 1 | ministro 40 | ministro 22 |  | ministro 2 |
 | **minitor** | VERB | `L044258` | 3 | minitor 1 |  | minitor 2 |  |  |  |
 | **minium** | NOUN | `L044259` | 1 |  | minium 1 |  |  |  |  |
-| **mino** | VERB | `L044266,L044267` | 3 |  |  | mino 1 |  | mino 2 |  |
+| **mino** | VERB | `L044266` | 3 |  |  | mino 1 |  | mino 2 |  |
 | **minor** | VERB | `L044273` | 4 | minor 1 |  | minor 3 |  |  |  |
 | **minoratio** | NOUN | `L044276` | 8 |  |  |  | minoratio 7 |  | minoratio 1 |
 | **minoro** | VERB | `L044279` | 10 |  |  | minoro 1 | minoro 9 |  |  |

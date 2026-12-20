@@ -1,4 +1,4 @@
-473 entrées.
+472 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -41,7 +41,7 @@
 | **Nasua** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Nasua 1 |  |  |  |
 | **nasus** | NOUN | `L045979` | 2 |  |  |  | nasus 2 |  |  |
 | **nasus** | PROPN | `L045979` | 1 |  |  |  |  | Nasus 1 |  |
-| **nata** | NOUN | `L045982` | 14 | nata 12 | nata 2 |  |  |  |  |
+| **nata** | NOUN | `L045982` | 15 | nata 12 | nata 2, nascor 1 |  |  |  |  |
 | **natales** | NOUN | `L045989` | 1 | natales 1 |  |  |  |  |  |
 | **Natalia** (LE-7, Du Cange : NATALIA) | PROPN | — | 2 |  |  |  |  | Natalia 2 |  |
 | **Natalis** | PROPN | `L045993` | 40 |  |  |  |  | Natalis 40 |  |
@@ -368,11 +368,10 @@
 | **Novellius** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Nouellius 2 |  |
 | **novellus** | ADJ | `L047178` | 8 |  |  | novellus 8 |  |  |  |
 | **novem** | NUM | `L047179` | 47 |  |  | novem 10 | nouem 1 | nouem 35 | nouem 1 |
-| **November** | ADJ | `L047181` | 55 |  |  |  |  | nouember 55 |  |
+| **November** | ADJ | `L047181` | 59 |  |  | novembris 4 |  | nouember 55 |  |
 | **November** | NOUN | `L047181` | 4 |  |  |  |  | nouember 4 |  |
 | **novembr** (LX-8, hors Vocabularium) | ADV | — | 3 |  |  | Novembr 2, Novembr. 1 |  |  |  |
-| **novembris** | ADJ | `L047182` | 4 |  |  | novembris 4 |  |  |  |
-| **novembris** | ADV | `L047182` | 6 |  |  | Novembris 6 |  |  |  |
+| **novembris** (LX-8, hors Vocabularium) | ADV | — | 6 |  |  | Novembris 6 |  |  |  |
 | **novembrius** (LX-8, hors Vocabularium) | ADJ | — | 12 |  |  |  |  | nouembrius 12 |  |
 | **novenarius** | ADJ | `L047191` | 1 |  |  |  | nouenarius 1 |  |  |
 | **novendialus** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | novendialus 1 |  |  |  |  |

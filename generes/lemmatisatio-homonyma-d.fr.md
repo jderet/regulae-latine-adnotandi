@@ -1,4 +1,4 @@
-202 lemmes.
+200 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -36,8 +36,6 @@
 | **Decianus** | 2 | `L020183` | ADJ | adjectif (nom propre) 1re cl. | Deciānus, a, um | de Décius |
 | **decido** | 1 | `L020190` | VERB | verbe 3e conj. intr. | dēcidō, cidī, ere | tomber ; tomber de |
 | **decido** | 2 | `L020191` | VERB | verbe 3e conj. tr. | dēcīdō, cīdī, cīsum, ere | couper ; trancher ; régler |
-| **decimanus** | 1 | `L020200` | ADJ | adjectif 1re cl. | decimānus | des dîmes ; de la dixième légion |
-| **decimanus** | 2 | `L020201` | NOUN | nom m. 2e décl. | decimānus | décimateur ; soldat de la dixième légion |
 | **decimo** | 1 | `L020208` | VERB | verbe 1re conj. tr. | decimō | décimer ; lever la dîme |
 | **decimo** | 2 | `L020209` | ADV | adverbe | decimō | dixièmement |
 | **Decius** | 1 | `L020224` | PROPN | nom propre m. 2e décl. | Decius, iī | Décius, nom romain (les Décius Mus) |

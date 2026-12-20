@@ -1,4 +1,4 @@
-1079 renvois.
+1093 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@
 | *Taenarum* | **Taenarus** | `L069470` | nom propre m. et f. 2e décl. | genre-nombre (georges) |
 | *taenea* | **taenia** | `L069472` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *taesum* | **taedet** | `L069458` | verbe 2e conj. impers. | forme (ls) |
+| *taetre* | **tetre** | `L070578` | adverbe | graphie (ls) |
 | *taetrus* | **taeter** | `L069478` | adjectif 1re cl. | graphie (georges) |
 | *Tageste* | **Tagaste** | `L069487` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *tago* | **tango** | `L069602` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -92,6 +93,7 @@
 | *taricarus* | **taricanus** | `L069705` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *Tarichaea* | **Tarichea** | `L069706` | nom propre f. 1re décl. | graphie (ls) |
 | *Tarichea* | **Taricheae** | `L069707` | nom propre f. pl. 1re décl. | genre-nombre (gaffiot), genre-nombre (ls) |
+| *tarpessita* | **trapezita** | `L072184` | nom m. 1re décl. | graphie (ls) |
 | *tarpezita* | **trapezita** | `L072184` | nom m. 1re décl. | graphie (ls) |
 | *Tarquinii* | **Tarquinius** | `L069729` | nom propre m. 2e décl. | genre-nombre (gaffiot) |
 | *Tarquinius* | **Tarquinius** | `L069728` | adjectif (nom propre) 1re cl. | doublon (ls) |
@@ -206,6 +208,7 @@
 | *tenebra* | **tenebrae** | `L070150` | nom f. pl. 1re décl. | genre-nombre (georges) |
 | *tenebrasco* | **tenebresco** | `L070153` | verbe 3e conj. intr. | graphie (ls) |
 | *Tenedus* | **Tenedos** | `L070166` | nom propre f. 2e décl. | graphie (georges) |
+| *teneresco* | **tenerasco** | `L070172` | verbe 3e conj. intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *teneris* | **tener** | `L070171` | adjectif 1re cl. | forme (georges) |
 | *tenivi* | **teneo** | `L070169` | verbe 2e conj. tr. et intr. | forme (gaffiot) |
 | *Tennes* | **Tenes** | `L070182` | nom propre m. 3e décl. | graphie (gaffiot) |
@@ -213,12 +216,13 @@
 | *tensus* | **tendo** | `L070146` | verbe 3e conj. tr. et intr. | forme (gaffiot), forme (ls) |
 | *tentamen* | **tentabundus** | `L070200` | adjectif 1re cl. | graphie (georges) |
 | *tentamentum* | **tentabundus** | `L070200` | adjectif 1re cl. | graphie (georges) |
+| *tentio* | **tensio** | `L070195` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *tenuarius* | **tenuiarius** | `L070228` | adjectif 1re cl. | graphie (gaffiot) |
 | *tenuatus* | **tenuo** | `L070233` | verbe 1re conj. tr. | forme (gaffiot) |
 | *Tenus* | **Tenos** | `L070192` | nom propre f. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *tepefio* | **tepefacio** | `L070238` | verbe dép. 3e mixte conj. tr. | graphie (georges) |
 | *tera* | **terra** | `L070364` | nom f. 1re décl. | graphie (georges), graphie (ls) |
-| *terbenthinus* | **terbentinus** | `L070257` | adjectif 1re cl. | graphie (gaffiot) |
+| *terbenthinus* | **terebinthinus** | `L070264` | adjectif 1re cl. | graphie (gaffiot) |
 | *tercenarius* | **trecenarius** | `L072231` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *terceni* | **treceni** | `L072232` | adjectif pl. 1re cl. | graphie (ls) |
 | *tercenteni* | **trecenarius** | `L072231` | adjectif 1re cl. | graphie (gaffiot) |
@@ -316,7 +320,8 @@
 | *Teucrus* | **Teucrius** | `L070598` | adjectif (nom propre) 1re cl. | graphie (georges) |
 | *Teveste* | **Thebeste** | `L070752` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Teveste* | **Theveste** | `L071002` | nom propre f. 1re décl. | graphie (georges) |
-| *Teum* | **Teus** | `L070602` | nom propre f. 2e décl. | forme (georges) |
+| *Teum* | **Teos** | `L070237` | nom propre f. 2e décl. | forme (georges) |
+| *Teus* | **Teos** | `L070237` | nom propre f. 2e décl. | graphie (georges), graphie (ls) |
 | *Teuthoni* | **Teutoni** | `L070623` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *Teuthra* | **Teutria** | `L070626` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Teuthranie* | **Teuthrania** | `L070609` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
@@ -419,7 +424,7 @@
 | *Thoans* | **Thoas** | `L071044` | nom propre m. 3e décl. | graphie (georges) |
 | *thocus* | **thocum** | `L071045` | nom n. 2e décl. | genre-nombre (gaffiot) |
 | *Thomyris* | **Tomyris** | `L071632` | nom propre f. 3e décl. | graphie (gaffiot), graphie (georges) |
-| *thoraca* | **thorace** | `L071055` | nom f. 1re décl. | graphie (gaffiot) |
+| *thoraca* | **thorace** | `L071055` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Thoranius* | **Toranius** | `L071695` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *Thoringi* | **Thoringus** | `L071065` | adjectif (nom propre) 1re cl. | genre-nombre (georges) |
 | *Thoringi* | **Thuringi** | `L071133` | nom propre m. pl. 2e décl. | graphie (georges) |
@@ -429,11 +434,13 @@
 | *Thrace* | **Thraca** | `L071073` | adjectif (nom propre) | genre-nombre (georges) |
 | *Thraces* | **Thrax** | `L071097` | nom propre m. 3e décl. | genre-nombre (gaffiot) |
 | *Thrachas* | **Trachas** | `L071846` | nom propre f. 3e décl. | graphie (gaffiot) |
+| *Thracia* | **Thrax** | `L071097` | nom propre m. 3e décl. | graphie (ls) |
 | *Thracus* | **Thracus** | `L071081` | adjectif (nom propre) 1re cl. | doublon (georges) |
 | *Thraece* | **Thrace** | `L071074` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Thraecicus* | **Thracicus** | `L071077` | adjectif (nom propre) 1re cl. | graphie (georges) |
 | *Thraecius* | **Thracius** | `L071079` | adjectif (nom propre) 1re cl. | genre-nombre (georges), graphie (gaffiot), graphie (georges) |
 | *Thraessa* | **Threissa** | `L071102` | adjectif (nom propre) | graphie (gaffiot), graphie (georges) |
+| *Thraex* | **Thrax** | `L071097` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *Thrasimenus* | **Trasumenus** | `L072194` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *Thrasius* | **Thasus** | `L070714` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *Thrasus* | **Thasus** | `L070714` | nom propre m. 2e décl. | graphie (gaffiot) |
@@ -445,6 +452,7 @@
 | *Threciscus* | **Thraciscus** | `L071078` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *Threcius* | **Thracius** | `L071079` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
 | *Thressa* | **Threissa** | `L071102` | adjectif (nom propre) | graphie (gaffiot), graphie (ls) |
+| *Threx* | **Thrax** | `L071097` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *Thron* | **Thronium** | `L071113` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *Thronum* | **Tronum** | `L072797` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *thronum* | **thronus** | `L071114` | nom m. 2e décl. | genre-nombre (georges) |
@@ -613,6 +621,7 @@
 | *tonitru* | **tonitrus** | `L071649` | nom m. 4e décl. | graphie (ls) |
 | *tonitruum* | **tonitrus** | `L071649` | nom m. 4e décl. | graphie (gaffiot), graphie (georges) |
 | *tonitruus* | **tonitrus** | `L071649` | nom m. 4e décl. | graphie (georges) |
+| *tonor* | **tenor** | `L070191` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *tonos* | **tonus** | `L071670` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *tonsae* | **tonsa** | `L071653` | nom f. 1re décl. | genre-nombre (gaffiot) |
 | *tonsorium* | **tonsorius** | `L071661` | adjectif 1re cl. | genre-nombre (georges) |
@@ -665,8 +674,9 @@
 | *totum* | **totum** | `L071813` | nom n. 2e décl. | doublon (georges) |
 | *Toutobodiaci* | **Teutobodiacus** | `L070617` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *toxillae* | **tonsillae** | `L071657` | nom f. pl. 1re décl. | graphie (gaffiot), graphie (georges) |
+| *trabes* | **trabs** | `L071839` | nom f. 3e décl. | graphie (georges) |
 | *trabicula* | **trabecula** | `L071834` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *trabis* | **trabs** | `L071839` | nom f. 3e décl. | graphie (gaffiot) |
+| *trabis* | **trabs** | `L071839` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *trachalus* | **Trachallus** | `L071844` | nom propre m. 2e décl. | graphie (ls) |
 | *Tracheotis* | **Trachiotis** | `L071854` | nom propre f. 3e décl. | graphie (gaffiot) |
 | *Trachyn* | **Trachin** | `L071851` | nom propre f. 3e décl. | graphie (gaffiot), graphie (ls) |
@@ -681,11 +691,13 @@
 | *traductus* | **traduco** | `L071890` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *trafero* | **transfero** | `L072017` | verbe irrég. tr. | graphie (gaffiot), graphie (georges) |
 | *tragacantha* | **dragantum** | `L023490` | nom n. 2e décl. | doublon (ls) |
+| *tragacanthum* | **dragantum** | `L023490` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *tragantum* | **dragantum** | `L023490` | nom n. 2e décl. | graphie (georges) |
 | *tragicomoedia* | **tragicocomoedia** | `L071910` | nom f. 1re décl. | graphie (gaffiot) |
 | *tragoriganus* | **tragoriganum** | `L071922` | nom n. 2e décl. | genre-nombre (gaffiot), genre-nombre (ls) |
 | *tragos* | **tragum** | `L071926` | nom n. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *tragum* | **tragum** | `L071926` | nom n. 2e décl. | doublon (gaffiot) |
-| *trahea* | **traha** | `L071929` | nom f. 1re décl. | graphie (georges) |
+| *trahea* | **traha** | `L071929` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *trajectitius* | **trajecticius** | `L071945` | adjectif 1re cl. | graphie (ls) |
 | *traiectius* | **trajecticius** | `L071945` | adjectif 1re cl. | graphie (ls) |
 | *Traiectum* | **traicio** | `L071943` | verbe 3e mixte conj. tr. et intr. | doublon (georges) |
@@ -751,6 +763,7 @@
 | *transmissus* | **transmitto** | `L072103` | verbe 3e conj. tr. | doublon (gaffiot), forme (ls) |
 | *transno* | **trano** | `L071967` | verbe 1re conj. tr. et intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Transpadaneus* | **Transpadanus** | `L072118` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
+| *transpadaneus* | **Transpadanus** | `L072118` | adjectif (nom propre) 1re cl. | graphie (georges) |
 | *transportatus* | **transporto** | `L072128` | verbe 1re conj. tr. | forme (gaffiot) |
 | *transpositus* | **transpono** | `L072125` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *transpunctorius* | **transfunctorius** | `L072045` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
@@ -895,7 +908,7 @@
 | *tripertitus* | **tripartitus** | `L072566` | participe adj. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *tripes* | **tripes** | `L072575` | adjectif 2e cl. | doublon (gaffiot) |
 | *Triphylis* | **Triphylia** | `L072579` | nom propre f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
-| *triplarius* | **triplicarius** | `L072588` | nom m. 2e décl. | graphie (georges) |
+| *triplarius* | **triplicarius** | `L072588` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *triplicatus* | **triplico** | `L072593` | verbe 1re conj. tr. | forme (gaffiot) |
 | *tripodio* | **tripudio** | `L072625` | verbe 1re conj. intr. | graphie (gaffiot), graphie (georges) |
 | *Tripolitanus* | **Tripolitanus** | `L072606` | adjectif (nom propre) 1re cl. | doublon (ls) |
@@ -996,6 +1009,7 @@
 | *turbatus* | **turbatus** | `L073063` | participe adj. 1re cl. | doublon (ls) |
 | *turbedo* | **turbido** | `L073068` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *turbelae* | **turbellae** | `L073064` | nom f. pl. 1re décl. | graphie (georges), graphie (ls) |
+| *turben* | **turbo** | `L073078` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *turbidatus* | **turbido** | `L073067` | verbe 1re conj. tr. | forme (gaffiot) |
 | *turbistum* | **turbystum** | `L073087` | nom n. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *turda* | **turdus** | `L073098` | nom m. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
@@ -1025,7 +1039,7 @@
 | *Tusci* | **Tuscus** | `L073208` | nom propre m. pl. 2e décl. | genre-nombre (gaffiot) |
 | *Tusci* | **Tuscus** | `L073209` | adjectif (nom propre) 1re cl. | genre-nombre (georges) |
 | *Tuscia* | **Tuscia** | `L073196` | nom propre f. 1re décl. | doublon (ls) |
-| *tusillae* | **tonsillae** | `L071657` | nom f. pl. 1re décl. | graphie (georges) |
+| *tusillae* | **tonsillae** | `L071657` | nom f. pl. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *tusus* | **tundo** | `L073025` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *tutatus* | **tutor** | `L073253` | verbe dép. 1re conj. tr. | forme (gaffiot) |
 | *tutella* | **tutela** | `L073233` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -1037,7 +1051,7 @@
 | *tutus* | **tutus** | `L073263` | participe adj. 1re cl. | doublon (ls) |
 | *tuusmet* | **tuus** | `L073265` | adjectif 1re cl. | forme (gaffiot) |
 | *tuuspte* | **tuus** | `L073265` | adjectif 1re cl. | graphie (gaffiot) |
-| *tuxillae* | **tusillae** | `L073212` | nom f. pl. 1re décl. | graphie (gaffiot) |
+| *tuxillae* | **tonsillae** | `L071657` | nom f. pl. 1re décl. | graphie (gaffiot) |
 | *Tyanaeus* | **Tyaneius** | `L073269` | adjectif (nom propre) 1re cl. | graphie (georges), graphie (ls) |
 | *Tyaneus* | **Tyaneius** | `L073269` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
 | *Tybris* | **Tiberis** | `L071233` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |

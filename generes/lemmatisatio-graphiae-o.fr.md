@@ -1,4 +1,4 @@
-625 renvois.
+641 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -29,7 +29,6 @@
 | *obductus* | **obduco** | `L047631` | verbe 3e conj. tr. | doublon (georges), forme (gaffiot), forme (ls) |
 | *obdulcatus* | **obdulco** | `L047636` | verbe 1re conj. tr. | forme (gaffiot) |
 | *obduxe* | **obduco** | `L047631` | verbe 3e conj. tr. | forme (gaffiot) |
-| *obediens* | **oboediens** | `L047819` | participe adj. 2e cl. | graphie (georges) |
 | *obedientia* | **oboedientia** | `L047821` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *obedio* | **oboedio** | `L047822` | verbe 4e conj. intr. | graphie (georges), graphie (ls) |
 | *obeditio* | **oboeditio** | `L047823` | nom f. 3e décl. | graphie (georges), graphie (ls) |
@@ -78,6 +77,7 @@
 | *obligurrio* | **obligurio** | `L047734` | verbe 4e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *obligurritor* | **obliguritor** | `L047735` | nom m. 3e décl. | graphie (georges) |
 | *oblini* | **oblino** | `L047740` | verbe 3e conj. tr. | forme (gaffiot) |
+| *obliscor* | **obliviscor** | `L047764` | verbe dép. 3e conj. | graphie (gaffiot), graphie (ls) |
 | *oblisus* | **oblido** | `L047727` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *oblitero* | **oblittero** | `L047755` | verbe 1re conj. tr. | graphie (gaffiot) |
 | *oblitus* | **oblino** | `L047740` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
@@ -93,6 +93,7 @@
 | *obnuncio* | **obnuntio** | `L047817` | verbe 1re conj. tr. | graphie (ls) |
 | *obnuptus* | **obnubo** | `L047815` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *oboedibo* | **oboedio** | `L047822` | verbe 4e conj. intr. | forme (gaffiot) |
+| *oboediens* | **obediens** | `L047642` | participe adj. 2e cl. | graphie (ls) |
 | *oboidio* | **oboedio** | `L047822` | verbe 4e conj. intr. | graphie (georges) |
 | *obortus* | **oborior** | `L047828` | verbe dép. 4e conj. intr. | forme (gaffiot), forme (ls) |
 | *obpallesco* | **oppallesco** | `L049142` | verbe 3e conj. intr. | graphie (ls) |
@@ -155,6 +156,7 @@
 | *obscoenitas* | **obscenitas** | `L047877` | nom f. 3e décl. | graphie (ls) |
 | *obscoenus* | **obscenus** | `L047879` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *obscurum* | **obscurum** | `L047889` | nom n. 2e décl. | doublon (georges) |
+| *Obscus* | **Oscus** | `L049656` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *obsecundor* | **obsecundo** | `L047901` | verbe 1re conj. intr. | genre-nombre (georges) |
 | *obsecutus* | **obsequor** | `L047916` | verbe dép. 3e conj. intr. | forme (gaffiot) |
 | *obsepio* | **obsaepio** | `L047867` | verbe 4e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -199,11 +201,11 @@
 | *obtrudulentus* | **obstrudulentus** | `L048017` | adjectif 1re cl. | graphie (gaffiot) |
 | *obtuitus* | **obtutus** | `L048096` | nom m. 4e décl. | graphie (ls) |
 | *obtunse* | **obtuse** | `L048091` | adverbe | graphie (gaffiot), graphie (georges) |
-| *obtunsio* | **obtusio** | `L048093` | nom f. 3e décl. | graphie (georges) |
 | *obtunsitas* | **obtusitas** | `L048094` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *obtunsus* | **obtusus** | `L048095` | participe adj. 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *obtuor* | **obtueor** | `L048079` | verbe dép. 2e conj. tr. | graphie (gaffiot), graphie (ls) |
 | *obturatus* | **obturo** | `L048090` | verbe 1re conj. tr. | forme (gaffiot) |
+| *obtusio* | **obtunsio** | `L048081` | nom f. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *obtusus* | **obtusus** | `L048095` | participe adj. 1re cl. | doublon (ls) |
 | *obvagulatum* | **obvagulo** | `L048098` | verbe 1re conj. tr. | forme (ls) |
 | *obuentius* | **obventicius** | `L048107` | adjectif 1re cl. | graphie (ls) |
@@ -242,8 +244,10 @@
 | *ocissime* | **ociter** | `L048288` | adverbe | graphie (georges) |
 | *ocissume* | **ociter** | `L048288` | adverbe | graphie (georges) |
 | *ocius* | **ociter** | `L048288` | adverbe | doublon (gaffiot), graphie (georges) |
+| *ocius* | **oxime** | `L049862` | adverbe | graphie (gaffiot) |
 | *oclopeta* | **otopeta** | `L049810` | nom m. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Ocricolanus* | **Ocriculanus** | `L048298` | adjectif (nom propre) 1re cl. | graphie (ls) |
+| *Ocriculum* | **Ocriculanus** | `L048298` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *Ocrisia* | **Ocresia** | `L048296` | nom propre f. 1re décl. | genre-nombre (georges), graphie (georges), graphie (ls) |
 | *ocrisia* | **Ocresia** | `L048296` | nom propre f. 1re décl. | graphie (ls) |
 | *octagensimus* | **octogesimus** | `L048354` | adjectif 1re cl. | graphie (georges) |
@@ -262,6 +266,7 @@
 | *Octolophum* | **Octolophus** | `L048361` | nom propre m. 2e décl. | genre-nombre (gaffiot) |
 | *octonus* | **octoni** | `L048366` | adjectif pl. 1re cl. | genre-nombre (gaffiot), genre-nombre (ls) |
 | *octosyllabos* | **octosyllabus** | `L048369` | adjectif 1re cl. | graphie (gaffiot) |
+| *octuagies* | **octogies** | `L048356` | adverbe | graphie (gaffiot) |
 | *octuaginta* | **octoginta** | `L048357` | numéral | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *octus* | **octussis** | `L048379` | nom m. 3e décl. | forme (georges) |
 | *ocymum* | **ocinum** | `L048284` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -291,11 +296,14 @@
 | *Oenotrii* | **Oenotrus** | `L048540` | adjectif (nom propre) 1re cl. | doublon (georges) |
 | *Oenotrus* | **Oenotrus** | `L048540` | adjectif (nom propre) 1re cl. | doublon (gaffiot), doublon (georges) |
 | *Oenussa* | **Oenusa** | `L048544` | nom propre f. 1re décl. | graphie (gaffiot) |
+| *oesus* | **usus** | `L076151` | nom m. 4e décl. | graphie (ls) |
 | *Oete* | **Oeta** | `L048556` | nom propre f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
+| *oetor* | **utor** | `L076194` | verbe dép. 3e conj. intr. | graphie (ls) |
 | *Oetus* | **Otus** | `L049815` | nom propre m. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *Ofens* | **Ufens** | `L074644` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *offectus* | **officio** | `L048609` | verbe 3e mixte conj. tr. et intr. | forme (gaffiot), forme (ls) |
 | *Offella* | **Ofella** | `L048561` | nom propre m. 1re décl. | graphie (gaffiot) |
+| *offella* | **ofella** | `L048562` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *offensilis* | **offensibilis** | `L048584` | adjectif 2e cl. | graphie (ls) |
 | *offensus* | **offensus** | `L048592` | participe adj. 1re cl. | doublon (ls) |
 | *offirmatus* | **offirmatus** | `L048622` | participe adj. 1re cl. | doublon (ls) |
@@ -311,6 +319,7 @@
 | *oh* | **oho** | `L048656` | interjection | graphie (gaffiot) |
 | *Oilides* | **Oiliades** | `L048663` | nom propre m. 1re décl. | graphie (gaffiot) |
 | *Oinone* | **Oenone** | `L048524` | nom propre f. 1re décl. | graphie (georges) |
+| *oinuorsei* | **universi** | `L075669` | nom m. pl. 2e décl. | forme (ls) |
 | *oinus* | **oinos** | `L048665` | adjectif 1re cl. | graphie (georges) |
 | *Olane* | **Olana** | `L048672` | nom propre f. | genre-nombre (gaffiot) |
 | *olca* | **oica** | `L048659` | nom f. 1re décl. | graphie (georges) |
@@ -340,9 +349,11 @@
 | *Olisippo* | **Olisipo** | `L048748` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *olivita* | **oliveta** | `L048759` | nom f. 1re décl. | graphie (ls) |
 | *olivo* | **olivans** | `L048755` | participe adj. 2e cl. | forme (ls) |
+| *olla* | **aula** | `L007750` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *olla* | **ollus** | `L048781` | adjectif 1re cl. | genre-nombre (gaffiot) |
 | *olle* | **ollus** | `L048781` | adjectif 1re cl. | doublon (gaffiot), doublon (ls), forme (georges), graphie (georges) |
 | *ollis* | **ollus** | `L048781` | adjectif 1re cl. | graphie (gaffiot) |
+| *ollula* | **aulula** | `L007776` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *oloes* | **ille** | `L033688` | adjectif | doublon (gaffiot) |
 | *Olofernes* | **Holofernes** | `L032552` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *olographus* | **holographus** | `L032553` | adjectif 1re cl. | graphie (gaffiot) |
@@ -405,6 +416,7 @@
 | *Ophiussa* | **Ophiusa** | `L049056` | nom propre f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *ophiussa* | **ophiusa** | `L049057` | nom f. 1re décl. | graphie (ls) |
 | *Opici* | **Opsci** | `L049215` | adjectif (nom propre) | graphie (ls) |
+| *Opicus* | **Oscus** | `L049656` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *opidum* | **oppidum** | `L049167` | nom n. 2e décl. | graphie (ls) |
 | *opificina* | **officina** | `L048606` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *opino* | **opinor** | `L049100` | verbe dép. 1re conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
@@ -457,7 +469,6 @@
 | *optero* | **obtero** | `L048050` | verbe 3e conj. tr. | graphie (gaffiot), graphie (ls) |
 | *opticesco* | **obticesco** | `L048057` | verbe 3e conj. intr. | graphie (ls) |
 | *optigo* | **obtego** | `L048035` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges) |
-| *optime* | **optume** | `L049248` | adverbe | graphie (georges), graphie (ls) |
 | *optimus* | **bonus** | `L009501` | adjectif 1re cl. | graphie (georges) |
 | *optineo* | **obtineo** | `L048059` | verbe 2e conj. tr. et intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *optingo* | **obtingo** | `L048060` | verbe 3e conj. tr. et intr. | graphie (georges), graphie (ls) |
@@ -517,6 +528,7 @@
 | *oreias* | **Oreas** | `L049386` | nom propre f. 3e décl. | genre-nombre (georges) |
 | *Oreon* | **Oreus** | `L049408` | nom propre f. 2e décl. | genre-nombre (gaffiot) |
 | *oreoselinum* | **oreoselinon** | `L049390` | nom n. 2e décl. | graphie (gaffiot) |
+| *oresco* | **auresco** | `L007816` | verbe 3e conj. intr. | graphie (gaffiot) |
 | *Oretani* | **Oretanus** | `L049403` | nom propre m. pl. 2e décl. | genre-nombre (gaffiot) |
 | *oreum* | **horaeon** | `L032666` | nom n. 2e décl. | graphie (gaffiot) |
 | *orfanotrofus* | **orphanotrophus** | `L049550` | nom m. 2e décl. | graphie (georges) |
@@ -528,7 +540,7 @@
 | *Oricum* | **Oricos** | `L049440` | nom propre f. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *Oricus* | **Oricos** | `L049440` | nom propre f. 2e décl. | graphie (gaffiot) |
 | *orifacium* | **orificium** | `L049449` | nom n. 2e décl. | graphie (georges) |
-| *origa* | **auriga** | `L007836` | nom m. et f. 1re décl. | graphie (georges) |
+| *origa* | **auriga** | `L007836` | nom m. et f. 1re décl. | graphie (georges), graphie (ls) |
 | *origanus* | **origanum** | `L049453` | nom n. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *Origenomesci* | **Orgenomesci** | `L049420` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *Oringis* | **Orongis** | `L049537` | nom propre | graphie (gaffiot) |
@@ -541,6 +553,7 @@
 | *Orithyion* | **Orithyios** | `L049481` | nom propre m. 2e décl. | genre-nombre (gaffiot) |
 | *oriturus* | **orior** | `L049471` | verbe dép. 4e conj. intr. | forme (gaffiot) |
 | *oriza* | **oryza** | `L049623` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *orminos* | **ormenos** | `L049489` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *orminum* | **horminum** | `L032707` | nom n. 2e décl. | graphie (gaffiot) |
 | *Ormisdas* | **Hormisdas** | `L032709` | nom propre m. 1re décl. | graphie (gaffiot) |
 | *Ornas* | **Orna** | `L049492` | nom propre m. 1re décl. | genre-nombre (gaffiot) |
@@ -566,6 +579,7 @@
 | *Orus* | **Horus** | `L032786` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *os* | **galliambus** | `L029918` | nom m. 2e décl. | graphie (georges) |
 | *osanna* | **hosanna** | `L032787` | nom indécl. | graphie (gaffiot) |
+| *Osci* | **Oscus** | `L049656` | adjectif (nom propre) 1re cl. | graphie (ls) |
 | *oscillor* | **oscillans** | `L049633` | participe adj. 2e cl. | graphie (gaffiot) |
 | *oscines* | **oscen** | `L049629` | nom m. 3e décl. | forme (ls) |
 | *oscitans* | **oscitans** | `L049641` | participe adj. 2e cl. | doublon (ls) |
@@ -578,6 +592,7 @@
 | *Oserita* | **Osericta** | `L049660` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *osmen* | **omen** | `L048849` | nom n. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *ospes* | **hospes** | `L032788` | nom m. 3e décl. | graphie (gaffiot) |
+| *ospicor* | **auspicor** | `L007923` | verbe dép. 1re conj. tr. | graphie (gaffiot), graphie (ls) |
 | *ossarium* | **ossuarium** | `L049704` | nom n. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *ossipanga* | **Ossipaga** | `L049698` | nom propre f. 1re décl. | graphie (ls) |
 | *Ossismi* | **Osismi** | `L049667` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (georges) |
@@ -605,6 +620,7 @@
 | *Ostrogothi* | **Ostrogothus** | `L049772` | nom propre m. 1re décl. | genre-nombre (gaffiot) |
 | *ostrys* | **ostrya** | `L049774` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *osurus* | **osus** | `L049776` | participe adj. 1re cl. | graphie (ls) |
+| *osus* | **osus** | `L049776` | participe adj. 1re cl. | doublon (georges) |
 | *osus sum* | **odi** | `L048415` | verbe tr. | forme (gaffiot) |
 | *Osyris* | **Osiris** | `L049664` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *Othos* | **Otus** | `L049815` | nom propre m. 2e décl. | forme (gaffiot), graphie (gaffiot), graphie (georges) |

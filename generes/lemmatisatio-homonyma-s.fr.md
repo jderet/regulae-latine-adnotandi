@@ -1,4 +1,4 @@
-492 lemmes.
+484 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -61,8 +61,6 @@
 | **salsamentarius** | 2 | `L062348` | NOUN | nom m. 2e décl. | salsāmentārius, ii, m. | marchand de poisson salé |
 | **saltus** | 1 | `L062396` | NOUN | nom m. 4e décl. | saltus, ūs, m. | saut ; bond |
 | **saltus** | 2 | `L062397` | NOUN | nom m. 4e décl. | saltus, ūs, m. | pâturage boisé ; défilé |
-| **salutare** | 1 | `L062421` | NOUN | nom n. 3e décl. | salūtāre, is, n. | salut |
-| **salutare** | 2 | `L062422` | NOUN | nom n. 3e décl. | salūtāre, is, n. | bien-être ; salut |
 | **salutiger** | 1 | `L062435` | ADJ | adjectif 1re cl. | salūtiger, gera, gerum | qui apporte la santé |
 | **salutiger** | 2 | `L062436` | NOUN | nom m. 2e décl. | salūtiger, gerī, m. | messager |
 | **sambucus** | 1 | `L062469` | NOUN | nom m. 2e décl. | sambūcus, ī, m. | joueur de sambuque |
@@ -194,8 +192,6 @@
 | **Senia** | 2 | `L064324` | PROPN | nom propre f. 1re décl. | Sēnia, ae, f. | ville de Liburnie |
 | **separatus** | 1 | `L064414` | ADJ | participe adj. 1re cl. | sēparātus, a, um | séparé ; distinct |
 | **separatus** | 2 | `L064415` | NOUN | nom m. 4e décl. | sēparātus, ūs, m. | séparation |
-| **seps** | 1 | `L064440` | NOUN | nom m. et f. 3e décl. | seps, sēpis, c. | serpent venimeux |
-| **seps** | 2 | `L064441` | NOUN | nom f. 3e décl. | seps | haie (= saepes) |
 | **Septicianus** | 1 | `L064480` | ADJ | adjectif (nom propre) 1re cl. | Septiciānus, a, um | de Septicius |
 | **Septicianus** | 2 | `L064481` | PROPN | nom propre m. 2e décl. | Septiciānus, ī, m. | nom d'homme |
 | **sequax** | 1 | `L064561` | ADJ | adjectif 2e cl. | sequax, ācis | qui suit ; qui poursuit ; souple |
@@ -335,8 +331,6 @@
 | **Spartanus** | 2 | `L066136` | PROPN | nom propre m. 2e décl. | Spartānus, ī, m. | Spartiate |
 | **sparus** | 1 | `L066153` | NOUN | nom m. 2e décl. | sparus, ī, m. | épieu de chasse |
 | **sparus** | 2 | `L066154` | NOUN | nom m. 2e décl. | sparus, ī, m. | daurade |
-| **spatharius** | 1 | `L066166` | NOUN | nom m. 2e décl. | spathārius, iī, m. | porte-glaive |
-| **spatharius** | 2 | `L066167` | ADJ | adjectif 1re cl. | spathārius | d'épées |
 | **spatula** | 1 | `L066178` | NOUN | nom f. 1re décl. | spatula, ae, f. | jambon de porc ; rameau de palmier |
 | **spatula** | 2 | `L066179` | NOUN | nom f. 1re décl. | spatula, ae, f. | débauche |
 | **specula** | 1 | `L066220` | NOUN | nom f. 1re décl. | specula, ae, f. | poste d'observation ; hauteur |
@@ -445,8 +439,6 @@
 | **summum** | 3 | `L068361` | ADV | adverbe | summum | pour la dernière fois |
 | **summus** | 1 | `L068365` | ADJ | adjectif 1re cl. | summus, a, um | le plus haut ; suprême |
 | **summus** | 2 | `L068366` | NOUN | nom m. 2e décl. | summus, ī, m. | place d'honneur à table |
-| **super** | 1 | `L068399` | ADV,ADP | adverbe et préposition | super | au-dessus ; sur |
-| **super** | 2 | `L068400` | ADJ | adjectif 1re cl. | super | supérieur ; d'en haut |
 | **superficiarius** | 1 | `L068524` | ADJ | adjectif 1re cl. | superficiārius, a, um | bâti sur le terrain d'autrui |
 | **superficiarius** | 2 | `L068525` | NOUN | nom m. 2e décl. | superficiārius, ii, m. | celui qui bâtit sur le terrain d'autrui |
 | **superfluo** | 1 | `L068536` | VERB | verbe 3e conj. tr. et intr. | superfluō, ere | déborder |

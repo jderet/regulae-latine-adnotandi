@@ -1,4 +1,4 @@
-292 lemmes.
+290 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -34,8 +34,6 @@
 | **Lamia** | 2 | `L039086` | PROPN | nom propre f. 1re décl. | Lamia, ae, f. | ville de Phthiotide |
 | **lanarius** | 1 | `L039137` | ADJ | adjectif 1re cl. | lānārius, a, um | de laine |
 | **lanarius** | 2 | `L039138` | NOUN | nom m. 2e décl. | lānārius, ii, m. | ouvrier en laine |
-| **Lancienses** | 1 | `L039152` | PROPN | nom propre m. pl. 3e décl. | Lancienses, ium, m. | les habitants de Lancia |
-| **Lancienses** | 2 | `L039153` | PROPN | nom propre m. pl. 3e décl. | Lanciēnsēs, ium, m. | les habitants de Lancia (en Lusitanie) |
 | **languidus** | 1 | `L039176` | ADJ | adjectif 1re cl. | languidus, a, um | languissant ; faible |
 | **languidus** | 2 | `L039177` | NOUN | nom m. 2e décl. | languidus, ī, m. | un malade |
 | **laniarius** | 1 | `L039185` | ADJ | adjectif 1re cl. | laniārius, a, um | de boucher |

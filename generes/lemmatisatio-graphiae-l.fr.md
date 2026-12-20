@@ -1,4 +1,4 @@
-673 renvois.
+685 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@
 | *labefactus* | **labefacio** | `L038726` | verbe dép. 3e mixte conj. tr. | forme (gaffiot), forme (ls) |
 | *labefio* | **labefacio** | `L038726` | verbe dép. 3e mixte conj. tr. | graphie (georges), graphie (ls) |
 | *labenter* | **labanter** | `L038711` | adverbe | graphie (georges) |
+| *labia* | **labeo** | `L038738` | nom m. 3e décl. | graphie (ls) |
 | *Labici* | **Labici** | `L038751` | nom propre m. pl. 2e décl. | doublon (ls) |
 | *Labicum* | **Labici** | `L038751` | nom propre m. pl. 2e décl. | genre-nombre (georges) |
 | *labiosus* | **labeosus** | `L038739` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
@@ -51,6 +52,7 @@
 | *lacrumosus* | **lacrimosus** | `L038873` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *lacryma* | **lacrima** | `L038865` | nom f. 1re décl. | graphie (ls) |
 | *lacrymosus* | **lacrimosus** | `L038873` | adjectif 1re cl. | graphie (ls) |
+| *lact* | **lac** | `L038797` | nom n. 3e décl. | graphie (ls) |
 | *lacte* | **lac** | `L038797` | nom n. 3e décl. | forme (ls) |
 | *lactentia* | **lactantia** | `L038880` | nom n. pl. 3e décl. | graphie (ls) |
 | *lacticinia* | **lacticinium** | `L038896` | nom n. 2e décl. | genre-nombre (ls) |
@@ -114,6 +116,7 @@
 | *lancearius* | **lanciarius** | `L039150` | nom m. 2e décl. | graphie (ls) |
 | *lances* | **lanx** | `L039248` | nom f. 3e décl. | genre-nombre (ls) |
 | *lancia* | **lancea** | `L039143` | nom f. 1re décl. | graphie (gaffiot) |
+| *Lancienses* | **Lancienses** | `L039152` | nom propre m. pl. 3e décl. | doublon (ls) |
 | *lanciola* | **lanceola** | `L039146` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *langisco* | **languesco** | `L039173` | verbe 3e conj. intr. | graphie (gaffiot), graphie (georges) |
 | *Langon* | **Lagon** | `L039029` | nom propre m. 3e décl. | graphie (gaffiot) |
@@ -128,13 +131,15 @@
 | *lanipendus* | **lanipendius** | `L039217` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Lanise* | **Lamse** | `L039130` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *lanitia* | **lanicium** | `L039193` | nom n. 2e décl. | doublon (georges) |
+| *Lanivinus* | **Lanuvinus** | `L039246` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *Lanivium* | **Lanuvium** | `L039247` | nom propre n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *laniuium* | **Lanuvium** | `L039247` | nom propre n. 2e décl. | graphie (ls) |
 | *Lanium* | **Lanuvium** | `L039247` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *lanna* | **lamina** | `L039090` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *lanternarius* | **lanterna** | `L039235` | nom f. 1re décl. | graphie (gaffiot) |
 | *Lanumvium* | **Lanuvium** | `L039247` | nom propre n. 2e décl. | graphie (gaffiot), graphie (georges) |
-| *Lanuvianus* | **Lanivinus** | `L039225` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
+| *Lanuvianus* | **Lanuvinus** | `L039246` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
+| *Lanuvium* | **Lanuvinus** | `L039246` | adjectif (nom propre) 1re cl. | graphie (ls) |
 | *Laodice* | **Laodicea** | `L039253` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Laodice* | **Laudicea** | `L039617` | adjectif (nom propre) | graphie (gaffiot) |
 | *Laodicenses* | **Laodicensis** | `L039255` | adjectif (nom propre) 2e cl. | genre-nombre (georges) |
@@ -173,6 +178,7 @@
 | *larualis* | **larva** | `L039387` | nom f. 1re décl. | graphie (georges) |
 | *laruatus* | **larvo** | `L039397` | verbe 1re conj. tr. | forme (georges), forme (ls) |
 | *larvatus* | **larvo** | `L039397` | verbe 1re conj. tr. | forme (gaffiot) |
+| *larvea* | **larva** | `L039387` | nom f. 1re décl. | graphie (georges) |
 | *larvialis* | **larvalis** | `L039388` | adjectif 2e cl. | graphie (ls) |
 | *Larumna* | **Larymna** | `L039399` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Larunda* | **Lara** | `L039324` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -218,6 +224,7 @@
 | *latrocino* | **latrocinor** | `L039569` | verbe dép. 1re conj. intr. | forme (georges) |
 | *lattuca* | **lactuca** | `L038913` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *latumiae* | **lautumiae** | `L039697` | nom f. pl. 1re décl. | graphie (gaffiot), graphie (ls) |
+| *lavabrum* | **labrum** | `L038787` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *lavatrina* | **latrina** | `L039555` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Laucoon* | **Laocoon** | `L039249` | nom propre m. 3e décl. | graphie (georges) |
 | *laucoon* | **Laocoon** | `L039249` | nom propre m. 3e décl. | graphie (ls) |
@@ -238,6 +245,7 @@
 | *Laurentalia* | **Larentalia** | `L039332` | nom propre n. pl. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *Laurentia* | **Larentia** | `L039333` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Laurentina* | **Larentina** | `L039334` | nom propre f. 1re décl. | graphie (gaffiot) |
+| *lautia* | **dautia** | `L020003` | nom n. pl. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *lautitia* | **lautitia** | `L039694` | nom f. 1re décl. | doublon (gaffiot) |
 | *lautitiae* | **lautitia** | `L039694` | nom f. 1re décl. | genre-nombre (gaffiot) |
 | *Lautolae* | **Lautulae** | `L039696` | nom propre f. pl. 1re décl. | graphie (georges) |
@@ -296,8 +304,10 @@
 | *lenitus* | **lenio** | `L039866` | verbe 4e conj. tr. et intr. | forme (gaffiot) |
 | *Lennium* | **Lenium** | `L039873` | nom propre n. 2e décl. | graphie (gaffiot) |
 | *lenonice* | **lenonie** | `L039883` | adverbe | graphie (ls) |
+| *lens* | **lens** | `L039887` | nom f. 3e décl. | doublon (georges) |
 | *lentecula* | **lenticula** | `L039895` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *lenteus* | **linteus** | `L040645` | adjectif 1re cl. | graphie (georges) |
+| *lentis* | **lens** | `L039887` | nom f. 3e décl. | graphie (gaffiot) |
 | *lentiscum* | **lentiscus** | `L039907` | nom f. 2e décl. | genre-nombre (georges) |
 | *lentities* | **lentitia** | `L039908` | nom f. 1re décl. | genre-nombre (georges) |
 | *lentulizo* | **Lentulitas** | `L039914` | nom propre f. 3e décl. | graphie (georges) |
@@ -323,6 +333,7 @@
 | *Lesbus* | **Lesbos** | `L040026` | nom propre f. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *Lesora* | **Lesura** | `L040030` | nom propre m. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *lestrygon* | **Laestrygon** | `L038967` | nom propre m. 3e décl. | graphie (ls) |
+| *Lestrygones* | **Laestrygon** | `L038967` | nom propre m. 3e décl. | graphie (ls) |
 | *Lesura* | **Lesura** | `L040030` | nom propre m. 1re décl. | doublon (ls) |
 | *lethalis* | **letalis** | `L040034` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *letho* | **leto** | `L040049` | verbe 1re conj. tr. | graphie (ls) |
@@ -335,7 +346,6 @@
 | *levasso* | **levo** | `L040180` | verbe 1re conj. tr. | forme (gaffiot) |
 | *levatus* | **levo** | `L040180` | verbe 1re conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
 | *levatus* | **levo** | `L040181` | verbe 1re conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
-| *leuca* | **leuga** | `L040144` | nom f. 1re décl. | graphie (georges) |
 | *leucacanthos* | **leucacantha** | `L040069` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *leucanthemum* | **leucanthemon** | `L040082` | nom n. 2e décl. | graphie (georges) |
 | *Leucas* | **Leucadia** | `L040072` | nom propre f. 1re décl. | graphie (georges) |
@@ -349,7 +359,7 @@
 | *leucrocuta* | **leucrocota** | `L040137` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *Leuctrae* | **Leuctra** | `L040138` | nom propre n. pl. 2e décl. | genre-nombre (gaffiot) |
 | *Leucus* | **Leucus** | `L040140` | nom propre m. pl. 2e décl. | doublon (ls) |
-| *leuga* | **leuca** | `L040068` | nom f. 1re décl. | graphie (gaffiot) |
+| *leuga* | **leuca** | `L040068` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *leui* | **Laevus** | `L039008` | nom propre m. pl. 2e décl. | graphie (ls) |
 | *levigatus* | **levigatus** | `L040157` | participe adj. 1re cl. | doublon (ls) |
 | *Levita* | **Levites** | `L040172` | nom propre m. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -443,6 +453,7 @@
 | *linifium* | **linyphium** | `L040654` | nom n. 2e décl. | graphie (gaffiot) |
 | *linio* | **lineo** | `L040589` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges) |
 | *liniola* | **lineola** | `L040590` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
+| *liniteus* | **linteus** | `L040645` | adjectif 1re cl. | graphie (georges) |
 | *linius* | **lineus** | `L040592` | adjectif 1re cl. | graphie (georges) |
 | *Linos* | **Linus** | `L040652` | nom propre m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *linostimus* | **linostemus** | `L040628` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
@@ -468,6 +479,7 @@
 | *liquet* | **liqueo** | `L040698` | verbe 2e conj. intr. | forme (gaffiot), forme (georges), forme (ls) |
 | *liquidum* | **liquidum** | `L040704` | nom n. 2e décl. | doublon (georges) |
 | *liquidum* | **liquidum** | `L040705` | nom n. 2e décl. | doublon (georges) |
+| *liquiritia* | **glycyrrhiza** | `L030735` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *liquo* | **linquo** | `L040631` | verbe 3e conj. tr. | graphie (georges) |
 | *Lirenas* | **Lirinas** | `L040716` | adjectif (nom propre) | graphie (ls) |
 | *Lissum* | **Lissus** | `L040730` | nom propre f. 2e décl. | genre-nombre (gaffiot) |

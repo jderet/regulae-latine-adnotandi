@@ -1,4 +1,4 @@
-606 renvois.
+621 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@
 | *famulitio* | **famulatio** | `L027790` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *famultas* | **famulitas** | `L027795` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *fans* | **for** | `L028926` | verbe dép. 1re conj. tr. | forme (gaffiot) |
-| *farctura* | **fartura** | `L027873` | nom f. 1re décl. | graphie (ls) |
+| *farctura* | **farsura** | `L027863` | nom f. 1re décl. | graphie (ls) |
 | *farctus* | **farcio** | `L027825` | verbe 4e conj. tr. | forme (ls) |
 | *farferum* | **farfarus** | `L027828` | nom m. 2e décl. | graphie (gaffiot) |
 | *farferus* | **farfarus** | `L027828` | nom m. 2e décl. | genre-nombre (georges), graphie (ls) |
@@ -85,6 +85,7 @@
 | *farreum* | **farreum** | `L027857` | nom n. 2e décl. | doublon (georges) |
 | *farsus* | **farcio** | `L027825` | verbe 4e conj. tr. | forme (ls) |
 | *fartum* | **fartum** | `L027872` | nom n. 2e décl. | doublon (georges) |
+| *fartura* | **farsura** | `L027863` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *fartus* | **farcio** | `L027825` | verbe 4e conj. tr. | forme (gaffiot), forme (georges), forme (ls), graphie (gaffiot) |
 | *fartus* | **fartum** | `L027872` | nom n. 2e décl. | genre-nombre (georges), graphie (gaffiot) |
 | *Farus* | **Pharus** | `L053526` | nom propre f. 2e décl. | graphie (gaffiot), graphie (georges) |
@@ -103,6 +104,7 @@
 | *fastigatus* | **fastigatus** | `L027912` | participe adj. 1re cl. | doublon (gaffiot), doublon (ls) |
 | *fastigiatus* | **fastigo** | `L027916` | verbe 1re conj. tr. | forme (gaffiot) |
 | *fastigio* | **fastigo** | `L027916` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges) |
+| *fastuosus* | **fastosus** | `L027917` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *fastus* | **fastus** | `L027919` | adjectif 1re cl. | doublon (gaffiot) |
 | *fatantur* | **fator** | `L027946` | verbe dép. 1re conj. tr. | forme (ls) |
 | *fatesco* | **fatisco** | `L027945` | verbe dép. 3e conj. intr. | graphie (georges) |
@@ -156,6 +158,9 @@
 | *fellatrix* | **fellator** | `L028073` | nom m. 3e décl. | graphie (gaffiot) |
 | *fellito* | **fellico** | `L028077` | verbe 1re conj. tr. | graphie (ls) |
 | *felo* | **fello** | `L028085` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges) |
+| *femen* | **femur** | `L028106` | nom n. 3e décl. | graphie (gaffiot) |
+| *femoralia* | **feminalia** | `L028097` | nom n. pl. 3e décl. | graphie (georges) |
+| *femus* | **femur** | `L028106` | nom n. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *fenarius* | **faenarius** | `L027628` | adjectif 1re cl. | graphie (ls) |
 | *fenebris* | **faenebris** | `L027630` | adjectif 2e cl. | graphie (ls) |
 | *feneraticius* | **faeneraticius** | `L027632` | adjectif 1re cl. | graphie (ls) |
@@ -312,6 +317,7 @@
 | *fletus* | **fletus** | `L028693` | participe adj. 1re cl. | doublon (ls) |
 | *Flevom* | **Flevo** | `L028695` | nom propre m. 3e décl. | graphie (ls) |
 | *Flevus* | **Flevo** | `L028695` | nom propre m. 3e décl. | graphie (gaffiot) |
+| *flexosus* | **flexuosus** | `L028714` | adjectif 1re cl. | graphie (georges) |
 | *flexuntae* | **flexuntes** | `L028711` | nom m. pl. 3e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *flexus* | **flexus** | `L028717` | participe adj. 1re cl. | doublon (ls) |
 | *floces* | **flocces** | `L028723` | nom f. pl. 3e décl. | graphie (georges), graphie (ls) |
@@ -412,6 +418,8 @@
 | *forctus* | **fortis** | `L029073` | adjectif 2e cl. | doublon (gaffiot) |
 | *forctus* | **horctus** | `L032680` |  | graphie (georges) |
 | *forcula* | **furcula** | `L029669` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
+| *forda* | **horda** | `L032681` | nom f. 1re décl. | graphie (georges), graphie (ls) |
+| *fordeum* | **hordeum** | `L032688` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *fore* | **sum** | `L068292` | verbe irrég. | forme (ls) |
 | *forem* | **sum** | `L068292` | verbe irrég. | doublon (gaffiot), forme (georges), forme (ls) |
 | *fores* | **foris** | `L028973` | nom f. pl. 3e décl. | genre-nombre (gaffiot) |
@@ -421,6 +429,7 @@
 | *formatus* | **formo** | `L029018` | verbe 1re conj. tr. | forme (gaffiot) |
 | *formicalis* | **formicabilis** | `L028996` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *formidolosus* | **formidulosus** | `L029014` | adjectif 1re cl. | graphie (ls) |
+| *formidulose* | **formidolose** | `L029011` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Formio* | **Phormio** | `L053892` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *formio* | **phormio** | `L053893` | nom m. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *formonsulus* | **formosulus** | `L029023` | adjectif 1re cl. | graphie (georges) |
@@ -462,7 +471,9 @@
 | *fraudatus* | **fraudo** | `L029201` | verbe 1re conj. tr. | forme (gaffiot) |
 | *fraudifer* | **fraudiger** | `L029200` | adjectif 1re cl. | graphie (ls) |
 | *Fraus* | **fatus** | `L027961` | nom m. 4e décl. | graphie (ls) |
+| *fraus* | **frons** | `L029348` | nom f. 3e décl. | graphie (gaffiot) |
 | *frax* | **fraces** | `L029132` | nom m. pl. 3e décl. | genre-nombre (gaffiot), genre-nombre (ls) |
+| *fraxineus* | **fraxinus** | `L029212` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *fremens* | **fremo** | `L029221` | verbe 3e conj. tr. et intr. | forme (gaffiot) |
 | *fremibundus* | **fremebundus** | `L029218` | adjectif 1re cl. | graphie (georges) |
 | *frenatus* | **freno** | `L029234` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -478,6 +489,7 @@
 | *fricatus* | **frico** | `L029271` | verbe 1re conj. tr. | forme (gaffiot) |
 | *frictorium* | **frixorium** | `L029329` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *frictorium* | **frixura** | `L029331` | nom f. 1re décl. | graphie (gaffiot) |
+| *frictus* | **fricatus** | `L029269` | nom m. 4e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *fridus* | **frigidus** | `L029299` | adjectif 1re cl. | graphie (georges) |
 | *frigdor* | **frigor** | `L029304` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *frigilla* | **fringilla** | `L029313` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
@@ -495,6 +507,7 @@
 | *frixus* | **frigo** | `L029301` | verbe 3e conj. tr. | forme (ls) |
 | *frondis* | **frons** | `L029347` | nom f. 3e décl. | forme (gaffiot), forme (georges) |
 | *fronditum* | **frondeo** | `L029336` | verbe 2e conj. intr. | forme (gaffiot) |
+| *frons* | **frons** | `L029348` | nom f. 3e décl. | doublon (ls) |
 | *fros* | **frons** | `L029347` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *fructi* | **fructus** | `L029372` | nom m. 4e décl. | genre-nombre (gaffiot) |
 | *fructuis* | **fructus** | `L029372` | nom m. 4e décl. | forme (gaffiot) |
@@ -510,6 +523,7 @@
 | *frundosus* | **frondosus** | `L029346` | adjectif 1re cl. | graphie (ls) |
 | *frunitus* | **fruniscor** | `L029405` | verbe dép. 3e conj. intr. | forme (ls) |
 | *fruns* | **frons** | `L029347` | nom f. 3e décl. | graphie (gaffiot), graphie (ls) |
+| *frus* | **frons** | `L029348` | nom f. 3e décl. | graphie (georges) |
 | *frustellum* | **frustillum** | `L029413` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *frustilatim* | **frustillatim** | `L029412` | adverbe | graphie (georges) |
 | *frustratim* | **frustatim** | `L029411` | adverbe | graphie (gaffiot), graphie (georges) |
@@ -582,6 +596,7 @@
 | *furialiter* | **furialiter** | `L029686` | adverbe | doublon (ls) |
 | *furnacarius* | **fornacarius** | `L029032` | adjectif 1re cl. | graphie (ls) |
 | *furnacator* | **fornacator** | `L029034` | nom m. 3e décl. | graphie (gaffiot), graphie (ls) |
+| *furnax* | **fornax** | `L029037` | nom f. 3e décl. | graphie (georges) |
 | *furnix* | **fornix** | `L029048` | nom m. 3e décl. | graphie (georges) |
 | *Furrina* | **Furina** | `L029694` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Furrinalis* | **Furina** | `L029694` | nom propre f. 1re décl. | graphie (georges) |

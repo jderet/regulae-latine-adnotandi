@@ -1,4 +1,4 @@
-1579 renvois.
+1602 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -81,13 +81,15 @@
 | *jecinorosus* | **jecinerosus** | `L033469` | adjectif 1re cl. | graphie (gaffiot) |
 | *iecor* | **jecur** | `L033476` | nom n. 3e décl. | graphie (georges) |
 | *jecor* | **jecur** | `L033476` | nom n. 3e décl. | graphie (gaffiot) |
+| *ieiento* | **jento** | `L033493` | verbe 1re conj. intr. | graphie (georges) |
+| *jejento* | **jento** | `L033493` | verbe 1re conj. intr. | graphie (gaffiot) |
 | *Jephte* | **Jephthe** | `L033495` | nom propre m. indécl. | graphie (gaffiot) |
 | *Ierax* | **Hierax** | `L032239` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *Jericho* | **Jericho** | `L033497` | nom propre f. 3e décl. | doublon (ls) |
 | *Ierna* | **Ierne** | `L033502` | nom propre f. 1re décl. | genre-nombre (georges), genre-nombre (ls) |
 | *Ierosolyma* | **Hierosolyma** | `L032267` | nom propre n. pl. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Jesse* | **Jessae** | `L033504` | nom propre m. indécl. | graphie (gaffiot) |
-| *Jesus* | **Iesus** | `L033507` | nom propre m. | doublon (ls), graphie (ls) |
+| *Jesus* | **Iesus** | `L033507` | nom propre m. | doublon (ls) |
 | *ignescor* | **ignesco** | `L033530` | verbe 3e conj. intr. | forme (gaffiot) |
 | *ignicolorus* | **ignicolor** | `L033537` | adjectif | graphie (gaffiot), graphie (georges) |
 | *igniculum* | **igniculus** | `L033540` | nom m. 2e décl. | genre-nombre (georges) |
@@ -140,6 +142,7 @@
 | *illicet* | **ilicet** | `L033618` | adverbe | graphie (gaffiot) |
 | *Illici* | **Illice** | `L033723` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *illico* | **ilico** | `L033622` | adverbe | graphie (georges), graphie (ls) |
+| *illim* | **illinc** | `L033745` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *illiteratus* | **illitteratus** | `L033756` | adjectif 1re cl. | graphie (ls) |
 | *illix* | **illex** | `L033710` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Illucia* | **Ilucia** | `L033835` | nom propre f. 1re décl. | graphie (gaffiot) |
@@ -173,6 +176,7 @@
 | *imito* | **imitor** | `L033929` | verbe dép. 1re conj. tr. | forme (georges), forme (ls), graphie (gaffiot) |
 | *immane* | **immania** | `L033941` | nom n. pl. 3e décl. | genre-nombre (ls) |
 | *immeditate* | **immeditate** | `L033960` | adverbe | doublon (ls) |
+| *immemoris* | **immemor** | `L033963` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
 | *immersti* | **immergo** | `L033983` | verbe 3e conj. tr. | forme (gaffiot) |
 | *immersus* | **immergo** | `L033983` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *imminens* | **immineo** | `L033993` | verbe 2e conj. intr. | forme (gaffiot) |
@@ -208,6 +212,7 @@
 | *imperative* | **imperative** | `L034172` | adverbe | doublon (ls) |
 | *imperatus* | **impero** | `L034209` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
 | *imperfundities* | **imperfundies** | `L034189` | nom f. 5e décl. | graphie (georges) |
+| *imperiabiliter* | **imperabiliter** | `L034170` | adverbe | graphie (georges), graphie (ls) |
 | *impermistus* | **impermixtus** | `L034205` | adjectif 1re cl. | graphie (georges) |
 | *impertior* | **impertio** | `L034223` | verbe 4e conj. tr. | forme (ls) |
 | *impertita* | **impertio** | `L034223` | verbe 4e conj. tr. | doublon (georges) |
@@ -224,6 +229,7 @@
 | *impoenitens* | **impaenitens** | `L034093` | adjectif 2e cl. | graphie (ls) |
 | *impoenitus* | **impunitus** | `L034481` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *imponimenta* | **impomenta** | `L034328` | nom n. pl. 2e décl. | graphie (gaffiot) |
+| *impono* | **impositus** | `L034349` | participe adj. 1re cl. | graphie (gaffiot), graphie (ls) |
 | *importatius* | **importaticius** | `L034336` | adjectif 1re cl. | graphie (ls) |
 | *importatus* | **importo** | `L034337` | verbe 1re conj. tr. | forme (gaffiot) |
 | *imposisse* | **impono** | `L034330` | verbe 3e conj. tr. | graphie (gaffiot) |
@@ -233,6 +239,7 @@
 | *impraepedite* | **impraepedite** | `L034366` | adverbe | doublon (ls) |
 | *impubes* | **impubes** | `L034447` | adjectif 2e cl. | doublon (ls) |
 | *impubis* | **impubes** | `L034447` | adjectif 2e cl. | genre-nombre (gaffiot), genre-nombre (georges) |
+| *impulitus* | **impulsus** | `L034472` | participe adj. 1re cl. | graphie (gaffiot) |
 | *impultrix* | **impulstrix** | `L034471` | nom f. 3e décl. | graphie (gaffiot) |
 | *imus* | **imus** | `L034503` | adjectif 1re cl. | doublon (georges), doublon (ls) |
 | *in* | **imprimis** | `L034390` | adjectif 2e cl. | graphie (gaffiot) |
@@ -247,6 +254,7 @@
 | *inane* | **inane** | `L034591` | nom n. 3e décl. | doublon (gaffiot), doublon (georges), doublon (ls) |
 | *inanilocus* | **inaniloquus** | `L034598` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *inanilogus* | **inaniloquus** | `L034598` | adjectif 1re cl. | graphie (georges), graphie (ls) |
+| *inanimal* | **inanimalis** | `L034600` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
 | *inanitus* | **inanio** | `L034607` | verbe 4e conj. tr. | forme (gaffiot), forme (ls) |
 | *inanus* | **inanis** | `L034608` | adjectif 2e cl. | graphie (georges) |
 | *inauditus* | **inaudio** | `L034655` | verbe 4e conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
@@ -353,12 +361,15 @@
 | *indampnus* | **indemnis** | `L035309` | adjectif 2e cl. | graphie (georges) |
 | *indaudio* | **inaudio** | `L034655` | verbe 4e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *indecoris* | **indecor** | `L035273` | adjectif 2e cl. | doublon (georges), forme (gaffiot), forme (ls), graphie (gaffiot) |
+| *indepisci* | **indipiscor** | `L035430` | verbe dép. 3e conj. tr. | forme (ls) |
+| *indepiscor* | **indipiscor** | `L035430` | verbe dép. 3e conj. tr. | forme (gaffiot), forme (georges) |
 | *indeptus* | **indipiscor** | `L035430` | verbe dép. 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *Indibile* | **Intibili** | `L037492` | nom propre n. | doublon (ls) |
 | *indic* | **indico** | `L035369` | verbe 3e conj. tr. | forme (gaffiot) |
 | *indicasso* | **indico** | `L035368` | verbe 1re conj. tr. | forme (gaffiot) |
 | *indicatus* | **indico** | `L035369` | verbe 3e conj. tr. | forme (gaffiot) |
 | *indice* | **indico** | `L035369` | verbe 3e conj. tr. | forme (gaffiot) |
+| *indiciva* | **indicina** | `L035365` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *indicivus* | **indictivus** | `L035373` | adjectif 1re cl. | graphie (ls) |
 | *indictius* | **indicticius** | `L035370` | adjectif 1re cl. | graphie (ls) |
 | *indictus* | **indico** | `L035369` | verbe 3e conj. tr. | doublon (georges), forme (gaffiot), forme (ls) |
@@ -370,14 +381,12 @@
 | *indignandus* | **indignandus** | `L035406` | participe adj. 1re cl. | doublon (ls) |
 | *indignans* | **indignans** | `L035407` | participe adj. 2e cl. | doublon (ls) |
 | *indipisco* | **indipiscor** | `L035430` | verbe dép. 3e conj. tr. | forme (georges), forme (ls), graphie (gaffiot) |
-| *indipiscor* | **indepisci** | `L035317` | verbe 3e conj. | graphie (gaffiot) |
 | *indistrictus* | **indestrictus** | `L035335` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
 | *inditus* | **inditus** | `L035478` | participe adj. 1re cl. | doublon (ls) |
 | *indotiae* | **indutiae** | `L035587` | nom f. pl. 1re décl. | graphie (georges) |
 | *indotueor* | **intueor** | `L037604` | verbe dép. 2e conj. tr. | genre-nombre (georges), graphie (georges) |
 | *indouco* | **induco** | `L035533` | verbe 3e conj. tr. | graphie (georges) |
-| *indu* | **endo** | `L024986` | préposition | graphie (gaffiot) |
-| *indu* | **in** | `L034505` | préposition | doublon (gaffiot), forme (georges), forme (ls) |
+| *indu* | **in** | `L034505` | préposition | doublon (gaffiot), forme (georges), forme (ls), graphie (gaffiot) |
 | *induce* | **induco** | `L035533` | verbe 3e conj. tr. | forme (gaffiot) |
 | *induciae* | **indutiae** | `L035587` | nom f. pl. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Induciomarus* | **Indutiomarus** | `L035589` | nom propre m. 2e décl. | graphie (ls) |
@@ -387,6 +396,9 @@
 | *indugredior* | **ingredior** | `L036141` | verbe dép. 3e mixte conj. tr. et intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *indulgens* | **indulgens** | `L035553` | participe adj. 2e cl. | doublon (ls) |
 | *indultus* | **indulgeo** | `L035556` | verbe 2e conj. tr. et intr. | forme (gaffiot), forme (ls) |
+| *indupedio* | **impedio** | `L034140` | verbe 4e conj. tr. | graphie (gaffiot), graphie (georges) |
+| *induperator* | **imperator** | `L034174` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
+| *indupero* | **impero** | `L034209` | verbe 1re conj. tr. et intr. | graphie (georges) |
 | *induratus* | **induratus** | `L035569` | participe adj. 1re cl. | doublon (ls) |
 | *Indus* | **Indus** | `L035574` | nom propre m. 2e décl. | doublon (ls) |
 | *indutus* | **induo** | `L035562` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
@@ -821,7 +833,7 @@
 | *inperfectus* | **imperfectus** | `L034187` | adjectif 1re cl. | graphie (ls) |
 | *inperfossus* | **imperfossus** | `L034188` | adjectif 1re cl. | graphie (ls) |
 | *inperfundies* | **imperfundies** | `L034189` | nom f. 5e décl. | graphie (ls) |
-| *inperiabiliter* | **imperiabiliter** | `L034190` | adverbe | graphie (ls) |
+| *inperiabiliter* | **imperabiliter** | `L034170` | adverbe | graphie (ls) |
 | *inperialis* | **imperialis** | `L034191` | adjectif 2e cl. | graphie (ls) |
 | *inperiose* | **imperiose** | `L034193` | adverbe | graphie (ls) |
 | *inperiosus* | **imperiosus** | `L034195` | adjectif 1re cl. | graphie (ls) |
@@ -934,7 +946,7 @@
 | *inpossibilitas* | **impossibilitas** | `L034352` | nom f. 3e décl. | graphie (ls) |
 | *inpostor* | **impostor** | `L034353` | nom m. 3e décl. | graphie (ls) |
 | *inpostura* | **impostura** | `L034354` | nom f. 1re décl. | graphie (ls) |
-| *inpostus* | **impostus** | `L034355` | adjectif 1re cl. | graphie (ls) |
+| *inpostus* | **impositus** | `L034349` | participe adj. 1re cl. | graphie (ls) |
 | *inpotabilis* | **impotabilis** | `L034356` | adjectif 2e cl. | graphie (ls) |
 | *inpotens* | **impotens** | `L034358` | adjectif 2e cl. | graphie (georges), graphie (ls) |
 | *inpotenter* | **impotenter** | `L034359` | adverbe | graphie (ls) |
@@ -1041,6 +1053,7 @@
 | *inquilina* | **inquilinus** | `L036486` | nom m. et f. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *inquinatus* | **inquinatus** | `L036492` | participe adj. 1re cl. | doublon (ls) |
 | *inquio* | **inquam** | `L036469` | verbe | forme (ls), graphie (ls) |
+| *inquisitus* | **inquaesitus** | `L036468` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *inquoquo* | **incoquo** | `L035088` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges) |
 | *inradio* | **irradio** | `L037988` | verbe 1re conj. tr. et intr. | graphie (ls) |
 | *inrado* | **irrado** | `L037989` | verbe 3e conj. tr. | graphie (ls) |
@@ -1228,10 +1241,12 @@
 | *interamnanus* | **interamnus** | `L037054` | adjectif 1re cl. | graphie (georges) |
 | *intercalatus* | **intercalo** | `L037071` | verbe 1re conj. tr. | forme (gaffiot) |
 | *intercalco* | **interculco** | `L037108` | verbe 1re conj. tr. | graphie (gaffiot), graphie (ls) |
+| *intercapio* | **intercipio** | `L037095` | verbe 3e mixte conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *intercise* | **intercise** | `L037096` | adverbe | doublon (ls) |
 | *intercisus* | **intercido** | `L037090` | verbe 3e conj. tr. | forme (gaffiot) |
 | *interclusus* | **intercludo** | `L037103` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *interdictus* | **interdico** | `L037122` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
+| *interdius* | **interdiu** | `L037131` | adverbe | graphie (ls) |
 | *interdixem* | **interdico** | `L037122` | verbe 3e conj. tr. | forme (gaffiot) |
 | *interduo* | **interdo** | `L037134` | verbe 1re conj. tr. | graphie (georges), graphie (ls) |
 | *interemo* | **interimo** | `L037208` | verbe 3e conj. tr. | graphie (georges), graphie (ls) |
@@ -1244,6 +1259,7 @@
 | *interfossus* | **interfodio** | `L037172` | verbe 3e mixte conj. tr. | forme (ls) |
 | *interfusus* | **interfusus** | `L037182` | participe adj. 1re cl. | doublon (ls) |
 | *interfuturus* | **intersum** | `L037423` | verbe irrég. intr. | forme (gaffiot), forme (ls) |
+| *intergannitus* | **intergarritus** | `L037187` | participe adj. 1re cl. | graphie (ls) |
 | *intergerinus* | **intergerivus** | `L037191` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *interiacio* | **interjacio** | `L037197` | verbe 3e mixte conj. tr. | graphie (georges) |
 | *intericio* | **interjacio** | `L037197` | verbe 3e mixte conj. tr. | graphie (georges) |
@@ -1268,6 +1284,7 @@
 | *internuncius* | **internuntius** | `L037306` | nom m. 2e décl. | graphie (ls) |
 | *internundinum* | **internundinium** | `L037301` | nom n. 2e décl. | graphie (ls) |
 | *internuntius* | **internuntius** | `L037306` | nom m. 2e décl. | doublon (ls) |
+| *intero* | **intro** | `L037571` | verbe 1re conj. tr. et intr. | graphie (gaffiot) |
 | *interpellatus* | **interpello** | `L037319` | verbe 1re conj. tr. | forme (gaffiot), forme (ls) |
 | *interpendium* | **interpondium** | `L037330` | nom n. 2e décl. | graphie (ls) |
 | *interpolatus* | **interpolo** | `L037329` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -1401,6 +1418,7 @@
 | *irciola* | **irtiola** | `L038146` | nom f. 1re décl. | graphie (gaffiot) |
 | *ircosus* | **hircosus** | `L032428` | adjectif 1re cl. | graphie (georges) |
 | *ircus* | **hircus** | `L032431` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *irenaceus* | **erinaceus** | `L025621` | nom m. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *irenarches* | **irenarcha** | `L037960` | nom m. 1re décl. | graphie (gaffiot) |
 | *Iresia* | **Irrhesia** | `L038077` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *iricius* | **ericius** | `L025607` | nom m. 2e décl. | graphie (georges) |
@@ -1438,6 +1456,7 @@
 | *ischas* | **ischias** | `L038179` | nom f. 3e décl. | graphie (gaffiot) |
 | *ischiasis* | **ischias** | `L038179` | nom f. 3e décl. | genre-nombre (georges), graphie (georges) |
 | *Iscia* | **Isacia** | `L038151` | nom propre f. 1re décl. | graphie (gaffiot) |
+| *iscurra* | **scurra** | `L063606` | nom m. 1re décl. | graphie (georges) |
 | *isdem* | **idem** | `L033420` | pronom | graphie (ls) |
 | *Isera* | **Isara** | `L038158` | nom propre m. 1re décl. | graphie (gaffiot) |
 | *isicia* | **insicia** | `L036645` | nom f. 1re décl. | graphie (ls) |
@@ -1449,6 +1468,7 @@
 | *Ismara* | **Ismarus** | `L038207` | nom propre m. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *Ismenos* | **Ismenus** | `L038213` | nom propre m. 2e décl. | graphie (georges) |
 | *isopleurus* | **isopleuros** | `L038223` | adjectif | graphie (georges) |
+| *isox* | **esox** | `L025806` | nom m. 3e décl. | graphie (gaffiot) |
 | *Israelita* | **Israelitae** | `L038230` | nom propre m. pl. 1re décl. | genre-nombre (georges) |
 | *Israhel* | **Israel** | `L038229` | nom propre m. 3e décl. | graphie (georges) |
 | *Issa* | **Issa** | `L038233` | nom propre f. 1re décl. | doublon (gaffiot) |
@@ -1467,11 +1487,14 @@
 | *Isthmos* | **Isthmus** | `L038258` | nom propre m. 2e décl. | graphie (georges) |
 | *isti* | **istic** | `L038260` | pronom | forme (gaffiot), forme (georges), forme (ls) |
 | *isticine* | **istic** | `L038260` | pronom | doublon (gaffiot) |
+| *istim* | **istinc** | `L038265` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *istimodi* | **istiusmodi** | `L038267` | verbe tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *istipendium* | **stipendium** | `L066872` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *isto* | **sto** | `L066911` | verbe 1re conj. intr. | genre-nombre (georges), graphie (georges) |
 | *Istri* | **Hister** | `L032485` | nom propre m. pl. 2e décl. | genre-nombre (ls), graphie (georges), graphie (ls) |
 | *Istria* | **Histria** | `L032499` | nom propre f. 1re décl. | graphie (georges), graphie (ls) |
 | *Istrici* | **Hister** | `L032484` | nom propre m. 2e décl. | graphie (georges) |
+| *Istricus* | **Histricus** | `L032503` | adjectif (nom propre) 1re cl. | graphie (ls) |
 | *Istrus* | **Histrus** | `L032511` | adjectif (nom propre) 1re cl. | graphie (georges), graphie (ls) |
 | *istuc* | **istic** | `L038260` | pronom | graphie (georges) |
 | *Isunisca* | **Isinisca** | `L038198` | nom propre f. 1re décl. | graphie (gaffiot) |
@@ -1528,7 +1551,7 @@
 | *Iuleus* | **Iuleus** | `L038461` | adjectif (nom propre) 1re cl. | doublon (ls) |
 | *juli* | **iulus** | `L038483` | nom m. 2e décl. | genre-nombre (gaffiot) |
 | *Iulianus* | **Juliani** | `L038464` | nom propre m. pl. 2e décl. | genre-nombre (georges) |
-| *julis* | **iulis** | `L038477` | nom f. 3e décl. | doublon (ls), graphie (ls) |
+| *julis* | **iulis** | `L038477` | nom f. 3e décl. | doublon (ls) |
 | *Jullus* | **Iulus** | `L038482` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *iulus* | **iulus** | `L038483` | nom m. 2e décl. | doublon (georges) |
 | *iumentus* | **jumentum** | `L038488` | nom n. 2e décl. | genre-nombre (georges) |

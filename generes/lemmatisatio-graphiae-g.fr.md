@@ -1,4 +1,4 @@
-343 renvois.
+355 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -7,7 +7,7 @@
 | *Gabe* | **Gaba** | `L029781` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
 | *Gaddir* | **Gadir** | `L029819` | adjectif (nom propre) | graphie (gaffiot), graphie (ls) |
 | *Gadis* | **Gades** | `L029818` | nom propre f. pl. 3e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
-| *Gaditanus* | **Gaditanus** | `L029823` | adjectif (nom propre) 1re cl. | doublon (georges) |
+| *Gaditanus* | **Gaditanus** | `L029822` | adjectif (nom propre) 1re cl. | doublon (georges), doublon (ls) |
 | *Gaetuli* | **Gaetulus** | `L029831` | nom propre m. 2e décl. | genre-nombre (ls) |
 | *Gagaude* | **Gangaude** | `L029990` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Gaioceli* | **Graiocelus** | `L030939` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
@@ -17,6 +17,7 @@
 | *galaxias* | **galaxias** | `L029858` | nom m. 1re décl. | doublon (ls) |
 | *galbeus* | **galbeum** | `L029868` | nom n. 2e décl. | genre-nombre (georges) |
 | *galbinatus* | **galbanatus** | `L029863` | adjectif 1re cl. | graphie (ls) |
+| *galbineus* | **galbinus** | `L029874` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *galbula* | **galgulus** | `L029902` | nom m. 2e décl. | doublon (ls) |
 | *galbus* | **calvus** | `L010879` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *galeiculum* | **galericulum** | `L029895` | nom n. 2e décl. | graphie (georges) |
@@ -27,19 +28,20 @@
 | *galion* | **galeopsis** | `L029890` | nom f. 3e décl. | graphie (georges) |
 | *Galla* | **Gallae** | `L029909` | adjectif (nom propre) | genre-nombre (georges) |
 | *Galla* | **Gallus** | `L029963` | nom propre m. 2e décl. | genre-nombre (georges), genre-nombre (ls) |
+| *Gallaeci* | **Callaicus** | `L010730` | adjectif (nom propre) 1re cl. | graphie (georges) |
 | *Gallaeci* | **Gallaecus** | `L029911` | nom propre m. pl. 2e décl. | graphie (georges) |
-| *Gallaeci* | **Gallaecus** | `L029912` | adjectif (nom propre) 1re cl. | graphie (georges) |
+| *Gallaecus* | **Callaicus** | `L010730` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *gallaica* | **callaica** | `L010728` | nom f. 1re décl. | graphie (gaffiot) |
-| *Gallaicus* | **Gallaecus** | `L029912` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (ls) |
+| *Gallaicus* | **Callaicus** | `L010730` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (ls) |
 | *Gallicia* | **Gallaecia** | `L029910` | nom propre f. 1re décl. | graphie (gaffiot) |
-| *galliciola* | **gallicula** | `L029931` | nom f. 1re décl. | graphie (georges) |
-| *gallicola* | **gallicula** | `L029931` | nom f. 1re décl. | graphie (georges) |
+| *gallicola* | **galliciola** | `L029928` | nom f. 1re décl. | graphie (georges) |
 | *Gallicus* | **Gallicus** | `L029932` | adjectif (nom propre) 1re cl. | doublon (gaffiot) |
 | *Gallicus* | **Gallicus** | `L029933` | adjectif (nom propre) 1re cl. | doublon (georges) |
 | *Galliiambus* | **galliambus** | `L029918` | nom m. 2e décl. | graphie (georges) |
 | *gallinacius* | **gallinaceus** | `L029939` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *gallinacius* | **gallinaceus** | `L029940` | nom m. 2e décl. | graphie (georges) |
 | *Gallograeci* | **Gallograecus** | `L029953` | nom propre m. pl. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
+| *galumma* | **calumma** | `L010867` | nom n. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *gammarus* | **cammarus** | `L010981` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *ganeum* | **ganea** | `L029984` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *Gangarides* | **Gangarida** | `L029989` | nom propre m. pl. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -49,8 +51,9 @@
 | *Garesci* | **Garresci** | `L030040` | nom propre m. | graphie (gaffiot) |
 | *Gargaridae* | **Gangarida** | `L029989` | nom propre m. pl. 1re décl. | graphie (georges) |
 | *gargaridae* | **Gangarida** | `L029989` | nom propre m. pl. 1re décl. | graphie (ls) |
-| *gargarisso* | **gargarizo** | `L030025` | verbe 1re conj. tr. et intr. | graphie (gaffiot) |
-| *gargarizatus* | **gargarizo** | `L030025` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
+| *gargarisso* | **gargaridio** | `L030019` | verbe 1re conj. | graphie (gaffiot), graphie (georges) |
+| *gargarizatus* | **gargaridio** | `L030019` | verbe 1re conj. | forme (gaffiot) |
+| *gargarizo* | **gargaridio** | `L030019` | verbe 1re conj. | graphie (gaffiot) |
 | *Gargaron* | **Gargara** | `L030017` | nom propre n. pl. 2e décl. | genre-nombre (gaffiot) |
 | *Gargarus* | **Gargara** | `L030017` | nom propre n. pl. 2e décl. | genre-nombre (georges) |
 | *Garoceli* | **Graiocelus** | `L030939` | nom propre m. pl. 2e décl. | graphie (georges), graphie (ls) |
@@ -188,11 +191,12 @@
 | *glittus* | **glutus** | `L030726` | participe adj. 1re cl. | graphie (gaffiot), graphie (georges) |
 | *glocido* | **glocio** | `L030660` | verbe 4e conj. intr. | graphie (gaffiot) |
 | *glomeratus* | **glomero** | `L030668` | verbe 1re conj. tr. | forme (gaffiot) |
+| *glorius* | **gloriosus** | `L030687` | adjectif 1re cl. | graphie (georges) |
 | *glosa* | **glossa** | `L030690` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *glosarium* | **glossarium** | `L030692` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *glosema* | **glossema** | `L030693` | nom n. 3e décl. | graphie (georges) |
 | *glossae* | **glossa** | `L030690` | nom f. 1re décl. | genre-nombre (ls) |
-| *glucidatus* | **glucidatum** | `L030700` | adjectif 1re cl. | graphie (georges) |
+| *glucidatus* | **clucidatus** | `L014660` | adjectif 1re cl. | forme (gaffiot), graphie (georges) |
 | *glutinatus* | **glutino** | `L030718` | verbe 1re conj. tr. | forme (gaffiot) |
 | *glutinum* | **gluten** | `L030708` | nom n. 3e décl. | graphie (georges) |
 | *glutio* | **glutio** | `L030721` | verbe 4e conj. tr. | doublon (ls) |
@@ -210,7 +214,7 @@
 | *gnaticidium* | **naticidium** | `L046009` | nom n. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *gnatus* | **natus** | `L046036` | participe adj. 1re cl. | graphie (gaffiot), graphie (ls) |
 | *gnatus* | **natus** | `L046037` | nom m. 2e décl. | graphie (gaffiot) |
-| *gnave* | **nave** | `L046062` | adverbe | graphie (gaffiot) |
+| *gnave* | **nave** | `L046062` | adverbe | graphie (gaffiot), graphie (ls) |
 | *gnauitas* | **navitas** | `L046093` | nom f. 3e décl. | graphie (ls) |
 | *gnavitas* | **navitas** | `L046093` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *gnaviter* | **navitas** | `L046093` | nom f. 3e décl. | graphie (georges) |
@@ -226,8 +230,10 @@
 | *gnixus* | **nixus** | `L046871` | participe adj. | graphie (ls) |
 | *gnobilis* | **nobilis** | `L046878` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *gnobilis* | **nobilis** | `L046879` | nom m. 3e décl. | graphie (gaffiot) |
+| *gnomonica* | **gnomonice** | `L030772` | nom f. 1re décl. | graphie (gaffiot) |
 | *gnosco* | **nosco** | `L047088` | verbe 3e conj. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Gnossias* | **Gnosias** | `L030777` | adjectif (nom propre) 2e cl. | graphie (gaffiot) |
+| *Gnossius* | **Gnosius** | `L030780` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *Gnossos* | **Gnosus** | `L030786` | nom propre f. 2e décl. | graphie (gaffiot) |
 | *Gnossus* | **Gnosus** | `L030786` | nom propre f. 2e décl. | graphie (georges) |
 | *gnossus* | **Gnosus** | `L030786` | nom propre f. 2e décl. | graphie (ls) |
@@ -276,6 +282,8 @@
 | *Grai* | **Graii** | `L030938` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *gralator* | **grallator** | `L030944` | nom m. 3e décl. | graphie (georges) |
 | *grammatica* | **grammatica** | `L030955` | nom f. 1re décl. | doublon (gaffiot), doublon (georges), doublon (ls) |
+| *grammatice* | **grammatica** | `L030955` | nom f. 1re décl. | graphie (gaffiot) |
+| *grammaticus* | **grammatica** | `L030955` | nom f. 1re décl. | graphie (georges) |
 | *grammonsus* | **gramiosus** | `L030950` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *grammosus* | **gramiosus** | `L030950` | adjectif 1re cl. | graphie (georges) |
 | *grampius* | **Graupius** | `L031103` | nom propre m. | graphie (ls) |
@@ -307,6 +315,7 @@
 | *gressus* | **gradior** | `L030899` | verbe dép. 3e mixte conj. intr. | forme (gaffiot), forme (ls) |
 | *grillus* | **gryllus** | `L031175` | nom m. 2e décl. | graphie (georges), graphie (ls) |
 | *grocio* | **crocio** | `L018842` | verbe 4e conj. intr. | graphie (gaffiot), graphie (georges) |
+| *gruis* | **grus** | `L031169` | nom f. 3e décl. | graphie (ls) |
 | *gruma* | **groma** | `L031131` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *grumaticus* | **gromaticus** | `L031135` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
 | *grummus* | **grumus** | `L031162` | nom m. 2e décl. | graphie (georges) |
@@ -320,15 +329,18 @@
 | *gubernaclum* | **gubernaculum** | `L031182` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *gubernatus* | **guberno** | `L031190` | verbe 1re conj. tr. | forme (gaffiot) |
 | *gubernus* | **gubernius** | `L031189` | nom m. 2e décl. | graphie (georges) |
+| *gullioca* | **galliciola** | `L029928` | nom f. 1re décl. | forme (gaffiot), forme (georges) |
 | *Gulusa* | **Gulussa** | `L031203` | nom propre m. 1re décl. | graphie (ls) |
 | *guminasium* | **gymnasium** | `L031265` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
+| *guminasticus* | **gymnasticus** | `L031266` | adjectif 1re cl. | graphie (gaffiot) |
 | *gumma* | **cumma** | `L019199` | nom n. | graphie (georges) |
-| *gumminosus* | **cumminosus** | `L019204` | adjectif 1re cl. | graphie (georges) |
-| *gummis* | **cummi** | `L019202` | nom n. indécl. | graphie (gaffiot) |
+| *gumminosus* | **gummosus** | `L031215` | adjectif 1re cl. | graphie (georges) |
+| *gummis* | **gummi** | `L031210` | nom n. indécl. | graphie (gaffiot) |
 | *gumnasium* | **gymnasium** | `L031265` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *gunaeceum* | **gynaeceum** | `L031271` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *gupsarius* | **gypsarius** | `L031279` | adjectif 1re cl. | graphie (georges) |
 | *gupsum* | **gypsum** | `L031285` | nom n. 2e décl. | graphie (gaffiot) |
+| *gurgulio* | **curculio** | `L019335` | nom m. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *gurus* | **gyrus** | `L031295` | nom m. 2e décl. | graphie (georges) |
 | *gustatus* | **gusto** | `L031240` | verbe 1re conj. tr. | forme (gaffiot) |
 | *gustum* | **gustus** | `L031242` | nom m. 4e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |

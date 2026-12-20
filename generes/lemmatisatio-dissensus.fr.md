@@ -599,7 +599,7 @@
 | *multis* | NOUN | 4 | *multi* | *multa* |  |  |  |  | **multi** `L045201` (LX-4) |
 | *nubila* | NOUN | 4 | *nubilum* | *nubila* |  |  |  |  | **nubila** `L047265` (LX-4) |
 | *obediat* | VERB | 4 |  |  |  | *obedio* |  | *oboedio* | **oboedio** `L047822` (LX-4) |
-| *ocius* | ADV | 4 | *ociter* | *ocior* |  |  |  |  | **ocius** `L048286` (LA-4) |
+| *ocius* | ADV | 4 | *ociter* | *ocior* |  |  |  |  | **ociter** `L048288` (LA-4) |
 | *pascendi* | VERB | 4 |  |  | *pascor* |  | *pasco* |  | **pasco** `L051019` (LX-4) |
 | *passis* | VERB | 4 |  | *patior* | *pando* | *patior* |  |  | **patior** `L051182` (LX-4) |
 | *periculosum* | ADJ | 4 |  | *periculosus* | *pericolosus* | *periculosus* |  |  | **periculosus** `L052373` (LX-4) |
@@ -622,7 +622,7 @@
 | *temptauit* | VERB | 4 | *tento* |  | *tempto* |  |  | *tempto* | **tento** `L070210` (LX-4) |
 | *terrestria* | ADJ | 4 |  |  | *terrestris* | *terrestris* |  | *terrester* | **terrestris** `L070379` (LX-4) |
 | *tiberi* | PROPN | 4 |  |  | *tiberius* |  |  | *tiberis* | **Tiberius** `L071234` (LX-4) |
-| *trabibus* | NOUN | 4 | *trabs* |  | *trabes* |  |  |  | **trabes** `L071836` (LX-4) |
+| *trabibus* | NOUN | 4 | *trabs* |  | *trabes* |  |  |  | **trabs** `L071839` (LX-4) |
 | *ualle* | NOUN | 4 |  |  | *ualles* |  |  | *uallis* | **valles** `L073524` (LX-4) |
 | *ueris* | NOUN | 4 | *uerum* |  |  | *uerus* | *uir* |  | **verum** `L074421` (LX-4) |
 | *ulterius* | ADJ | 4 | *ulterior* |  |  | *ultimus* |  | *ulterior* | **ulterior** `L075393` (LJ-3) |

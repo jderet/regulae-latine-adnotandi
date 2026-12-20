@@ -1,4 +1,4 @@
-137 lemmes.
+127 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -8,8 +8,6 @@
 | **Gabinianus** | 2 | `L029806` | PROPN | nom propre m. 2e décl. | Gabīniānus, ī, m. | rhéteur gaulois |
 | **Gabinius** | 1 | `L029807` | PROPN | nom propre m. 2e décl. | Gabīnius, iī, m. | Gabinius, nom d'une famille romaine |
 | **Gabinius** | 2 | `L029808` | ADJ | adjectif (nom propre) 1re cl. | Gabīnius, a, um | gabinien ; de Gabinius |
-| **Gaditanus** | 1 | `L029822` | ADJ | adjectif (nom propre) 1re cl. | Gādītānus, a, um | de Gadès (Cadix) |
-| **Gaditanus** | 2 | `L029823` | ADJ | adjectif (nom propre) 1re cl. | Gādītānus, ī | l'homme de Gadès (L. Cornelius Balbus) |
 | **Gaetulicus** | 1 | `L029829` | ADJ | adjectif (nom propre) 1re cl. | Gaetūlicus, a, um | gétule ; de Gétulie |
 | **Gaetulicus** | 2 | `L029830` | PROPN | nom propre m. 2e décl. | Gaetūlicus, ī, m. | Gétulique, surnom de Cossus Lentulus |
 | **Gaetulus** | 1 | `L029831` | PROPN | nom propre m. 2e décl. | Gaetūlus, ī, m. | les Gétules |
@@ -22,12 +20,8 @@
 | **galbina** | 2 | `L029872` | NOUN | nom n. pl. 2e décl. | galbina, ōrum, n. | vêtements vert pâle |
 | **galeritus** | 1 | `L029897` | ADJ | adjectif 1re cl. | galērītus, a, um | coiffé d'un bonnet ; huppé |
 | **galeritus** | 2 | `L029898` | NOUN | nom m. 2e décl. | galeritus, ī, m. | alouette huppée |
-| **Gallaecus** | 1 | `L029911` | PROPN | nom propre m. pl. 2e décl. | Gallaecus, ī, m. | les Gallèques, peuple d'Hispanie |
-| **Gallaecus** | 2 | `L029912` | ADJ | adjectif (nom propre) 1re cl. | Gallaecus, a, um | des Gallèques |
 | **galliambus** | 1 | `L029918` | NOUN | nom m. 2e décl. | galliambus, ī, m. | galliambe, chant des prêtres de Cybèle |
 | **galliambus** | 2 | `L076714` | ADJ | adjectif 1re cl. | galliambus, a, um | galliambique |
-| **gallicula** | 1 | `L029930` | NOUN | nom f. 1re décl. | gallicula, ae, f. | petite chaussure gauloise ; galoche |
-| **gallicula** | 2 | `L029931` | NOUN | nom f. 1re décl. | gallicula | brou de la noix verte |
 | **Gallicus** | 1 | `L029932` | ADJ | adjectif (nom propre) 1re cl. | Gallicus, a, um | gaulois |
 | **Gallicus** | 2 | `L029933` | ADJ | adjectif (nom propre) 1re cl. | Gallicus, a, um | phrygien ; des prêtres d'Isis |
 | **gallinaceus** | 1 | `L029939` | ADJ | adjectif 1re cl. | gallīnāceus, a, um | de volaille |
@@ -121,8 +115,6 @@
 | **Graius** | 2 | `L030942` | ADJ | adjectif (nom propre) 1re cl. | Grāius, a, um | grec |
 | **gramma** | 1 | `L030951` | NOUN | nom f. 1re décl. | gramma, ae, f. | ligne ; lettre |
 | **gramma** | 2 | `L030952` | NOUN | nom n. 3e décl. | gramma, atis, n. | gramme (poids de deux oboles) ; scrupule |
-| **grammatice** | 1 | `L030959` | NOUN | nom f. 1re décl. | grammatice, ēs, f. | grammaire |
-| **grammatice** | 2 | `L030960` | ADV | adverbe | grammatice | grammaticalement |
 | **grammaticus** | 1 | `L030962` | ADJ | adjectif 1re cl. | grammaticus, a, um | grammatical |
 | **grammaticus** | 2 | `L030963` | NOUN | nom m. 2e décl. | grammaticus, ī, m. | grammairien ; philologue |
 | **granatus** | 1 | `L030976` | ADJ | adjectif 1re cl. | grānātus, a, um | à nombreux pépins ; grenade |
@@ -137,5 +129,3 @@
 | **gratus** | 2 | `L031070` | NOUN | nom m. 2e décl. | grātus, ī, m. | favori |
 | **grossus** | 1 | `L031148` | NOUN | nom m. et f. 2e décl. | grossus, ī, m. | figue verte |
 | **grossus** | 2 | `L031149` | ADJ | adjectif 1re cl. | grossus, a, um | épais ; grossier |
-| **gurgulio** | 1 | `L031227` | NOUN | nom m. 3e décl. | gurgulio, ōnis, m. | gosier ; trachée |
-| **gurgulio** | 2 | `L031228` | NOUN | nom m. 3e décl. | gurgulio, ōnis | charançon (= curculio) |

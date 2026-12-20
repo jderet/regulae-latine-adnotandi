@@ -1,4 +1,4 @@
-788 entrées.
+787 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -238,7 +238,6 @@
 | **enervis** | ADJ | `L025015` | 1 |  |  |  |  |  | eneruis 1 |
 | **enervo** | VERB | `L025017` | 1 |  |  | enervo 1 |  |  |  |
 | **Eneti** | NOUN | `L025020` | 8 |  |  | Veneti 8 |  |  |  |
-| **enigma** | NOUN | `L025036` | 1 |  |  | enigma 1 |  |  |  |
 | **enim** | ADV | `L025037` | 1072 |  |  | enim 1072 |  |  |  |
 | **enim** | CCONJ | `L025037` | 1 |  |  | enim 1 |  |  |  |
 | **enim** | PART | `L025037` | 3201 | enim 18 | enim 29 |  | enim 3019 | enim 6 | enim 129 |

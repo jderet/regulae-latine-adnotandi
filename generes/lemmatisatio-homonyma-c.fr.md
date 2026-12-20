@@ -1,4 +1,4 @@
-674 lemmes.
+666 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -62,7 +62,6 @@
 | **camerarius** | 2 | `L010946` | NOUN | nom m. 2e décl. | camerārius, iī, m. | chambellan |
 | **Camerinus** | 1 | `L010953` | ADJ | adjectif (nom propre) 1re cl. | Camerīnus, a, um | de Camérinum ; habitants de Caméria |
 | **Camerinus** | 2 | `L010954` | PROPN | nom propre m. 2e décl. | Camerīnus, ī, m. | Camerinus, surnom des Sulpicius |
-| **Camerinus** | 3 | `L010955` | ADJ | adjectif (nom propre) 1re cl. | Camerīnus | de Camérinum |
 | **camillum** | 1 | `L010967` | NOUN | nom n. 2e décl. | camillum, ī, n. | coffre ; corbeille (= cumera) |
 | **camillum** | 2 | `L010968` | NOUN | nom n. 2e décl. | camillum, ī, n. | casier (en architecture) |
 | **campus** | 1 | `L011027` | NOUN | nom m. 2e décl. | campus, ī, m. | plaine ; champ ; espace libre |
@@ -285,8 +284,6 @@
 | **Coa** | 2 | `L014748` | PROPN | nom propre n. pl. 2e décl. | Cōa, ōrum, n. | étoffes de Cos |
 | **coactus** | 1 | `L014769` | NOUN | nom m. 4e décl. | coactus, ūs, m. | contrainte |
 | **coactus** | 2 | `L014770` | ADJ | participe adj. 1re cl. | coactus, a, um | forcé ; contraint |
-| **coaxo** | 1 | `L014851` | VERB | verbe 1re conj. intr. | coaxō, āre | planchéier |
-| **coaxo** | 2 | `L014852` | VERB | verbe 1re conj. intr. | coaxō, āre | coasser |
 | **cochlearis** | 1 | `L014880` | ADJ | adjectif 2e cl. | cochleāris | de cuiller |
 | **cochlearis** | 2 | `L014881` | NOUN | nom m. 3e décl. | cochleāris, is, m. | cuiller |
 | **cocula** | 1 | `L014919` | NOUN | nom f. 1re décl. | cocula, ae, f. | cuisinière |
@@ -583,8 +580,6 @@
 | **correctus** | 2 | `L018234` | NOUN | nom m. 2e décl. | correctus, ī, m. | personne amendée |
 | **corruptus** | 1 | `L018294` | ADJ | participe adj. 1re cl. | corruptus, a, um | gâté ; corrompu |
 | **corruptus** | 2 | `L018295` | ADJ | adjectif 1re cl. | corruptus | saisi (= correptus) |
-| **corus** | 1 | `L018331` | NOUN | nom m. 2e décl. | corus | danse ; chœur (= chorus) |
-| **corus** | 2 | `L018332` | NOUN | nom m. 2e décl. | corus, ī, m. | cor (mesure hébraïque) |
 | **coruscus** | 1 | `L018340` | ADJ | adjectif 1re cl. | coruscus, a, um | étincelant ; vibrant |
 | **coruscus** | 2 | `L018341` | NOUN | nom m. 2e décl. | coruscus, ī, m. | éclair |
 | **Corycius** | 1 | `L018350` | ADJ | adjectif (nom propre) 1re cl. | Cōrycius, a, um | corycien (de l'antre du Parnasse) |
@@ -640,7 +635,6 @@
 | **cumque** | 2 | `L019211` | — |  | cumque | et quand (= et cum) |
 | **cupa** | 1 | `L019273` | NOUN | nom f. 1re décl. | cūpa, ae, f. | cuve ; tonneau ; baquet |
 | **cupa** | 2 | `L019274` | NOUN | nom f. 1re décl. | cūpa, ae, f. | manche de la meule d'un pressoir à huile |
-| **cupa** | 3 | `L019275` | NOUN | nom f. 1re décl. | cūpa | cabaretière (= copa) |
 | **cuppedia** | 1 | `L019298` | NOUN | nom f. 1re décl. | cuppēdia, ae, f. | goût des friandises |
 | **cuppedia** | 2 | `L019299` | NOUN | nom n. pl. 2e décl. | cuppēdia, ōrum, n. | friandises ; mets délicats |
 | **cuppedinarius** | 1 | `L019300` | ADJ | adjectif 1re cl. | cuppēdinārius, a, um | de friandises |
@@ -668,8 +662,6 @@
 | **Cynicus** | 2 | `L019612` | ADJ | adjectif (nom propre) 1re cl. | Cynicus, a, um | cynique |
 | **Cynthius** | 1 | `L019646` | ADJ | adjectif (nom propre) 1re cl. | Cynthius, a, um | du Cynthe |
 | **Cynthius** | 2 | `L019647` | PROPN | nom propre m. 2e décl. | Cynthius, ii, m. | Apollon |
-| **Cyprius** | 1 | `L019676` | ADJ | adjectif (nom propre) 1re cl. | Cyprius, a, um | chypriote ; de cuivre |
-| **Cyprius** | 2 | `L019677` | ADJ | adjectif (nom propre) 1re cl. | Cyprius, a, um | de cuivre |
 | **cyprus** | 1 | `L019680` | NOUN | nom f. 2e décl. | cȳprus | henné (arbre de Chypre et d'Égypte) |
 | **cyprus** | 2 | `L019681` | ADJ | adjectif 1re cl. | cȳprus | bon (mot sabin) |
 | **Cypsela** | 1 | `L019682` | PROPN | nom propre n. pl. 2e décl. | Cypsela, ōrum, n. | Cypséla, ville de Thrace |

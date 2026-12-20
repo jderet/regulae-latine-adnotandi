@@ -1,4 +1,4 @@
-1934 renvois.
+1966 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -43,6 +43,8 @@
 | *pager* | **phager** | `L053409` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *pagino* | **paginatus** | `L050079` | adjectif 1re cl. | forme (gaffiot) |
 | *pago* | **pango** | `L050425` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *pagrus* | **phager** | `L053409` | nom m. 2e décl. | graphie (ls) |
+| *pagur* | **phager** | `L053409` | nom m. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *Pagus* | **pagus** | `L050087` | nom m. 2e décl. | doublon (gaffiot) |
 | *pala* | **pala** | `L050088` | nom f. 1re décl. | doublon (gaffiot) |
 | *palacurna* | **palacrana** | `L050091` | nom f. 1re décl. | graphie (georges), graphie (ls) |
@@ -50,8 +52,8 @@
 | *Palaeopharsalus* | **Palaepharsalus** | `L050099` | nom propre f. 2e décl. | graphie (georges) |
 | *Palaephatus* | **Palaephatius** | `L050100` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *Palaestine* | **Palaestina** | `L050110` | nom propre f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
-| *Palaestinus* | **Palestinus** | `L050171` | adjectif (nom propre) 1re cl. | graphie (georges) |
 | *palaestricos* | **palaestricus** | `L050119` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *palancarius* | **phalangarius** | `L053421` | nom m. 2e décl. | graphie (gaffiot) |
 | *palanga* | **phalangae** | `L053420` | nom f. pl. 1re décl. | graphie (georges) |
 | *palangae* | **phalangae** | `L053420` | nom f. pl. 1re décl. | graphie (ls) |
 | *palangarius* | **phalangarius** | `L053421` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -62,6 +64,7 @@
 | *palerae* | **phalerae** | `L053442` | nom f. pl. 1re décl. | graphie (georges) |
 | *Paleste* | **Palaeste** | `L050108` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *palestina* | **Palaestina** | `L050110` | nom propre f. 1re décl. | graphie (ls) |
+| *Palestinus* | **Palaestinus** | `L050115` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (ls) |
 | *palestrita* | **palaestrita** | `L050122` | nom m. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Palici* | **Palici** | `L050177` | nom propre m. pl. 2e décl. | doublon (ls) |
 | *Palikanus* | **Palicanus** | `L050176` | nom propre m. 2e décl. | graphie (ls) |
@@ -156,7 +159,7 @@
 | *Paphlagones* | **Paphlago** | `L050551` | nom propre m. 3e décl. | genre-nombre (gaffiot) |
 | *Paphus* | **Paphos** | `L050554` | nom propre f. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Papia* | **Papius** | `L050570` | nom propre m. 2e décl. | genre-nombre (gaffiot) |
-| *Papia lex* | **Papius** | `L050571` | adjectif (nom propre) 1re cl. | genre-nombre (ls), graphie (ls) |
+| *Papia lex* | **Papius** | `L050571` | adjectif (nom propre) 1re cl. | genre-nombre (ls) |
 | *Papiria* | **Papirius** | `L050569` | adjectif (nom propre) 1re cl. | genre-nombre (gaffiot) |
 | *Papisius* | **Papirius** | `L050568` | nom propre m. 2e décl. | graphie (ls) |
 | *papo* | **pappo** | `L050572` | verbe 1re conj. tr. | graphie (ls) |
@@ -232,6 +235,7 @@
 | *parreo* | **pareo** | `L050758` | verbe 2e conj. intr. | graphie (ls) |
 | *Parrhasie* | **Parrhasia** | `L050866` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
 | *parricidalis* | **parricidialis** | `L050875` | adjectif 2e cl. | graphie (ls) |
+| *parricidaliter* | **parricidialiter** | `L050876` | adverbe | graphie (gaffiot), graphie (georges) |
 | *parrus* | **parus** | `L051000` | nom m. 2e décl. | genre-nombre (georges) |
 | *parsimonium* | **parsimonia** | `L050881` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *parsis* | **parco** | `L050716` | verbe 3e conj. tr. et intr. | forme (gaffiot) |
@@ -256,11 +260,13 @@
 | *parvi* | **parvum** | `L051005` | nom n. 2e décl. | genre-nombre (gaffiot) |
 | *parvipensio* | **parvipendentia** | `L050992` | nom f. 1re décl. | graphie (gaffiot) |
 | *parvissimus* | **parvior** | `L050991` | adjectif 2e cl. | graphie (gaffiot) |
+| *parum* | **minime** | `L044231` | adverbe | graphie (ls) |
 | *parvo* | **parvum** | `L051005` | nom n. 2e décl. | forme (gaffiot) |
 | *parvolus* | **parvulus** | `L051003` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *parvolus* | **parvulus** | `L051004` | nom m. 2e décl. | graphie (georges) |
 | *Parus* | **Paros** | `L050857` | nom propre f. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Parus* | **Parthinus** | `L050920` | nom propre m. 2e décl. | graphie (georges) |
+| *parvus* | **minimus** | `L044236` | adjectif 1re cl. | graphie (ls) |
 | *parypate* | **parhypate** | `L050765` | nom f. 1re décl. | graphie (georges) |
 | *Paschasius* | **Paschasia** | `L051017` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
 | *pascor* | **pasco** | `L051019` | verbe 3e conj. tr. et intr. | forme (gaffiot), forme (georges), forme (ls) |
@@ -269,7 +275,7 @@
 | *Pasiphaa* | **Pasiphae** | `L051028` | nom propre f. 1re décl. | genre-nombre (georges) |
 | *Pasirae* | **Parirae** | `L050800` | nom propre m. pl. 1re décl. | graphie (gaffiot) |
 | *Pasithee* | **Pasithea** | `L051033` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
-| *passar* | **passer** | `L051043` | nom m. 3e décl. | graphie (georges) |
+| *passar* | **passer** | `L051043` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *passararius* | **passarius** | `L051039` | adjectif 1re cl. | graphie (georges) |
 | *Passarinus* | **Passerinus** | `L051047` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *Passaro* | **Passaron** | `L051040` | nom propre f. 3e décl. | graphie (gaffiot) |
@@ -336,13 +342,14 @@
 | *Paulo* | **Paulon** | `L051299` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *paumentum* | **pavimentum** | `L051285` | nom n. 2e décl. | graphie (georges) |
 | *pavos* | **Pavor** | `L051313` | nom propre m. 3e décl. | genre-nombre (georges) |
-| *pavos* | **pavor** | `L051314` | nom m. 3e décl. | genre-nombre (georges) |
+| *pavos* | **pavor** | `L051314` | nom m. 3e décl. | genre-nombre (georges), graphie (gaffiot) |
 | *paupera* | **pauperus** | `L051328` | adjectif 1re cl. | genre-nombre (gaffiot) |
 | *pauperatus* | **paupero** | `L051324` | verbe 1re conj. tr. | forme (gaffiot) |
 | *pausatus* | **pausatus** | `L051338` | participe adj. 1re cl. | doublon (ls) |
 | *pausia* | **pausea** | `L051339` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *pausillatim* | **pauxillatim** | `L051354` | adverbe | graphie (gaffiot) |
 | *pausillisper* | **pauxillisper** | `L051355` | adverbe | graphie (gaffiot), graphie (georges) |
+| *pausillulum* | **pauxillulum** | `L051358` | nom n. 2e décl. | graphie (gaffiot) |
 | *pausillulus* | **pauxillulus** | `L051360` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *pausillus* | **pauxillus** | `L051363` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *pausper* | **pauxillisper** | `L051355` | adverbe | graphie (gaffiot) |
@@ -355,6 +362,7 @@
 | *pecuda* | **pecu** | `L051407` | nom n. | forme (ls) |
 | *peculiatus* | **peculiatus** | `L051429` | participe adj. 1re cl. | doublon (ls) |
 | *Pecunia* | **pecunia** | `L051435` | nom f. 1re décl. | doublon (gaffiot) |
+| *pedale* | **pedale** | `L051450` | nom n. 3e décl. | doublon (georges) |
 | *pedamentum* | **pedamen** | `L051458` | nom n. 2e décl. | doublon (georges), graphie (gaffiot) |
 | *Pedanus* | **Pedani** | `L051460` | nom propre m. pl. 2e décl. | genre-nombre (georges) |
 | *pedatus* | **pedo** | `L051507` | verbe 1re conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
@@ -411,6 +419,7 @@
 | *pellates* | **pilates** | `L054133` | nom m. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *Pelle* | **Pella** | `L051601` | nom propre f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *pellecebra* | **perlecebra** | `L052503` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
+| *pellecebrae* | **perlecebra** | `L052503` | nom f. 1re décl. | forme (ls) |
 | *pellectus* | **pellicio** | `L051625` | verbe 3e mixte conj. tr. | forme (gaffiot), forme (ls) |
 | *pellectus* | **perlectus** | `L052504` | participe adj. 1re cl. | graphie (gaffiot) |
 | *pellectus* | **perlego** | `L052505` | verbe 3e conj. tr. | forme (gaffiot) |
@@ -447,6 +456,7 @@
 | *Penelopa* | **Penelope** | `L051709` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
 | *Penelopaeus* | **Penelopeus** | `L051711` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *Peneos* | **Peneus** | `L051731` | nom propre m. 2e décl. | graphie (gaffiot), graphie (georges) |
+| *penetrale* | **penetral** | `L051722` | nom n. 3e décl. | graphie (georges) |
 | *penetralium* | **penetralis** | `L051725` | adjectif 2e cl. | forme (georges) |
 | *penetratus* | **penetro** | `L051730` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
 | *penicillus* | **penicillum** | `L051733` | nom n. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
@@ -497,6 +507,7 @@
 | *percolapo* | **percolopo** | `L051998` | verbe 1re conj. tr. | graphie (georges) |
 | *percolatus* | **percolo** | `L051997` | verbe 3e conj. tr. | forme (gaffiot) |
 | *percontatus* | **percontor** | `L052012` | verbe dép. 1re conj. tr. et intr. | forme (gaffiot) |
+| *percontor* | **perconto** | `L052010` | verbe 1re conj. tr. et intr. | graphie (ls) |
 | *percontor* | **percontor** | `L052012` | verbe dép. 1re conj. tr. et intr. | doublon (ls) |
 | *percrebresco* | **percrebesco** | `L052021` | verbe 3e conj. intr. | graphie (ls) |
 | *percucurri* | **percurro** | `L052039` | verbe 3e conj. tr. et intr. | forme (gaffiot) |
@@ -504,7 +515,7 @@
 | *percultus* | **percolo** | `L051997` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *percunctatio* | **percontatio** | `L052004` | nom f. 3e décl. | graphie (georges), graphie (ls) |
 | *percunctator* | **percontator** | `L052007` | nom m. 3e décl. | graphie (ls) |
-| *percuncto* | **perconto** | `L052010` | verbe 1re conj. tr. et intr. | graphie (georges), graphie (ls) |
+| *percuncto* | **perconto** | `L052010` | verbe 1re conj. tr. et intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *percunctor* | **percontor** | `L052012` | verbe dép. 1re conj. tr. et intr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *percuntor* | **percontor** | `L052012` | verbe dép. 1re conj. tr. et intr. | graphie (georges) |
 | *percuratus* | **percuro** | `L052038` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -577,6 +588,7 @@
 | *perio* | **pereo** | `L052171` | verbe irrég. intr. | genre-nombre (georges), graphie (georges) |
 | *perior* | **peritus** | `L052481` | adjectif 1re cl. | forme (gaffiot), forme (georges), forme (ls) |
 | *peripleumonia* | **peripneumonia** | `L052448` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
+| *peripleumoniacus* | **peripneumoniacus** | `L052449` | adjectif | graphie (georges) |
 | *peripleumonicus* | **peripneumonicus** | `L052450` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *perisse* | **pereo** | `L052171` | verbe irrég. intr. | forme (gaffiot) |
 | *peristereos* | **peristereon** | `L052467` | nom m. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
@@ -589,9 +601,12 @@
 | *perlapsus* | **perlabor** | `L052492` | verbe dép. 3e conj. intr. | forme (gaffiot), forme (ls) |
 | *perlatus* | **perfero** | `L052213` | verbe irrég. tr. | forme (gaffiot), forme (ls) |
 | *perlectio* | **pellectio** | `L051611` | nom f. 3e décl. | graphie (georges), graphie (ls) |
+| *perlibet* | **perlibens** | `L052510` | participe adj. 2e cl. | graphie (ls) |
+| *perlibet* | **perlibenter** | `L052511` | adverbe | graphie (ls) |
 | *perlicio* | **pellicio** | `L051625` | verbe 3e mixte conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *perligo* | **perlego** | `L052505` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges) |
 | *perliteratus* | **perlitteratus** | `L052524` | adjectif 1re cl. | graphie (ls) |
+| *perlubens* | **perlibens** | `L052510` | participe adj. 2e cl. | graphie (gaffiot) |
 | *perlubet* | **perlibet** | `L052514` | verbe 2e conj. impers. | graphie (gaffiot), graphie (ls) |
 | *perluciditas* | **pelluciditas** | `L051645` | nom f. 3e décl. | graphie (ls) |
 | *perlucidulus* | **pellucidulus** | `L051646` | adjectif 1re cl. | graphie (ls) |
@@ -601,11 +616,11 @@
 | *permeatus* | **permeo** | `L052573` | verbe 1re conj. tr. | forme (gaffiot) |
 | *permensus* | **permetior** | `L052578` | verbe dép. 4e conj. tr. | doublon (gaffiot), forme (ls) |
 | *permicies* | **pernicies** | `L052644` | nom f. 5e décl. | graphie (ls) |
+| *permisceo* | **permixtus** | `L052602` | participe adj. 1re cl. | graphie (ls) |
 | *permissus* | **permissus** | `L052593` | participe adj. 1re cl. | doublon (ls) |
 | *permistio* | **permixtio** | `L052601` | nom f. 3e décl. | graphie (georges), graphie (ls) |
 | *permistus* | **permixtus** | `L052602` | participe adj. 1re cl. | graphie (ls) |
 | *permities* | **pernicies** | `L052644` | nom f. 5e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *permixtus* | **permistus** | `L052594` | participe adj. 1re cl. | graphie (ls) |
 | *permixtus* | **permixtus** | `L052602` | participe adj. 1re cl. | doublon (ls) |
 | *permoestus* | **permaestus** | `L052544` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *permotus* | **permoveo** | `L052616` | verbe 2e conj. tr. | forme (gaffiot), forme (ls) |
@@ -641,6 +656,7 @@
 | *perpurigatus* | **perpurgo** | `L052808` | verbe 1re conj. tr. | forme (ls) |
 | *perpurigo* | **perpurgo** | `L052808` | verbe 1re conj. tr. | graphie (ls) |
 | *perquisitus* | **perquiro** | `L052817` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
+| *perramus* | **peramus** | `L051903` | nom f. | graphie (gaffiot) |
 | *Perranthis* | **Perranthes** | `L052823` | nom propre m. 3e décl. | genre-nombre (gaffiot) |
 | *Perre* | **Perra** | `L052821` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
 | *perrectus* | **pergo** | `L052326` | verbe 3e conj. tr. et intr. | forme (gaffiot), forme (ls) |
@@ -663,6 +679,7 @@
 | *Persi* | **Persa** | `L052844` | nom propre m. 1re décl. | forme (gaffiot) |
 | *Persi* | **Perses** | `L052907` | nom propre m. 1re décl. | forme (gaffiot) |
 | *Persia* | **Persis** | `L052944` | nom propre f. 3e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
+| *persideo* | **persedeo** | `L052885` | verbe 2e conj. intr. | graphie (gaffiot), graphie (ls) |
 | *persolata* | **personata** | `L052961` | nom f. 1re décl. | graphie (gaffiot) |
 | *persollata* | **persolata** | `L052948` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *persolutus* | **persolvo** | `L052952` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
@@ -774,8 +791,7 @@
 | *Phaenagore* | **Phaenagora** | `L053388` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
 | *phaenion* | **phrenion** | `L053912` | nom n. 2e décl. | graphie (ls) |
 | *Phago* | **phago** | `L053411` | nom m. 3e décl. | doublon (gaffiot) |
-| *phagrus* | **pagrus** | `L050084` | nom m. 2e décl. | graphie (gaffiot), graphie (ls) |
-| *phagrus* | **phager** | `L053409` | nom m. 2e décl. | doublon (gaffiot), forme (ls) |
+| *phagrus* | **phager** | `L053409` | nom m. 2e décl. | doublon (gaffiot), forme (ls), graphie (gaffiot), graphie (ls) |
 | *phala* | **fala** | `L027668` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *phalae* | **falae** | `L027671` | nom f. pl. 1re décl. | graphie (gaffiot) |
 | *phalaecion* | **phalaecium** | `L053418` | nom n. 2e décl. | graphie (gaffiot) |
@@ -820,7 +836,7 @@
 | *pheretrum* | **feretrum** | `L028151` | nom n. 2e décl. | graphie (gaffiot) |
 | *phi* | **phy** | `L053966` | interjection | graphie (gaffiot) |
 | *Phiae* | **Phileae** | `L053637` | nom propre f. pl. 1re décl. | graphie (gaffiot) |
-| *phiditia* | **philitia** | `L053683` | nom n. pl. 2e décl. | graphie (ls) |
+| *phiditia* | **philitia** | `L053683` | nom n. pl. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *Philacaei* | **Phylace** | `L053976` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *philacterium* | **phylacterium** | `L053982` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *philanthropium* | **philanthropia** | `L053631` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (ls) |
@@ -841,6 +857,7 @@
 | *philosarx* | **philosarca** | `L053729` | nom m. 1re décl. | graphie (gaffiot) |
 | *philura* | **philyra** | `L053760` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Philyreus* | **Philyreius** | `L053761` | adjectif (nom propre) 1re cl. | graphie (ls) |
+| *Phineius* | **Phineus** | `L053770` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
 | *Phintonia* | **Phitonia** | `L053779` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Phisonus* | **Phison** | `L053778` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *phlasca* | **flasca** | `L028649` | nom f. 1re décl. | graphie (gaffiot) |
@@ -884,6 +901,7 @@
 | *Phygela* | **Pygela** | `L058642` | nom propre n. pl. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *Phyleas* | **Phileas** | `L053638` | nom propre m. 1re décl. | graphie (gaffiot) |
 | *Phyllacides* | **Phylacides** | `L053987` | nom propre m. 1re décl. | graphie (ls) |
+| *physice* | **physica** | `L054004` | nom f. 1re décl. | graphie (georges) |
 | *piaclum* | **piaculum** | `L054028` | nom n. 2e décl. | graphie (ls) |
 | *piatus* | **pio** | `L054240` | verbe 1re conj. tr. | forme (gaffiot) |
 | *picatus* | **picatus** | `L054040` | participe adj. 1re cl. | doublon (ls) |
@@ -959,6 +977,7 @@
 | *pisa* | **pisum** | `L054377` | nom n. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *Pisandros* | **Pisander** | `L054290` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *Pisandrus* | **Pisander** | `L054290` | nom propre m. 2e décl. | graphie (georges) |
+| *pisatio* | **pinsatio** | `L054231` | nom f. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *pisatus* | **Piso** | `L054343` | nom propre m. 3e décl. | forme (gaffiot) |
 | *Pisaurus* | **Pisaurius** | `L054298` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *piscatorium* | **piscatorius** | `L054308` | adjectif 1re cl. | genre-nombre (georges), genre-nombre (ls) |
@@ -974,8 +993,7 @@
 | *pistoricius* | **pistorius** | `L054363` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *pistoriensis* | **Pistoriensis** | `L054361` | adjectif (nom propre) 2e cl. | doublon (georges) |
 | *pistrinus* | **pristinus** | `L056903` | adjectif 1re cl. | graphie (ls) |
-| *pistris* | **pristis** | `L056904` | nom f. 3e décl. | graphie (georges) |
-| *pistrix* | **pistris** | `L054372` | nom f. 3e décl. | graphie (georges) |
+| *pistris* | **pristis** | `L056904` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *pistrix* | **pristis** | `L056904` | nom f. 3e décl. | graphie (georges) |
 | *pistus* | **pinso** | `L054235` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *Pithane* | **Pitane** | `L054380` | nom propre f. 1re décl. | graphie (gaffiot) |
@@ -1068,6 +1086,7 @@
 | *pluris* | **plus** | `L054796` | nom n. 3e décl. | forme (gaffiot) |
 | *plus* | **multus** | `L045294` | adjectif 1re cl. | graphie (georges) |
 | *plusculum* | **plusculum** | `L054797` | adverbe | doublon (ls) |
+| *plusimus* | **plurimus** | `L054793` | adjectif 1re cl. | graphie (georges) |
 | *pluteum* | **pluteus** | `L054804` | nom m. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *plutiarius* | **plutearius** | `L054803` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Pluton* | **Pluto** | `L054805` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
@@ -1077,6 +1096,7 @@
 | *poblicus* | **publicus** | `L058213` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *Poblilia tribus* | **Publilia tribus** | `L058216` | nom propre f. | graphie (gaffiot) |
 | *poclum* | **poculum** | `L054834` | nom n. 2e décl. | graphie (ls) |
+| *pocolom* | **poculum** | `L054834` | nom n. 2e décl. | graphie (gaffiot) |
 | *poculentus* | **potulentus** | `L055618` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *poderis* | **poderes** | `L054846` | nom m. 3e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *podius* | **podium** | `L054856` | nom n. 2e décl. | genre-nombre (georges) |
@@ -1091,6 +1111,7 @@
 | *poenio* | **punio** | `L058460` | verbe dép. 4e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *poenior* | **punio** | `L058460` | verbe dép. 4e conj. tr. | graphie (georges) |
 | *poenior* | **punior** | `L058462` | verbe dép. 4e conj. tr. | graphie (gaffiot) |
+| *poenitens* | **paenitens** | `L050020` | participe adj. 2e cl. | graphie (ls) |
 | *poenitentia* | **paenitentia** | `L050022` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *poeniteo* | **paeniteo** | `L050024` | verbe 2e conj. impers. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *poenitio* | **punitio** | `L058463` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -1195,6 +1216,7 @@
 | *populares* | **populares** | `L055245` | nom m. pl. 3e décl. | doublon (georges) |
 | *populatus* | **populor** | `L055268` | verbe dép. 1re conj. tr. | forme (gaffiot) |
 | *Populifugia* | **Poplifugia** | `L055235` | nom propre n. pl. 2e décl. | graphie (ls) |
+| *populnus* | **populneus** | `L055263` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *populo* | **populor** | `L055268` | verbe dép. 1re conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
 | *Populonii* | **Populonia** | `L055266` | nom propre f. 1re décl. | doublon (gaffiot) |
 | *Populonium* | **Populonia** | `L055266` | nom propre f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
@@ -1247,6 +1269,7 @@
 | *post* | **pone** | `L055184` | adverbe | graphie (georges) |
 | *poste* | **post** | `L055431` | adverbe | forme (georges) |
 | *posteac* | **posthac** | `L055463` | adverbe | graphie (gaffiot), graphie (georges) |
+| *posterii* | **posteri** | `L055443` | nom m. pl. 2e décl. | graphie (georges) |
 | *posterior* | **posterior** | `L055446` | adjectif 1re cl. | doublon (ls) |
 | *posterius* | **posterus** | `L055455` | adjectif 1re cl. | graphie (georges) |
 | *Posthumius* | **Postumius** | `L055527` | nom propre m. 2e décl. | graphie (georges), graphie (ls) |
@@ -1254,6 +1277,7 @@
 | *posticius* | **posticus** | `L055476` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *postlatus* | **postfero** | `L055457` | verbe irrég. tr. | forme (gaffiot) |
 | *postmeridianus* | **pomeridianus** | `L055104` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *postmodum* | **postmodo** | `L055488` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *postmoerium* | **posimerium** | `L055402` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *postomis* | **prostomis** | `L057801` | nom f. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *postpositus* | **postpono** | `L055493` | verbe 3e conj. tr. | forme (ls) |
@@ -1298,6 +1322,7 @@
 | *potulentus* | **poculentus** | `L054833` | adjectif 1re cl. | graphie (ls) |
 | *poturus* | **poto** | `L055610` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
 | *potus* | **potus** | `L055621` | participe adj. 1re cl. | doublon (ls) |
+| *pover* | **puer** | `L058254` | nom m. 2e décl. | graphie (georges) |
 | *poumilio* | **pumilio** | `L058428` | nom m. et f. 3e décl. | graphie (georges) |
 | *praebitus* | **praebeo** | `L055643` | verbe 2e conj. tr. | forme (gaffiot), forme (ls) |
 | *praecaedo* | **praecido** | `L055704` | verbe 3e conj. tr. | graphie (ls) |
@@ -1307,6 +1332,7 @@
 | *praecautus* | **praecaveo** | `L055667` | verbe 2e conj. tr. et intr. | doublon (georges), forme (gaffiot), forme (ls) |
 | *praecellens* | **praecellens** | `L055674` | participe adj. 2e cl. | doublon (ls) |
 | *praecelleo* | **praecello** | `L055677` | verbe 3e conj. tr. et intr. | graphie (gaffiot), graphie (ls) |
+| *praecento* | **praecanto** | `L055662` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *praecentrix* | **praecantrix** | `L055664` | nom f. 3e décl. | graphie (gaffiot) |
 | *praeceptus* | **praecipio** | `L055713` | verbe 3e mixte conj. tr. | forme (gaffiot), forme (ls) |
 | *praecerptus* | **praecerpo** | `L055695` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
@@ -1403,6 +1429,7 @@
 | *praeparatus* | **praeparatus** | `L056222` | participe adj. 1re cl. | doublon (ls) |
 | *praepeditus* | **praepedio** | `L056230` | verbe 4e conj. tr. | forme (gaffiot) |
 | *praeponderatus* | **praepondero** | `L056244` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
+| *praepono* | **praepositus** | `L056254` | participe adj. 1re cl. | graphie (ls) |
 | *praeposivi* | **praepono** | `L056245` | verbe 3e conj. tr. | forme (gaffiot) |
 | *praepotens* | **praepotens** | `L056264` | participe adj. 2e cl. | doublon (ls) |
 | *praepudium* | **praeputium** | `L056278` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
@@ -1510,6 +1537,7 @@
 | *preces* | **prex** | `L056773` | nom f. 3e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *Precianus* | **Praecianus** | `L055701` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
 | *precianus* | **Praecianus** | `L055701` | adjectif (nom propre) 1re cl. | graphie (ls) |
+| *precium* | **pretium** | `L056771` | nom n. 2e décl. | graphie (georges) |
 | *preco* | **precor** | `L056729` | verbe dép. 1re conj. tr. et intr. | forme (gaffiot), forme (georges), forme (ls) |
 | *preivatim* | **privatim** | `L056910` | adverbe | graphie (georges) |
 | *preivatus* | **privatus** | `L056916` | participe adj. 1re cl. | graphie (georges) |
@@ -1548,7 +1576,6 @@
 | *priorsus* | **priorsum** | `L056887` | adverbe | genre-nombre (gaffiot), genre-nombre (georges) |
 | *Priscilianus* | **Priscillianus** | `L056894` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *pristiger* | **pistriger** | `L054364` | adjectif 1re cl. | graphie (gaffiot) |
-| *pristis* | **pistris** | `L054372` | nom f. 3e décl. | graphie (ls) |
 | *pristrinum* | **pistrinum** | `L054370` | nom n. 2e décl. | graphie (ls) |
 | *Privata* | **Privatus** | `L056915` | nom propre m. 2e décl. | genre-nombre (gaffiot) |
 | *privatus* | **privatus** | `L056916` | participe adj. 1re cl. | doublon (ls) |
@@ -1614,6 +1641,7 @@
 | *profuturus* | **prosum** | `L057810` | verbe irrég. intr. | forme (gaffiot) |
 | *progenetrix* | **progenitrix** | `L057274` | nom f. 3e décl. | graphie (ls) |
 | *progenitus* | **progigno** | `L057279` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
+| *progeno* | **progigno** | `L057279` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges) |
 | *progetrix* | **progenitrix** | `L057274` | nom f. 3e décl. | graphie (ls) |
 | *Prognis* | **Procris** | `L057078` | nom propre f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *progrediri* | **progredior** | `L057294` | verbe dép. 3e mixte conj. | forme (gaffiot) |
@@ -1829,7 +1857,7 @@
 | *puertia* | **pueritia** | `L058266` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *puga* | **pyga** | `L058640` | nom f. 1re décl. | graphie (ls) |
 | *pugilatorius* | **pugillatorius** | `L058288` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *pugilis* | **pugil** | `L058274` | nom m. 3e décl. | forme (georges) |
+| *pugilis* | **pugil** | `L058274` | nom m. 3e décl. | forme (georges), graphie (gaffiot) |
 | *pugillare* | **pugillaris** | `L058284` | adjectif 2e cl. | genre-nombre (georges) |
 | *pugillatio* | **pugilatio** | `L058275` | nom f. 3e décl. | graphie (georges) |
 | *pugillator* | **pugilator** | `L058276` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
@@ -1875,6 +1903,7 @@
 | *purpuresco* | **purpurasco** | `L058530` | verbe 3e conj. intr. | graphie (gaffiot), graphie (georges) |
 | *purpureticus* | **purpuriticus** | `L058542` | adjectif 1re cl. | graphie (gaffiot) |
 | *purpurissus* | **purpurissum** | `L058540` | nom n. 2e décl. | genre-nombre (ls) |
+| *purpurites* | **porphyrites** | `L055314` | nom m. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *purrhicharius* | **pyrrhicharius** | `L058728` | nom m. 2e décl. | graphie (ls) |
 | *Purrhus* | **Pyrrhus** | `L058737` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *pusca* | **posca** | `L055389` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -1882,7 +1911,9 @@
 | *pusillum* | **pusillum** | `L058559` | nom n. 2e décl. | doublon (georges) |
 | *pusio* | **pusio** | `L058561` | nom m. 3e décl. | doublon (gaffiot) |
 | *pussula* | **pusula** | `L058569` | nom f. 1re décl. | graphie (georges) |
+| *pustula* | **pusula** | `L058569` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *pustulatus* | **pusulatus** | `L058570` | adjectif 1re cl. | graphie (georges), graphie (ls) |
+| *pusulosus* | **pustulosus** | `L058568` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
 | *putatus* | **puto** | `L058606` | verbe 1re conj. tr. | forme (gaffiot) |
 | *putea* | **puteus** | `L058598` | nom m. 2e décl. | genre-nombre (ls) |
 | *puteale* | **puteal** | `L058583` | nom n. 3e décl. | graphie (gaffiot) |
@@ -1894,6 +1925,7 @@
 | *puto* | **puta** | `L058574` | verbe 1re conj. tr. | graphie (georges) |
 | *putridulus* | **putredulus** | `L058611` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
 | *putris* | **puter** | `L058596` | adjectif 2e cl. | forme (gaffiot), forme (ls), graphie (gaffiot), graphie (georges) |
+| *puvire* | **pavio** | `L051286` | verbe 4e conj. tr. | forme (ls) |
 | *puxis* | **pyxis** | `L058784` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *pyctes* | **pycta** | `L058631` | nom m. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *pylae* | **Pylae** | `L058653` | nom propre f. pl. 1re décl. | doublon (gaffiot) |

@@ -1,8 +1,10 @@
-53 renvois.
+56 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
+| *zabolicus* | **diabolicus** | `L021813` | adjectif 1re cl. | graphie (gaffiot) |
 | *Zabolus* | **Zabulus** | `L076426` | nom propre m. 2e décl. | graphie (ls) |
+| *zaconus* | **diaconus** | `L021848` | nom m. 2e décl. | graphie (gaffiot) |
 | *Zacra* | **Zagra** | `L076436` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *zaes* | **zeus** | `L076533` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Zagerae* | **Zangenae** | `L076453` | nom propre m. pl. 1re décl. | graphie (gaffiot) |
@@ -29,8 +31,9 @@
 | *Zeugitana* | **Zeugitana regio** | `L076527` | nom propre f. 3e décl. | graphie (gaffiot) |
 | *ziabolicus* | **diabolicus** | `L021813` | adjectif 1re cl. | graphie (georges) |
 | *ziabolus* | **diabolus** | `L021815` | nom m. 2e décl. | graphie (georges) |
-| *zimpiberi* | **zingiberi** | `L076546` | nom n. indécl. | graphie (ls) |
-| *zinpiberi* | **zingiberi** | `L076546` | nom n. indécl. | graphie (gaffiot) |
+| *zimpiberi* | **zingiber** | `L076545` | nom n. 3e décl. | graphie (gaffiot), graphie (ls) |
+| *zingiberi* | **zingiber** | `L076545` | nom n. 3e décl. | graphie (gaffiot), graphie (ls) |
+| *zinpiberi* | **zingiber** | `L076545` | nom n. 3e décl. | graphie (gaffiot) |
 | *zinziber* | **zingiber** | `L076545` | nom n. 3e décl. | graphie (gaffiot) |
 | *zinzito* | **zinzio** | `L076550` | verbe 1re conj. | graphie (gaffiot), graphie (georges) |
 | *Ziobetis* | **Zioberis** | `L076551` | nom propre m. 3e décl. | graphie (gaffiot) |

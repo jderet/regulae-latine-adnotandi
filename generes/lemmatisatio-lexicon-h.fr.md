@@ -245,7 +245,7 @@
 | **Hodolpaldus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Hodolpaldus 1 |  |
 | **Hodolpertus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Hodolpertus 4 |  |
 | **Hodolsindus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Hodolsindus 6 |  |
-| **holocaustoma** | NOUN | `L032544` | 1 |  |  | holocaustoma 1 |  |  |  |
+| **holocaustum** | NOUN | `L032546` | 1 |  |  | holocaustoma 1 |  |  |  |
 | **holosculum** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | holosculum 1 |  |  |  |
 | **holus** | NOUN | `L032565` | 9 |  |  | holus 9 |  |  |  |
 | **hom** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | hom 2 |

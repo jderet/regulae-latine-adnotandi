@@ -1,4 +1,4 @@
-188 lemmes.
+185 lemmes.
 
 | Lemme | N° | Lemme= | UPOS | Nature | Énoncé | Sens |
 |---|---:|---|---|---|---|---|
@@ -36,8 +36,6 @@
 | **effero** | 2 | `L024171` | VERB | verbe 1re conj. tr. | efferō, āvī, ātum, āre | rendre sauvage ; abrutir |
 | **egenus** | 1 | `L024292` | ADJ | adjectif 1re cl. | egēnus, a, um | nécessiteux ; dénué |
 | **egenus** | 2 | `L024293` | NOUN | nom m. 2e décl. | egēnus, ī, m. | un pauvre |
-| **egero** | 1 | `L024299` | VERB | verbe 3e conj. tr. | ēgerō, gessī, gestum, ere | porter dehors ; évacuer |
-| **egero** | 2 | `L024301` | NOUN | nom m. 3e décl. | egero | porteur |
 | **egregius** | 1 | `L024332` | ADJ | adjectif 1re cl. | ēgregius, a, um | distingué ; remarquable |
 | **egregius** | 2 | `L024333` | NOUN | nom m. 2e décl. | egregius, ii, m. | titre honorifique sous les empereurs |
 | **egregius** | 3 | `L024334` | ADV | adverbe | ēgregius | plus excellemment (comparatif de egregie) |
@@ -100,7 +98,6 @@
 | **ergo** | 2 | `L025597` | VERB | verbe 1re conj. | ergō, āre | tourner autour (= circo) |
 | **Erichthonius** | 1 | `L025602` | PROPN | nom propre m. 2e décl. | Erichthonius, ii, m. | fils de Vulcain, roi d'Athènes |
 | **Erichthonius** | 2 | `L025603` | ADJ | adjectif (nom propre) 1re cl. | Erichthonius, a, um | d'Érichthonios ; athénien ; troyen |
-| **Erichthonius** | 3 | `L025604` | ADJ | adjectif (nom propre) 1re cl. | Erichthonius, a, um | troyen |
 | **Erigonus** | 1 | `L025616` | PROPN | nom propre m. 2e décl. | Erigōnus, ī, m. | fleuve de Macédoine |
 | **Erigonus** | 2 | `L025617` | PROPN | nom propre m. 2e décl. | Ērigonus, ī, m. | peintre |
 | **erro** | 1 | `L025684` | VERB | verbe 1re conj. tr. et intr. | errō, āvī, ātum, āre | errer ; se tromper |

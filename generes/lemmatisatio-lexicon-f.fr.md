@@ -561,7 +561,7 @@
 | **fraudo** | VERB | `L029201` | 6 | fraudo 1 |  | fraudo 5 |  |  |  |
 | **fraus** | NOUN | `L029207` | 30 | fraus 6 | fraus 5 | fraus 13 | fraus 4 | fraus 2 |  |
 | **Fraxinetum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Fraxinetum 1 |  |
-| **fraxineus** | ADJ | `L029210` | 1 |  |  |  |  |  | fraxineus 1 |
+| **fraxinus** | ADJ | `L029212` | 1 |  |  |  |  |  | fraxineus 1 |
 | **fraxinus** | NOUN | `L029211` | 1 |  |  | fraxinus 1 |  |  |  |
 | **Fredericus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  |  | fredericus 2 |
 | **Fredolfus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Fredolfus 3 |  |

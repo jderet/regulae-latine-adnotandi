@@ -1,4 +1,4 @@
-508 renvois.
+517 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@
 | *hahahe* | **hahae** | `L031424` | interjection | graphie (ls) |
 | *Halaesa* | **Halesa** | `L031433` | nom propre f. 1re décl. | graphie (georges), graphie (ls) |
 | *Halaesus* | **Halesus** | `L031436` | nom propre m. 2e décl. | graphie (georges), graphie (ls) |
+| *halapanta* | **halophanta** | `L031477` | nom m. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *halcedo* | **alcedo** | `L002860` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *halcedonia* | **alcedonia** | `L002861` | nom n. pl. 2e décl. | graphie (ls) |
 | *halcyon* | **alcedo** | `L002860` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
@@ -65,9 +66,10 @@
 | *halone* | **Alone** | `L003231` | nom propre f. 1re décl. | graphie (ls) |
 | *Halonesus* | **Halonesos** | `L031475` | nom propre f. 2e décl. | graphie (gaffiot) |
 | *Halonnesus* | **Halonesos** | `L031475` | nom propre f. 2e décl. | graphie (gaffiot) |
+| *halucinatio* | **alucinatio** | `L003365` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *halucinator* | **alucinator** | `L003366` | nom m. 3e décl. | graphie (gaffiot) |
+| *halucinor* | **alucinatio** | `L003365` | nom f. 3e décl. | graphie (georges) |
 | *halucinor* | **alucinor** | `L003367` | verbe dép. 1re conj. | graphie (gaffiot), graphie (georges) |
-| *halucinor* | **halucinatio** | `L031483` | nom f. 3e décl. | graphie (georges) |
 | *halum* | **alum** | `L003380` | nom n. 2e décl. | graphie (ls) |
 | *Haluntium* | **Aluntium** | `L003393` | nom propre n. 2e décl. | graphie (georges), graphie (ls) |
 | *haluntium* | **Aluntium** | `L003393` | nom propre n. 2e décl. | graphie (ls) |
@@ -76,8 +78,8 @@
 | *halyaeetos* | **haliaeetos** | `L031440` | nom m. 2e décl. | graphie (ls) |
 | *Halyattes* | **Alyattes** | `L003403` | nom propre m. 3e décl. | graphie (georges), graphie (ls) |
 | *hamia* | **amia** | `L003658` | nom f. 1re décl. | graphie (gaffiot) |
+| *hammochrysos* | **ammochrysus** | `L003731` | nom m. 2e décl. | graphie (ls) |
 | *hammochrysus* | **ammochrysus** | `L003731` | nom m. 2e décl. | graphie (georges) |
-| *hammochrysus* | **hammochrysos** | `L031515` | nom m. 2e décl. | graphie (georges) |
 | *Hammon* | **Ammon** | `L003734` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Hammoniacum* | **Ammoniacum** | `L003737` | nom propre n. 2e décl. | graphie (ls) |
 | *Hammoniacus* | **Ammoniacus** | `L003738` | adjectif (nom propre) 1re cl. | graphie (ls) |
@@ -95,6 +97,7 @@
 | *harior* | **farior** | `L027842` | verbe dép. 1re conj. | graphie (georges) |
 | *harispex* | **haruspex** | `L031603` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *harmamaxa* | **armamaxa** | `L006275` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
+| *harmonice* | **harmonica** | `L031567` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *haruga* | **arvix** | `L006574` | nom f. 3e décl. | graphie (gaffiot) |
 | *haruiga* | **arviga** | `L006567` | adjectif pl. 1re cl. | graphie (ls) |
 | *harviga* | **arviga** | `L006567` | adjectif pl. 1re cl. | graphie (gaffiot), graphie (georges) |
@@ -151,6 +154,7 @@
 | *Helias* | **Elias** | `L024563` | nom propre m. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *helias* | **Elias** | `L024563` | nom propre m. 1re décl. | graphie (ls) |
 | *helichrysus* | **helichrysos** | `L031754` | nom m. 2e décl. | graphie (georges) |
+| *Heliconides* | **Heliconiades** | `L031756` | nom propre f. pl. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *heliochrysos* | **helichrysos** | `L031754` | nom m. 2e décl. | graphie (georges) |
 | *helioselinon* | **heleoselinon** | `L031739` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *heliotropios* | **heliotropium** | `L031775` | nom n. 2e décl. | genre-nombre (gaffiot), genre-nombre (ls) |
@@ -184,6 +188,7 @@
 | *Helusa* | **Elusa** | `L024677` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *hemerodromoe* | **hemerodromus** | `L031837` | nom m. 2e décl. | genre-nombre (gaffiot) |
 | *Hemesa* | **Emesus** | `L024795` | nom propre f. 2e décl. | genre-nombre (gaffiot) |
+| *hemicrania* | **hemicranici** | `L031840` | nom m. pl. 2e décl. | graphie (georges) |
 | *hemicrania* | **hemicranium** | `L031841` | nom n. 2e décl. | genre-nombre (gaffiot) |
 | *hemigranici* | **hemicranici** | `L031840` | nom m. pl. 2e décl. | graphie (gaffiot) |
 | *hemiolius* | **hemiolios** | `L031851` | adjectif 1re cl. | graphie (georges) |
@@ -260,7 +265,6 @@
 | *Hermioneus* | **Hermionicus** | `L032057` | adjectif (nom propre) 1re cl. | graphie (ls) |
 | *Hermionius* | **Hermionicus** | `L032057` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (ls) |
 | *Hermonasse* | **Hermonassa** | `L032066` | nom propre f. | genre-nombre (gaffiot) |
-| *Hermu Ædœon* | **Hermu aedoeon** | `L032070` |  | graphie (ls) |
 | *hermubasilion* | **hermubotane** | `L032072` | nom f. 1re décl. | doublon (ls) |
 | *herneum* | **erneum** | `L025652` | nom n. 2e décl. | graphie (gaffiot) |
 | *Hernicus* | **Hernicus** | `L032080` | nom propre m. pl. 2e décl. | doublon (ls) |
@@ -288,6 +292,7 @@
 | *hexagonium* | **hexagonum** | `L032159` | nom n. 2e décl. | genre-nombre (georges), graphie (gaffiot), graphie (ls) |
 | *hexagonus* | **hexagonum** | `L032159` | nom n. 2e décl. | genre-nombre (gaffiot) |
 | *hexametrus* | **hexameter** | `L032161` | nom m. 2e décl. | genre-nombre (georges), graphie (gaffiot) |
+| *hexeremis* | **hexeris** | `L032175` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *hians* | **hio** | `L032334` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
 | *Hianteus* | **Hyanteus** | `L032884` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *Hiarbas* | **Iarba** | `L033298` | nom propre m. 1re décl. | graphie (gaffiot) |
@@ -298,6 +303,7 @@
 | *hiberis* | **Hiberes** | `L032181` | nom propre m. pl. 3e décl. | genre-nombre (gaffiot) |
 | *Hiberus* | **Hiberes** | `L032181` | nom propre m. pl. 3e décl. | doublon (georges), graphie (georges) |
 | *Hibis* | **Ibis** | `L033341` | nom propre f. 3e décl. | graphie (gaffiot) |
+| *hibiscum* | **ebiscum** | `L023902` | nom n. 2e décl. | graphie (gaffiot) |
 | *hibus* | **hic** | `L032208` | adjectif | forme (gaffiot) |
 | *hibus* | **is** | `L038149` | pronom | graphie (gaffiot) |
 | *hice* | **hic** | `L032208` | adjectif | doublon (gaffiot), forme (georges), forme (ls), graphie (ls) |
@@ -311,7 +317,6 @@
 | *hiemps* | **hiems** | `L032226` | nom f. 3e décl. | forme (gaffiot), forme (georges), graphie (georges) |
 | *hieracion* | **hieracium** | `L032233` | nom n. 2e décl. | graphie (gaffiot) |
 | *hieracium* | **hieracia** | `L032231` | nom f. 1re décl. | genre-nombre (georges) |
-| *Hiera Come* | **Hiera** | `L032228` | nom propre f. 1re décl. | graphie (ls) |
 | *Hieremias* | **Jeremias** | `L033496` | nom propre m. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Hieron* | **Hiero** | `L032245` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *hieronices* | **hieronica** | `L032259` | nom m. 1re décl. | graphie (gaffiot) |
@@ -348,6 +353,7 @@
 | *hipposelinon* | **hipposelinum** | `L032407` | nom n. 2e décl. | graphie (gaffiot) |
 | *hippuros* | **hippurus** | `L032414` | nom m. 2e décl. | graphie (georges) |
 | *hirceus* | **ircei** | `L037958` | nom m. 2e décl. | graphie (gaffiot) |
+| *hircuosus* | **hircosus** | `L032428` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *hircuus* | **hircus** | `L032431` | nom m. 2e décl. | graphie (ls) |
 | *hirnia* | **hernia** | `L032078` | nom f. 1re décl. | graphie (gaffiot) |
 | *hirnia* | **hirnea** | `L032432` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -362,6 +368,7 @@
 | *Hispanensis* | **Hispanus** | `L032476` | nom propre m. pl. 2e décl. | genre-nombre (georges) |
 | *historiografus* | **historiographus** | `L032497` | nom m. 2e décl. | graphie (georges) |
 | *Histri* | **Hister** | `L032485` | nom propre m. pl. 2e décl. | genre-nombre (gaffiot) |
+| *Histri* | **Histricus** | `L032503` | adjectif (nom propre) 1re cl. | graphie (georges) |
 | *histri* | **Hister** | `L032485` | nom propre m. pl. 2e décl. | genre-nombre (ls) |
 | *histricosus* | **hystricosus** | `L033176` | adjectif 1re cl. | graphie (gaffiot) |
 | *histrix* | **hystrix** | `L033178` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -480,6 +487,7 @@
 | *hybrida* | **hibrida** | `L032205` | nom m. et f. 1re décl. | graphie (georges), graphie (ls) |
 | *hydraules* | **hydraula** | `L032913` | nom m. 1re décl. | graphie (gaffiot) |
 | *hydraulia* | **hydraulia** | `L032914` | nom f. 1re décl. | doublon (gaffiot), doublon (georges) |
+| *hydromel* | **hydromeli** | `L032941` | nom n. 3e décl. | graphie (ls) |
 | *hydron* | **hydrolapathum** | `L032936` | nom n. 2e décl. | graphie (gaffiot) |
 | *hydropes* | **hydrops** | `L032952` | nom m. 3e décl. | forme (ls) |
 | *hydros* | **hydrus** | `L032959` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
@@ -504,6 +512,7 @@
 | *hyphasis* | **Hypasis** | `L033027` | nom propre m. 3e décl. | graphie (ls) |
 | *hypocaum* | **hypocaustum** | `L033087` | nom n. 2e décl. | graphie (gaffiot) |
 | *hypocrites* | **hypocrita** | `L033098` | nom m. 1re décl. | graphie (gaffiot), graphie (georges) |
+| *hypogaeum* | **hypogeum** | `L033106` | nom n. 2e décl. | graphie (georges), graphie (ls) |
 | *Hypsipyla* | **Hypsipyle** | `L033145` | nom propre f. 1re décl. | genre-nombre (georges) |
 | *Hyrienses* | **Tyrienses** | `L073345` | nom propre m. pl. 3e décl. | graphie (gaffiot) |
 | *hyrpex* | **irpex** | `L037985` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |

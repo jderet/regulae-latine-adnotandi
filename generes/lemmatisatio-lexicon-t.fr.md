@@ -1,4 +1,4 @@
-848 entrées.
+847 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -175,8 +175,8 @@
 | **Tenedos** | PROPN | `L070166` | 1 |  | Tenedos 1 |  |  |  |  |
 | **teneo** | VERB | `L070169` | 1079 | teneo 48 | teneo 24 | teneo 121 | teneo 64 | teneo 797 | teneo 25 |
 | **tener** | ADJ | `L070171` | 14 | tener 3 | tener 2 | tener 9 |  |  |  |
+| **tenerasco** | VERB | `L070172` | 1 |  |  | teneresco 1 |  |  |  |
 | **tenere** | ADV | `L070173` | 3 |  |  | tenere 3 |  |  |  |
-| **teneresco** | VERB | `L070174` | 1 |  |  | teneresco 1 |  |  |  |
 | **teneritudo** | NOUN | `L070179` | 3 |  |  | teneritudo 2 | teneritudo 1 |  |  |
 | **tenerus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | tenerus 1 |
 | **tengomena** (LE-7, Du Cange : TENGOMENA) | NOUN | — | 1 |  | tengomena 1 |  |  |  |  |
@@ -500,8 +500,7 @@
 | **toxicum** | NOUN | `L071822` | 1 |  | toxicum 1 |  |  |  |  |
 | **toxicus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  | toxicus 1 |  |  |  |  |
 | **trabea** | NOUN | `L071829` | 1 |  |  |  |  |  | trabea 1 |
-| **trabes** | NOUN | `L071836` | 3 |  |  | trabes 3 |  |  |  |
-| **trabs** | NOUN | `L071839` | 14 | trabs 5 |  | trabs 7 | trabs 2 |  |  |
+| **trabs** | NOUN | `L071839` | 17 | trabs 5 |  | trabs 7, trabes 3 | trabs 2 |  |  |
 | **trabulianus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Trabulianus 1 |  |
 | **Trachisolfus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Trachisolfus 1 |  |
 | **Trachonitis** | PROPN | `L071857` | 1 |  |  | Trachonitis 1 |  |  |  |

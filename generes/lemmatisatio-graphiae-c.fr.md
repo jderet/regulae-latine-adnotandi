@@ -1,4 +1,4 @@
-2645 renvois.
+2675 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -79,6 +79,7 @@
 | *Caesarianus* | **Caesareus** | `L010446` | adjectif (nom propre) 1re cl. | graphie (georges) |
 | *Caesarianus* | **Caesariani** | `L010448` | nom propre m. pl. 2e décl. | genre-nombre (gaffiot) |
 | *Caesariensis* | **Caesariensis** | `L010455` | adjectif (nom propre) 2e cl. | doublon (ls) |
+| *caesicius* | **caesitius** | `L010472` | adjectif 1re cl. | graphie (ls) |
 | *caesna* | **cena** | `L012595` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *caesticillus* | **cesticillus** | `L013040` | nom m. 2e décl. | graphie (ls) |
 | *caesticus* | **cesticus** | `L013041` | adjectif 1re cl. | graphie (ls) |
@@ -170,6 +171,7 @@
 | *calicula* | **caligula** | `L010718` | nom f. 1re décl. | graphie (georges) |
 | *calicularis* | **calycularia** | `L010886` | nom f. 1re décl. | graphie (gaffiot) |
 | *caliculus* | **calyculus** | `L010887` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
+| *calida* | **calda** | `L010645` | nom f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *calidarius* | **caldarius** | `L010650` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Calidones* | **Caledonia** | `L010661` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Calidonia* | **Caledonia** | `L010661` | nom propre f. 1re décl. | graphie (gaffiot), graphie (ls) |
@@ -177,7 +179,9 @@
 | *calim* | **clam** | `L014369` | adverbe | graphie (georges) |
 | *Calisto* | **Callisto** | `L010801` | nom propre f. 4e décl. | graphie (gaffiot), graphie (georges) |
 | *caliturus* | **caleo** | `L010681` | verbe 2e conj. intr. | forme (gaffiot) |
+| *Callaeci* | **Callaicus** | `L010730` | adjectif (nom propre) 1re cl. | graphie (georges) |
 | *Callaecus* | **Callaicus** | `L010730` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
+| *callaicum* | **callicum** | `L010757` | nom n. 2e décl. | graphie (georges) |
 | *Callanus* | **Calanus** | `L010563` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *callanus* | **Calanus** | `L010563` | nom propre m. 2e décl. | graphie (ls) |
 | *Callatis* | **Calatis** | `L010577` | nom propre f. 3e décl. | graphie (gaffiot) |
@@ -215,8 +219,7 @@
 | *calycularis* | **calycularia** | `L010886` | nom f. 1re décl. | genre-nombre (gaffiot) |
 | *Calydnae* | **Calydna** | `L010888` | nom propre 1re décl. | genre-nombre (gaffiot) |
 | *Calydoneus* | **Calydonius** | `L010893` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
-| *calymma* | **calumma** | `L010867` | nom n. 3e décl. | graphie (ls) |
-| *calymma* | **galumma** | `L029968` | nom n. 3e décl. | graphie (gaffiot) |
+| *calymma* | **calumma** | `L010867` | nom n. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *camacum* | **comacum** | `L015446` | nom n. indécl. | graphie (ls) |
 | *camaeleon* | **chamaeleon** | `L013162` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *Camaldunum* | **Camulodunum** | `L011029` | nom propre n. 2e décl. | graphie (ls) |
@@ -238,11 +241,14 @@
 | *cameratus* | **camero** | `L010958` | verbe 1re conj. tr. | forme (gaffiot) |
 | *Camerina* | **Camarina** | `L010910` | nom propre f. 1re décl. | graphie (gaffiot), graphie (ls) |
 | *Camerinus* | **Camerini** | `L010951` | nom propre m. pl. 2e décl. | genre-nombre (gaffiot) |
+| *Camerinus* | **Camerinus** | `L010953` | adjectif (nom propre) 1re cl. | doublon (georges) |
 | *caminatus* | **camino** | `L010971` | verbe 1re conj. tr. | forme (gaffiot) |
 | *caminum* | **caminus** | `L010973` | nom m. 2e décl. | genre-nombre (georges) |
 | *Camiros* | **Camirus** | `L010975` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *Camoena* | **Camena** | `L010941` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Camolodunum* | **Camulodunum** | `L011029` | nom propre n. 2e décl. | graphie (ls) |
+| *camomilla* | **chamomilla** | `L013184` | nom f. 1re décl. | graphie (gaffiot) |
+| *camomillinus* | **chamaemelinus** | `L013166` | adjectif 1re cl. | graphie (gaffiot) |
 | *campa* | **campe** | `L011001` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *campae* | **campe** | `L011001` | nom f. 1re décl. | graphie (gaffiot) |
 | *campana* | **campana** | `L010986` | nom f. 1re décl. | doublon (ls) |
@@ -254,7 +260,6 @@
 | *campsa* | **capsa** | `L011477` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *camso* | **campso** | `L011022` | verbe 1re conj. tr. | graphie (georges) |
 | *camter* | **campter** | `L011024` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
-| *canabetum* | **cannabetum** | `L011190` | nom n. 2e décl. | graphie (gaffiot) |
 | *canabis* | **cannabis** | `L011193` | nom f. 3e décl. | graphie (gaffiot) |
 | *canale* | **canalis** | `L011058` | nom m. 3e décl. | genre-nombre (georges) |
 | *canalicula* | **canaliculus** | `L011056` | nom m. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
@@ -263,7 +268,7 @@
 | *canava* | **canaba** | `L011038` | nom f. 1re décl. | graphie (georges) |
 | *cancellatus* | **cancello** | `L011085` | verbe 1re conj. tr. | forme (georges) |
 | *cancellus* | **cancelli** | `L011084` | nom m. pl. 2e décl. | genre-nombre (georges), genre-nombre (ls) |
-| *canchrema* | **canceroma** | `L011094` | nom n. 3e décl. | graphie (ls) |
+| *canchrema* | **canceroma** | `L011094` | nom n. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *cancroma* | **canceroma** | `L011094` | nom n. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *cancrosus* | **cancerosus** | `L011095` | adjectif 1re cl. | graphie (gaffiot) |
 | *Candari* | **Gandari** | `L029982` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
@@ -318,7 +323,7 @@
 | *Canuleius* | **Canuleius** | `L011300` | adjectif (nom propre) 1re cl. | doublon (gaffiot) |
 | *Canus* | **Calvisius** | `L010864` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *canutius* | **Cannutius** | `L011210` | nom propre m. 2e décl. | graphie (ls) |
-| *capanna* | **cabanna** | `L010176` | nom f. 1re décl. | graphie (georges) |
+| *capanna* | **cabanna** | `L010176` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *capedulum* | **capidulum** | `L011347` | nom n. 2e décl. | graphie (ls) |
 | *Capenas* | **Capenas** | `L011328` | adjectif (nom propre) 2e cl. | doublon (gaffiot) |
 | *Capenates* | **Capenas** | `L011328` | adjectif (nom propre) 2e cl. | genre-nombre (gaffiot) |
@@ -336,6 +341,7 @@
 | *Capis* | **Capys** | `L011535` | nom propre m. 3e décl. | graphie (georges) |
 | *capisso* | **capesso** | `L011335` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *capister* | **capistrum** | `L011373` | nom n. 2e décl. | genre-nombre (georges) |
+| *capitale* | **capital** | `L011374` | nom n. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *Capitinus* | **Capitium** | `L011387` | nom propre n. 2e décl. | graphie (georges) |
 | *capitulus* | **capitulum** | `L011406` | nom n. 2e décl. | genre-nombre (georges) |
 | *Capori* | **Copori** | `L017936` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
@@ -384,6 +390,7 @@
 | *Carbonaria* | **carbonaria** | `L011572` | nom f. 1re décl. | doublon (gaffiot) |
 | *carbonica* | **carbunica** | `L011584` | nom f. 1re décl. | graphie (georges) |
 | *carbunculor* | **carbunculo** | `L011581` | verbe dép. 1re conj. intr. | forme (ls) |
+| *carcar* | **carcer** | `L011589` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *Carcasso* | **Carcaso** | `L011586` | nom propre f. 3e décl. | graphie (georges) |
 | *Carcasum* | **Carcaso** | `L011586` | nom propre f. 3e décl. | genre-nombre (georges), graphie (gaffiot) |
 | *Carcenna* | **Cartenna** | `L011843` | nom propre f. 1re décl. | graphie (gaffiot) |
@@ -412,9 +419,11 @@
 | *Carmenta* | **Carmentis** | `L011708` | nom propre f. 3e décl. | graphie (georges) |
 | *Carmentalis* | **Carmenta** | `L011704` | nom propre f. 1re décl. | graphie (georges) |
 | *Carmona* | **Carmo** | `L011715` | nom propre f. 1re décl. | genre-nombre (georges), graphie (gaffiot), graphie (georges) |
+| *Carneadius* | **Carneadeus** | `L011732` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges) |
 | *carnificatrix* | **carnificator** | `L011739` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *carnificatus* | **carnifico** | `L011743` | verbe 1re conj. tr. | forme (gaffiot) |
 | *carnilla* | **carnicula** | `L011735` | nom f. 1re décl. | graphie (georges) |
+| *carnis* | **caro** | `L011764` | nom f. 3e décl. | graphie (gaffiot) |
 | *carnufex* | **carnifex** | `L011738` | nom m. 3e décl. | graphie (georges), graphie (ls) |
 | *carnuficina* | **carnificina** | `L011740` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *carnuficius* | **carnificius** | `L011742` | adjectif 1re cl. | graphie (georges) |
@@ -576,7 +585,7 @@
 | *cautelitas* | **cautela** | `L012424` | nom f. 1re décl. | genre-nombre (georges) |
 | *cauteriatus* | **cauterio** | `L012428` | verbe 1re conj. tr. | forme (gaffiot) |
 | *cauteroma* | **cautroma** | `L012438` | nom n. 3e décl. | graphie (ls) |
-| *cautis* | **cautes** | `L012431` | nom f. 3e décl. | genre-nombre (georges) |
+| *cautis* | **cautes** | `L012431` | nom f. 3e décl. | genre-nombre (georges), graphie (gaffiot) |
 | *cautus* | **cauta** | `L012422` | nom n. pl. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *Cayci* | **Chauci** | `L013285` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Caycus* | **Caicus** | `L010511` | nom propre m. 2e décl. | graphie (ls) |
@@ -731,6 +740,8 @@
 | *cerotum* | **ceratum** | `L012848` | nom n. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Cerretes* | **Cerretanus** | `L012964` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *Cerritanus* | **Cerretanus** | `L012965` | adjectif (nom propre) 1re cl. | graphie (georges) |
+| *cerro* | **gerro** | `L030421` | nom m. 3e décl. | graphie (georges) |
+| *cerrones* | **gerro** | `L030421` | nom m. 3e décl. | forme (ls) |
 | *certatus* | **certo** | `L012992` | verbe 1re conj. tr. | forme (gaffiot), forme (ls) |
 | *certisco* | **certisso** | `L012989` | verbe 1re conj. intr. | graphie (gaffiot), graphie (georges) |
 | *ceruci* | **ceruchi** | `L013002` | nom m. pl. 2e décl. | graphie (gaffiot) |
@@ -766,7 +777,8 @@
 | *cetratus* | **caetratus** | `L010499` | adjectif 1re cl. | graphie (georges) |
 | *cette* | **cedo** | `L012470` | verbe | forme (gaffiot), forme (georges), forme (ls), graphie (gaffiot), graphie (georges) |
 | *Ceutrones* | **Centro** | `L012715` | nom propre m. pl. 3e décl. | graphie (ls) |
-| *chaerepolum* | **chaerephylum** | `L013088` | nom n. 2e décl. | genre-nombre (georges), graphie (gaffiot) |
+| *chaerephyllum* | **caerefolium** | `L010414` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
+| *chaerepolum* | **caerefolium** | `L010414` | nom n. 2e décl. | genre-nombre (georges), graphie (gaffiot) |
 | *chalatus* | **chalo** | `L013146` | verbe 1re conj. tr. | forme (gaffiot) |
 | *Chalcedona* | **Chalcedon** | `L013114` | nom propre f. 3e décl. | genre-nombre (georges) |
 | *Chalcidenses* | **Chalcidensis** | `L013124` | adjectif (nom propre) 2e cl. | genre-nombre (gaffiot), genre-nombre (georges) |
@@ -777,7 +789,7 @@
 | *chalcophtongos* | **chalcophonos** | `L013136` | nom f. 2e décl. | graphie (gaffiot) |
 | *chama* | **chema** | `L013310` | nom f. 1re décl. | graphie (ls) |
 | *chamaedrops* | **chamaerops** | `L013174` | nom f. 3e décl. | graphie (ls) |
-| *chamomillinus* | **chamaemelinus** | `L013166` | adjectif 1re cl. | genre-nombre (georges), graphie (georges) |
+| *chamomillinus* | **chamaemelinus** | `L013166` | adjectif 1re cl. | genre-nombre (georges), graphie (gaffiot), graphie (georges) |
 | *Chanan* | **Chanaan** | `L013187` | nom propre f. indécl. | graphie (georges), graphie (ls) |
 | *channe* | **chane** | `L013194` | nom f. 1re décl. | graphie (ls) |
 | *characterismus* | **characterismos** | `L013212` | nom m. 2e décl. | graphie (georges) |
@@ -799,6 +811,7 @@
 | *chelae* | **chele** | `L013288` | nom f. 1re décl. | graphie (ls) |
 | *Chelidoniarum* | **Chelidoniae Insulae** | `L013294` | nom propre f. 1re décl. | graphie (georges) |
 | *chelonites* | **chelonitis** | `L013303` | nom f. 3e décl. | genre-nombre (gaffiot) |
+| *cheme* | **chema** | `L013310` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *cheragra* | **chiragra** | `L013368` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *Cherronesos* | **Cherronesus** | `L013327` | nom propre f. 2e décl. | graphie (georges) |
 | *Chersonenses* | **Cherronenses** | `L013326` | nom propre m. pl. 3e décl. | graphie (ls) |
@@ -827,9 +840,7 @@
 | *Choerileum* | **Choerilium** | `L013434` | adjectif (nom propre) 1re cl. | graphie (georges) |
 | *cholerae* | **cholera** | `L013442` | nom f. 1re décl. | genre-nombre (gaffiot) |
 | *chondrilla* | **chondrille** | `L013449` | nom f. 1re décl. | genre-nombre (gaffiot) |
-| *chondrilla* | **condrilla** | `L016555` | nom f. 1re décl. | graphie (gaffiot) |
 | *chondrion* | **chondrille** | `L013449` | nom f. 1re décl. | graphie (gaffiot) |
-| *chondrion* | **condrilla** | `L016555` | nom f. 1re décl. | graphie (gaffiot) |
 | *chondrylle* | **chondrille** | `L013449` | nom f. 1re décl. | graphie (ls) |
 | *chora* | **Chora** | `L013451` | nom propre f. 1re décl. | doublon (gaffiot) |
 | *Chorasmi* | **Chorasmii** | `L013455` | nom propre m. pl. | graphie (gaffiot) |
@@ -887,6 +898,7 @@
 | *cinctia* | **Cinxia** | `L013838` | nom propre f. 1re décl. | graphie (ls) |
 | *cinctum* | **cinctus** | `L013787` | nom m. 4e décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *cinctus* | **cingo** | `L013807` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
+| *ciner* | **cinis** | `L013818` | nom m. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *cinerarium* | **cinerarius** | `L013794` | adjectif 1re cl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *cingillus* | **cingillum** | `L013806` | nom n. 2e décl. | genre-nombre (gaffiot) |
 | *ciniphes* | **cinifes** | `L013815` | nom f. pl. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -919,10 +931,10 @@
 | *circuitus* | **circumeo** | `L013968` | verbe irrég. tr. et intr. | forme (gaffiot), forme (ls) |
 | *circumactus* | **circumactus** | `L013907` | participe adj. 1re cl. | doublon (ls) |
 | *circumadsisto* | **circumassisto** | `L013923` | verbe 3e conj. intr. | graphie (gaffiot), graphie (georges) |
-| *circumadspicio* | **circumaspicio** | `L013922` | verbe 3e mixte conj. | graphie (georges) |
 | *circumaspicio* | **circumadspicio** | `L013910` | verbe 3e mixte conj. tr. | graphie (gaffiot) |
 | *circumcaedo* | **circumcido** | `L013932` | verbe 3e conj. tr. | graphie (georges) |
 | *circumcelliones* | **circelliones** | `L013866` | nom m. pl. 3e décl. | graphie (gaffiot) |
+| *circumclaudo* | **circumcludo** | `L013946` | verbe 3e conj. tr. | graphie (gaffiot), graphie (ls) |
 | *circumclusus* | **circumclausus** | `L013945` | participe adj. 1re cl. | graphie (gaffiot) |
 | *circumculco* | **circumcalco** | `L013927` | verbe 1re conj. tr. | graphie (ls) |
 | *circumdolatus* | **circumdolo** | `L013961` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -933,7 +945,7 @@
 | *circumfusus* | **circumfundo** | `L014004` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *circumgelatus* | **circumgelo** | `L014007` | verbe 1re conj. tr. | forme (gaffiot) |
 | *circumgressus* | **circumgredior** | `L014012` | verbe dép. 3e mixte conj. tr. | forme (gaffiot), forme (ls) |
-| *circumjacio* | **circumicio** | `L014024` | verbe 3e mixte conj. tr. | graphie (ls) |
+| *circumjacio* | **circumicio** | `L014024` | verbe 3e mixte conj. tr. | graphie (gaffiot), graphie (ls) |
 | *circumjectus* | **circumicio** | `L014024` | verbe 3e mixte conj. tr. | doublon (gaffiot), forme (ls) |
 | *circumiens* | **circumeo** | `L013968` | verbe irrég. tr. et intr. | forme (gaffiot) |
 | *circumjicio* | **circumicio** | `L014024` | verbe 3e mixte conj. tr. | graphie (ls) |
@@ -947,7 +959,7 @@
 | *circumlinio* | **circumlino** | `L014049` | verbe 3e conj. tr. | graphie (georges), graphie (ls) |
 | *circumluvium* | **circumluvio** | `L014058` | nom f. 3e décl. | doublon (georges), graphie (gaffiot) |
 | *circummissus* | **circummitto** | `L014062` | verbe 3e conj. tr. | forme (gaffiot) |
-| *circummoenio* | **circummunio** | `L014067` | verbe 4e conj. tr. | graphie (ls) |
+| *circummoenio* | **circummunio** | `L014067` | verbe 4e conj. tr. | graphie (georges), graphie (ls) |
 | *circummunitus* | **circummunio** | `L014067` | verbe 4e conj. tr. | forme (gaffiot) |
 | *circumpediles* | **circumpes** | `L014083` | nom m. | doublon (georges), graphie (gaffiot) |
 | *circumplicatus* | **circumplico** | `L014092` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -986,6 +998,7 @@
 | *circus* | **circum** | `L013903` | adverbe | genre-nombre (georges) |
 | *cirra* | **Cirrha** | `L014232` | nom propre f. 1re décl. | graphie (ls) |
 | *cirra* | **cirrus** | `L014237` | nom m. 2e décl. | genre-nombre (georges) |
+| *cissura* | **scissura** | `L063381` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Citaeis* | **Cytaeis** | `L019721` | nom propre f. 3e décl. | graphie (gaffiot) |
 | *Citarini* | **Cetarinus** | `L013051` | nom propre m. pl. 2e décl. | graphie (ls) |
 | *citarini* | **Cetarinus** | `L013051` | nom propre m. pl. 2e décl. | graphie (ls) |
@@ -1021,6 +1034,7 @@
 | *clavatus* | **clavo** | `L014482` | verbe 1re conj. tr. | forme (gaffiot), forme (ls) |
 | *Claudianus* | **Claudialis** | `L014453` | adjectif (nom propre) 2e cl. | graphie (georges) |
 | *claudo* | **claudeo** | `L014450` | verbe 3e conj. intr. | forme (georges), forme (ls), graphie (gaffiot), graphie (georges) |
+| *claudo* | **clausus** | `L014497` | participe adj. 1re cl. | graphie (georges), graphie (ls) |
 | *claudor* | **claudeor** | `L014451` | verbe dép. 2e conj. | graphie (gaffiot), graphie (georges) |
 | *claves* | **clavis** | `L014481` | nom f. 3e décl. | genre-nombre (georges) |
 | *clavola* | **clavula** | `L014498` | nom f. 1re décl. | graphie (georges), graphie (ls) |
@@ -1087,6 +1101,7 @@
 | *cluster* | **clyster** | `L014722` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *clustrum* | **claustra** | `L014488` | nom n. pl. 2e décl. | genre-nombre (georges), graphie (gaffiot), graphie (georges) |
 | *clusura* | **clausura** | `L014495` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *clusus* | **clausus** | `L014497` | participe adj. 1re cl. | graphie (gaffiot) |
 | *Clutemnestra* | **Clytaemnestra** | `L014726` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Clutidae* | **Clytidae** | `L014727` | nom propre m. pl. 1re décl. | graphie (gaffiot) |
 | *Clymenaeus* | **Clymeneius** | `L014717` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
@@ -1144,7 +1159,7 @@
 | *Coatrae* | **Choatra** | `L013423` | nom propre m. pl. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *coatrae* | **Choatra** | `L013423` | nom propre m. pl. 1re décl. | graphie (ls) |
 | *coaxatio* | **coassatio** | `L014846` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *coaxo* | **coasso** | `L014847` | verbe 1re conj. | graphie (gaffiot) |
+| *coaxo* | **coasso** | `L014847` | verbe 1re conj. | graphie (gaffiot), graphie (georges) |
 | *cobiomachus* | **Cobiamachus** | `L014853` | nom propre f. 2e décl. | graphie (ls) |
 | *cobius* | **gobius** | `L030792` | nom m. 3e décl. | graphie (georges) |
 | *coccetum* | **cocetum** | `L014876` | nom n. 2e décl. | graphie (gaffiot) |
@@ -1166,6 +1181,7 @@
 | *coclacae* | **cochlacae** | `L014877` | nom f. pl. 1re décl. | graphie (ls) |
 | *coclear* | **cochlear** | `L014879` | nom n. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *coclearis* | **cochlearis** | `L014880` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
+| *coco* | **coquo** | `L017978` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *cocolubis* | **cocolobis** | `L014904` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Cocossates* | **Cocosas** | `L014906` | nom propre m. pl. 3e décl. | graphie (gaffiot) |
 | *coctana* | **cottana** | `L018471` | nom n. pl. 2e décl. | graphie (georges), graphie (ls) |
@@ -1331,7 +1347,7 @@
 | *colluvium* | **colluvio** | `L015311` | nom f. 3e décl. | doublon (gaffiot), doublon (georges), forme (ls) |
 | *collyrus* | **collyris** | `L015321` | nom f. 3e décl. | graphie (georges) |
 | *Colminia* | **Colminiana** | `L015324` | nom propre f. | graphie (gaffiot), graphie (georges) |
-| *colobum* | **colobium** | `L015331` | nom n. 2e décl. | genre-nombre (georges), graphie (ls) |
+| *colobum* | **colobium** | `L015331` | nom n. 2e décl. | genre-nombre (georges), graphie (gaffiot), graphie (ls) |
 | *colocasium* | **colocasia** | `L015335` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *coloefium* | **colepium** | `L015140` | nom n. 2e décl. | graphie (georges) |
 | *coloephia* | **colyphia** | `L015442` | nom n. pl. 2e décl. | graphie (georges) |
@@ -1361,7 +1377,7 @@
 | *colustra* | **colostra** | `L015380` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Coluthus* | **Colluthus** | `L015302` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *colyfia* | **colyphia** | `L015442` | nom n. pl. 2e décl. | graphie (georges) |
-| *com* | **quom** | `L059400` | conjonction | graphie (georges) |
+| *com* | **cum** | `L019180` | conjonction | graphie (georges) |
 | *Comagene* | **Commagene** | `L015552` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Comagenus* | **Commagene** | `L015552` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *comans* | **comans** | `L015450` | participe adj. 2e cl. | doublon (ls) |
@@ -1384,7 +1400,7 @@
 | *comestor* | **comesor** | `L015491` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *comestur* | **comedo** | `L015485` | verbe 3e conj. tr. | forme (gaffiot) |
 | *comesus* | **comedo** | `L015485` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
-| *cometa* | **cometes** | `L015502` | nom m. 1re décl. | genre-nombre (georges), graphie (georges) |
+| *cometa* | **cometes** | `L015502` | nom m. 1re décl. | genre-nombre (georges), graphie (gaffiot), graphie (georges) |
 | *Comillomagum* | **Comillomagus** | `L015507` | nom propre | genre-nombre (gaffiot) |
 | *cominius* | **Colminiana** | `L015324` | nom propre f. | doublon (ls) |
 | *cominum* | **cuminum** | `L019197` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
@@ -1420,9 +1436,8 @@
 | *commessator* | **comissator** | `L015518` | nom m. 3e décl. | graphie (georges) |
 | *commessor* | **comissor** | `L015519` | verbe dép. 1re conj. intr. | graphie (ls) |
 | *commi* | **commis** | `L015684` | nom n. indécl. | graphie (gaffiot) |
-| *commi* | **cummi** | `L019202` | nom n. indécl. | graphie (gaffiot), graphie (georges) |
 | *commi* | **cummis** | `L019205` | nom n. indécl. | graphie (gaffiot), graphie (georges) |
-| *commi* | **gummi** | `L031210` | nom n. indécl. | graphie (gaffiot) |
+| *commi* | **gummi** | `L031210` | nom n. indécl. | graphie (gaffiot), graphie (georges) |
 | *commictus* | **commingo** | `L015675` | verbe 3e conj. tr. | doublon (gaffiot), forme (ls) |
 | *comminctus* | **commingo** | `L015675` | verbe 3e conj. tr. | forme (gaffiot) |
 | *Comminianus* | **Cominianus** | `L015508` | nom propre m. 2e décl. | graphie (gaffiot) |
@@ -1467,6 +1482,7 @@
 | *commurmuratus* | **commurmuror** | `L015809` | verbe dép. 1re conj. intr. | forme (gaffiot) |
 | *commuro* | **comburo** | `L015478` | verbe 3e conj. tr. | graphie (georges) |
 | *commutatus* | **commuto** | `L015816` | verbe 1re conj. tr. | forme (gaffiot) |
+| *como* | **comptus** | `L016098` | participe adj. 1re cl. | graphie (ls) |
 | *comoinis* | **communis** | `L015802` | adjectif 2e cl. | graphie (ls) |
 | *Comolodunum* | **Camulodunum** | `L011029` | nom propre n. 2e décl. | graphie (georges) |
 | *comotria* | **Commotria** | `L015776` | nom propre f. 1re décl. | graphie (gaffiot) |
@@ -1509,6 +1525,7 @@
 | *compluo* | **compluit** | `L016003` | verbe 3e conj. impers. | forme (gaffiot) |
 | *compluria* | **complures** | `L016005` | adjectif | graphie (georges) |
 | *compluries* | **compluriens** | `L016007` | adverbe | graphie (gaffiot), graphie (georges) |
+| *compono* | **compositus** | `L016040` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
 | *comportatus* | **comporto** | `L016025` | verbe 1re conj. tr. | forme (gaffiot) |
 | *comportionales* | **comportionales termini** | `L016023` | nom m. pl. 3e décl. | graphie (georges) |
 | *composeivi* | **compono** | `L016020` | verbe 3e conj. tr. | forme (gaffiot) |
@@ -1585,6 +1602,7 @@
 | *concla* | **conchula** | `L016235` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *conclamatus* | **conclamatus** | `L016306` | participe adj. 1re cl. | doublon (ls) |
 | *conclavium* | **conclave** | `L016312` | nom n. 3e décl. | genre-nombre (georges) |
+| *concludo* | **conclusus** | `L016325` | participe adj. 1re cl. | graphie (gaffiot), graphie (ls) |
 | *conclusus* | **concludo** | `L016317` | verbe 3e conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
 | *concoctus* | **concoquo** | `L016338` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *concoenatio* | **concenatio** | `L016188` | nom f. 3e décl. | graphie (georges), graphie (ls) |
@@ -1593,6 +1611,7 @@
 | *Concordiensis* | **Concordienses** | `L016349` | nom propre m. pl. 3e décl. | genre-nombre (georges) |
 | *concorporatus* | **concorporo** | `L016361` | verbe 1re conj. tr. | forme (gaffiot) |
 | *concreditus* | **concredo** | `L016366` | verbe 3e conj. tr. | forme (gaffiot) |
+| *concreduo* | **concredo** | `L016366` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *concrematus* | **concremo** | `L016370` | verbe 1re conj. tr. | forme (gaffiot) |
 | *concretus* | **concretus** | `L016381` | participe adj. 1re cl. | doublon (ls) |
 | *conctus* | **cunctus** | `L019243` | adjectif 1re cl. | graphie (georges) |
@@ -1614,12 +1633,10 @@
 | *conditus* | **condo** | `L016539` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *condocefactus* | **condocefacio** | `L016540` | verbe 3e mixte conj. tr. | forme (gaffiot) |
 | *condonatus* | **condono** | `L016551` | verbe 1re conj. tr. | forme (gaffiot) |
-| *condrilla* | **chondrille** | `L013449` | nom f. 1re décl. | graphie (georges) |
+| *condrilla* | **chondrille** | `L013449` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *condrille* | **chondrille** | `L013449` | nom f. 1re décl. | graphie (georges) |
-| *condrille* | **condrilla** | `L016555` | nom f. 1re décl. | genre-nombre (georges) |
 | *condrion* | **chondrille** | `L013449` | nom f. 1re décl. | graphie (georges) |
-| *condrion* | **condrilla** | `L016555` | nom f. 1re décl. | graphie (georges) |
-| *condrylla* | **condrilla** | `L016555` | nom f. 1re décl. | graphie (ls) |
+| *condrylla* | **chondrille** | `L013449` | nom f. 1re décl. | graphie (ls) |
 | *conductitius* | **conducticius** | `L016565` | adjectif 1re cl. | graphie (ls) |
 | *conductius* | **conducticius** | `L016565` | adjectif 1re cl. | graphie (ls) |
 | *condulus* | **condylus** | `L016584` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -1668,6 +1685,7 @@
 | *confuturum* | **consum** | `L017425` | verbe irrég. intr. | forme (ls) |
 | *confuturus* | **consum** | `L017425` | verbe irrég. intr. | forme (gaffiot) |
 | *congelatus* | **congelo** | `L016821` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
+| *congelesco* | **congelasco** | `L016818` | verbe 3e conj. intr. | graphie (gaffiot) |
 | *congemesco* | **congemisco** | `L016825` | verbe 3e conj. intr. | graphie (gaffiot) |
 | *congeminatus* | **congemino** | `L016823` | verbe 1re conj. tr. | forme (gaffiot) |
 | *congeneratus* | **congenero** | `L016830` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -1694,6 +1712,7 @@
 | *conila* | **cunila** | `L019265` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Conimbriga* | **Conimbrica** | `L016929` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *coninquo* | **coinquo** | `L015108` | verbe 3e conj. tr. | graphie (ls) |
+| *conire* | **coeo** | `L014972` | verbe irrég. tr. et intr. | forme (ls) |
 | *conisco* | **corusco** | `L018338` | verbe 1re conj. tr. et intr. | graphie (ls) |
 | *conisus* | **conitor** | `L016935` | verbe dép. 3e conj. intr. | forme (gaffiot), forme (ls) |
 | *conitum* | **coniptum** | `L016931` | nom n. 2e décl. | graphie (gaffiot), graphie (ls) |
@@ -1713,6 +1732,7 @@
 | *conlacrimo* | **collacrimo** | `L015163` | verbe 1re conj. tr. et intr. | graphie (gaffiot), graphie (ls) |
 | *conlactaneus* | **collactaneus** | `L015165` | nom m. 2e décl. | graphie (ls) |
 | *conlacteus* | **collacteus** | `L015166` | nom m. 2e décl. | graphie (ls) |
+| *conlactius* | **collacteus** | `L015166` | nom m. 2e décl. | graphie (georges) |
 | *conlaetor* | **collaetor** | `L015168` | verbe dép. 1re conj. intr. | graphie (ls) |
 | *conlaeuo* | **collevo** | `L015225` | verbe 1re conj. tr. | graphie (ls) |
 | *conlapsio* | **collapsio** | `L015169` | nom f. 3e décl. | graphie (ls) |
@@ -2174,8 +2194,8 @@
 | *copla* | **copula** | `L017948` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *coplae* | **cuplae** | `L019297` | nom f. pl. 1re décl. | graphie (gaffiot) |
 | *copo* | **caupo** | `L012374` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *copona* | **caupo** | `L012374` | nom m. 3e décl. | graphie (gaffiot) |
 | *copona* | **caupona** | `L012375` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
-| *copona* | **copo** | `L017931` | nom m. 3e décl. | graphie (gaffiot) |
 | *coponicula* | **cauponicula** | `L012378` | nom f. 1re décl. | graphie (georges) |
 | *coppadia* | **cuppedia** | `L019299` | nom n. pl. 2e décl. | graphie (ls) |
 | *copria* | **coprea** | `L017938` | nom m. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -2194,6 +2214,7 @@
 | *corbanas* | **corbona** | `L018026` | nom f. 1re décl. | graphie (gaffiot) |
 | *Corbio* | **Corbio** | `L018021` | nom propre f. 3e décl. | doublon (gaffiot) |
 | *corchorum* | **corchorus** | `L018033` | nom m. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
+| *corcodilus* | **crocodilus** | `L018856` | nom m. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *Corculum* | **Corculum** | `L018037` | nom propre n. 2e décl. | doublon (gaffiot) |
 | *Corculus* | **Corculum** | `L018037` | nom propre n. 2e décl. | genre-nombre (georges), genre-nombre (ls) |
 | *corculus* | **Corculum** | `L018037` | nom propre n. 2e décl. | genre-nombre (gaffiot) |
@@ -2232,7 +2253,6 @@
 | *cornus* | **cornus** | `L018162` | nom f. 2e décl. | doublon (gaffiot) |
 | *coro* | **curo** | `L019393` | verbe 1re conj. tr. | graphie (georges) |
 | *corocotta* | **crocotta** | `L018864` | nom m. 1re décl. | graphie (ls) |
-| *corocottas* | **crocottas** | `L018865` | nom m. 1re décl. | graphie (gaffiot) |
 | *Corona* | **corona** | `L018175` | nom f. 1re décl. | doublon (gaffiot), doublon (georges) |
 | *Coronaei* | **Coronaeus** | `L018178` | adjectif (nom propre) 1re cl. | genre-nombre (georges) |
 | *coronatus* | **corono** | `L018196` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -2262,6 +2282,7 @@
 | *corvos* | **corvus** | `L018343` | nom m. 2e décl. | graphie (georges) |
 | *Corus* | **caurus** | `L012391` | nom m. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *corus* | **caurus** | `L012391` | nom m. 2e décl. | graphie (georges), graphie (ls) |
+| *corus* | **chorus** | `L013487` | nom m. 2e décl. | graphie (georges) |
 | *coruscalis* | **coruscabilis** | `L018333` | adjectif 2e cl. | graphie (gaffiot) |
 | *Corycius* | **Corycius** | `L018350` | adjectif (nom propre) 1re cl. | doublon (gaffiot) |
 | *Corycos* | **Corycus** | `L018353` | nom propre m. 2e décl. | graphie (gaffiot) |
@@ -2301,7 +2322,6 @@
 | *cotidianus* | **cottidianus** | `L018477` | adjectif 1re cl. | graphie (ls) |
 | *cotidie* | **cottidie** | `L018478` | adverbe | graphie (ls) |
 | *cotidio* | **cottidio** | `L018479` | adverbe | graphie (ls) |
-| *cotidio* | **quotidio** | `L059430` | adverbe | graphie (ls) |
 | *cotila* | **cotula** | `L018487` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Cotiliae* | **Cutilia** | `L019481` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Cotiliae* | **Cutiliae** | `L019483` | nom propre f. pl. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -2315,6 +2335,7 @@
 | *cotoria* | **cotaria** | `L018446` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *cotoria* | **cotoriae** | `L018467` | nom f. pl. 1re décl. | genre-nombre (gaffiot) |
 | *Cottianae* | **Cottianus** | `L018473` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
+| *cottidianus* | **cottidiano** | `L018475` | adverbe | graphie (ls) |
 | *cottona* | **cottana** | `L018471` | nom n. pl. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *Cottus* | **Cotys** | `L018495` | nom propre m. 2e décl. | graphie (ls) |
 | *coturnatus* | **cothurnatus** | `L018452` | adjectif 1re cl. | graphie (georges) |
@@ -2370,6 +2391,7 @@
 | *Cremmyon* | **Cromyon** | `L018877` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *cremmyon* | **Cromyon** | `L018877` | nom propre m. 3e décl. | graphie (ls) |
 | *Creon* | **Creo** | `L018667` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
+| *crepae* | **capra** | `L011431` | nom f. 1re décl. | forme (ls) |
 | *crepiculum* | **crepitulum** | `L018691` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *crepidulum* | **crepitulum** | `L018691` | nom n. 2e décl. | graphie (georges), graphie (ls) |
 | *Cresius* | **Cresius** | `L018706` | adjectif (nom propre) 1re cl. | doublon (ls) |
@@ -2406,6 +2428,7 @@
 | *croco* | **crocio** | `L018842` | verbe 4e conj. intr. | graphie (georges) |
 | *crocodileon* | **crocodilion** | `L018851` | nom n. 2e décl. | graphie (ls) |
 | *Crocos* | **Crocus** | `L018868` | nom propre m. 2e décl. | genre-nombre (georges), graphie (gaffiot), graphie (ls) |
+| *crocos* | **crocum** | `L018867` | nom n. 2e décl. | graphie (ls) |
 | *crocottas* | **corocottas** | `L018168` | nom m. 1re décl. | graphie (georges) |
 | *crocuphantia* | **crocofantia** | `L018857` | nom f. 1re décl. | graphie (ls) |
 | *crocus* | **crocum** | `L018867` | nom n. 2e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
@@ -2453,6 +2476,7 @@
 | *Cuccium* | **Cucci** | `L019053` | nom propre | graphie (gaffiot) |
 | *cuccubio* | **cucubio** | `L019060` | verbe 4e conj. intr. | graphie (gaffiot), graphie (georges) |
 | *cuccuma* | **cucuma** | `L019069` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
+| *cuchlia* | **coclea** | `L014893` | nom f. 1re décl. | graphie (gaffiot) |
 | *Cucinus* | **Cycnus** | `L019539` | nom propre m. 2e décl. | graphie (georges) |
 | *Cucinus* | **cycnus** | `L019540` | nom m. 2e décl. | graphie (georges) |
 | *cuculio* | **cucullio** | `L019064` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -2460,6 +2484,7 @@
 | *cucullum* | **cucullus** | `L019066` | nom m. 2e décl. | genre-nombre (georges) |
 | *cucullus* | **cuculus** | `L019068` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *cucumellum* | **cucumella** | `L019070` | nom f. 1re décl. | genre-nombre (georges) |
+| *cucumer* | **cucumis** | `L019075` | nom m. 3e décl. | graphie (gaffiot) |
 | *cucurbitivus* | **cucurbitinus** | `L019081` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *cucurrio* | **cucurio** | `L019084` | verbe 4e conj. intr. | graphie (gaffiot) |
 | *cucurru* | **cuccuru** | `L019054` | interjection | graphie (ls) |
@@ -2472,7 +2497,7 @@
 | *cujus* | **quojus** | `L059398` | adjectif 1re cl. | graphie (ls) |
 | *cuiusmodi* | **cujusmodi** | `L019104` |  | graphie (georges) |
 | *culcitra* | **culcita** | `L019114` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
-| *culcitula* | **culcitella** | `L019116` | nom f. 1re décl. | graphie (gaffiot) |
+| *culcitula* | **culcitella** | `L019116` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *culearis* | **cullearis** | `L019135` | adjectif 2e cl. | graphie (georges), graphie (ls) |
 | *Culeo* | **Culleo** | `L019136` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *culeum* | **culleus** | `L019138` | nom m. 2e décl. | forme (georges) |
@@ -2497,11 +2522,13 @@
 | *cumbula* | **cymbula** | `L019586` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *Cume* | **Cumae** | `L019181` | nom propre f. pl. 1re décl. | graphie (gaffiot) |
 | *cumerum* | **cumera** | `L019193` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
+| *cumminosus* | **gummosus** | `L031215` | adjectif 1re cl. | graphie (georges) |
 | *cumulatus* | **cumulatus** | `L019218` | participe adj. 1re cl. | doublon (ls) |
 | *cuna* | **cunae** | `L019224` | nom f. pl. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *cunchis* | **conchis** | `L016233` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *cunctamentum* | **cunctamen** | `L019228` | nom n. 3e décl. | doublon (georges), graphie (gaffiot) |
 | *cuneatus* | **cuneatus** | `L019246` | participe adj. 1re cl. | doublon (ls) |
+| *cunebula* | **cunila** | `L019265` | nom f. 1re décl. | graphie (gaffiot) |
 | *cunela* | **cunila** | `L019265` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *cunger* | **conger** | `L016836` | nom m. 2e décl. | graphie (georges) |
 | *Cunice* | **Cynice** | `L019610` | adverbe | graphie (georges) |
@@ -2510,7 +2537,7 @@
 | *cunifer* | **conifer** | `L016926` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *cunque* | **cumque** | `L019210` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *cunus* | **cunnus** | `L019271` | nom m. 2e décl. | graphie (georges) |
-| *cupa* | **copa** | `L017909` | nom f. 1re décl. | graphie (ls) |
+| *cupa* | **copa** | `L017909` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *cupedia* | **cuppedia** | `L019298` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *cupedinarius* | **cuppedinarius** | `L019300` | adjectif 1re cl. | graphie (georges) |
 | *cupedium* | **cuppedium** | `L019302` | nom n. 2e décl. | graphie (georges) |
@@ -2519,6 +2546,7 @@
 | *cupes* | **cuppes** | `L019304` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *cupiens* | **cupiens** | `L019289` | participe adj. 2e cl. | doublon (ls) |
 | *cupitus* | **cupio** | `L019291` | verbe 3e mixte conj. tr. | forme (gaffiot), forme (ls) |
+| *cupla* | **copula** | `L017948` | nom f. 1re décl. | graphie (georges), graphie (ls) |
 | *cupla* | **cupula** | `L019314` | nom f. 1re décl. | graphie (ls) |
 | *cupo* | **caupo** | `L012374` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *cuppa* | **cupa** | `L019273` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
@@ -2622,6 +2650,7 @@
 | *cyprinus* | **cuprinus** | `L019312` | adjectif 1re cl. | graphie (ls) |
 | *Cypris* | **Cypris** | `L019674` | nom propre f. 3e décl. | doublon (georges) |
 | *Cyprius* | **Ciprius** | `L076739` | nom propre f. 2e décl. | graphie (gaffiot) |
+| *Cyprius* | **Cyprius** | `L019676` | adjectif (nom propre) 1re cl. | doublon (ls) |
 | *cyprum* | **cuprum** | `L019313` | nom n. 2e décl. | graphie (gaffiot) |
 | *cypsellus* | **cypselus** | `L019686` | nom m. 2e décl. | graphie (ls) |
 | *Cyrenae* | **Cyrene** | `L019696` | nom propre f. pl. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -2630,6 +2659,7 @@
 | *Cyreus* | **Cyrea** | `L019689` | nom propre n. pl. 2e décl. | genre-nombre (georges) |
 | *Cyrnaeus* | **Cyrneus** | `L019706` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *Cyrne* | **Cyrneus** | `L019706` | adjectif (nom propre) 1re cl. | forme (gaffiot) |
+| *cyrnea* | **hirnea** | `L032432` | nom f. 1re décl. | graphie (gaffiot) |
 | *Cyrnus* | **Cyrneus** | `L019706` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *Cyrnus* | **Cyrnos** | `L019708` | nom propre f. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *cyrrestica* | **Cyrrhestica** | `L019711` | nom propre f. 1re décl. | graphie (ls) |

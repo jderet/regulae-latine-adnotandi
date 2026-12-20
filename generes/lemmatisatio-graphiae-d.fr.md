@@ -1,4 +1,4 @@
-978 renvois.
+1011 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@
 | *daphne* | **daphne** | `L019910` | nom f. 1re décl. | doublon (gaffiot) |
 | *Daphnenses* | **Daphnensis** | `L019911` | adjectif (nom propre) 2e cl. | genre-nombre (georges) |
 | *Daphnicus* | **Daphnensis** | `L019911` | adjectif (nom propre) 2e cl. | graphie (georges) |
+| *dapis* | **daps** | `L019923` | nom f. 3e décl. | graphie (gaffiot) |
 | *dapsile* | **dapsilis** | `L019925` | adjectif 2e cl. | genre-nombre (gaffiot), genre-nombre (georges), genre-nombre (ls) |
 | *dapsiliter* | **dapsile** | `L019924` | adverbe | forme (georges) |
 | *Dardanidae* | **Dardanides** | `L019938` | nom propre m. 1re décl. | genre-nombre (gaffiot) |
@@ -76,7 +77,8 @@
 | *deauratus* | **deauro** | `L020035` | verbe 1re conj. tr. | forme (gaffiot) |
 | *debaccho* | **debacchor** | `L020038` | verbe dép. 1re conj. intr. | forme (georges), genre-nombre (georges) |
 | *debellatus* | **debello** | `L020044` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
-| *debilo* | **debil** | `L020048` | adjectif 2e cl. | forme (georges) |
+| *debil* | **debilis** | `L020049` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
+| *debilo* | **debilis** | `L020049` | adjectif 2e cl. | forme (georges) |
 | *Debitum* | **debitum** | `L020060` | nom n. 2e décl. | doublon (ls) |
 | *debitus* | **debitum** | `L020060` | nom n. 2e décl. | forme (gaffiot) |
 | *debriatus* | **deebriatus** | `L020418` | adjectif 1re cl. | graphie (gaffiot) |
@@ -89,16 +91,20 @@
 | *decemnovennalis* | **decennovennalis** | `L020145` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
 | *Decemnovium* | **Decennovium** | `L020146` | nom propre n. 2e décl. | graphie (georges) |
 | *decemvir* | **decemviri** | `L020136` | nom m. 2e décl. | graphie (gaffiot), graphie (ls) |
-| *decenus* | **deceni** | `L020138` | adjectif pl. 1re cl. | genre-nombre (georges) |
+| *deceni* | **deni** | `L021017` | adjectif pl. 1re cl. | graphie (gaffiot), graphie (georges) |
+| *decenus* | **deni** | `L021017` | adjectif pl. 1re cl. | genre-nombre (georges) |
 | *deceo* | **deleo** | `L020733` | verbe 2e conj. tr. | forme (gaffiot), graphie (georges) |
 | *deceptus* | **decipio** | `L020216` | verbe 3e mixte conj. tr. | forme (gaffiot), forme (ls) |
 | *decertatus* | **decerto** | `L020170` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
 | *decesse* | **decedo** | `L020113` | verbe 3e conj. intr. | forme (gaffiot) |
 | *Deciatum* | **Deciates** | `L020184` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *Decii* | **Decius** | `L020224` | nom propre m. 2e décl. | genre-nombre (gaffiot) |
-| *decimae* | **decuma** | `L020322` | nom f. 1re décl. | doublon (gaffiot) |
+| *decima* | **decima** | `L020197` | nom f. 1re décl. | doublon (gaffiot) |
+| *decimae* | **decima** | `L020197` | nom f. 1re décl. | doublon (gaffiot) |
+| *decimanus* | **decumanus** | `L020325` | nom m. 2e décl. | graphie (gaffiot) |
 | *decimatus* | **decumatus** | `L020327` | participe adj. 1re cl. | forme (georges) |
 | *decimo* | **decimo** | `L020208` | verbe 1re conj. tr. | doublon (georges) |
+| *decimus* | **decima** | `L020197` | nom f. 1re décl. | graphie (ls) |
 | *decipulum* | **decipula** | `L020217` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *declamatus* | **declamo** | `L020234` | verbe 1re conj. tr. et intr. | forme (gaffiot) |
 | *declaratus* | **declaro** | `L020239` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -109,10 +115,11 @@
 | *Decola* | **Decula** | `L020314` | nom propre m. 1re décl. | graphie (gaffiot) |
 | *decollatus* | **decollo** | `L020264` | verbe 1re conj. tr. | forme (gaffiot) |
 | *decoloratus* | **decoloro** | `L020271` | verbe 1re conj. tr. | forme (georges) |
+| *decoris* | **decor** | `L020280` | adjectif 2e cl. | graphie (ls) |
 | *decucurri* | **decurro** | `L020348` | verbe 3e conj. intr. | forme (gaffiot) |
 | *decum* | **decimum** | `L020211` | adverbe | graphie (gaffiot) |
 | *Decuma* | **Decima** | `L020196` | nom propre f. 1re décl. | graphie (georges) |
-| *decuma* | **decuma** | `L020322` | nom f. 1re décl. | doublon (georges) |
+| *decuma* | **decima** | `L020197` | nom f. 1re décl. | doublon (georges), graphie (georges) |
 | *decumanus* | **decimanus** | `L020200` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *decumo* | **decimo** | `L020208` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *decumus* | **decimo** | `L020208` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges) |
@@ -186,6 +193,7 @@
 | *defossus* | **defodio** | `L020527` | verbe 3e mixte conj. tr. | forme (gaffiot), forme (ls) |
 | *defractus* | **defringo** | `L020561` | verbe 3e conj. tr. | forme (gaffiot) |
 | *defraenatus* | **defrenatus** | `L020555` | adjectif 1re cl. | graphie (gaffiot) |
+| *defragro* | **deflagro** | `L020502` | verbe 1re conj. tr. et intr. | graphie (georges) |
 | *defretum* | **defrutum** | `L020571` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *defricatus* | **defrico** | `L020559` | verbe 1re conj. tr. | forme (gaffiot) |
 | *defrictum* | **defrutum** | `L020571` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
@@ -229,6 +237,7 @@
 | *delaevo* | **delevo** | `L020743` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *delapidatus* | **delapido** | `L020696` | verbe 1re conj. tr. | forme (gaffiot) |
 | *delapsus* | **delabor** | `L020685` | verbe dép. 3e conj. intr. | forme (gaffiot), forme (ls) |
+| *delargior* | **dilargior** | `L022272` | verbe dép. 4e conj. tr. | graphie (gaffiot), graphie (georges) |
 | *delassatus* | **delasso** | `L020702` | verbe 1re conj. tr. | forme (gaffiot) |
 | *delatus* | **defero** | `L020465` | verbe irrég. tr. | forme (gaffiot) |
 | *delavatus* | **delavo** | `L020710` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -290,6 +299,7 @@
 | *demereor* | **demereo** | `L020889` | verbe 2e conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
 | *demersus* | **demersus** | `L020895` | participe adj. 1re cl. | doublon (ls) |
 | *demessus* | **demeto** | `L020902` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
+| *demetior* | **dimetior** | `L022341` | verbe dép. 4e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *demeto* | **dimeto** | `L022342` | verbe dép. 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *demetor* | **dimeto** | `L022342` | verbe dép. 1re conj. tr. | graphie (gaffiot) |
 | *demiratus* | **demiror** | `L020922` | verbe dép. 1re conj. tr. | forme (gaffiot) |
@@ -350,6 +360,7 @@
 | *depoclo* | **depoculo** | `L021184` | verbe 1re conj. | graphie (gaffiot) |
 | *depolitus* | **depolio** | `L021185` | verbe 4e conj. tr. | forme (gaffiot) |
 | *deponens* | **deponens** | `L021191` | participe adj. 2e cl. | doublon (ls) |
+| *depono* | **depositus** | `L021213` | participe adj. 1re cl. | graphie (gaffiot) |
 | *depopulo* | **depopulor** | `L021201` | verbe dép. 1re conj. tr. | forme (gaffiot), forme (georges), forme (ls) |
 | *depopulor* | **depopulor** | `L021201` | verbe dép. 1re conj. tr. | doublon (ls) |
 | *deportatus* | **deporto** | `L021205` | verbe 1re conj. tr. | forme (gaffiot) |
@@ -379,7 +390,7 @@
 | *Dercebii* | **Derbix** | `L021310` | nom propre m. pl. 3e décl. | doublon (georges), graphie (gaffiot) |
 | *Dercebius* | **Derbix** | `L021310` | nom propre m. pl. 3e décl. | doublon (gaffiot) |
 | *Derceto* | **Dercetis** | `L021313` | nom propre f. 4e décl. | graphie (gaffiot), graphie (georges) |
-| *derectus* | **directus** | `L022531` | participe adj. 1re cl. | graphie (gaffiot) |
+| *derectus* | **directus** | `L022531` | participe adj. 1re cl. | graphie (gaffiot), graphie (georges) |
 | *derelictus* | **derelinquo** | `L021322` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *dereptus* | **deripio** | `L021333` | verbe 3e mixte conj. tr. | forme (gaffiot), forme (ls) |
 | *derigo* | **dirigo** | `L022544` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -400,6 +411,7 @@
 | *desertus* | **desertus** | `L021412` | participe adj. 1re cl. | doublon (ls) |
 | *desi* | **desino** | `L021451` | verbe 3e conj. tr. et intr. | forme (gaffiot) |
 | *desidiose* | **desidiose** | `L021438` | adverbe | doublon (ls) |
+| *desioculus* | **defioculus** | `L020497` | nom m. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *desit* | **desino** | `L021451` | verbe 3e conj. tr. et intr. | graphie (gaffiot) |
 | *desitus* | **desino** | `L021451` | verbe 3e conj. tr. et intr. | doublon (gaffiot), forme (ls) |
 | *desivi* | **desino** | `L021451` | verbe 3e conj. tr. et intr. | forme (gaffiot) |
@@ -482,6 +494,7 @@
 | *dextrovorsum* | **dextrorsum** | `L021797` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *dextumus* | **dextimus** | `L021788` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *Dia* | **Dea** | `L020007` | nom propre | graphie (gaffiot) |
+| *diacon* | **diaconus** | `L021848` | nom m. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *diaconia* | **diaconium** | `L021847` | nom n. 2e décl. | genre-nombre (gaffiot) |
 | *diacopon* | **diacopron** | `L021852` | nom n. indécl. | graphie (gaffiot) |
 | *diadumenos* | **diadumenus** | `L021861` | adjectif 1re cl. | graphie (gaffiot) |
@@ -531,6 +544,7 @@
 | *dieta* | **diaeta** | `L021863` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *diffamatus* | **diffamo** | `L022138` | verbe 1re conj. tr. | forme (georges) |
 | *difficile* | **difficile** | `L022149` | adverbe | doublon (ls) |
+| *difficiliter* | **difficulter** | `L022156` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *difficul* | **difficilis** | `L022151` | adjectif 2e cl. | doublon (gaffiot), doublon (georges), forme (ls) |
 | *diffinio* | **definio** | `L020488` | verbe 4e conj. tr. | graphie (gaffiot), graphie (georges) |
 | *diffinitio* | **definitio** | `L020491` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
@@ -567,6 +581,7 @@
 | *dilectus* | **delectus** | `L020721` | nom m. 4e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *dilectus* | **deligo** | `L020788` | verbe 3e conj. tr. | graphie (georges) |
 | *dilectus* | **dilectus** | `L022291` | participe adj. 1re cl. | doublon (ls) |
+| *dilenimentum* | **delenimentum** | `L020728` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *diliquesco* | **deliquesco** | `L020804` | verbe 3e conj. intr. | graphie (georges) |
 | *dimensa* | **dimetior** | `L022341` | verbe dép. 4e conj. tr. | doublon (georges) |
 | *dimensum* | **dimetior** | `L022341` | verbe dép. 4e conj. tr. | doublon (georges) |
@@ -605,7 +620,8 @@
 | *Dioscori* | **Dioscuri** | `L022452` | nom propre m. pl. 1re décl. | graphie (gaffiot) |
 | *Dioscuridae* | **Dioscuri** | `L022452` | nom propre m. pl. 1re décl. | graphie (gaffiot) |
 | *Dioscurides* | **Dioscuri** | `L022452` | nom propre m. pl. 1re décl. | graphie (gaffiot) |
-| *diphthongos* | **diphthongus** | `L022474` | nom f. 2e décl. | graphie (georges) |
+| *diphthongos* | **diphthongus** | `L022474` | nom f. 2e décl. | graphie (gaffiot), graphie (georges) |
+| *diplasium* | **diplasion** | `L022478` | nom n. 2e décl. | graphie (georges) |
 | *diplomarium* | **diplomarius** | `L022484` | nom m. 2e décl. | genre-nombre (gaffiot) |
 | *dipondiarius* | **dupondiarius** | `L023778` | adjectif 1re cl. | graphie (georges) |
 | *dipondiarius* | **dupondiarius** | `L023779` | nom m. 2e décl. | graphie (georges) |
@@ -627,6 +643,7 @@
 | *dirigeo* | **derigeo** | `L021331` | verbe 2e conj. tr. | graphie (gaffiot) |
 | *dirigesco* | **derigeo** | `L021331` | verbe 2e conj. tr. | graphie (gaffiot) |
 | *dirigesco* | **derigesco** | `L021332` | verbe 3e conj. intr. | graphie (gaffiot), graphie (georges) |
+| *dirigo* | **directus** | `L022531` | participe adj. 1re cl. | graphie (ls) |
 | *Dirinum* | **Dirino** | `L022547` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *Diris* | **Dyris** | `L023864` | nom propre m. 3e décl. | graphie (gaffiot) |
 | *diruptus* | **dirumpo** | `L022555` | verbe 3e conj. tr. | doublon (gaffiot), forme (ls) |
@@ -675,6 +692,7 @@
 | *dispartitio* | **dispertitio** | `L022787` | nom f. 3e décl. | graphie (georges) |
 | *dispectus* | **dispicio** | `L022794` | verbe 3e mixte conj. tr. et intr. | doublon (gaffiot), doublon (georges), forme (ls) |
 | *dispendo* | **dispando** | `L022739` | verbe 3e conj. tr. | genre-nombre (georges), graphie (gaffiot), graphie (georges), graphie (ls) |
+| *dispenno* | **dispando** | `L022739` | verbe 3e conj. tr. | graphie (georges), graphie (ls) |
 | *dispensatus* | **dispenso** | `L022772` | verbe 1re conj. tr. | forme (gaffiot) |
 | *dispensus* | **dispendo** | `L022763` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *disperditio* | **dispertitio** | `L022787` | nom f. 3e décl. | graphie (ls) |
@@ -687,6 +705,7 @@
 | *Dispiter* | **Diespiter** | `L022129` | nom propre m. 3e décl. | genre-nombre (georges), graphie (gaffiot), graphie (georges), graphie (ls) |
 | *displicitus* | **displiceo** | `L022799` | verbe 2e conj. intr. | forme (gaffiot) |
 | *displosus* | **displodo** | `L022801` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
+| *dispolio* | **despolio** | `L021508` | verbe 1re conj. tr. | graphie (georges), graphie (ls) |
 | *dispondius* | **dispondeus** | `L022805` | nom m. 2e décl. | graphie (gaffiot) |
 | *dispositus* | **dispositus** | `L022814` | participe adj. 1re cl. | doublon (ls) |
 | *dispostus* | **dispono** | `L022806` | verbe 3e conj. tr. | forme (gaffiot) |
@@ -694,6 +713,7 @@
 | *dispuo* | **despuo** | `L021519` | verbe 3e conj. tr. et intr. | graphie (gaffiot) |
 | *disrapio* | **dirapio** | `L022508` | verbe 3e mixte conj. tr. | graphie (gaffiot), graphie (georges) |
 | *disrumpo* | **dirumpo** | `L022555` | verbe 3e conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *dissaepio* | **dissaeptum** | `L022842` | nom n. 2e décl. | graphie (ls) |
 | *dissaeptus* | **dissaepio** | `L022840` | verbe 4e conj. tr. | forme (gaffiot), forme (ls) |
 | *dissauior* | **dissuavior** | `L022924` | verbe dép. 1re conj. tr. | graphie (ls) |
 | *dissavior* | **dissuavior** | `L022924` | verbe dép. 1re conj. tr. | graphie (ls) |
@@ -722,7 +742,7 @@
 | *dissolutus* | **dissolutus** | `L022913` | participe adj. 1re cl. | doublon (ls) |
 | *dissuavio* | **dissavio** | `L022843` | verbe 1re conj. tr. | graphie (georges) |
 | *dissuavior* | **dissavio** | `L022843` | verbe 1re conj. tr. | graphie (georges) |
-| *dissulco* | **disulco** | `L023013` | verbe 1re conj. tr. | graphie (georges) |
+| *dissuesco* | **desuesco** | `L021573` | verbe 3e conj. tr. et intr. | graphie (georges), graphie (ls) |
 | *dissulio* | **dissilio** | `L022880` | verbe 4e conj. intr. | graphie (georges) |
 | *dissupo* | **dissipo** | `L022896` | verbe 1re conj. tr. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *dissutus* | **dissuo** | `L022930` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
@@ -738,6 +758,7 @@
 | *distortus* | **distortus** | `L022981` | participe adj. 1re cl. | doublon (ls) |
 | *distractus* | **distractus** | `L022984` | participe adj. 1re cl. | doublon (ls) |
 | *distributus* | **distribuo** | `L022989` | verbe 3e conj. tr. | doublon (gaffiot), doublon (georges), forme (ls) |
+| *districtivus* | **destrictivus** | `L021549` | adjectif 1re cl. | graphie (gaffiot), graphie (ls) |
 | *districtus* | **districtus** | `L023002` | participe adj. 1re cl. | doublon (ls) |
 | *disturbatus* | **disturbo** | `L023010` | verbe 1re conj. tr. | forme (gaffiot) |
 | *disulcis* | **dissulcus** | `L022928` | nom m. 2e décl. | graphie (gaffiot) |
@@ -745,6 +766,7 @@
 | *disulcus* | **dissulcus** | `L022928` | nom m. 2e décl. | graphie (gaffiot) |
 | *disyllaba* | **disyllabae** | `L023015` | nom f. pl. 1re décl. | genre-nombre (ls) |
 | *ditatus* | **dito** | `L023032` | verbe 1re conj. tr. | forme (gaffiot) |
+| *ditiae* | **divitiae** | `L023113` | nom f. pl. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *ditio* | **dicio** | `L022047` | nom f. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Ditis* | **Dis** | `L022562` | nom propre m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *ditis* | **dis** | `L022564` | adjectif 2e cl. | graphie (georges) |
@@ -755,6 +777,7 @@
 | *diuerro* | **deverro** | `L021699` | verbe 3e conj. tr. | graphie (ls) |
 | *diverro* | **deverro** | `L021699` | verbe 3e conj. tr. | graphie (ls) |
 | *diversitor* | **deversitor** | `L021702` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
+| *diversor* | **deversor** | `L021703` | verbe dép. 1re conj. intr. | graphie (georges) |
 | *diversor* | **deversor** | `L021704` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *diuersorius* | **deversorius** | `L021707` | adjectif 1re cl. | graphie (ls) |
 | *diversus* | **diversus** | `L023062` | participe adj. 1re cl. | doublon (ls) |
@@ -783,7 +806,7 @@
 | *divos* | **divus** | `L023152` | adjectif 1re cl. | graphie (georges) |
 | *divos* | **divus** | `L023153` | nom m. 2e décl. | graphie (georges) |
 | *diurna* | **diurnus** | `L023133` | adjectif 1re cl. | genre-nombre (georges), genre-nombre (ls) |
-| *dius* | **diu** | `L023035` | adverbe | graphie (georges) |
+| *dius* | **diu** | `L023035` | adverbe | graphie (gaffiot), graphie (georges) |
 | *dius* | **dives** | `L023064` | adjectif 2e cl. | graphie (georges) |
 | *dius* | **divus** | `L023152` | adjectif 1re cl. | graphie (georges), graphie (ls) |
 | *diutine* | **diutine** | `L023137` | adverbe | doublon (ls) |
@@ -837,15 +860,17 @@
 | *domnicus* | **dominicus** | `L023324` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *domnina* | **domina** | `L023308` | nom f. 1re décl. | graphie (georges) |
 | *Domnotonus* | **Dumnotonus** | `L023708` | nom propre m. | graphie (gaffiot) |
-| *domnula* | **dominula** | `L023328` | nom f. 1re décl. | graphie (georges) |
+| *domnula* | **dominula** | `L023328` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *domnulus* | **dominulus** | `L023329` | nom m. 2e décl. | graphie (georges) |
 | *domnus* | **dominus** | `L023330` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *domuis* | **domus** | `L023358` | nom f. 4e décl. | forme (gaffiot) |
 | *domuscula* | **domuncula** | `L023357` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Donatianus* | **Donatiani** | `L023365` | nom propre m. pl. 2e décl. | genre-nombre (georges) |
 | *donatus* | **dono** | `L023384` | verbe 1re conj. tr. | forme (gaffiot) |
-| *doneque* | **donique** | `L023382` | conjonction | graphie (gaffiot), graphie (georges) |
+| *doneque* | **donec** | `L023378` | conjonction | graphie (gaffiot), graphie (georges) |
 | *donicum* | **donicum** | `L023380` | conjonction | doublon (ls) |
+| *donique* | **donec** | `L023378` | conjonction | graphie (gaffiot), graphie (georges) |
+| *Donoessa* | **Donusa** | `L023388` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Dorion* | **Dorium** | `L023411` | nom propre n. 2e décl. | graphie (georges) |
 | *Doris* | **Dores** | `L023397` | nom propre m. pl. 3e décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *Doriscon* | **Doriscos** | `L023408` | nom propre f. 2e décl. | genre-nombre (gaffiot) |
@@ -908,15 +933,19 @@
 | *ductum* | **ductus** | `L023633` | nom m. 4e décl. | genre-nombre (georges) |
 | *ductus* | **duco** | `L023622` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *Duelius* | **Duellius** | `L023641` | adjectif (nom propre) 1re cl. | graphie (georges) |
+| *duellator* | **bellator** | `L008726` | nom m. 3e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *duellicus* | **bellicus** | `L008740` | adjectif 1re cl. | graphie (gaffiot), graphie (georges) |
 | *Duellona* | **Bellona** | `L008756` | nom propre f. 1re décl. | doublon (gaffiot), doublon (georges) |
 | *duellum* | **bellum** | `L008767` | nom n. 2e décl. | doublon (gaffiot), doublon (georges) |
 | *Duelona* | **Bellona** | `L008756` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges) |
+| *duidens* | **bidens** | `L009037` | adjectif 2e cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *duigae* | **bigae** | `L009074` | nom f. pl. 1re décl. | doublon (gaffiot) |
 | *duilanx* | **bilanx** | `L009096` | adjectif 2e cl. | genre-nombre (georges) |
 | *Duilius* | **Duellius** | `L023641` | adjectif (nom propre) 1re cl. | graphie (ls) |
 | *Duillius* | **Duellius** | `L023641` | adjectif (nom propre) 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *duim* | **do** | `L023159` | verbe 1re conj. tr. | forme (gaffiot) |
-| *duipes* | **bipes** | `L009174` | adjectif 2e cl. | genre-nombre (georges), graphie (georges) |
+| *duini* | **bini** | `L009139` | adjectif pl. 1re cl. | graphie (gaffiot) |
+| *duipes* | **bipes** | `L009174` | adjectif 2e cl. | genre-nombre (georges), graphie (gaffiot), graphie (georges) |
 | *duitor* | **do** | `L023159` | verbe 1re conj. tr. | forme (gaffiot) |
 | *dulcatus* | **dulco** | `L023683` | verbe 1re conj. tr. | forme (gaffiot) |
 | *dulcisco* | **dulcesco** | `L023661` | verbe 3e conj. intr. | graphie (georges) |
@@ -934,15 +963,19 @@
 | *dumus* | **dumosus** | `L023709` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *dunamis* | **dynamis** | `L023859` | nom f. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *duntaxat* | **dumtaxat** | `L023710` | adverbe | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *duocenteni* | **ducenteni** | `L023613` | adjectif pl. 1re cl. | graphie (gaffiot), graphie (georges) |
 | *duocenti* | **ducenti** | `L023616` | adjectif pl. 1re cl. | graphie (georges) |
 | *duodeci* | **duodecim** | `L023725` | numéral | graphie (georges) |
 | *duodeciens* | **duodecies** | `L023723` | adverbe | graphie (georges) |
+| *duodennium* | **duodecennium** | `L023721` | nom n. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *duodenus* | **duodeni** | `L023731` | adjectif pl. 1re cl. | genre-nombre (georges) |
 | *duodetricies* | **duodetriciens** | `L023746` | adverbe | graphie (gaffiot), graphie (georges) |
 | *duodevicensimus* | **duodevicesimus** | `L023749` | adjectif 1re cl. | graphie (georges) |
 | *duodevigesimus* | **duodevicesimus** | `L023749` | adjectif 1re cl. | graphie (gaffiot) |
 | *duodrantalis* | **dodrantalis** | `L023211` | adjectif 2e cl. | genre-nombre (georges), graphie (gaffiot), graphie (georges) |
 | *duoetvicensimus* | **duoetvicesimus** | `L023752` | adjectif 1re cl. | graphie (georges) |
+| *duonus* | **bonus** | `L009501` | adjectif 1re cl. | graphie (gaffiot) |
+| *duopondium* | **dipondium** | `L022488` | nom m. 2e décl. | graphie (gaffiot) |
 | *duovir* | **duumvir** | `L023838` | nom m. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *duoviralis* | **duumvir** | `L023838` | nom m. 2e décl. | graphie (gaffiot) |
 | *duoviralis* | **duumviralis** | `L023843` | nom m. 3e décl. | graphie (georges) |

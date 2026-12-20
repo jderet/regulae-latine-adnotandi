@@ -1,4 +1,4 @@
-1618 entrées.
+1615 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -111,7 +111,7 @@
 | **salvo** | VERB | `L062418` | 41 |  |  | salvo 14 | saluo 21 | saluo 2 | saluo 4 |
 | **salus** | NOUN | `L062419` | 216 | salus 11 | salus 4 | salus 85 | salus 79 | salus 21 | salus 16 |
 | **salus** | PROPN | `L062419` | 1 |  |  | Salus 1 |  |  |  |
-| **salutare** | NOUN | `L062421,L062422` | 3 |  |  | salutare 3 |  |  |  |
+| **salutare** | NOUN | `L062421` | 3 |  |  | salutare 3 |  |  |  |
 | **salutaris** | ADJ | `L062425` | 8 |  |  | salutaris 3 | salutaris 4 |  | salutaris 1 |
 | **salutatio** | NOUN | `L062427` | 12 |  | salutatio 1 | salutatio 8 |  |  | salutatio 3 |
 | **salute** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | salute 2 |
@@ -149,13 +149,12 @@
 | **sandalium** | NOUN | `L062568` | 1 |  |  | sandalium 1 |  |  |  |
 | **sane** | ADV | `L062579` | 54 | sane 1 | sanus 6 | sane 43 | sane 2 |  | sane 2 |
 | **Sanga** | PROPN | `L062581` | 1 |  | Sanga 1 |  |  |  |  |
-| **sanguen** | NOUN | `L062583` | 1 |  | sanguen 1 |  |  |  |  |
 | **sanguinarius** | ADJ | `L062587` | 1 |  |  | sanguinarius 1 |  |  |  |
 | **sanguineus** | ADJ | `L062589` | 4 | sanguineus 4 |  |  |  |  |  |
 | **sanguinitas** (LE-7, Du Cange : SANGUINITAS) | NOUN | — | 1 |  |  |  |  | sanguinitas 1 |  |
 | **sanguinolentus** | ADJ | `L062592` | 1 | sanguinolentus 1 |  |  |  |  |  |
 | **sanguinus** (LE-7, Du Cange : SANGUINUS) | ADJ | — | 1 |  |  |  | sanguinus 1 |  |  |
-| **sanguis** | NOUN | `L062594` | 211 | sanguis 41 | sanguis 8 | sanguis 77 | sanguis 71 |  | sanguis 14 |
+| **sanguis** | NOUN | `L062594` | 212 | sanguis 41 | sanguis 8, sanguen 1 | sanguis 77 | sanguis 71 |  | sanguis 14 |
 | **sanguisuga** | NOUN | `L062595` | 2 |  |  | sanguisuga 1 |  |  | sanguisuga 1 |
 | **sanies** | NOUN | `L062598` | 2 | sanies 1 |  |  |  |  | sanies 1 |
 | **sanitas** | NOUN | `L062602` | 50 |  |  | sanitas 7 | sanitas 39 | sanitas 1 | sanitas 3 |
@@ -206,18 +205,18 @@
 | **satio** | NOUN | `L062881` | 3 |  |  | satio 3 |  |  |  |
 | **satio** | VERB | `L062880` | 10 | satio 6 | satio 1 | satio 2 | satio 1 |  |  |
 | **sationalis** | NOUN | `L062882` | 1 |  |  |  |  | sationalis 1 |  |
-| **satira** | NOUN | `L062883` | 1 |  |  |  |  |  | satira 1 |
 | **satis** | ADV | `L062889` | 151 | satis 10 | satis 12 | satis 86 | satis 16 |  | satis 27 |
-| **satisaccipio** | ADJ | `L062898` | 9 | satis 9 |  |  |  |  |  |
 | **satisdatio** | NOUN | `L062900` | 1 |  |  | satisdatio 1 |  |  |  |
 | **satisdo** | VERB | `L062903` | 2 |  |  | satisdo 2 |  |  |  |
 | **satisfacio** | VERB | `L062904` | 54 |  |  | satisfacio 20 | satisfacio 33 |  | satisfacio 1 |
 | **satisfactio** | NOUN | `L062905` | 16 | satisfactio 1 |  | satisfactio 3 | satisfactio 12 |  |  |
 | **satisfactorius** (LX-8, hors Vocabularium) | ADJ | — | 6 |  |  |  | satisfactorius 6 |  |  |
+| **satius** | ADJ | `L062911` | 9 | satis 9 |  |  |  |  |  |
 | **sator** | NOUN | `L062914` | 2 | sator 2 |  |  |  |  |  |
 | **Satripertus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Satripertus 2 |  |
 | **satum** | NOUN | `L062930` | 2 |  |  | satum 2 |  |  |  |
 | **satur** | ADJ | `L062931` | 2 |  | satur 2 |  |  |  |  |
+| **satura** | NOUN | `L062932` | 1 |  |  |  |  |  | satira 1 |
 | **satureia** | NOUN | `L062942` | 2 |  |  | satureia 2 |  |  |  |
 | **saturitas** | NOUN | `L062946` | 1 |  |  | saturitas 1 |  |  |  |
 | **Saturnalia** | NOUN | `L062948` | 1 |  |  | Saturnalia 1 |  |  |  |
@@ -320,8 +319,7 @@
 | **scopulus** | NOUN | `L063446` | 6 | scopulus 4 | scopulus 1 |  |  |  | scopulus 1 |
 | **scoria** | NOUN | `L063459` | 1 |  |  | scoria 1 |  |  |  |
 | **scorpio** | NOUN | `L063466` | 4 |  |  | scorpio 4 |  |  |  |
-| **scorpios** | NOUN | `L063470` | 1 |  |  | scorpios 1 |  |  |  |
-| **scorpius** | NOUN | `L063474` | 1 |  |  | scorpius 1 |  |  |  |
+| **scorpius** | NOUN | `L063474` | 2 |  |  | scorpios 1, scorpius 1 |  |  |  |
 | **scortator** | NOUN | `L063477` | 1 |  |  |  | scortator 1 |  |  |
 | **scortum** | NOUN | `L063488` | 2 |  | scortum 2 |  |  |  |  |
 | **Scragium** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Scragium 6 |  |
@@ -545,10 +543,9 @@
 | **septembrius** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  |  | septembrius 2 |  |
 | **septemfluus** | ADJ | `L064454` | 1 |  | septemfluus 1 |  |  |  |  |
 | **septemtrio** | NOUN | `L064462` | 3 | septentrio 1 |  |  |  |  | septentrio 2 |
-| **septemtrionalis** | ADJ | `L064463` | 2 |  |  | septemtrionalis 2 |  |  |  |
 | **septendecim** | NUM | `L064471` | 2 |  | septendecim 1 | septendecim 1 |  |  |  |
 | **septeni** | ADJ | `L064472` | 2 | septenus 2 |  |  |  |  |  |
-| **septentrionalis** | ADJ | `L064474` | 4 | septentrionalis 1 |  |  |  |  | septentrionalis 3 |
+| **septentrionalis** | ADJ | `L064474` | 6 | septentrionalis 1 |  | septemtrionalis 2 |  |  | septentrionalis 3 |
 | **septentriones** | NOUN | `L064476` | 11 |  |  | septentriones 11 |  |  |  |
 | **septies** | ADV | `L064486` | 5 |  |  | septiens 5 |  |  |  |
 | **Septimius** | PROPN | `L064504` | 1 |  |  | Septimius 1 |  |  |  |
@@ -924,7 +921,6 @@
 | **solo** | VERB | `L065854` | 2 | solo 1 | solo 1 |  |  |  |  |
 | **Solon** | PROPN | `L065859,L065860` | 4 |  |  | Solon 4 |  |  |  |
 | **Solonium** | PROPN | `L065862` | 2 |  |  | Solonium 2 |  |  |  |
-| **solporeus** | ADJ | `L065869` | 1 |  |  | sulphureus 1 |  |  |  |
 | **sols** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | sols 1 |
 | **solstitialis** | ADJ | `L065872` | 1 |  |  | solstitialis 1 |  |  |  |
 | **solstitium** | NOUN | `L065873` | 1 |  |  | solstitium 1 |  |  |  |
@@ -1283,6 +1279,7 @@
 | **suboles** | NOUN | `L067639` | 4 | suboles 1 | suboles 1 | suboles 1 |  |  | soboles 1 |
 | **suborior** | VERB | `L067646` | 1 |  |  |  | suborior 1 |  |  |
 | **suborno** | VERB | `L067649` | 2 |  | suborno 2 |  |  |  |  |
+| **Subota** | PROPN | `L067652` | 1 |  |  | Sybota 1 |  |  |  |
 | **subscribo** | VERB | `L067688` | 2451 |  | subscribo 2 | subscribo 2 |  | subscribo 2447 |  |
 | **subscriptio** | NOUN | `L067689` | 1 |  |  | subscriptio 1 |  |  |  |
 | **subsecundarius** | ADJ | `L067697` | 1 |  |  |  |  |  | subsecundarius 1 |
@@ -1396,6 +1393,7 @@
 | **sulcus** | NOUN | `L068263` | 16 |  |  | sulcus 14 |  | sulcus 1 | sulcus 1 |
 | **Sulfianum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Sulfianum 2 |  |
 | **sulfur** | NOUN | `L068265` | 14 |  |  | sulphur 7, sulfur 5 | sulfur 2 |  |  |
+| **sulfureus** | ADJ | `L068271` | 1 |  |  | sulphureus 1 |  |  |  |
 | **Sulitia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Sulitia 1 |  |
 | **Sulla** | PROPN | `L068274` | 9 |  | Sulla 2 | Sulla 7 |  |  |  |
 | **Sullanus** | ADJ | `L068276` | 2 |  | Sullanus 1 | Sullanus 1 |  |  |  |
@@ -1506,7 +1504,7 @@
 | **superstitiosus** | ADJ | `L068727` | 1 |  |  | superstitiosus 1 |  |  |  |
 | **supersubstantialis** | ADJ | `L068732` | 1 |  |  | supersubstantialis 1 |  |  |  |
 | **supersum** | VERB | `L068734` | 33 | supersum 8 | supersum 3 | supersum 16 | supersum 1 | supersum 1 | supersum 4 |
-| **supervacuaneus** | ADJ | `L068751` | 1 |  | supervacuaneus 1 |  |  |  |  |
+| **supervacaneus** | ADJ | `L068749` | 1 |  | supervacuaneus 1 |  |  |  |  |
 | **supervenio** | VERB | `L068766` | 36 |  |  | supervenio 17 | superuenio 18 |  | superuenio 1 |
 | **supervestio** | VERB | `L068770` | 1 |  |  | supervestio 1 |  |  |  |
 | **supervivo** | VERB | `L068772` | 3 |  |  |  |  | superuiuo 3 |  |
@@ -1585,7 +1583,6 @@
 | **suum** | NOUN | `L069103` | 2 | suum 1 | suum 1 |  |  |  |  |
 | **suus** | DET | `L069104` | 4277 | suus 98 | suus 129 | suus 930 | suus 2163 | suus 702 | suus 255 |
 | **suus** | PRON | `L069104` | 109 |  |  | suus 109 |  |  |  |
-| **Sybota** | PROPN | `L069115` | 1 |  |  | Sybota 1 |  |  |  |
 | **Sychar** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Sychar 1 |  |  |  |
 | **Sychem** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Sychem 2 |  |  |  |
 | **sycomorus** | NOUN | `L069130` | 1 |  |  | sycomorus 1 |  |  |  |

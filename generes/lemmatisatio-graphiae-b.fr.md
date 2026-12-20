@@ -1,4 +1,4 @@
-585 renvois.
+593 renvois.
 
 | Graphie ou forme du texte | Lemme normatif | Lemme= | Nature | Type de renvoi (dictionnaire) |
 |---|---|---|---|---|
@@ -71,6 +71,7 @@
 | *Baliares* | **Baliaris** | `L008300` | adjectif (nom propre) 2e cl. | genre-nombre (georges) |
 | *balinea* | **balneum** | `L008341` | nom n. 2e décl. | graphie (georges) |
 | *balinearius* | **balnearius** | `L008333` | adjectif 1re cl. | graphie (georges), graphie (ls) |
+| *balineator* | **balneator** | `L008335` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *balineum* | **balneum** | `L008341` | nom n. 2e décl. | graphie (gaffiot), graphie (ls) |
 | *balista* | **ballista** | `L008318` | nom f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *balistarium* | **ballistarium** | `L008320` | nom n. 2e décl. | graphie (ls) |
@@ -123,6 +124,7 @@
 | *Baria* | **Barea** | `L008466` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *baritus* | **barritus** | `L008496` | nom m. 4e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Barnabas* | **Barnaba** | `L008486` | nom propre m. 1re décl. | genre-nombre (gaffiot) |
+| *Barnosthenes* | **Barbosthenes** | `L008436` | nom propre m. 3e décl. | graphie (ls) |
 | *baro* | **baro** | `L008488` | nom m. 3e décl. | doublon (georges) |
 | *barripe* | **barippe** | `L008483` | nom m. 2e décl. | graphie (georges) |
 | *bascinare* | **fascino** | `L027888` | verbe 1re conj. tr. | doublon (gaffiot) |
@@ -195,6 +197,7 @@
 | *Belzebub* | **Beelzebub** | `L008694` | nom propre m. indécl. | graphie (gaffiot), graphie (georges) |
 | *bendo* | **vendo** | `L073992` | verbe 3e conj. tr. | graphie (georges) |
 | *benedicus* | **benedictus** | `L008800` | nom m. 2e décl. | graphie (gaffiot) |
+| *beneficientia* | **beneficentia** | `L008806` | nom f. 1re décl. | graphie (gaffiot) |
 | *beneficium* | **veneficium** | `L073996` | nom n. 2e décl. | graphie (georges) |
 | *benefio* | **benefacio** | `L008801` | verbe 3e mixte conj. intr. | graphie (ls) |
 | *benificentia* | **beneficentia** | `L008806` | nom f. 1re décl. | graphie (georges) |
@@ -247,6 +250,7 @@
 | *betis* | **beta** | `L008941` | nom f. 1re décl. | forme (ls) |
 | *betissare* | **betizare** | `L008960` | verbe 1re conj. intr. | graphie (ls) |
 | *beto* | **veto** | `L074588` | verbe 1re conj. tr. | graphie (georges) |
+| *betonica* | **vettonica** | `L074604` | nom f. 1re décl. | graphie (georges) |
 | *Betriacum* | **Bedriacum** | `L008691` | nom propre n. 2e décl. | graphie (georges), graphie (ls) |
 | *betuli* | **baetulus** | `L008229` | nom m. 2e décl. | graphie (georges) |
 | *betulla* | **betula** | `L008966` | nom f. 1re décl. | graphie (ls) |
@@ -255,6 +259,7 @@
 | *Bezabda* | **Bezabde** | `L008971` | nom propre f. 1re décl. | genre-nombre (gaffiot) |
 | *biaeothanatos* | **biothanatus** | `L009149` | adjectif 1re cl. | doublon (georges) |
 | *biaeothanatus* | **biothanatus** | `L009149` | adjectif 1re cl. | graphie (ls) |
+| *bibio* | **bibo** | `L009003` | nom m. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *bibitus* | **bibo** | `L009002` | verbe 3e conj. tr. | forme (gaffiot), forme (ls) |
 | *bibium* | **bivium** | `L009266` | nom n. 2e décl. | graphie (georges) |
 | *biblia* | **biblia** | `L008992` | nom n. pl. 2e décl. | doublon (ls) |
@@ -300,11 +305,11 @@
 | *biridis* | **viridis** | `L075114` | adjectif 2e cl. | graphie (gaffiot), graphie (georges) |
 | *birrum* | **birrus** | `L009189` | nom m. 2e décl. | genre-nombre (gaffiot) |
 | *bisacia* | **bisaccium** | `L009191` | nom n. 2e décl. | genre-nombre (georges) |
-| *bisbellio* | **vispellio** | `L075198` | nom m. 3e décl. | graphie (ls) |
+| *bisbellio* | **vespillo** | `L074492` | nom m. 3e décl. | graphie (ls) |
 | *Biscargargitani* | **Bisgargitanus** | `L009209` | nom propre m. pl. 2e décl. | graphie (gaffiot) |
 | *bisextum* | **bisextus** | `L009208` | nom m. 2e décl. | genre-nombre (georges) |
-| *bispellio* | **vispellio** | `L075198` | nom m. 3e décl. | graphie (ls) |
-| *bispello* | **vispellio** | `L075198` | nom m. 3e décl. | graphie (georges) |
+| *bispellio* | **vespillo** | `L074492` | nom m. 3e décl. | graphie (ls) |
+| *bispello* | **vespillo** | `L074492` | nom m. 3e décl. | graphie (georges) |
 | *bissextialis* | **bisextialis** | `L009204` | adjectif 2e cl. | graphie (gaffiot) |
 | *bissextus* | **bisextus** | `L009208` | nom m. 2e décl. | graphie (georges), graphie (ls) |
 | *bissyllabus* | **bisyllabus** | `L009232` | adjectif 1re cl. | graphie (gaffiot), graphie (georges), graphie (ls) |
@@ -368,8 +373,8 @@
 | *boculus* | **buculus** | `L009952` | nom m. 2e décl. | graphie (ls) |
 | *Boeotia* | **Boeotia** | `L009400` | nom propre f. 1re décl. | doublon (gaffiot) |
 | *Boetius* | **Boethius** | `L009406` | nom propre m. 2e décl. | graphie (gaffiot), graphie (georges) |
-| *Bohemi* | **Boiemi** | `L009418` | nom propre f. | graphie (ls) |
 | *Boi* | **Boius** | `L009423` | nom propre m. pl. 2e décl. | forme (georges), graphie (gaffiot), graphie (georges) |
+| *Boiemi* | **Bohemi** | `L009412` | nom propre f. | graphie (ls) |
 | *Boii* | **Boius** | `L009423` | nom propre m. pl. 2e décl. | genre-nombre (georges) |
 | *Boiohaemum* | **Boihaemum** | `L009419` | nom propre f. 1re décl. | graphie (gaffiot) |
 | *Bolae* | **Bola** | `L009424` | nom propre f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
@@ -391,7 +396,7 @@
 | *boreus* | **borius** | `L009522` | nom n. | graphie (gaffiot), graphie (ls) |
 | *boricus* | **borius** | `L009522` | nom n. | graphie (georges) |
 | *borinus* | **borius** | `L009522` | nom n. | graphie (gaffiot) |
-| *borras* | **boreas** | `L009515` | nom m. 1re décl. | graphie (ls) |
+| *borras* | **boreas** | `L009515` | nom m. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Borysthenis* | **Borysthenis** | `L009532` | nom propre f. 3e décl. | doublon (ls) |
 | *boscas* | **boscis** | `L009538` | nom f. 3e décl. | graphie (georges), graphie (ls) |
 | *Bosforus* | **Bosporus** | `L009545` | nom propre m. 2e décl. | graphie (ls) |
@@ -460,6 +465,7 @@
 | *britannice* | **britannica herba** | `L009761` | nom f. 1re décl. | forme (gaffiot) |
 | *Brito* | **Britto** | `L009771` | nom propre f. 3e décl. | graphie (ls) |
 | *Brittania* | **Britannia** | `L009760` | nom propre f. 1re décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
+| *Brittannus* | **Britannus** | `L009768` | adjectif (nom propre) 1re cl. | graphie (gaffiot) |
 | *Brittii* | **Bruttii** | `L009847` | nom propre m. pl. 2e décl. | graphie (gaffiot), graphie (georges), graphie (ls) |
 | *Brittii* | **Bruttius** | `L009848` | nom propre m. 2e décl. | graphie (gaffiot) |
 | *Brittones* | **Britto** | `L009771` | nom propre f. 3e décl. | genre-nombre (gaffiot) |
@@ -488,6 +494,7 @@
 | *brutisco* | **brutesco** | `L009836` | verbe 3e conj. intr. | graphie (georges) |
 | *Bruttaces* | **Bruttates** | `L009843` | nom propre m. pl. 3e décl. | graphie (georges) |
 | *Bruttii* | **Brutianus** | `L009838` | adjectif (nom propre) 1re cl. | doublon (ls) |
+| *Bryanion* | **Bruanium** | `L009813` | nom propre n. 2e décl. | graphie (ls) |
 | *bryanium* | **Bruanium** | `L009813` | nom propre n. 2e décl. | graphie (ls) |
 | *bryonias* | **bryonia** | `L009860` | nom f. 1re décl. | genre-nombre (gaffiot), genre-nombre (georges) |
 | *bu* | **bua** | `L009863` | nom f. 1re décl. | forme (gaffiot), forme (georges), forme (ls) |
@@ -529,12 +536,14 @@
 | *bulba* | **volva** | `L075819` | nom f. 1re décl. | graphie (gaffiot), graphie (georges) |
 | *bulbatio* | **bullatio** | `L009992` | nom f. 3e décl. | graphie (georges), graphie (ls) |
 | *Bulgari* | **Bulgares** | `L009983` | nom propre m. pl. | graphie (gaffiot) |
+| *Bulienses* | **Buliones** | `L009989` | nom propre m. pl. 3e décl. | graphie (georges) |
 | *Bulienses* | **Bullidenses** | `L009995` | nom propre f. 3e décl. | graphie (georges) |
-| *Bulienses* | **Bulliones** | `L009998` | nom propre m. pl. 3e décl. | graphie (georges) |
 | *bulima* | **bulimus** | `L009987` | nom m. 2e décl. | genre-nombre (georges), genre-nombre (ls) |
+| *Bullidenses* | **Buliones** | `L009989` | nom propre m. pl. 3e décl. | graphie (gaffiot) |
 | *Bullidenses* | **Bullidenses** | `L009995` | nom propre f. 3e décl. | doublon (ls) |
 | *Bullienses* | **Bullidenses** | `L009995` | nom propre f. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *bullienses* | **Bullidenses** | `L009995` | nom propre f. 3e décl. | graphie (ls) |
+| *Bulliones* | **Buliones** | `L009989` | nom propre m. pl. 3e décl. | graphie (gaffiot), graphie (ls) |
 | *Bullis* | **Byllis** | `L010139` | nom propre f. 3e décl. | graphie (ls) |
 | *bumasta* | **bumastus** | `L010010` | nom f. 2e décl. | genre-nombre (georges) |
 | *bumbio* | **bombio** | `L009452` | verbe 4e conj. intr. | graphie (georges) |
@@ -564,8 +573,7 @@
 | *Buthrotos* | **Buthrotum** | `L010094` | nom propre n. 2e décl. | genre-nombre (gaffiot) |
 | *butio* | **buteo** | `L010090` | nom m. 3e décl. | graphie (gaffiot) |
 | *Butuanum* | **Butua** | `L010106` | nom propre f. 1re décl. | graphie (gaffiot) |
-| *buturum* | **butur** | `L010112` | nom n. 2e décl. | graphie (gaffiot) |
-| *buturum* | **butyrum** | `L010114` | nom n. 2e décl. | graphie (georges) |
+| *buturum* | **butyrum** | `L010114` | nom n. 2e décl. | graphie (gaffiot), graphie (georges) |
 | *butyr* | **butyrum** | `L010114` | nom n. 2e décl. | forme (georges) |
 | *buvile* | **bubile** | `L009881` | nom n. 3e décl. | graphie (gaffiot), graphie (georges) |
 | *buxula* | **buxtula** | `L010127` | nom f. 1re décl. | graphie (gaffiot) |

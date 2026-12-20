@@ -1,4 +1,4 @@
-1005 entrées.
+1002 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -113,7 +113,6 @@
 | **decies** | ADV | `L020194` | 2 |  | decies 1 |  | decem 1 |  |  |
 | **decima** | NOUN | `L020197` | 7 |  |  |  |  | decima 7 |  |
 | **decimanus** | ADJ | `L020200` | 4 |  |  | decumanus 3, decimanus 1 |  |  |  |
-| **decimanus** | NOUN | `L020201` | 1 |  |  | decimanus 1 |  |  |  |
 | **decimatio** | NOUN | `L020204` | 3 |  |  |  |  | decimatio 3 |  |
 | **Decimius** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Decimius 1 |  |  |  |
 | **decimo** | ADV | `L020209` | 2 |  |  |  | decimo 2 |  |  |
@@ -151,6 +150,7 @@
 | **decretalista** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | decretalista 1 |
 | **decretio** | NOUN | `L020306` | 17 |  |  |  |  | decretio 17 |  |
 | **decretum** | NOUN | `L020308` | 28 | decretum 1 | decretum 2 | decretum 9 |  | decretum 11 | decretum 5 |
+| **decumanus** | NOUN | `L020325` | 1 |  |  | decimanus 1 |  |  |  |
 | **decumates** | ADJ | `L020326` | 1 | decumates 1 |  |  |  |  |  |
 | **decumbo** | VERB | `L020328` | 2 | decumbo 1 |  | decumbo 1 |  |  |  |
 | **decuplus** | ADJ | `L020335` | 3 |  |  |  | decuplus 3 |  |  |
@@ -368,7 +368,6 @@
 | **Derbe** | PROPN | `L021306` | 3 |  |  | Derbe 3 |  |  |  |
 | **Derbeus** | ADJ | `L021308` | 1 |  |  | Derbeus 1 |  |  |  |
 | **derecte** (LX-8, hors Vocabularium) | ADV | — | 1 |  |  | derecte 1 |  |  |  |
-| **derectus** | ADJ | `L021317` | 1 |  |  | derectus 1 |  |  |  |
 | **derelinquo** | VERB | `L021322` | 23 |  |  | derelinquo 10 | derelinquo 7 | derelinquo 1 | derelinquo 5 |
 | **derepo** | VERB | `L021325` | 1 |  | derepo 1 |  |  |  |  |
 | **derideo** | VERB | `L021328` | 13 |  | derideo 5 | derideo 4 |  |  | derideo 4 |
@@ -511,7 +510,6 @@
 | **di** | X | `L021800` | 4 |  |  |  |  |  | di 4 |
 | **Diablintes** | NOUN | `L021810` | 1 |  |  | Diablintes 1 |  |  |  |
 | **diabolus** | NOUN | `L021815` | 50 |  | diabolus 2 | diabolus 24 | diabolus 21 |  | diabolus 3 |
-| **diacon** | NOUN | `L021840` | 4 |  |  |  | diacon 4 |  |  |
 | **diaconus** | NOUN | `L021848` | 211 |  |  | diaconus 1 |  | diaconus 210 |  |
 | **diadema** | NOUN | `L021854` | 4 |  | diadema 1 | diadema 3 |  |  |  |
 | **diaeta** | NOUN | `L021863` | 2 |  |  | diaeta 1 |  |  | dieta 1 |
@@ -563,9 +561,8 @@
 | **differo** | VERB | `L022146` | 213 | differo 8 | differo 4 | differo 19 | differo 173 |  | differo 9 |
 | **difficile** | ADV | `L022149` | 5 |  |  | difficile 4 | difficile 1 |  |  |
 | **difficilis** | ADJ | `L022151` | 56 | difficilis 2 |  | difficilis 26 | difficilis 28 |  |  |
-| **difficiliter** | ADV | `L022152` | 1 |  |  |  | difficiliter 1 |  |  |
 | **difficultas** | NOUN | `L022155` | 50 |  | difficultas 1 | difficultas 8 | difficultas 39 |  | difficultas 2 |
-| **difficulter** | ADV | `L022156` | 5 |  | difficilis 1, difficulter 1 | difficulter 1 | difficulter 2 |  |  |
+| **difficulter** | ADV | `L022156` | 6 |  | difficilis 1, difficulter 1 | difficulter 1 | difficulter 2, difficiliter 1 |  |  |
 | **diffidentia** | NOUN | `L022160` | 3 |  |  | diffidentia 3 |  |  |  |
 | **diffido** | VERB | `L022161` | 5 |  | diffido 1 | diffido 4 |  |  |  |
 | **difformis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  | difformis 1 |  |  |
@@ -646,7 +643,7 @@
 | **directio** | NOUN | `L022523` | 12 |  |  |  | directio 11 |  | directio 1 |
 | **directivum** (LX-8, hors Vocabularium) | NOUN | — | 5 |  |  |  |  |  | directiuum 5 |
 | **directivus** (LX-8, hors Vocabularium) | ADJ | — | 3 |  |  |  | directiuus 1 |  | directiuus 2 |
-| **directus** | ADJ | `L022531` | 1 |  |  | directus 1 |  |  |  |
+| **directus** | ADJ | `L022531` | 2 |  |  | directus 1, derectus 1 |  |  |  |
 | **diremptio** | NOUN | `L022533` | 2 |  |  |  |  |  | diremptio 2 |
 | **dirigo** | VERB | `L022544` | 190 | dirigo 3 |  | dirigo 11 | dirigo 87 | dirigo 80 | dirigo 9 |
 | **dirimo** | VERB | `L022545` | 13 | dirimo 7 |  | dirimo 1 | dirimo 1 |  | dirimo 4 |
@@ -871,6 +868,7 @@
 | **dominicus** | ADJ | `L023324` | 6 |  |  | dominicus 2 | dominicus 2 | dominicus 2 |  |
 | **dominium** | NOUN | `L023325` | 43 |  |  |  | dominium 23 | dominium 18 | dominium 2 |
 | **dominor** | VERB | `L023327` | 46 | dominor 6 | dominor 4 | dominor 12 | dominor 20 |  | dominor 4 |
+| **dominula** | PROPN | `L023328` | 1 |  |  |  |  | Domnula 1 |  |
 | **dominulus** | PROPN | `L023329` | 7 |  |  |  |  | Domnulus 7 |  |
 | **dominus** | ADJ | `L023330` | 4 |  |  |  | dominus 4 |  |  |
 | **dominus** | NOUN | `L023330` | 1994 | dominus 14 | dominus 19 | dominus 638 | dominus 401 | domnus 860, dominus 9 | dominus 53 |
@@ -885,7 +883,6 @@
 | **Domniprandus** (LX-8, hors Vocabularium) | PROPN | — | 8 |  |  |  |  | Domniprandus 8 |  |
 | **Domnucciulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Domnucciulus 1 |  |
 | **Domnuccius** (LX-8, hors Vocabularium) | PROPN | — | 20 |  |  |  |  | Domnuccius 20 |  |
-| **domnula** | PROPN | `L023352` | 1 |  |  |  |  | Domnula 1 |  |
 | **domo** | VERB | `L023353` | 25 | domo 15 | domo 5 | domo 1 | domo 3 |  | domo 1 |
 | **Domulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Domulus 1 |  |
 | **domus** | ADV | `L023358` | 2 |  | domus 2 |  |  |  |  |
