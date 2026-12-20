@@ -40,7 +40,7 @@ Les listes de lexèmes de DET-1, DET-2 et DET-3 sont lues dans scripts/verifier.
 linguistiques des lexèmes (interrogatif, relatif, opposition quid / quod) sont fixées dans LEXEMES.
 
 --ancienne encode le texte des fiches avant les corrections du 15 décembre 2026 (commit 2ae8497 pour DET et
-COP, fa9842a pour ptc, dat et par) et du 20 décembre 2026 (prop, cmp, adv, neg, ell, num, ag ; acc, mots, pred et intj n'ont pas changé), lu à la lettre : le solveur y retrouve les contradictions qui ont
+COP, fa9842a pour ptc, dat et par) et du 20 décembre 2026 (prop, cmp, adv, neg, ell, num, ag, usus ; acc, mots, pred et intj n'ont pas changé), lu à la lettre : le solveur y retrouve les contradictions qui ont
 motivé les corrections. Code de sortie :
 1 si la norme actuelle présente une contradiction, un trou ou un désaccord. La priorité de GEN-1 est
 appliquée : l'ablatif absolu et le substantivé ont leur règle propre.
@@ -1179,7 +1179,10 @@ EMPLOIS_ADV = {
     "ante": "TEMPS LIEU REGIT_CAS SEPARE_QUAM CONTIGU_QUAM MESURE", "post": "TEMPS REGIT_CAS MESURE",
     "circa": "LIEU REGIT_CAS", "ibi": "LIEU", "ubi": "LIEU_RELATIF INTERR SUBORD",
     "quando": "INTERR SUBORD", "quotiens": "INTERR SUBORD AVEC_TOTIENS", "numquam": "TEMPS",
+    "cum": "SUBORD SUBORD_TUM CUM_TUM REGIT_CAS",
 }
+# cum SUBORD_TUM : cum + verbe fini… tum « quand… alors » (EX-3, CIR-4) ; CUM_TUM : cum X tum Y « non seulement…
+# mais surtout » (CO-6)
 LexA, LXA = enum("LexA", list(EMPLOIS_ADV))
 EmploiA, EMA = enum("EmploiA", sorted({u for v in EMPLOIS_ADV.values() for u in v.split()}))
 UposA, UPA = enum("UposA", ["ADV", "ADP", "SCONJ", "CCONJ"])
@@ -1252,6 +1255,13 @@ def regles_adv(ancienne):
                    # la relation de la relative (acl:relcl, advcl:relcl) relève de REL-2, hors de ce modèle
                    Implies(em(e, "LIEU_RELATIF"), a(s, "ADV", "advmod_lmod")))
 
+    def r_cum(e, s):       # CIR, test 2 : « cum + verbe fini est SCONJ. cum + ablatif est ADP case. cum… tum est une
+        # coordination (CO-6) » ; depuis le 20 décembre : la coordination seulement entre deux termes de même fonction
+        coord = em(e, "CUM_TUM") if corrige else em(e, "CUM_TUM", "SUBORD_TUM")
+        return And(Implies(And(m(e, "cum"), em(e, "SUBORD", "SUBORD_TUM")), a(s, "SCONJ", "mark", "advcl")),
+                   Implies(And(m(e, "cum"), em(e, "REGIT_CAS")), a(s, "ADP", "case")),
+                   Implies(And(m(e, "cum"), coord), a(s, "CCONJ", "cc")))
+
     def r_cor6(e, s):      # COR-6 : totiens… quotiens : la proposition est comparative, advcl:cmp ; le relatif garde
         # sa fonction (REL-3) ; « sans corrélatif », advcl:cmp du prédicat (20 décembre : quantus, qualis, quot)
         cond = And(m(e, "quotiens"), em(e, "AVEC_TOTIENS") if corrige else em(e, "AVEC_TOTIENS", "SUBORD"))
@@ -1259,7 +1269,8 @@ def regles_adv(ancienne):
                                  s["prop"] == PRA["advcl_cmp"]))
 
     return [("LT-3", r_lt3), ("PRE-4", r_pre4), ("CIR-5", r_cir5), ("CIR-4/CO-6", r_cir4), ("NEG", r_neg),
-            ("INT-1", r_int1), ("CIR-2/3", r_cir23), ("COR-6", r_cor6)]
+            ("INT-1", r_int1), ("CIR-2/3", r_cir23), ("COR-6", r_cor6),
+            ("CIR test 2/CO-6", r_cum)]
 
 
 # ============================================================================================== NEG
@@ -1634,6 +1645,64 @@ def regles_ag(ancienne):
     return [("AG-1", r_ag1), ("AG-2", r_ag2), ("AG-3/4/5", r_ag345), ("OBQ", r_obq)]
 
 
+# ============================================================================================ USUS
+# Couche Usus : la valeur que US-6 impose (ou que US-3 prévoit), la relation que donnent les autres fiches, et les
+# relations que US-3 admet ; puis ce que verifier.py déduit et admet.
+ConstU, CU = enum("ConstU", ["GEN_QUANT", "GEN_SUPERLATIF", "GEN_PRIX_SUM", "GEN_POSS_SUM", "OBJ_INTERNE",
+                             "ABL_MESURE"])
+# GEN_PRIX_SUM : magni est ; GEN_POSS_SUM : hoc regis est
+PlaceU, PLU = enum("PlaceU", ["PRINCIPALE", "ENCHASSEE"])      # la proposition avec sum est principale ou non
+RelUs, RU = enum("RelUs", ["nmod", "obl", "obj", "root", "ccomp", "xcomp"])
+UsusU, UU = enum("UsusU", ["Part", "Pret", "Poss", "Int", "Mens", "aucune"])
+# Ce que fait verifier.py (usus_deduit, verifier_usus) : Part déduit sur un nmod et sur le obl d'un superlatif,
+# Pret sur un attribut tête avec cop quelle que soit sa relation ; US-3 admet obj pour Int et l'attribut tête
+VERIF_PART_RELS = ["nmod", "obl"]
+VERIF_PRET_RELS = ["root", "xcomp", "ccomp"]       # ccomp : attribut tête avec cop
+VERIF_ADMISES = ["nmod", "obl", "root", "xcomp", "ccomp"]
+
+
+def usus_entree():
+    return dict(const=Const("const_u", ConstU), place=Const("place_u", PlaceU))
+
+
+def usus_sortie(s=""):
+    return dict(rel=Const("rel_us" + s, RelUs), usus=Const("usus_u" + s, UsusU))
+
+
+def usus_domaine(e):
+    return Implies(e["place"] == PLU["ENCHASSEE"], un(e["const"], CU, ["GEN_PRIX_SUM", "GEN_POSS_SUM"]))
+
+
+def regles_usus(ancienne):
+    corrige = not ancienne
+
+    def co(e, *xs):
+        return un(e["const"], CU, xs)
+
+    def r_relations(e, s):  # NOM-2 : quantificateur nmod, superlatif obl ; COP-1 : attribut tête ; OBQ-7 ; CMP-6
+        attr = co(e, "GEN_PRIX_SUM", "GEN_POSS_SUM")
+        return And(Implies(co(e, "GEN_QUANT"), s["rel"] == RU["nmod"]),
+                   Implies(co(e, "GEN_SUPERLATIF"), s["rel"] == RU["obl"]),
+                   Implies(And(attr, e["place"] == PLU["PRINCIPALE"]), s["rel"] == RU["root"]),
+                   Implies(And(attr, e["place"] == PLU["ENCHASSEE"]), s["rel"] == RU["ccomp"]),
+                   Implies(co(e, "OBJ_INTERNE"), s["rel"] == RU["obj"]),
+                   Implies(co(e, "ABL_MESURE"), s["rel"] == RU["obl"]))
+
+    def r_us6(e, s):       # US-6 : Part, Pret, Mens imposés ; US-3 : Int pour l'objet interne, Poss pour l'attribut
+        return And(Implies(co(e, "GEN_QUANT", "GEN_SUPERLATIF"), s["usus"] == UU["Part"]),
+                   Implies(co(e, "GEN_PRIX_SUM"), s["usus"] == UU["Pret"]),
+                   Implies(co(e, "GEN_POSS_SUM"), s["usus"] == UU["Poss"]),
+                   Implies(co(e, "OBJ_INTERNE"), s["usus"] == UU["Int"]),
+                   Implies(co(e, "ABL_MESURE"), s["usus"] == UU["Mens"]))
+
+    def r_us3(e, s):       # US-3 : « Les relations admises sont donc obl, …, root, xcomp » ; depuis le 20 décembre :
+        # obj pour Int, et la relation de sa proposition pour un attribut tête avec sum
+        admises = ["nmod", "obl", "root", "xcomp"] + (["obj", "ccomp"] if corrige else [])
+        return Implies(s["usus"] != UU["aucune"], un(s["rel"], RU, admises))
+
+    return [("NOM-2/COP-1/OBQ-7/CMP-6", r_relations), ("US-6", r_us6), ("US-3", r_us3)]
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -1885,6 +1954,37 @@ def famille_ag(ancienne, n):
     return famille("AG", ag_entree, ag_domaine, regles_ag(ancienne), dict(rel=RG), ag_sortie, ["rel"], decrire_ag, n)
 
 
+def decrire_usus(v):
+    return f"{v['const']} ({v['place']})"
+
+
+def famille_usus(ancienne, n):
+    regles = regles_usus(ancienne)
+    total = famille("USUS", usus_entree, usus_domaine, regles, dict(rel=RU, usus=UU), usus_sortie, ["rel", "usus"],
+                    decrire_usus, n)
+    desacc = []            # ce que verifier.py fait d'une analyse conforme aux règles
+    for c in ConstU_noms():
+        for p in ("PRINCIPALE", "ENCHASSEE"):
+            s, e, o = Solver(), usus_entree(), usus_sortie()
+            s.add(e["const"] == CU[c], e["place"] == PLU[p], usus_domaine(e), *[f(e, o) for _, f in regles])
+            if s.check() != sat:
+                continue
+            mo = s.model()
+            rel, us = str(mo.eval(o["rel"])), str(mo.eval(o["usus"]))
+            if us != "aucune" and rel not in VERIF_ADMISES and not (rel == "obj" and us == "Int"):
+                desacc.append(f"{c} ({p}) : {rel} avec Usus={us}, refusé par verifier.py (US-3)")
+            if us == "Part" and rel not in VERIF_PART_RELS:
+                desacc.append(f"{c} ({p}) : US-6 impose Part, verifier.py ne le déduit que sur un nmod (ici {rel})")
+            if us == "Pret" and rel not in VERIF_PRET_RELS:
+                desacc.append(f"{c} ({p}) : US-6 impose Pret, verifier.py ne le déduit que sur root ou xcomp "
+                              f"(ici {rel})")
+    return total + rapport_liste("USUS, désaccords avec verifier.py", desacc, n)
+
+
+def ConstU_noms():
+    return ["GEN_QUANT", "GEN_SUPERLATIF", "GEN_PRIX_SUM", "GEN_POSS_SUM", "OBJ_INTERNE", "ABL_MESURE"]
+
+
 def famille_mots(ancienne, n):
     return famille("MOTS", mots_entree, mots_domaine, regles_mots(not ancienne), dict(upos=UPM, rel=RLM), mots_sortie,
                    ["upos", "rel"], decrire_mots, n)
@@ -1900,7 +2000,8 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "adv": "adverbes de temps et de lieu (LT-3, PRE-4, CIR-2 à 5, CO-6, INT-1, COR-6)",
             "neg": "négation (NEG-1 à 6, NEG-10)", "ell": "ellipse (ELL, CMP-2/3, COR-2, CIR-6, NEG-7)",
             "intj": "interjections et formules (VOC-3 à 6, MOD-1 à 3, OR-4)", "num": "nombres (NUM, DET-4, PRE-4, NOM-6)",
-            "ag": "agent et compléments voisins (AG, OBQ, IMP-5)"}
+            "ag": "agent et compléments voisins (AG, OBQ, IMP-5)",
+            "usus": "couche Usus (US-3, US-6) et verifier.py"}
 
 
 def main():
@@ -1913,10 +2014,11 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
-                      "intj": famille_intj, "num": famille_num, "ag": famille_ag}[f](ancienne, n)
+                      "intj": famille_intj, "num": famille_num, "ag": famille_ag,
+                      "usus": famille_usus}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

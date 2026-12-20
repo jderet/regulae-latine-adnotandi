@@ -34,7 +34,7 @@
 **Tests.**
 
 1. *ubi* temps ou lieu ? Si on peut le remplacer par *cum* ou *postquam*, on applique CIR-2. Si on peut le remplacer par *in quo loco*, on applique CIR-3.
-2. *cum* conjonction ou préposition ? *cum* + verbe fini est `SCONJ` (CIR-2). *cum* + ablatif est `ADP` `case`. *cum… tum* est une coordination ([CO-6](coordinatio.md#regle)).
+2. *cum* conjonction ou préposition ? *cum* + verbe fini est `SCONJ` (CIR-2). *cum* + ablatif est `ADP` `case`. *cum* X *tum* Y « non seulement X, mais surtout Y », entre deux termes de même fonction, est une coordination ([CO-6](coordinatio.md#regle)) ; *cum* + verbe fini… *tum* « quand…, alors » est une temporelle reprise par son corrélatif (CIR-2, CIR-4). Si *cum* peut être remplacé par *et*, c'est CO-6.
 3. *quod*, *quia* ou *quoniam* circonstanciels ou complétifs ? Si la proposition répond à « pourquoi ? » et que le verbe principal est complet sans elle, on applique CIR-1. Si elle est l'objet ou le sujet du verbe (*dico quia…*, *accedit quod…*), voir la fiche des complétives en *quod*.
 4. *si* conditionnel ou interrogatif ? Après un verbe de question ou d'attente (*quaero si*, *exspecto si*), *si* introduit une interrogative indirecte (`ccomp`). Ailleurs, on applique CIR-1.
 

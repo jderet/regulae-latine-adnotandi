@@ -127,12 +127,12 @@ def usus_deduit(m, par, enfants):
             return "Crim"
         return None
     if cas == "Gen":
-        if r == "nmod" and h and (hl in USUS_PART or h["upos"] == "NUM"
-                                  or (h["feats"].get("Degree") == "Sup" and f.get("Number") == "Plur")):
-            return "Part"
+        if h and ((r == "nmod" and (hl in USUS_PART or h["upos"] == "NUM"))
+                  or (r in ("nmod", "obl") and h["feats"].get("Degree") == "Sup" and f.get("Number") == "Plur")):
+            return "Part"       # le génitif d'un superlatif est obl de l'adjectif (NOM-2)
         if lem in USUS_PRET and up in ("ADJ", "DET", "NOUN", "PRON") and (
                 (r in ("obl", "obl:arg") and h and h["upos"] in ("VERB", "AUX"))
-                or (r in ("root", "xcomp") and any(e["rel"] == "cop" for e in enfants[m["id"]]))):
+                or any(e["rel"] == "cop" for e in enfants[m["id"]])):     # attribut tête, toute relation
             return "Pret"
         if r in ("obl", "obl:arg") and h:
             if lem == "animus" and h["upos"] in ("ADJ", "VERB"):
@@ -175,7 +175,9 @@ def verifier_usus(m, par, enfants, E):
     if u not in USUS:
         E.append(("US-2", m["id"], f"Usus={u} hors liste"))
         return
-    if up not in NOMINAUX | {"ADV", "VERB"} or (r not in USUS_REL and not (r == "obj" and u == "Int")):
+    attribut = any(e["rel"] == "cop" for e in enfants[m["id"]])   # US-3 : attribut tête, quelle que soit sa relation
+    if up not in NOMINAUX | {"ADV", "VERB"} or (r not in USUS_REL and not (r == "obj" and u == "Int")
+                                                 and not attribut):
         E.append(("US-3", m["id"], f"Usus={u} sur un {up} {r}"))
         return
     if (u in USUS_LIEU and r.endswith(":tmod")) or (u in USUS_TEMPS and r.endswith(":lmod")):

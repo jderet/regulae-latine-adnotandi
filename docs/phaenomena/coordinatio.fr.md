@@ -15,7 +15,7 @@
 
     **CO-5.** Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction et d'être sur le même plan (*ueni, uidi, uici*). Deux propositions indépendantes juxtaposées sans rapport de série sont `parataxis` : incise, explication ou justification (le lien se rendrait par *nam* ou *enim*, non par *et*), discours direct introduit sans verbe. La relation adversative (*nolo uictimas; agninis placari uolo*), qu'on rendrait par *sed* ou *at*, reste `conj`.
 
-    **CO-6.** Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations. *non* est `advmod:neg`, *solum* et *etiam* sont `advmod:emph` ([FOC-1](focus.md#regle)), *sed* est `cc`, *cum* et *tum* `cc`.
+    **CO-6.** Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations. *non* est `advmod:neg`, *solum* et *etiam* sont `advmod:emph` ([FOC-1](focus.md#regle)), *sed* est `cc`, *cum* et *tum* `cc`. *cum… tum* n'est une coordination qu'entre deux termes de même fonction (*cum in pace tum in bello*) ; *cum* + verbe fini… *tum* est une temporelle avec corrélatif ([CIR-4](circumstantiales.md#regle)).
 
     **CO-7.** Coordination épitactique, c'est-à-dire une précision ajoutée par un coordonnant sans conjoint correspondant dans ce qui précède (*multa euenient, et merito meo* ; *prohibiti estis, et prohibiti summa cum iniuria* ; *ueteranos tueri debeo, sed eos quibus sanitas est* ; *idque*, *et quidem*). La précision dépend de la tête de ce qu'elle précise en `conj:expl`, et le coordonnant est son `cc` (norme adnotationes-latinae). Si la précision n'a pas de verbe, son premier reste est la tête selon [ELL-1](ellipsis.md#regle). La reformulation par *id est*, *scilicet*, *uidelicet* relève de [PAR-5](particulae.md#regle).
 

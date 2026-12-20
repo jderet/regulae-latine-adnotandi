@@ -39,7 +39,7 @@
 **Tests.**
 
 1. *ubi* of time or of place? If it can be replaced by *cum* or *postquam*, apply CIR-2. If it can be replaced by *in quo loco*, apply CIR-3.
-2. *cum* conjunction or preposition? *cum* + finite verb is `SCONJ` (CIR-2). *cum* + ablative is `ADP` `case`. *cum… tum* is a coordination ([CO-6](coordinatio.md#rule)).
+2. *cum* conjunction or preposition? *cum* + finite verb is `SCONJ` (CIR-2). *cum* + ablative is `ADP` `case`. *cum* X *tum* Y “not only X but above all Y”, between two terms with the same function, is a coordination ([CO-6](coordinatio.md#rule)); *cum* + finite verb… *tum* “when…, then” is a temporal clause taken up by its correlative (CIR-2, CIR-4). If *cum* can be replaced by *et*, it is CO-6.
 3. Adverbial or complement *quod*, *quia*, *quoniam*? If the clause answers "why?" and the main verb is complete without it, apply CIR-1. If it is the object or subject of the verb (*dico quia…*, *accedit quod…*), see the page on *quod* complement clauses.
 4. Conditional or interrogative *si*? After a verb of asking or waiting (*quaero si*, *exspecto si*), *si* introduces an indirect question (`ccomp`). Elsewhere, apply CIR-1.
 

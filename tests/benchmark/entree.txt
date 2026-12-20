@@ -767,6 +767,8 @@ us-02c	ex agris uenerunt
 us-02d	pars militum fugit
 us-03a	longam uitam uiuit
 us-03b	hoc regis est
+us-03c	dico hoc regis esse
+us-06f	fortissimus militum est
 us-04a	tres annos regnauit
 us-04b	tremunt artus
 us-04c	eo die uenit

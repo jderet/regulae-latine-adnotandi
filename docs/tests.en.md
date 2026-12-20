@@ -28,7 +28,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 18 | 29 |
 | [Object complement](#object-complement) | 7 | 16 | 25 |
 | [Place and time](#place-and-time) | 7 | 30 | 33 |
-| [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 17 | 20 |
+| [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 19 | 22 |
 | [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 30 | 45 |
 | [Reported speech](#reported-speech) | 7 | 15 | 22 |
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **784** | **1525** |
+| **Total** | **395** | **786** | **1527** |
 
-Sentences count the 779 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 781 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -1541,7 +1541,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### AG-1
 
-[AG-1](phaenomena/agens.md#rule): An *a/ab* + ablative complement of a passive verb is `obl:agent` if it names the entity that would be the subject of the active verb (*a me factum*, *a Caesare uictus*).
+[AG-1](phaenomena/agens.md#rule): An *a/ab* + ablative complement of a passive verb or of a gerundive (*a te faciendum*) is `obl:agent` if it names the entity that would be the subject of the active verb (*a me factum*, *a Caesare uictus*).
 
 - `ag-01` *a Caesare uicti sunt*
     - *a* : head *Caesare*, `case`, `ADP`
@@ -1999,6 +1999,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `us-03b` *hoc regis est*
     - *regis* : MISC `Usus=Poss`
     - *génitif possessif attribut, tête de la proposition (Pinkster I, § 9.30)*
+- `us-03c` *dico hoc regis esse*
+    - *regis* : MISC `Usus=Poss`
+    - *attribut au génitif tête d'une infinitive : ccomp, et garde sa valeur*
 
 #### US-4
 
@@ -2035,6 +2038,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `us-02d` *pars militum fugit*
     - *militum* : MISC `Usus=Part`
     - *génitif partitif : nmod, Usus=Part (Pinkster I, § 11.55)*
+- `us-06f` *fortissimus militum est*
+    - *militum* : MISC `Usus=Part`
+    - *génitif pluriel après un superlatif : obl de l'adjectif (NOM-2), Usus=Part*
 - `us-06a` *magni aestimat*
     - *magni* : MISC `Usus=Pret`
     - *génitif de prix : fixé par la forme (Pinkster I, § 4.65, § 10.59)*
@@ -2356,7 +2362,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cir-04` *cum uenerit, tum loquar*
     - *uenerit* : head *loquar*, `advcl`
     - *tum* : head *loquar*, `advmod:tmod`
-    - *corrélatif tum : advmod:tmod du prédicat principal ; la subordonnée ne s'y rattache pas*
+    - *corrélatif tum : advmod:tmod du prédicat principal ; la subordonnée ne s'y rattache pas ; cum + verbe fini… tum n'est pas une coordination (CIR, test 2)*
 
 #### CIR-5
 
@@ -2750,7 +2756,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### NEG-10
 
-[NEG-10](phaenomena/negatio.md#rule): *minus* used as a mild negation (*minus probari* "not to be approved") remains the adverb *minus* (lemma *parum*, `ADV`), `advmod` of the word it modifies, without `Polarity=Neg`: only *non*, *haud* and adverbial *ne* are `advmod:neg` (NEG-1).
+[NEG-10](phaenomena/negatio.md#rule): *minus* used as a mild negation (*minus probari* "not to be approved") remains the adverb *minus* (lemma *parum*, `ADV`), `advmod` of the word it modifies, without `Polarity=Neg`: only the negators of NEG-1 (*non*, *haud*, adverbial *ne*) and *nec* "not even" (NEG-5) are `advmod:neg`.
 
 - `neg-10a` *id minus probatur*
     - *minus* : head *probatur*, `advmod`, `ADV`, lemma *parum*
@@ -3107,7 +3113,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### NOM-6
 
-[NOM-6](phaenomena/nomen.md#rule): An adverb that modifies a noun or noun phrase (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) depends on it as `advmod`.
+[NOM-6](phaenomena/nomen.md#rule): An adverb that modifies a noun, a quantifier or a number in a noun phrase (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) depends as `advmod` on the word it modifies: *multi*, *mille* ([PRE-4](phaenomena/praepositiones.md#rule)), *omnes*, *pauci*.
 
 - `cor-09` *uenerunt quasi decem milites*
     - *quasi* : head *decem*, `advmod`

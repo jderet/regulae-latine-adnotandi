@@ -4924,6 +4924,19 @@
 2	regis	_	_	_	_	_	_	_	_
 3	est	_	_	_	_	_	_	_	_
 
+# sent_id = us-03c
+# text = dico hoc regis esse
+1	dico	_	_	_	_	_	_	_	_
+2	hoc	_	_	_	_	_	_	_	_
+3	regis	_	_	_	_	_	_	_	_
+4	esse	_	_	_	_	_	_	_	_
+
+# sent_id = us-06f
+# text = fortissimus militum est
+1	fortissimus	_	_	_	_	_	_	_	_
+2	militum	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
+
 # sent_id = us-04a
 # text = tres annos regnauit
 1	tres	_	_	_	_	_	_	_	_

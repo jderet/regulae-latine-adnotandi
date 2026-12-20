@@ -26,7 +26,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 18 | 29 |
 | [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
 | [Lieu et temps](#lieu-et-temps) | 7 | 30 | 33 |
-| [Emplois des cas et des constructions](#emplois-des-cas-et-des-constructions) | 6 | 17 | 20 |
+| [Emplois des cas et des constructions](#emplois-des-cas-et-des-constructions) | 6 | 19 | 22 |
 | [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 30 | 45 |
 | [Discours rapporté](#discours-rapporte) | 7 | 15 | 22 |
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **784** | **1525** |
+| **Total** | **395** | **786** | **1527** |
 
-Les phrases comptent les 779 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 781 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -1539,7 +1539,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### AG-1
 
-[AG-1](phaenomena/agens.md#regle) : Le complément en *a/ab* + ablatif d'un verbe passif est `obl:agent` s'il désigne celui qui serait le sujet du verbe actif (*a me factum*, *a Caesare uictus*).
+[AG-1](phaenomena/agens.md#regle) : Le complément en *a/ab* + ablatif d'un verbe passif ou d'un adjectif verbal (*a te faciendum*) est `obl:agent` s'il désigne celui qui serait le sujet du verbe actif (*a me factum*, *a Caesare uictus*).
 
 - `ag-01` *a Caesare uicti sunt*
     - *a* : tête *Caesare*, `case`, `ADP`
@@ -1997,6 +1997,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `us-03b` *hoc regis est*
     - *regis* : MISC `Usus=Poss`
     - *génitif possessif attribut, tête de la proposition (Pinkster I, § 9.30)*
+- `us-03c` *dico hoc regis esse*
+    - *regis* : MISC `Usus=Poss`
+    - *attribut au génitif tête d'une infinitive : ccomp, et garde sa valeur*
 
 #### US-4
 
@@ -2033,6 +2036,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `us-02d` *pars militum fugit*
     - *militum* : MISC `Usus=Part`
     - *génitif partitif : nmod, Usus=Part (Pinkster I, § 11.55)*
+- `us-06f` *fortissimus militum est*
+    - *militum* : MISC `Usus=Part`
+    - *génitif pluriel après un superlatif : obl de l'adjectif (NOM-2), Usus=Part*
 - `us-06a` *magni aestimat*
     - *magni* : MISC `Usus=Pret`
     - *génitif de prix : fixé par la forme (Pinkster I, § 4.65, § 10.59)*
@@ -2354,7 +2360,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cir-04` *cum uenerit, tum loquar*
     - *uenerit* : tête *loquar*, `advcl`
     - *tum* : tête *loquar*, `advmod:tmod`
-    - *corrélatif tum : advmod:tmod du prédicat principal ; la subordonnée ne s'y rattache pas*
+    - *corrélatif tum : advmod:tmod du prédicat principal ; la subordonnée ne s'y rattache pas ; cum + verbe fini… tum n'est pas une coordination (CIR, test 2)*
 
 #### CIR-5
 
@@ -2748,7 +2754,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### NEG-10
 
-[NEG-10](phaenomena/negatio.md#regle) : *minus* employé comme négation atténuée (*minus probari* « ne pas être approuvé ») reste l'adverbe *minus* (lemme *parum*, `ADV`) en `advmod` du mot qu'il modifie, sans `Polarity=Neg` : seuls *non*, *haud* et *ne* adverbe sont `advmod:neg` (NEG-1).
+[NEG-10](phaenomena/negatio.md#regle) : *minus* employé comme négation atténuée (*minus probari* « ne pas être approuvé ») reste l'adverbe *minus* (lemme *parum*, `ADV`) en `advmod` du mot qu'il modifie, sans `Polarity=Neg` : seuls les négateurs de NEG-1 (*non*, *haud*, *ne* adverbe) et *nec* « pas même » (NEG-5) sont `advmod:neg`.
 
 - `neg-10a` *id minus probatur*
     - *minus* : tête *probatur*, `advmod`, `ADV`, lemme *parum*
@@ -3105,7 +3111,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### NOM-6
 
-[NOM-6](phaenomena/nomen.md#regle) : Un adverbe qui modifie un nom ou un groupe nominal (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) en dépend en `advmod`.
+[NOM-6](phaenomena/nomen.md#regle) : Un adverbe qui modifie un nom, un quantificateur ou un nombre dans un groupe nominal (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) dépend en `advmod` du mot qu'il modifie : *multi*, *mille* ([PRE-4](phaenomena/praepositiones.md#regle)), *omnes*, *pauci*.
 
 - `cor-09` *uenerunt quasi decem milites*
     - *quasi* : tête *decem*, `advmod`

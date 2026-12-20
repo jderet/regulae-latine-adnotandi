@@ -15,7 +15,7 @@
 
     **CO-5.** Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*). Two juxtaposed independent clauses that do not form a series are `parataxis`: a parenthesis, an explanation or justification (the link would be *nam* or *enim*, not *et*), or direct speech without a verb of saying. The adversative relation (*nolo uictimas; agninis placari uolo*), which *sed* or *at* would express, stays `conj`.
 
-    **CO-6.** *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* is `advmod:neg`, *solum* and *etiam* are `advmod:emph` ([FOC-1](focus.md#rule)), *sed* is `cc`, *cum* and *tum* `cc`.
+    **CO-6.** *non solum… sed etiam*, *cum… tum* and *et… et* are coordinations. *non* is `advmod:neg`, *solum* and *etiam* are `advmod:emph` ([FOC-1](focus.md#rule)), *sed* is `cc`, *cum* and *tum* `cc`. *cum… tum* is a coordination only between two terms with the same function (*cum in pace tum in bello*); *cum* + finite verb… *tum* is a temporal clause with a correlative ([CIR-4](circumstantiales.md#rule)).
 
     **CO-7.** Epitactic coordination, i.e. a specification added by a coordinator with no corresponding conjunct in what precedes (*multa euenient, et merito meo*; *prohibiti estis, et prohibiti summa cum iniuria*; *ueteranos tueri debeo, sed eos quibus sanitas est*; *idque*, *et quidem*). The specification depends on the head of what it specifies as `conj:expl`, and the coordinator is its `cc` (adnotationes-latinae standard). If the specification has no verb, its first remnant heads it, following [ELL-1](ellipsis.md#rule). Reformulation with *id est*, *scilicet*, *uidelicet* falls under [PAR-5](particulae.md#rule).
 

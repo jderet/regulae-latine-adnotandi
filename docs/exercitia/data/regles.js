@@ -162,7 +162,7 @@ EXERCITIA.regles = {
  },
  "CO-6": {
   "f": "Coordination par -que",
-  "t": "Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations. *non* est `advmod:neg`, *solum* et *etiam* sont `advmod:emph` (FOC-1), *sed* est `cc`, *cum* et *tum* `cc`."
+  "t": "Les couples *non solum… sed etiam*, *cum… tum* et *et… et* sont des coordinations. *non* est `advmod:neg`, *solum* et *etiam* sont `advmod:emph` (FOC-1), *sed* est `cc`, *cum* et *tum* `cc`. *cum… tum* n'est une coordination qu'entre deux termes de même fonction (*cum in pace tum in bello*) ; *cum* + verbe fini… *tum* est une temporelle avec corrélatif (CIR-4)."
  },
  "CO-7": {
   "f": "Coordination par -que",
@@ -450,7 +450,7 @@ EXERCITIA.regles = {
  },
  "US-3": {
   "f": "Emplois des cas et des constructions",
-  "t": "On ne note rien là où l'arbre suffit : sujet, objet (`obj`), complément d'agent (`obl:agent`), second terme de comparaison (`obl:cmp`), ablatif absolu (`advcl:abs`), apostrophe (`vocative`), proposition. Deux exceptions : l'objet interne, qui est `obj` mais que l'arbre ne distingue pas de l'objet (`Usus=Int`, OBQ-7) ; le génitif, le datif ou l'ablatif attribut, tête de la proposition avec *sum* ou `xcomp` (OC-6), qui reçoit sa valeur (*hoc regis est* : `Usus=Poss`). Les relations admises sont donc `obl`, ses sous-types `obl:arg`, `obl:lmod`, `obl:tmod`, `nmod`, `advmod`, `advmod:lmod`, `advmod:tmod`, `root`, `xcomp`, et, pour un mot qui reprend la fonction d'un autre, `conj`, `appos`, `orphan`, `dislocated`."
+  "t": "On ne note rien là où l'arbre suffit : sujet, objet (`obj`), complément d'agent (`obl:agent`), second terme de comparaison (`obl:cmp`), ablatif absolu (`advcl:abs`), apostrophe (`vocative`), proposition. Deux exceptions : l'objet interne, qui est `obj` mais que l'arbre ne distingue pas de l'objet (`Usus=Int`, OBQ-7) ; le génitif, le datif ou l'ablatif attribut, tête de la proposition avec *sum* ou `xcomp` (OC-6), qui reçoit sa valeur (*hoc regis est* : `Usus=Poss`). Les relations admises sont donc `obl`, ses sous-types `obl:arg`, `obl:lmod`, `obl:tmod`, `nmod`, `advmod`, `advmod:lmod`, `advmod:tmod`, `root`, `xcomp`, `obj` pour `Int` seulement, toute relation de proposition pour l'attribut tête avec *sum* (*dico hoc regis esse* : *regis* `ccomp`, `Usus=Poss`), et, pour un mot qui reprend la fonction d'un autre, `conj`, `appos`, `orphan`, `dislocated`."
  },
  "US-4": {
   "f": "Emplois des cas et des constructions",
@@ -1102,7 +1102,7 @@ EXERCITIA.regles = {
  },
  "ORD-1": {
   "f": "Ordre des mots, hyperbate et tmèse",
-  "t": "La place d'un mot ne change jamais sa relation. Un même constituant reçoit la même analyse quel que soit l'ordre (*Caesar uicit* / *uicit Caesar*). Seules les règles qui le disent expressément tiennent compte de la place. Elle sert à trouver le mot dont on dépend : portée des focalisants (FOC-3), prédicat d'un connecteur (PAR-3) ou d'une interjection (VOC-3), ponctuation (EX-6). Elle sert aussi à choisir la tête entre des mots de même fonction : premier conjoint (CO-1, ELL-2), premier nom (NOM-3, NP-1), premier reste promu (ELL-1), tête la plus proche (GEN-4). Dans aucun de ces cas la place ne change la relation."
+  "t": "La place d'un mot ne change jamais sa relation. Un même constituant reçoit la même analyse quel que soit l'ordre (*Caesar uicit* / *uicit Caesar*). Seules les règles qui le disent expressément tiennent compte de la place. Elle sert à trouver le mot dont on dépend : portée des focalisants (FOC-3), prédicat d'un connecteur (PAR-3) ou d'une interjection (VOC-3), ponctuation (EX-6). Elle sert aussi à choisir la tête entre des mots de même fonction : premier conjoint (CO-1, ELL-2), premier nom (NOM-3, NP-1), à rang égal, reste le plus à gauche (ELL-1), tête la plus proche (GEN-4). Dans aucun de ces cas la place ne change la relation."
  },
  "ORD-2": {
   "f": "Ordre des mots, hyperbate et tmèse",

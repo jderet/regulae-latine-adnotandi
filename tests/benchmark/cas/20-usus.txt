@@ -41,6 +41,19 @@ hoc hic DET 2 nsubj
 regis rex NOUN 0 root Case=Gen Usus=Poss @US-3:M
 est sum AUX 2 cop
 
+§ us-03c US-3 COP-1 ACI-1
+# note = attribut au génitif tête d'une infinitive : ccomp, et garde sa valeur
+dico dico VERB 0 root
+hoc hic DET 3 nsubj
+regis rex NOUN 1 ccomp Case=Gen Usus=Poss @US-3:M
+esse sum AUX 3 cop VerbForm=Inf
+
+§ us-06f US-6 NOM-2
+# note = génitif pluriel après un superlatif : obl de l'adjectif (NOM-2), Usus=Part
+fortissimus fortis ADJ 0 root Degree=Sup
+militum miles NOUN 1 obl Case=Gen|Number=Plur Usus=Part @US-6:M
+est sum AUX 1 cop
+
 § us-04a US-4 LT-2
 # note = accusatif de durée : valeur de temps sur obl:tmod (Pinkster I, § 10.32)
 tres tres NUM 2 nummod

@@ -130,7 +130,7 @@ pugnatum pugno VERB 1 acl:relcl VerbForm=Part|Voice=Pass @CIR-3
 est sum AUX 3 aux:pass @IMP-5
 
 § cir-04 CIR-4
-# note = corrélatif tum : advmod:tmod du prédicat principal ; la subordonnée ne s'y rattache pas
+# note = corrélatif tum : advmod:tmod du prédicat principal ; la subordonnée ne s'y rattache pas ; cum + verbe fini… tum n'est pas une coordination (CIR, test 2)
 cum cum SCONJ 2 mark
 uenerit venio VERB 5 advcl @CIR-4
 , , PUNCT 2 punct

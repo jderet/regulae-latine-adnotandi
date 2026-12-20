@@ -2291,7 +2291,7 @@
 # sent_id = cir-04
 # text = cum uenerit, tum loquar
 # regles = CIR-4
-# note = corrélatif tum : advmod:tmod du prédicat principal ; la subordonnée ne s'y rattache pas
+# note = corrélatif tum : advmod:tmod du prédicat principal ; la subordonnée ne s'y rattache pas ; cum + verbe fini… tum n'est pas une coordination (CIR, test 2)
 1	cum	cum	SCONJ	_	_	2	mark	_	_
 2	uenerit	venio	VERB	_	_	5	advcl	_	Proba=CIR-4
 3	,	,	PUNCT	_	_	2	punct	_	_
@@ -6485,6 +6485,23 @@
 1	hoc	hic	DET	_	_	2	nsubj	_	_
 2	regis	rex	NOUN	_	Case=Gen	0	root	_	Usus=Poss|Proba=US-3:M
 3	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = us-03c
+# text = dico hoc regis esse
+# regles = US-3, COP-1, ACI-1
+# note = attribut au génitif tête d'une infinitive : ccomp, et garde sa valeur
+1	dico	dico	VERB	_	_	0	root	_	_
+2	hoc	hic	DET	_	_	3	nsubj	_	_
+3	regis	rex	NOUN	_	Case=Gen	1	ccomp	_	Usus=Poss|Proba=US-3:M
+4	esse	sum	AUX	_	VerbForm=Inf	3	cop	_	_
+
+# sent_id = us-06f
+# text = fortissimus militum est
+# regles = US-6, NOM-2
+# note = génitif pluriel après un superlatif : obl de l'adjectif (NOM-2), Usus=Part
+1	fortissimus	fortis	ADJ	_	Degree=Sup	0	root	_	_
+2	militum	miles	NOUN	_	Case=Gen|Number=Plur	1	obl	_	Usus=Part|Proba=US-6:M
+3	est	sum	AUX	_	_	1	cop	_	_
 
 # sent_id = us-04a
 # text = tres annos regnauit
