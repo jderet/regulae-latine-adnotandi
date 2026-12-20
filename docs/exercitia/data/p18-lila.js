@@ -238,7 +238,7 @@ SELECT ?l ?etiquette WHERE {
       titre: 'LiLa et la norme : usages et limites',
       lecon: `La norme relie chaque lemme du Vocabularium à un nœud de LiLa et l'écrit en MISC (\`LiLa=\`). La page *Lemmatisation › Correspondance avec LiLa* mesure cette correspondance. La grande majorité des mots du LASLA se rattache directement à un lemme ou à un hypolemme. Il reste deux difficultés :
 
-- **Les homonymes que rien ne distingue** dans la Lemma Bank (*ius*, *genus*, *os*, *tempus*…). On les départage d'ordinaire par la correspondance que le CIRCSE a établie entre le Lewis & Short et LiLa : le Vocabularium connaît les identifiants du Lewis & Short. Elle ne suffit pas toujours : le Lewis & Short n'a qu'un article *tempus*, relié aux deux nœuds.
+- **Les homonymes que rien ne distingue** dans la Lemma Bank (*ius*, *genus*, *os*, *tempus*…). On les départage d'ordinaire par la correspondance que le CIRCSE a établie entre le Lewis & Short et LiLa : le Vocabularium connaît les identifiants du Lewis & Short. Elle ne suffit pas toujours : le Lewis & Short n'a qu'un article *tempus*, relié aux deux nœuds. La norme indique alors la famille de mots (la base) de chaque entrée.
 - **Les hypolemmes** (LD-8) : il faut choisir entre l'hypolemme et le lemme dont il dépend, selon l'emploi.
 
 **Licences.** La Lemma Bank est sous **CC BY-SA 4.0** : on peut la réutiliser, même commercialement, en citant la source et en diffusant les données dérivées sous la même licence. La correspondance Lewis & Short → LiLa et le corpus LASLA relié sont sous **CC BY-NC-SA 4.0**, qui exclut l'usage commercial.`,

@@ -600,9 +600,14 @@ class LemmaBank:
         self.L, self.H, self.depr = {}, {}, {}
         wr_l, wr_h = collections.defaultdict(set), collections.defaultdict(set)
         self.lemme_de = collections.defaultdict(set)      # hypolemme -> lemmes (lila:isHypolemma)
+        self.bases = collections.defaultdict(set)          # lemme -> bases (lila:hasBase)
+        self.membres = collections.defaultdict(set)        # base -> lemmes
         for t, r in lignes_sql(chemin, ["lemma", "ipolemma", "lemma_wr", "ipolemma_wr", "lemma_ipolemma",
-                                        "deprecatedLemma"]):
-            if t == "lemma":
+                                        "deprecatedLemma", "lemma_base"]):
+            if t == "lemma_base":
+                self.bases[r[0]].add(r[1])
+                self.membres[r[1]].add(r[0])
+            elif t == "lemma":
                 self.L[r[0]] = dict(fl=r[1] or "", gen=r[2] or "", label=r[5], upos=r[7])
             elif t == "ipolemma":
                 self.H[r[0]] = dict(label=r[1], type=r[2], upos=self.TYPE_UPOS.get(r[2], "ADJ"))
@@ -632,6 +637,11 @@ class LemmaBank:
             return "lemma/" + i
         bl, bh = self.depr.get(i, (None, None))
         return "lemma/" + bl if bl else ("hypolemma/" + bh if bh else None)
+
+    def famille(self, base, sauf=(), nombre=6):
+        """Quelques lemmes d'une base, pour qu'on puisse vérifier de quelle famille il s'agit."""
+        noms = sorted({self.L[i]["label"] for i in self.membres.get(base, ()) if "lemma/" + i not in sauf})
+        return ", ".join(f"*{x}*" for x in noms[:nombre]) + (" …" if len(noms) > nombre else "")
 
     def decrire(self, n):
         d = self.noeud(n)
@@ -669,10 +679,46 @@ def ls_vers_lila(archive):
 LILA_COMPAT = {"ADJ": {"ADJ", "DET"}, "PRON": {"PRON", "DET"}, "ADV": {"ADV", "PART"}}  # le Vocabularium n'a ni DET ni PART
 LILA_GENRE = {"Masc": "m", "Fem": "f", "Neut": "n"}
 LILA_CONJ = {"1": "v1", "2": "v2", "3": "v3", "4": "v4", "3m": "v5", "irr": "v6"}
+# Homonymes que ni la flexion ni le Lewis & Short ne départagent : base LiLa (famille de mots, lila:hasBase)
+# que la norme attribue à l'entrée. Le choix se fait en lisant les familles, que la page générée affiche.
+LILA_BASES = {
+    "L070129": "1028",    # tempus « temps » : famille de tempero, temporarius, temporaneus
+    "L070130": "3243",    # tempus « tempe » : famille réduite à tempus et à temporalis « des tempes »
+    "L007430": "453",     # attingo « toucher » : famille de tango (contactus, contagio), non de tingo « teindre »
+    "L074421": "3412",    # verum « broche » : famille de veru
+    "L074422": "3411",    # verum « le vrai » : famille de verus (verax, veridicus)
+    "L051447": "2574",    # pecus « bétail » (= pecus, oris) : famille de pecorinus, pecorosus
+    "L015217": "219",     # collegium « collège » : famille de lego « choisir » (allego, collecta)
+    "L010880": "629",     # calx « talon » : famille de calco (calcar, calcatio)
+    "L010881": "628",     # calx « chaux » : famille de calcaria, calcarius
+    "L050814": "2547",    # parma « petit bouclier » : famille de parmatus
+    "L041059": "2130",    # Lucanus « de Lucanie » : famille de Lucania
+    "L041061": "233",     # lucanus « avant le jour » : famille de antelucanus
+    "L063567": "3015",    # scrupulus « petite pierre pointue » : famille de scrupus, scrupulosus
+    "L009951": "559",     # bucula « génisse » : famille de bos
+    "L036694": "1249",    # insipio « n'être pas dans son bon sens » : famille de desipio, insipiens
+    "L006939": "400",     # assis « as » : famille de as (assarius, centussis)
+    "L006940": "430",     # assis « essieu, planche » : famille de axis (assula, axiculus)
+    "L008989": "539",     # bibio « moucheron du vin » : famille de bibo
+    "L015655": "926",     # commeto « aller souvent » : famille de commeo
+    "L016532": "972",     # conditum « vin aromatisé » : famille de condio
+    "L027203": "1014",    # exsolesco « se désaccoutumer » : famille de soleo (insolens)
+    "L029327": "1632",    # frivusculum « petite bagatelle » : famille de frivolus
+    "L029407": "1634",    # frus « feuillage » : famille de frons, frondis
+    "L040294": "156",     # libraria « fileuse en chef » : famille de libra
+    "L040295": "2088",    # libraria « copiste ; librairie » : famille de liber « livre »
+    "L043339": "2226",    # mellina « hydromel » : famille de mel
+    "L044097": "2256",    # miliarium « borne milliaire » : famille de mille
+    "L050433": "2519",    # panicula « panicule ; tumeur » : famille de panus
+    "L071815": "3291",    # totus « tout entier » : famille de totalis
+    "L071816": "3305",    # totus « si grand » : famille de tot
+    "L076431": "1271",    # zaconus « diacre » : famille de diaconus
+}
 LILA_CLASSES = [
     ("lemme", "un seul lemme LiLa de même graphie et de même catégorie"),
     ("flexion", "plusieurs lemmes, un seul de même flexion (déclinaison, genre, conjugaison)"),
     ("circse", "plusieurs lemmes, départagés par la correspondance Lewis & Short → LiLa du CIRCSE"),
+    ("base", "plusieurs lemmes, départagés par la famille de mots (base LiLa) que la norme attribue à l'entrée"),
     ("elimination", "plusieurs lemmes, départagés par élimination (l'homonyme a pris l'autre nœud)"),
     ("hypolemme", "pas de lemme, mais un hypolemme de même catégorie (LD-8)"),
     ("categorie", "même graphie, mais dans une autre catégorie seulement"),
@@ -736,6 +782,9 @@ def lila(V, lasla):
                 res[i] = ["flexion", lem, bons[0], circ]
             elif len(pris := [n for n in (bons or lem) if n in circ]) == 1 and "," not in e["upos"]:
                 res[i] = ["circse", lem, pris[0], circ]
+            elif i in LILA_BASES and len(pris := [n for n in (bons or lem) if n.startswith("lemma/")
+                                                  and LILA_BASES[i] in B.bases[n.split("/")[1]]]) == 1:
+                res[i] = ["base", lem, pris[0], circ]
             else:
                 res[i] = ["ambigu", bons or lem, None, circ]
         elif hyp:
@@ -818,6 +867,20 @@ def lila(V, lasla):
     for i in amb:
         out.append(f"| `{i}` | *{V.L[i]['lemme']}* | {V.L[i]['upos']} | {nb(round(poids[i]))} | "
                    + "<br>".join(B.decrire(n) for n in res[i][1]) + " |")
+    for i, b in LILA_BASES.items():
+        if i not in res or res[i][0] != "base":
+            print(f"LILA_BASES : {i} ({V.L[i]['lemme'] if i in V.L else '?'}) n'est pas départagé par la base {b}")
+    par_base = sorted((i for i, r in res.items() if r[0] == "base"), key=lambda i: cle(V.L[i]["lemme"]))
+    out += ["", "### Entrées départagées par la base", "",
+            "Pour ces homonymes, la norme indique la base LiLa (la famille de mots) de chaque entrée. Les familles "
+            "sont citées pour qu'on puisse vérifier le choix.", "",
+            "| Entrée | Lemme | Glose | Nœud retenu | Sa famille | Autres candidats |", "|---|---|---|---|---|---|"]
+    for i in par_base:
+        n = res[i][2]
+        out.append(f"| `{i}` | *{V.L[i]['lemme']}* | {echapper(V.L[i].get('glose_fr', ''))} | {n} (base {LILA_BASES[i]}) | "
+                   f"{B.famille(LILA_BASES[i], sauf=res[i][1])} | "
+                   + "<br>".join(f"{c} (base {', '.join(sorted(B.bases[c.split('/')[1]])) or '—'})"
+                                 for c in res[i][1] if c != n) + " |")
     abs_circ = [i for i, r in res.items() if r[0] == "absent" and r[3]]
     out += ["", "### Entrées absentes que le CIRCSE relie à LiLa", "",
             f"{nb(len(abs_circ))} entrées n'ont aucun nœud de même graphie, mais l'article du Lewis & Short qui "
