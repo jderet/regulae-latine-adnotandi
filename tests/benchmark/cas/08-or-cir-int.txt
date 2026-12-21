@@ -138,8 +138,8 @@ tum tum ADV 5 advmod:tmod @CIR-4
 loquar loquor VERB 0 root
 
 § cir-05a CIR-5 FIX-2
-# note = subordonnant composé contigu : premier mot mark, les suivants fixed
-simul simul SCONJ 3 mark @CIR-5:HDU @FIX-2
+# note = subordonnant composé contigu : premier mot mark, qui garde sa catégorie (FIX-1), les suivants fixed
+simul simul ADV 3 mark @CIR-5:HDU @FIX-2
 ac atque CCONJ 1 fixed @CIR-5 @FIX-2 @FIX-1
 uenit venio VERB 5 advcl
 , , PUNCT 3 punct

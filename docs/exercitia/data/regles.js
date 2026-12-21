@@ -322,7 +322,7 @@ EXERCITIA.regles = {
  },
  "POS-1": {
   "f": "Génitif possessif : eius, illius",
-  "t": "Un génitif non accordé de *is*, *ille*, *hic*, *ipse* ou *idem* complément d'un nom est `nmod` : *pater eius*, *in synagoga eorum*, *patrimonium illius*. La catégorie reste `DET`, selon DET-1."
+  "t": "Un génitif de *is*, *ille*, *hic*, *ipse* ou *idem* complément d'un nom, qui désigne le possesseur et non la chose même, est `nmod`, même si sa forme coïncide avec celle du nom (*patris eius* « de son père ») : *pater eius*, *in synagoga eorum*, *patrimonium illius*. La catégorie reste `DET`, selon DET-1."
  },
  "POS-2": {
   "f": "Génitif possessif : eius, illius",
@@ -330,7 +330,7 @@ EXERCITIA.regles = {
  },
  "POS-3": {
   "f": "Génitif possessif : eius, illius",
-  "t": "Un démonstratif accordé au génitif avec un nom au génitif (*huius rei*, *eius belli*) est `det`."
+  "t": "Un démonstratif au génitif qui désigne la même chose qu'un nom au génitif (*huius rei*, *eius belli* « de cette guerre ») est `det`. Test : mettre le nom au nominatif. Si le pronom devient *is*, *hic*… (*ea res*), il est `det` ; s'il reste au génitif (*pater eius*), il est `nmod` (POS-1)."
  },
  "POS-4": {
   "f": "Génitif possessif : eius, illius",
@@ -942,7 +942,7 @@ EXERCITIA.regles = {
  },
  "EX-6": {
   "f": "Dislocation, parenthèse, ponctuation et racine",
-  "t": "Ponctuation (norme adnotationes-latinae) : chaque signe est `PUNCT`, de lemme sa forme, en `punct`, et n'a jamais de dépendant. On le rattache selon ces cas :"
+  "t": "Ponctuation (norme adnotationes-latinae) : chaque signe est `PUNCT`, de lemme sa forme, en `punct`, et n'a jamais de dépendant. On le rattache selon le premier de ces cas qui s'applique :"
  },
  "EX-7": {
   "f": "Dislocation, parenthèse, ponctuation et racine",
@@ -958,7 +958,7 @@ EXERCITIA.regles = {
  },
  "FIX-1": {
   "f": "Expressions figées et subordonnants composés",
-  "t": "`fixed` ne s'emploie que pour une suite de mots contigus qui remplit le rôle d'un seul mot grammatical (adverbe, subordonnant, préposition, connecteur, interjection), dont on ne peut ni fléchir, ni modifier, ni séparer les éléments. Le premier mot est la tête : il prend la relation de toute l'expression, et chacun des suivants en dépend directement en `fixed`, sans autre dépendant. Chaque mot garde sa catégorie et son lemme."
+  "t": "`fixed` ne s'emploie que pour une suite de mots contigus qui remplit le rôle d'un seul mot grammatical (adverbe, subordonnant, préposition, connecteur, interjection), dont on ne peut ni fléchir, ni modifier, ni séparer les éléments. Le premier mot est la tête : il prend la relation de toute l'expression, et chacun des suivants en dépend directement en `fixed`, sans autre dépendant. Chaque mot garde sa catégorie et son lemme. Seule exception à la contiguïté : *-cumque*, *-libet* et *-uis* séparés de leur pronom (ORD-5)."
  },
  "FIX-2": {
   "f": "Expressions figées et subordonnants composés",
@@ -1006,7 +1006,7 @@ EXERCITIA.regles = {
  },
  "FOC-3": {
   "f": "Adverbes focalisants",
-  "t": "Portée et place. La particule dépend de la tête du constituant qui est sa portée, et sa place permet de le trouver. *quoque*, *solum*, *modo*, *demum*, *dumtaxat* et *adeo* suivent leur portée : ils dépendent de la tête du constituant qui les précède immédiatement. Après *atque*, *ac* ou *et*, *adeo* précède sa portée, le second conjoint, et dépend de sa tête (*hoc consilio atque adeo hac amentia*). *etiam*, *et*, *uel*, *saltem*, *praesertim* et *imprimis* précèdent leur portée : ils dépendent de la tête du constituant qui les suit immédiatement. *tantum*, *tantummodo* et *solummodo* n'ont pas de place fixe : ils dépendent de la tête de celui des deux constituants voisins que le sens oppose à d'autres (*locum tantum… mutarat* « il n'avait changé que le lieu » : *locum* ; *tantummodo gloriae auidus* « avide de gloire seulement » : *gloriae*). Si le sens ne permet pas de choisir, ils dépendent du constituant qui les précède, comme *solum*, et en tête de proposition de celui qui les suit. Si la portée est une proposition subordonnée (*etiam si*, *praesertim cum*), la particule dépend du prédicat de cette subordonnée."
+  "t": "Portée et place. La particule dépend de la tête du constituant qui est sa portée, et sa place permet de le trouver. *quoque*, *solum*, *modo*, *demum*, *dumtaxat* et *adeo* suivent leur portée : ils dépendent de la tête du constituant qui les précède immédiatement. Après *atque*, *ac* ou *et*, *adeo* précède sa portée, le second conjoint, et dépend de sa tête (*hoc consilio atque adeo hac amentia*). *etiam*, *et*, *uel*, *saltem*, *praesertim* et *imprimis* précèdent leur portée : ils dépendent de la tête du constituant qui les suit immédiatement. *tantum*, *tantummodo* et *solummodo* n'ont pas de place fixe : ils dépendent de la tête de celui des deux constituants voisins que le sens oppose à d'autres (*locum tantum… mutarat* « il n'avait changé que le lieu » : *locum* ; *tantummodo gloriae auidus* « avide de gloire seulement » : *gloriae*). Si le sens ne permet pas de choisir, ils dépendent du constituant qui les précède, comme *solum*, et en tête de proposition de celui qui les suit. Si la portée est une proposition subordonnée (*praesertim cum*, *saltem si*), la particule dépend du prédicat de cette subordonnée. *etiam si* écrit en contact n'en relève pas : c'est un subordonnant composé (CIR-5)."
  },
  "FOC-4": {
   "f": "Adverbes focalisants",

@@ -448,6 +448,9 @@ ex-03b	ubi fuit, ibi manet
 ex-04	hanc dedi, urnam sacram
 ex-05	Caesar (nec quisquam alius affuit) uicit
 ex-06	Caesar uenit.
+ex-06b	uenisti, Marce.
+ex-06c	Caesar, qui uenit, et Pompeius pugnant
+ex-06d	uenit, cum uidisset, fugit
 ex-07a	uenit; abiit.
 ex-08	Caesar [...]us [--] uenit
 ex-09	uen uenit
@@ -612,6 +615,7 @@ ptc-01b	mulier flens abiit
 prd-03b	eum sapientem iudico
 pos-01b	patrimonium illius
 pos-03b	eius belli causa patet
+pos-03d	nomen patris eius
 pos-03c	causa eius patet
 pos-04b	meis placet
 cmp-04b	luce clarius lucet

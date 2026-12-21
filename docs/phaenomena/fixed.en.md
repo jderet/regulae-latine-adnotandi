@@ -12,7 +12,7 @@ This page gives the criterion and the closed list.
 ## Rule
 
 !!! abstract "Standard"
-    **FIX-1.** `fixed` is used only for a sequence of adjacent words that fills the role of a single grammatical word (adverb, subordinator, preposition, connective, interjection) and whose parts cannot be inflected, modified or separated. The first word is the head: it takes the relation of the whole expression, and each following word depends on it directly as `fixed`, with no other dependents. Each word keeps its own category and lemma.
+    **FIX-1.** `fixed` is used only for a sequence of adjacent words that fills the role of a single grammatical word (adverb, subordinator, preposition, connective, interjection) and whose parts cannot be inflected, modified or separated. The first word is the head: it takes the relation of the whole expression, and each following word depends on it directly as `fixed`, with no other dependents. Each word keeps its own category and lemma. The only exception to adjacency: *-cumque*, *-libet* and *-uis* separated from their pronoun ([ORD-5](ordo.md#rule)).
 
     **FIX-2.** Closed list of `fixed` expressions:
 
@@ -22,7 +22,8 @@ This page gives the criterion and the closed list.
     - compound subordinators written as several words: *simul ac*, *simul atque*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi* ([CIR-5](circumstantiales.md#rule));
     - *ne quidem* written side by side ([NEG-4](negatio.md#rule));
     - *nescio quis* and its variants used as indefinites ([INT-7](interrogatio.md#rule));
-    - Late Latin double prepositions (*de inter*, *de sub*, *de post*, *in ante*): the first preposition is the head and `case` of the noun, and the second is `fixed`.
+    - Late Latin double prepositions (*de inter*, *de sub*, *de post*, *in ante*): the first preposition is the head and `case` of the noun, and the second is `fixed`;
+    - *-cumque*, *-libet* and *-uis* separated from their pronoun or adverb (*quae me cumque*): [ORD-5](ordo.md#rule).
 
     **FIX-3.** Sequences with a part that inflects or can be modified are not `fixed`. They receive their ordinary analysis:
 

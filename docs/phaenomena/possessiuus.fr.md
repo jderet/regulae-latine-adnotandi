@@ -5,11 +5,11 @@
 ## Règle
 
 !!! abstract "Norme"
-    **POS-1.** Un génitif non accordé de *is*, *ille*, *hic*, *ipse* ou *idem* complément d'un nom est `nmod` : *pater eius*, *in synagoga eorum*, *patrimonium illius*. La catégorie reste `DET`, selon [DET-1](determinans.md#regle).
+    **POS-1.** Un génitif de *is*, *ille*, *hic*, *ipse* ou *idem* complément d'un nom, qui désigne le possesseur et non la chose même, est `nmod`, même si sa forme coïncide avec celle du nom (*patris eius* « de son père ») : *pater eius*, *in synagoga eorum*, *patrimonium illius*. La catégorie reste `DET`, selon [DET-1](determinans.md#regle).
 
     **POS-2.** Un possessif (*meus*, *tuus*, *suus*, *noster*, *uester*) épithète d'un nom est `DET` `det` de ce nom. Attribut, il est la tête de la proposition, même s'il s'accorde avec le sujet ([DET-5](determinans.md#regle)) : *liber meus est* : *meus* tête, *liber* `nsubj`.
 
-    **POS-3.** Un démonstratif accordé au génitif avec un nom au génitif (*huius rei*, *eius belli*) est `det`.
+    **POS-3.** Un démonstratif au génitif qui désigne la même chose qu'un nom au génitif (*huius rei*, *eius belli* « de cette guerre ») est `det`. Test : mettre le nom au nominatif. Si le pronom devient *is*, *hic*… (*ea res*), il est `det` ; s'il reste au génitif (*pater eius*), il est `nmod` (POS-1).
 
     **POS-4.** Un possessif employé seul (*suos*, *meis* : « les siens », « les miens ») garde son lemme (*suus*, *meus*) et sa catégorie (`DET`). Il prend la relation de sa fonction.
 

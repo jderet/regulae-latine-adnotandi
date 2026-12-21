@@ -139,11 +139,18 @@ illius ille DET 1 nmod @POS-1:HDU
 
 § pos-03b POS-3
 # paire = pos-3
-# note = démonstratif accordé au génitif : det
+# note = démonstratif au génitif qui désigne la chose même : det
 eius is DET 2 det @POS-3:HDU
 belli bellum NOUN 3 nmod
 causa causa NOUN 4 nsubj
 patet pateo VERB 0 root
+
+§ pos-03d POS-1 POS-3
+# paire = pos-3
+# note = même forme qu'un nom au génitif, mais désigne le possesseur (« de son père ») : nmod
+nomen nomen NOUN 0 root
+patris pater NOUN 1 nmod
+eius is DET 2 nmod @POS-1:HDU @POS-3:HDU
 
 § pos-03c POS-1 POS-3
 # paire = pos-3

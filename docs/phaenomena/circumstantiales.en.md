@@ -26,7 +26,7 @@
 
     **CIR-5.** Compound subordinators:
 
-    - Written as two adjacent words (*simul ac*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi*): the first word is `SCONJ` `mark`, and the following ones depend on it as `fixed`.
+    - Written as two adjacent words (*simul ac*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi*): the first word is `mark` and keeps its own category ([FIX-1](fixed.md#rule): *simul*, *postea*, *prius*, *etiam*, *tam* `ADV`, *ante* `ADV` by [PRE-4](praepositiones.md#rule), *ut* `SCONJ`), and the following ones depend on it as `fixed`.
     - Separated (*prius… quam*, *ante… quam*): the first word is `advmod:tmod` of the main predicate ([LT-3](loca-tempora.md#rule)), and *quam* is `mark` of the subordinate clause.
     - Preposition + pronoun + *quod* (*pro eo quod*, *ex eo quod*, *in eo quod*): *eo* keeps its relation (`obl`), and the *quod* clause is `acl` of *eo*.
 

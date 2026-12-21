@@ -23,7 +23,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 4 | 14 | 19 |
 | [Predicative adjectives](#predicative-adjectives) | 3 | 11 | 11 |
 | [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 10 | 10 |
-| [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 10 | 11 |
+| [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 11 | 13 |
 | [Agent complement](#agent-complement) | 5 | 13 | 15 |
 | [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 18 | 29 |
 | [Object complement](#object-complement) | 7 | 16 | 25 |
@@ -44,7 +44,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [The double accusative](#the-double-accusative) | 9 | 16 | 26 |
 | [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 15 | 21 |
 | [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 18 | 40 |
-| [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 26 | 35 |
+| [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 29 | 41 |
 | [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 17 | 30 |
 | [The supine](#the-supine) | 5 | 9 | 17 |
 | [Focus adverbs](#focus-adverbs) | 5 | 17 | 32 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **786** | **1527** |
+| **Total** | **395** | **790** | **1535** |
 
-Sentences count the 781 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 785 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -1493,6 +1493,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `pos-01b` *patrimonium illius*
     - *illius* : head *patrimonium*, `nmod`, `DET`
     - *génitif de ille complément d'un nom : nmod, DET*
+- `pos-03d` *nomen patris eius*
+    - *eius* : head *patris*, `nmod`, `DET`
+    - *même forme qu'un nom au génitif, mais désigne le possesseur (« de son père ») : nmod*
 - `pos-03c` *causa eius patet*
     - *eius* : head *causa*, `nmod`, `DET`
     - *génitif non accordé : nmod*
@@ -1516,7 +1519,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *démonstratif accordé au génitif avec un nom au génitif : det*
 - `pos-03b` *eius belli causa patet*
     - *eius* : head *belli*, `det`, `DET`
-    - *démonstratif accordé au génitif : det*
+    - *démonstratif au génitif qui désigne la chose même : det*
+- `pos-03d` *nomen patris eius*
+    - *eius* : head *patris*, `nmod`, `DET`
+    - *même forme qu'un nom au génitif, mais désigne le possesseur (« de son père ») : nmod*
 - `pos-03c` *causa eius patet*
     - *eius* : head *causa*, `nmod`, `DET`
     - *génitif non accordé : nmod*
@@ -2369,9 +2375,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 [CIR-5](phaenomena/circumstantiales.md#rule): Compound subordinators:
 
 - `cir-05a` *simul ac uenit, abiit*
-    - *simul* : head *uenit*, `mark`, `SCONJ`
+    - *simul* : head *uenit*, `mark`, `ADV`
     - *ac* : head *simul*, `fixed`
-    - *subordonnant composé contigu : premier mot mark, les suivants fixed*
+    - *subordonnant composé contigu : premier mot mark, qui garde sa catégorie (FIX-1), les suivants fixed*
 - `cir-05b` *prius abiit quam uenimus*
     - *prius* : head *abiit*, `advmod:tmod`
     - *quam* : head *uenimus*, `mark`
@@ -2382,7 +2388,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *fecit* : head *eo*, `acl`
     - *pro eo quod : eo obl, la proposition en quod acl de eo*
 - `pre-07b` *ante quam uenit, abiit*
-    - *ante* : head *uenit*, `mark`
+    - *ante* : `ADV`
     - *quam* : head *ante*, `fixed`
     - *ante quam écrit en deux mots : subordonnant composé*
 
@@ -3009,7 +3015,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *ualere* : head *interest*, `obl`
     - *préposition qui régit un infinitif : case de l'infinitif, groupe obl*
 - `pre-07b` *ante quam uenit, abiit*
-    - *ante* : head *uenit*, `mark`, `SCONJ`
+    - *ante* : head *uenit*, `mark`, `ADV`
     - *quam* : head *ante*, `fixed`
     - *ante quam écrit en deux mots : subordonnant composé*
 - `pre-07c` *post urbem conditam regnauit*
@@ -3965,6 +3971,18 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ex-06` *Caesar uenit.*
     - *.* : head *uenit*, `punct`, `PUNCT`, lemma *.*
     - *signe final rattaché à la racine*
+- `ex-06b` *uenisti, Marce.*
+    - *,* : head *Marce*, `punct`
+    - *.* : head *uenisti*, `punct`
+    - *signe final après une apostrophe : il va à la racine, non à l'apostrophe*
+- `ex-06c` *Caesar, qui uenit, et Pompeius pugnant*
+    - *,* : head *uenit*, `punct`
+    - *,* : head *uenit*, `punct`
+    - *virgule qui ferme une relative et précède un conjoint : elle va à la tête de la relative*
+- `ex-06d` *uenit, cum uidisset, fugit*
+    - *,* : head *fugit*, `punct`
+    - *,* : head *uidisset*, `punct`
+    - *virgule d'asyndète suivie d'une subordonnée antéposée : elle va au conjoint qui suit*
 - `ex-07a` *uenit; abiit.*
     - *.* : head *uenit*, `punct`
     - *principales coordonnées : la racine est le premier conjoint ; le point-virgule ne coupe pas la phrase*
@@ -4017,7 +4035,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 - `cir-05a` *simul ac uenit, abiit*
     - *ac* : head *simul*, `fixed`
-    - *subordonnant composé contigu : premier mot mark, les suivants fixed*
+    - *subordonnant composé contigu : premier mot mark, qui garde sa catégorie (FIX-1), les suivants fixed*
 - `par-05a` *Caesarem, id est ducem, uidi*
     - *est* : head *id*, `fixed`
     - *id est : id tête, est fixed, l'ensemble advmod de la reformulation nominale (appos)*
@@ -4033,7 +4051,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cir-05a` *simul ac uenit, abiit*
     - *simul* : head *uenit*, `mark`
     - *ac* : head *simul*, `fixed`
-    - *subordonnant composé contigu : premier mot mark, les suivants fixed*
+    - *subordonnant composé contigu : premier mot mark, qui garde sa catégorie (FIX-1), les suivants fixed*
 - `int-07` *grande nescio quid parat*
     - *quid* : head *nescio*, `fixed`
     - *nescio quid indéfini : nescio tête avec la relation du constituant, quid fixed*

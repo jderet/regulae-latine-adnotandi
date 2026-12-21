@@ -21,7 +21,7 @@
 
     **CIR-5.** Subordonnants composés :
 
-    - Écrits en deux mots contigus (*simul ac*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi*) : le premier mot est `SCONJ` `mark`, et les suivants en dépendent en `fixed`.
+    - Écrits en deux mots contigus (*simul ac*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi*) : le premier mot est `mark` et garde sa catégorie ([FIX-1](fixed.md#regle) : *simul*, *postea*, *prius*, *etiam*, *tam* `ADV`, *ante* `ADV` selon [PRE-4](praepositiones.md#regle), *ut* `SCONJ`), et les suivants en dépendent en `fixed`.
     - Séparés (*prius… quam*, *ante… quam*) : le premier mot est `advmod:tmod` du prédicat principal ([LT-3](loca-tempora.md#regle)), et *quam* est `mark` de la subordonnée.
     - Préposition + pronom + *quod* (*pro eo quod*, *ex eo quod*, *in eo quod*) : *eo* garde sa relation (`obl`), et la proposition en *quod* est `acl` de *eo*.
 

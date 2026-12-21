@@ -2301,8 +2301,8 @@
 # sent_id = cir-05a
 # text = simul ac uenit, abiit
 # regles = CIR-5, FIX-2, FIX-1
-# note = subordonnant composé contigu : premier mot mark, les suivants fixed
-1	simul	simul	SCONJ	_	_	3	mark	_	Proba=CIR-5:HDU,FIX-2
+# note = subordonnant composé contigu : premier mot mark, qui garde sa catégorie (FIX-1), les suivants fixed
+1	simul	simul	ADV	_	_	3	mark	_	Proba=CIR-5:HDU,FIX-2
 2	ac	atque	CCONJ	_	_	1	fixed	_	Proba=CIR-5,FIX-2,FIX-1
 3	uenit	venio	VERB	_	_	5	advcl	_	_
 4	,	,	PUNCT	_	_	3	punct	_	_
@@ -3080,7 +3080,7 @@
 # text = ante quam uenit, abiit
 # regles = PRE-7, CIR-5
 # note = ante quam écrit en deux mots : subordonnant composé
-1	ante	ante	SCONJ	_	_	3	mark	_	Proba=PRE-7:HDU,CIR-5
+1	ante	ante	ADV	_	_	3	mark	_	Proba=PRE-7:HDU,CIR-5:U
 2	quam	quam	SCONJ	_	_	1	fixed	_	Proba=PRE-7,CIR-5
 3	uenit	venio	VERB	_	_	5	advcl	_	_
 4	,	,	PUNCT	_	_	3	punct	_	_
@@ -3904,6 +3904,39 @@
 1	Caesar	Caesar	PROPN	_	_	2	nsubj	_	_
 2	uenit	venio	VERB	_	_	0	root	_	_
 3	.	.	PUNCT	_	_	2	punct	_	Proba=EX-6:HDUL
+
+# sent_id = ex-06b
+# text = uenisti, Marce.
+# regles = EX-6, VOC-1
+# note = signe final après une apostrophe : il va à la racine, non à l'apostrophe
+1	uenisti	venio	VERB	_	_	0	root	_	_
+2	,	,	PUNCT	_	_	3	punct	_	Proba=EX-6
+3	Marce	Marcus	PROPN	_	_	1	vocative	_	_
+4	.	.	PUNCT	_	_	1	punct	_	Proba=EX-6
+
+# sent_id = ex-06c
+# text = Caesar, qui uenit, et Pompeius pugnant
+# regles = EX-6, REL-1, CO-1
+# note = virgule qui ferme une relative et précède un conjoint : elle va à la tête de la relative
+1	Caesar	Caesar	PROPN	_	_	8	nsubj	_	_
+2	,	,	PUNCT	_	_	4	punct	_	Proba=EX-6
+3	qui	qui	PRON	_	_	4	nsubj	_	_
+4	uenit	venio	VERB	_	_	1	acl:relcl	_	_
+5	,	,	PUNCT	_	_	4	punct	_	Proba=EX-6
+6	et	et	CCONJ	_	_	7	cc	_	_
+7	Pompeius	Pompejus	PROPN	_	_	1	conj	_	_
+8	pugnant	pugno	VERB	_	_	0	root	_	_
+
+# sent_id = ex-06d
+# text = uenit, cum uidisset, fugit
+# regles = EX-6, CO-1, CIR-4
+# note = virgule d'asyndète suivie d'une subordonnée antéposée : elle va au conjoint qui suit
+1	uenit	venio	VERB	_	_	0	root	_	_
+2	,	,	PUNCT	_	_	6	punct	_	Proba=EX-6
+3	cum	cum	SCONJ	_	_	4	mark	_	_
+4	uidisset	video	VERB	_	_	6	advcl	_	_
+5	,	,	PUNCT	_	_	4	punct	_	Proba=EX-6
+6	fugit	fugio	VERB	_	_	1	conj	_	_
 
 # sent_id = ex-07a
 # text = uenit; abiit.
@@ -5201,11 +5234,20 @@
 # text = eius belli causa patet
 # regles = POS-3
 # paire = pos-3
-# note = démonstratif accordé au génitif : det
+# note = démonstratif au génitif qui désigne la chose même : det
 1	eius	is	DET	_	_	2	det	_	Proba=POS-3:HDU
 2	belli	bellum	NOUN	_	_	3	nmod	_	_
 3	causa	causa	NOUN	_	_	4	nsubj	_	_
 4	patet	pateo	VERB	_	_	0	root	_	_
+
+# sent_id = pos-03d
+# text = nomen patris eius
+# regles = POS-1, POS-3
+# paire = pos-3
+# note = même forme qu'un nom au génitif, mais désigne le possesseur (« de son père ») : nmod
+1	nomen	nomen	NOUN	_	_	0	root	_	_
+2	patris	pater	NOUN	_	_	1	nmod	_	_
+3	eius	is	DET	_	_	2	nmod	_	Proba=POS-1:HDU,POS-3:HDU
 
 # sent_id = pos-03c
 # text = causa eius patet

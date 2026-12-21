@@ -5,11 +5,11 @@
 ## Rule
 
 !!! abstract "Standard"
-    **POS-1.** A non-agreeing genitive of *is*, *ille*, *hic*, *ipse* or *idem* that complements a noun is `nmod`: *pater eius*, *in synagoga eorum*, *patrimonium illius*. Its category stays `DET`, by [DET-1](determinans.md#rule).
+    **POS-1.** A genitive of *is*, *ille*, *hic*, *ipse* or *idem* that complements a noun and refers to the possessor, not to the thing itself, is `nmod`, even when its form matches the noun's (*patris eius* “of his father”): *pater eius*, *in synagoga eorum*, *patrimonium illius*. Its category stays `DET`, by [DET-1](determinans.md#rule).
 
     **POS-2.** An attributive possessive (*meus*, *tuus*, *suus*, *noster*, *uester*) is `DET` `det` of its noun. As a predicate, it heads the clause, even when it agrees with the subject ([DET-5](determinans.md#rule)): *liber meus est*: *meus* is the head, *liber* `nsubj`.
 
-    **POS-3.** A demonstrative that agrees in the genitive with a genitive noun (*huius rei*, *eius belli*) is `det`.
+    **POS-3.** A genitive demonstrative that refers to the same thing as a genitive noun (*huius rei*, *eius belli* “of that war”) is `det`. Test: put the noun in the nominative. If the pronoun becomes *is*, *hic*… (*ea res*), it is `det`; if it stays genitive (*pater eius*), it is `nmod` (POS-1).
 
     **POS-4.** A possessive standing alone (*suos*, *meis*: "his people", "my people") keeps its lemma (*suus*, *meus*) and its category (`DET`). It takes the relation of its function.
 

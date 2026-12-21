@@ -2995,6 +2995,33 @@
 2	uenit	_	_	_	_	_	_	_	_
 3	.	_	_	_	_	_	_	_	_
 
+# sent_id = ex-06b
+# text = uenisti, Marce.
+1	uenisti	_	_	_	_	_	_	_	_
+2	,	_	_	_	_	_	_	_	_
+3	Marce	_	_	_	_	_	_	_	_
+4	.	_	_	_	_	_	_	_	_
+
+# sent_id = ex-06c
+# text = Caesar, qui uenit, et Pompeius pugnant
+1	Caesar	_	_	_	_	_	_	_	_
+2	,	_	_	_	_	_	_	_	_
+3	qui	_	_	_	_	_	_	_	_
+4	uenit	_	_	_	_	_	_	_	_
+5	,	_	_	_	_	_	_	_	_
+6	et	_	_	_	_	_	_	_	_
+7	Pompeius	_	_	_	_	_	_	_	_
+8	pugnant	_	_	_	_	_	_	_	_
+
+# sent_id = ex-06d
+# text = uenit, cum uidisset, fugit
+1	uenit	_	_	_	_	_	_	_	_
+2	,	_	_	_	_	_	_	_	_
+3	cum	_	_	_	_	_	_	_	_
+4	uidisset	_	_	_	_	_	_	_	_
+5	,	_	_	_	_	_	_	_	_
+6	fugit	_	_	_	_	_	_	_	_
+
 # sent_id = ex-07a
 # text = uenit; abiit.
 1	uenit	_	_	_	_	_	_	_	_
@@ -3971,6 +3998,12 @@
 2	belli	_	_	_	_	_	_	_	_
 3	causa	_	_	_	_	_	_	_	_
 4	patet	_	_	_	_	_	_	_	_
+
+# sent_id = pos-03d
+# text = nomen patris eius
+1	nomen	_	_	_	_	_	_	_	_
+2	patris	_	_	_	_	_	_	_	_
+3	eius	_	_	_	_	_	_	_	_
 
 # sent_id = pos-03c
 # text = causa eius patet

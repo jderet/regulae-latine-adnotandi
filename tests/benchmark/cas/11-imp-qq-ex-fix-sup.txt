@@ -243,6 +243,33 @@ Caesar Caesar PROPN 2 nsubj
 uenit venio VERB 0 root
 . . PUNCT 2 punct @EX-6:HDUL
 
+§ ex-06b EX-6 VOC-1
+# note = signe final après une apostrophe : il va à la racine, non à l'apostrophe
+uenisti venio VERB 0 root
+, , PUNCT 3 punct @EX-6:HD
+Marce Marcus PROPN 1 vocative
+. . PUNCT 1 punct @EX-6:HD
+
+§ ex-06c EX-6 REL-1 CO-1
+# note = virgule qui ferme une relative et précède un conjoint : elle va à la tête de la relative
+Caesar Caesar PROPN 8 nsubj
+, , PUNCT 4 punct @EX-6:HD
+qui qui PRON 4 nsubj
+uenit venio VERB 1 acl:relcl
+, , PUNCT 4 punct @EX-6:HD
+et et CCONJ 7 cc
+Pompeius Pompejus PROPN 1 conj
+pugnant pugno VERB 0 root
+
+§ ex-06d EX-6 CO-1 CIR-4
+# note = virgule d'asyndète suivie d'une subordonnée antéposée : elle va au conjoint qui suit
+uenit venio VERB 0 root
+, , PUNCT 6 punct @EX-6:HD
+cum cum SCONJ 4 mark
+uidisset video VERB 6 advcl
+, , PUNCT 4 punct @EX-6:HD
+fugit fugio VERB 1 conj
+
 § ex-07a EX-7
 # note = principales coordonnées : la racine est le premier conjoint ; le point-virgule ne coupe pas la phrase
 uenit venio VERB 0 root @EX-7

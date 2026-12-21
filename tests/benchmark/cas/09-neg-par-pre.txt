@@ -370,7 +370,7 @@ interest intersum VERB 0 root
 
 § pre-07b PRE-7 CIR-5
 # note = ante quam écrit en deux mots : subordonnant composé
-ante ante SCONJ 3 mark @PRE-7:HDU @CIR-5
+ante ante ADV 3 mark @PRE-7:HDU @CIR-5:U
 quam quam SCONJ 1 fixed @PRE-7 @CIR-5
 uenit venio VERB 5 advcl
 , , PUNCT 3 punct

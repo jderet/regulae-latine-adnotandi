@@ -29,12 +29,12 @@ The treebanks use these relations very unevenly:
     - addresses and oaths fall under [VOC-1](uocatiuus.md#rule) and [VOC-3](uocatiuus.md#rule);
     - rephrasings fall under [PAR-5](particulae.md#rule).
 
-    **EX-6.** Punctuation (adnotationes-latinae standard): each mark is `PUNCT`, with its form as lemma, attached as `punct`, and never has dependents. It attaches as follows:
+    **EX-6.** Punctuation (adnotationes-latinae standard): each mark is `PUNCT`, with its form as lemma, attached as `punct`, and never has dependents. It attaches by the first of these cases that applies:
 
-    - a mark separating conjuncts attaches to the following conjunct;
-    - a mark before or after a subordinate unit, an apposition, an address or a parenthesis attaches to the head of that unit;
-    - paired marks (brackets, dashes, quotation marks) both attach to the head of the unit they enclose;
-    - sentence-final punctuation attaches to the root;
+    - sentence-final punctuation attaches to the root, even after a subordinate clause or an address;
+    - paired marks (brackets, dashes, quotation marks) both attach to the head of the unit they enclose, and a mark that closes a subordinate unit, an apposition, an address or a parenthesis attaches to the head of that unit (*Caesar, qui uenit, et Pompeius*: the second comma goes to *uenit*);
+    - a mark separating conjuncts attaches to the following conjunct (*uenit, cum uidisset, fugit*: the first comma goes to *fugit*);
+    - a mark that opens a subordinate unit, an apposition, an address or a parenthesis attaches to the head of that unit;
     - in every other case, the mark attaches to the highest node that keeps the tree projective.
 
     **EX-7.** Root: each sentence has a single root, the predicate of its main clause. If there are several coordinated main clauses, it is the first conjunct ([CO-1](coordinatio.md#rule)). A verbless sentence follows [SV-1](sine-verbo.md#rule) to [SV-3](sine-verbo.md#rule). A sentence is bounded by the edition's full stop, question mark and exclamation mark. Semicolons and colons do not split it ([OR-3](oratio.md#rule)).

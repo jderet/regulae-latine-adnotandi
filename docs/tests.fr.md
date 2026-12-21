@@ -21,7 +21,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 4 | 14 | 19 |
 | [Adjectif prédicatif](#adjectif-predicatif) | 3 | 11 | 11 |
 | [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 10 | 10 |
-| [Génitif possessif : *eius*, *illius*](#genitif-possessif-eius-illius) | 4 | 10 | 11 |
+| [Génitif possessif : *eius*, *illius*](#genitif-possessif-eius-illius) | 4 | 11 | 13 |
 | [Complément d'agent](#complement-dagent) | 5 | 13 | 15 |
 | [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 18 | 29 |
 | [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
@@ -42,7 +42,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Double accusatif](#double-accusatif) | 9 | 16 | 26 |
 | [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 15 | 21 |
 | [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 18 | 40 |
-| [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 26 | 35 |
+| [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 29 | 41 |
 | [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 17 | 30 |
 | [Supin](#supin) | 5 | 9 | 17 |
 | [Adverbes focalisants](#adverbes-focalisants) | 5 | 17 | 32 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **786** | **1527** |
+| **Total** | **395** | **790** | **1535** |
 
-Les phrases comptent les 781 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 785 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -1491,6 +1491,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `pos-01b` *patrimonium illius*
     - *illius* : tête *patrimonium*, `nmod`, `DET`
     - *génitif de ille complément d'un nom : nmod, DET*
+- `pos-03d` *nomen patris eius*
+    - *eius* : tête *patris*, `nmod`, `DET`
+    - *même forme qu'un nom au génitif, mais désigne le possesseur (« de son père ») : nmod*
 - `pos-03c` *causa eius patet*
     - *eius* : tête *causa*, `nmod`, `DET`
     - *génitif non accordé : nmod*
@@ -1514,7 +1517,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *démonstratif accordé au génitif avec un nom au génitif : det*
 - `pos-03b` *eius belli causa patet*
     - *eius* : tête *belli*, `det`, `DET`
-    - *démonstratif accordé au génitif : det*
+    - *démonstratif au génitif qui désigne la chose même : det*
+- `pos-03d` *nomen patris eius*
+    - *eius* : tête *patris*, `nmod`, `DET`
+    - *même forme qu'un nom au génitif, mais désigne le possesseur (« de son père ») : nmod*
 - `pos-03c` *causa eius patet*
     - *eius* : tête *causa*, `nmod`, `DET`
     - *génitif non accordé : nmod*
@@ -2367,9 +2373,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 [CIR-5](phaenomena/circumstantiales.md#regle) : Subordonnants composés :
 
 - `cir-05a` *simul ac uenit, abiit*
-    - *simul* : tête *uenit*, `mark`, `SCONJ`
+    - *simul* : tête *uenit*, `mark`, `ADV`
     - *ac* : tête *simul*, `fixed`
-    - *subordonnant composé contigu : premier mot mark, les suivants fixed*
+    - *subordonnant composé contigu : premier mot mark, qui garde sa catégorie (FIX-1), les suivants fixed*
 - `cir-05b` *prius abiit quam uenimus*
     - *prius* : tête *abiit*, `advmod:tmod`
     - *quam* : tête *uenimus*, `mark`
@@ -2380,7 +2386,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *fecit* : tête *eo*, `acl`
     - *pro eo quod : eo obl, la proposition en quod acl de eo*
 - `pre-07b` *ante quam uenit, abiit*
-    - *ante* : tête *uenit*, `mark`
+    - *ante* : `ADV`
     - *quam* : tête *ante*, `fixed`
     - *ante quam écrit en deux mots : subordonnant composé*
 
@@ -3007,7 +3013,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *ualere* : tête *interest*, `obl`
     - *préposition qui régit un infinitif : case de l'infinitif, groupe obl*
 - `pre-07b` *ante quam uenit, abiit*
-    - *ante* : tête *uenit*, `mark`, `SCONJ`
+    - *ante* : tête *uenit*, `mark`, `ADV`
     - *quam* : tête *ante*, `fixed`
     - *ante quam écrit en deux mots : subordonnant composé*
 - `pre-07c` *post urbem conditam regnauit*
@@ -3963,6 +3969,18 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `ex-06` *Caesar uenit.*
     - *.* : tête *uenit*, `punct`, `PUNCT`, lemme *.*
     - *signe final rattaché à la racine*
+- `ex-06b` *uenisti, Marce.*
+    - *,* : tête *Marce*, `punct`
+    - *.* : tête *uenisti*, `punct`
+    - *signe final après une apostrophe : il va à la racine, non à l'apostrophe*
+- `ex-06c` *Caesar, qui uenit, et Pompeius pugnant*
+    - *,* : tête *uenit*, `punct`
+    - *,* : tête *uenit*, `punct`
+    - *virgule qui ferme une relative et précède un conjoint : elle va à la tête de la relative*
+- `ex-06d` *uenit, cum uidisset, fugit*
+    - *,* : tête *fugit*, `punct`
+    - *,* : tête *uidisset*, `punct`
+    - *virgule d'asyndète suivie d'une subordonnée antéposée : elle va au conjoint qui suit*
 - `ex-07a` *uenit; abiit.*
     - *.* : tête *uenit*, `punct`
     - *principales coordonnées : la racine est le premier conjoint ; le point-virgule ne coupe pas la phrase*
@@ -4015,7 +4033,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 - `cir-05a` *simul ac uenit, abiit*
     - *ac* : tête *simul*, `fixed`
-    - *subordonnant composé contigu : premier mot mark, les suivants fixed*
+    - *subordonnant composé contigu : premier mot mark, qui garde sa catégorie (FIX-1), les suivants fixed*
 - `par-05a` *Caesarem, id est ducem, uidi*
     - *est* : tête *id*, `fixed`
     - *id est : id tête, est fixed, l'ensemble advmod de la reformulation nominale (appos)*
@@ -4031,7 +4049,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cir-05a` *simul ac uenit, abiit*
     - *simul* : tête *uenit*, `mark`
     - *ac* : tête *simul*, `fixed`
-    - *subordonnant composé contigu : premier mot mark, les suivants fixed*
+    - *subordonnant composé contigu : premier mot mark, qui garde sa catégorie (FIX-1), les suivants fixed*
 - `int-07` *grande nescio quid parat*
     - *quid* : tête *nescio*, `fixed`
     - *nescio quid indéfini : nescio tête avec la relation du constituant, quid fixed*

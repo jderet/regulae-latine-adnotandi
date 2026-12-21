@@ -12,7 +12,7 @@ La présente fiche donne le critère et la liste fermée.
 ## Règle
 
 !!! abstract "Norme"
-    **FIX-1.** `fixed` ne s'emploie que pour une suite de mots contigus qui remplit le rôle d'un seul mot grammatical (adverbe, subordonnant, préposition, connecteur, interjection), dont on ne peut ni fléchir, ni modifier, ni séparer les éléments. Le premier mot est la tête : il prend la relation de toute l'expression, et chacun des suivants en dépend directement en `fixed`, sans autre dépendant. Chaque mot garde sa catégorie et son lemme.
+    **FIX-1.** `fixed` ne s'emploie que pour une suite de mots contigus qui remplit le rôle d'un seul mot grammatical (adverbe, subordonnant, préposition, connecteur, interjection), dont on ne peut ni fléchir, ni modifier, ni séparer les éléments. Le premier mot est la tête : il prend la relation de toute l'expression, et chacun des suivants en dépend directement en `fixed`, sans autre dépendant. Chaque mot garde sa catégorie et son lemme. Seule exception à la contiguïté : *-cumque*, *-libet* et *-uis* séparés de leur pronom ([ORD-5](ordo.md#regle)).
 
     **FIX-2.** Liste fermée des expressions `fixed` :
 
@@ -22,7 +22,8 @@ La présente fiche donne le critère et la liste fermée.
     - subordonnants composés écrits en plusieurs mots : *simul ac*, *simul atque*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi* ([CIR-5](circumstantiales.md#regle)) ;
     - *ne quidem* écrit en contact ([NEG-4](negatio.md#regle)) ;
     - *nescio quis* et ses variantes employés comme indéfinis ([INT-7](interrogatio.md#regle)) ;
-    - doubles prépositions du latin tardif (*de inter*, *de sub*, *de post*, *in ante*) : la première préposition est la tête et `case` du nom, la seconde est `fixed`.
+    - doubles prépositions du latin tardif (*de inter*, *de sub*, *de post*, *in ante*) : la première préposition est la tête et `case` du nom, la seconde est `fixed` ;
+    - *-cumque*, *-libet* et *-uis* séparés de leur pronom ou adverbe (*quae me cumque*) : [ORD-5](ordo.md#regle).
 
     **FIX-3.** Ne sont pas `fixed` les suites dont un élément fléchit ou se laisse modifier. Elles reçoivent leur analyse ordinaire :
 

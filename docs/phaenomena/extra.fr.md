@@ -29,12 +29,12 @@ Les treebanks emploient ces relations très inégalement :
     - les apostrophes et jurons relèvent de [VOC-1](uocatiuus.md#regle) et [VOC-3](uocatiuus.md#regle) ;
     - les reformulations relèvent de [PAR-5](particulae.md#regle).
 
-    **EX-6.** Ponctuation (norme adnotationes-latinae) : chaque signe est `PUNCT`, de lemme sa forme, en `punct`, et n'a jamais de dépendant. On le rattache selon ces cas :
+    **EX-6.** Ponctuation (norme adnotationes-latinae) : chaque signe est `PUNCT`, de lemme sa forme, en `punct`, et n'a jamais de dépendant. On le rattache selon le premier de ces cas qui s'applique :
 
-    - un signe qui sépare des conjoints se rattache au conjoint qui suit ;
-    - un signe placé avant ou après une unité subordonnée, une apposition, une apostrophe ou une parenthèse se rattache à la tête de cette unité ;
-    - les signes appariés (parenthèses, tirets, guillemets) se rattachent tous deux à la tête de l'unité qu'ils encadrent ;
-    - le signe final se rattache à la racine ;
+    - le signe final se rattache à la racine, même après une subordonnée ou une apostrophe ;
+    - les signes appariés (parenthèses, tirets, guillemets) se rattachent tous deux à la tête de l'unité qu'ils encadrent, et un signe qui ferme une unité subordonnée, une apposition, une apostrophe ou une parenthèse se rattache à la tête de cette unité (*Caesar, qui uenit, et Pompeius* : la seconde virgule va à *uenit*) ;
+    - un signe qui sépare des conjoints se rattache au conjoint qui suit (*uenit, cum uidisset, fugit* : la première virgule va à *fugit*) ;
+    - un signe qui ouvre une unité subordonnée, une apposition, une apostrophe ou une parenthèse se rattache à la tête de cette unité ;
     - dans tous les autres cas, le signe se rattache au nœud le plus haut qui garde l'arbre projectif.
 
     **EX-7.** Racine : chaque phrase a une seule racine, le prédicat de sa proposition principale. S'il y a plusieurs principales coordonnées, c'est le premier conjoint ([CO-1](coordinatio.md#regle)). Une phrase sans verbe suit [SV-1](sine-verbo.md#regle) à [SV-3](sine-verbo.md#regle). La phrase est délimitée par le point, le point d'interrogation et le point d'exclamation de l'édition. Le point-virgule et le deux-points ne la coupent pas ([OR-3](oratio.md#regle)).

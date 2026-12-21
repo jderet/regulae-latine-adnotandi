@@ -40,7 +40,8 @@ Les listes de lexèmes de DET-1, DET-2 et DET-3 sont lues dans scripts/verifier.
 linguistiques des lexèmes (interrogatif, relatif, opposition quid / quod) sont fixées dans LEXEMES.
 
 --ancienne encode le texte des fiches avant les corrections du 15 décembre 2026 (commit 2ae8497 pour DET et
-COP, fa9842a pour ptc, dat et par) et du 20 décembre 2026 (prop, cmp, adv, neg, ell, num, ag, usus ; acc, mots, pred et intj n'ont pas changé), lu à la lettre : le solveur y retrouve les contradictions qui ont
+COP, fa9842a pour ptc, dat et par), du 20 décembre 2026 (prop, cmp, adv, neg, ell, num, ag, usus) et du 21 décembre 2026 (fix,
+punct, pos), lu à la lettre (acc, mots, pred et intj n'ont pas changé) : le solveur y retrouve les contradictions qui ont
 motivé les corrections. Code de sortie :
 1 si la norme actuelle présente une contradiction, un trou ou un désaccord. La priorité de GEN-1 est
 appliquée : l'ablatif absolu et le substantivé ont leur règle propre.
@@ -1703,6 +1704,131 @@ def regles_usus(ancienne):
     return [("NOM-2/COP-1/OBQ-7/CMP-6", r_relations), ("US-6", r_us6), ("US-3", r_us3)]
 
 
+# ============================================================================================ FIX
+# Expressions figées : FIX-1 (contiguïté, catégorie gardée), FIX-2 (liste fermée), CIR-5 (subordonnants composés),
+# FOC-3 (etiam si), ORD-5 (-cumque séparé). Sortie : l'expression est-elle fixed, et quelle catégorie a son premier mot.
+ExprF, XF = enum("ExprF", ["SUBORD_ADV", "ETIAM_SI", "NE_QUIDEM", "QUAM_OB_REM", "NESCIO_QUIS", "CUMQUE"])
+# SUBORD_ADV : simul ac, postea quam, ante quam, prius quam, tam etsi (premier mot adverbe hors de l'expression)
+StructF, SF = enum("StructF", ["FIXED", "LIBRE"])
+Upos1F, U1F = enum("Upos1F", ["PROPRE", "SCONJ"])
+
+
+def fix_entree():
+    return dict(expr=Const("expr_f", ExprF), contigu=Bool("contigu_f"))
+
+
+def fix_sortie(s=""):
+    return dict(struct=Const("struct_f" + s, StructF), upos1=Const("upos1_f" + s, Upos1F))
+
+
+def fix_domaine(e):
+    # -cumque contigu s'écrit en un mot (quicumque) ; les autres sont étudiés écrits en contact
+    return If(e["expr"] == XF["CUMQUE"], Not(e["contigu"]), e["contigu"])
+
+
+def regles_fix(ancienne):
+    corrige = not ancienne
+
+    def x(e, *ns):
+        return un(e["expr"], XF, ns)
+
+    def r_fix1(e, s):      # FIX-1 : suite de mots contigus ; chaque mot garde sa catégorie
+        contig = Or(e["contigu"], x(e, "CUMQUE")) if corrige else e["contigu"]
+        return Implies(s["struct"] == SF["FIXED"], And(contig, s["upos1"] == U1F["PROPRE"]))
+
+    def r_fix2(e, s):      # FIX-2 : liste fermée ; depuis le 21 décembre, avec -cumque séparé (ORD-5)
+        liste = ["SUBORD_ADV", "ETIAM_SI", "NE_QUIDEM", "QUAM_OB_REM", "NESCIO_QUIS"] + (["CUMQUE"] if corrige else [])
+        return (s["struct"] == SF["FIXED"]) == x(e, *liste)
+
+    def r_cir5(e, s):      # CIR-5 : contigus, « le premier mot est SCONJ mark, les suivants fixed » ; depuis le 21
+        # décembre : le premier mot garde sa catégorie (FIX-1)
+        sortie = (s["struct"] == SF["FIXED"]) if corrige else And(s["struct"] == SF["FIXED"],
+                                                                   s["upos1"] == U1F["SCONJ"])
+        return Implies(And(x(e, "SUBORD_ADV", "ETIAM_SI"), e["contigu"]), sortie)
+
+    def r_foc3(e, s):      # FOC-3 : « Si la portée est une proposition subordonnée (etiam si, praesertim cum), la
+        # particule dépend du prédicat de cette subordonnée » ; depuis le 21 décembre : sauf etiam si (CIR-5)
+        return BoolVal(True) if corrige else Implies(x(e, "ETIAM_SI"), s["struct"] == SF["LIBRE"])
+
+    def r_ord5(e, s):      # ORD-5 : -cumque séparé dépend du pronom en fixed
+        return Implies(x(e, "CUMQUE"), s["struct"] == SF["FIXED"])
+
+    return [("FIX-1", r_fix1), ("FIX-2", r_fix2), ("CIR-5", r_cir5), ("FOC-3", r_foc3), ("ORD-5", r_ord5)]
+
+
+# ============================================================================================ PUNCT
+# EX-6 : rattachement d'un signe de ponctuation. Entrée : le signe, et les cas qu'il remplit à la fois.
+SigneP, SGP = enum("SigneP", ["FINAL", "VIRGULE"])
+AttP, AP = enum("AttP", ["RACINE", "TETE_UNITE", "CONJOINT_SUIVANT", "PLUS_HAUT"])
+
+
+def punct_entree():
+    return dict(signe=Const("signe_p", SigneP), apres=Bool("apres_unite_p"), avant=Bool("avant_unite_p"),
+                conj=Bool("entre_conjoints_p"))
+
+
+def punct_sortie(s=""):
+    return dict(att=Const("att_p" + s, AttP))
+
+
+def punct_domaine(e):
+    # un signe final n'ouvre rien et ne sépare pas de conjoints
+    return Implies(e["signe"] == SGP["FINAL"], And(Not(e["avant"]), Not(e["conj"])))
+
+
+def regles_punct(ancienne):
+    corrige = not ancienne
+
+    def r_ex6(e, s):
+        final, apres, avant, conj = e["signe"] == SGP["FINAL"], e["apres"], e["avant"], e["conj"]
+        if corrige:        # depuis le 21 décembre : les cas sont pris dans l'ordre
+            return s["att"] == If(final, AP["RACINE"], If(apres, AP["TETE_UNITE"],
+                                  If(conj, AP["CONJOINT_SUIVANT"], If(avant, AP["TETE_UNITE"], AP["PLUS_HAUT"]))))
+        return And(Implies(conj, s["att"] == AP["CONJOINT_SUIVANT"]),
+                   Implies(Or(apres, avant), s["att"] == AP["TETE_UNITE"]),
+                   Implies(final, s["att"] == AP["RACINE"]),
+                   Implies(Not(Or(final, apres, avant, conj)), s["att"] == AP["PLUS_HAUT"]))
+
+    return [("EX-6", r_ex6)]
+
+
+# ============================================================================================ POS
+# POS-1 / POS-3 / NOM-1 : génitif de is, ille, hic… auprès d'un nom au génitif. La forme est la même (patris eius
+# « de son père », eius rei « de cette chose ») ; le sens dit si le pronom désigne le possesseur ou la chose même.
+SensP, SNP = enum("SensP", ["POSSESSEUR", "MEME_REFERENT"])
+RelPo, RPO = enum("RelPo", ["nmod", "det"])
+
+
+def pos_entree():
+    return dict(sens=Const("sens_po", SensP), accord=Bool("accord_formel_po"))
+
+
+def pos_sortie(s=""):
+    return dict(rel=Const("rel_po" + s, RelPo))
+
+
+def pos_domaine(e):
+    return Implies(e["sens"] == SNP["MEME_REFERENT"], e["accord"])
+
+
+def regles_pos(ancienne):
+    corrige = not ancienne
+
+    def r_nom1(e, s):      # NOM-1 : le génitif complément d'un nom est nmod
+        return Implies(e["sens"] == SNP["POSSESSEUR"], s["rel"] == RPO["nmod"])
+
+    def r_pos1(e, s):      # POS-1 : « génitif non accordé … complément d'un nom est nmod »
+        cond = e["sens"] == SNP["POSSESSEUR"] if corrige else Not(e["accord"])
+        return Implies(cond, s["rel"] == RPO["nmod"])
+
+    def r_pos3(e, s):      # POS-3 : « démonstratif accordé au génitif avec un nom au génitif est det » ; depuis le
+        # 21 décembre : qui désigne la même chose que le nom
+        cond = e["sens"] == SNP["MEME_REFERENT"] if corrige else e["accord"]
+        return Implies(cond, s["rel"] == RPO["det"])
+
+    return [("NOM-1", r_nom1), ("POS-1", r_pos1), ("POS-3", r_pos3)]
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -1985,6 +2111,27 @@ def ConstU_noms():
     return ["GEN_QUANT", "GEN_SUPERLATIF", "GEN_PRIX_SUM", "GEN_POSS_SUM", "OBJ_INTERNE", "ABL_MESURE"]
 
 
+def famille_fix(ancienne, n):
+    return famille("FIX", fix_entree, fix_domaine, regles_fix(ancienne),
+                   dict(struct=SF, upos1=U1F), fix_sortie, ["struct", "upos1"],
+                   lambda v: f"{v['expr']}" + (" contigu" if vrai(v["contigu"]) else " séparé"), n)
+
+
+def famille_punct(ancienne, n):
+    def decrire(v):
+        cas = [k for k, nom in (("apres", "après une unité"), ("avant", "avant une unité"),
+                                ("conj", "entre conjoints")) if vrai(v[k])]
+        return f"{v['signe']}" + (f" ({', '.join(cas)})" if cas else "")
+    return famille("PUNCT", punct_entree, punct_domaine, regles_punct(ancienne),
+                   dict(att=AP), punct_sortie, ["att"], decrire, n)
+
+
+def famille_pos(ancienne, n):
+    return famille("POS", pos_entree, pos_domaine, regles_pos(ancienne),
+                   dict(rel=RPO), pos_sortie, ["rel"],
+                   lambda v: f"{v['sens']}" + (" accord formel" if vrai(v["accord"]) else ""), n)
+
+
 def famille_mots(ancienne, n):
     return famille("MOTS", mots_entree, mots_domaine, regles_mots(not ancienne), dict(upos=UPM, rel=RLM), mots_sortie,
                    ["upos", "rel"], decrire_mots, n)
@@ -2001,7 +2148,10 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "neg": "négation (NEG-1 à 6, NEG-10)", "ell": "ellipse (ELL, CMP-2/3, COR-2, CIR-6, NEG-7)",
             "intj": "interjections et formules (VOC-3 à 6, MOD-1 à 3, OR-4)", "num": "nombres (NUM, DET-4, PRE-4, NOM-6)",
             "ag": "agent et compléments voisins (AG, OBQ, IMP-5)",
-            "usus": "couche Usus (US-3, US-6) et verifier.py"}
+            "usus": "couche Usus (US-3, US-6) et verifier.py",
+            "fix": "expressions figées (FIX-1, FIX-2, CIR-5, FOC-3, ORD-5)",
+            "punct": "rattachement de la ponctuation (EX-6)",
+            "pos": "génitif de is, ille, hic auprès d'un nom (POS-1, POS-3, NOM-1)"}
 
 
 def main():
@@ -2014,11 +2164,12 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
-                      "usus": famille_usus}[f](ancienne, n)
+                      "usus": famille_usus, "fix": famille_fix, "punct": famille_punct,
+                      "pos": famille_pos}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")
