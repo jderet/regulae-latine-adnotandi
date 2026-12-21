@@ -4066,6 +4066,22 @@
 2	:	_	_	_	_	_	_	_	_
 3	diligite	_	_	_	_	_	_	_	_
 
+# sent_id = or-02c
+# text = legitur: diligite, fratres
+1	legitur	_	_	_	_	_	_	_	_
+2	:	_	_	_	_	_	_	_	_
+3	diligite	_	_	_	_	_	_	_	_
+4	,	_	_	_	_	_	_	_	_
+5	fratres	_	_	_	_	_	_	_	_
+
+# sent_id = or-02d
+# text = ait: num uenis?
+1	ait	_	_	_	_	_	_	_	_
+2	:	_	_	_	_	_	_	_	_
+3	num	_	_	_	_	_	_	_	_
+4	uenis	_	_	_	_	_	_	_	_
+5	?	_	_	_	_	_	_	_	_
+
 # sent_id = or-03b
 # text = respondit: nolo
 1	respondit	_	_	_	_	_	_	_	_

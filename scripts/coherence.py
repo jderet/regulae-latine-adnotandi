@@ -41,7 +41,7 @@ linguistiques des lexèmes (interrogatif, relatif, opposition quid / quod) sont 
 
 --ancienne encode le texte des fiches avant les corrections du 15 décembre 2026 (commit 2ae8497 pour DET et
 COP, fa9842a pour ptc, dat et par), du 20 décembre 2026 (prop, cmp, adv, neg, ell, num, ag, usus) et du 21 décembre 2026 (fix,
-punct, pos, foc, sup, cat), lu à la lettre (acc, mots, pred et intj n'ont pas changé) : le solveur y retrouve les contradictions qui ont
+punct, pos, foc, sup, cat ; verif juge verifier.py, qui n'a pas de version ancienne), lu à la lettre (acc, mots, pred et intj n'ont pas changé) : le solveur y retrouve les contradictions qui ont
 motivé les corrections. Code de sortie :
 1 si la norme actuelle présente une contradiction, un trou ou un désaccord. La priorité de GEN-1 est
 appliquée : l'ablatif absolu et le substantivé ont leur règle propre.
@@ -1970,6 +1970,80 @@ def famille_cat(ancienne, n):
     return len(trouves)
 
 
+# ============================================================================================ VERIF
+# Des phrases minimales dont les fiches fixent l'analyse, soumises à scripts/verifier.py : Z3 tire l'analyse des
+# règles, puis le vérificateur la juge. Désaccord : une analyse conforme aux fiches que verifier.py rejette.
+ConfigVF, CVF = enum("ConfigVF", ["QU_FIXE", "QUESTION_OR_ACTIF", "QUESTION_OR_PASSIF", "VOC_OR_ACTIF",
+                               "VOC_OR_PASSIF"])
+# QU_FIXE : quam ob rem abiit ; QUESTION_OR_ : ait (dictum est) : uenisne ? ; VOC_OR_ : ait (dictum est) : ueni, Marce
+UposVF, UVF = enum("UposVF", ["DET", "PRON", "PART", "PROPN"])
+RelVF, RVF = enum("RelVF", ["advmod", "det", "discourse", "mark", "vocative"])
+
+
+def verif_entree():
+    return dict(config=Const("config_v", ConfigVF))
+
+
+def verif_sortie(s=""):
+    return dict(upos=Const("upos_v" + s, UposVF), rel=Const("rel_v" + s, RelVF))
+
+
+def regles_verif(ancienne):
+    def c(e, *xs):
+        return un(e["config"], CVF, xs)
+
+    def r_det3(e, s):      # DET-3 : DET quand il est épithète d'un nom (rem) ; FIX-1 : chaque mot garde sa catégorie,
+        # le premier prend la relation de l'expression (quare : advmod, FIX-2)
+        return Implies(c(e, "QU_FIXE"), And(s["upos"] == UVF["DET"], s["rel"] == RVF["advmod"]))
+
+    def r_int2(e, s):      # INT-2 : -ne discourse dans une question directe ; OR-1, OR-2 : le discours direct reste
+        # une phrase directe, ccomp:reported ou csubj:reported du verbe de parole
+        return Implies(c(e, "QUESTION_OR_ACTIF", "QUESTION_OR_PASSIF"),
+                       And(s["upos"] == UVF["PART"], s["rel"] == RVF["discourse"]))
+
+    def r_voc1(e, s):      # VOC-1 : vocative du prédicat du discours direct
+        return Implies(c(e, "VOC_OR_ACTIF", "VOC_OR_PASSIF"), And(s["upos"] == UVF["PROPN"], s["rel"] == RVF["vocative"]))
+
+    return [("DET-3/FIX-1", r_det3), ("INT-2/OR-1/OR-2", r_int2), ("VOC-1/OR-1/OR-2", r_voc1)]
+
+
+def phrase_verif(config, upos, rel):
+    """La phrase minimale de chaque configuration, au format de verifier.phrases."""
+    def mot(i, forme, lemme, up, tete, r, feats=None):
+        return {"id": i, "forme": forme, "lemme": lemme, "upos": up, "feats": feats or {}, "tete": tete, "rel": r,
+                "misc": "_"}
+    passif = config.endswith("PASSIF")
+    verbe = ([mot(1, "dictum", "dico", "VERB", 0, "root", {"VerbForm": "Part", "Voice": "Pass"}),
+              mot(2, "est", "sum", "AUX", 1, "aux:pass")] if passif else [mot(1, "ait", "aio", "VERB", 0, "root"),
+                                                                       mot(2, ":", ":", "PUNCT", 3, "punct")])
+    discours = "csubj:reported" if passif else "ccomp:reported"
+    if config == "QU_FIXE":
+        return [mot(1, "quam", "qui", upos, 4, rel), mot(2, "ob", "ob", "ADP", 1, "fixed"),
+                mot(3, "rem", "res", "NOUN", 1, "fixed"), mot(4, "abiit", "abeo", "VERB", 0, "root")]
+    if config.startswith("QUESTION"):
+        return verbe + [mot(3, "uenis", "venio", "VERB", 1, discours), mot(4, "ne", "ne", upos, 3, rel)]
+    return verbe + [mot(3, "ueni", "venio", "VERB", 1, discours, {"Mood": "Imp"}),
+                    mot(4, "Marce", "Marcus", upos, 3, rel)]
+
+
+def famille_verif(ancienne, n):
+    regles = regles_verif(ancienne)
+    total = famille("VERIF", verif_entree, lambda e: BoolVal(True), regles, dict(upos=UVF, rel=RVF), verif_sortie,
+                    ["upos", "rel"], lambda v: str(v["config"]), n)
+    desacc = []
+    for c in ["QU_FIXE", "QUESTION_OR_ACTIF", "QUESTION_OR_PASSIF", "VOC_OR_ACTIF", "VOC_OR_PASSIF"]:
+        s, e, o = Solver(), verif_entree(), verif_sortie()
+        s.add(e["config"] == CVF[c], *[f(e, o) for _, f in regles])
+        if s.check() != sat:
+            continue
+        mo = s.model()
+        up, rel = str(mo.eval(o["upos"])), str(mo.eval(o["rel"]))
+        ecarts = verifier.verifier(phrase_verif(c, up, rel))
+        if ecarts:
+            desacc.append(f"{c} ({up} {rel}) : " + " ; ".join(f"{r} {msg}" for r, _, msg in ecarts))
+    return total + rapport_liste("VERIF, analyses conformes aux fiches que verifier.py rejette", desacc, n)
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -2306,7 +2380,8 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "pos": "génitif de is, ille, hic auprès d'un nom (POS-1, POS-3, NOM-1)",
             "foc": "place des particules d'emphase (FOC-1, FOC-3, FOC-5)",
             "sup": "supin ou nom verbal en -um / -u (SUP-2, SUP-3, SUP-5)",
-            "cat": "une catégorie par lemme (GEN-8)"}
+            "cat": "une catégorie par lemme (GEN-8)",
+            "verif": "phrases minimales soumises à verifier.py (DET-3, INT-2, VOC-1, OR-1, OR-2)"}
 
 
 def main():
@@ -2319,13 +2394,13 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
                       "usus": famille_usus, "fix": famille_fix, "punct": famille_punct,
                       "pos": famille_pos, "foc": famille_foc, "sup": famille_sup,
-                      "cat": famille_cat}[f](ancienne, n)
+                      "cat": famille_cat, "verif": famille_verif}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

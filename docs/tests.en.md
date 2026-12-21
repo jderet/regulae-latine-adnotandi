@@ -29,15 +29,15 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Object complement](#object-complement) | 7 | 16 | 25 |
 | [Place and time](#place-and-time) | 7 | 30 | 33 |
 | [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 19 | 22 |
-| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 30 | 45 |
-| [Reported speech](#reported-speech) | 7 | 15 | 22 |
+| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 31 | 46 |
+| [Reported speech](#reported-speech) | 7 | 17 | 24 |
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
-| [Questions](#questions) | 10 | 30 | 47 |
+| [Questions](#questions) | 10 | 31 | 48 |
 | [Negation](#negation) | 10 | 33 | 46 |
 | [Particles and connectives](#particles-and-connectives) | 7 | 21 | 32 |
 | [Prepositions](#prepositions) | 8 | 30 | 38 |
 | [The noun phrase](#the-noun-phrase) | 8 | 24 | 29 |
-| [Vocatives and interjections](#vocatives-and-interjections) | 6 | 15 | 20 |
+| [Vocatives and interjections](#vocatives-and-interjections) | 6 | 16 | 21 |
 | [Numbers](#numbers) | 7 | 16 | 23 |
 | [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 23 | 30 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **790** | **1535** |
+| **Total** | **395** | **792** | **1540** |
 
-Sentences count the 785 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 787 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -2168,6 +2168,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-03d` *qui uocat?*
     - *qui* : head *uocat*, `nsubj`, `PRON`, lemma *quis*
     - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
+- `fix-01a` *quam ob rem abiit*
+    - *quam* : `DET`
+    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod) ; quam, accordé à rem, reste DET (DET-3, FIX-1)*
 - `cor-09b` *quasi quidam uenit*
     - *quidam* : `PRON`
     - *quasi « pour ainsi dire » : ADV advmod du mot modifié ; quidam seul : PRON*
@@ -2223,6 +2226,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `or-01c` *ueni, ait*
     - *ueni* : head *ait*, `ccomp:reported`
     - *verbe de parole après le discours*
+- `or-02d` *ait: num uenis?*
+    - *uenis* : head *ait*, `ccomp:reported`
+    - *question directe dans un discours direct : num reste discourse, la question n'est pas indirecte*
 
 #### OR-2
 
@@ -2234,6 +2240,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `or-02b` *legitur: diligite*
     - *diligite* : head *legitur*, `csubj:reported`
     - *verbe de parole passif simple : discours direct csubj:reported*
+- `or-02c` *legitur: diligite, fratres*
+    - *diligite* : head *legitur*, `csubj:reported`
+    - *apostrophe dans un discours direct au passif : vocative du prédicat du discours, même en csubj:reported*
 
 #### OR-3
 
@@ -2490,6 +2499,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `int-04b` *an amas?*
     - *an* : `PART`
     - *an seul ouvrant une question simple : PART discourse, non CCONJ*
+- `or-02d` *ait: num uenis?*
+    - *num* : head *uenis*, `discourse`, `PART`
+    - *question directe dans un discours direct : num reste discourse, la question n'est pas indirecte*
 
 #### INT-4
 
@@ -3170,6 +3182,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `voc-01c` *o Romani*
     - *Romani* : root
     - *apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)*
+- `or-02c` *legitur: diligite, fratres*
+    - *fratres* : head *diligite*, `vocative`
+    - *apostrophe dans un discours direct au passif : vocative du prédicat du discours, même en csubj:reported*
 
 #### VOC-2
 
@@ -4042,7 +4057,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `fix-01a` *quam ob rem abiit*
     - *ob* : head *quam*, `fixed`
     - *rem* : head *quam*, `fixed`
-    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod)*
+    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod) ; quam, accordé à rem, reste DET (DET-3, FIX-1)*
 
 #### FIX-2
 
@@ -4065,7 +4080,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *quam* : head *abiit*, `advmod`
     - *ob* : head *quam*, `fixed`
     - *rem* : head *quam*, `fixed`
-    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod)*
+    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod) ; quam, accordé à rem, reste DET (DET-3, FIX-1)*
 - `fix-01b` *nihilo minus uenit*
     - *nihilo* : head *uenit*, `advmod`
     - *minus* : head *nihilo*, `fixed`

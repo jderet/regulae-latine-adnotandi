@@ -290,8 +290,8 @@ uen venio VERB 2 reparandum @EX-9
 uenit venio VERB 0 root
 
 § fix-01a FIX-1 FIX-2 INT-1
-# note = quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod)
-quam qui PRON 4 advmod @FIX-2
+# note = quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod) ; quam, accordé à rem, reste DET (DET-3, FIX-1)
+quam qui DET 4 advmod @FIX-2 @DET-3:U
 ob ob ADP 1 fixed @FIX-1 @FIX-2
 rem res NOUN 1 fixed @FIX-1 @FIX-2
 abiit abeo VERB 0 root

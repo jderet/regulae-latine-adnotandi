@@ -626,6 +626,8 @@ oc-05b	eum tamquam patrem colit
 lt-04b	ex eo factum est
 lt-04c	ex urbe exiit
 or-02b	legitur: diligite
+or-02c	legitur: diligite, fratres
+or-02d	ait: num uenis?
 or-03b	respondit: nolo
 or-07b	illud «caue» placet
 cir-07b	etsi quid dicam

@@ -73,7 +73,8 @@ def corriger(mots):
                 fixer("rel", "advmod", "PAR-2")
             else:
                 fixer("upos", "PART", "PAR-2")
-        if lem in QU and m["upos"] == "DET" and m["rel"] not in ("det", "fixed", "conj", "reparandum"):
+        if lem in QU and m["upos"] == "DET" and m["rel"] not in ("det", "fixed", "conj", "reparandum") \
+                and not any(e["rel"] == "fixed" for e in enfants[m["id"]]):     # FIX-1 : quam ob rem garde DET
             fixer("upos", "PRON", "DET-3")
         if lem == "ceterum" and m["rel"] in ("advmod", "discourse", "cc"):
             fixer("upos", "CCONJ", "PAR-1")
@@ -84,7 +85,8 @@ def corriger(mots):
                 fixer("rel", "discourse", "VOC-3")
         if lem in EMPHASE and m["upos"] == "ADV" and m["rel"] in ("advmod", "discourse"):
             fixer("rel", "advmod:emph", "FOC-1")
-        if lem in Q_PART and m["upos"] == "PART" and m["rel"] == "discourse" and h and h["rel"].split(":")[0] in ("ccomp", "csubj"):
+        if lem in Q_PART and m["upos"] == "PART" and m["rel"] == "discourse" and h \
+                and h["rel"].split(":")[0] in ("ccomp", "csubj") and not h["rel"].endswith(":reported"):
             fixer("rel", "mark", "INT-5")
         if lem == "an" and m["rel"] == "cc":
             fixer("upos", "CCONJ", "INT-4")
@@ -123,8 +125,9 @@ def corriger(mots):
     # VOC-1 : apostrophe rattachée à un prédicat subordonné -> prédicat principal
     for m in mots:
         h = par.get(m["tete"])
-        if m["rel"] == "vocative" and h and h["rel"].split(":")[0] in ("advcl", "acl", "csubj"):
-            while h and h["rel"].split(":")[0] in ("advcl", "acl", "csubj"):
+        if m["rel"] == "vocative" and h and h["rel"].split(":")[0] in ("advcl", "acl", "csubj") \
+                and not h["rel"].endswith(":reported"):
+            while h and h["rel"].split(":")[0] in ("advcl", "acl", "csubj") and not h["rel"].endswith(":reported"):
                 h = par.get(h["tete"])
             if h:
                 m["tete"] = h["id"]

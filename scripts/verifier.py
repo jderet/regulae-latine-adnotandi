@@ -261,7 +261,9 @@ def verifier(mots):
             E.append(("SUB-3", m["id"], f"lemme {lem} ⇒ {PLURIELS_Q[lem]}"))
         if lem in LEMMES_QU:
             E.append(("DET-3", m["id"], f"lemme {lem} ⇒ {LEMMES_QU[lem]}"))
-        if lem in QU and up == "DET" and r != "det" and r != "fixed":
+        # FIX-1 : en tête d'une expression figée (quam ob rem), il garde sa catégorie et prend la relation de l'ensemble
+        if lem in QU and up == "DET" and r != "det" and r != "fixed" \
+                and not any(e["rel"] == "fixed" for e in enfants[m["id"]]):
             E.append(("DET-3", m["id"], f"{lem} DET sans nom ({r})"))
         if lem == "qui" and m["feats"].get("PronType") in ("Int", "Ind"):
             E.append(("DET-3", m["id"], "qui interrogatif ou indéfini ⇒ quis"))
@@ -286,10 +288,14 @@ def verifier(mots):
         if lem in EMPHASE and up == "ADV" and r in ("advmod", "discourse"):
             E.append(("FOC-1", m["id"], f"{lem} {r}"))
         # VOC-1 : l'apostrophe dépend du prédicat principal, jamais d'un prédicat subordonné
-        if r == "vocative" and h and h["rel"].split(":")[0] in ("advcl", "acl", "csubj"):
+        # (le discours direct, ccomp:reported ou csubj:reported, garde son apostrophe : VOC-1, OR-2)
+        if r == "vocative" and h and h["rel"].split(":")[0] in ("advcl", "acl", "csubj") \
+                and not h["rel"].endswith(":reported"):
             E.append(("VOC-1", m["id"], f"vocative d'un {h['rel']}"))
         # INT-5 : particule interrogative en tête d'une question indirecte (ccomp, csubj) : mark
-        if lem in Q_PART and up == "PART" and r == "discourse" and h and h["rel"].split(":")[0] in ("ccomp", "csubj"):
+        # (le discours direct, ccomp:reported ou csubj:reported, reste une question directe : INT-2, OR-1)
+        if lem in Q_PART and up == "PART" and r == "discourse" and h and h["rel"].split(":")[0] in ("ccomp", "csubj") \
+                and not h["rel"].endswith(":reported"):
             E.append(("INT-5", m["id"], f"{lem} discourse dans une question indirecte"))
         if lem == "an" and (r == "cc") != (up == "CCONJ"):
             E.append(("INT-4", m["id"], f"an {up} {r}"))

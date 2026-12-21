@@ -218,6 +218,22 @@ legitur lego VERB 0 root Voice=Pass
 : : PUNCT 3 punct
 diligite diligo VERB 1 csubj:reported Mood=Imp @OR-2
 
+§ or-02c OR-2 VOC-1
+# note = apostrophe dans un discours direct au passif : vocative du prédicat du discours, même en csubj:reported
+legitur lego VERB 0 root Voice=Pass
+: : PUNCT 3 punct
+diligite diligo VERB 1 csubj:reported Mood=Imp @OR-2
+, , PUNCT 5 punct
+fratres frater NOUN 3 vocative Case=Voc @VOC-1:HD
+
+§ or-02d OR-1 INT-3
+# note = question directe dans un discours direct : num reste discourse, la question n'est pas indirecte
+ait aio VERB 0 root
+: : PUNCT 4 punct
+num num PART 4 discourse @INT-3:HDU
+uenis venio VERB 1 ccomp:reported @OR-1
+? ? PUNCT 1 punct
+
 § or-03b OR-3 OR-1
 # note = deux-points : le verbe de parole et la première phrase du discours forment un seul arbre
 respondit respondeo VERB 0 root

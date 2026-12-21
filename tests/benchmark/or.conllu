@@ -3965,9 +3965,9 @@
 
 # sent_id = fix-01a
 # text = quam ob rem abiit
-# regles = FIX-1, FIX-2, INT-1
-# note = quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod)
-1	quam	qui	PRON	_	_	4	advmod	_	Proba=FIX-2
+# regles = FIX-1, FIX-2, INT-1, DET-3
+# note = quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod) ; quam, accordé à rem, reste DET (DET-3, FIX-1)
+1	quam	qui	DET	_	_	4	advmod	_	Proba=FIX-2,DET-3:U
 2	ob	ob	ADP	_	_	1	fixed	_	Proba=FIX-1,FIX-2
 3	rem	res	NOUN	_	_	1	fixed	_	Proba=FIX-1,FIX-2
 4	abiit	abeo	VERB	_	_	0	root	_	_
@@ -5334,6 +5334,26 @@
 1	legitur	lego	VERB	_	Voice=Pass	0	root	_	_
 2	:	:	PUNCT	_	_	3	punct	_	_
 3	diligite	diligo	VERB	_	Mood=Imp	1	csubj:reported	_	Proba=OR-2
+
+# sent_id = or-02c
+# text = legitur: diligite, fratres
+# regles = OR-2, VOC-1
+# note = apostrophe dans un discours direct au passif : vocative du prédicat du discours, même en csubj:reported
+1	legitur	lego	VERB	_	Voice=Pass	0	root	_	_
+2	:	:	PUNCT	_	_	3	punct	_	_
+3	diligite	diligo	VERB	_	Mood=Imp	1	csubj:reported	_	Proba=OR-2
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	fratres	frater	NOUN	_	Case=Voc	3	vocative	_	Proba=VOC-1
+
+# sent_id = or-02d
+# text = ait: num uenis?
+# regles = OR-1, INT-3
+# note = question directe dans un discours direct : num reste discourse, la question n'est pas indirecte
+1	ait	aio	VERB	_	_	0	root	_	_
+2	:	:	PUNCT	_	_	4	punct	_	_
+3	num	num	PART	_	_	4	discourse	_	Proba=INT-3:HDU
+4	uenis	venio	VERB	_	_	1	ccomp:reported	_	Proba=OR-1
+5	?	?	PUNCT	_	_	1	punct	_	_
 
 # sent_id = or-03b
 # text = respondit: nolo

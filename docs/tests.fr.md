@@ -27,15 +27,15 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
 | [Lieu et temps](#lieu-et-temps) | 7 | 30 | 33 |
 | [Emplois des cas et des constructions](#emplois-des-cas-et-des-constructions) | 6 | 19 | 22 |
-| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 30 | 45 |
-| [Discours rapporté](#discours-rapporte) | 7 | 15 | 22 |
+| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 31 | 46 |
+| [Discours rapporté](#discours-rapporte) | 7 | 17 | 24 |
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
-| [Interrogation](#interrogation) | 10 | 30 | 47 |
+| [Interrogation](#interrogation) | 10 | 31 | 48 |
 | [Négation](#negation) | 10 | 33 | 46 |
 | [Particules et connecteurs](#particules-et-connecteurs) | 7 | 21 | 32 |
 | [Prépositions](#prepositions) | 8 | 30 | 38 |
 | [Groupe nominal](#groupe-nominal) | 8 | 24 | 29 |
-| [Vocatif et interjections](#vocatif-et-interjections) | 6 | 15 | 20 |
+| [Vocatif et interjections](#vocatif-et-interjections) | 6 | 16 | 21 |
 | [Nombres](#nombres) | 7 | 16 | 23 |
 | [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 15 | 25 |
 | [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 23 | 30 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **790** | **1535** |
+| **Total** | **395** | **792** | **1540** |
 
-Les phrases comptent les 785 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 787 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -2166,6 +2166,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `det-03d` *qui uocat?*
     - *qui* : tête *uocat*, `nsubj`, `PRON`, lemme *quis*
     - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
+- `fix-01a` *quam ob rem abiit*
+    - *quam* : `DET`
+    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod) ; quam, accordé à rem, reste DET (DET-3, FIX-1)*
 - `cor-09b` *quasi quidam uenit*
     - *quidam* : `PRON`
     - *quasi « pour ainsi dire » : ADV advmod du mot modifié ; quidam seul : PRON*
@@ -2221,6 +2224,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `or-01c` *ueni, ait*
     - *ueni* : tête *ait*, `ccomp:reported`
     - *verbe de parole après le discours*
+- `or-02d` *ait: num uenis?*
+    - *uenis* : tête *ait*, `ccomp:reported`
+    - *question directe dans un discours direct : num reste discourse, la question n'est pas indirecte*
 
 #### OR-2
 
@@ -2232,6 +2238,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `or-02b` *legitur: diligite*
     - *diligite* : tête *legitur*, `csubj:reported`
     - *verbe de parole passif simple : discours direct csubj:reported*
+- `or-02c` *legitur: diligite, fratres*
+    - *diligite* : tête *legitur*, `csubj:reported`
+    - *apostrophe dans un discours direct au passif : vocative du prédicat du discours, même en csubj:reported*
 
 #### OR-3
 
@@ -2488,6 +2497,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `int-04b` *an amas?*
     - *an* : `PART`
     - *an seul ouvrant une question simple : PART discourse, non CCONJ*
+- `or-02d` *ait: num uenis?*
+    - *num* : tête *uenis*, `discourse`, `PART`
+    - *question directe dans un discours direct : num reste discourse, la question n'est pas indirecte*
 
 #### INT-4
 
@@ -3168,6 +3180,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `voc-01c` *o Romani*
     - *Romani* : racine
     - *apostrophe seule : racine ; o INTJ discourse de l'apostrophe, jamais PART (VOC-3, LI-6)*
+- `or-02c` *legitur: diligite, fratres*
+    - *fratres* : tête *diligite*, `vocative`
+    - *apostrophe dans un discours direct au passif : vocative du prédicat du discours, même en csubj:reported*
 
 #### VOC-2
 
@@ -4040,7 +4055,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `fix-01a` *quam ob rem abiit*
     - *ob* : tête *quam*, `fixed`
     - *rem* : tête *quam*, `fixed`
-    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod)*
+    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod) ; quam, accordé à rem, reste DET (DET-3, FIX-1)*
 
 #### FIX-2
 
@@ -4063,7 +4078,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *quam* : tête *abiit*, `advmod`
     - *ob* : tête *quam*, `fixed`
     - *rem* : tête *quam*, `fixed`
-    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod)*
+    - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod) ; quam, accordé à rem, reste DET (DET-3, FIX-1)*
 - `fix-01b` *nihilo minus uenit*
     - *nihilo* : tête *uenit*, `advmod`
     - *minus* : tête *nihilo*, `fixed`
