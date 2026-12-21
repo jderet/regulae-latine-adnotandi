@@ -95,9 +95,9 @@ placari placo VERB 7 xcomp
 uolo volo VERB 1 conj @CO-5:HD
 
 § co-06a CO-6 FOC-5 NEG-1
-# note = non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.
-non non PART 2 advmod:neg Polarity=Neg @CO-6:D @FOC-5:D
-solum solum ADV 3 advmod:emph @CO-6:DU @FOC-5:D
+# note = non solum… sed etiam : coordination ; solum dépend du premier terme, qui le suit, et non de solum (FOC-5)
+non non PART 2 advmod:neg Polarity=Neg @CO-6:D @FOC-5:HD
+solum solum ADV 3 advmod:emph @CO-6:DU @FOC-5:HD
 Romae Roma PROPN 0 root Case=Loc
 sed sed CCONJ 6 cc @CO-6 @FOC-5
 etiam etiam ADV 6 advmod:emph @CO-6:DU @FOC-5 @FOC-3

@@ -17,7 +17,7 @@
 
     **SUP-4.** Future passive infinitive (*urbem captum iri*, *se occisum iri*): *iri* is a `VERB` in the infinitive and heads the clause, taking the clause's relation (`ccomp` in an infinitive clause, [ACI-1](accusativus-cum-infinitivo.md#rule)). The supine depends on it as `advcl`, under SUP-2. The accusative noun (*urbem*) is the `obj` of the supine, not the subject of *iri*, which is impersonal. `aux` is not used: only *sum* is an auxiliary ([COP-3](copula.md#rule)).
 
-    **SUP-5.** A form in *-u* or *-um* that has a determiner, an adjective or a preposition, or a noun function (subject, object of a verb that is not a verb of motion, complement of a noun), is the fourth-declension verbal noun: `NOUN` under its own lemma. Examples: *auditu* in *auditu percipere*, *maior natu*, *in conspectum*, *intellectu* "by the intellect".
+    **SUP-5.** A form in *-um* or *-u* is a supine only in the uses of SUP-2 (*-um* after a verb of motion) and SUP-3 (*-u* with an expression of evaluation). Everywhere else it is the fourth-declension verbal noun, `NOUN` under its own lemma: with a determiner, an adjective or a preposition, in a noun function (subject, object, complement of a noun), or as a complement of a verb or of another adjective. Examples: *auditu* in *auditu percipere*, *maior natu*, *in conspectum*, *intellectu* "by the intellect".
 
 **Tests.**
 

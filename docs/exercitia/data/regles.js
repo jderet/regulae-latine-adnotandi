@@ -994,7 +994,7 @@ EXERCITIA.regles = {
  },
  "SUP-5": {
   "f": "Supin",
-  "t": "Une forme en *-u* ou *-um* qui a un déterminant, un adjectif, une préposition, ou une fonction de nom (sujet, objet d'un verbe qui n'est pas de mouvement, complément du nom) est le nom verbal de la quatrième déclinaison, `NOUN` sous son propre lemme : *auditu* dans *auditu percipere*, *maior natu*, *in conspectum*, *intellectu* « par l'intelligence »."
+  "t": "Une forme en *-um* ou en *-u* n'est un supin que dans les emplois de SUP-2 (*-um* après un verbe de mouvement) et de SUP-3 (*-u* auprès d'une expression d'évaluation). Partout ailleurs, c'est le nom verbal de la quatrième déclinaison, `NOUN` sous son propre lemme : avec un déterminant, un adjectif ou une préposition, en fonction de nom (sujet, objet, complément du nom), ou en complément d'un verbe ou d'un autre adjectif. Exemples : *auditu* dans *auditu percipere*, *maior natu*, *in conspectum*, *intellectu* « par l'intelligence »."
  },
  "FOC-1": {
   "f": "Adverbes focalisants",
@@ -1006,7 +1006,7 @@ EXERCITIA.regles = {
  },
  "FOC-3": {
   "f": "Adverbes focalisants",
-  "t": "Portée et place. La particule dépend de la tête du constituant qui est sa portée, et sa place permet de le trouver. *quoque*, *solum*, *modo*, *demum*, *dumtaxat* et *adeo* suivent leur portée : ils dépendent de la tête du constituant qui les précède immédiatement. Après *atque*, *ac* ou *et*, *adeo* précède sa portée, le second conjoint, et dépend de sa tête (*hoc consilio atque adeo hac amentia*). *etiam*, *et*, *uel*, *saltem*, *praesertim* et *imprimis* précèdent leur portée : ils dépendent de la tête du constituant qui les suit immédiatement. *tantum*, *tantummodo* et *solummodo* n'ont pas de place fixe : ils dépendent de la tête de celui des deux constituants voisins que le sens oppose à d'autres (*locum tantum… mutarat* « il n'avait changé que le lieu » : *locum* ; *tantummodo gloriae auidus* « avide de gloire seulement » : *gloriae*). Si le sens ne permet pas de choisir, ils dépendent du constituant qui les précède, comme *solum*, et en tête de proposition de celui qui les suit. Si la portée est une proposition subordonnée (*praesertim cum*, *saltem si*), la particule dépend du prédicat de cette subordonnée. *etiam si* écrit en contact n'en relève pas : c'est un subordonnant composé (CIR-5)."
+  "t": "Portée et place. La particule dépend de la tête du constituant qui est sa portée, et sa place permet de le trouver. *quoque*, *solum*, *modo*, *demum*, *dumtaxat* et *adeo* suivent leur portée : ils dépendent de la tête du constituant qui les précède immédiatement. Exception : dans *non solum* et *non modo*, *solum* et *modo* précèdent leur portée (FOC-5). Après *atque*, *ac* ou *et*, *adeo* précède sa portée, le second conjoint, et dépend de sa tête (*hoc consilio atque adeo hac amentia*). *etiam*, *et*, *uel*, *saltem*, *praesertim* et *imprimis* précèdent leur portée : ils dépendent de la tête du constituant qui les suit immédiatement. *tantum*, *tantummodo* et *solummodo* n'ont pas de place fixe : ils dépendent de la tête de celui des deux constituants voisins que le sens oppose à d'autres (*locum tantum… mutarat* « il n'avait changé que le lieu » : *locum* ; *tantummodo gloriae auidus* « avide de gloire seulement » : *gloriae*). Si le sens ne permet pas de choisir, ils dépendent du constituant qui les précède, comme *solum*, et en tête de proposition de celui qui les suit. Si la portée est une proposition subordonnée (*praesertim cum*, *saltem si*), la particule dépend du prédicat de cette subordonnée. *etiam si* écrit en contact n'en relève pas : c'est un subordonnant composé (CIR-5)."
  },
  "FOC-4": {
   "f": "Adverbes focalisants",
@@ -1014,7 +1014,7 @@ EXERCITIA.regles = {
  },
  "FOC-5": {
   "f": "Adverbes focalisants",
-  "t": "*non solum… sed etiam* et *non modo… sed etiam* : *solum*, *modo* et *etiam* sont `advmod:emph`, *non* est `advmod:neg`, et *sed* est `cc` (CO-6)."
+  "t": "*non solum… sed etiam* et *non modo… sed etiam* : *solum*, *modo* et *etiam* sont `advmod:emph`, *non* est `advmod:neg`, et *sed* est `cc` (CO-6). *solum* et *modo* dépendent de la tête du premier terme, qui les suit, et *non* dépend de *solum* ou de *modo*, le mot qu'il nie (NEG-1). *etiam* et *sed* dépendent de la tête du second terme (*non solum Romae sed etiam Athenis* : *solum* → *Romae*, *etiam* → *Athenis*)."
  },
  "LEM-1": {
   "f": "Lemmes et traits morphologiques",

@@ -839,9 +839,9 @@
 # sent_id = co-06a
 # text = non solum Romae sed etiam Athenis
 # regles = CO-6, FOC-5, NEG-1, FOC-3, CO-1
-# note = non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.
-1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=CO-6:D,FOC-5:D
-2	solum	solum	ADV	_	_	3	advmod:emph	_	Proba=CO-6:DU,FOC-5:D
+# note = non solum… sed etiam : coordination ; solum dépend du premier terme, qui le suit, et non de solum (FOC-5)
+1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=CO-6:D,FOC-5
+2	solum	solum	ADV	_	_	3	advmod:emph	_	Proba=CO-6:DU,FOC-5
 3	Romae	Roma	PROPN	_	Case=Loc	0	root	_	_
 4	sed	sed	CCONJ	_	_	6	cc	_	Proba=CO-6,FOC-5
 5	etiam	etiam	ADV	_	_	6	advmod:emph	_	Proba=CO-6:DU,FOC-5,FOC-3
@@ -5609,9 +5609,9 @@
 # sent_id = foc-05b
 # text = non modo pueri sed etiam senes uenerunt
 # regles = FOC-5, CO-6, FOC-3
-# note = non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc
-1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=FOC-5:DU
-2	modo	modo	ADV	_	_	3	advmod:emph	_	Proba=FOC-5:DU
+# note = non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc ; modo dépend du premier terme, non de modo
+1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=FOC-5:HDU
+2	modo	modo	ADV	_	_	3	advmod:emph	_	Proba=FOC-5:HDU
 3	pueri	puer	NOUN	_	_	7	nsubj	_	_
 4	sed	sed	CCONJ	_	_	6	cc	_	Proba=FOC-5:HDU
 5	etiam	etiam	ADV	_	_	6	advmod:emph	_	Proba=FOC-5:DU,FOC-3:H

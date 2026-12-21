@@ -430,9 +430,9 @@ auditum audio VERB 2 advcl VerbForm=Sup|Case=Acc @SUP-5:UL @SUP-1:UL
 uenit venio VERB 0 root
 
 § foc-05b FOC-5 CO-6
-# note = non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc
-non non PART 2 advmod:neg Polarity=Neg @FOC-5:DU
-modo modo ADV 3 advmod:emph @FOC-5:DU
+# note = non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc ; modo dépend du premier terme, non de modo
+non non PART 2 advmod:neg Polarity=Neg @FOC-5:HDU
+modo modo ADV 3 advmod:emph @FOC-5:HDU
 pueri puer NOUN 7 nsubj
 sed sed CCONJ 6 cc @FOC-5:HDU
 etiam etiam ADV 6 advmod:emph @FOC-5:DU @FOC-3:H

@@ -754,7 +754,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *conjoints juxtaposés sur le même plan : conj (CO-5)*
 - `co-06a` *non solum Romae sed etiam Athenis*
     - *Athenis* : tête *Romae*, `conj`
-    - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
+    - *non solum… sed etiam : coordination ; solum dépend du premier terme, qui le suit, et non de solum (FOC-5)*
 
 #### CO-2
 
@@ -847,7 +847,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *sed* : tête *Athenis*, `cc`
     - *etiam* : `advmod:emph`, `ADV`
     - *Athenis* : tête *Romae*, `conj`
-    - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
+    - *non solum… sed etiam : coordination ; solum dépend du premier terme, qui le suit, et non de solum (FOC-5)*
 - `co-06b` *cum in pace tum in bello fortis fuit*
     - *cum* : tête *pace*, `cc`, `CCONJ`
     - *tum* : tête *bello*, `cc`, `CCONJ`
@@ -1483,7 +1483,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### POS-1
 
-[POS-1](phaenomena/possessiuus.md#regle) : Un génitif non accordé de *is*, *ille*, *hic*, *ipse* ou *idem* complément d'un nom est `nmod` : *pater eius*, *in synagoga eorum*, *patrimonium illius*.
+[POS-1](phaenomena/possessiuus.md#regle) : Un génitif de *is*, *ille*, *hic*, *ipse* ou *idem* complément d'un nom, qui désigne le possesseur et non la chose même, est `nmod`, même si sa forme coïncide avec celle du nom (*patris eius* « de son père ») : *pater eius*, *in synagoga eorum*, *patrimonium illius*.
 
 - `pos-01` *pater eius uenit*
     - *eius* : tête *pater*, `nmod`, `DET`
@@ -1510,7 +1510,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### POS-3
 
-[POS-3](phaenomena/possessiuus.md#regle) : Un démonstratif accordé au génitif avec un nom au génitif (*huius rei*, *eius belli*) est `det`.
+[POS-3](phaenomena/possessiuus.md#regle) : Un démonstratif au génitif qui désigne la même chose qu'un nom au génitif (*huius rei*, *eius belli* « de cette guerre ») est `det`.
 
 - `pos-03` *huius rei causa uenit*
     - *huius* : tête *rei*, `det`
@@ -4236,7 +4236,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 - `co-06a` *non solum Romae sed etiam Athenis*
     - *etiam* : tête *Athenis*, `advmod:emph`
-    - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
+    - *non solum… sed etiam : coordination ; solum dépend du premier terme, qui le suit, et non de solum (FOC-5)*
 - `foc-01` *etiam pueri uenerunt*
     - *etiam* : tête *pueri*
     - *etiam précède sa portée : advmod:emph du mot qui suit (FOC-1)*
@@ -4254,7 +4254,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *etiam si : la particule dépend du prédicat de la subordonnée*
 - `foc-05b` *non modo pueri sed etiam senes uenerunt*
     - *etiam* : tête *senes*
-    - *non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc*
+    - *non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc ; modo dépend du premier terme, non de modo*
 
 #### FOC-4
 
@@ -4291,17 +4291,17 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 [FOC-5](phaenomena/focus.md#regle) : *non solum… sed etiam* et *non modo… sed etiam* : *solum*, *modo* et *etiam* sont `advmod:emph`, *non* est `advmod:neg`, et *sed* est `cc` ([CO-6](phaenomena/coordinatio.md#regle)).
 
 - `co-06a` *non solum Romae sed etiam Athenis*
-    - *non* : `advmod:neg`
-    - *solum* : `advmod:emph`
+    - *non* : tête *solum*, `advmod:neg`
+    - *solum* : tête *Romae*, `advmod:emph`
     - *sed* : tête *Athenis*, `cc`
     - *etiam* : tête *Athenis*, `advmod:emph`
-    - *non solum… sed etiam : coordination. La tête de non et de solum n'est pas fixée par la norme : seule la relation est sondée.*
+    - *non solum… sed etiam : coordination ; solum dépend du premier terme, qui le suit, et non de solum (FOC-5)*
 - `foc-05b` *non modo pueri sed etiam senes uenerunt*
-    - *non* : `advmod:neg`, `PART`
-    - *modo* : `advmod:emph`, `ADV`
+    - *non* : tête *modo*, `advmod:neg`, `PART`
+    - *modo* : tête *pueri*, `advmod:emph`, `ADV`
     - *sed* : tête *senes*, `cc`, `CCONJ`
     - *etiam* : `advmod:emph`, `ADV`
-    - *non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc*
+    - *non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc ; modo dépend du premier terme, non de modo*
 
 ### Lemmes et traits morphologiques
 

@@ -41,7 +41,7 @@ linguistiques des lexèmes (interrogatif, relatif, opposition quid / quod) sont 
 
 --ancienne encode le texte des fiches avant les corrections du 15 décembre 2026 (commit 2ae8497 pour DET et
 COP, fa9842a pour ptc, dat et par), du 20 décembre 2026 (prop, cmp, adv, neg, ell, num, ag, usus) et du 21 décembre 2026 (fix,
-punct, pos), lu à la lettre (acc, mots, pred et intj n'ont pas changé) : le solveur y retrouve les contradictions qui ont
+punct, pos, foc, sup), lu à la lettre (acc, mots, pred et intj n'ont pas changé) : le solveur y retrouve les contradictions qui ont
 motivé les corrections. Code de sortie :
 1 si la norme actuelle présente une contradiction, un trou ou un désaccord. La priorité de GEN-1 est
 appliquée : l'ablatif absolu et le substantivé ont leur règle propre.
@@ -1829,6 +1829,99 @@ def regles_pos(ancienne):
     return [("NOM-1", r_nom1), ("POS-1", r_pos1), ("POS-3", r_pos3)]
 
 
+# ============================================================================================ FOC
+# Particules d'emphase : FOC-1 (elles dépendent de leur portée), FOC-3 (la place dit où est la portée), FOC-5
+# (non solum / non modo… sed etiam). Sortie : la particule dépend-elle de sa portée, du mot qui la précède ou de
+# celui qui la suit.
+ClasseF, CLF = enum("ClasseF", ["SUIT", "PRECEDE"])     # SUIT : quoque, solum, modo… ; PRECEDE : etiam, saltem…
+CtxF, CXF = enum("CtxF", ["ORDINAIRE", "NON_SOLUM"])     # NON_SOLUM : solum / modo dans non solum… sed etiam
+PosF, PSF = enum("PosF", ["AVANT", "APRES"])             # place de la portée par rapport à la particule
+TeteF, TF = enum("TeteF", ["MOT_PRECEDENT", "MOT_SUIVANT"])
+
+
+def foc_entree():
+    return dict(classe=Const("classe_fo", ClasseF), ctx=Const("ctx_fo", CtxF), portee=Const("portee_fo", PosF))
+
+
+def foc_sortie(s=""):
+    return dict(tete=Const("tete_fo" + s, TeteF))
+
+
+def foc_domaine(e):
+    # hors de non solum, la particule est à sa place ; dans non solum X, solum est avant X (le sens le dit)
+    return If(e["ctx"] == CXF["NON_SOLUM"],
+              And(e["classe"] == CLF["SUIT"], e["portee"] == PSF["APRES"]),
+              (e["portee"] == PSF["AVANT"]) == (e["classe"] == CLF["SUIT"]))
+
+
+def regles_foc(ancienne):
+    corrige = not ancienne
+
+    def r_foc1(e, s):      # FOC-1 : la particule dépend du mot qui est sa portée
+        return s["tete"] == If(e["portee"] == PSF["AVANT"], TF["MOT_PRECEDENT"], TF["MOT_SUIVANT"])
+
+    def r_foc3(e, s):      # FOC-3 : « quoque, solum, modo… suivent leur portée : ils dépendent de la tête du
+        # constituant qui les précède immédiatement » ; depuis le 21 décembre : sauf dans non solum / non modo (FOC-5)
+        cond = And(e["classe"] == CLF["SUIT"], e["ctx"] == CXF["ORDINAIRE"]) if corrige \
+            else e["classe"] == CLF["SUIT"]
+        return And(Implies(cond, s["tete"] == TF["MOT_PRECEDENT"]),
+                   Implies(e["classe"] == CLF["PRECEDE"], s["tete"] == TF["MOT_SUIVANT"]))
+
+    def r_foc5(e, s):      # FOC-5 : ne dit que les relations ; depuis le 21 décembre : solum et modo dépendent de la
+        # tête du premier terme, qui les suit
+        return Implies(e["ctx"] == CXF["NON_SOLUM"], s["tete"] == TF["MOT_SUIVANT"]) if corrige else BoolVal(True)
+
+    return [("FOC-1", r_foc1), ("FOC-3", r_foc3), ("FOC-5", r_foc5)]
+
+
+# ============================================================================================ SUP
+# Formes en -um / -u : supin (VERB, SUP-1 à SUP-4) ou nom verbal de la 4e déclinaison (NOUN, SUP-5).
+FormeS, FMS = enum("FormeS", ["UM", "U"])
+CtxS, CXS = enum("CtxS", ["VERBE_MOUVEMENT", "ADJ_EVALUATION", "ADJ_AUTRE", "VERBE_CIRCONSTANT", "VERBE_OBJET",
+                           "SUJET", "COMPL_NOM", "PREPOSITION"])
+# ADJ_AUTRE : maior natu ; VERBE_CIRCONSTANT : auditu percipere, intellectu ; VERBE_OBJET : objet d'un verbe
+# qui n'est pas de mouvement
+UposS, UPS = enum("UposS", ["VERB", "NOUN"])
+
+
+def sup_entree():
+    return dict(forme=Const("forme_s", FormeS), ctx=Const("ctx_s", CtxS))
+
+
+def sup_sortie(s=""):
+    return dict(upos=Const("upos_s" + s, UposS))
+
+
+def sup_domaine(e):
+    # le supin en -u ne vient qu'avec un adjectif ou un verbe, et l'accusatif en -um n'est pas circonstant sans
+    # préposition ailleurs qu'après un verbe de mouvement
+    return And(Implies(e["forme"] == FMS["U"], Not(un(e["ctx"], CXS, ["VERBE_MOUVEMENT", "VERBE_OBJET"]))),
+               Implies(e["forme"] == FMS["UM"], Not(un(e["ctx"], CXS, ["ADJ_EVALUATION", "ADJ_AUTRE",
+                                                                         "VERBE_CIRCONSTANT"]))))
+
+
+def regles_sup(ancienne):
+    corrige = not ancienne
+
+    def r_sup2(e, s):      # SUP-2 : -um après un verbe de mouvement : supin, advcl
+        return Implies(And(e["forme"] == FMS["UM"], e["ctx"] == CXS["VERBE_MOUVEMENT"]), s["upos"] == UPS["VERB"])
+
+    def r_sup3(e, s):      # SUP-3 : -u qui précise un adjectif ou une expression d'évaluation : supin, advcl
+        return Implies(And(e["forme"] == FMS["U"], e["ctx"] == CXS["ADJ_EVALUATION"]), s["upos"] == UPS["VERB"])
+
+    def r_sup5(e, s):      # SUP-5 : « déterminant, adjectif, préposition, ou fonction de nom (sujet, objet d'un verbe
+        # qui n'est pas de mouvement, complément du nom) » : NOUN ; depuis le 21 décembre : toute forme hors de
+        # SUP-2 et SUP-3
+        if corrige:
+            supin = Or(And(e["forme"] == FMS["UM"], e["ctx"] == CXS["VERBE_MOUVEMENT"]),
+                       And(e["forme"] == FMS["U"], e["ctx"] == CXS["ADJ_EVALUATION"]))
+            return Implies(Not(supin), s["upos"] == UPS["NOUN"])
+        return Implies(un(e["ctx"], CXS, ["PREPOSITION", "SUJET", "VERBE_OBJET", "COMPL_NOM"]),
+                       s["upos"] == UPS["NOUN"])
+
+    return [("SUP-2", r_sup2), ("SUP-3", r_sup3), ("SUP-5", r_sup5)]
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -2132,6 +2225,17 @@ def famille_pos(ancienne, n):
                    lambda v: f"{v['sens']}" + (" accord formel" if vrai(v["accord"]) else ""), n)
 
 
+def famille_foc(ancienne, n):
+    return famille("FOC", foc_entree, foc_domaine, regles_foc(ancienne),
+                   dict(tete=TF), foc_sortie, ["tete"],
+                   lambda v: f"{v['classe']} {v['ctx']}, portée {v['portee']}", n)
+
+
+def famille_sup(ancienne, n):
+    return famille("SUP", sup_entree, sup_domaine, regles_sup(ancienne),
+                   dict(upos=UPS), sup_sortie, ["upos"], lambda v: f"-{str(v['forme']).lower()} {v['ctx']}", n)
+
+
 def famille_mots(ancienne, n):
     return famille("MOTS", mots_entree, mots_domaine, regles_mots(not ancienne), dict(upos=UPM, rel=RLM), mots_sortie,
                    ["upos", "rel"], decrire_mots, n)
@@ -2151,7 +2255,9 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "usus": "couche Usus (US-3, US-6) et verifier.py",
             "fix": "expressions figées (FIX-1, FIX-2, CIR-5, FOC-3, ORD-5)",
             "punct": "rattachement de la ponctuation (EX-6)",
-            "pos": "génitif de is, ille, hic auprès d'un nom (POS-1, POS-3, NOM-1)"}
+            "pos": "génitif de is, ille, hic auprès d'un nom (POS-1, POS-3, NOM-1)",
+            "foc": "place des particules d'emphase (FOC-1, FOC-3, FOC-5)",
+            "sup": "supin ou nom verbal en -um / -u (SUP-2, SUP-3, SUP-5)"}
 
 
 def main():
@@ -2164,12 +2270,12 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
                       "usus": famille_usus, "fix": famille_fix, "punct": famille_punct,
-                      "pos": famille_pos}[f](ancienne, n)
+                      "pos": famille_pos, "foc": famille_foc, "sup": famille_sup}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")
