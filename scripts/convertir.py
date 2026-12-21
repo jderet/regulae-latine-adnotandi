@@ -55,10 +55,22 @@ def corriger(mots):
             if r.startswith("advmod") or r == "discourse":
                 fixer("rel", "advmod:neg", "NEG-1")
         if m["upos"] == "CCONJ" and r.startswith("advmod") and not (r == "advmod:neg" and lem in ("neque", "neue")):
-            fixer("upos", "ADV", "FOC-2")
-            fixer("rel", "advmod:emph", "FOC-2")
+            if lem in ("et", "uel"):                    # FOC-2 : « aussi, même »
+                fixer("upos", "ADV", "FOC-2")
+                fixer("rel", "advmod:emph", "FOC-2")
+            elif lem in ("neque", "neue"):              # NEG-5 : nec « pas même »
+                fixer("rel", "advmod:neg", "NEG-5")
+            elif lem == "tum":                          # LT-3 : adverbe de temps (GEN-8)
+                fixer("upos", "ADV", "LT-3")
+                fixer("rel", "advmod:tmod", "LT-3")
         if m["upos"] == "CCONJ" and r == "mark" and lem not in CONNECTEURS:
-            fixer("rel", "cc", "CO-2")
+            # GEN-8 : subordonnants dans cet emploi (CMP-1, CIR-2), quand leur tête est une subordonnée ou un second
+            # terme de comparaison ; sinon coordonnants mal rattachés (ac entre deux conjoints)
+            if lem in ("atque", "cum", "quam", "ut") and h and (
+                    h["rel"].split(":")[0] in ("advcl", "ccomp", "csubj", "acl") or h["rel"].endswith(":cmp")):
+                fixer("upos", "SCONJ", "GEN-8")
+            else:
+                fixer("rel", "cc", "CO-2")
         if lem in CONNECTEURS and r == "cc":
             fixer("upos", "PART", "PAR-2")
             fixer("rel", "discourse", "PAR-2")

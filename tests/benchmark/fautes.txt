@@ -48,6 +48,11 @@ lr-05 1 rel=flat:name                  -> NP-1
 li-02 4 rel=obj                        -> CO-2
 li-02 4 rel=mark                       -> CO-2 conv
 co-02a 3 rel=advmod                    -> FOC-2
+// Mots que GEN-8 nomme : la relation donnée décide de la catégorie, et le convertisseur garde la relation de la norme
+cmp-01 4 upos=CCONJ                    -> CO-2 conv
+cmp-02a 4 upos=CCONJ                   -> CO-2 conv
+cir-04 1 upos=CCONJ                    -> CO-2 conv
+cir-04 4 upos=CCONJ                    -> FOC-2 conv
 par-02b 2 upos=CCONJ,rel=cc            -> PAR-2 conv
 la-07 1 upos=ADV                       -> NEG-1 conv
 la-07 1 rel=advmod                     -> NEG-1 conv
@@ -71,7 +76,7 @@ fix-01a 2 rel=case,tete=3              -> FIX-1
 
 // Bornes des exemptions : une négation promue ne porte que des restes (NEG-7), nec « pas même » seul est admis en advmod:neg (NEG-5), nescio en det seulement s'il est figé (INT-7)
 neg-07b 1 rel=nsubj                    -> NEG-1
-neg-05 1 rel=advmod                    -> FOC-2
+neg-05 1 rel=advmod                    -> FOC-2 conv
 neg-05 1 lemme=et,traits=_             -> FOC-2
 int-07c 2 rel=obj,tete=4               -> DET-5
 

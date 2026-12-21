@@ -6251,6 +6251,10 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `li-02` *abs te uenit ac abiit* | 4 *ac* | rel cc → obj | CO-2 |  |
 | `li-02` *abs te uenit ac abiit* | 4 *ac* | rel cc → mark | CO-2 | ✓ |
 | `co-02a` *pugnant magnoque animo uincunt* | 3 *que* | rel cc → advmod | FOC-2 |  |
+| `cmp-01` *res aliter euenit ac putabam* | 4 *ac* | upos SCONJ → CCONJ | CO-2 | ✓ |
+| `cmp-02a` *hic est melior quam ille* | 4 *quam* | upos SCONJ → CCONJ | CO-2 | ✓ |
+| `cir-04` *cum uenerit, tum loquar* | 1 *cum* | upos SCONJ → CCONJ | CO-2 | ✓ |
+| `cir-04` *cum uenerit, tum loquar* | 4 *tum* | upos ADV → CCONJ | FOC-2 | ✓ |
 | `par-02b` *Caesar igitur uenit* | 2 *igitur* | upos PART → CCONJ, rel discourse → cc | PAR-2 | ✓ |
 | `la-07` *haud scio immo quidem uidi* | 1 *haud* | upos PART → ADV | NEG-1 | ✓ |
 | `la-07` *haud scio immo quidem uidi* | 1 *haud* | rel advmod:neg → advmod | NEG-1 | ✓ |
@@ -6268,7 +6272,7 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `ag-05b` *dictum est a Domino per prophetam* | 6 *prophetam* | rel obl → obl:agent | AG-5 | ✓ |
 | `fix-01a` *quam ob rem abiit* | 2 *ob* | rel fixed → case, tete 1 → 3 | FIX-1 |  |
 | `neg-07b` *si non, abibo* | 1 *si* | rel mark → nsubj | NEG-1 |  |
-| `neg-05` *nec Caesar uenit* | 1 *nec* | rel advmod:neg → advmod | FOC-2 |  |
+| `neg-05` *nec Caesar uenit* | 1 *nec* | rel advmod:neg → advmod | FOC-2 | ✓ |
 | `neg-05` *nec Caesar uenit* | 1 *nec* | lemme neque → et, traits Polarity=Neg → _ | FOC-2 |  |
 | `int-07c` *nescio qua dulcedine capitur* | 2 *qua* | rel fixed → obj, tete 1 → 4 | DET-5 |  |
 | `ex-09b` *et et Marcus uenit* | 1 *et* | rel reparandum → obj | CO-2 |  |

@@ -2044,6 +2044,80 @@ def famille_verif(ancienne, n):
     return total + rapport_liste("VERIF, analyses conformes aux fiches que verifier.py rejette", desacc, n)
 
 
+# ============================================================================================ CONV
+# Le convertisseur (scripts/convertir.py) ne doit faire que des corrections sûres : quand il change un champ, la
+# valeur qu'il met doit être celle que les fiches donnent. On lui soumet des annotations presque conformes, telles
+# que les produisent d'autres treebanks, et on compare sa sortie à l'analyse que Z3 tire des fiches.
+ConfigC, CCF = enum("ConfigC", ["ATQUE_COMPARATIF", "ATQUE_COORD", "CUM_TEMPOREL", "QUAM_SECOND_TERME", "SED_COORD",
+                                "TUM_TEMPS", "NEC_PAS_MEME", "ET_AUSSI"])
+UposCF, UCF = enum("UposCF", ["CCONJ", "SCONJ", "ADV"])
+RelCF, RCF = enum("RelCF", ["cc", "mark", "advmod_emph", "advmod_tmod", "advmod_neg"])
+# l'annotation soumise : (forme, lemme, upos, rel) du mot étudié ; le reste de la phrase est conforme
+ENTREES_CONV = {
+    "ATQUE_COMPARATIF": ("ac", "atque", "CCONJ", "mark"),       # aliter ac putabam (CMP-1)
+    "ATQUE_COORD": ("ac", "atque", "CCONJ", "mark"),            # uenit ac abiit (CO-2) : tête conj
+    "CUM_TEMPOREL": ("cum", "cum", "CCONJ", "mark"),           # cum uenisset, abiit (CIR-2)
+    "QUAM_SECOND_TERME": ("quam", "quam", "CCONJ", "mark"),    # melior quam ille est (CMP-1)
+    "SED_COORD": ("sed", "sed", "CCONJ", "mark"),               # non ille sed hic (CO-2)
+    "TUM_TEMPS": ("tum", "tum", "CCONJ", "advmod:tmod"),        # tum abiit (LT-3)
+    "NEC_PAS_MEME": ("nec", "neque", "CCONJ", "advmod"),        # nec Caesar (NEG-5)
+    "ET_AUSSI": ("et", "et", "CCONJ", "advmod"),                # et Caesar (FOC-2)
+}
+
+
+def conv_entree():
+    return dict(config=Const("config_cf", ConfigC))
+
+
+def conv_sortie(s=""):
+    return dict(upos=Const("upos_cf" + s, UposCF), rel=Const("rel_cf" + s, RelCF))
+
+
+def regles_conv(ancienne):
+    def c(e, *xs):
+        return un(e["config"], CCF, xs)
+
+    def a(s, up, rel):
+        return And(s["upos"] == UCF[up], s["rel"] == RCF[rel])
+
+    return [("CO-2 (ac)", lambda e, s: Implies(c(e, "ATQUE_COORD"), a(s, "CCONJ", "cc"))),
+            ("CMP-1/CIR-2 (GEN-8)", lambda e, s: Implies(c(e, "ATQUE_COMPARATIF", "CUM_TEMPOREL", "QUAM_SECOND_TERME"),
+                                                         a(s, "SCONJ", "mark"))),
+            ("CO-2", lambda e, s: Implies(c(e, "SED_COORD"), a(s, "CCONJ", "cc"))),
+            ("LT-3 (GEN-8)", lambda e, s: Implies(c(e, "TUM_TEMPS"), a(s, "ADV", "advmod_tmod"))),
+            ("NEG-5", lambda e, s: Implies(c(e, "NEC_PAS_MEME"), a(s, "CCONJ", "advmod_neg"))),
+            ("FOC-2", lambda e, s: Implies(c(e, "ET_AUSSI"), a(s, "ADV", "advmod_emph")))]
+
+
+def phrase_conv(forme, lemme, upos, rel, tete_rel="advcl"):
+    def mot(i, f, l, up, tete, r):
+        return {"id": i, "forme": f, "lemme": l, "upos": up, "feats": {}, "tete": tete, "rel": r}
+    return [mot(1, forme, lemme, upos, 2, rel), mot(2, "uenit", "venio", "VERB", 3, tete_rel),
+            mot(3, "abiit", "abeo", "VERB", 0, "root")]
+
+
+def famille_conv(ancienne, n):
+    import convertir
+    regles = regles_conv(ancienne)
+    total = famille("CONV", conv_entree, lambda e: BoolVal(True), regles, dict(upos=UCF, rel=RCF), conv_sortie,
+                    ["upos", "rel"], lambda v: str(v["config"]), n)
+    fautes = []
+    for c, (forme, lemme, upos, rel) in ENTREES_CONV.items():
+        s, e, o = Solver(), conv_entree(), conv_sortie()
+        s.add(e["config"] == CCF[c], *[f(e, o) for _, f in regles])
+        if s.check() != sat:
+            continue
+        mo = s.model()
+        attendu = (str(mo.eval(o["upos"])), str(mo.eval(o["rel"])).replace("_", ":"))
+        mots = phrase_conv(forme, lemme, upos, rel, "conj" if c.endswith("COORD") else "advcl")
+        convertir.corriger(mots)
+        obtenu = (mots[0]["upos"], mots[0]["rel"])
+        change = [i for i in (0, 1) if obtenu[i] != (upos, rel)[i]]
+        if any(obtenu[i] != attendu[i] for i in change):
+            fautes.append(f"{c} : {upos} {rel} → {' '.join(obtenu)} ; les fiches donnent {' '.join(attendu)}")
+    return total + rapport_liste("CONV, corrections de convertir.py contraires aux fiches", fautes, n)
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -2381,7 +2455,8 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "foc": "place des particules d'emphase (FOC-1, FOC-3, FOC-5)",
             "sup": "supin ou nom verbal en -um / -u (SUP-2, SUP-3, SUP-5)",
             "cat": "une catégorie par lemme (GEN-8)",
-            "verif": "phrases minimales soumises à verifier.py (DET-3, INT-2, VOC-1, OR-1, OR-2)"}
+            "verif": "phrases minimales soumises à verifier.py (DET-3, INT-2, VOC-1, OR-1, OR-2)",
+            "conv": "corrections de convertir.py sur des annotations presque conformes"}
 
 
 def main():
@@ -2394,13 +2469,14 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
                       "usus": famille_usus, "fix": famille_fix, "punct": famille_punct,
                       "pos": famille_pos, "foc": famille_foc, "sup": famille_sup,
-                      "cat": famille_cat, "verif": famille_verif}[f](ancienne, n)
+                      "cat": famille_cat, "verif": famille_verif,
+                      "conv": famille_conv}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")
