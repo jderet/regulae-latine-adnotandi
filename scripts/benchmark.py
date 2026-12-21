@@ -738,7 +738,7 @@ def evaluer(chemin, details=0, sortie_json=None, prefixe=None):
 # ---------------------------------------------------------------- banc du vérificateur et du convertisseur
 
 def lire_fautes():
-    """Chaque ligne : id_phrase  mot  champ=valeur[,champ=valeur]  -> RÈGLE [conv]
+    """Chaque ligne : id_phrase  mot  champ=valeur[,champ=valeur]  [mot champ=valeur…]  -> RÈGLE [conv]
 
     champ : lemme, upos, tete, rel, traits, misc. `conv` : le convertisseur doit restaurer l'or."""
     fautes = []
@@ -748,11 +748,13 @@ def lire_fautes():
             continue
         gauche, _, droite = l.partition("->")
         g, d = gauche.split(), droite.split()
-        if len(g) != 3 or not d:
+        if len(g) < 3 or len(g) % 2 == 0 or not d:
             raise ErreurCas(f"fautes.txt:{n} : ligne mal formée")
+        # d'autres paires « mot champ=valeur » peuvent suivre : une faute de structure touche plusieurs mots
+        autres = [(int(g[i]), dict(x.split("=", 1) for x in g[i + 1].split(","))) for i in range(3, len(g), 2)]
         modifs = dict(x.split("=", 1) for x in g[2].split(","))
-        fautes.append({"ligne": n, "phrase": g[0], "mot": int(g[1]), "modifs": modifs, "regle": d[0],
-                       "conv": "conv" in d[1:]})
+        fautes.append({"ligne": n, "phrase": g[0], "mot": int(g[1]), "modifs": modifs, "autres": autres,
+                       "regle": d[0], "conv": "conv" in d[1:]})
     return fautes
 
 
@@ -769,15 +771,16 @@ def fautes():
             continue
         mots = [{"id": m["id"], "forme": m["forme"], "lemme": m["lemme"], "upos": m["upos"],
                  "feats": dico(m["traits"]), "tete": m["tete"], "rel": m["rel"], "misc": m["misc"]} for m in p["mots"]]
-        cible = mots[f["mot"] - 1]
-        for k, v in f["modifs"].items():
-            k = {"traits": "feats"}.get(k, k)
-            if k == "feats":
-                cible[k] = dico(v)
-            elif k == "tete":
-                cible[k] = int(v)
-            else:
-                cible[k] = v
+        for no, modifs in [(f["mot"], f["modifs"])] + f["autres"]:
+            cible = mots[no - 1]
+            for k, v in modifs.items():
+                k = {"traits": "feats"}.get(k, k)
+                if k == "feats":
+                    cible[k] = dico(v)
+                elif k == "tete":
+                    cible[k] = int(v)
+                else:
+                    cible[k] = v
         r = f["regle"]
         tot[r] += 1
         signales = verifier_phrase([dict(m) for m in mots])
@@ -1033,6 +1036,10 @@ def page(bavard=True):
             mot = p["mots"][f["mot"] - 1] if p else None
             alteration = ", ".join(
                 f"{k} {mot[{'traits': 'traits'}.get(k, k)] if mot else '?'} → {v}" for k, v in f["modifs"].items())
+            for no, modifs in f["autres"]:              # faute de structure : les autres mots touchés
+                m2 = p["mots"][no - 1] if p else None
+                alteration += "; " + f"#{no} *{m2['forme'] if m2 else ''}* " + ", ".join(
+                    f"{k} {m2[k] if m2 else '?'} → {v}" for k, v in modifs.items())
             L.append(f"| `{f['phrase']}` *{texte(p) if p else ''}* | {f['mot']} *{mot['forme'] if mot else ''}* | "
                      f"{alteration} | {f['regle']} | {'✓' if f['conv'] else ''} |")
         L += ["", f"## {t['controles']}", "", t["controles_txt"], ""]

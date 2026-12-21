@@ -2049,19 +2049,57 @@ def famille_verif(ancienne, n):
 # valeur qu'il met doit être celle que les fiches donnent. On lui soumet des annotations presque conformes, telles
 # que les produisent d'autres treebanks, et on compare sa sortie à l'analyse que Z3 tire des fiches.
 ConfigC, CCF = enum("ConfigC", ["ATQUE_COMPARATIF", "ATQUE_COORD", "CUM_TEMPOREL", "QUAM_SECOND_TERME", "SED_COORD",
-                                "TUM_TEMPS", "NEC_PAS_MEME", "ET_AUSSI"])
-UposCF, UCF = enum("UposCF", ["CCONJ", "SCONJ", "ADV"])
-RelCF, RCF = enum("RelCF", ["cc", "mark", "advmod_emph", "advmod_tmod", "advmod_neg"])
-# l'annotation soumise : (forme, lemme, upos, rel) du mot étudié ; le reste de la phrase est conforme
-ENTREES_CONV = {
-    "ATQUE_COMPARATIF": ("ac", "atque", "CCONJ", "mark"),       # aliter ac putabam (CMP-1)
-    "ATQUE_COORD": ("ac", "atque", "CCONJ", "mark"),            # uenit ac abiit (CO-2) : tête conj
-    "CUM_TEMPOREL": ("cum", "cum", "CCONJ", "mark"),           # cum uenisset, abiit (CIR-2)
-    "QUAM_SECOND_TERME": ("quam", "quam", "CCONJ", "mark"),    # melior quam ille est (CMP-1)
-    "SED_COORD": ("sed", "sed", "CCONJ", "mark"),               # non ille sed hic (CO-2)
-    "TUM_TEMPS": ("tum", "tum", "CCONJ", "advmod:tmod"),        # tum abiit (LT-3)
-    "NEC_PAS_MEME": ("nec", "neque", "CCONJ", "advmod"),        # nec Caesar (NEG-5)
-    "ET_AUSSI": ("et", "et", "CCONJ", "advmod"),                # et Caesar (FOC-2)
+                                "TUM_TEMPS", "NEC_PAS_MEME", "ET_AUSSI", "PROPE_REGIT", "USQUE_REGIT", "UNA_CUM",
+                                "GDV_ACCORDE", "MULTUM_ADVERBE", "TANTUM_ADVERBE", "GDV_AD", "GDV_CAUSA", "GDV_OBJET"])
+UposCF, UCF = enum("UposCF", ["CCONJ", "SCONJ", "ADV", "ADP", "VERB", "DET"])
+RelCF, RCF = enum("RelCF", ["cc", "mark", "advmod_emph", "advmod_tmod", "advmod_neg", "advmod", "case", "advcl",
+                            "acl", "xcomp", "amod"])
+TeteCF, TCF = enum("TeteCF", ["GARDE", "MONTE"])     # le mot garde sa tête, ou prend celle de sa tête (GER-2)
+LemCF, LCF = enum("LemCF", ["DONNE", "FORME"])       # le lemme donné, ou la forme (entrée d'adverbe, LA-3)
+
+
+def mot_c(i, f, l, up, tete, r, feats=None):
+    return {"id": i, "forme": f, "lemme": l, "upos": up, "feats": feats or {}, "tete": tete, "rel": r}
+
+
+# l'annotation soumise : la phrase, et le mot étudié (1er) ; le reste de la phrase est conforme
+PHRASES_CONV = {
+    "ATQUE_COMPARATIF": [mot_c(1, "ac", "atque", "CCONJ", 2, "mark"), mot_c(2, "putabam", "puto", "VERB", 3, "advcl"),
+                         mot_c(3, "euenit", "evenio", "VERB", 0, "root")],          # aliter ac putabam (CMP-1)
+    "ATQUE_COORD": [mot_c(1, "ac", "atque", "CCONJ", 2, "mark"), mot_c(2, "abiit", "abeo", "VERB", 3, "conj"),
+                    mot_c(3, "uenit", "venio", "VERB", 0, "root")],                 # uenit ac abiit (CO-2)
+    "CUM_TEMPOREL": [mot_c(1, "cum", "cum", "CCONJ", 2, "mark"), mot_c(2, "uenit", "venio", "VERB", 3, "advcl"),
+                     mot_c(3, "abiit", "abeo", "VERB", 0, "root")],                 # CIR-2
+    "QUAM_SECOND_TERME": [mot_c(1, "quam", "quam", "CCONJ", 2, "mark"),
+                          mot_c(2, "ille", "ille", "DET", 3, "obl:cmp"),
+                          mot_c(3, "melior", "bonus", "ADJ", 0, "root")],           # CMP-1
+    "SED_COORD": [mot_c(1, "sed", "sed", "CCONJ", 2, "mark"), mot_c(2, "abiit", "abeo", "VERB", 3, "conj"),
+                  mot_c(3, "uenit", "venio", "VERB", 0, "root")],                   # CO-2
+    "TUM_TEMPS": [mot_c(1, "tum", "tum", "CCONJ", 2, "advmod:tmod"), mot_c(2, "abiit", "abeo", "VERB", 0, "root")],
+    "NEC_PAS_MEME": [mot_c(1, "nec", "neque", "CCONJ", 2, "advmod"), mot_c(2, "Caesar", "Caesar", "PROPN", 3, "nsubj"),
+                     mot_c(3, "uenit", "venio", "VERB", 0, "root")],                # NEG-5
+    "ET_AUSSI": [mot_c(1, "et", "et", "CCONJ", 2, "advmod"), mot_c(2, "Caesar", "Caesar", "PROPN", 3, "nsubj"),
+                 mot_c(3, "uenit", "venio", "VERB", 0, "root")],                    # FOC-2
+    "PROPE_REGIT": [mot_c(1, "prope", "prope", "ADV", 2, "case"), mot_c(2, "urbem", "urbs", "NOUN", 3, "obl:lmod"),
+                    mot_c(3, "habitat", "habito", "VERB", 0, "root")],              # PRE-4 : régit l'accusatif
+    "USQUE_REGIT": [mot_c(1, "usque", "usque", "ADV", 2, "case"), mot_c(2, "Romam", "Roma", "PROPN", 3, "obl:lmod"),
+                    mot_c(3, "uenit", "venio", "VERB", 0, "root")],                 # PRE-5
+    "UNA_CUM": [mot_c(1, "una", "una", "ADV", 3, "case"), mot_c(2, "cum", "cum", "ADP", 3, "case"),
+                mot_c(3, "fratre", "frater", "NOUN", 4, "obl"), mot_c(4, "uenit", "venio", "VERB", 0, "root")],  # FIX-3
+    "GDV_ACCORDE": [mot_c(1, "petendam", "peto", "VERB", 3, "amod", {"VerbForm": "Gdv"}),
+                    mot_c(2, "ad", "ad", "ADP", 3, "case"), mot_c(3, "pacem", "pax", "NOUN", 4, "obl"),
+                    mot_c(4, "uenit", "venio", "VERB", 0, "root")],                 # GER-2 : petendam est la tête
+    # GER-2 : le 1er mot est l'adjectif verbal, en amod du nom comme dans d'autres treebanks
+    "GDV_AD": [mot_c(1, "petendam", "peto", "VERB", 3, "amod", {"VerbForm": "Gdv"}),
+               mot_c(2, "ad", "ad", "ADP", 3, "case"), mot_c(3, "pacem", "pax", "NOUN", 4, "obl"),
+               mot_c(4, "uenerunt", "venio", "VERB", 0, "root")],                  # advcl, tête du groupe
+    "GDV_CAUSA": [mot_c(1, "petendae", "peto", "VERB", 2, "amod", {"VerbForm": "Gdv"}),
+                  mot_c(2, "pacis", "pax", "NOUN", 3, "nmod"), mot_c(3, "causa", "causa", "NOUN", 4, "obl"),
+                  mot_c(4, "uenerunt", "venio", "VERB", 0, "root")],               # acl de causa
+    "GDV_OBJET": [mot_c(1, "faciendum", "facio", "VERB", 2, "amod", {"VerbForm": "Gdv"}),
+                  mot_c(2, "pontem", "pons", "NOUN", 3, "obj"), mot_c(3, "curat", "curo", "VERB", 0, "root")],
+    "MULTUM_ADVERBE": [mot_c(1, "multum", "multus", "ADV", 2, "advmod"), mot_c(2, "ualet", "valeo", "VERB", 0, "root")],
+    "TANTUM_ADVERBE": [mot_c(1, "tantum", "tantus", "ADV", 2, "advmod"), mot_c(2, "ualet", "valeo", "VERB", 0, "root")],
 }
 
 
@@ -2070,51 +2108,57 @@ def conv_entree():
 
 
 def conv_sortie(s=""):
-    return dict(upos=Const("upos_cf" + s, UposCF), rel=Const("rel_cf" + s, RelCF))
+    return dict(upos=Const("upos_cf" + s, UposCF), rel=Const("rel_cf" + s, RelCF), lemme=Const("lem_cf" + s, LemCF),
+                tete=Const("tete_cf" + s, TeteCF))
 
 
 def regles_conv(ancienne):
     def c(e, *xs):
         return un(e["config"], CCF, xs)
 
-    def a(s, up, rel):
-        return And(s["upos"] == UCF[up], s["rel"] == RCF[rel])
+    def a(s, up, rel, lem="DONNE", tete="GARDE"):
+        return And(s["upos"] == UCF[up], s["rel"] == RCF[rel], s["lemme"] == LCF[lem], s["tete"] == TCF[tete])
 
-    return [("CO-2 (ac)", lambda e, s: Implies(c(e, "ATQUE_COORD"), a(s, "CCONJ", "cc"))),
+    return [("CO-2", lambda e, s: Implies(c(e, "ATQUE_COORD", "SED_COORD"), a(s, "CCONJ", "cc"))),
             ("CMP-1/CIR-2 (GEN-8)", lambda e, s: Implies(c(e, "ATQUE_COMPARATIF", "CUM_TEMPOREL", "QUAM_SECOND_TERME"),
                                                          a(s, "SCONJ", "mark"))),
-            ("CO-2", lambda e, s: Implies(c(e, "SED_COORD"), a(s, "CCONJ", "cc"))),
             ("LT-3 (GEN-8)", lambda e, s: Implies(c(e, "TUM_TEMPS"), a(s, "ADV", "advmod_tmod"))),
             ("NEG-5", lambda e, s: Implies(c(e, "NEC_PAS_MEME"), a(s, "CCONJ", "advmod_neg"))),
-            ("FOC-2", lambda e, s: Implies(c(e, "ET_AUSSI"), a(s, "ADV", "advmod_emph")))]
-
-
-def phrase_conv(forme, lemme, upos, rel, tete_rel="advcl"):
-    def mot(i, f, l, up, tete, r):
-        return {"id": i, "forme": f, "lemme": l, "upos": up, "feats": {}, "tete": tete, "rel": r}
-    return [mot(1, forme, lemme, upos, 2, rel), mot(2, "uenit", "venio", "VERB", 3, tete_rel),
-            mot(3, "abiit", "abeo", "VERB", 0, "root")]
+            ("FOC-2", lambda e, s: Implies(c(e, "ET_AUSSI"), a(s, "ADV", "advmod_emph"))),
+            ("PRE-4/PRE-5", lambda e, s: Implies(c(e, "PROPE_REGIT", "USQUE_REGIT"), a(s, "ADP", "case"))),
+            ("FIX-3", lambda e, s: Implies(c(e, "UNA_CUM"), a(s, "ADV", "advmod"))),
+            ("GER-2/GER-4", lambda e, s: Implies(c(e, "GDV_ACCORDE", "GDV_AD"), a(s, "VERB", "advcl", tete="MONTE"))),
+            ("GER-2/GER-4 (causa)", lambda e, s: Implies(c(e, "GDV_CAUSA"), a(s, "VERB", "acl", tete="MONTE"))),
+            ("GER-4 (argument)", lambda e, s: Implies(c(e, "GDV_OBJET"), a(s, "VERB", "xcomp", tete="MONTE"))),
+            ("DA-9/LA-3/LD-9", lambda e, s: Implies(c(e, "MULTUM_ADVERBE", "TANTUM_ADVERBE"),
+                                                    a(s, "ADV", "advmod", "FORME")))]
 
 
 def famille_conv(ancienne, n):
     import convertir
     regles = regles_conv(ancienne)
-    total = famille("CONV", conv_entree, lambda e: BoolVal(True), regles, dict(upos=UCF, rel=RCF), conv_sortie,
-                    ["upos", "rel"], lambda v: str(v["config"]), n)
+    total = famille("CONV", conv_entree, lambda e: BoolVal(True), regles,
+                    dict(upos=UCF, rel=RCF, lemme=LCF, tete=TCF), conv_sortie, ["upos", "rel", "lemme", "tete"],
+                    lambda v: str(v["config"]), n)
     fautes = []
-    for c, (forme, lemme, upos, rel) in ENTREES_CONV.items():
+    for c, phrase in PHRASES_CONV.items():
         s, e, o = Solver(), conv_entree(), conv_sortie()
         s.add(e["config"] == CCF[c], *[f(e, o) for _, f in regles])
         if s.check() != sat:
             continue
         mo = s.model()
-        attendu = (str(mo.eval(o["upos"])), str(mo.eval(o["rel"])).replace("_", ":"))
-        mots = phrase_conv(forme, lemme, upos, rel, "conj" if c.endswith("COORD") else "advcl")
+        donne = phrase[0]
+        tete_donnee = next(m for m in phrase if m["id"] == donne["tete"])["tete"] if donne["tete"] else 0
+        attendu = {"upos": str(mo.eval(o["upos"])), "rel": str(mo.eval(o["rel"])).replace("_", ":"),
+                   "lemme": donne["forme"] if str(mo.eval(o["lemme"])) == "FORME" else donne["lemme"],
+                   "tete": tete_donnee if str(mo.eval(o["tete"])) == "MONTE" else donne["tete"]}
+        mots = [dict(m) for m in phrase]
         convertir.corriger(mots)
-        obtenu = (mots[0]["upos"], mots[0]["rel"])
-        change = [i for i in (0, 1) if obtenu[i] != (upos, rel)[i]]
-        if any(obtenu[i] != attendu[i] for i in change):
-            fautes.append(f"{c} : {upos} {rel} → {' '.join(obtenu)} ; les fiches donnent {' '.join(attendu)}")
+        # un changement doit donner la valeur des fiches ; le mot laissé tel quel est signalé par le vérificateur
+        faux = [f"{k} {donne[k]} → {mots[0][k]} (fiches : {attendu[k]})" for k in ("lemme", "upos", "rel", "tete")
+                if mots[0][k] != donne[k] and mots[0][k] != attendu[k]]
+        if faux:
+            fautes.append(f"{c} : " + " ; ".join(faux))
     return total + rapport_liste("CONV, corrections de convertir.py contraires aux fiches", fautes, n)
 
 

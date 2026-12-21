@@ -15,6 +15,11 @@ sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, PARTICULES, PLURIELS_Q, QU, Q_PART, EMPHASE, u_i  # noqa: E402
 
 SOUS_TYPES = {"expl": None}
+# PRE-4 : mots tantôt préposition, tantôt adverbe ; en case, ils régissent le nom : ADP
+PREP_ADV = {"ante", "post", "contra", "circa", "circum", "prope", "iuxta", "supra", "infra", "intra", "extra", "ultra",
+            "citra", "coram", "pone", "subter", "super", "propter", "praeter", "secundum", "usque"}
+# LA-3 : neutres et ablatifs figés pris comme adverbes, sous l'entrée d'adverbe (DA-9, LD-9 pour multum)
+ADV_FIGES = {"multum", "tantum", "quantum", "multo", "tanto", "quanto"}
 
 
 def corriger(mots):
@@ -44,7 +49,11 @@ def corriger(mots):
         elif m["upos"] == "AUX":
             fixer("upos", "VERB", "COP-4")
         if r != "fixed":
-            if lem in DET and not (lem == "hic" and m["upos"] == "ADV") and not (lem == "uter" and m["upos"] == "NOUN"):
+            if lem in DET and m["upos"] == "ADV" and lem != "hic":
+                if forme in ADV_FIGES:                  # multum ADV sous multus : le lemme est l'adverbe (LA-3)
+                    fixer("lemme", forme, "LA-3")
+                    lem = forme
+            elif lem in DET and not (lem == "hic" and m["upos"] == "ADV") and not (lem == "uter" and m["upos"] == "NOUN"):
                 fixer("upos", "DET", "DET-1")
             elif lem in PRON:
                 fixer("upos", "PRON", "DET-2")
@@ -115,14 +124,14 @@ def corriger(mots):
         if m["rel"] == "det" and m["upos"] == "ADV" and lem == "iam":
             fixer("rel", "advmod:tmod", "LT-3")
         if m["rel"] == "case" and m["upos"] == "ADV":
-            if lem == "usque" and not any(e["rel"] == "case" and e is not m for e in enfants[m["tete"]]):
-                fixer("upos", "ADP", "PRE-5")
+            if lem in PREP_ADV and not any(e["rel"] == "case" and e is not m for e in enfants[m["tete"]]):
+                fixer("upos", "ADP", "PRE-5" if lem == "usque" else "PRE-4")
             else:
                 fixer("rel", "advmod", "PRE-5" if lem == "usque" else "FIX-3")
         if m["rel"] == "iobj":
             fixer("rel", "obl:arg", "OBQ-2")
-        if m["rel"] == "amod" and m["upos"] == "VERB":
-            fixer("rel", "acl", "PTC-1")
+        if m["rel"] == "amod" and m["upos"] == "VERB" and m["feats"].get("VerbForm") != "Gdv":
+            fixer("rel", "acl", "PTC-1")        # l'adjectif verbal est tête de son groupe (GER-2) : à reprendre
         if m["rel"] == "obl:agent" and m["feats"].get("Case") != "Dat" \
                 and not any(e["rel"] == "case" for e in enfants[m["id"]]):
             fixer("rel", "obl", "AG-3")
@@ -156,6 +165,27 @@ def corriger(mots):
                     e["tete"] = m["id"]
             m.setdefault("regles", []).append("NOM-5")
             h.setdefault("regles", []).append("NOM-5")
+    # GER-2 : adjectif verbal accordé (amod) -> tête de son groupe, le nom nsubj:pass. Deux cas seulement, où la
+    # relation du groupe est sûre (GER-4) : préposition ad, in, de, ob (advcl, la préposition mark, GER-3) ; génitif
+    # sous causa ou gratia (acl). Ailleurs (objet d'un verbe, GER-4) le vérificateur signale et l'annotateur reprend.
+    for g in mots:
+        n = par.get(g["tete"])
+        if not (g["rel"] == "amod" and g["upos"] == "VERB" and g["feats"].get("VerbForm") == "Gdv"
+                and n and n["upos"] in ("NOUN", "PROPN", "PRON")):
+            continue
+        prep = [e for e in enfants[n["id"]] if e["rel"] == "case" and u_i(e["lemme"]) in ("ad", "in", "de", "ob")]
+        h = par.get(n["tete"])
+        if prep and n["rel"].split(":")[0] in ("obl", "advcl"):
+            g["tete"], g["rel"] = n["tete"], "advcl"
+            prep[0]["tete"], prep[0]["rel"] = g["id"], "mark"
+            prep[0].setdefault("regles", []).append("GER-3")
+        elif h and u_i(h["lemme"]) in ("causa", "gratia") and n["rel"].split(":")[0] == "nmod" and not prep:
+            g["tete"], g["rel"] = h["id"], "acl"
+        else:
+            continue
+        n["tete"], n["rel"] = g["id"], "nsubj:pass"
+        g.setdefault("regles", []).append("GER-2")
+        n.setdefault("regles", []).append("GER-2")
 
 
 def convertir(chemin, sortie):

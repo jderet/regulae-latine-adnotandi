@@ -6253,6 +6253,11 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `cmp-02a` *hic est melior quam ille* | 4 *quam* | upos SCONJ → CCONJ | CO-2 | ✓ |
 | `cir-04` *cum uenerit, tum loquar* | 1 *cum* | upos SCONJ → CCONJ | CO-2 | ✓ |
 | `cir-04` *cum uenerit, tum loquar* | 4 *tum* | upos ADV → CCONJ | FOC-2 | ✓ |
+| `pre-04a` *ante lucem surrexit* | 1 *ante* | upos ADP → ADV | PRE-1 | ✓ |
+| `foc-01d` *tantum ualet* | 1 *tantum* | lemme tantum → tantus | DET-1 | ✓ |
+| `ger-02b` *pacis petendae causa uenerunt* | 2 *petendae* | rel acl → amod | PTC-1 |  |
+| `ger-02a` *ad pacem petendam uenerunt* | 3 *petendam* | rel advcl → amod, tete 4 → 2; #2 *pacem* rel nsubj:pass → obl, tete 3 → 4; #1 *ad* rel mark → case, tete 3 → 2 | PTC-1 | ✓ |
+| `ger-02b` *pacis petendae causa uenerunt* | 2 *petendae* | rel acl → amod, tete 3 → 1; #1 *pacis* rel nsubj:pass → nmod, tete 2 → 3 | PTC-1 | ✓ |
 | `par-02b` *Caesar igitur uenit* | 2 *igitur* | upos PART → CCONJ, rel discourse → cc | PAR-2 | ✓ |
 | `la-07` *haud scio immo quidem uidi* | 1 *haud* | upos PART → ADV | NEG-1 | ✓ |
 | `la-07` *haud scio immo quidem uidi* | 1 *haud* | rel advmod:neg → advmod | NEG-1 | ✓ |
