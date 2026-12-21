@@ -4182,7 +4182,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### SUP-5
 
-[SUP-5](phaenomena/supinum.md#rule): A form in *-u* or *-um* that has a determiner, an adjective or a preposition, or a noun function (subject, object of a verb that is not a verb of motion, complement of a noun), is the fourth-declension verbal noun: `NOUN` under its own lemma.
+[SUP-5](phaenomena/supinum.md#rule): A form in *-um* or *-u* is a supine only in the uses of SUP-2 (*-um* after a verb of motion) and SUP-3 (*-u* with an expression of evaluation).
 
 - `sup-05` *maior natu est*
     - *natu* : `NOUN`, lemma *natus*

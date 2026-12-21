@@ -4180,7 +4180,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### SUP-5
 
-[SUP-5](phaenomena/supinum.md#regle) : Une forme en *-u* ou *-um* qui a un déterminant, un adjectif, une préposition, ou une fonction de nom (sujet, objet d'un verbe qui n'est pas de mouvement, complément du nom) est le nom verbal de la quatrième déclinaison, `NOUN` sous son propre lemme : *auditu* dans *auditu percipere*, *maior natu*, *in conspectum*, *intellectu* « par l'intelligence ».
+[SUP-5](phaenomena/supinum.md#regle) : Une forme en *-um* ou en *-u* n'est un supin que dans les emplois de SUP-2 (*-um* après un verbe de mouvement) et de SUP-3 (*-u* auprès d'une expression d'évaluation).
 
 - `sup-05` *maior natu est*
     - *natu* : `NOUN`, lemme *natus*

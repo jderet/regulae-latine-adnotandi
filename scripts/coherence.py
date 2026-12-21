@@ -41,7 +41,7 @@ linguistiques des lexèmes (interrogatif, relatif, opposition quid / quod) sont 
 
 --ancienne encode le texte des fiches avant les corrections du 15 décembre 2026 (commit 2ae8497 pour DET et
 COP, fa9842a pour ptc, dat et par), du 20 décembre 2026 (prop, cmp, adv, neg, ell, num, ag, usus) et du 21 décembre 2026 (fix,
-punct, pos, foc, sup), lu à la lettre (acc, mots, pred et intj n'ont pas changé) : le solveur y retrouve les contradictions qui ont
+punct, pos, foc, sup, cat), lu à la lettre (acc, mots, pred et intj n'ont pas changé) : le solveur y retrouve les contradictions qui ont
 motivé les corrections. Code de sortie :
 1 si la norme actuelle présente une contradiction, un trou ou un désaccord. La priorité de GEN-1 est
 appliquée : l'ablatif absolu et le substantivé ont leur règle propre.
@@ -1922,6 +1922,54 @@ def regles_sup(ancienne):
     return [("SUP-2", r_sup2), ("SUP-3", r_sup3), ("SUP-5", r_sup5)]
 
 
+# ============================================================================================ CAT
+# GEN-8 : « En règle générale, la catégorie dépend du lemme, et non de l'emploi. Les fiches nomment elles-mêmes les
+# mots dont la catégorie suit l'emploi » (PRE-4, DET-3, INT-4, PAR-2, COR-5, PTC-5). Pour chaque mot qui n'a
+# qu'une entrée au Vocabularium, la catégorie que chaque fiche donne à chaque emploi ; GEN-8 exige une seule
+# catégorie, sauf pour les mots qu'il nomme.
+UposCat, UCT = enum("UposCat", ["ADV", "CCONJ", "SCONJ", "ADP", "PART", "VERB"])
+CATEGORIES = {   # mot : [(emploi, catégorie, règle)]
+    "et": [("coordonnant", "CCONJ", "CO-2"), ("« aussi, même »", "ADV", "FOC-2")],
+    "uel": [("coordonnant", "CCONJ", "CO-2"), ("« même »", "ADV", "FOC-2")],
+    "tum": [("adverbe de temps", "ADV", "LT-3"), ("cum… tum", "CCONJ", "CO-6")],
+    "cum": [("+ verbe fini", "SCONJ", "CIR-2"), ("cum… tum", "CCONJ", "CO-6")],   # cum conjonction (cum
+    # préposition a son entrée)
+    "ut": [("subordonnant", "SCONJ", "UT-1/CIR-2"), ("exclamatif", "ADV", "INT-9")],
+    "modo": [("« seulement »", "ADV", "FOC-2"), ("« pourvu que »", "SCONJ", "FOC-4")],
+    "atque": [("coordonnant", "CCONJ", "CO-2"), ("après alius, idem…", "SCONJ", "CMP-1")],
+    "licet": [("impersonnel", "VERB", "IMP-1"), ("« bien que »", "SCONJ", "CIR-2")],
+    "uero": [("connecteur", "PART", "PAR-2"), ("« vraiment »", "ADV", "PAR-2")],
+    "ergo": [("connecteur", "PART", "PAR-2"), ("+ génitif", "ADP", "PAR-2")],
+    "quam": [("second terme", "SCONJ", "CMP-1"), ("+ superlatif", "ADV", "CMP-7")],
+    "ante": [("+ accusatif", "ADP", "PRE-4"), ("« auparavant »", "ADV", "PRE-4")],
+    "neque": [("coordonnant", "CCONJ", "NEG-5"), ("« pas même »", "CCONJ", "NEG-5")],
+    "etiam": [("« aussi »", "ADV", "FOC-2"), ("après un coordonnant", "ADV", "PAR-7")],
+}
+CAT_NOMMES_GEN8 = ["uero", "ergo", "quam", "ante"]          # PAR-2, COR-5, PRE-4
+# depuis le 21 décembre : GEN-8 nomme aussi les coordonnants et subordonnants à plusieurs emplois
+CAT_NOMMES_CORRIGE = ["et", "uel", "tum", "cum", "ut", "modo", "atque", "licet"]
+
+
+def famille_cat(ancienne, n):
+    nommes = CAT_NOMMES_GEN8 + ([] if ancienne else CAT_NOMMES_CORRIGE)
+    trouves = []
+    for mot, emplois in CATEGORIES.items():
+        s = Solver()
+        s.set(unsat_core=True)
+        cat = Const(f"cat_{mot}", UposCat)               # la catégorie du lemme, si GEN-8 s'applique
+        xs = [Const(f"cat_{mot}_{i}", UposCat) for i in range(len(emplois))]
+        for x, (emploi, upos, regle) in zip(xs, emplois):
+            s.assert_and_track(x == UCT[upos], Bool(f"{regle} ({emploi})"))
+        if mot not in nommes:
+            s.assert_and_track(And(*[x == cat for x in xs]), Bool("GEN-8"))
+        if s.check() == unsat:
+            trouves.append((mot, sorted(str(x) for x in s.unsat_core())))
+    print(f"\nCAT, contradictions : {len(trouves)} mot(s)")
+    for mot, noyau in trouves:
+        print(f"  - {mot} : {' + '.join(noyau)}")
+    return len(trouves)
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -2257,7 +2305,8 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "punct": "rattachement de la ponctuation (EX-6)",
             "pos": "génitif de is, ille, hic auprès d'un nom (POS-1, POS-3, NOM-1)",
             "foc": "place des particules d'emphase (FOC-1, FOC-3, FOC-5)",
-            "sup": "supin ou nom verbal en -um / -u (SUP-2, SUP-3, SUP-5)"}
+            "sup": "supin ou nom verbal en -um / -u (SUP-2, SUP-3, SUP-5)",
+            "cat": "une catégorie par lemme (GEN-8)"}
 
 
 def main():
@@ -2270,12 +2319,13 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
                       "usus": famille_usus, "fix": famille_fix, "punct": famille_punct,
-                      "pos": famille_pos, "foc": famille_foc, "sup": famille_sup}[f](ancienne, n)
+                      "pos": famille_pos, "foc": famille_foc, "sup": famille_sup,
+                      "cat": famille_cat}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

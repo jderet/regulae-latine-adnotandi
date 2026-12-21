@@ -30,7 +30,7 @@ EXERCITIA.regles = {
  },
  "GEN-8": {
   "f": "Principes de décision",
-  "t": "Catégorie et lemme. Les listes fermées des fiches décident d'abord (DET-1, LEM-5). À défaut, on suit l'entrée du Vocabularium qui correspond au sens du passage (LEM-1, SUB-1). En règle générale, la catégorie dépend du lemme, et non de l'emploi. Les fiches nomment elles-mêmes les mots dont la catégorie suit l'emploi : les mots tantôt préposition, tantôt adverbe (PRE-4), l'interrogatif, les indéfinis en *qu-* et le relatif (DET-3), *an* (INT-4), *uero* et *ergo* (PAR-2), *tam* et *quam* (COR-5) et les participes lexicalisés (PTC-5)."
+  "t": "Catégorie et lemme. Les listes fermées des fiches décident d'abord (DET-1, LEM-5). À défaut, on suit l'entrée du Vocabularium qui correspond au sens du passage (LEM-1, SUB-1). En règle générale, la catégorie dépend du lemme, et non de l'emploi. Les fiches nomment elles-mêmes les mots dont la catégorie suit l'emploi : les mots tantôt préposition, tantôt adverbe (PRE-4), l'interrogatif, les indéfinis en *qu-* et le relatif (DET-3), *an* (INT-4), *uero* et *ergo* (PAR-2), *tam* et *quam* (COR-5), les participes lexicalisés (PTC-5), et les coordonnants et subordonnants à plusieurs emplois : *et* et *uel* « aussi, même » `ADV` (FOC-2), *cum* et *tum* `CCONJ` dans *cum… tum* (CO-6), *ut* exclamatif `ADV` (INT-9), *modo* « pourvu que » `SCONJ` (FOC-4), *atque* `SCONJ` après un mot d'identité ou de différence (CMP-1) et *licet* « bien que » `SCONJ` (CIR-2)."
  },
  "GEN-9": {
   "f": "Principes de décision",
