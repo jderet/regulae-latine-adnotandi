@@ -62,7 +62,7 @@ UD gives `nmod` to every nominal dependent of a noun, and `appos` to the second 
     - partitive apposition of measure nouns (§ 11.88);
     - clausal apposition (§ 11.90), hence NOM-7.
 - The order *urbs Roma* is by far the more common (over 150 to 1, § 11.81), but the order is free. So that the rule does not depend on meaning, NOM-3 always takes the first noun as head, as UD requires.
-- Adnominal arguments of verbal nouns (*amor patriae*, *amor in patriam*) are described in § 11.70–11.74. The ambiguity between secondary predicate and apposition is discussed in § 21.19.
+- Adnominal arguments of verbal nouns (*amor patriae*, *amor in patriam*) are described in § 11.70–11.74. The ambiguity between secondary predicate and apposition is discussed in § 21.21.
 - UD defines `appos` as a noun that immediately follows another noun and defines or modifies it. The relation always goes from left to right. `nmod` covers every other nominal dependent of a noun.
 - All six treebanks annotate the adnominal genitive as `nmod` (CIRCSE 1,044 out of 1,048, ITTB 15,895 out of 16,439).
 - For Pinkster, *partim* "partly" shares some features of the noun *pars*: it can take a partitive genitive and trigger plural agreement (I, § 13.38: *eorum partim … voluerunt*); hence NOM-8. The treebanks make it `ADV` `advmod` (ITTB 14 times, PROIEL 11).

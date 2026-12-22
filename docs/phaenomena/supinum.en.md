@@ -27,8 +27,8 @@
 **Grounds.**
 
 - Pinkster (I, § 3.21) describes the two supines as old nominal forms that no longer have nominal properties: they take neither determiners nor adjectives. He notes that a form in *-u* can be confused with the ablative of a verbal noun of respect. Hence SUP-1, SUP-5 and test 1.
-- The supine in *-um* is a satellite purpose clause with its own arguments. It is not a direction complement: *questum* co-occurs with *huc* and *ad uicinam* (II, § 16.111). Hence SUP-2 and test 2.
-- The supine in *-u*, almost restricted to adjectives, is a satellite of respect (§ 16.110–16.113). Hence SUP-3.
+- The supine in *-um* is a satellite purpose clause with its own arguments. It is not a direction complement: *questum* co-occurs with *huc* and *ad uicinam* (II, § 16.112). Hence SUP-2 and test 2.
+- The supine in *-u*, almost restricted to adjectives, is a satellite of respect (§ 16.113). Hence SUP-3.
 - *captum iri* stands in for the future passive infinitive. Historically it is *iri*, the impersonal passive infinitive of *eo*, with a supine of purpose (I, § 3.21; II, § 7.72). Hence SUP-4.
 
 **Compared with adnotationes-latinae.** That standard gives the supine the verb's lemma and mood code `u`. It makes every verb other than *sum* a `VERB`, which SUP-4 respects for *iri*. This page does not depart from it.

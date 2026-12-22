@@ -118,3 +118,9 @@ nam nam PART 4 discourse @PAR-6
 et et ADV 3 advmod:emph @PAR-6 @FOC-2:U
 Caesar Caesar PROPN 4 nsubj
 uenit venio VERB 0 root
+
+§ voc-04c VOC-4 OBQ-3
+# note = ecce tibi + nominatif : le nom racine, tibi datif éthique obl (Cic. Att. 2.15.3 ; II, § 22.51)
+ecce ecce INTJ 3 discourse @VOC-4
+tibi tu PRON 3 obl Case=Dat @VOC-4 @OBQ-3
+Sebosus Sebosus PROPN 0 root @VOC-4

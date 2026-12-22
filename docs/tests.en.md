@@ -17,7 +17,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Coordination with *-que*](#coordination-with-que) | 10 | 28 | 50 |
 | [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
 | [Verb ellipsis](#verb-ellipsis) | 5 | 13 | 24 |
-| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 7 | 26 | 26 |
+| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 7 | 27 | 27 |
 | [Participles](#participles) | 5 | 11 | 16 |
 | [Relative clauses](#relative-clauses) | 5 | 21 | 33 |
 | [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 4 | 14 | 19 |
@@ -37,7 +37,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Particles and connectives](#particles-and-connectives) | 7 | 23 | 35 |
 | [Prepositions](#prepositions) | 8 | 31 | 39 |
 | [The noun phrase](#the-noun-phrase) | 8 | 24 | 29 |
-| [Vocatives and interjections](#vocatives-and-interjections) | 6 | 16 | 21 |
+| [Vocatives and interjections](#vocatives-and-interjections) | 6 | 17 | 24 |
 | [Numbers](#numbers) | 7 | 16 | 23 |
 | [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 25 | 32 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **396** | **821** | **1605** |
+| **Total** | **396** | **822** | **1609** |
 
-Sentences count the 816 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 817 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -1125,6 +1125,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `obq-03b` *mihi domus Romae est*
     - *mihi* : head *Romae*, `obl`
     - *datif de possession avec un lieu : le lieu est prédicat, le datif obl*
+- `voc-04c` *ecce tibi Sebosus*
+    - *tibi* : head *Sebosus*, `obl`
+    - *ecce tibi + nominatif : le nom racine, tibi datif éthique obl (Cic. Att. 2.15.3 ; II, § 22.51)*
 
 #### OBQ-4
 
@@ -3356,7 +3359,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### VOC-4
 
-[VOC-4](phaenomena/uocatiuus.md#rule): *ecce* and *en* + nominative or accusative (*ecce homo*, *en Priamus*, *ecce tibi*) form a verbless sentence ([SV-1](phaenomena/sine-verbo.md#rule)).
+[VOC-4](phaenomena/uocatiuus.md#rule): *ecce* and *en* + nominative or accusative (*ecce homo*, *en Priamus*, *ecce me*) form a verbless sentence ([SV-1](phaenomena/sine-verbo.md#rule)).
 
 - `sv-03b` *me miserum*
     - *me* : root
@@ -3365,6 +3368,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *ecce* : head *homo*, `discourse`, `INTJ`
     - *homo* : root
     - *ecce + nominatif : phrase sans verbe, le nom racine, ecce discourse*
+- `voc-04c` *ecce tibi Sebosus*
+    - *ecce* : head *Sebosus*, `discourse`
+    - *tibi* : head *Sebosus*, `obl`
+    - *Sebosus* : root
+    - *ecce tibi + nominatif : le nom racine, tibi datif éthique obl (Cic. Att. 2.15.3 ; II, § 22.51)*
 
 #### VOC-5
 

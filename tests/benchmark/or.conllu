@@ -6901,3 +6901,11 @@
 2	et	et	ADV	_	_	3	advmod:emph	_	Proba=PAR-6,FOC-2:U
 3	Caesar	Caesar	PROPN	_	_	4	nsubj	_	_
 4	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = voc-04c
+# text = ecce tibi Sebosus
+# regles = VOC-4, OBQ-3
+# note = ecce tibi + nominatif : le nom racine, tibi datif éthique obl (Cic. Att. 2.15.3 ; II, § 22.51)
+1	ecce	ecce	INTJ	_	_	3	discourse	_	Proba=VOC-4
+2	tibi	tu	PRON	_	Case=Dat	3	obl	_	Proba=VOC-4,OBQ-3
+3	Sebosus	Sebosus	PROPN	_	_	0	root	_	Proba=VOC-4

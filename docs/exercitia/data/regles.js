@@ -734,7 +734,7 @@ EXERCITIA.regles = {
  },
  "VOC-4": {
   "f": "Vocatif et interjections",
-  "t": "*ecce* et *en* + nominatif ou accusatif (*ecce homo*, *en Priamus*, *ecce tibi*) : la phrase est une phrase sans verbe (SV-1). Le nom est la racine, et *ecce* en dépend en `discourse`. L'accusatif d'exclamation (*me miserum !*) est la racine, de même."
+  "t": "*ecce* et *en* + nominatif ou accusatif (*ecce homo*, *en Priamus*, *ecce me*) : la phrase est une phrase sans verbe (SV-1). Le nom est la racine, et *ecce* en dépend en `discourse`. Dans *ecce tibi Sebosus !*, *tibi* n'est pas ce que montre *ecce*, mais un datif éthique : il est `obl` du nom, ou du verbe s'il y en a un (OBQ-3). L'accusatif d'exclamation (*me miserum !*) est la racine, de même."
  },
  "VOC-5": {
   "f": "Vocatif et interjections",

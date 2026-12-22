@@ -15,7 +15,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Coordination par *-que*](#coordination-par-que) | 10 | 28 | 50 |
 | [Proposition sans verbe](#proposition-sans-verbe) | 3 | 8 | 13 |
 | [Ellipse du verbe](#ellipse-du-verbe) | 5 | 13 | 24 |
-| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 7 | 26 | 26 |
+| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 7 | 27 | 27 |
 | [Participe](#participe) | 5 | 11 | 16 |
 | [Proposition relative](#proposition-relative) | 5 | 21 | 33 |
 | [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 4 | 14 | 19 |
@@ -35,7 +35,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Particules et connecteurs](#particules-et-connecteurs) | 7 | 23 | 35 |
 | [Prépositions](#prepositions) | 8 | 31 | 39 |
 | [Groupe nominal](#groupe-nominal) | 8 | 24 | 29 |
-| [Vocatif et interjections](#vocatif-et-interjections) | 6 | 16 | 21 |
+| [Vocatif et interjections](#vocatif-et-interjections) | 6 | 17 | 24 |
 | [Nombres](#nombres) | 7 | 16 | 23 |
 | [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 15 | 25 |
 | [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 25 | 32 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **396** | **821** | **1605** |
+| **Total** | **396** | **822** | **1609** |
 
-Les phrases comptent les 816 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 817 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -1123,6 +1123,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `obq-03b` *mihi domus Romae est*
     - *mihi* : tête *Romae*, `obl`
     - *datif de possession avec un lieu : le lieu est prédicat, le datif obl*
+- `voc-04c` *ecce tibi Sebosus*
+    - *tibi* : tête *Sebosus*, `obl`
+    - *ecce tibi + nominatif : le nom racine, tibi datif éthique obl (Cic. Att. 2.15.3 ; II, § 22.51)*
 
 #### OBQ-4
 
@@ -3354,7 +3357,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### VOC-4
 
-[VOC-4](phaenomena/uocatiuus.md#regle) : *ecce* et *en* + nominatif ou accusatif (*ecce homo*, *en Priamus*, *ecce tibi*) : la phrase est une phrase sans verbe ([SV-1](phaenomena/sine-verbo.md#regle)).
+[VOC-4](phaenomena/uocatiuus.md#regle) : *ecce* et *en* + nominatif ou accusatif (*ecce homo*, *en Priamus*, *ecce me*) : la phrase est une phrase sans verbe ([SV-1](phaenomena/sine-verbo.md#regle)).
 
 - `sv-03b` *me miserum*
     - *me* : racine
@@ -3363,6 +3366,11 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *ecce* : tête *homo*, `discourse`, `INTJ`
     - *homo* : racine
     - *ecce + nominatif : phrase sans verbe, le nom racine, ecce discourse*
+- `voc-04c` *ecce tibi Sebosus*
+    - *ecce* : tête *Sebosus*, `discourse`
+    - *tibi* : tête *Sebosus*, `obl`
+    - *Sebosus* : racine
+    - *ecce tibi + nominatif : le nom racine, tibi datif éthique obl (Cic. Att. 2.15.3 ; II, § 22.51)*
 
 #### VOC-5
 

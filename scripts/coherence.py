@@ -3200,6 +3200,48 @@ def regles_lia(ancienne):
             ("Pinkster II § 16.38", r_pinkster), ("QQ-4", r_qq4), ("PAR-6", r_par6), ("FOC-1", r_foc)]
 
 
+# ============================================================================================ MAR
+# Règles des marges, croisées avec les règles générales qui nomment les mêmes mots : interjection et datif, tmèse,
+# prépositions coordonnées, réfléchi, partim, quasi, quamquam en tête de phrase. La sortie est la relation du mot.
+CtxM_N, CM_N = enum("CtxM_N", ["TIBI_DANS_ECCE_TIBI_SEBOSVS", "VICTIS_DANS_VAE_VICTIS", "ME_DANS_ME_MISERVM",
+                               "CIRCVM_DANS_DARE_BRACCHIA_CIRCVM", "POST_DANS_ANTE_ET_POST_BRVMAM", "SIBI_EXIGE",
+                               "SIBI_LIBRE", "SE_DANS_DICIT_SE_VENTVRVM", "PARTIM_SEVL", "PARTIM_AVEC_GENITIF",
+                               "QVASI_DECEM", "QVASI_COMPARATIF", "QVAMQVAM_EN_TETE", "NON_DANS_NEMO_NON",
+                               "NOLI_INFINITIF", "CAVE_FACIAS"])
+AnM_N, AM_N = enum("AnM_N", ["root", "obl", "obl_arg", "obj", "nsubj", "advmod", "advmod_lmod", "advmod_neg", "case",
+                             "conj", "mark", "xcomp", "ccomp"])
+
+
+def mar_entree():
+    return dict(ctx=Const("ctx_mar", CtxM_N))
+
+
+def mar_sortie(s=""):
+    return dict(rel=Const("rel_mar" + s, AnM_N))
+
+
+def regles_mar(ancienne):
+    def regle(*paires):
+        return lambda e, s: And([Implies(e["ctx"] == CM_N[c], s["rel"] == AM_N[r]) for c, r in paires])
+
+    ecce = [("TIBI_DANS_ECCE_TIBI_SEBOSVS", "root" if ancienne else "obl")]     # « ecce tibi : le nom est la racine »
+    return [("VOC-4", regle(*ecce, ("ME_DANS_ME_MISERVM", "root"))),
+            ("OBQ-3", regle(("TIBI_DANS_ECCE_TIBI_SEBOSVS", "obl"), ("SIBI_LIBRE", "obl"))),
+            ("VOC-5", regle(("VICTIS_DANS_VAE_VICTIS", "obl"))), ("SV-3", regle(("ME_DANS_ME_MISERVM", "root"))),
+            ("ORD-4", regle(("CIRCVM_DANS_DARE_BRACCHIA_CIRCVM", "advmod"))),
+            ("PRE-8", regle(("POST_DANS_ANTE_ET_POST_BRVMAM", "conj"))),
+            ("CO-1", regle(("POST_DANS_ANTE_ET_POST_BRVMAM", "conj"))),
+            ("OBQ-1", regle(("SIBI_EXIGE", "obl_arg"))),
+            ("IMP-7", regle(("SIBI_EXIGE", "obl_arg"), ("SE_DANS_DICIT_SE_VENTVRVM", "nsubj"))),
+            ("ACI-1", regle(("SE_DANS_DICIT_SE_VENTVRVM", "nsubj"))),
+            ("NOM-8", regle(("PARTIM_SEVL", "advmod"), ("PARTIM_AVEC_GENITIF", "nsubj"))),
+            ("NOM-2", regle(("PARTIM_AVEC_GENITIF", "nsubj"))), ("COR-9", regle(("QVASI_DECEM", "advmod"))),
+            ("COR-1", regle(("QVASI_COMPARATIF", "mark"))), ("CIR-7", regle(("QVAMQVAM_EN_TETE", "mark"))),
+            ("NEG-1/8", regle(("NON_DANS_NEMO_NON", "advmod_neg"))),
+            ("NEG-9", regle(("NOLI_INFINITIF", "xcomp"), ("CAVE_FACIAS", "ccomp"))),
+            ("MOD-3", regle(("CAVE_FACIAS", "ccomp"))), ("ACI-2", regle(("NOLI_INFINITIF", "xcomp")))]
+
+
 # familles du 22 décembre 2026 : nom, entrée, domaine, règles, sorties, clés non déterminées à signaler
 def famille_simple(nom, entree, domaine, regles, sorte, sortie, cle):
     def f(ancienne, n):
@@ -3215,6 +3257,7 @@ famille_met = famille_simple("MET", met_entree, lambda e: BoolVal(True), regles_
 famille_qui = famille_simple("QUIN", qui_entree, lambda e: BoolVal(True), regles_qui, RQ_N, qui_sortie, "rel")
 famille_gdv = famille_simple("GDV", gdv_entree, lambda e: BoolVal(True), regles_gdv, KV_N, gdv_sortie, "analyse")
 famille_lia = famille_simple("LIA", lia_entree, lambda e: BoolVal(True), regles_lia, AL_N, lia_sortie, "analyse")
+famille_mar = famille_simple("MAR", mar_entree, lambda e: BoolVal(True), regles_mar, AM_N, mar_sortie, "rel")
 famille_jux = famille_simple("JUX", jux_entree, jux_domaine, regles_jux, RJ_N, jux_sortie, "rel")
 
 
@@ -3248,6 +3291,7 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "jux": "termes juxtaposés ou coordonnés (CO-1/2/5/7/8, NOM-3, PAR-5, EX-4, VOC-2)",
             "gdv": "adjectif verbal accordé : dominant, épithète, prédicatif, argument (GER-2/4/6, FIX-3, PRD-1)",
             "lia": "relatif de liaison, quod attinet, nam et (REL-4, EX-2/7, CO-5, QQ-4, PAR-6, FOC-1)",
+            "mar": "marges (VOC-4/5, SV-3, ORD-4, PRE-8, IMP-7, NOM-8, COR-9, CIR-7, NEG-8/9)",
             "exemples": "phrases analysées de l'or et des exercices contre les listes et les règles"}
 
 
@@ -3261,7 +3305,7 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples", "mes", "rc", "reg", "met", "quin", "jux", "gdv", "lia"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples", "mes", "rc", "reg", "met", "quin", "jux", "gdv", "lia", "mar"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
@@ -3271,7 +3315,7 @@ def main():
                       "conv": famille_conv, "listes": famille_listes, "or": famille_or, "exemples": famille_exemples,
                       "mes": famille_mes, "rc": famille_rc, "reg": famille_reg, "met": famille_met,
                       "quin": famille_qui, "jux": famille_jux, "gdv": famille_gdv,
-                      "lia": famille_lia}[f](ancienne, n)
+                      "lia": famille_lia, "mar": famille_mar}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

@@ -814,3 +814,4 @@ ger-06b	uirum laudandum uidi
 ger-06c	res publica mihi traditur sustinenda
 rel-04b	Caesar uenit; quem uidi.
 par-06c	nam et Caesar uenit
+voc-04c	ecce tibi Sebosus

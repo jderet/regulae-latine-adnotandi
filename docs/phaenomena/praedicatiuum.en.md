@@ -21,7 +21,7 @@
 **Grounds.**
 
 - Pinkster (II, ch. 21) defines the secondary predicate as an optional constituent that agrees with an argument without being its attribute. It holds at the time of the main verb (§ 21.1: *maesti… se receperunt*, *quos omnes vicit*, *quaestorem consul ornaram*).
-- He distinguishes it from the adverb (§ 21.20) and from apposition (§ 21.19).
+- He distinguishes it from the adverb (§ 21.20) and from apposition (§ 21.21).
 - For Pinkster, no relation of meaning links the secondary predicate to the verb. The standard still attaches it to the verb, for two reasons:
     - UD has no double attachment in the basic tree;
     - the verb is the only head that gives the same tree whether the noun is expressed or not.

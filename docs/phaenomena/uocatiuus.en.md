@@ -24,7 +24,7 @@ The treebanks agree on the vocative. They diverge on:
 
     An interjection depends as `discourse` on the predicate of the sentence it precedes or interrupts. *o* and *pro* before an address or an exclamation (*o nouercales manus*, *pro di immortales*, *o fortunatos*) depend on the following noun. On its own, an interjection is the root.
 
-    **VOC-4.** *ecce* and *en* + nominative or accusative (*ecce homo*, *en Priamus*, *ecce tibi*) form a verbless sentence ([SV-1](sine-verbo.md#rule)). The noun is the root, and *ecce* depends on it as `discourse`. The accusative of exclamation (*me miserum!*) is likewise the root.
+    **VOC-4.** *ecce* and *en* + nominative or accusative (*ecce homo*, *en Priamus*, *ecce me*) form a verbless sentence ([SV-1](sine-verbo.md#rule)). The noun is the root, and *ecce* depends on it as `discourse`. In *ecce tibi Sebosus!*, *tibi* is not what *ecce* points at but an ethical dative: it is `obl` of the noun, or of the verb if there is one ([OBQ-3](obliqui.md#rule)). The accusative of exclamation (*me miserum!*) is likewise the root.
 
     **VOC-5.** *uae*, *ei*, *heu* + dative (*uae uictis*, *ei mihi*): the interjection is the root, and the dative depends on it as `obl`. If the sentence has a verb, the interjection stays `discourse` of the verb and the dative is `obl` of the verb.
 
@@ -49,7 +49,7 @@ The treebanks agree on the vocative. They diverge on:
 - *o* is one of them, not an emphatic adverb. With *heus*, *eho* and *st* it is the commonest summons, the only one attested in every period, and it "is combined with a form of address" (§ 22.50). In its expressive use it "is usually the first word of the sequence to which it belongs" (§ 22.52). Before a complex address it "can be taken as a signal of the address function" (§ 22.53). Hence its attachment to the following noun. Pinkster also notes that the exclamatory accusative (*heu me miserum*, *o fortunatos*) is not governed by the interjection, since it occurs without it (§ 22.48): *o* depends on the noun, not the reverse. Nothing in Pinkster aligns *o* with emphatic particles such as *quidem* or *uero*, and it fails the PAR-7 criterion: a particle never forms a sentence alone, whereas *o* can (*oh! oh! oh!*, Pl. *Capt.* 200).
 - Pinkster distinguishes three kinds of interjection:
     - summonses (*o*, *heus*, *eho*, § 22.50);
-    - introductory interjections (*ecce*, *en*, *em*, § 22.51);
+    - introductory interjections (*ecce*, *en*, *em*, § 22.51); the dative *tibi* or *uobis* added to *ecce* is an ethical dative (§ 22.51, ex. h);
     - expressive interjections (*heu*, *eheu*, § 22.52).
 
     *o* is one of them, not an adverb of emphasis.
