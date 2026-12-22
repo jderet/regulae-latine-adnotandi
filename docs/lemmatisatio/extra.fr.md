@@ -11,7 +11,7 @@
 
     **LE-4. Abréviations des manuscrits.** Les éditions diplomatiques (LLCT) : *dni* ⇒ *dominus*, *scs* ⇒ *sanctus*, *eps* ⇒ *episcopus*, *xps*, *xpc* ⇒ *Christus*, *ihs* ⇒ *Iesus*, `Abbr=Yes`.
 
-    **LE-5. Latin tardif et médiéval : formes nouvelles de mots classiques.** Une forme fléchie nouvelle d'un mot classique garde le lemme classique : *quicquid*, *nichil*, *michi* ⇒ LG ; *suprascriptus* « susdit » ⇒ *suprascribo*, `VERB` (LD-4, test 1 : le Vocabularium n'a que le verbe) ; *ipsus* ⇒ *ipse* ; métaplasmes de genre (*fructa*, *mare* m.) ⇒ lemme classique ; confusions de cas ⇒ lemme du mot (*de terra*, *de terram* ⇒ *terra*).
+    **LE-5. Latin tardif et médiéval : formes nouvelles de mots classiques.** Une forme fléchie nouvelle d'un mot classique garde le lemme classique : *quicquid*, *nichil*, *michi* ⇒ LG ; *suprascriptus* « susdit » ⇒ *suprascribo*, `VERB` (LD-4, test 4 : le Vocabularium n'a que le verbe) ; *ipsus* ⇒ *ipse* ; métaplasmes de genre (*fructa*, *mare* m.) ⇒ lemme classique ; confusions de cas ⇒ lemme du mot (*de terra*, *de terram* ⇒ *terra*).
 
     **LE-6. Mots nouveaux.** Un mot médiéval ou scolastique absent du Vocabularium (*petia*, *scabinus*, *curtis*, *intelligibilis*, *causo*, *sensitivus*, *quidditas*, *haecceitas*) : forme de citation reconstruite selon LX-8, graphie normalisée par LG-2 (v/j), sans `Lemme=`. S'il est attesté par le Du Cange (*petia*, *curtis*, *intelligibilis*, *causo*, *quidditas*), il porte `DuCange=` et pas de `Doute=` (LE-7, qui suit l'ordre de LX-2) ; sinon (*scabinus*, *sensitivus*, *haecceitas*), `Doute=lemme_hors_vocabularium`.
 

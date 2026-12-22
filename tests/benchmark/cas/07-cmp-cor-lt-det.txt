@@ -53,7 +53,7 @@ est sum AUX 2 cop
 § cmp-05a CMP-5
 # note = avec magis : le terme se rattache au mot que magis modifie
 Marcus Marcus PROPN 3 nsubj
-magis magnopere ADV 3 advmod @LA-4:L @LEM-4:L
+magis magis ADV 3 advmod @LA-4:L @LEM-4:L
 idoneus idoneus ADJ 0 root
 est sum AUX 3 cop
 quam quam SCONJ 6 mark

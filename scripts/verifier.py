@@ -28,7 +28,9 @@ DET = {"hic", "ille", "iste", "ipse", "idem", "is", "omnis", "totus", "cunctus",
        "multus", "paucus", "tantus", "talis", "quantus", "qualis", "tot", "quot", "meus", "tuus", "suus",
        "noster", "uester", "nonnullus", "plerusque", "ambo", "alteruter", "uterlibet", "uteruis",
        "uniuersus", "totidem", "aliquot", "complures", "qualiscumque", "quantuscumque", "quotcumque", "quotquot",
-       "utercumque"}
+       "utercumque", "alteruterque", "quantuluscumque", "quantuslibet", "quantusuis", "quotuscumque", "aliquantus",
+       "aliquantulus", "tantulus", "tantusdem", "quantulus", "quotus", "eiusmodi", "huiusmodi", "istiusmodi",
+       "illiusmodi", "cuiusmodi", "cuicuimodi"}
 PRON = {"ego", "tu", "nos", "uos", "sui", "nihil", "nonnihil"}
 # DET-3 : un mot, un lemme ; PRON seul, DET avec un nom
 QU = {"qui", "quis", "aliquis", "quispiam", "quidam", "quisque", "unusquisque", "quilibet", "quiuis", "ecquis",
@@ -91,7 +93,7 @@ USUS_MENS = {"multus", "paulus", "tantus", "quantus", "aliquantus", "nihilum", "
 USUS_MENS_ADV = {"multo", "paulo", "tanto", "quanto", "aliquanto", "nihilo"}
 # CMP-6 : ablatif de mesure, forme : (lemme, catégorie)
 MESURE = {"multo": ("multus", "DET"), "tanto": ("tantus", "DET"), "quanto": ("quantus", "DET"),
-          "paulo": ("paulus", "ADJ"), "aliquanto": ("aliquantus", "ADJ"), "nimio": ("nimius", "ADJ"),
+          "paulo": ("paulus", "ADJ"), "aliquanto": ("aliquantus", "DET"), "nimio": ("nimius", "ADJ"),
           "nihilo": ("nihilum", "NOUN")}
 ACHAT = {"emo", "uendo", "ueneo", "loco", "conduco"}      # OBQ-5 : le prix y est un satellite
 USUS_EMOTION = {"misereor", "miseret", "miseresco", "piget", "pudet", "paenitet", "taedet"}

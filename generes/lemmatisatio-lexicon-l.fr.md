@@ -114,7 +114,7 @@
 | **lapidosus** | ADJ | `L039287` | 2 |  |  | lapidosus 2 |  |  |  |
 | **lapillus** | NOUN | `L039291` | 2 |  | lapillus 2 |  |  |  |  |
 | **lapis** | NOUN | `L039293` | 150 | lapis 2 | lapis 9 | lapis 76 | lapis 61 |  | lapis 2 |
-| **Lapithae** | PROPN | `L039296` | 1 | lapithae 1 |  |  |  |  |  |
+| **Lapitha** | PROPN | `L039296` | 1 | lapithae 1 |  |  |  |  |  |
 | **Lappatum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lappatum 1 |  |
 | **lapsus** | NOUN | `L039311` | 3 | lapsus 1 |  |  | lapsus 1 |  | lapsus 1 |
 | **Lapus** (LE-7, Du Cange : LAPUS) | PROPN | — | 1 |  |  |  |  |  | lapus 1 |
@@ -574,8 +574,8 @@
 | **Lunata** (LX-8, hors Vocabularium) | PROPN | — | 40 |  |  |  |  | Lunata 40 |  |
 | **lunaticus** | ADJ | `L041288` | 1 |  |  | lunaticus 1 |  |  |  |
 | **lunatus** | ADJ | `L041291` | 2 | lunatus 1 |  | lunatus 1 |  |  |  |
-| **Lunenses** | PROPN | `L041292` | 3 |  |  |  |  | Lunensis 3 |  |
 | **Lunensis** | ADJ | `L041293` | 4 |  |  |  |  | lunensis 3 | lunensis 1 |
+| **Lunensis** | PROPN | `L041292` | 3 |  |  |  |  | Lunensis 3 |  |
 | **lungiamente** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | lungiamente 2 |
 | **Lunianus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Lunianus 1 |  |
 | **luo** | VERB | `L041297,L041298` | 11 | luo 5 | luo 2 | luo 1 |  |  | luo 3 |

@@ -29,8 +29,8 @@
 | **nardus** | NOUN | `L045899` | 3 | nardum 1 |  | nardus 2 |  |  |  |
 | **nares** | PROPN | `L045902` | 1 |  |  | Nares 1 |  |  |  |
 | **naris** | NOUN | `L045909` | 4 | naris 1 |  |  | naris 1 |  | naris 2 |
-| **Naristus** | NOUN | — | 1 | naristi 1 |  |  |  |  |  |
-| **Naristus** | PROPN | — | 1 | naristi 1 |  |  |  |  |  |
+| **Naristus** | NOUN | `L045910` | 1 | naristi 1 |  |  |  |  |  |
+| **Naristus** | PROPN | `L045910` | 1 | naristi 1 |  |  |  |  |  |
 | **narratio** | NOUN | `L045922` | 10 |  | narratio 1 | narratio 1 | narratio 6 |  | narratio 2 |
 | **narratus** | NOUN | `L045929` | 1 |  |  |  |  |  | narratus 1 |
 | **narro** | VERB | `L045930` | 53 | narro 4 | narro 5 | narro 27 | narro 12 | narro 1 | narro 4 |
@@ -284,8 +284,8 @@
 | **noceo** | VERB | `L046889` | 72 | noceo 10 | noceo 5 | noceo 50 | noceo 5 |  | noceo 2 |
 | **nocivus** | ADJ | `L046895` | 10 |  | nocivus 1 |  | nociuus 9 |  |  |
 | **nocivus** | NOUN | `L046895` | 3 |  |  |  | nociuus 3 |  |  |
-| **nocte** | ADV | `L046897` | 9 |  |  | noctu 9 |  |  |  |
 | **noctivagus** | ADJ | `L046908` | 1 | noctiuagus 1 |  |  |  |  |  |
+| **noctu** | ADV | `L046897` | 9 |  |  | noctu 9 |  |  |  |
 | **noctua** | NOUN | `L046912` | 8 |  | noctua 1 | noctua 2 | noctua 5 |  |  |
 | **nocturna** (LE-7, Du Cange : NOCTURNA) | NOUN | — | 1 |  | nocturna 1 |  |  |  |  |
 | **nocturnus** | ADJ | `L046920` | 6 | nocturnus 1 | nocturnus 2 | nocturnus 3 |  |  |  |

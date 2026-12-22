@@ -92,7 +92,7 @@ est sum AUX 3 cop
 # note = sum existentiel : tête, toujours AUX ; un circonstant de temps n'est pas un prédicat
 fuit sum AUX 0 root @COP-2:HDU
 olim olim ADV 1 advmod:tmod @COP-2
-senex senex ADJ 1 nsubj @COP-2
+senex senex NOUN 1 nsubj @COP-2 @SUB-1:U
 
 § cop-02b COP-2 REL-2
 # note = sunt qui dicant : sum existentiel, relative sans antécédent sujet

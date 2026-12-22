@@ -1,4 +1,4 @@
-1936 entrées.
+1937 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -30,7 +30,7 @@
 | **paedor** | NOUN | `L050008` | 3 | paedor 3 |  |  |  |  |  |
 | **paelex** | NOUN | `L050012` | 7 | pellex 7 |  |  |  |  |  |
 | **paelicis** (LX-8, hors Vocabularium) | NOUN | — | 1 |  | paelicis 1 |  |  |  |  |
-| **Paemani** | NOUN | `L050014` | 1 |  |  | Paemani 1 |  |  |  |
+| **Paemanus** | NOUN | `L050014` | 1 |  |  | Paemani 1 |  |  |  |
 | **paene** | ADV | `L050016` | 36 | paene 4 | paene 8 | paene 22 |  |  | paene 2 |
 | **paenitentia** | NOUN | `L050022` | 96 |  | paenitentia 6 | paenitentia 50 | paenitentia 36 |  | paenitentia 4 |
 | **paeniteo** | VERB | `L050024` | 40 | paeniteo 2 | paeniteo 2 | paeniteo 18 | paeniteo 16 |  | paeniteo 2 |
@@ -709,7 +709,7 @@
 | **petulanter** | ADV | `L053341` | 1 |  |  | petulanter 1 |  |  |  |
 | **petulantia** | NOUN | `L053343` | 1 |  | petulantia 1 |  |  |  |  |
 | **petulcus** | ADJ | `L053344` | 1 |  |  |  |  |  | petulcus 1 |
-| **Peuceni** | NOUN | `L053349` | 3 | peucini 3 |  |  |  |  |  |
+| **Peucenus** | NOUN | `L053349` | 3 | peucini 3 |  |  |  |  |  |
 | **pexo** (LE-7, Du Cange : PEXERE) | VERB | — | 1 |  |  |  |  |  | pexo 1 |
 | **pexus** | ADJ | `L053364` | 4 |  |  |  |  |  | pexus 4 |
 | **phaecasium** | NOUN | `L053379` | 1 |  | phaecasia 1 |  |  |  |  |
@@ -809,8 +809,8 @@
 | **pietas** | NOUN | `L054093` | 32 | pietas 13 |  | pietas 4 | pietas 6 | pietas 1 | pietas 8 |
 | **pietaticultrix** | NOUN | `L054095` | 1 |  | pietaticultrix 1 |  |  |  |  |
 | **pietosa** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | pietosa 1 |
-| **pigeo** | VERB | `L054097` | 10 | piget 4 |  | pigeo 1 |  |  | piget 5 |
 | **piger** | ADJ | `L054098` | 14 | piger 10 |  | piger 4 |  |  |  |
+| **piget** | VERB | `L054097` | 10 | piget 4 |  | pigeo 1 |  |  | piget 5 |
 | **pigmentarius** | ADJ | `L054100` | 2 |  |  |  | pigmentarius 2 |  |  |
 | **pigmentum** | NOUN | `L054103` | 2 |  |  | pigmentum 1 | pigmentum 1 |  |  |
 | **pignero** | VERB | `L054108` | 1 |  |  |  |  | pignero 1 |  |
@@ -832,7 +832,7 @@
 | **Pinarius** | PROPN | `L054172` | 3 |  | Pinarius 1 | Pinarius 2 |  |  |  |
 | **Pincia** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Pincia 1 |  |
 | **Pinculus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Pinculus 1 |  |
-| **Pindenissitae** | NOUN | `L054191` | 2 |  |  | Pindenissitae 2 |  |  |  |
+| **Pindenissita** | NOUN | `L054191` | 2 |  |  | Pindenissitae 2 |  |  |  |
 | **Pindenissum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Pindenissum 1 |  |  |  |
 | **Pindenissus** | PROPN | `L054192` | 1 |  |  | Pindenissus 1 |  |  |  |
 | **Pindus** | PROPN | `L054195` | 4 | pindus 3 | Pindus 1 |  |  |  |  |
@@ -1685,9 +1685,10 @@
 | **propinquitas** | NOUN | `L057575` | 14 | propinquitas 1 |  | propinquitas 6 | propinquitas 7 |  |  |
 | **propinquo** | VERB | `L057576` | 4 |  |  |  | propinquo 1 |  | propinquo 3 |
 | **propinquum** | NOUN | `L057577` | 2 | propinquum 1 |  | propinquum 1 |  |  |  |
-| **propinquus** | ADJ | `L057578` | 304 | propior 22, propinquus 8 | propior 9, proximus 3, propinquus 2 | proximus 64, propinquus 11, propior 1 | propinquus 78, proximus 74 | proximus 18, propinquus 2 | propinquus 10, propior 2 |
+| **propinquus** | ADJ | `L057578` | 111 | propinquus 8 | propinquus 2 | propinquus 11 | propinquus 78 | propinquus 2 | propinquus 10 |
 | **propinquus** | NOUN | `L057579` | 10 |  |  | propinquus 9 |  |  | propinquus 1 |
 | **propinquus** | PROPN | `L057579` | 1 |  | Propinquus 1 |  |  |  |  |
+| **propior** | ADJ | `L057581` | 193 | propior 22 | propior 9, proximus 3 | proximus 64, propior 1 | proximus 74 | proximus 18 | propior 2 |
 | **propitiatio** | NOUN | `L057584` | 2 |  |  | propitiatio 1 | propitiatio 1 |  |  |
 | **propitius** | ADJ | `L057592` | 155 | propitius 2 |  | propitius 2 |  | propitius 151 |  |
 | **propono** | NOUN | `L057602` | 1 |  | propono 1 |  |  |  |  |
@@ -1817,7 +1818,7 @@
 | **pudendus** | ADJ | `L058227` | 2 | pudendus 2 |  |  |  |  |  |
 | **Pudens** | PROPN | `L058228` | 1 |  |  | Pudens 1 |  |  |  |
 | **pudens** | ADJ | `L058229` | 1 |  |  | pudens 1 |  |  |  |
-| **pudeo** | VERB | `L058232` | 19 | pudeo 11 | pudeo 2 | pudet 1 |  |  | pudeo 5 |
+| **pudet** | VERB | `L058232` | 19 | pudeo 11 | pudeo 2 | pudet 1 |  |  | pudeo 5 |
 | **pudibundus** | ADJ | `L058235` | 2 | pudibundus 2 |  |  |  |  |  |
 | **pudicitia** | NOUN | `L058237` | 5 | pudicitia 2 | pudicitia 2 | pudicitia 1 |  |  |  |
 | **pudicus** | ADJ | `L058238` | 2 | pudicus 1 |  | pudicus 1 |  |  |  |

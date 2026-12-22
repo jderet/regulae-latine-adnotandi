@@ -404,8 +404,8 @@
 | **florens** | ADJ | `L028734` | 3 |  |  | florens 3 |  |  |  |
 | **Florentia** | PROPN | `L028738` | 14 |  |  |  |  | Florentia 2 | florentia 12 |
 | **florentinensis** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Florentinensis 1 |  |
-| **Florentini** | PROPN | `L028739` | 1 |  |  |  |  | Florentinus 1 |  |
 | **Florentinus** | ADJ | `L028740` | 20 |  |  |  |  | Florentinus 4 | florentinus 16 |
+| **Florentinus** | PROPN | `L028739` | 1 |  |  |  |  | Florentinus 1 |  |
 | **floreo** | VERB | `L028742` | 11 | floreo 1 | floreo 2 | floreo 6 | floreo 1 |  | floreo 1 |
 | **floriger** | ADJ | `L028756` | 1 | florifer 1 |  |  |  |  |  |
 | **Florinus** (LX-8, hors Vocabularium) | PROPN | — | 3 |  |  |  |  | Florinus 3 |  |

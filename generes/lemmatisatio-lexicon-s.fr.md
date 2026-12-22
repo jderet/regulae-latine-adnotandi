@@ -1,4 +1,4 @@
-1615 entrées.
+1614 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -161,7 +161,7 @@
 | **Sanitulus** (LX-8, hors Vocabularium) | PROPN | — | 16 |  |  |  |  | Sanitulus 16 |  |
 | **Sanius** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Sanius 4 |  |
 | **sano** | VERB | `L062613` | 77 | sano 3 | sano 4 | sano 30 | sano 39 | sano 1 |  |
-| **Santoni** | NOUN | `L062620` | 3 |  |  | Santoni 3 |  |  |  |
+| **Santonus** | NOUN | `L062620` | 3 |  |  | Santoni 3 |  |  |  |
 | **sanus** | ADJ | `L062624` | 35 | sanus 3 | sanus 1 | sanus 22 | sanus 5 | sanus 1 | sanus 3 |
 | **sanus** | NOUN | `L062624` | 1 |  |  |  | sanus 1 |  |  |
 | **sapa** | NOUN | `L062627` | 2 |  | sapa 1 | sapa 1 |  |  |  |
@@ -188,9 +188,8 @@
 | **Sardus** | PROPN | `L062762` | 3 |  |  | Sardus 3 |  |  |  |
 | **Sareptha** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Sareptha 1 |  |  |  |
 | **Saripertus** (LX-8, hors Vocabularium) | PROPN | — | 16 |  |  |  |  | Saripertus 16 |  |
-| **Sarmata** | PROPN | `L062779` | 1 |  | Sarmata 1 |  |  |  |  |
-| **Sarmatae** | NOUN | `L062780` | 6 | sarmatae 6 |  |  |  |  |  |
-| **Sarmatae** | PROPN | `L062780` | 1 | sarmatae 1 |  |  |  |  |  |
+| **Sarmata** | NOUN | `L062780` | 6 | sarmatae 6 |  |  |  |  |  |
+| **Sarmata** | PROPN | `L062780` | 2 | sarmatae 1 | Sarmata 1 |  |  |  |  |
 | **sarmentum** | NOUN | `L062792` | 28 |  |  | sarmentum 28 |  |  |  |
 | **Sarnus** | PROPN | `L062796` | 7 |  |  |  |  |  | sarnus 7 |
 | **Sarona** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Sarona 1 |  |  |  |
@@ -205,13 +204,13 @@
 | **satio** | NOUN | `L062881` | 3 |  |  | satio 3 |  |  |  |
 | **satio** | VERB | `L062880` | 10 | satio 6 | satio 1 | satio 2 | satio 1 |  |  |
 | **sationalis** | NOUN | `L062882` | 1 |  |  |  |  | sationalis 1 |  |
+| **satis** | ADJ | `L062889` | 9 | satis 9 |  |  |  |  |  |
 | **satis** | ADV | `L062889` | 151 | satis 10 | satis 12 | satis 86 | satis 16 |  | satis 27 |
 | **satisdatio** | NOUN | `L062900` | 1 |  |  | satisdatio 1 |  |  |  |
 | **satisdo** | VERB | `L062903` | 2 |  |  | satisdo 2 |  |  |  |
 | **satisfacio** | VERB | `L062904` | 54 |  |  | satisfacio 20 | satisfacio 33 |  | satisfacio 1 |
 | **satisfactio** | NOUN | `L062905` | 16 | satisfactio 1 |  | satisfactio 3 | satisfactio 12 |  |  |
 | **satisfactorius** (LX-8, hors Vocabularium) | ADJ | — | 6 |  |  |  | satisfactorius 6 |  |  |
-| **satius** | ADJ | `L062911` | 9 | satis 9 |  |  |  |  |  |
 | **sator** | NOUN | `L062914` | 2 | sator 2 |  |  |  |  |  |
 | **Satripertus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Satripertus 2 |  |
 | **satum** | NOUN | `L062930` | 2 |  |  | satum 2 |  |  |  |
@@ -547,7 +546,7 @@
 | **septeni** | ADJ | `L064472` | 2 | septenus 2 |  |  |  |  |  |
 | **septentrionalis** | ADJ | `L064474` | 6 | septentrionalis 1 |  | septemtrionalis 2 |  |  | septentrionalis 3 |
 | **septentriones** | NOUN | `L064476` | 11 |  |  | septentriones 11 |  |  |  |
-| **septies** | ADV | `L064486` | 5 |  |  | septiens 5 |  |  |  |
+| **septiens** | ADV | `L064486` | 5 |  |  | septiens 5 |  |  |  |
 | **Septimius** | PROPN | `L064504` | 1 |  |  | Septimius 1 |  |  |  |
 | **septimo** | ADV | `L064505` | 2 |  |  |  | septimo 2 |  |  |
 | **Septimus** | NOUN | `L064512` | 3 |  |  |  | septimus 3 |  |  |
@@ -562,8 +561,8 @@
 | **sepulcrum** | NOUN | `L064547` | 21 | sepulcrum 1 | sepulcrum 2 | sepulcrum 12 | sepulcrum 6 |  |  |
 | **sepultura** | NOUN | `L064552` | 7 |  | sepultura 2 | sepultura 4 |  |  | sepultura 1 |
 | **Sequana** | PROPN | `L064557` | 1 |  |  | Sequana 1 |  |  |  |
-| **Sequani** | NOUN | `L064558` | 32 |  |  | Sequani 32 |  |  |  |
 | **Sequanus** | ADJ | `L064560` | 2 |  |  | Sequanus 2 |  |  |  |
+| **Sequanus** | NOUN | `L064558` | 32 |  |  | Sequani 32 |  |  |  |
 | **sequax** | ADJ | `L064561` | 3 |  |  |  | sequax 3 |  |  |
 | **sequela** | NOUN | `L064563` | 2 |  |  |  | sequela 2 |  |  |
 | **sequens** | ADJ | `L064564` | 14 |  |  | sequens 14 |  |  |  |
@@ -707,8 +706,8 @@
 | **sicut** | CCONJ | `L065081` | 2 |  |  |  | sicut 1 | sicut 1 |  |
 | **sicut** | SCONJ | `L065081` | 3459 | sicut 3 | sicut 10 |  | sicut 2810 | sicut 538 | sicut 98 |
 | **Sicyon** | PROPN | `L065083` | 1 |  |  | Sicyon 1 |  |  |  |
-| **Sicyonii** | NOUN | `L065085` | 4 |  |  | Sicyonius 4 |  |  |  |
 | **Sicyonius** | ADJ | `L065086` | 1 |  |  | Sicyonius 1 |  |  |  |
+| **Sicyonius** | NOUN | `L065085` | 4 |  |  | Sicyonius 4 |  |  |  |
 | **sidereus** | ADJ | `L065094` | 5 | sidereus 1 | sidereus 1 |  | sidereus 3 |  |  |
 | **siderius** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | siderius 1 |
 | **Sidicinus** | PROPN | `L065105` | 1 |  |  | Sidicinus 1 |  |  |  |
@@ -718,7 +717,7 @@
 | **Sidonius** | ADJ | `L065118` | 3 | sidonius 3 |  |  |  |  |  |
 | **sidus** | NOUN | `L065120` | 31 | sidus 12 | sidus 9 | sidus 4 | sidus 5 |  | sidus 1 |
 | **siena** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | siena 1 |
-| **Sigambrus** | NOUN | — | 5 |  |  | Sugambri 5 |  |  |  |
+| **Sigambrus** | NOUN | `L065129` | 5 |  |  | Sugambri 5 |  |  |  |
 | **Sigeum** | PROPN | `L065134` | 1 | sigeum 1 |  |  |  |  |  |
 | **sigilla** | NOUN | `L065136` | 16 |  | sigillum 4 | sigillum 7 | sigillum 3 |  | sigillum 2 |
 | **sigillatio** (LE-7, Du Cange : SIGILLATIO) | NOUN | — | 1 |  |  |  | sigillatio 1 |  |  |
@@ -975,7 +974,7 @@
 | **sospes** | ADJ | `L066073` | 7 | sospes 6 | sospes 1 |  |  |  |  |
 | **sospitas** | NOUN | `L066076` | 2 |  |  |  |  |  | sospitas 2 |
 | **Sosthenes** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  | Sosthenes 2 |  |  |  |
-| **Sotias** | NOUN | — | 4 |  |  | Sotiates 4 |  |  |  |
+| **Sotias** | NOUN | `L066097` | 4 |  |  | Sotiates 4 |  |  |  |
 | **souramagnificentissimamente** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | souramagnificentissimamente 1 |
 | **spado** | NOUN | `L066108` | 2 |  | spado 2 |  |  |  |  |
 | **Spardacum** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Spardacum 1 |  |
@@ -1059,13 +1058,13 @@
 | **spondeo** | VERB | `L066425` | 413 |  | spondeo 1 | spondeo 1 | spondeo 1 | spondeo 410 |  |
 | **Spongia** | PROPN | `L066439` | 1 |  |  | Spongia 1 |  |  |  |
 | **spongia** | NOUN | `L066440` | 4 |  |  | spongia 4 |  |  |  |
+| **spons** | ADV | `L066470` | 5 |  |  |  | sponte 2 |  | sponte 3 |
+| **spons** | NOUN | `L066470` | 27 | spons 1 | sponte 2, (spons) 1 | spons 15 | spons 4 |  | spons 4 |
 | **sponsa** | NOUN | `L066450` | 12 |  | sponsa 1 | sponsa 6 |  |  | sponsa 5 |
 | **sponsalis** | ADJ | `L066454` | 1 |  | sponsalis 1 |  |  |  |  |
 | **sponsor** | NOUN | `L066459` | 4 |  | sponsor 1 | sponsor 3 |  |  |  |
 | **sponsus** | NOUN | `L066463,L066465` | 22 |  | sponsus 1 | sponsus 18 |  |  | sponsus 3 |
 | **spontaneus** | ADJ | `L066469` | 3 |  |  |  | spontaneus 1 | spontaneus 1 | spontaneus 1 |
-| **sponte** | ADV | `L066470` | 5 |  |  |  | sponte 2 |  | sponte 3 |
-| **sponte** | NOUN | `L066470` | 27 | spons 1 | sponte 2, (spons) 1 | spons 15 | spons 4 |  | spons 4 |
 | **sporta** | NOUN | `L066474` | 7 |  |  | sporta 7 |  |  |  |
 | **sportella** | NOUN | `L066475` | 1 |  | sportella 1 |  |  |  |  |
 | **Sprinca** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Sprinca 2 |  |
@@ -1351,7 +1350,7 @@
 | **sudis** | NOUN | `L068062` | 1 | sudis 1 |  |  |  |  |  |
 | **sudo** | VERB | `L068063` | 2 | sudo 1 |  |  |  |  | sudo 1 |
 | **sudor** | NOUN | `L068064` | 7 | sudor 2 | sudor 1 | sudor 1 | sudor 1 |  | sudor 2 |
-| **Suessio** | NOUN | `L068096` | 5 |  |  | Suessiones 5 |  |  |  |
+| **Suessio** | NOUN | `L068098` | 5 |  |  | Suessiones 5 |  |  |  |
 | **suetus** | ADJ | `L068108` | 1 |  |  |  |  |  | suetus 1 |
 | **Suevia** | PROPN | `L068109` | 2 | suebia 2 |  |  |  |  |  |
 | **Suevicus** | ADJ | `L068110` | 1 | suebicus 1 |  |  |  |  |  |
@@ -1474,7 +1473,7 @@
 | **superfundo** | VERB | `L068546` | 1 |  |  | superfundo 1 |  |  |  |
 | **superfusio** | NOUN | `L068547` | 1 |  |  | superfusio 1 |  |  |  |
 | **supergredior** | VERB | `L068554` | 2 |  |  | supergredior 1 | supergredior 1 |  |  |
-| **Superi** | NOUN | `L068561` | 25 | superi 22 | superi 3 |  |  |  |  |
+| **superi** | NOUN | `L068561` | 25 | superi 22 | superi 3 |  |  |  |  |
 | **superjacio** | VERB | `L068563` | 1 |  |  | superiacio 1 |  |  |  |
 | **superimpendo** | VERB | `L068573` | 1 |  |  | superimpendo 1 |  |  |  |
 | **superimpono** | VERB | `L068574` | 30 |  |  |  |  | superimpono 30 |  |

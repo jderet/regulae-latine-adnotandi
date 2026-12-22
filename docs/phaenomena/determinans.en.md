@@ -9,11 +9,11 @@
 
     - demonstratives: *hic*, *iste*, *ille*;
     - *is*, *idem*, *ipse*;
-    - pronominal adjectives: *alius*, *alter*, *uter* ("which of two"; *uter, utris* "wineskin" is a noun), *uterque*, *neuter*, *alteruter*, *uterlibet*, *utervis*, *ullus*, *nullus*, *solus*, *totus*, *ambo*;
-    - indefinite relatives: *quicumque*, *qualiscumque*, *quantuscumque*, *quotcumque*, *quotquot*, *utercumque*;
-    - quantifiers: *omnis*, *cunctus*, *uniuersus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerusque* (*plerique*), *nonnullus*, *aliquot*, *complures*;
-    - correlatives: *talis*, *tantus*, *qualis*, *quantus*, *tot*, *totidem*, *quot*;
-    - possessives: *meus*, *tuus*, *suus*, *noster*, *uester*.
+    - pronominal adjectives: *alius*, *alter*, *uter* ("which of two"; *uter, utris* "wineskin" is a noun), *uterque*, *neuter*, *alteruter*, *alteruterque*, *uterlibet*, *utervis*, *ullus*, *nullus*, *solus*, *totus*, *ambo*;
+    - indefinite relatives: *quicumque*, *qualiscumque*, *quantuscumque*, *quantuluscumque*, *quantuslibet*, *quantusuis*, *quotcumque*, *quotquot*, *quotuscumque*, *utercumque*;
+    - quantifiers: *omnis*, *cunctus*, *uniuersus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerusque* (*plerique*), *nonnullus*, *aliquot*, *aliquantus*, *aliquantulus*, *complures*;
+    - correlatives: *talis*, *tantus*, *tantulus*, *tantusdem*, *qualis*, *quantus*, *quantulus*, *tot*, *totidem*, *quot*, *quotus*, and, written as one word, *eiusmodi*, *huiusmodi*, *istiusmodi*, *illiusmodi*, *cuiusmodi*, *cuicuimodi*;
+    - possessives: *meus*, *tuus*, *suus*, *noster*, *uester*, and *cuius, a, um* "whose".
 
     **DET-2.** Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *nihil*, *nonnihil*.
 
@@ -40,7 +40,7 @@
     4. a demonstrative (*hi omnes*, *ille alter*);
     5. at equal rank, the first one written.
 
-**Tests.** *qui* or *quis*, for a pronoun or determiner: ask whether the word asks a question (or introduces the indefinite after *si*), or refers back to an antecedent. In the first case the lemma is *quis*, whatever the form (*qui uir?* ⇒ *quis*); in the second, *qui* (*qua de causa* as a connecting relative ⇒ *qui*). For a lemma missing from the lists, follow the category of the Vocabularium ([GEN-8](principia.md#rule)): *similis*, *magnus*, *quotus*, *aliquantus* are `ADJ`. The pronouns *istic* and *illic* are not separate lemmas: they are forms of *iste* and *ille* ([LP-4](../lemmatisatio/pronomina.md)), hence `DET`.
+**Tests.** *qui* or *quis*, for a pronoun or determiner: ask whether the word asks a question (or introduces the indefinite after *si*), or refers back to an antecedent. In the first case the lemma is *quis*, whatever the form (*qui uir?* ⇒ *quis*); in the second, *qui* (*qua de causa* as a connecting relative ⇒ *qui*). For a lemma missing from the lists, follow the category of the Vocabularium ([GEN-8](principia.md#rule)): *similis*, *magnus*, *paulus*, *nimius* are `ADJ`. The pronouns *istic* and *illic* are not separate lemmas: they are forms of *iste* and *ille* ([LP-4](../lemmatisatio/pronomina.md)), hence `DET`.
 
 **Grounds.**
 
@@ -55,6 +55,7 @@
     - **The category follows the use.** For *hic* the independent and determiner uses share the same forms, and the category follows the lemma (DET-1). For the words of DET-3 the paradigm itself distinguishes the two uses (*quis* / *qui*, *quid* / *quod*, *aliquid* / *aliquod*), so the category follows a fact of form, the presence of a noun that the word determines, without interpretation. This is also UD's convention for interrogative and relative words: determiners when they modify a noun, pronouns otherwise.
     - **The other *qu-* indefinites.** Pinkster treats *quidam*, *quisque*, *quilibet* and *quiuis* like *quis* and *aliquis*: each has one section as a determiner (§ 11.114, § 11.36, § 11.115) and another as a pronoun (§ 11.153, § 11.158, § 11.154). The neuter contrasts the two forms there: *quiddam* alone (§ 11.153), *conclaue quoddam* (§ 11.112); *unum quidque agamus* (§ 11.158), *unum quodque istorum uerbum* (§ 11.36). The reason behind DET-3 therefore holds for them, and for *unusquisque*. *quicumque* has hardly anything but *quodcumque* in the neuter: it stays in DET-1.
     - ***quisquis*, *quisquam*, *nemo*.** Pinkster gives *quisquis* alone (*quisquis praetereat*) and as a determiner (*quisquis homo*, *quemquem hominem*: II, § 18.33, ex. a to c; *quoquo modo*). He counts *quisquam* among the indefinite determiners (*quoiquam homini*, *cum homine quoquam*: I, § 11.27), and says that *nemo* is also used as a determiner (*nemo tam rusticanus homo*, Cic. *Ver.* 5.34, *ibid.*). They cannot be said to stand only alone, so they leave DET-2. *nihil*, a neuter that does not agree with a noun, stays there. *nonnemo* follows *nemo* (§ 8.42).
+- *quotus* and *cuius, a, um* are among Pinkster's question words, next to *quot* and *uter* (I, § 6.19), so they follow *quot*. *aliquantus*, *tantulus*, *quantulus*, *tantusdem* and the compounds of *quantus* belong to the series of *tantus* and *quantus*, and *eiusmodi* determines a noun as *talis* does; LASLA, ITTB and UDante tag them `DET` too.
 - For Pinkster, *ambo* is not a proper numeral: it expresses the totality of *duo* and is used as a determiner or a secondary predicate (I, § 11.35). It therefore joins *uterque* in the list of DET-1, as in CIRCSE, Perseus, ITTB, LLCT and UDante (PROIEL: `ADJ`). *alteruter*, *uterlibet* and *utervis* are used like *uter*, as determiners and pronouns (§ 11.116).
 - *aliquot* and *complures* are quantifiers for him, listed with *cuncti*, *nonnulli*, *omnes* and *plerique* (I, § 9.24); *aliquot* is the opposite of *nullus* and *nemo* (§ 11.27). They therefore follow *nonnullus*, not the Vocabularium's `NUM` and `ADJ`.
 - *quicumque* and *quisquis* are indefinite relative "pronouns and determiners" (II, § 18.31–18.33). The relatives of quality, quantity and number (*qualis*, *quantus*, *quot*) and the corresponding indefinites all have both uses (II, § 18.35), hence *qualiscumque*, *quantuscumque* and *quotquot* in DET-1.

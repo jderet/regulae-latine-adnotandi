@@ -1,4 +1,4 @@
-1419 entrées.
+1418 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -631,7 +631,7 @@
 | **indumentum** | NOUN | `L035561` | 13 |  |  |  | indumentum 13 |  |  |
 | **induo** | VERB | `L035562` | 60 | induo 7 |  | induo 25 | induo 22 | induo 1 | induo 5 |
 | **induro** | VERB | `L035571` | 6 |  |  | induro 3 | induro 3 |  |  |
-| **Indus** | PROPN | `L035574` | 4 | indi 3 | Indus 1 |  |  |  |  |
+| **Indus** | PROPN | `L035349` | 4 | indi 3 | Indus 1 |  |  |  |  |
 | **industria** | NOUN | `L035580` | 17 |  | industria 2 | industria 9 | industria 5 |  | industria 1 |
 | **industrius** | ADJ | `L035586` | 3 |  |  | industrius 3 |  |  |  |
 | **indutia** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  | indutia 2 |  |  |  |
@@ -1035,7 +1035,7 @@
 | **interjectio** | NOUN | `L037201` | 1 |  |  |  |  |  | interiectio 1 |
 | **interim** | ADV | `L037207` | 33 |  | interim 8 | interim 25 |  |  |  |
 | **interimo** | VERB | `L037208` | 14 | interimo 1 | interimo 2 | interimo 3 | interimo 3 |  | interimo 5 |
-| **interior** | ADJ | `L037209` | 55 | interior 2 |  | interior 7 | interior 46 |  |  |
+| **interior** | ADJ | `L037209` | 64 | interior 2 |  | interior 7, intimus 1 | interior 46, intimus 8 |  |  |
 | **interior** | NOUN | `L037209` | 2 |  |  |  | interior 2 |  |  |
 | **interitus** | NOUN | `L037214` | 13 |  |  | interitus 9 | interitus 2 |  | interitus 2 |
 | **interlino** | VERB | `L037227` | 1 |  |  |  |  |  | interlino 1 |
@@ -1079,7 +1079,6 @@
 | **intibus** | NOUN | `L037493` | 1 |  |  | intibum 1 |  |  |  |
 | **intime** | ADV | `L037497` | 1 |  |  |  | intimus 1 |  |  |
 | **intimo** | VERB | `L037499` | 2 |  |  |  |  |  | intimo 2 |
-| **intimus** | ADJ | `L037501` | 9 |  |  | intimus 1 | intimus 8 |  |  |
 | **intimus** | NOUN | `L037502` | 1 |  |  | intimus 1 |  |  |  |
 | **intingo** | VERB | `L037506` | 5 |  |  | intinguo 5 |  |  |  |
 | **intolerabilis** | ADJ | `L037510` | 3 |  |  | intolerabilis 1 |  |  | intolerabilis 2 |
@@ -1284,7 +1283,7 @@
 | **Ismenus** | PROPN | `L038213` | 5 | ismenus 5 |  |  |  |  |  |
 | **Isocrates** | PROPN | `L038216` | 3 |  |  | Isocrates 3 |  |  |  |
 | **Israel** | PROPN | `L038229` | 96 |  | Israhel 1 | Israel 61, Israhel 3 | israel 20 |  | israel 11 |
-| **Israelitae** | NOUN | `L038230` | 8 |  |  | Israelitae 8 |  |  |  |
+| **Israelita** | NOUN | `L038230` | 8 |  |  | Israelitae 8 |  |  |  |
 | **Issachar** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Issachar 1 |  |  |  |
 | **Issus** | PROPN | `L038247` | 1 |  |  | Issus 1 |  |  |  |
 | **Istaevo** | NOUN | `L038252` | 1 | istaeuones 1 |  |  |  |  |  |
@@ -1329,8 +1328,8 @@
 | **jucundo** | VERB | `L038381` | 2 |  | iucundo 1 | iucundo 1 |  |  |  |
 | **jucundus** | ADJ | `L038384` | 27 | iucundus 1 | iucundus 2 | iucundus 19 | iucundus 3 |  | iucundus 2 |
 | **Judaea** | PROPN | `L038385` | 47 |  |  | Iudaea 46 |  |  | iudaea 1 |
-| **Judaei** | NOUN | `L038386` | 174 |  |  | Iudaei 174 |  |  |  |
 | **Judaeus** | ADJ | `L038387` | 37 |  |  | Iudaeus 12 | iudaeus 21 |  | iudaeus 4 |
+| **Judaeus** | NOUN | `L038386` | 174 |  |  | Iudaei 174 |  |  |  |
 | **Judaice** | ADV | `L038388` | 1 |  |  | iudaice 1 |  |  |  |
 | **Judaicus** | ADJ | `L038389` | 2 |  | Iudaicus 1 | iudaicus 1 |  |  |  |
 | **Judaizo** | VERB | `L038391` | 1 |  |  | iudaizo 1 |  |  |  |

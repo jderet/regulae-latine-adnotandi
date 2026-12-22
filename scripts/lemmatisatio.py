@@ -58,7 +58,7 @@ def cle(s):
 # --- Listes fermées (LP, LA, LD : docs/lemmatisatio) -------------------------------------------------------------
 # Elles l'emportent sur le dictionnaire (principe LX-2). Clé : (clé du lemme ou de la forme, groupe d'UPOS).
 DEGRES_ADV = {  # LA-4 : adverbe au comparatif ou au superlatif → adverbe du positif
-    "magis": "magnopere", "maxime": "magnopere", "maxume": "magnopere",
+    "magis": "magis", "maxime": "magis", "maxume": "magis", "satius": "satis",
     "melius": "bene", "optime": "bene", "optume": "bene",
     "peius": "male", "pessime": "male", "pessume": "male",
     "minus": "parum", "minime": "parum", "minume": "parum",
@@ -70,8 +70,8 @@ DEGRES_ADV = {  # LA-4 : adverbe au comparatif ou au superlatif → adverbe du p
     "facilius": "facile", "facillime": "facile",
     "longius": "longe", "longissime": "longe",
     "propius": "prope", "proxime": "prope",
-    "ulterius": "ultra", "ultime": "ultra",
-    "superius": "supra", "supreme": "supra",
+    "ulterius": "ultra",
+    "superius": "supra",
     "inferius": "infra",
     "exterius": "extra",
     "interius": "intra", "intime": "intra",
@@ -91,12 +91,13 @@ DEGRES_ADJ = {  # LJ-3 : degrés supplétifs ou à positif rare
     "superior": "superus", "summus": "superus", "supremus": "superus",
     "inferior": "inferus", "infimus": "inferus", "imus": "inferus",
     "exterior": "exter", "extremus": "exter", "extimus": "exter",
-    "posterior": "posterus", "postremus": "posterus", "postumus": "posterus",
-    "propior": "propinquus", "proximus": "propinquus",
+    "posterior": "posterus", "postremus": "posterus",
     "senior": "senex", "iunior": "iuvenis",
     "prior": "prior", "primus": "primus", "ulterior": "ulterior", "ultimus": "ultimus",
-    "interior": "interior", "intimus": "intimus", "citerior": "citerior", "citimus": "citerior",
-    "deterior": "deterior", "deterrimus": "deterior", "ocior": "ocior", "potior": "potior", "potissimus": "potior",
+    # comparatif sans positif adjectif : il est le lemme, et son superlatif le suit
+    "propior": "propior", "proximus": "propior", "proxumus": "propior", "satius": "satis",
+    "interior": "interior", "intimus": "interior", "intumus": "interior", "citerior": "citerior", "citimus": "citerior",
+    "deterior": "deterior", "deterrimus": "deterior", "ocior": "ocior", "ocissimus": "ocior", "potior": "potior", "potissimus": "potior",
     "nequior": "nequam", "nequissimus": "nequam", "divitior": "dives", "divitissimus": "dives",
     "ditior": "dives", "ditissimus": "dives", "anterior": "anterior",
 }
@@ -126,6 +127,54 @@ def positif_adj(V, k):
             if (r["upos"] or "").split(",")[0] == "ADJ" and r["entree"] == "lemme":
                 return j
     return None
+
+
+# Entrées que la norme publie sous une autre forme que le Vocabularium (LV-1, LS-3, LS-10, LA-3) ; l'identifiant reste
+# celui de l'entrée.
+PUBLIES = {
+    "pudeo": "pudet", "pigeo": "piget", "ningit": "ningo", "advesperascit": "advesperasco",
+    "sponte": "spons", "Superi": "superi",
+    "hujuscemodi": "hujusmodi",      # le -ce des démonstratifs ne change pas le lemme (SEG-1, LP-4)
+}
+# LN-4 : adverbes en -ies qui ne viennent ni d'un cardinal ni de quot, tot, aliquot
+HORS_IENS = {"pluries", "multoties", "paucies", "bifaries"}
+
+
+def multiplicatif(lem):
+    """LN-4 : finale -iens des adverbes multiplicatifs (decies ⇒ deciens, octiesdecies ⇒ octiensdeciens)."""
+    return lem if lem in HORS_IENS else re.sub(r"ies(?=$|dec)", "iens", lem)
+
+
+GLOSE_PEUPLE = re.compile(r"peupl|habitant|tribu\b|citoyen|^les [A-ZÀ-ÝŒ]\w+s$")
+# Pluriels que cette glose prend à tort pour un peuple : lieux, divinités, groupes de femmes
+NON_PEUPLES = {"Thermopylae", "Harpyiae", "Dirae", "Furiae", "Gemoniae", "Germaniae", "Gratiae", "Pieriae", "Mnemosynae",
+               "Calydoniae", "Sabinae", "Mimallones", "Siredones", "Saces", "Hesperides", "Thebaides", "Mimallonides"}
+FINS_PEUPLE = (("enses", "ensis"), ("ates", "as"), ("ites", "is"), ("ones", "o"), ("ces", "x"), ("ges", "x"),
+               ("ae", "a"), ("i", "us"))
+
+
+def singulier_peuple(V, r):
+    """LS-4 : singulier d'un peuple publié au pluriel et absent de la liste ; None si l'entrée n'est pas un peuple
+    ou si rien ne donne son singulier."""
+    pl = r["lemme"]
+    if r["upos"] != "PROPN" or not (" pl" in (r["nature"] or "") or pl == "Quirites") or " " in pl or pl in NON_PEUPLES or not GLOSE_PEUPLE.search(r["glose_fr"] or ""):
+        return None
+    regulier = next((pl[:-len(f)] + s for f, s in FINS_PEUPLE if pl.endswith(f)
+                    and not (s == "x" and pl[-4] not in "aeiou")), None)
+    essais = [regulier] if regulier else []
+    if pl.endswith("ri"):
+        essais.insert(0, pl[:-2] + "er")
+    racine = re.search(r"[A-ZÀ-ÝŒ]\w{4}", r["glose_fr"] or "")
+    if pl.endswith("es") and not regulier:   # Aethiopes ⇒ Aethiops : même nom de peuple dans les deux gloses
+        essais += [pl[:-2] if pl.endswith("res") else pl[:-3] + "s" if pl[-3] in "td" else pl[:-2] + "s"]
+    for e in essais:         # le singulier que le Vocabularium publie, nom propre ou adjectif
+        for rang, j in V.par_cle.get(cle(e), []):
+            if rang == 0 and V.L[j]["lemme"] == e and V.L[j]["entree"] == "lemme" and (V.L[j]["upos"] or "").split(",")[0] in ("PROPN", "ADJ") and (
+                    regulier or racine and racine.group().lower() in V.L[j]["glose_fr"].lower() and "ville" not in V.L[j]["glose_fr"]):
+                return e
+    return regulier
+
+
 FERMES = {  # LP, LI : lemmes normalisés (clé → lemme publié)
     "se": "sui", "sese": "sui", "sibi": "sui", "sui": "sui",
     "ac": "atque", "nec": "neque", "neque": "neque", "atque": "atque",
@@ -341,6 +390,8 @@ def normatif(V, lemme, forme, upos, genre=None):
         if i and cle(V.L[i]["lemme"]) != cle(lem) and DEGRES_ADV.get(cle(V.L[i]["lemme"])) == lem:
             return lem, i, "LA-4"   # LD-2 : l'entrée publiée au superlatif (plurimum) est citée au positif
         return (V.L[i]["lemme"] if i else lem), i or "", "LA-4"
+    if "satis" in (k, DEGRES_ADJ.get(k)):   # LJ-3, LA-4 : satius est un degré de satis, malgré son entrée
+        return "satis", V.chercher("satis", "ADV") or "", "LJ-3" if g == "A" else "LA-4" if k != "satis" else "LX-4"
     if g == "A" and k in DEGRES_ADJ:
         lem = DEGRES_ADJ[k]
         i = V.chercher(lem, "ADJ")
@@ -349,6 +400,10 @@ def normatif(V, lemme, forme, upos, genre=None):
         j = positif_adj(V, k)
         if j:
             return V.L[j]["lemme"], j, "LJ-3"
+    if kf == "noctu" and g == "I":
+        return "noctu", V.chercher("nocte", "ADV") or "", "LA-3"
+    if kf == "nocte" and g == "I":
+        return "nox", V.chercher("nox", "NOUN") or "", "LA-3"   # nocte est toujours le nom nox
     if k in FERMES or (g == "I" and kf in FERMES):
         lem = FERMES[k] if k in FERMES else FERMES[kf]
         i = V.chercher(lem, upos)
@@ -366,7 +421,7 @@ def normatif(V, lemme, forme, upos, genre=None):
     if i and upos == "ADV" and kf != k and groupe(V.L[i]["upos"]) in ("A", "V", "N"):
         j = adverbe(V, i, kf)      # LA-2 : l'adverbe n'est jamais rattaché à sa base
         if j:
-            return V.L[j]["lemme"], j, "LA-2"
+            return multiplicatif(V.L[j]["lemme"]), j, "LA-2"
     if i and upos == "ADV":
         ki = cle(V.L[i]["lemme"])
         if DEGRES_ADV.get(ki) and cle(DEGRES_ADV[ki]) == k:
@@ -379,6 +434,13 @@ def normatif(V, lemme, forme, upos, genre=None):
         lem = V.L[i]["lemme"]
         if lem in V.peuples:
             return V.peuples[lem], i, "LS-4"
+        sg = singulier_peuple(V, V.L[i])
+        if sg:
+            return sg, i, "LS-4"
+        if lem in PUBLIES:
+            return PUBLIES[lem], i, {"spons": "LS-10", "superi": "LS-3", "hujusmodi": "LP-7"}.get(PUBLIES[lem], "LV-1")
+        if upos == "ADV" and multiplicatif(lem) != lem and V.L[i]["upos"] == "ADV":
+            return multiplicatif(lem), i, "LN-4"
         return lem, i, "LX-4"
     if upos == "ADV" and kf.endswith(DEGRE_ADV_FIN):
         for kk in positifs_adv(kf):
@@ -527,13 +589,13 @@ def participia(V, lasla):
     out = [f"{nb(len(lignes))} participes-adjectifs du LASLA (lemmes `ADJ` reliés à un hypolemme de LiLa). "
            f"{nb(n_a)} sont `ADJ` par défaut (plus de la moitié de leurs mots sont `ADJ` dans le LASLA), "
            f"{nb(len(lignes) - n_a)} sont `VERB` par défaut, dont {nb(n_sans)} parce que le Vocabularium n'a pas d'entrée d'adjectif "
-           f"pour cette graphie (test 1).", "",
+           f"pour cette graphie (test 4).", "",
            "| Participe-adjectif | Identifiant | Verbe | Mots `ADJ` | Participes `VERB` | Part `ADJ` | Par défaut |",
            "|---|---|---|---:|---:|---:|---|"]
     for a, i, v, n_adj, n_vb, part in lignes:
         lem = V.L[i]["lemme"] if i else a
         out.append(f"| *{lem}* | {lien_id(i) if i else '—'} | *{v}* | {nb(n_adj)} | {nb(n_vb)} | "
-                   f"{100*part:.0f} % | {'`VERB` (test 1)' if not i else '`ADJ`' if part > 0.5 else '`VERB`'} |")
+                   f"{100*part:.0f} % | {'`VERB` (test 4)' if not i else '`ADJ`' if part > 0.5 else '`VERB`'} |")
     ecrire("lemmatisatio-participia.fr.md", "\n".join(out))
     print("participes-adjectifs", len(lignes), "ADJ par défaut", n_a)
 
@@ -1004,6 +1066,7 @@ def main():
     mesures = {tb: collections.Counter() for tb in tbs}
     regles = collections.Counter()
     exemple = {}
+    ids = collections.defaultdict(collections.Counter)   # lemme publié autrement que son entrée → identifiants
     for tb in tbs:
         for (forme, upos, lemme), n in data[tb].items():
             cle_c = (lemme, forme if forme[:1].isupper() else forme.lower(), upos)
@@ -1013,6 +1076,8 @@ def main():
             lem, i, regle = cache[cle_c]
             m = mesures[tb]
             m["mots"] += n
+            if i in V.L and lem != V.L[i]["lemme"] and regle in ("LS-3", "LS-4", "LS-10", "LP-7", "LV-1", "LN-4", "LA-2", "LA-3"):
+                ids[(lem, upos)][i] += n
             m["lemmes"] += 0
             if regle in ("LX-8", "LE-7"):
                 m["hors"] += n
@@ -1098,6 +1163,8 @@ def main():
             cand = V.par_lemme.get(lem, [])
             cand = [c for c in cand if groupe(V.L[c]["upos"]) == groupe(upos)] or cand
             i = cand[0] if len(cand) == 1 else (",".join(cand[:3]) if cand else "")
+            if (lem, upos) in ids:
+                i = ids[(lem, upos)].most_common(1)[0][0]
         if hors:
             l, _, dc = lem[2:].partition("\t")
             nom = (f"**{echapper(l)}** (LE-7, Du Cange : {dc[8:]})" if dc

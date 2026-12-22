@@ -235,7 +235,7 @@ quo quo SCONJ 4 mark @CIR-11
 timeam timeo VERB 1 advcl @CIR-11
 sed sed CCONJ 7 cc
 quia quia SCONJ 7 mark
-pudet pudeo VERB 4 conj @CIR-11
+pudet pudet VERB 4 conj @CIR-11
 
 § cir-12a CIR-12
 # note = at en tête de l'apodose : cc sans conj
@@ -494,7 +494,7 @@ fuit sum AUX 1 cop
 
 § cmp-11a CMP-11
 # note = magis superflu devant un comparatif
-magis magnopere ADV 2 advmod @CMP-11
+magis magis ADV 2 advmod @CMP-11
 aptior aptus ADJ 0 root Case=Nom|Degree=Cmp|Gender=Fem|Number=Sing
 est sum AUX 2 cop
 forma forma NOUN 2 nsubj
@@ -573,7 +573,7 @@ ueniunt venio VERB 0 root
 # note = potissimum porte sur le constituant qui précède
 hac hic DET 2 det
 causa causa NOUN 4 obl
-potissimum potissimum ADV 2 advmod:emph @FOC-6
+potissimum potius ADV 2 advmod:emph @FOC-6 @LA-4:L
 uenit venio VERB 0 root
 
 § gen-10a GEN-10 CO-2

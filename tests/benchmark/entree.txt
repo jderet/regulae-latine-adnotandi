@@ -146,7 +146,7 @@ ptc-02c	hostem fugientem cepit
 ptc-03a	de urbe capta narrat
 ptc-03b	occisus dictator pulcherrimum uidebatur facinus
 ptc-03c	post Christum natum scripsit
-ptc-04	amantes amentes sunt
+ptc-04	currentes fessi sunt
 ptc-05	uir doctus
 rel-01a	liber quem legi bonus est
 rel-01b	is qui uenit amicus est
@@ -584,7 +584,24 @@ ld-01	docte scribit
 ld-02	maior est
 ld-03	certe punit seuerissime
 ld-04	aperta porta placet
-ld-04b	porta aperta est
+ld-04b	porta a seruo aperta est
+ld-04m	porta aperta est
+ld-04n	urbs capta erat
+ld-04e	homo deis inuisus est
+ld-04f	amans patriae est
+ld-04g	bene meritus est
+ls-04c	Athenienses uicerunt
+ls-06c	senex miles dormit
+ls-06d	senex dormit
+ls-03s	superos oro
+lj-03p	proximam uillam emit
+lv-01n	ningit
+la-03n	noctu uenit
+la-03o	nocte uenit
+ln-04i	decies clamauit
+lp-07h	huiusmodi rem timeo
+det-01q	quota hora est
+cmp-06q	aliquanto maior est
 ld-05	summum bonum est
 ld-05b	boni laudantur
 ld-06	populus Romanus uincit
@@ -722,7 +739,7 @@ seg-07c	ius iurandum seruauit
 seg-08b	Petrus etfilii uenerunt
 ld-01b	absolute loquitur
 ld-02b	optimus est
-ld-07b	equus incitatus currit
+ld-07b	incitatior equus currit
 ls-02b	crocus floret
 ls-05b	fili, audi consili
 ls-07b	lectio cursum impedit

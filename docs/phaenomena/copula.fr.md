@@ -35,11 +35,11 @@
 
     **COP-6.** Phrases clivées. *Charilaus fuit qui uenit*, *quis est qui reuocat ?* : *sum* a pour attribut une relative autonome ; il est la tête (COP-2), le terme mis en relief est `nsubj`, la relative `xcomp:relcl`. Il en va de même de *hoc est quod*, *quid est quod*, *quid est cur* « voilà pourquoi, pourquoi donc », où *quod* est un accusatif adverbial du relatif, `obl` dans sa proposition. Si la relative dit seulement quelle sorte de personne ou de chose existe (*nemo est qui nesciat*, *nihil est quod timeas*, subjonctif), elle est `acl:relcl` du pronom ([REL-1](relativa.md#regle)). Si le terme mis en relief est un adverbe ou un groupe circonstanciel (*non temere est quod coruos cantat*, *iam diu est cum…*, *tertius dies est quod…*, *inde est quod*), il est le prédicat, donc la tête, *est* est `cop`, et la proposition en *quod* ou *cum* est `csubj`, avec son subordonnant pour `mark`.
 
-    **COP-7.** *sum* + participe présent. Si le participe est `ADJ` selon [PTC-5](participium.md#regle) (*sapiens est*, *patiens est*), *sum* est `cop` (COP-1). S'il est `VERB` (*bibentes sunt*, *erat docens*), la suite est une seule expression verbale : le participe est la tête et *sum* est `aux`. Au parfait passif, *sum* reste `aux:pass` à tous ses temps (*laudatus fui*, *deletum fuisse*), y compris à l'infinitif *fore* (*dices deceptum fore*).
+    **COP-7.** *sum* + participe. Si le participe est `ADJ` selon [PTC-5](participium.md#regle) (*sapiens est*, *patiens est*, *doctus est*, *paratus est*), *sum* est `cop` (COP-1). S'il est `VERB`, la suite est une seule expression verbale : le participe est la tête, et *sum* est `aux` au participe présent (*bibentes sunt*, *erat docens*), `aux:pass` ou `aux` au participe parfait (COP-3). Au parfait passif, *sum* reste `aux:pass` à tous ses temps (*laudatus fui*, *deletum fuisse*), y compris à l'infinitif *fore* (*dices deceptum fore*).
 
 **Tests.**
 
-1. Un participe avec *sum* (parfait passif, parfait de déponent ou futur) : il est verbal (COP-3) si on peut lui donner un agent ou un circonstant de temps propre à l'action (*urbs a Gallis capta est*, *cras profecturus est*). Sinon, il est adjectival (COP-1) : *doctus est* « il est savant ». Dans le doute, on applique COP-3.
+1. Un participe avec *sum* : sa catégorie décide, et elle suit la même procédure que sans *sum* ([PTC-5](participium.md#regle), [LD-4](../lemmatisatio/subordinata.md#4-regles)). S'il est `VERB`, *sum* est auxiliaire (COP-3) : c'est toujours le cas d'un participe futur, d'un adjectif verbal, d'un déponent, ou d'un participe qui a un agent avec *ab* (*urbs a Gallis capta est*, *cras profecturus est*, *porta a seruo aperta est*). S'il est `ADJ`, *sum* est copule (COP-1) : *doctus est* « il est savant », *porta aperta est* « la porte est ouverte », *notum est*.
 2. Un ablatif ou un groupe prépositionnel avec *sum* non auxiliaire est prédicat (COP-1), sauf si un candidat de rang supérieur est présent : il en est alors circonstant (*Caesar Romae consul erat*). Il n'est circonstant de *sum* existentiel que s'il répond à « quand ? » ou « pourquoi ? ».
 3. Dans une infinitive (*Orestem se esse*), les mêmes règles s'appliquent : *Orestem* est tête, *se* `nsubj`, *esse* `cop`.
 4. Un datif et un adjectif avec *sum* : si l'adjectif exige le datif (*carus*, *similis*, *utilis*, *amicus*), l'adjectif est prédicat (rang 1). Sinon, si la phrase se rend par *habeo* avec l'adjectif épithète (*Samia mihi mater fuit* ⇒ *Samiam matrem habui*), c'est un datif de possession (rang 3). Dans le doute, l'adjectif est prédicat.
@@ -59,7 +59,7 @@ COP-5 suit l'appendice du § 13.18 (I), qui donne les trois accords du nom avec 
 
 **Écarts avec Pinkster.** Deux analyses s'écartent sciemment de Pinkster : *sum* avec un lieu ou un datif de possession reste `cop` (COP-1), et *fio* avec un participe parfait n'est pas auxiliaire (COP-4). Les raisons sont résumées dans la page [Règles](../regulae.md#ecarts-avec-pinkster).
 
-**Par rapport à adnotationes-latinae.** La norme est la même. Elle précise seulement le test du participe, la liste des prédicats et leur ordre quand il y en a plusieurs.
+**Par rapport à adnotationes-latinae.** La norme est la même. Elle précise seulement le test du participe (depuis le 22 décembre 2026, celui de LD-4, avec ou sans *sum*), la liste des prédicats et leur ordre quand il y en a plusieurs.
 
 ## En bref
 

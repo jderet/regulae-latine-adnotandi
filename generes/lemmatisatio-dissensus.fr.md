@@ -22,7 +22,7 @@
 | *cui* | PRON | 456 | *quis* | *qui* | *qui* | *qui* | *qui* | *qui* | **qui** `L059160` (LX-4) |
 | *aliquam* | DET | 377 |  | *aliqui* | *aliquis* | *aliqui* | *aliqui* | *aliqui* | **aliquis** `L003084` (LP-5) |
 | *intelligere* | VERB | 344 |  |  |  | *intellego* |  | *intelligo* | **intellego** `L036992` (LX-4) |
-| *maxime* | ADV | 342 | *magis* | *magnus* | *magis* | *magne* |  | *magis* | **magnopere** `L041961` (LA-4) |
+| *maxime* | ADV | 342 | *magis* | *magnus* | *magis* | *magne* |  | *magis* | **magis** `L041894` (LA-4) |
 | *germani* | NOUN | 324 | *germanus* |  | *germani* |  | *germanus* |  | **germanus** `L030392` (LX-4) |
 | *aliquod* | DET | 320 |  | *aliqui* | *aliquis* | *aliqui* | *aliqui* | *aliqui* | **aliquis** `L003084` (LP-5) |
 | *modo* | ADV | 320 | *modo* | *modo* | *modo* | *modus* | *modo* | *modo* | **modo** `L044575` (LX-4) |
@@ -152,16 +152,16 @@
 | *illuc* | ADV | 33 | *illuc* | *illic* | *illuc* | *illuc* | *illuc* |  | **illuc** `L033774` (LX-4) |
 | *inferior* | ADJ | 33 | *inferus* |  |  | *inferus* |  | *inferior* | **inferus** `L035882` (LX-4) |
 | *paulo* | ADV | 33 | *paulo* | *paulus* | *paulo* | *paulus* |  |  | **paulo** `L051298` (LX-4) |
-| *proximum* | ADJ | 33 | *propior* |  | *proximus* | *proximus* |  |  | **propinquus** `L057578` (LJ-3) |
+| *proximum* | ADJ | 33 | *propior* |  | *proximus* | *proximus* |  |  | **propior** `L057581` (LJ-3) |
 | *siluestri* | PROPN | 33 |  |  |  |  | *syluester* | *siluester* | **Syluester** — (LX-8) |
 | *plerumque* | ADV | 32 | *plerumque* | *plerusque* | *plerumque* |  |  |  | **plerumque** `L054676` (LX-4) |
-| *proximi* | ADJ | 31 | *propior* |  | *proximus* | *proximus* | *proximus* |  | **propinquus** `L057578` (LJ-3) |
+| *proximi* | ADJ | 31 | *propior* |  | *proximus* | *proximus* | *proximus* |  | **propior** `L057581` (LJ-3) |
 | *tenebris* | NOUN | 31 | *tenebrae* | *tenebrae* | *tenebrae* | *tenebra* |  | *tenebrae* | **tenebrae** `L070150` (LX-4) |
 | *aere* | NOUN | 30 | *aes* | *aer* | *aes* | *aer* |  |  | **aer** `L002079` (LX-4) |
 | *baptismum* | NOUN | 30 |  |  | *baptismum* | *baptisma* |  |  | **baptismum** `L008387` (LX-4) |
 | *cepit* | VERB | 30 | *capio* | *capio* |  |  | *capio* | *coepio* | **capio** `L011364` (LX-4) |
 | *mensis* | NOUN | 30 |  | *mensa* | *mensis* | *mensis* | *mensis* |  | **mensis** `L043573` (LX-4) |
-| *proxima* | ADJ | 30 | *propior* | *propior* | *proximus* | *proximus* | *proximus* |  | **propinquus** `L057578` (LJ-3) |
+| *proxima* | ADJ | 30 | *propior* | *propior* | *proximus* | *proximus* | *proximus* |  | **propior** `L057581` (LJ-3) |
 | *superiora* | ADJ | 30 |  | *superus* | *superus* | *superior* |  | *superior* | **superus** `L068781` (LJ-3) |
 | *a* | NOUN | 28 |  |  |  | *ab* |  | *a* | **ab** `L000006` (LP-2) |
 | *nostris* | PRON | 28 |  |  | *noster* |  | *nos* |  | **noster** `L047094` (LX-4) |
@@ -170,7 +170,7 @@
 | *cuius* | DET | 27 |  | *qui* | *quis* |  | *qui* |  | **qui** `L059160` (LX-4) |
 | *inferioris* | ADJ | 27 |  |  |  | *inferus* |  | *infra* | **inferus** `L035882` (LX-4) |
 | *intelligentia* | NOUN | 27 |  |  |  | *intellegentia* |  | *intelligentia* | **intellegentia** `L036988` (LX-4) |
-| *sponte* | NOUN | 27 | *spons* | *sponte* | *spons* | *spons* |  | *spons* | **sponte** `L066470` (LX-4) |
+| *sponte* | NOUN | 27 | *spons* | *sponte* | *spons* | *spons* |  | *spons* | **spons** `L066470` (LS-10) |
 | *summam* | ADJ | 27 | *superus* |  | *summus* | *summus* |  | *summus* | **superus** `L068781` (LJ-3) |
 | *summi* | ADJ | 27 | *superus* |  | *summus* | *summus* | *summus* | *summus* | **superus** `L068781` (LJ-3) |
 | *adesse* | VERB | 26 | *assum* | *adsum* | *adsum* | *adsum* |  | *adsum* | **adsum** `L001591` (LX-4) |
@@ -204,7 +204,7 @@
 | *iacobi* | PROPN | 22 |  |  | *iacob* | *iacob* | *iacobus* |  | **Jacob** `L033190` (LX-4) |
 | *medium* | NOUN | 22 | *medium* | *medium* | *medium* | *medius* |  | *medium* | **medium** `L043081` (LX-4) |
 | *potissime* | ADV | 22 |  |  |  | *potius* |  | *potissime* | **potissime** `L055596` (LX-4) |
-| *proximis* | ADJ | 22 | *propior* | *propior* | *proximus* | *proximus* |  | *propior* | **propinquus** `L057578` (LJ-3) |
+| *proximis* | ADJ | 22 | *propior* | *propior* | *proximus* | *proximus* |  | *propior* | **propior** `L057581` (LJ-3) |
 | *quantum* | PRON | 22 | *quantum* |  | *quantus* |  |  |  | **quantus** `L059033` (LX-4) |
 | *ui* | NUM | 22 |  | *sex* |  | *ui* |  |  | **vi** — (LX-8) |
 | *aperte* | ADV | 21 |  | *apertus* | *aperte* | *aperte* |  | *aperte* | **aperte** `L005047` (LX-4) |
@@ -322,7 +322,7 @@
 | *infinitum* | NOUN | 12 |  |  |  | *infinitus* |  | *infinitum* | **infinitus** `L035925` (LX-4) |
 | *minimum* | ADJ | 12 |  | *minimus* | *paruus* | *paruus* |  | *paruus* | **parvus** `L051008` (LX-4) |
 | *minores* | ADJ | 12 | *paruus* | *paruus* | *paruus* | *paruus* |  | *minor* | **parvus** `L051008` (LX-4) |
-| *proximus* | ADJ | 12 | *propior* |  | *proximus* | *proximus* |  |  | **propinquus** `L057578` (LJ-3) |
+| *proximus* | ADJ | 12 | *propior* |  | *proximus* | *proximus* |  |  | **propior** `L057581` (LJ-3) |
 | *radicibus* | NOUN | 12 |  |  | *radix* |  |  | *radex* | **radix** `L059512` (LX-4) |
 | *tenebrarum* | NOUN | 12 | *tenebrae* |  | *tenebrae* | *tenebra* |  | *tenebrae* | **tenebrae** `L070150` (LX-4) |
 | *uestri* | PRON | 12 |  |  | *uester* |  |  | *uos* | **vos** `L075918` (LP-5) |
@@ -337,7 +337,7 @@
 | *milo* | PROPN | 11 |  |  | *milo* |  | *milus* |  | **Milo** `L044137` (LX-4) |
 | *nouissima* | ADJ | 11 |  | *nouissimus* | *nouissimus* |  | *nouus* | *nouus* | **novus** `L047237` (LJ-3) |
 | *posteriorum* | ADJ | 11 |  |  |  | *posterus* |  | *post* | **posterus** `L055455` (LX-4) |
-| *pudet* | VERB | 11 | *pudeo* | *pudeo* | *pudet* |  |  | *pudeo* | **pudeo** `L058232` (LX-4) |
+| *pudet* | VERB | 11 | *pudeo* | *pudeo* | *pudet* |  |  | *pudeo* | **pudet** `L058232` (LV-1) |
 | *sanctam* | ADJ | 11 |  | *sancio* | *sanctus* | *sanctus* | *sanctus* |  | **sanctus** `L062555` (LX-4) |
 | *si* | ADV | 11 |  |  | *si* | *si* | *sic* |  | **si** `L064985` (LX-4) |
 | *uellent* | VERB | 11 |  | *uolo* | *uello* | *uolo* | *uolo* |  | **volo** `L075795` (LX-4) |
@@ -391,7 +391,7 @@
 | *offert* | VERB | 9 | *offero* | *offertor* |  | *offero* |  |  | **offero** `L048595` (LX-4) |
 | *ouis* | NOUN | 9 |  | *ouis* | *ouum* | *ouis* |  | *ouis* | **ovis** `L049850` (LX-4) |
 | *parent* | VERB | 9 | *paro* | *pareo* | *pareo* |  |  |  | **pareo** `L050758` (LX-4) |
-| *propior* | ADJ | 9 | *propior* | *propior* | *prope* |  |  |  | **propinquus** `L057578` (LJ-3) |
+| *propior* | ADJ | 9 | *propior* | *propior* | *prope* |  |  |  | **propior** `L057581` (LJ-3) |
 | *quem* | DET | 9 |  | *qui* | *quis* |  |  |  | **quis** `L059360` (LP-5) |
 | *quinto* | ADV | 9 |  |  | *calendar* | *quinto* |  | *quinto* | **quinto** `L059328` (LX-4) |
 | *reuertar* | VERB | 9 | *reuertor* |  | *reuertor* |  | *reuorto* |  | **reverto** `L061062` (LX-4) |
@@ -443,9 +443,9 @@
 | *obediendum* | VERB | 7 |  |  |  | *obedio* | *oboedio* |  | **oboedio** `L047822` (LX-4) |
 | *ortu* | NOUN | 7 | *ortus* | *ortus* | *ortus* |  | *hortus* | *ortus* | **ortus** `L049611` (LX-4) |
 | *ortum* | NOUN | 7 | *ortus* |  | *ortus* | *ortus* | *hortus* |  | **ortus** `L049611` (LX-4) |
-| *piget* | VERB | 7 | *piget* |  | *pigeo* |  |  | *piget* | **pigeo** `L054097` (LX-4) |
+| *piget* | VERB | 7 | *piget* |  | *pigeo* |  |  | *piget* | **piget** `L054097` (LV-1) |
 | *propere* | ADV | 7 | *propere* | *properus* |  |  |  |  | **propere** `L057547` (LX-4) |
-| *proximam* | ADJ | 7 | *propior* | *propior* | *proximus* | *proximus* |  |  | **propinquus** `L057578` (LJ-3) |
+| *proximam* | ADJ | 7 | *propior* | *propior* | *proximus* | *proximus* |  |  | **propior** `L057581` (LJ-3) |
 | *puniendo* | VERB | 7 |  |  | *punior* | *punio* |  |  | **punio** `L058460` (LX-4) |
 | *restitit* | VERB | 7 | *resisto* | *resto* | *resisto* |  |  |  | **resisto** `L060792` (LX-4) |
 | *rupes* | NOUN | 7 | *rupes* | *rupes* | *rupis* |  |  | *rupes* | **rupes** `L061765` (LX-4) |
@@ -585,7 +585,7 @@
 | *ilico* | ADV | 4 | *illico* |  | *ilico* |  |  |  | **ilico** `L033622` (LX-4) |
 | *inclita* | ADJ | 4 | *inclutus* |  |  |  |  | *inclitus* | **inclutus** `L034880` (LX-4) |
 | *ingemuit* | VERB | 4 |  | *ingemisco* | *ingemo* |  |  |  | **ingemo** `L036082` (LX-4) |
-| *intima* | ADJ | 4 | *interior* |  |  | *intimus* |  |  | **intimus** `L037501` (LJ-3) |
+| *intima* | ADJ | 4 | *interior* |  |  | *intimus* |  |  | **interior** `L037209` (LJ-3) |
 | *io* | PROPN | 4 |  | *io* |  | *iohannes* |  |  | **Io** `L037825` (LX-4) |
 | *large* | ADV | 4 |  | *largus* | *large* | *large* |  |  | **large** `L039342` (LX-4) |
 | *licitum* | VERB | 4 |  |  | *liceo* | *licet* |  |  | **liceo** `L040357` (LX-4) |
@@ -683,7 +683,7 @@
 | *leuitas* | NOUN | 3 |  |  | *leuites* | *leuitas* |  | *leuitas* | **levitas** `L040169` (LX-4) |
 | *liberorum* | NOUN | 3 | *liberi* |  |  | *liber* |  | *liberi* | **liberi** `L040253` (LX-4) |
 | *meritorum* | VERB | 3 |  |  | *mereor* | *mereo* |  |  | **mereo** `L043690` (LX-4) |
-| *miliens* | ADV | 3 |  | *millies* | *miliens* |  |  |  | **millies** `L044132` (LX-4) |
+| *miliens* | ADV | 3 |  | *millies* | *miliens* |  |  |  | **milliens** `L044132` (LN-4) |
 | *minimam* | ADJ | 3 |  |  | *minimus* | *paruus* |  | *paruus* | **parvus** `L051008` (LX-4) |
 | *misso* | VERB | 3 |  |  | *misso* | *mitto* |  |  | **mitto** `L044489` (LX-4) |
 | *moreris* | VERB | 3 | *morior* |  | *moror* |  |  |  | **morior** `L044989` (LX-4) |
@@ -698,7 +698,7 @@
 | *plebes* | NOUN | 3 |  | *plebs* | *plebes* |  | *plebs* |  | **plebs** `L054634` (LX-4) |
 | *potissimum* | ADJ | 3 |  |  |  | *potior* |  | *potis* | **potis** `L055594` (LX-4) |
 | *prosperum* | ADJ | 3 | *prosper* |  | *prosperus* |  |  |  | **prosper** `L057771` (LX-4) |
-| *proximae* | ADJ | 3 |  | *propior* |  | *proximus* |  |  | **propinquus** `L057578` (LJ-3) |
+| *proximae* | ADJ | 3 |  | *propior* |  | *proximus* |  |  | **propior** `L057581` (LJ-3) |
 | *proximo* | NOUN | 3 | *proximum* |  | *proximum* | *proximus* |  |  | **proximum** `L057975` (LX-4) |
 | *quereretur* | VERB | 3 |  | *queror* |  |  |  | *quaero* | **quaero** `L058939` (LX-4) |
 | *queruntur* | VERB | 3 |  | *queror* |  |  |  | *quaero* | **quaero** `L058939` (LX-4) |

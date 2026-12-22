@@ -19,8 +19,8 @@ const EXO = path.join(RACINE, 'docs', 'exercitia');
 const VOCAB = path.resolve(RACINE, '..', 'adnotationes-latinae', 'scripts', 'annotation', 'lemmes.tsv');
 const EXCLUES = [];
 // Lemmes imposés par une règle explicite alors que le Vocabularium n'a pas d'entrée de ce nom :
-// fio (LV-4, LEM-2 ; le Vocabularium en fait un renvoi vers facio).
-const LEMMES_IMPOSES = new Set(['fio']);
+// fio (LV-4, LEM-2 ; le Vocabularium en fait un renvoi vers facio) ; formes publiées par LV-1, LS-3, LS-10, LA-3 et LN-4.
+const LEMMES_IMPOSES = new Set(['fio', 'pudet', 'piget', 'spons', 'noctu', 'superi', 'deciens', 'milliens']);
 
 const sansLiens = s => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
 

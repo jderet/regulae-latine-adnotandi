@@ -157,7 +157,7 @@ audio audio VERB 0 root
 § ls-10d LS-10
 # note = sua sponte : sponte nom, sua son déterminant (I, § 11.30)
 sua suus DET 2 det
-sponte sponte NOUN 3 obl @LS-10:UL
+sponte spons NOUN 3 obl @LS-10:UL
 uenit venio VERB 0 root
 
 § np-06d NP-6
@@ -225,6 +225,6 @@ olet oleo VERB 0 root
 cancer cancer NOUN 1 appos @EX-4:HD @ORD-1:D
 
 § ld-06d LD-6 LS-4
-# note = habitants absents de la liste des peuples : lemme au pluriel, comme le Vocabularium
-Abellani Abellani PROPN 2 nsubj @LD-6:UL @LS-4:L
+# note = habitants absents de la liste des peuples : singulier régulier (-i ⇒ -us)
+Abellani Abellanus PROPN 2 nsubj @LD-6:UL @LS-4:L
 ueniunt venio VERB 0 root

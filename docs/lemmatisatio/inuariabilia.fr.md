@@ -17,9 +17,11 @@
     | *neu*, *neve* | *neve* |
     | *ut*, *uti*, *utei* | *ut* |
     | *quom*, *cum* (conjonction) | *cum* |
+    | *sicut*, *sicuti* | *sicut* |
+    | *velut*, *veluti* | *velut* |
     | *nil*, *nihil* | *nihil* (LP-8) |
-    | *nisi* ; *ni* | deux lemmes : *ni* a son entrée |
-    | *tamen*, *tamenetsi* | deux lemmes |
+
+    Ne sont pas des doublets, et gardent chacun leur lemme : *ni* et *nisi*, *tamen* et *tamenetsi*, *nam* et *namque*.
 
     **LI-3. Homonymes invariables.**
 

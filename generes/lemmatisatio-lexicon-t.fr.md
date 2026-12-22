@@ -196,7 +196,7 @@
 | **tepor** | NOUN | `L070250` | 5 |  |  | tepor 5 |  |  |  |
 | **Teppulus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Teppulus 2 |  |
 | **ter** | ADV | `L070254` | 25 | ter 4 | ter 3 | ter 16 | ter 1 |  | ter 1 |
-| **terdecies** | ADV | `L070259` | 1 |  | terdeciens 1 |  |  |  |  |
+| **terdeciens** | ADV | `L070259` | 1 |  | terdeciens 1 |  |  |  |  |
 | **terebinthinus** | ADJ | `L070264` | 1 |  | terebinthinus 1 |  |  |  |  |
 | **terebinthus** | NOUN | `L070266` | 1 |  |  | terebinthus 1 |  |  |  |
 | **terebro** | VERB | `L070272` | 3 |  |  | terebro 3 |  |  |  |
@@ -299,7 +299,7 @@
 | **Teutfridus** (LX-8, hors Vocabularium) | PROPN | — | 105 |  |  |  |  | Teutfridus 105 |  |
 | **Teutius** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Teutius 2 |  |
 | **Teutonicus** | ADJ | `L070625` | 1 |  |  |  |  |  | teutonicus 1 |
-| **Teutonus** | NOUN | — | 4 |  |  | Teutoni 4 |  |  |  |
+| **Teutonus** | NOUN | `L070623` | 4 |  |  | Teutoni 4 |  |  |  |
 | **Teutpaldus** (LX-8, hors Vocabularium) | PROPN | — | 96 |  |  |  |  | Teutpaldus 96 |  |
 | **Teutpascium** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Teutpascium 1 |  |
 | **Teutpertulus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Teutpertulus 4 |  |
@@ -356,7 +356,7 @@
 | **Thessalia** | PROPN | `L070970` | 4 |  | Thessalia 1 | Thessalia 1 |  |  | thessalia 2 |
 | **Thessalicus** | ADJ | `L070971` | 1 | thessalicus 1 |  |  |  |  |  |
 | **Thessalonica** | PROPN | `L070975` | 23 |  |  | Thessalonica 23 |  |  |  |
-| **Thessalonicenses** | NOUN | `L070977` | 3 |  |  | Thessalonicenses 3 |  |  |  |
+| **Thessalonicensis** | NOUN | `L070977` | 3 |  |  | Thessalonicenses 3 |  |  |  |
 | **thessalonicensis** (LX-8, hors Vocabularium) | ADJ | — | 8 |  |  |  | thessalonicensis 8 |  |  |
 | **Thessalus** | ADJ | `L070978` | 2 | thessalus 1 | Thessalus 1 |  |  |  |  |
 | **Thetis** | PROPN | `L070993` | 2 | thetis 2 |  |  |  |  |  |
@@ -374,7 +374,7 @@
 | **Thurii** | ADJ | `L071132` | 1 |  | Thurii 1 |  |  |  |  |
 | **Thurium** | PROPN | `L071136` | 1 |  |  | Thurium 1 |  |  |  |
 | **Thyatira** | PROPN | `L071142` | 3 |  |  | Thyatira 3 |  |  |  |
-| **Thyatireni** | NOUN | `L071143` | 1 |  |  | Thyatireni 1 |  |  |  |
+| **Thyatirenus** | NOUN | `L071143` | 1 |  |  | Thyatireni 1 |  |  |  |
 | **Thyestes** | PROPN | `L071148` | 4 | thyestes 4 |  |  |  |  |  |
 | **Thyesteus** | ADJ | `L071149` | 1 | thyesteus 1 |  |  |  |  |  |
 | **Thyiades** | NOUN | `L071151` | 1 | thyas 1 |  |  |  |  |  |
@@ -453,7 +453,7 @@
 | **tollero** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | tollero 1 |
 | **tollo** | VERB | `L071603` | 291 | tollo 12 | tollo 21 | tollo 106 | tollo 124 | tollo 16 | tollo 12 |
 | **Tolosa** | PROPN | `L071605` | 1 |  |  | Tolosa 1 |  |  |  |
-| **Tolosates** | NOUN | `L071609` | 1 |  |  | Tolosates 1 |  |  |  |
+| **Tolosas** | NOUN | `L071609` | 1 |  |  | Tolosates 1 |  |  |  |
 | **tomentum** | NOUN | `L071623` | 1 |  | tomentum 1 |  |  |  |  |
 | **Tomyris** | PROPN | `L071632` | 1 |  |  |  |  |  | tamiris 1 |
 | **Tonans** | ADJ | `L071635` | 6 | tonans 6 |  |  |  |  |  |
@@ -607,7 +607,7 @@
 | **Trecasiana** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Trecasiana 1 |  |
 | **trecentesimus** | ADJ | `L072235` | 1 |  |  |  |  |  | trecentesimus 1 |
 | **trecenti** | NUM | `L072236` | 19 |  | trecenti 2 | trecenti 4 |  | trecenti 13 |  |
-| **trecenties** | ADV | `L072237` | 1 |  | trecenties 1 |  |  |  |  |
+| **trecentiens** | ADV | `L072237` | 1 |  | trecenties 1 |  |  |  |  |
 | **tredecim** | NUM | `L072240` | 1 |  |  |  |  | tredecim 1 |  |
 | **tredenus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  |  | tredenus 1 |
 | **Trefulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Trefulus 1 |  |
@@ -717,8 +717,8 @@
 | **Troades** (LX-8, hors Vocabularium) | PROPN | — | 2 | troades 2 |  |  |  |  |  |
 | **Troas** | PROPN | `L072753` | 6 |  |  | Troas 6 |  |  |  |
 | **Troja** | PROPN | `L072785` | 17 | troia 15 |  |  |  |  | troia 2 |
-| **Trojani** | PROPN | `L072787` | 1 |  | Troiani 1 |  |  |  |  |
 | **Trojanus** | ADJ | `L072789` | 6 |  | Troianus 1 |  |  |  | troianus 5 |
+| **Trojanus** | PROPN | `L072787` | 1 |  | Troiani 1 |  |  |  |  |
 | **Troicus** | ADJ | `L072791` | 3 | troicus 3 |  |  |  |  |  |
 | **Troilus** | PROPN | `L072793` | 1 | troilus 1 |  |  |  |  |  |
 | **tronus** (LE-7, Du Cange : TRONUS) | NOUN | — | 2 |  |  |  |  |  | tronus 2 |
@@ -817,9 +817,9 @@
 | **Tuscanicus** | ADJ | `L073191` | 5 |  |  |  |  |  | tuscanus 5 |
 | **Tuscia** | PROPN | `L073196` | 13 |  |  |  |  | Tuscia 2 | tuscia 11 |
 | **Tuscilius** | PROPN | `L073198` | 1 |  |  | Tuscilius 1 |  |  |  |
-| **Tusculani** | NOUN | `L073201` | 1 |  |  | Tusculani 1 |  |  |  |
 | **Tusculanum** | PROPN | `L073202` | 1 |  |  | Tusculanum 1 |  |  |  |
 | **Tusculanus** | ADJ | `L073203` | 16 |  |  | Tusculanus 16 |  |  |  |
+| **Tusculanus** | NOUN | `L073201` | 1 |  |  | Tusculani 1 |  |  |  |
 | **Tuscus** | ADJ | `L073209` | 11 |  | Tuscus 1 | Tuscus 1 |  |  | tuscus 9 |
 | **tussis** | NOUN | `L073222` | 1 |  |  |  | tussis 1 |  |  |
 | **tutamentum** | NOUN | `L073227` | 1 |  |  |  |  |  | tutamentum 1 |

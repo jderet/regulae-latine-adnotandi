@@ -118,7 +118,7 @@
 | **Ravenna** | PROPN | `L059700` | 1 |  | Ravenna 1 |  |  |  |  |
 | **Ravennas** | ADJ | `L059701` | 2 |  |  | Ravennas 1 |  |  | rauennas 1 |
 | **Ravi** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Raui 1 |  |
-| **Rauracus** | NOUN | `L059713` | 3 |  |  | Rauraci 3 |  |  |  |
+| **Rauracus** | NOUN | `L059711` | 3 |  |  | Rauraci 3 |  |  |  |
 | **re** | ADV | `L059722` | 33 |  |  | re 33 |  |  |  |
 | **reacquiro** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  | reacquiro 1 |  |  |
 | **reaedifico** | VERB | `L059727` | 2 |  |  | redaedifico 2 |  |  |  |
@@ -545,8 +545,8 @@
 | **Rhinton** | PROPN | `L061201` | 1 |  |  | Rhinton 1 |  |  |  |
 | **Rhodanus** | PROPN | `L061224` | 10 |  |  | Rhodanus 10 |  |  |  |
 | **Rhode** | PROPN | `L061227` | 1 |  |  | Rhode 1 |  |  |  |
-| **Rhodii** | PROPN | `L061233` | 1 |  | Rhodii 1 |  |  |  |  |
 | **Rhodius** | ADJ | `L061238` | 3 |  |  | Rhodius 3 |  |  |  |
+| **Rhodius** | PROPN | `L061233` | 1 |  | Rhodii 1 |  |  |  |  |
 | **Rhodos** | PROPN | `L061252` | 4 |  |  | Rhodos 4 |  |  |  |
 | **Rhosicus** | ADJ | `L061282` | 1 |  |  | Rhosicus 1 |  |  |  |
 | **rhythmor** (LX-8, hors Vocabularium) | VERB | — | 3 |  |  |  |  |  | rhythmor 3 |

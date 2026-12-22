@@ -50,8 +50,8 @@ scripsit scribo VERB 0 root
 
 § ptc-04 PTC-4 SUB-2
 # note = participe substantivé : relation de sa fonction, VERB sous le lemme du verbe
-amantes amo VERB 2 nsubj VerbForm=Part @PTC-4 @SUB-2:ULHD
-amentes amens ADJ 0 root
+currentes curro VERB 2 nsubj VerbForm=Part @PTC-4 @SUB-2:ULHD
+fessi fessus ADJ 0 root
 sunt sum AUX 2 cop
 
 § ptc-05 PTC-5 LJ-5 PTC-1

@@ -1,6 +1,6 @@
 # Benchmark
 
-The [checker](verification.md) tests what can be tested mechanically: tree shape, closed classes, function words. It cannot tell whether `mihi` is `obl:arg` or `obl`, or whether *maxime* is lemmatised *magnopere*. The benchmark answers another question: **does an annotator, human or automatic, apply the standard?** It consists of a gold corpus of minimal sentences and a script that measures conformity rule by rule.
+The [checker](verification.md) tests what can be tested mechanically: tree shape, closed classes, function words. It cannot tell whether `mihi` is `obl:arg` or `obl`, or whether *maxime* is lemmatised *magis*. The benchmark answers another question: **does an annotator, human or automatic, apply the standard?** It consists of a gold corpus of minimal sentences and a script that measures conformity rule by rule.
 
 ```bash
 python3 scripts/benchmark.py valider                       # check the gold and regenerate the files
@@ -48,7 +48,7 @@ An ambiguous sentence has a reference tree and one or more alternative trees ([A
 
 If the system tokenises differently, words are aligned by character offsets; an unaligned word fails its probes. `--json` writes the details.
 
-Every rule has been validated by the author and counts toward the conformity rate. A rule awaiting validation would be scored separately. Procedural rules (GEN-1, LX-1, LX-2, LX-4, LX-5, LX-9, LH-5, LE-7: priorities, lookup in the Vocabularium and Du Cange, choice between homonyms) are probed through their effect on a word: the lemma and `Lemme=` identifier chosen, the `DuCange=` headword, the analysis the prevailing rule imposes. LX-9 (uniqueness) is a pair: two spellings of the same word must receive the same lemma.
+Every rule counts toward the conformity rate. All have been validated by the author. A rule awaiting validation would be scored separately. Procedural rules (GEN-1, LX-1, LX-2, LX-4, LX-5, LX-9, LH-5, LE-7: priorities, lookup in the Vocabularium and Du Cange, choice between homonyms) are probed through their effect on a word: the lemma and `Lemme=` identifier chosen, the `DuCange=` headword, the analysis the prevailing rule imposes. LX-9 (uniqueness) is a pair: two spellings of the same word must receive the same lemma.
 
 ## Gold validation
 

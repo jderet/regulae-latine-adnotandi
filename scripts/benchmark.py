@@ -73,7 +73,9 @@ EN_ATTENTE = set()  # règles en attente de validation : aucune depuis le 12 dé
 NON_SONDABLES = {}
 # Lemmes imposés par une règle alors que le Vocabularium n'a pas d'entrée de ce nom : fio (LV-4, LEM-2),
 # multum (LA-3, LA-4 : plus, plurimum ⇒ multum, que le Vocabularium traite en renvoi vers multus).
-LEMMES_IMPOSES = {"fio", "multum"}
+# Formes que la norme publie à la place de celles du Vocabularium (LV-1, LS-3, LS-4, LS-10, LA-3, LN-4, LP-7).
+LEMMES_IMPOSES = {"fio", "multum", "pudet", "piget", "ningo", "advesperasco", "spons", "noctu", "superi", "deciens",
+                  "hujusmodi", "Abellanus"}
 UPOS = set("NOUN PROPN PRON DET ADJ NUM VERB AUX ADV ADP SCONJ CCONJ PART INTJ PUNCT X".split())
 CHAMPS = {"H": "tête", "D": "relation", "U": "catégorie", "L": "lemme", "F": "traits", "M": "MISC",
           "S": "segmentation", "E": "DEPS"}

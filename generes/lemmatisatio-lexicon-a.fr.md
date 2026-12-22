@@ -461,7 +461,7 @@
 | **aequanimiter** | ADV | `L002003` | 1 |  |  |  |  | aequanimiter 1 |  |
 | **aequator** | NOUN | `L002007` | 1 |  |  |  |  |  | aequator 1 |
 | **aeque** | ADV | `L002009` | 6 |  |  | aeque 6 |  |  |  |
-| **Aequiculani** | NOUN | `L002015` | 1 |  |  | Aequi 1 |  |  |  |
+| **Aequiculanus** | NOUN | `L002015` | 1 |  |  | Aequi 1 |  |  |  |
 | **aequinoctialis** | ADJ | `L002040` | 6 |  |  |  |  |  | aequinoctialis 6 |
 | **aequinoctium** | NOUN | `L002041` | 1 |  |  | aequinoctium 1 |  |  |  |
 | **aequiparantia** | NOUN | `L002044` | 1 |  |  |  | aequiparantia 1 |  |  |
@@ -496,7 +496,7 @@
 | **aestimatorius** | ADJ | `L002187` | 1 |  |  |  | aestimatorius 1 |  |  |
 | **aestimo** | VERB | `L002191` | 96 | aestimo 1 | aestimo 2 | aestimo 27 | aestimo 62 | aestimo 2 | aestimo 2 |
 | **aestiva** | NOUN | `L002192` | 2 |  |  | aestiva 2 |  |  |  |
-| **Aestius** | NOUN | — | 1 | aestii 1 |  |  |  |  |  |
+| **Aestius** | NOUN | `L002182` | 1 | aestii 1 |  |  |  |  |  |
 | **aestivus** | ADJ | `L002200` | 12 | aestiuus 3 | aestivus 1 | aestivus 6 |  | aestiuus 1 | aestiuus 1 |
 | **aestuarium** | NOUN | `L002205` | 2 |  |  | aestuarium 2 |  |  |  |
 | **aestuo** | VERB | `L002207` | 3 | aestuo 1 |  | aestuo 2 |  |  |  |
@@ -739,7 +739,7 @@
 | **aliquis** | PRON | `L003084` | 2356 | aliquis 29 | aliquis 12 | aliquis 169 | aliquis 1975 | aliquis 106 | aliquis 65 |
 | **aliquot** | ADJ | `L003090` | 1 |  | aliquot 1 |  |  |  |  |
 | **aliquot** | DET | `L003090` | 16 |  | aliquot 3 | aliquot 13 |  |  |  |
-| **aliquoties** | ADV | `L003092` | 2 |  |  | aliquotiens 1 | aliquotiens 1 |  |  |
+| **aliquotiens** | ADV | `L003092` | 2 |  |  | aliquotiens 1 | aliquotiens 1 |  |  |
 | **Aliseus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Aliseus 4 |  |
 | **Alisus** (LX-8, hors Vocabularium) | PROPN | — | 16 |  |  |  |  | Alisus 16 |  |
 | **aliter** | ADV | `L003101` | 154 | aliter 1 | aliter 2, alius 1 | aliter 18 | aliter 78, alius 16 | aliter 3 | aliter 35 |
@@ -865,12 +865,12 @@
 | **ambactus** | NOUN | `L003507` | 1 |  |  | ambactus 1 |  |  |  |
 | **ambages** | NOUN | `L003510` | 2 | ambages 1 |  |  |  |  | ambages 1 |
 | **ambarrus** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  | Ambarrus 2 |  |  |  |
-| **Ambiani** | NOUN | `L003524` | 2 |  |  | Ambiani 2 |  |  |  |
+| **Ambianus** | NOUN | `L003524` | 2 |  |  | Ambiani 2 |  |  |  |
 | **ambigo** | VERB | `L003543` | 1 |  |  | ambigo 1 |  |  |  |
 | **ambiguitas** | NOUN | `L003545` | 1 |  |  | ambiguitas 1 |  |  |  |
 | **ambiguum** | NOUN | `L003548,L003549` | 2 | ambiguum 2 |  |  |  |  |  |
 | **ambiguus** | ADJ | `L003550` | 4 | ambiguus 1 | ambiguus 2 |  |  |  | ambiguus 1 |
-| **Ambiliati** | NOUN | `L003552` | 1 |  |  | Ambiliati 1 |  |  |  |
+| **Ambiliatus** | NOUN | `L003552` | 1 |  |  | Ambiliati 1 |  |  |  |
 | **ambio** | VERB | `L003555` | 10 | ambio 8 |  | ambio 2 |  |  |  |
 | **Ambiorix** | PROPN | `L003556` | 16 |  |  | Ambiorix 16 |  |  |  |
 | **ambitio** | NOUN | `L003559` | 11 | ambitio 1 | ambitio 3 | ambitio 7 |  |  |  |
@@ -1264,9 +1264,9 @@
 | **aquilo** | NOUN | `L005582` | 16 |  | aquilo 1 | aquilo 5 |  | aquilo 10 |  |
 | **aquilo** | PROPN | `L005582` | 1 | aquilo 1 |  |  |  |  |  |
 | **Aquinum** | PROPN | `L005597` | 4 |  |  | Aquinum 3 |  |  | aquinum 1 |
-| **Aquitani** | NOUN | `L005599` | 3 |  |  | Aquitani 3 |  |  |  |
 | **Aquitania** | PROPN | `L005600` | 6 |  |  | Aquitania 6 |  |  |  |
 | **Aquitanus** | ADJ | `L005603` | 1 |  |  | Aquitanus 1 |  |  |  |
+| **Aquitanus** | NOUN | `L005599` | 3 |  |  | Aquitani 3 |  |  |  |
 | **aquosus** | ADJ | `L005607` | 1 |  |  | aquosus 1 |  |  |  |
 | **ara** | NOUN | `L005610,L005611` | 37 | ara 27 | ara 7 | ara 1 | ara 1 |  | ara 1 |
 | **ara** | PROPN | `L005610,L005611` | 2 |  |  | Asa 2 |  |  |  |
@@ -1287,7 +1287,7 @@
 | **aratio** | NOUN | `L005679` | 2 |  |  | aratio 2 |  |  |  |
 | **arator** | NOUN | `L005682` | 2 |  |  | arator 1 |  |  | arator 1 |
 | **aratrum** | NOUN | `L005687` | 9 | aratrum 1 |  | aratrum 4 |  |  | aratrum 4 |
-| **Aravisci** | NOUN | `L005693` | 2 | arauisci 2 |  |  |  |  |  |
+| **Araviscus** | NOUN | `L005693` | 2 | arauisci 2 |  |  |  |  |  |
 | **Araus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Araus 1 |  |  |  |
 | **Araxes** | PROPN | `L005704` | 1 | araxes 1 |  |  |  |  |  |
 | **arbiter** | NOUN | `L005721` | 10 | arbiter 7 |  | arbiter 2 |  |  | arbiter 1 |
@@ -1359,7 +1359,7 @@
 | **arduus** | ADJ | `L005964` | 13 | arduus 3 | arduus 3 | arduus 2 | arduus 2 |  | arduus 3 |
 | **area** | NOUN | `L005965` | 29 |  | area 1 | area 17 |  | area 10 | area 1 |
 | **area** | PROPN | `L005965` | 1 |  |  |  |  | area 1 |  |
-| **Arecomici** | NOUN | `L005969` | 1 |  |  | Volcae 1 |  |  |  |
+| **Arecomicus** | NOUN | `L005969` | 1 |  |  | Volcae 1 |  |  |  |
 | **arefacio** | VERB | `L005972` | 1 |  |  | arefacio 1 |  |  |  |
 | **areo** | VERB | `L005985` | 13 | areo 4 | areo 1 | areo 7 |  |  | areo 1 |
 | **areola** | NOUN | `L005986` | 1 |  |  |  |  |  | areola 1 |
@@ -1627,8 +1627,8 @@
 | **Athamantis** | PROPN | `L007217` | 1 |  | Athamantis 1 |  |  |  |  |
 | **Athanasius** | NOUN | `L007222` | 3 |  |  |  | athanasius 3 |  |  |
 | **Athenae** | PROPN | `L007224` | 23 |  | Athenae 2 | Athenae 21 |  |  |  |
-| **Athenienses** | PROPN | `L007233` | 2 |  | Athenienses 2 |  |  |  |  |
 | **Atheniensis** | ADJ | `L007234` | 6 |  |  | Atheniensis 5 | atheniensis 1 |  |  |
+| **Atheniensis** | PROPN | `L007233` | 2 |  | Athenienses 2 |  |  |  |  |
 | **Athenio** | PROPN | `L007235` | 1 |  |  | Athenio 1 |  |  |  |
 | **athleta** | NOUN | `L007250` | 6 |  |  |  |  |  | athleta 6 |
 | **athletizo** (LX-8, hors Vocabularium) | VERB | — | 3 |  |  |  |  |  | athletizo 3 |
@@ -1782,7 +1782,7 @@
 | **avidus** | ADJ | `L007732` | 20 | auidus 15 | avidus 2 | avidus 1 |  |  | auidus 2 |
 | **avieo** (LX-8, hors Vocabularium) | VERB | — | 2 |  |  |  |  |  | auieo 2 |
 | **Avinichisus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Auinichisus 1 |  |
-| **Aviones** | NOUN | `L007737` | 1 | auiones 1 |  |  |  |  |  |
+| **Avio** | NOUN | `L007737` | 1 | auiones 1 |  |  |  |  |  |
 | **avis** | NOUN | `L007739` | 37 | auis 7 | avis 6 | avis 10 | auis 12 |  | auis 2 |
 | **Avitus** | PROPN | `L007745` | 1 |  |  |  |  | Auitus 1 |  |
 | **avitus** | ADJ | `L007746` | 1 |  |  |  |  |  | auitus 1 |
@@ -1836,8 +1836,8 @@
 | **Aurulus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Aurulus 4 |  |
 | **aurum** | NOUN | `L007877` | 77 | aurum 10 | aurum 1 | aurum 18 | aurum 9 | aurum 27 | aurum 12 |
 | **Aurunculeius** | PROPN | `L007879` | 3 |  |  | Aurunculeius 3 |  |  |  |
-| **Ausci** | NOUN | `L007888` | 1 |  |  | Ausci 1 |  |  |  |
 | **ausculto** | VERB | `L007896` | 3 |  |  | ausculto 1 |  | ausculto 2 |  |
+| **Auscus** | NOUN | `L007888` | 1 |  |  | Ausci 1 |  |  |  |
 | **Auselmus** (LX-8, hors Vocabularium) | PROPN | — | 10 |  |  |  |  | Auselmus 10 |  |
 | **Auser** | PROPN | `L007898` | 8 |  |  |  |  | Auser 8 |  |
 | **Auserculus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Auserculus 6 |  |

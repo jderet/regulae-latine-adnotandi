@@ -170,7 +170,7 @@
 | **quingentesimo** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | quingentesimo 1 |  |  |  |
 | **quingenti** | ADJ | `L059238` | 3 |  | quingenti 3 |  |  |  |  |
 | **quingenti** | NUM | `L059238` | 9 |  |  | quingenti 7 |  | quingenti 2 |  |
-| **quingenties** | ADV | `L059239` | 1 |  | quingentiens 1 |  |  |  |  |
+| **quingentiens** | ADV | `L059239` | 1 |  | quingentiens 1 |  |  |  |  |
 | **quini** | ADJ | `L059240` | 5 | quinus 1 | quini 1 | quini 3 |  |  |  |
 | **quinimmo** | ADV | `L059242` | 15 |  |  |  | quinimmo 15 |  |  |
 | **quinquageni** | ADJ | `L059248` | 2 |  |  | quinquageni 2 |  |  |  |

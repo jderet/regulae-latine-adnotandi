@@ -9,7 +9,10 @@
     - au passif pour un déponent (*sequor*, *hortor*, *patior*, *orior*) ;
     - à l'actif pour un semi-déponent (*audeo*, *gaudeo*, *soleo*, *fido* ; *confido*, *diffido*) ;
     - pour un verbe défectif, la forme qui est vedette du Vocabularium : *coepio* (Lewis & Short, et non *coepi*), *memini*, *odi*, *novi* ⇒ *nosco* (voir LV-6), *aio*, *inquam*, *quaeso*, *infit*, *ave* ⇒ *aveo* 2 « se bien porter » (distinct de *aveo* 1 « désirer »), *salve* ⇒ *salveo*, *vale* ⇒ *valeo* (*salve* adverbe, entrée propre, seulement au sens « bien »), *cedo* « donne » ⇒ *cedo* 2 (`Lemme=` distinct de *cedo* « céder ») ;
-    - pour un verbe impersonnel, la troisième personne du singulier, si c'est la vedette du Vocabularium (*oportet*, *licet*, *libet*, *decet*, *taedet*, *paenitet*, *ningit*, *interest*, *refert*) ; sinon la première personne de la vedette (*piget* ⇒ *pigeo*, *pudet* ⇒ *pudeo*, *miseret* ⇒ *misereo*, *pluit* ⇒ *pluo*, *tonat* ⇒ *tono*, *constat* ⇒ *consto*, *accidit* ⇒ *accido* 2, *placet* ⇒ *placeo*). *interest* et *refert* impersonnels ont leur propre entrée, distincte de *intersum* et *refero*.
+    - pour un verbe impersonnel, la troisième personne du singulier s'il n'a pas d'emploi personnel, ou s'il ne l'a que rarement : c'est la liste fermée *oportet*, *licet*, *libet*, *decet*, *paenitet*, *piget*, *pudet*, *taedet*, *interest*, *refert*. *interest* et *refert* impersonnels ont leur propre entrée, distincte de *intersum* et *refero* ;
+    - pour un verbe impersonnel qui a aussi un emploi personnel régulier, la première personne : *miseret* ⇒ *misereo*, *constat* ⇒ *consto*, *accidit* ⇒ *accido* 2, *placet* ⇒ *placeo*. Les verbes de météorologie en sont, car ils admettent un sujet (*Iuppiter tonat*, *dies illucescit*, [IMP-6](../phaenomena/impersonalia.md#regle)) : *pluit* ⇒ *pluo*, *tonat* ⇒ *tono*, *ningit* ⇒ *ningo*, *lucescit* ⇒ *lucesco*, *advesperascit* ⇒ *advesperasco*.
+
+    *paenitet*, *piget*, *pudet* et *taedet* forment une seule classe chez Pinkster (I, § 4.48), avec la même construction. Le Vocabularium publie pourtant *paenitet* et *taedet* à la troisième personne, *pigeo* et *pudeo* à la première. La norme les aligne. De même, il publie *ningit* et *advesperascit*, mais *pluo* et *vesperasco*. Dans les deux cas, `Lemme=` reste l'identifiant de l'entrée (L058232 pour *pudet*, L054097 pour *piget*).
 
     **LV-2. *sum* et ses composés.**
 
@@ -19,7 +22,7 @@
 
     **LV-3. Verbes irréguliers.** *eo* et ses composés (*abeo*, *redeo*, *pereo*, *veneo* « être vendu », distinct de *venio*), *fero* et ses composés (*affero*, *aufero*, *confero*, *differo*, *effero*, *infero*, *offero*, *perfero*, *profero*, *refero*, *suffero*, *tollo* avec *sustuli*, *sublatus*), *volo*, *nolo*, *malo*, *fio*, *edo* 1 « manger » (*est*, *esse* « il mange », « manger » ; voir LH-4), distinct de *edo* 2 « publier », *do* et ses composés en *-do* (*addo*, *condo*, *reddo*… 3e conjugaison : lemmes distincts de *do*).
 
-    **LV-4. *fio* et *facio*.** Les formes de *fio* (*fit*, *fiunt*, *fieri*, *fiat*) ont pour lemme *fio*. Les formes passives de *facio* faites sur son radical (*factus*, *factum est*, *faciendus*) ont pour lemme *facio*. *fieri* n'est jamais lemmatisé *facio*. Les composés en *-ficio* ont un passif régulier (*efficitur* ⇒ *efficio*) ; Le passif en *-fio* des composés en *-facio* (*calefio*, *patefio*) a le lemme en *-facio* quand le Vocabularium n'a pas d'entrée en *-fio* (*calefit* ⇒ *calefacio*).
+    **LV-4. *fio* et *facio*.** Les formes de *fio* (*fit*, *fiunt*, *fieri*, *fiat*) ont pour lemme *fio*. Les formes passives de *facio* faites sur son radical (*factus*, *factum est*, *faciendus*) ont pour lemme *facio*. *fieri* n'est jamais lemmatisé *facio*. Les composés en *-ficio* ont un passif régulier (*efficitur* ⇒ *efficio*). Le passif en *-fio* des composés en *-facio* (*calefio*, *patefio*) a le lemme en *-facio* quand le Vocabularium n'a pas d'entrée en *-fio* (*calefit* ⇒ *calefacio*).
 
     **LV-5. Formes non finies.** Le participe présent, parfait et futur, le gérondif, l'adjectif verbal (gérondif) et le supin ont le lemme du verbe : *amans*, *amatus*, *amaturus*, *amandi*, *amandus*, *amatum*, *amatu* ⇒ *amo* ([GER-1](../phaenomena/gerundium-gerundivum.md#regle), [PTC-5](../phaenomena/participium.md#regle), [SUP-1](../phaenomena/supinum.md#regle)). Exceptions :
 
@@ -62,8 +65,8 @@
 ## Tests
 
 1. **Quel verbe ?** On cherche le parfait ou l'infinitif dans le paradigme : il départage la plupart des homonymes (LV-7). On ne lemmatise jamais une forme ambiguë sur la seule fréquence.
-2. **Participe ou adjectif ?** Voir LJ-5 : il faut une entrée d'adjectif dans le Vocabularium **et** un emploi qui n'a ni complément verbal, ni valeur temporelle, ni agent.
-3. **Impersonnel ?** Si la vedette du Vocabularium est à la 3e personne (*oportet*), c'est le lemme. Sinon, c'est la 1re personne (*accidit* ⇒ *accido*).
+2. **Participe ou adjectif ?** Voir LJ-5 : on applique les sept tests de [LD-4](subordinata.md#4-regles), même avec *sum* (*porta aperta est* ⇒ *apertus*, *porta a servo aperta est* ⇒ *aperio*).
+3. **Impersonnel ?** Si le verbe est dans la liste fermée de LV-1 (*oportet*, *pudet*), le lemme est la 3e personne. Sinon, c'est la 1re personne (*accidit* ⇒ *accido*, *pluit* ⇒ *pluo*).
 
 ## Par rapport aux treebanks
 
@@ -72,5 +75,7 @@
 | *coepit* | *coepio* | *coepio* | *coepi* | *coepi* | *capio* | — | *coepio* |
 | *intelligit* | — | — | *intellego* | *intellego* | — | *intelligo* | *intellego* |
 | *existens* | — | — | — | *exsisto* | — | *existo* | *exsisto* |
+| *pudet* | *pudeo* | *pudeo* | *pudet* | — | — | *pudeo* | *pudet* |
+| *piget* | *piget* | — | *pigeo* | — | — | *piget* | *piget* |
 | *venire* | *ueneo* (erreur) | *venio* | *venio* | *uenio* | *uenio* | *uenio* | *venio* |
 | *agens* (VERB) | *ago* | *ago* | *ago* | *ago* | — | *agens* | *ago* |

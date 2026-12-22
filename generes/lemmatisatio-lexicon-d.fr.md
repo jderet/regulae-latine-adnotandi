@@ -19,7 +19,7 @@
 | **Daghittus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Daghittus 1 |  |
 | **Daiprandus** (LX-8, hors Vocabularium) | PROPN | — | 48 |  |  |  |  | Daiprandus 48 |  |
 | **Dalmanutha** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Dalmanutha 1 |  |  |  |
-| **Dalmata** | PROPN | — | 1 |  | Dalmata 1 |  |  |  |  |
+| **Dalmata** | PROPN | `L019811` | 1 |  | Dalmata 1 |  |  |  |  |
 | **Dalmatia** | PROPN | `L019813` | 1 |  |  | Dalmatia 1 |  |  |  |
 | **Dalmatius** | PROPN | `L019819` | 14 |  |  |  |  | Dalmatius 14 |  |
 | **Damaris** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Damaris 1 |  |  |  |
@@ -110,7 +110,7 @@
 | **decet** | VERB | `L020178` | 59 | decet 14 | decet 4 | decet 18 | decet 12 | decet 1 | decet 10 |
 | **decibilis** | NOUN | `L020186` | 1 |  |  |  | decibilis 1 |  |  |
 | **decido** | VERB | `L020190,L020191` | 39 | decido 3 | decido 4 | decido 12 | decido 19 | decido 1 |  |
-| **decies** | ADV | `L020194` | 2 |  | decies 1 |  | decem 1 |  |  |
+| **deciens** | ADV | `L020194` | 2 |  | decies 1 |  | decem 1 |  |  |
 | **decima** | NOUN | `L020197` | 7 |  |  |  |  | decima 7 |  |
 | **decimanus** | ADJ | `L020200` | 4 |  |  | decumanus 3, decimanus 1 |  |  |  |
 | **decimatio** | NOUN | `L020204` | 3 |  |  |  |  | decimatio 3 |  |
@@ -1001,6 +1001,6 @@
 | **duumvir** | NOUN | `L023838` | 1 |  |  | duumvir 1 |  |  |  |
 | **dux** | NOUN | `L023848` | 111 | dux 21 | dux 10 | dux 32 | dux 21 | dux 23 | dux 4 |
 | **dynastes** | NOUN | `L023860` | 1 |  |  | dynastes 1 |  |  |  |
-| **Dyrrachini** | NOUN | `L023865` | 1 |  |  | Dyrrachini 1 |  |  |  |
+| **Dyrrachinus** | NOUN | `L023865` | 1 |  |  | Dyrrachini 1 |  |  |  |
 | **Dyrrachium** | PROPN | `L023866` | 4 |  |  | Dyrrachium 4 |  |  |  |
 | **dysenteria** | NOUN | `L023870` | 1 |  |  | dysenteria 1 |  |  |  |

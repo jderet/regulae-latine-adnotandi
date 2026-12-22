@@ -11,7 +11,7 @@
 
     **PRE-3.** *causa*, *gratia* et *fine* / *fini* (« pour », « jusqu'à ») avec un génitif restent des `NOUN`. Ils prennent la relation du groupe, `obl` en général, et le génitif en dépend en `nmod` : *honoris causa*, *huius rei gratia*. *mea causa*, *tua gratia* : le possessif est `det` ([POS-2](possessiuus.md#regle)). *ergo* (+ génitif, « à cause de ») est `ADP` `case` (`AdpType=Post`).
 
-    **PRE-4.** Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*, *clam*, *palam*. On tranche par l'emploi. S'il régit une forme casuelle, il est `ADP` `case`. Sinon il est `ADV`, avec la relation des adverbes :
+    **PRE-4.** Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*, *clam*, *palam*, *aduersus* (*aduersum*), *circiter*, *subtus*, *simul*, *procul*, *foras*, *foris*. On tranche par l'emploi. S'il régit une forme casuelle, il est `ADP` `case`. Sinon il est `ADV`, avec la relation des adverbes :
 
     - `advmod:tmod` au sens de temps (*paulo ante*, *post* « ensuite ») ;
     - `advmod:lmod` au sens de lieu (*circa*, *supra*, *infra*, *prope* « auprès ») ;

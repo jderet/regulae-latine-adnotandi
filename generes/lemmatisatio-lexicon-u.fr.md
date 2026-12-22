@@ -670,7 +670,7 @@
 | **vocula** | NOUN | `L075738` | 2 |  | vocula 1 | vocula 1 |  |  |  |
 | **voglio** (LX-8, hors Vocabularium) | X | — | 2 |  |  |  |  |  | uoglio 2 |
 | **Volaterrae** | PROPN | `L075758` | 2 |  |  |  |  | Volaterrae 2 |  |
-| **Volaterrani** | NOUN | `L075759` | 1 |  |  | Volaterrani 1 |  |  |  |
+| **Volaterranus** | NOUN | `L075759` | 1 |  |  | Volaterrani 1 |  |  |  |
 | **volatile** | NOUN | `L075764` | 3 |  |  | volatile 3 |  |  |  |
 | **volatilis** | ADJ | `L075765` | 4 |  |  |  | uolatilis 4 |  |  |
 | **volatus** | NOUN | `L075768` | 3 | uolatus 1 |  | volatus 1 |  |  | uolatus 1 |

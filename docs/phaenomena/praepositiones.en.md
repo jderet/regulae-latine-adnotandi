@@ -22,7 +22,7 @@
 
     In *mea causa* and *tua gratia*, the possessive is `det` ([POS-2](possessiuus.md#rule)). *ergo* (+ genitive, "because of") is `ADP` `case` (`AdpType=Post`).
 
-    **PRE-4.** The same word can be a preposition or an adverb: *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*, *clam*, *palam*. Use decides. If it governs a case form, it is `ADP` `case`. Otherwise it is `ADV`, with the adverb relations:
+    **PRE-4.** The same word can be a preposition or an adverb: *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*, *clam*, *palam*, *aduersus* (*aduersum*), *circiter*, *subtus*, *simul*, *procul*, *foras*, *foris*. Use decides. If it governs a case form, it is `ADP` `case`. Otherwise it is `ADV`, with the adverb relations:
 
     - `advmod:tmod` in the sense of time (*paulo ante*, *post* "afterwards");
     - `advmod:lmod` in the sense of place (*circa*, *supra*, *infra*, *prope* "nearby");

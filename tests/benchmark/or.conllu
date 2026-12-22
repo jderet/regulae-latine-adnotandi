@@ -206,11 +206,11 @@
 
 # sent_id = cop-02a
 # text = fuit olim senex
-# regles = COP-2
+# regles = COP-2, SUB-1
 # note = sum existentiel : tête, toujours AUX ; un circonstant de temps n'est pas un prédicat
 1	fuit	sum	AUX	_	_	0	root	_	Proba=COP-2:HDU
 2	olim	olim	ADV	_	_	1	advmod:tmod	_	Proba=COP-2
-3	senex	senex	ADJ	_	_	1	nsubj	_	Proba=COP-2
+3	senex	senex	NOUN	_	_	1	nsubj	_	Proba=COP-2,SUB-1:U
 
 # sent_id = cop-02b
 # text = sunt qui dicant
@@ -883,9 +883,9 @@
 # text = magis magisque crescit
 # regles = CO-8, LA-4
 # note = répétition avec coordonnant : coordination ordinaire
-1	magis	magnopere	ADV	_	_	4	advmod	_	Proba=LA-4:L
+1	magis	magis	ADV	_	_	4	advmod	_	Proba=LA-4:L
 2-3	magisque	_	_	_	_	_	_	_	_
-2	magis	magnopere	ADV	_	_	1	conj	_	Proba=CO-8
+2	magis	magis	ADV	_	_	1	conj	_	Proba=CO-8
 3	que	que	CCONJ	_	_	2	cc	_	Proba=CO-8
 4	crescit	cresco	VERB	_	_	0	root	_	_
 
@@ -1287,11 +1287,11 @@
 4	scripsit	scribo	VERB	_	_	0	root	_	_
 
 # sent_id = ptc-04
-# text = amantes amentes sunt
+# text = currentes fessi sunt
 # regles = PTC-4, SUB-2
 # note = participe substantivé : relation de sa fonction, VERB sous le lemme du verbe
-1	amantes	amo	VERB	_	VerbForm=Part	2	nsubj	_	Proba=PTC-4,SUB-2:ULHD
-2	amentes	amens	ADJ	_	_	0	root	_	_
+1	currentes	curro	VERB	_	VerbForm=Part	2	nsubj	_	Proba=PTC-4,SUB-2:ULHD
+2	fessi	fessus	ADJ	_	_	0	root	_	_
 3	sunt	sum	AUX	_	_	2	cop	_	_
 
 # sent_id = ptc-05
@@ -1690,7 +1690,7 @@
 # regles = CMP-5, LA-4, LEM-4
 # note = avec magis : le terme se rattache au mot que magis modifie
 1	Marcus	Marcus	PROPN	_	_	3	nsubj	_	_
-2	magis	magnopere	ADV	_	_	3	advmod	_	Proba=LA-4:L,LEM-4:L
+2	magis	magis	ADV	_	_	3	advmod	_	Proba=LA-4:L,LEM-4:L
 3	idoneus	idoneus	ADJ	_	_	0	root	_	_
 4	est	sum	AUX	_	_	3	cop	_	_
 5	quam	quam	SCONJ	_	_	6	mark	_	_
@@ -2701,7 +2701,7 @@
 2	deo	deus	NOUN	_	_	4	obl	_	_
 3	non	non	PART	_	Polarity=Neg	4	advmod:neg	_	Proba=NEG-2
 4	sunt	sum	AUX	_	_	0	root	_	_
-5	accidentia	accidens	ADJ	_	_	4	nsubj	_	_
+5	accidentia	accidens	NOUN	_	_	4	nsubj	_	_
 
 # sent_id = neg-03a
 # text = ne timete
@@ -3696,7 +3696,7 @@
 # regles = IMP-3, LV-1
 # note = verbe de sentiment : personne obj, cause au génitif obl:arg
 1	me	ego	PRON	_	Case=Acc	2	obj	_	Proba=IMP-3
-2	pudet	pudeo	VERB	_	_	0	root	_	Proba=LV-1:L
+2	pudet	pudet	VERB	_	_	0	root	_	Proba=LV-1:L
 3	stultitiae	stultitia	NOUN	_	Case=Gen	2	obl:arg	_	Proba=IMP-3
 
 # sent_id = imp-03b
@@ -3705,7 +3705,7 @@
 # note = cause pronom neutre : nsubj
 1	hoc	hic	DET	_	_	3	nsubj	_	Proba=IMP-3
 2	me	ego	PRON	_	_	3	obj	_	_
-3	piget	pigeo	VERB	_	_	0	root	_	Proba=LV-1:L
+3	piget	piget	VERB	_	_	0	root	_	Proba=LV-1:L
 
 # sent_id = imp-04a
 # text = mea interest te uenire
@@ -4231,7 +4231,7 @@
 # regles = FOC-1, FOC-3
 # paire = foc-1-tantum
 # note = particule exclusive solum : advmod:emph, dépend du mot qui précède (Pinkster § 22.20, § 22.23)
-1	sapiens	sapiens	ADJ	_	_	3	nsubj	_	_
+1	sapiens	sapiens	NOUN	_	_	3	nsubj	_	_
 2	solum	solum	ADV	_	_	1	advmod:emph	_	Proba=FOC-1:DU,FOC-3:H
 3	uiuit	vivo	VERB	_	_	0	root	_	_
 
@@ -4296,7 +4296,7 @@
 # text = maxime utilis est
 # regles = FOC-4, LJ-3, LA-4
 # note = maxime adverbe de degré : advmod
-1	maxime	magnopere	ADV	_	_	2	advmod	_	Proba=FOC-4,LA-4:L
+1	maxime	magis	ADV	_	_	2	advmod	_	Proba=FOC-4,LA-4:L
 2	utilis	utilis	ADJ	_	_	0	root	_	_
 3	est	sum	AUX	_	_	2	cop	_	_
 
@@ -4989,19 +4989,152 @@
 3	placet	placeo	VERB	_	_	0	root	_	_
 
 # sent_id = ld-04b
-# text = porta aperta est
-# regles = LD-4, LD-8
+# text = porta a seruo aperta est
+# regles = LD-4, LD-8, COP-3
 # paire = ld-4
-# note = même mot dans un temps composé (test 2) : lemme du verbe
-1	porta	porta	NOUN	_	_	2	nsubj:pass	_	_
-2	aperta	aperio	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	Proba=LD-4:UL,LD-8:L
-3	est	sum	AUX	_	_	2	aux:pass	_	_
+# note = même mot avec un agent (test 3) : lemme du verbe
+1	porta	porta	NOUN	_	_	4	nsubj:pass	_	_
+2	a	ab	ADP	_	_	3	case	_	_
+3	seruo	servus	NOUN	_	_	4	obl:agent	_	_
+4	aperta	aperio	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	Proba=LD-4:UL,LD-8:L,COP-3
+5	est	sum	AUX	_	_	4	aux:pass	_	_
+
+# sent_id = ld-04m
+# text = porta aperta est
+# regles = LD-4, COP-1, COP-7
+# note = sum ne décide pas : le participe ADJ par défaut est attribut (test 6)
+1	porta	porta	NOUN	_	_	2	nsubj	_	_
+2	aperta	apertus	ADJ	_	_	0	root	_	Proba=LD-4:UL,COP-7:UHD
+3	est	sum	AUX	_	_	2	cop	_	Proba=COP-7
+
+# sent_id = ld-04n
+# text = urbs capta erat
+# regles = LD-4, COP-3
+# note = participe VERB par défaut avec sum : parfait passif (test 6)
+1	urbs	urbs	NOUN	_	_	2	nsubj:pass	_	_
+2	capta	capio	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	Proba=LD-4:UL
+3	erat	sum	AUX	_	_	2	aux:pass	_	_
+
+# sent_id = ld-04e
+# text = homo deis inuisus est
+# regles = LD-4, OBQ-4
+# note = un datif ne fait pas un verbe (test 3) : ADJ par défaut
+1	homo	homo	NOUN	_	_	3	nsubj	_	_
+2	deis	deus	NOUN	_	Case=Dat	3	obl:arg	_	_
+3	inuisus	invisus	ADJ	_	_	0	root	_	Proba=LD-4:UL
+4	est	sum	AUX	_	_	3	cop	_	_
+
+# sent_id = ld-04f
+# text = amans patriae est
+# regles = LD-4, PTC-5
+# note = participe présent et génitif que le verbe n'admet pas (test 5) : ADJ
+1	amans	amans	ADJ	_	_	0	root	_	Proba=LD-4:UL,PTC-5:U
+2	patriae	patria	NOUN	_	Case=Gen	1	obl:arg	_	_
+3	est	sum	AUX	_	_	1	cop	_	_
+
+# sent_id = ld-04g
+# text = bene meritus est
+# regles = LD-4, COP-3
+# note = déponent avec sum : toujours le parfait (test 2)
+1	bene	bene	ADV	_	_	2	advmod	_	_
+2	meritus	mereor	VERB	_	VerbForm=Part	0	root	_	Proba=LD-4:UL
+3	est	sum	AUX	_	_	2	aux	_	_
+
+# sent_id = ls-04c
+# text = Athenienses uicerunt
+# regles = LS-4, LEM-3
+# note = peuple publié au pluriel : singulier que le Vocabularium a comme adjectif de même sens ; Lemme= reste celui du peuple
+1	Athenienses	Atheniensis	PROPN	_	_	2	nsubj	_	Lemme=L007233|Proba=LS-4:LM,LEM-3:L
+2	uicerunt	vinco	VERB	_	_	0	root	_	_
+
+# sent_id = ls-06c
+# text = senex miles dormit
+# regles = LS-6, SUB-1
+# paire = ls-6-senex
+# note = senex avec un nom : ADJ ; employé seul : NOUN
+1	senex	senex	ADJ	_	_	2	amod	_	Proba=LS-6:UL
+2	miles	miles	NOUN	_	_	3	nsubj	_	_
+3	dormit	dormio	VERB	_	_	0	root	_	_
+
+# sent_id = ls-06d
+# text = senex dormit
+# regles = LS-6, SUB-1
+# paire = ls-6-senex
+1	senex	senex	NOUN	_	_	2	nsubj	_	Proba=LS-6:UL
+2	dormit	dormio	VERB	_	_	0	root	_	_
+
+# sent_id = ls-03s
+# text = superos oro
+# regles = LS-3
+# note = superi : nom commun, sans majuscule, malgré le Vocabularium
+1	superos	superi	NOUN	_	_	2	obj	_	Lemme=L068561|Proba=LS-3:LM
+2	oro	oro	VERB	_	_	0	root	_	_
+
+# sent_id = lj-03p
+# text = proximam uillam emit
+# regles = LJ-3, LEM-4
+# note = comparatif sans positif : il est le lemme, et son superlatif le suit
+1	proximam	propior	ADJ	_	Degree=Sup	2	amod	_	Proba=LJ-3:L,LEM-4:L
+2	uillam	villa	NOUN	_	_	3	obj	_	_
+3	emit	emo	VERB	_	_	0	root	_	_
+
+# sent_id = lv-01n
+# text = ningit
+# regles = LV-1, IMP-6
+# note = verbe de météorologie : première personne, quoique le Vocabularium publie ningit
+1	ningit	ningo	VERB	_	_	0	root	_	Lemme=L046768|Proba=LV-1:LM
+
+# sent_id = la-03n
+# text = noctu uenit
+# regles = LA-3, LD-9
+# paire = la-3-noctu
+# note = noctu adverbe, nocte nom
+1	noctu	noctu	ADV	_	_	2	advmod:tmod	_	Lemme=L046897|Proba=LA-3:ULM,LD-9:L
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = la-03o
+# text = nocte uenit
+# regles = LA-3, LT-2
+# paire = la-3-noctu
+1	nocte	nox	NOUN	_	_	2	obl:tmod	_	Proba=LA-3:UL
+2	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = ln-04i
+# text = decies clamauit
+# regles = LN-4, LG-6, NUM-6
+# note = adverbe multiplicatif : toujours -iens
+1	decies	deciens	ADV	_	NumType=Mult	2	advmod	_	Lemme=L020194|Proba=LN-4:LMF,LG-6:L,NUM-6:UD
+2	clamauit	clamo	VERB	_	_	0	root	_	_
+
+# sent_id = lp-07h
+# text = huiusmodi rem timeo
+# regles = LP-7, DET-1
+# note = composé de modus en un mot : DET, comme talis
+1	huiusmodi	hujusmodi	DET	_	_	2	det	_	Proba=LP-7:UL,DET-1:U
+2	rem	res	NOUN	_	_	3	obj	_	_
+3	timeo	timeo	VERB	_	_	0	root	_	_
+
+# sent_id = det-01q
+# text = quota hora est
+# regles = DET-1
+# note = quotus interrogatif : DET, comme quot
+1	quota	quotus	DET	_	_	2	det	_	Proba=DET-1:U
+2	hora	hora	NOUN	_	_	0	root	_	_
+3	est	sum	AUX	_	_	2	cop	_	_
+
+# sent_id = cmp-06q
+# text = aliquanto maior est
+# regles = CMP-6, DET-1
+# note = aliquanto, mesure de la différence : DET obl
+1	aliquanto	aliquantus	DET	_	Case=Abl	2	obl	_	Proba=CMP-6:UL,DET-1:U
+2	maior	magnus	ADJ	_	Degree=Cmp	0	root	_	_
+3	est	sum	AUX	_	_	2	cop	_	_
 
 # sent_id = ld-05
 # text = summum bonum est
 # regles = LD-5, LJ-6
 # note = sous-lemme nom : NOUN sous ce lemme ; emploi occasionnel : lemme de l'adjectif
-1	summum	summus	ADJ	_	_	2	amod	_	_
+1	summum	superus	ADJ	_	Degree=Sup	2	amod	_	_
 2	bonum	bonum	NOUN	_	_	0	root	_	Proba=LD-5:UL
 3	est	sum	AUX	_	_	2	cop	_	_
 
@@ -5258,7 +5391,7 @@
 # text = ueteranos tueri debeo, sed eos quibus sanitas est
 # regles = CO-7
 # note = précision sans verbe introduite par sed : conj:expl de la tête précisée
-1	ueteranos	veteranus	ADJ	_	_	3	obj	_	_
+1	ueteranos	veteranus	NOUN	_	_	3	obj	_	_
 2	tueri	tueor	VERB	_	VerbForm=Inf	3	xcomp	_	_
 3	debeo	debeo	VERB	_	_	0	root	_	_
 4	,	,	PUNCT	_	_	6	punct	_	_
@@ -5622,7 +5755,7 @@
 3	manet	maneo	VERB	_	_	7	advcl:cmp	_	Proba=COR-7
 4	,	,	PUNCT	_	_	3	punct	_	_
 5	tanto	tantus	DET	_	_	6	obl	_	Proba=COR-7
-6	magis	magnopere	ADV	_	Degree=Cmp	7	advmod	_	_
+6	magis	magis	ADV	_	Degree=Cmp	7	advmod	_	_
 7	timet	timeo	VERB	_	_	0	root	_	_
 
 # sent_id = cor-08b
@@ -5735,14 +5868,14 @@
 
 # sent_id = foc-05b
 # text = non modo pueri sed etiam senes uenerunt
-# regles = FOC-5, CO-6, FOC-3
+# regles = FOC-5, CO-6, FOC-3, LS-6
 # note = non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc ; modo dépend du premier terme, non de modo
 1	non	non	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=FOC-5:HDU
 2	modo	modo	ADV	_	_	3	advmod:emph	_	Proba=FOC-5:HDU
 3	pueri	puer	NOUN	_	_	7	nsubj	_	_
 4	sed	sed	CCONJ	_	_	6	cc	_	Proba=FOC-5:HDU
 5	etiam	etiam	ADV	_	_	6	advmod:emph	_	Proba=FOC-5:DU,FOC-3:H
-6	senes	senex	ADJ	_	_	3	conj	_	_
+6	senes	senex	NOUN	_	_	3	conj	_	Proba=LS-6:UL
 7	uenerunt	venio	VERB	_	_	0	root	_	_
 
 # sent_id = cn-03b
@@ -6146,11 +6279,11 @@
 2	est	sum	AUX	_	_	1	cop	_	_
 
 # sent_id = ld-07b
-# text = equus incitatus currit
+# text = incitatior equus currit
 # regles = LD-7
-# note = doublon sous-lemme / article : incitatus ADJ
-1	equus	equus	NOUN	_	_	3	nsubj	_	_
-2	incitatus	incitatus	ADJ	_	_	3	xcomp	_	Proba=LD-7:UL
+# note = doublon sous-lemme / article : un seul lemme ; ADJ au comparatif (LD-4, test 1)
+1	incitatior	incitatus	ADJ	_	Degree=Cmp	2	amod	_	Proba=LD-7:UL
+2	equus	equus	NOUN	_	_	3	nsubj	_	_
 3	currit	curro	VERB	_	_	0	root	_	_
 
 # sent_id = ls-02b
@@ -6239,8 +6372,8 @@
 # sent_id = lx-02a
 # text = maxime gaudeo
 # regles = LX-2, LA-4
-# note = une liste fermée l'emporte sur le Vocabularium : maxime a une entrée (degré de magnus), mais le lemme est magnopere
-1	maxime	magnopere	ADV	_	_	2	advmod	_	Lemme=L041961|Proba=LX-2:LM
+# note = une liste fermée l'emporte sur le Vocabularium : maxime a une entrée (degré de magnus), mais le lemme est magis
+1	maxime	magis	ADV	_	_	2	advmod	_	Lemme=L041894|Proba=LX-2:LM
 2	gaudeo	gaudeo	VERB	_	_	0	root	_	_
 
 # sent_id = lx-04a
@@ -6954,7 +7087,7 @@
 # regles = LS-10
 # note = sua sponte : sponte nom, sua son déterminant (I, § 11.30)
 1	sua	suus	DET	_	_	2	det	_	_
-2	sponte	sponte	NOUN	_	_	3	obl	_	Proba=LS-10:UL
+2	sponte	spons	NOUN	_	_	3	obl	_	Proba=LS-10:UL
 3	uenit	venio	VERB	_	_	0	root	_	_
 
 # sent_id = np-06d
@@ -7045,8 +7178,8 @@
 # sent_id = ld-06d
 # text = Abellani ueniunt
 # regles = LD-6, LS-4
-# note = habitants absents de la liste des peuples : lemme au pluriel, comme le Vocabularium
-1	Abellani	Abellani	PROPN	_	_	2	nsubj	_	Proba=LD-6:UL,LS-4:L
+# note = habitants absents de la liste des peuples : singulier régulier (-i ⇒ -us)
+1	Abellani	Abellanus	PROPN	_	_	2	nsubj	_	Proba=LD-6:UL,LS-4:L
 2	ueniunt	venio	VERB	_	_	0	root	_	_
 
 # sent_id = cop-05a
@@ -7348,7 +7481,7 @@
 4	timeam	timeo	VERB	_	_	1	advcl	_	Proba=CIR-11
 5	sed	sed	CCONJ	_	_	7	cc	_	_
 6	quia	quia	SCONJ	_	_	7	mark	_	_
-7	pudet	pudeo	VERB	_	_	4	conj	_	Proba=CIR-11
+7	pudet	pudet	VERB	_	_	4	conj	_	Proba=CIR-11
 
 # sent_id = cir-12a
 # text = si non potes at certe uelis
@@ -7679,7 +7812,7 @@
 # text = magis aptior est forma
 # regles = CMP-11
 # note = magis superflu devant un comparatif
-1	magis	magnopere	ADV	_	_	2	advmod	_	Proba=CMP-11
+1	magis	magis	ADV	_	_	2	advmod	_	Proba=CMP-11
 2	aptior	aptus	ADJ	_	Case=Nom|Degree=Cmp|Gender=Fem|Number=Sing	0	root	_	_
 3	est	sum	AUX	_	_	2	cop	_	_
 4	forma	forma	NOUN	_	_	2	nsubj	_	_
@@ -7774,11 +7907,11 @@
 
 # sent_id = foc-06a
 # text = hac causa potissimum uenit
-# regles = FOC-6
+# regles = FOC-6, LA-4
 # note = potissimum porte sur le constituant qui précède
 1	hac	hic	DET	_	_	2	det	_	_
 2	causa	causa	NOUN	_	_	4	obl	_	_
-3	potissimum	potissimum	ADV	_	_	2	advmod:emph	_	Proba=FOC-6
+3	potissimum	potius	ADV	_	_	2	advmod:emph	_	Proba=FOC-6,LA-4:L
 4	uenit	venio	VERB	_	_	0	root	_	_
 
 # sent_id = gen-10a

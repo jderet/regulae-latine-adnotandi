@@ -30,7 +30,7 @@ EXERCITIA.regles = {
  },
  "GEN-8": {
   "f": "Principes de décision",
-  "t": "Catégorie et lemme. Les listes fermées des fiches décident d'abord (DET-1, LEM-5). À défaut, on suit l'entrée du Vocabularium qui correspond au sens du passage (LEM-1, SUB-1). En règle générale, la catégorie dépend du lemme, et non de l'emploi. Les fiches nomment elles-mêmes les mots dont la catégorie suit l'emploi : les mots tantôt préposition, tantôt adverbe (PRE-4), l'interrogatif, les indéfinis en *qu-* et le relatif (DET-3), *an* (INT-4), *uero* et *ergo* (PAR-2), *tam* et *quam* (COR-5), les participes lexicalisés (PTC-5), et les coordonnants et subordonnants à plusieurs emplois : *et* et *uel* « aussi, même » `ADV` (FOC-2), *cum* et *tum* `CCONJ` dans *cum… tum* (CO-6), *ut* et *ita* `CCONJ` entre deux constituants (CO-14), *cum* « où » `ADV` après un nom de temps (REL-12), *qui* de souhait `ADV` (MOD-8), *ut* exclamatif `ADV` (INT-9), *modo* « pourvu que » `SCONJ` (FOC-4), *atque* `SCONJ` après un mot d'identité ou de différence (CMP-1), *licet* « bien que » `SCONJ` (CIR-2), *ubi*, *quo*, *quando* et *quotiens* `SCONJ` quand ils introduisent une circonstancielle, `ADV` ailleurs (CIR-2, CIR-3, INT-1), *quamuis* et *quamlibet* `ADV` de degré (CMP-7), *quin* « pourquoi ne… pas » `ADV` (QQ-5), *quod* `PART` dans *quod si* (FIX-4). Un préverbe séparé de son verbe est `ADV` (ORD-4). *necesse* est `ADJ` et *mane* `ADV`, bien que le Vocabularium les note noms ; *nedum* est `CCONJ` (CO-12), bien qu'il le note `SCONJ`."
+  "t": "Catégorie et lemme. Les listes fermées des fiches décident d'abord (DET-1, LEM-5). À défaut, on suit l'entrée du Vocabularium qui correspond au sens du passage (LEM-1, SUB-1). En règle générale, la catégorie dépend du lemme, et non de l'emploi. Les fiches nomment elles-mêmes les mots dont la catégorie suit l'emploi : les mots tantôt préposition, tantôt adverbe (PRE-4), l'interrogatif, les indéfinis en *qu-* et le relatif (DET-3), *an* (INT-4), *uero* et *ergo* (PAR-2), *tam* et *quam* (COR-5), les participes lexicalisés (PTC-5), les noms que le Vocabularium n'a que comme adjectifs, *senex*, *adulescens*… (SUB-1), et les coordonnants et subordonnants à plusieurs emplois : *et* et *uel* « aussi, même » `ADV` (FOC-2), *cum* et *tum* `CCONJ` dans *cum… tum* (CO-6), *ut* et *ita* `CCONJ` entre deux constituants (CO-14), *cum* « où » `ADV` après un nom de temps (REL-12), *qui* de souhait `ADV` (MOD-8), *ut* exclamatif `ADV` (INT-9), *modo* « pourvu que » `SCONJ` (FOC-4), *atque* `SCONJ` après un mot d'identité ou de différence (CMP-1), *licet* « bien que » `SCONJ` (CIR-2), *ubi*, *quo*, *quando* et *quotiens* `SCONJ` quand ils introduisent une circonstancielle, `ADV` ailleurs (CIR-2, CIR-3, INT-1), *quamuis* et *quamlibet* `ADV` de degré (CMP-7), *quin* « pourquoi ne… pas » `ADV` (QQ-5), *quod* `PART` dans *quod si* (FIX-4). Un préverbe séparé de son verbe est `ADV` (ORD-4). *necesse* est `ADJ` et *mane* `ADV`, bien que le Vocabularium les note noms ; *nedum* est `CCONJ` (CO-12), bien qu'il le note `SCONJ`."
  },
  "GEN-9": {
   "f": "Principes de décision",
@@ -94,7 +94,7 @@ EXERCITIA.regles = {
  },
  "COP-7": {
   "f": "Copule : sum",
-  "t": "*sum* + participe présent. Si le participe est `ADJ` selon PTC-5 (*sapiens est*, *patiens est*), *sum* est `cop` (COP-1). S'il est `VERB` (*bibentes sunt*, *erat docens*), la suite est une seule expression verbale : le participe est la tête et *sum* est `aux`. Au parfait passif, *sum* reste `aux:pass` à tous ses temps (*laudatus fui*, *deletum fuisse*), y compris à l'infinitif *fore* (*dices deceptum fore*)."
+  "t": "*sum* + participe. Si le participe est `ADJ` selon PTC-5 (*sapiens est*, *patiens est*, *doctus est*, *paratus est*), *sum* est `cop` (COP-1). S'il est `VERB`, la suite est une seule expression verbale : le participe est la tête, et *sum* est `aux` au participe présent (*bibentes sunt*, *erat docens*), `aux:pass` ou `aux` au participe parfait (COP-3). Au parfait passif, *sum* reste `aux:pass` à tous ses temps (*laudatus fui*, *deletum fuisse*), y compris à l'infinitif *fore* (*dices deceptum fore*)."
  },
  "ABS-1": {
   "f": "Ablatif absolu",
@@ -334,7 +334,7 @@ EXERCITIA.regles = {
  },
  "PTC-5": {
   "f": "Participe",
-  "t": "Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé que les sept tests formels de LD-4 classent `ADJ` (LJ-5). Il est alors `ADJ`, sous son propre lemme. Au comparatif ou au superlatif (*doctior*), ou coordonné à un adjectif (*doctus et prudens*), un participe qui a une entrée d'adjectif au Vocabularium est `ADJ`. Hors de ces deux cas, seuls les participes-adjectifs `ADJ` par défaut de la liste fermée tirée du LASLA le sont (*doctus*, *notus*, *tacitus*, *apertus*, *paratus*, *sapiens*, *patiens*…) : la liste complète est donnée ci-dessous. Un participe substantivé relève de SUB-1 (PTC-4)."
+  "t": "Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé que les sept tests formels de LD-4 classent `ADJ` (LJ-5). Il est alors `ADJ`, sous son propre lemme. Au comparatif ou au superlatif (*doctior*), un participe est toujours `ADJ`. Coordonné à un adjectif (*doctus et prudens*), ou participe présent suivi d'un génitif que son verbe n'admet pas (*amans patriae*), il l'est s'il a une entrée d'adjectif au Vocabularium. Avec un objet, une complétive ou un agent en *ab*, il est toujours `VERB`. Hors de ces cas, seuls les participes-adjectifs `ADJ` par défaut de la liste fermée tirée du LASLA le sont (*doctus*, *notus*, *tacitus*, *apertus*, *paratus*, *sapiens*, *patiens*…) : la liste complète est donnée ci-dessous. Un participe substantivé relève de SUB-1 (PTC-4)."
  },
  "PTC-6": {
   "f": "Participe",
@@ -450,7 +450,7 @@ EXERCITIA.regles = {
  },
  "SUB-1": {
   "f": "Adjectif et participe substantivés",
-  "t": "Un adjectif ou un participe employé comme nom est `NOUN`, sous le lemme du nom, si le Vocabularium a pour ce sens une entrée de nom (LS-6). Une entrée tirée d'un simple renvoi du Lewis & Short suffit (*mălum, i, v. malus*). C'est le cas de *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* « fils », *amicus*, *uicinus*, *superi*."
+  "t": "Un adjectif ou un participe employé comme nom est `NOUN`, sous le lemme du nom, si le Vocabularium a pour ce sens une entrée de nom (LS-6). Une entrée tirée d'un simple renvoi du Lewis & Short suffit (*mălum, i, v. malus*). C'est le cas de *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* « fils », *amicus*, *uicinus*, *superi*. Quelques noms très courants, que le Vocabularium ne donne que comme adjectifs ou participes, sont `NOUN` quand ils sont employés seuls et `ADJ` avec un nom, sous le même lemme : *senex*, *adulescens*, *ueteranus*, *amans* « amant », *oriens*… (liste fermée de LS-6)."
  },
  "SUB-2": {
   "f": "Adjectif et participe substantivés",
@@ -530,7 +530,7 @@ EXERCITIA.regles = {
  },
  "CMP-6": {
   "f": "Comparaison : quam et ablatif de comparaison",
-  "t": "La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif. Elle n'est pas `obl:cmp`. C'est un neutre à l'ablatif, et non un adverbe : *multo*, *tanto* et *quanto* sont `DET` (*multus*, *tantus*, *quantus*, DET-1), *paulo*, *aliquanto* et *nimio* `ADJ` (*paulus*, *aliquantus*, *nimius*), *nihilo* `NOUN` (*nihilum*), comme *eo* et *quo* sont des formes de *is* et de *qui* (COR-7). Elle peut aussi dépendre de *malo* et de *praesto* (*multo malo*, *multo praestat*). Mais *longe* et l'accusatif figé *multum*, *aliquantum*, *paulum* sont des adverbes, `ADV` `advmod` (*longe melior*, *multum maior*, LA-3)."
+  "t": "La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif. Elle n'est pas `obl:cmp`. C'est un neutre à l'ablatif, et non un adverbe : *multo*, *tanto*, *quanto* et *aliquanto* sont `DET` (*multus*, *tantus*, *quantus*, *aliquantus*, DET-1), *paulo* et *nimio* `ADJ` (*paulus*, *nimius*), *nihilo* `NOUN` (*nihilum*), comme *eo* et *quo* sont des formes de *is* et de *qui* (COR-7). Elle peut aussi dépendre de *malo* et de *praesto* (*multo malo*, *multo praestat*). Mais *longe* et l'accusatif figé *multum*, *aliquantum*, *paulum* sont des adverbes, `ADV` `advmod` (*longe melior*, *multum maior*, LA-3)."
  },
  "CMP-7": {
   "f": "Comparaison : quam et ablatif de comparaison",
@@ -902,7 +902,7 @@ EXERCITIA.regles = {
  },
  "PRE-4": {
   "f": "Prépositions",
-  "t": "Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*, *clam*, *palam*. On tranche par l'emploi. S'il régit une forme casuelle, il est `ADP` `case`. Sinon il est `ADV`, avec la relation des adverbes :"
+  "t": "Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*, *clam*, *palam*, *aduersus* (*aduersum*), *circiter*, *subtus*, *simul*, *procul*, *foras*, *foris*. On tranche par l'emploi. S'il régit une forme casuelle, il est `ADP` `case`. Sinon il est `ADV`, avec la relation des adverbes :"
  },
  "PRE-5": {
   "f": "Prépositions",
@@ -1022,7 +1022,7 @@ EXERCITIA.regles = {
  },
  "NUM-6": {
   "f": "Nombres",
-  "t": "Les distributifs (*singuli*, *bini*, *terni*) sont `ADJ` avec `NumType=Dist`, et `amod` du nom. Les adverbes multiplicatifs (*semel*, *bis*, *ter*, *quater*, *decies*, *millies*) sont `ADV` avec `NumType=Mult`, et `advmod` du verbe ou du nombre qu'ils multiplient (*bis mille*)."
+  "t": "Les distributifs (*singuli*, *bini*, *terni*) sont `ADJ` avec `NumType=Dist`, et `amod` du nom. Les adverbes multiplicatifs (*semel*, *bis*, *ter*, *quater*, *deciens*, *milliens*, lemme toujours en *-iens*, LN-4) sont `ADV` avec `NumType=Mult`, et `advmod` du verbe ou du nombre qu'ils multiplient (*bis mille*)."
  },
  "NUM-7": {
   "f": "Nombres",
@@ -1446,7 +1446,7 @@ EXERCITIA.regles = {
  },
  "LJ-3": {
   "f": "Lemmatisation · Adjectifs et participes",
-  "t": "Degrés. Le comparatif et le superlatif ont le lemme du positif (LEM-4), régulier ou supplétif. Liste fermée des supplétifs et des degrés à positif rare :"
+  "t": "Degrés. Le comparatif et le superlatif ont le lemme du positif (LEM-4), régulier ou supplétif. Un comparatif qui n'a pas de positif adjectif est lui-même le lemme, et son superlatif le suit. Liste fermée :"
  },
  "LJ-4": {
   "f": "Lemmatisation · Adjectifs et participes",
@@ -1458,7 +1458,7 @@ EXERCITIA.regles = {
  },
  "LJ-6": {
   "f": "Lemmatisation · Adjectifs et participes",
-  "t": "Adjectifs substantivés. Voir LS-6 : `NOUN` sous un lemme de nom seulement avec une entrée de nom au Vocabularium. *maiores* « ancêtres » ⇒ *majores* (`NOUN`, entrée propre) ; *maiores* « plus grands » ⇒ *magnus*."
+  "t": "Adjectifs substantivés. Voir LS-6 : `NOUN` sous un lemme de nom seulement avec une entrée de nom au Vocabularium, ou pour un mot de la liste de LS-6 (*senex*). *maiores* « ancêtres » ⇒ *majores* (`NOUN`, entrée propre) ; *maiores* « plus grands » ⇒ *magnus*."
  },
  "LJ-7": {
   "f": "Lemmatisation · Adjectifs et participes",
@@ -1486,7 +1486,7 @@ EXERCITIA.regles = {
  },
  "LA-5": {
   "f": "Lemmatisation · Adverbes",
-  "t": "Adverbe ou préposition. *ante*, *post*, *circa*, *circum*, *contra*, *extra*, *infra*, *intra*, *juxta*, *prope*, *propter*, *supra*, *ultra*, *coram*, *clam*, *palam* ont un seul lemme, quel que soit l'emploi (PRE-4)."
+  "t": "Adverbe ou préposition. *ante*, *post*, *circa*, *circum*, *contra*, *extra*, *infra*, *intra*, *juxta*, *prope*, *propter*, *supra*, *ultra*, *citra*, *coram*, *clam*, *palam* et tous les mots de la liste de PRE-4 ont un seul lemme, quel que soit l'emploi."
  },
  "LA-6": {
   "f": "Lemmatisation · Adverbes",
@@ -1514,7 +1514,7 @@ EXERCITIA.regles = {
  },
  "LE-5": {
   "f": "Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif",
-  "t": "Latin tardif et médiéval : formes nouvelles de mots classiques. Une forme fléchie nouvelle d'un mot classique garde le lemme classique : *quicquid*, *nichil*, *michi* ⇒ LG ; *suprascriptus* « susdit » ⇒ *suprascribo*, `VERB` (LD-4, test 1 : le Vocabularium n'a que le verbe) ; *ipsus* ⇒ *ipse* ; métaplasmes de genre (*fructa*, *mare* m.) ⇒ lemme classique ; confusions de cas ⇒ lemme du mot (*de terra*, *de terram*…"
+  "t": "Latin tardif et médiéval : formes nouvelles de mots classiques. Une forme fléchie nouvelle d'un mot classique garde le lemme classique : *quicquid*, *nichil*, *michi* ⇒ LG ; *suprascriptus* « susdit » ⇒ *suprascribo*, `VERB` (LD-4, test 4 : le Vocabularium n'a que le verbe) ; *ipsus* ⇒ *ipse* ; métaplasmes de genre (*fructa*, *mare* m.) ⇒ lemme classique ; confusions de cas ⇒ lemme du mot (*de terra*, *de terram*…"
  },
  "LE-6": {
   "f": "Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif",
@@ -1618,7 +1618,7 @@ EXERCITIA.regles = {
  },
  "LN-1": {
   "f": "Lemmatisation · Nombres",
-  "t": "Cardinaux. Un cardinal écrit en lettres a pour lemme sa forme de citation : *unus*, *duo*, *tres*, *quattuor*… *decem*, *viginti*, *centum*, *ducenti*, *mille*. *milia*, *millia* (pluriel, nom) ⇒ *mille* (liste fermée : le Vocabularium n'a que *mille*). *duo*, *duae*, *duorum*, *duum* ⇒ *duo* ; *tres*, *tria* ⇒ *tres* ; *ambo* ⇒ *ambo* 1 (LP-7)."
+  "t": "Cardinaux. Un cardinal écrit en lettres a pour lemme sa forme de citation : *unus*, *duo*, *tres*, *quattuor*… *decem*, *viginti*, *centum*, *ducenti*, *mille*. *milia*, *millia* (pluriel, `NUM` : NUM-2) ⇒ *mille* (liste fermée : le Vocabularium n'a que *mille*). *duo*, *duae*, *duorum*, *duum* ⇒ *duo* ; *tres*, *tria* ⇒ *tres* ; *ambo* ⇒ *ambo* 1 (LP-7)."
  },
  "LN-2": {
   "f": "Lemmatisation · Nombres",
@@ -1630,7 +1630,7 @@ EXERCITIA.regles = {
  },
  "LN-4": {
   "f": "Lemmatisation · Nombres",
-  "t": "Adverbes multiplicatifs. *semel*, *bis*, *ter*, *quater*, *quinquiens*, *decies*, *centiens*, *millies*… : lemme = vedette du Vocabularium (`ADV`, `NumType=Mult`). Les finales *-ies* et *-iens* sont deux graphies d'un même mot (LG-6) : le Vocabularium n'a qu'une entrée par adverbe, sous la vedette du Lewis & Short (*deciens* ⇒ *decies* ; *quinquies* ⇒ *quinquiens* ; *vicies* ⇒ *viciens* ; *centies* ⇒ *centiens*)."
+  "t": "Adverbes multiplicatifs. *semel*, *bis*, *ter*, *quater*, puis toujours la finale *-iens* : *quinquiens*, *sexiens*, *deciens*, *viciens*, *centiens*, *milliens* (`ADV`, `NumType=Mult`). Les adverbes tirés de *tot*, *quot* et *aliquot* font de même : *totiens*, *quotiens*, *aliquotiens*. *-ies* et *-iens* sont deux graphies d'un même mot (LG-6) : *decies* ⇒ *deciens*, *millies*, *milies* ⇒ *milliens*, *quoties* ⇒…"
  },
  "LN-5": {
   "f": "Lemmatisation · Nombres",
@@ -1690,7 +1690,7 @@ EXERCITIA.regles = {
  },
  "LP-3": {
   "f": "Lemmatisation · Pronoms et déterminants",
-  "t": "Possessifs. *meus* (aussi *mi* vocatif), *tuus*, *suus*, *noster*, *vester* (*voster*), *cuius, a, um* adjectif possessif archaïque ⇒ *cujus* 1 s'il est interrogatif (*cuium pecus ?* « à qui ce troupeau ? »), *cujus* 2 s'il est relatif ; *cuius* génitif de *qui* ou *quis* ⇒ *qui* ou *quis* (LP-5). *nostri* génitif du pronom (« de nous ») ⇒ *nos* ; *nostri* nominatif pluriel de l'adjectif ⇒ *noster*. Un possessif…"
+  "t": "Possessifs. Tous sont `DET` (DET-1). *meus* (aussi *mi* vocatif), *tuus*, *suus*, *noster*, *vester* (*voster*), *cuius, a, um* adjectif possessif archaïque ⇒ *cujus* 1 s'il est interrogatif (*cuium pecus ?* « à qui ce troupeau ? »), *cujus* 2 s'il est relatif ; *cuius* génitif de *qui* ou *quis* ⇒ *qui* ou *quis* (LP-5). *nostri* génitif du pronom (« de nous ») ⇒ *nos* ; *nostri* nominatif pluriel de l'adjectif…"
  },
  "LP-4": {
   "f": "Lemmatisation · Pronoms et déterminants",
@@ -1706,7 +1706,7 @@ EXERCITIA.regles = {
  },
  "LP-7": {
   "f": "Lemmatisation · Pronoms et déterminants",
-  "t": "Quantifieurs. *omnis*, *cunctus*, *totus*, *universus*, *multus*, *paucus*, *nullus*, *ceterus* (*ceteri* ⇒ *ceterus*), *reliquus*, *alius*, *alter*, *uterque*, *ambo* ⇒ lemme du Vocabularium au masculin singulier, ou au pluriel s'il est publié au pluriel (*ambo* 1, numéral, est un lemme)."
+  "t": "Quantifieurs. *omnis*, *cunctus*, *totus*, *universus*, *multus*, *paucus*, *nullus*, *ceterus* (*ceteri* ⇒ *ceterus*), *reliquus*, *alius*, *alter*, *uterque*, *ambo* ⇒ lemme du Vocabularium au masculin singulier, ou au pluriel s'il est publié au pluriel (*ambo* 1 est un lemme). Il en va de même des autres quantitatifs de DET-1 : *aliquantus*, *tantulus*, *quantulus*, *quantuluscumque*, *tantusdem*,…"
  },
  "LP-8": {
   "f": "Lemmatisation · Pronoms et déterminants",
@@ -1786,7 +1786,7 @@ EXERCITIA.regles = {
  },
  "LD-4": {
   "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
-  "t": "Participes-adjectifs. Un sous-lemme participe-adjectif (*abditus*, *apertus*, *doctus*) est un lemme du lexique, mais un mot du texte ne le prend que s'il est `ADJ` selon LJ-5. En emploi verbal, le même mot prend le lemme du verbe (LV-5). La catégorie décide, jamais la place dans le dictionnaire : *aperta* `ADJ` « ouverte » (*aperta porta*) ⇒ *apertus* ; *aperta* `VERB` (*porta aperta est*) ⇒ *aperio*.…"
+  "t": "Participes-adjectifs. Un sous-lemme participe-adjectif (*abditus*, *apertus*, *doctus*) est un lemme du lexique, mais un mot du texte ne le prend que s'il est `ADJ` selon LJ-5. En emploi verbal, le même mot prend le lemme du verbe (LV-5). La catégorie décide, jamais la place dans le dictionnaire : *aperta* `ADJ` « ouverte » (*aperta porta*) ⇒ *apertus* ; *aperta* `VERB` (*porta a servo aperta*) ⇒ *aperio*.…"
  },
  "LD-5": {
   "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
@@ -1794,7 +1794,7 @@ EXERCITIA.regles = {
  },
  "LD-6": {
   "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
-  "t": "Dérivés de noms propres. L'adjectif (*Romanus*, `ADJ`), le nom d'habitants (*Germani* ⇒ *Germanus*, au singulier ; *Abellani* ⇒ *Abellani*, au pluriel, parce que la liste des peuples ne l'a pas : LS-4) et le patronyme (*Abantiades*) ont chacun leur lemme, distinct du nom de lieu ou de personne de l'article (*Roma*, *Abella*, *Abas*). Quand l'adjectif et le nom de peuple ont la même graphie, le Vocabularium les…"
+  "t": "Dérivés de noms propres. L'adjectif (*Romanus*, `ADJ`), le nom d'habitants (au singulier : *Germani* ⇒ *Germanus*, *Abellani* ⇒ *Abellanus*, LS-4) et le patronyme (*Abantiades*) ont chacun leur lemme, distinct du nom de lieu ou de personne de l'article (*Roma*, *Abella*, *Abas*). Quand l'adjectif et le nom de peuple ont la même graphie, le Vocabularium les distingue par l'identifiant (*Romanus* `ADJ` L061481,…"
  },
  "LD-7": {
   "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
@@ -1822,7 +1822,7 @@ EXERCITIA.regles = {
  },
  "LS-4": {
   "f": "Lemmatisation · Noms communs",
-  "t": "Peuples et habitants. Un nom de peuple a pour lemme le singulier (décision 67), même quand le Vocabularium publie le pluriel. Le singulier est celui de la liste des peuples d'adnotationes-latinae (`renvois.tsv`, type `peuple`, `garder = oui` : 577 peuples) : *Germani* ⇒ *Germanus*, *Helvetii* ⇒ *Helvetius*, *Belgae* ⇒ *Belga*, *Semnones* ⇒ *Semno*, *Aedui* ⇒ *Aeduus*. `Lemme=` est celui de l'entrée du peuple (au…"
+  "t": "Peuples et habitants. Un nom de peuple a toujours pour lemme le singulier (décision 67), même quand le Vocabularium ne publie que le pluriel. On prend, dans cet ordre :"
  },
  "LS-5": {
   "f": "Lemmatisation · Noms communs",
@@ -1830,7 +1830,7 @@ EXERCITIA.regles = {
  },
  "LS-6": {
   "f": "Lemmatisation · Noms communs",
-  "t": "Noms issus d'adjectifs ou de participes. Un adjectif ou un participe employé comme nom est `NOUN` sous un lemme de nom **si et seulement si** le Vocabularium a pour ce sens une entrée de nom (SUB-1) : *amicus*, *inimicus*, *vicinus*, *socius*, *familiaris*, *dextera*, *sinistra*, *bonum*, *malum*, *verum*, *factum*, *dictum*, *mandatum*, *legatus*, *praefectus*, *natus* « fils » (*natus* 2), *fera*, *Superi*,…"
+  "t": "Noms issus d'adjectifs ou de participes. Un adjectif ou un participe employé comme nom est `NOUN` sous un lemme de nom **si et seulement si** le Vocabularium a pour ce sens une entrée de nom (SUB-1) : *amicus*, *inimicus*, *vicinus*, *socius*, *familiaris*, *dextera*, *sinistra*, *bonum*, *malum*, *verum*, *factum*, *dictum*, *mandatum*, *legatus*, *praefectus*, *natus* « fils » (*natus* 2), *fera*, *superi*,…"
  },
  "LS-7": {
   "f": "Lemmatisation · Noms communs",
@@ -1846,7 +1846,7 @@ EXERCITIA.regles = {
  },
  "LS-10": {
   "f": "Lemmatisation · Noms communs",
-  "t": "Noms indéclinables. Un nom indéclinable a sa forme pour lemme : *fas*, *nefas*, *instar*, *pondo*, *sponte*, *nihil* (LP-8, mais `PRON`) ; *sponte* est toujours `NOUN`, `obl` du verbe, avec ou sans possessif (*sua sponte* : *sua* `det`) : Pinkster y lit *suus* au sens de *proprius*, qui le remplace en latin tardif (*sponte propria*, I, § 11.30) ; *mane* n'est pas un nom, mais un adverbe (« *the indeclinable…"
+  "t": "Noms indéclinables. Un nom indéclinable a sa forme pour lemme : *fas*, *nefas*, *instar*, *pondo*, *nihil* (LP-8, mais `PRON`). *sponte* n'est pas indéclinable : c'est l'ablatif d'un nom défectif dont on a aussi *spontis* (*suae spontis*). Son lemme est donc le nominatif *spons*, comme *vicem*, *vices* ⇒ *vicis* ; le Vocabularium publie *sponte*, d'où `Lemme=` L066470. *sponte* est toujours `NOUN`, `obl` du…"
  },
  "LV-1": {
   "f": "Lemmatisation · Verbes",
@@ -1862,7 +1862,7 @@ EXERCITIA.regles = {
  },
  "LV-4": {
   "f": "Lemmatisation · Verbes",
-  "t": "*fio* et *facio*. Les formes de *fio* (*fit*, *fiunt*, *fieri*, *fiat*) ont pour lemme *fio*. Les formes passives de *facio* faites sur son radical (*factus*, *factum est*, *faciendus*) ont pour lemme *facio*. *fieri* n'est jamais lemmatisé *facio*. Les composés en *-ficio* ont un passif régulier (*efficitur* ⇒ *efficio*) ; Le passif en *-fio* des composés en *-facio* (*calefio*, *patefio*) a le lemme en *-facio*…"
+  "t": "*fio* et *facio*. Les formes de *fio* (*fit*, *fiunt*, *fieri*, *fiat*) ont pour lemme *fio*. Les formes passives de *facio* faites sur son radical (*factus*, *factum est*, *faciendus*) ont pour lemme *facio*. *fieri* n'est jamais lemmatisé *facio*. Les composés en *-ficio* ont un passif régulier (*efficitur* ⇒ *efficio*). Le passif en *-fio* des composés en *-facio* (*calefio*, *patefio*) a le lemme en *-facio*…"
  },
  "LV-5": {
   "f": "Lemmatisation · Verbes",

@@ -21,14 +21,14 @@ abire abeo VERB 1 csubj VerbForm=Inf @IMP-1
 § imp-03a IMP-3
 # note = verbe de sentiment : personne obj, cause au génitif obl:arg
 me ego PRON 2 obj Case=Acc @IMP-3
-pudet pudeo VERB 0 root @LV-1:L
+pudet pudet VERB 0 root @LV-1:L
 stultitiae stultitia NOUN 2 obl:arg Case=Gen @IMP-3
 
 § imp-03b IMP-3
 # note = cause pronom neutre : nsubj
 hoc hic DET 3 nsubj @IMP-3
 me ego PRON 3 obj
-piget pigeo VERB 0 root @LV-1:L
+piget piget VERB 0 root @LV-1:L
 
 § imp-04a IMP-4
 # note = interest + possessif à l'ablatif féminin : obl:arg, DET

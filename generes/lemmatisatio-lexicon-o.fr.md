@@ -425,7 +425,7 @@
 | **osculum** | NOUN | `L049654` | 13 | osculum 1 | osculum 5 | osculum 6 |  |  | osculum 1 |
 | **Osee** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  | Osee 1 | osee 5 |  |  |
 | **Osi** | NOUN | `L049661` | 4 | osi 4 |  |  |  |  |  |
-| **Osismi** | NOUN | `L049667` | 2 |  |  | Osismi 2 |  |  |  |
+| **Osismus** | NOUN | `L049667` | 2 |  |  | Osismi 2 |  |  |  |
 | **Ospertus** (LX-8, hors Vocabularium) | PROPN | — | 7 |  |  |  |  | Ospertus 7 |  |
 | **Osprandus** (LX-8, hors Vocabularium) | PROPN | — | 38 |  |  |  |  | Osprandus 38 |  |
 | **Ospulus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Ospulus 1 |  |

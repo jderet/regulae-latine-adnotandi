@@ -19,15 +19,18 @@
     | *verum*, *vero* | *verum*, *vero* | *facile* | *facile* |
     | *recens* | *recens* 2 (adverbe) | *forte* | *forte* |
     | *mane* | *mane* | *gratis* | *gratis* |
+    | *noctu* | *noctu* | *diu* | *diu* |
     | *domi*, *domum*, *domo* | *domus* (nom, `NOUN`, [LT-1](../phaenomena/loca-tempora.md#regle)) | *ruri*, *rus* | *rus* |
 
     Si le mot n'est pas `ADV` mais le nom ou l'adjectif lui-même (*tantum argenti* : `DET`), il prend le lemme de l'adjectif (*tantus*). C'est toujours le cas de l'ablatif de mesure *multo*, *paulo*, *tanto*, *quanto* (*multo maior*, *paulo ante* : lemmes *multus*, *paulus*, *tantus*, *quantus* ; [CMP-6](../phaenomena/comparatio.md#regle)), malgré les entrées d'adverbe du Vocabularium.
+
+    *noctu* est un adverbe (`ADV` `advmod:tmod`), et *nocte* une forme du nom : *nocte* ⇒ *nox*, `NOUN` `obl:tmod`, seul comme avec une épithète (*nocte*, *media nocte*). Le Vocabularium réunit les deux dans une entrée d'adverbe *nocte* (L046897), que `Lemme=` donne pour *noctu*. Le LASLA (112 occurrences) et PROIEL (9) ont le lemme *noctu*, et tous les treebanks font de *nocte* le nom (le LASLA aussi, 346 fois contre 72).
 
     **LA-4. Degrés des adverbes.** Le comparatif et le superlatif d'un adverbe ont le lemme de l'adverbe au positif ([LEM-4](../phaenomena/lemmata.md#regle)). Pinkster (1972, p. 70) rattache plutôt *prudentissime* au superlatif *prudentissimus*. La norme suit UD, qui fait du degré une flexion (`Degree`), comme pour l'adjectif (voir [LD-2](subordinata.md#4-regles)). Liste fermée :
 
     | Formes | Lemme | Formes | Lemme |
     |---|---|---|---|
-    | *magis*, *maxime* | *magnopere* | *melius*, *optime* | *bene* |
+    | *magis*, *maxime* (sans positif) | *magis* | *melius*, *optime* | *bene* |
     | *peius*, *pessime* | *male* | *minus*, *minime* | *parum* |
     | *plus*, *plurimum* | *multum* | *diutius*, *diutissime* | *diu* |
     | *saepius*, *saepissime* | *saepe* | *amplius*, *amplissime* | *ample* |
@@ -37,10 +40,16 @@
     | *inferius* | *infra* | *exterius* | *extra* |
     | *interius*, *intime* | *intra* | *posterius* | *post* |
     | *secius*, *setius* | *secus* | *nequius*, *nequissime* | *nequiter* |
+    | *potius*, *potissimum* (sans positif) | *potius* | *ocius*, *ocissime* (sans positif) | *ocius* |
+    | *satius* | *satis* | *prius* (sans positif) | *prius* |
 
-    Gardent leur propre lemme, faute de positif : *potius* (*potissimum*), *prius*, *primum*, *primo*, *ocius* (*ocissime*), *postremo*. Un degré régulier (*fortius*, *fortissime*, *celerius*) a le lemme de l'adverbe au positif (*fortiter*, *celeriter*), trouvé par le `rattache_a` du Vocabularium ; à défaut, par la règle *-ius*, *-issime* ⇒ adverbe en *-e* ou *-ter* du même adjectif.
+    Comme pour l'adjectif (LJ-3), un comparatif sans positif est le lemme, et son superlatif le suit. *primum*, *primo*, *postremo* et *ultime* sont des lemmes : ils nomment un rang.
 
-    **LA-5. Adverbe ou préposition.** *ante*, *post*, *circa*, *circum*, *contra*, *extra*, *infra*, *intra*, *juxta*, *prope*, *propter*, *supra*, *ultra*, *coram*, *clam*, *palam* ont un seul lemme, quel que soit l'emploi ([PRE-4](../phaenomena/praepositiones.md#regle)).
+    *magis* n'est pas le comparatif de *magnopere*. *magnopere* est la soudure de *magno opere* (Pinkster I, § 2.5) ; il a son propre superlatif, *maximopere* (⇒ *magnopere*), et ses pareils *tantopere* et *quantopere*, qui sont des lemmes comme lui. Le LASLA (2 607 occurrences), CIRCSE, PROIEL et UDante ont *magis* pour lemme de *magis* et de *maxime*.
+
+    Un degré régulier (*fortius*, *fortissime*, *celerius*) a le lemme de l'adverbe au positif (*fortiter*, *celeriter*), trouvé par le `rattache_a` du Vocabularium ; à défaut, par la règle *-ius*, *-issime* ⇒ adverbe en *-e* ou *-ter* du même adjectif.
+
+    **LA-5. Adverbe ou préposition.** *ante*, *post*, *circa*, *circum*, *contra*, *extra*, *infra*, *intra*, *juxta*, *prope*, *propter*, *supra*, *ultra*, *citra*, *coram*, *clam*, *palam* et tous les mots de la liste de [PRE-4](../phaenomena/praepositiones.md#regle) ont un seul lemme, quel que soit l'emploi.
 
     **LA-6. Adverbes interrogatifs et relatifs.** *cur*, *quare* (un mot, lemme *quare*), *quamobrem*, *quemadmodum*, *quomodo*, *ubi*, *unde*, *quo*, *qua*, *quando*, *quotiens*, *quam* : chacun son lemme. *quare* n'est jamais lemmatisé *qua* (PROIEL : *qua* ⇒ *quare*, erreur).
 
@@ -50,7 +59,8 @@
 
 | Forme | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante | Norme |
 |---|---|---|---|---|---|---|---|
-| *maxime* | *magis* | *magnus* | *magis* | *magne* | — | *magis* | *magnopere* |
+| *maxime* | *magis* | *magnus* | *magis* | *magne* | — | *magis* | *magis* |
+| *noctu* | — | *nox* | *noctu* | — | *nox* | — | *noctu* |
 | *minus* | *parum* | *parvus* | *parum* | *parue* | *minus* | *parum* | *parum* |
 | *amplius* | *ample* | *ample* | *ample* | *ample* | *amplius* | *ample* | *ample* |
 | *tantum* (ADV) | *tantum* | *tantus* | *tantum* | *tantum* | *tantum* | *tantum* | *tantum* |

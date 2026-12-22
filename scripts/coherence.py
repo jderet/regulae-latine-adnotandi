@@ -286,9 +286,8 @@ def regles_cop(ancienne):
         return Or(And(e["part"] == PT["PPP"], e["lecture"] != LC["ADJECTIVALE"]),
                   And(e["part"] == PT["GERONDIF"], e["oblig"]))
 
-    def cas_aux(e):  # COP-3 : déponent, futur ; test 1 étendu à ces participes depuis le 15 décembre 2026
-        p = Or(e["part"] == PT["PPP_DEPONENT"], e["part"] == PT["PART_FUTUR"])
-        return p if ancienne else And(p, e["lecture"] != LC["ADJECTIVALE"])
+    def cas_aux(e):  # COP-3 et LD-4, test 2 : déponent, futur, toujours verbaux avec sum (22 décembre 2026)
+        return Or(e["part"] == PT["PPP_DEPONENT"], e["part"] == PT["PART_FUTUR"])
 
     def a_predicat(e):  # COP-1 : « dès qu'il a un prédicat et qu'il n'est pas auxiliaire (COP-3) »
         p = Or([e[k] for k in PRED] + [part_adj(e)])
@@ -2595,6 +2594,14 @@ def famille_listes(ancienne, n):
 # qui nomme le mot, sinon celle du Vocabularium (GEN-8 ; LS-6 pour les adjectifs employés comme noms).
 VOCAB = Path(__file__).resolve().parent.parent.parent / "adnotationes-latinae" / "scripts" / "annotation" / "lemmes.tsv"
 OR_CONLLU = Path(__file__).resolve().parent.parent / "tests" / "benchmark" / "or.conllu"
+# LS-6, SUB-1 : noms que le Vocabularium n'a que comme adjectifs ou participes, lus dans le chapitre des noms
+def noms_ls6():
+    import re
+    t = (Path(__file__).resolve().parent.parent / "docs" / "lemmatisatio" / "substantiua.fr.md").read_text("utf-8")
+    liste = t.split("noms très courants : ")[1].split(". Ils sont `NOUN`")[0]
+    return " ".join(verifier.u_i(x) for x in re.findall(r"\*(\w+)\*", liste))
+
+
 # catégorie qu'une fiche donne au mot en le nommant, à côté ou à la place de celle du Vocabularium
 NOMMES_OR = {
     "ADV": {"ORD-4": "inter per", "PRE-4": "ad ante", "FOC-2": "et", "PAR-7": "etiam", "LA-3": "multum mane", "QQ-5": "quin",
@@ -2606,6 +2613,7 @@ NOMMES_OR = {
               "NEG-3": "ne"},
     "PART": {"ORD-5": "cumque", "NEG-1": "non haud ne", "FIX-4": "quod", "FOC-2": "quoque", "PAR-2": "uero",
              "INT-3": "an"},
+    "NOUN": {"LS-6": noms_ls6(), "LS-3": "superi"}, "PROPN": {"LS-4": "atheniensis"},
     "INTJ": {"VOC-3": "ecce hercle"}, "NUM": {"DET-4": "unus", "NUM-1": "quingenti trecenti"}, "ADJ": {"NP-6": "aprilis", "GEN-8": "necesse"},
     "VERB": {"COP-4": "fio", "LX-7": "aio"}, "AUX": {"COP-1": "sum"},
 }
@@ -2689,7 +2697,7 @@ def lemmes_fermes():
         for f in re.findall(r"\*(\w+)\*", formes):
             fermes["ADV", verifier.u_i(f)] = ("LA-4", verifier.u_i(lemme))
     verba = (RACINE / "docs" / "lemmatisatio" / "verba.fr.md").read_text("utf-8")
-    imp = re.search(r"si c'est la vedette du Vocabularium \(([^)]*)\)", verba)[1]
+    imp = re.search(r"c'est la liste fermée ([^.;]*)\.", verba)[1]
     for f in re.findall(r"\*(\w+)\*", imp):
         fermes["VERB", verifier.u_i(f)] = ("LV-1", verifier.u_i(f))
     return fermes
@@ -3272,8 +3280,7 @@ def regles_lex(ancienne):
     def regle(nom, *paires):
         return nom, lambda e, s: And([Implies(e["ctx"] == CX_N[c], s["analyse"] == AX_N[a]) for c, a in paires])
 
-    communes = [regle("LX-1", ("HVIVSCE", "un_mot")), regle("LS-4", ("QVIRITES", "pluriel")),
-                regle("LV-1", ("OPORTET", "pers_3")), regle("LEM-2 (uideor)", ("VIDETVR_LAETVS", "videor")), regle("NUM-4", ("TERTIA_PARS", "ADJ")),
+    communes = [regle("LX-1", ("HVIVSCE", "un_mot")), regle("LV-1", ("OPORTET", "pers_3")), regle("LEM-2 (uideor)", ("VIDETVR_LAETVS", "videor")), regle("NUM-4", ("TERTIA_PARS", "ADJ")),
                 regle("SUB-1", ("TERTIA_SEVL", "NOUN")), regle("AMB-2", ("LEVIS_SANS_INDICE", "defaut_du_lemme")),
                 regle("LP-4", ("HVIVSCE", "un_mot")), regle("DET-5 (une épithète det est DET)", ("NEMO_HOMO", "DET"),
                       ("CVIQVAM_HOMINI", "DET"), ("QVOQVO_MODO", "DET"), ("SVA_SPONTE", "NOUN"))]
@@ -3290,7 +3297,8 @@ def regles_lex(ancienne):
             regle("LH-4", ("HIC_SEVL", "PRON")), regle("LP-5", ("VTER_SEVL", "PRON")), regle("LD-9", ("MVLTVM_SEVL", "NOUN")),
             regle("SEG-1", ("HVIVSCE", "decoupe")), regle("LA-3", ("SVA_SPONTE", "ADV")), regle("LA-7", ("NAE_STVLTVS", "ADV")),
             regle("LN-7", ("TERTIA_PARS", "NOUN")), regle("NP-5", ("SC", "PROPN")), regle("LE-3", ("SC", "NOUN")),
-            regle("LEM-3", ("QVIRITES", "singulier")), regle("LEM-2", ("OPORTET", "pers_1")),
+            regle("LEM-3", ("QVIRITES", "singulier")), regle("LS-4", ("QVIRITES", "pluriel")),
+            regle("LEM-2", ("OPORTET", "pers_1")),
             regle("GEN-3", ("LEVIS_SANS_INDICE", "plus_basse")),
             regle("LV-8", ("VIDETVR_LAETVS", "video"), ("VIDETVR_A_MILITE", "video"))]
     return communes + [
@@ -3303,7 +3311,8 @@ def regles_lex(ancienne):
         regle("LS-10", ("SVA_SPONTE", "NOUN"), ("MANE_VENIT", "ADV")), regle("LA-3", ("MANE_VENIT", "ADV")),
         regle("GEN-8", ("MANE_VENIT", "ADV")), regle("PAR-2", ("NAE_STVLTVS", "PART")), regle("LA-7", ("NAE_STVLTVS", "PART")),
         regle("LN-7", ("TERTIA_PARS", "ADJ"), ("TERTIA_SEVL", "NOUN")), regle("NP-5", ("SC", "NOUN")),
-        regle("LE-3", ("SC", "NOUN")), regle("LEM-3", ("QVIRITES", "pluriel")), regle("LEM-2", ("OPORTET", "pers_3")),
+        regle("LE-3", ("SC", "NOUN")), regle("LEM-3", ("QVIRITES", "singulier")), regle("LS-4", ("QVIRITES", "singulier")),
+        regle("LEM-2", ("OPORTET", "pers_3")),
         regle("GEN-3", ("LEVIS_SANS_INDICE", "defaut_du_lemme")),
         regle("LV-8", ("VIDETVR_LAETVS", "videor"), ("VIDETVR_A_MILITE", "video"))]
 
@@ -3452,7 +3461,21 @@ VOISINES = {
                             "LX-8": "ADJ suprascriptus > -", "FIX-5": "- > VERB suprascribo"},
     "res futurae": {"LV-2": "AUX sum", "LD-4": "VERB futurus > AUX sum", "COP-2": "AUX sum"},
     "aperta porta (épithète)": {"LD-4": "ADJ apertus", "LJ-5": "ADJ apertus", "LD-8": "ADJ apertus"},
-    "porta aperta est": {"LD-4": "VERB aperio", "LV-5": "VERB aperio", "LJ-5": "VERB aperio", "LV-9": "VERB aperio"},
+    "porta aperta est": {"LD-4": "VERB aperio > ADJ apertus", "LJ-5": "VERB aperio > ADJ apertus",
+                         "PTC-5": "ADJ apertus", "COP-1": "VERB aperio > ADJ apertus", "COP-7": "- > ADJ apertus"},
+    "amaturus sum (amaturus)": {"LV-9": "VERB amo", "LV-5": "VERB amo", "LD-4": "VERB amo"},
+    "porta a seruo aperta est": {"LD-4": "VERB aperio", "LV-5": "VERB aperio", "LJ-5": "VERB aperio", "COP-3": "VERB aperio"},
+    "inuisus deis (inuisus)": {"LD-4": "VERB inuideo > ADJ invisus", "OBQ-4": "ADJ invisus"},
+    "amans patriae (amans)": {"LD-4": "VERB amo > ADJ amans", "PTC-5": "VERB amo > ADJ amans"},
+    "senex uenit (senex)": {"LS-6": "ADJ > NOUN", "SUB-1": "ADJ > NOUN", "LJ-6": "ADJ > NOUN"},
+    "senex miles (senex)": {"LS-6": "ADJ", "SUB-1": "ADJ"},
+    "eiusmodi homo (eiusmodi)": {"DET-1": "- > DET", "LP-7": "- > DET"},
+    "aliquanto maior (aliquanto)": {"CMP-6": "ADJ > DET", "DET-1": "- > DET", "LP-7": "- > DET"},
+    "noctu": {"LA-3": "nocte > noctu", "LD-9": "nocte > noctu"},
+    "pudet": {"LV-1": "pudeo > pudet", "LEM-2": "pudeo > pudet"},
+    "pluit": {"LV-1": "pluo", "LEM-2": "pluo"},
+    "proximus": {"LJ-3": "propinquus > propior", "LEM-4": "propinquus > propior"},
+    "sponte": {"LS-10": "sponte > spons"},
     # lemmes
     "quoi dedisti ? (interrogatif)": {"LP-6": "qui > quis", "LEM-5": "qui > quis", "LP-5": "quis", "LX-3": "qui > -"},
     "quocum uenis ? (interrogatif)": {"SEG-2": "qui > quis", "LP-5": "quis"},
@@ -3463,7 +3486,7 @@ VOISINES = {
     "certumst (st)": {"SEG-3": "sum", "LEM-2": "sum", "LEM-6": "sum", "LV-2": "sum"},
     "respublica en un mot": {"SEG-7": "respublica", "SEG-5": "respublica"},
     "res publica (publica)": {"SEG-7": "publicus", "FIX-3": "publicus"},
-    "maxime": {"LEM-4": "magnopere", "LA-4": "magnopere", "LX-2": "magnopere"},
+    "maxime": {"LEM-4": "magnopere > magis", "LA-4": "magnopere > magis", "LX-2": "magnopere > magis"},
     "maior": {"LEM-4": "magnus", "LJ-3": "magnus", "LD-2": "magnus"},
     "primus": {"LEM-4": "primus", "LN-2": "primus", "LJ-3": "primus"},
     "certe": {"LA-2": "certe", "LD-3": "certe", "LEM-4": "certe"},
@@ -3472,12 +3495,12 @@ VOISINES = {
     "λόγος": {"LEM-6": "λόγος X", "LE-1": "λόγος X"},
     "M.": {"LE-3": "Marcus", "LR-4": "Marcus", "LEM-6": "Marcus"},
     "Germani": {"LEM-3": "Germanus", "LS-4": "Germanus", "LD-6": "Germanus", "LR-3": "Germanus"},
-    "Abellani": {"LS-4": "Abellani", "LEM-3": "Abellani", "LD-6": "Abellanus > Abellani"},
+    "Abellani": {"LS-4": "Abellani > Abellanus", "LEM-3": "Abellani > Abellanus", "LD-6": "Abellani > Abellanus"},
     "Didonis": {"LEM-3": "Dido", "LR-2": "Dido"},
     "arma": {"LEM-3": "arma", "LS-3": "arma"},
     "pauci uenerunt": {"LS-3": "paucus DET", "LJ-2": "paucus DET", "LP-7": "paucus DET"},
     "singuli": {"LN-3": "singuli", "LJ-1": "singuli", "LJ-2": "singuli"},
-    "deciens": {"LN-4": "decies", "LG-6": "decies"},
+    "deciens": {"LN-4": "decies > deciens", "LG-6": "decies > deciens", "NUM-6": "decies > deciens"},
     "maiores « ancêtres »": {"LJ-6": "majores", "LS-3": "majores"},
     "uenio": {"LG-2": "venio", "LEM-1": "venio", "LX-3": "venio"},
     "adficio": {"LG-3": "afficio", "LV-10": "afficio", "LX-3": "afficio"},

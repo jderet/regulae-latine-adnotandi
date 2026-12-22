@@ -15,7 +15,7 @@
 
     **NUM-5.** Un chiffre romain est `NUM`, avec `NumForm=Roman`, et sa valeur dans MISC (`NumValue=10`). Employé comme cardinal (*milia passuum XX*), il est `nummod`. Employé comme ordinal (*legio X*, *anno XII*, *Kal. Ian. III*), il est `amod`, avec `NumType=Ord`. On prend l'ordinal quand le latin lirait un ordinal (*legio decima*, *anno duodecimo*).
 
-    **NUM-6.** Les distributifs (*singuli*, *bini*, *terni*) sont `ADJ` avec `NumType=Dist`, et `amod` du nom. Les adverbes multiplicatifs (*semel*, *bis*, *ter*, *quater*, *decies*, *millies*) sont `ADV` avec `NumType=Mult`, et `advmod` du verbe ou du nombre qu'ils multiplient (*bis mille*).
+    **NUM-6.** Les distributifs (*singuli*, *bini*, *terni*) sont `ADJ` avec `NumType=Dist`, et `amod` du nom. Les adverbes multiplicatifs (*semel*, *bis*, *ter*, *quater*, *deciens*, *milliens*, lemme toujours en *-iens*, [LN-4](../lemmatisatio/numeralia.md)) sont `ADV` avec `NumType=Mult`, et `advmod` du verbe ou du nombre qu'ils multiplient (*bis mille*).
 
     **NUM-7.** Un nombre dans une mesure garde sa règle, et la mesure prend la relation que lui donne la fiche concernée : âge (*annos natus uiginti* : *annos* `obl:tmod` de *natus*, [LT-2](loca-tempora.md#regle)), distance (*duo milia passuum abest* : *milia* `obl:lmod`, [LT-1](loca-tempora.md#regle)), prix (*denariis ducentis* : `obl` des verbes d'achat, `obl:arg` des verbes de coût, [OBQ-5](obliqui.md#regle)).
 

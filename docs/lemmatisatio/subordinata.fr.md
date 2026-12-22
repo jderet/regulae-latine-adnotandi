@@ -15,7 +15,7 @@ Le Vocabularium dit, pour chaque lemme, où le Lewis & Short le définit (sa ved
 
 --8<-- "lemmatisatio-subordinata-vocabularium.fr.md"
 
-Un lemme du Vocabularium sur sept est donc défini dans l'article d'un autre mot. Le plus souvent, c'est un sous-lemme numéroté. Plus rarement, c'est un simple renvoi : le Lewis & Short écrit « *abstrūsē*, v. *abstrudo* » et traite l'adverbe dans l'article du verbe, sans lui donner de sous-lemme. Dans les treebanks, ces lemmes couvrent près de 35 000 mots, environ un sur vingt-six, surtout des adverbes, des adjectifs substantivés et des pronoms (*vos*, que le Lewis & Short traite dans l'article *tu*).
+Un lemme du Vocabularium sur sept est donc défini dans l'article d'un autre mot. Le plus souvent, c'est un sous-lemme numéroté. Plus rarement, c'est un simple renvoi : le Lewis & Short écrit « *abstrūsē*, v. *abstrudo* » et traite l'adverbe dans l'article du verbe, sans lui donner de sous-lemme. Dans les treebanks, ces lemmes couvrent près de 36 000 mots, environ un sur vingt-cinq, surtout des adverbes, des adjectifs substantivés et des pronoms (*vos*, que le Lewis & Short traite dans l'article *tu*).
 
 Les dictionnaires ne s'accordent pas sur cette répartition. Sur les 3 511 sous-lemmes du Gaffiot, 2 436 sont aussi des sous-lemmes du Lewis & Short, mais 267 y ont leur propre article. Le Lewis & Short donne même parfois un mot deux fois, en sous-lemme et en article : *doctus* est défini dans *doceo* (`n14602.2`) et à part (`n14621`), et le Vocabularium en fait un renvoi `doublon` (décision 87). Un critère qui dépend du dictionnaire choisi et peut changer d'une page à l'autre ne peut pas fonder une norme univoque.
 
@@ -61,11 +61,11 @@ Le Vocabularium en tire la conséquence. Selon sa décision 87, chaque article e
 
 | Ressource | Adverbe dérivé | Participe employé comme adjectif | Degré | Source |
 |---|---|---|---|---|
-| LASLA (Forcellini) | lemme propre (25 080 mots contre 330, tous des degrés) | lemme propre en emploi adjectival (17 097 mots), sous le verbe sinon (73 685) | positif, degré noté dans l'analyse | Mellet et Purnelle 2002 ; Denooz 1978 ; mesure (§ 2.6) |
+| LASLA (Forcellini) | lemme propre (27 821 mots contre 335, presque tous des degrés) | lemme propre en emploi adjectival (17 097 mots), sous le verbe sinon (73 862) | positif, degré noté dans l'analyse | Mellet et Purnelle 2002 ; Denooz 1978 ; mesure (§ 2.6) |
 | Index Thomisticus | sous l'adjectif | sous le verbe, sauf termes techniques (*efficiens*) et noms lexicalisés (*adventus*) | positif | Passarotti et al. 2020, 2025 |
-| ITTB dans UD 2.18 | lemme propre (6 219 mots contre 167) | sous le verbe (16 228 contre 358) | positif | mesure ci-dessous |
-| PROIEL | lemme propre (2 536 mots contre 125 ; environ 1 300 mots que LiLa n'avait pas en 2019) | sous le verbe | positif | Mambrini et Passarotti 2019 ; mesure |
-| Perseus (LDT) | sous l'adjectif, en majorité (268 contre 104) | sous le verbe | positif | mesure |
+| ITTB dans UD 2.18 | lemme propre (6 832 mots contre 320, dont 166 *maxime* sous *magne*) | sous le verbe (16 228 contre 358) | positif | mesure ci-dessous |
+| PROIEL | lemme propre (2 901 mots contre 35 ; environ 1 300 mots que LiLa n'avait pas en 2019) | sous le verbe | positif | Mambrini et Passarotti 2019 ; mesure |
+| Perseus (LDT) | sous l'adjectif, en majorité (277 contre 122) | sous le verbe | positif | mesure |
 | LemLat 3.0 | sous l'adjectif | hypolemme | — | Mambrini et Passarotti 2019 |
 | LiLa | hypolemme (*faciliter* sous *facilis*) | hypolemme (*doctus* sous *doceo*) ; nom lexicalisé = lemme (*intellectus*) | quelques comparatifs en hypolemmes (*exterior*) | Passarotti et al. 2020, 2025 |
 | WFL | dérivé (suffixe *-ter* : *imperabiliter*) | — | — | Litta et al. 2020 |
@@ -82,7 +82,7 @@ Pour chaque mot, on compare le lemme du treebank et le lemme normatif. La troisi
 
 La dernière ligne n'est pas un treebank UD : c'est le corpus du LASLA relié à LiLa (§ 2.6). Elle ne compte pas dans les colonnes « Attestés dans UD » et « Mots dans UD » du § 1.
 
-Les treebanks donnent leur propre lemme aux mots que le Lewis & Short définit dans un autre article. Sur 34 700 mots, 423 seulement reçoivent le lemme de l'article, dont 258 dans Perseus. Seul Perseus rattache encore la plupart des adverbes à leur adjectif (*certe* ⇒ *certus*, *facile* ⇒ *facilis*), parce qu'il hérite de Morpheus. Les participes sont presque partout sous le verbe. UDante fait exception, avec 792 participes sous leur propre lemme, surtout des noms et des prépositions lexicalisés (*natura*, *secundum*).
+Les treebanks donnent leur propre lemme aux mots que le Lewis & Short définit dans un autre article. Sur 35 900 mots, 427 seulement reçoivent le lemme de l'article, dont 273 dans Perseus. Seul Perseus rattache encore la plupart des adverbes à leur adjectif (*certe* ⇒ *certus*, *facile* ⇒ *facilis*), parce qu'il hérite de Morpheus. Les participes sont presque partout sous le verbe. UDante fait exception, avec 792 participes sous leur propre lemme, surtout des noms et des prépositions lexicalisés (*natura*, *secundum*).
 
 ### 2.6 Le Forcellini et le LASLA, mesurés
 
@@ -108,9 +108,9 @@ Le Forcellini donne leur article aux adverbes dérivés et aux participes-adject
 
 **Ce que fait le LASLA.** Les mesures du § 2.5, appliquées à tout le corpus, donnent ceci :
 
-- **Adverbes dérivés** : 25 080 mots reçoivent leur propre lemme. 330 ont un autre lemme, et ce sont tous des degrés : le LASLA met *postremo* sous *posterius* (248 mots) et *potissimum* sous *potius* (24). Aucun adverbe n'est rattaché à son adjectif.
-- **Participes-adjectifs** : le LASLA leur donne un lemme propre quand ils sont employés comme adjectifs, même si le Forcellini ne les traite que dans l'article du verbe. *abditus* `ADJ` 34 fois, mais 48 fois sous *abdo* ; *absolutus* 31 et 84 sous *absolvo* ; *abiectus* 20 et 66 sous *abicio*. En tout, 17 097 mots `ADJ` ont pour lemme un participe-adjectif (*altus*, *privatus*, *tutus*, *notus*, *falsus*, *beatus*, *paratus*, *doctus*…). Dans LiLa, ces lemmes sont reliés à un hypolemme. Les 73 685 participes `VERB` sont sous le verbe.
-- **Lemme de l'article** : sur 90 897 mots dont le lemme normatif est un sous-lemme du Lewis & Short, le LASLA n'en rattache que 106 au mot de l'article.
+- **Adverbes dérivés** : 27 821 mots reçoivent leur propre lemme. 335 ont un autre lemme, et ce sont presque tous des degrés : le LASLA met *postremo* sous *posterius* (248 mots) et *potissimum* sous *potius* (24). Aucun adverbe n'est rattaché à son adjectif.
+- **Participes-adjectifs** : le LASLA leur donne un lemme propre quand ils sont employés comme adjectifs, même si le Forcellini ne les traite que dans l'article du verbe. *abditus* `ADJ` 34 fois, mais 48 fois sous *abdo* ; *absolutus* 31 et 84 sous *absolvo* ; *abiectus* 20 et 66 sous *abicio*. En tout, 17 097 mots `ADJ` ont pour lemme un participe-adjectif (*altus*, *privatus*, *tutus*, *notus*, *falsus*, *beatus*, *paratus*, *doctus*…). Dans LiLa, ces lemmes sont reliés à un hypolemme. Les 73 862 participes `VERB` sont sous le verbe.
+- **Lemme de l'article** : sur 92 707 mots dont le lemme normatif est un sous-lemme du Lewis & Short, le LASLA n'en rattache que 185 au mot de l'article.
 
 **Conclusion.** Le LASLA, seul grand corpus dont le lemme est défini par un dictionnaire, ne suit pas la mise en page de ce dictionnaire. *abditus* a son lemme quand il est adjectif, alors que le Forcellini le traite dans *abdo*. Le critère réel du LASLA est donc celui de la norme : un autre mot a son lemme, une forme n'en a pas, et l'emploi tranche pour le participe.
 
@@ -136,7 +136,7 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
     **LD-2. Critère : un autre mot, ou une forme du même mot.** Un mot défini dans l'article d'un autre est un lemme s'il remplit une des conditions suivantes :
 
     1. il change de catégorie (adverbe tiré d'un adjectif ou d'un participe, nom tiré d'un adjectif ou d'un participe, adjectif tiré d'un nom propre) ;
-    2. il porte un suffixe de dérivation (diminutif, féminin, patronyme, nom d'habitants : *abbatissa*, *Abantiades*, *Abellani*) ;
+    2. il porte un suffixe de dérivation (diminutif, féminin, patronyme, nom d'habitants : *abbatissa*, *Abantiades*, *Abellanus*) ;
     3. il a son propre énoncé et son propre sens défini.
 
     Il n'est **pas** un lemme s'il occupe une case du paradigme du mot de l'article : degré (*maior*, entrée `degré`), participe en emploi verbal, forme fléchie (renvoi `forme` : *votus*, *nexi*), autre genre ou autre nombre sans définition propre (renvoi `genre-nombre` : *caelus*, *Abderitae*), autre graphie (renvoi `graphie`).
@@ -149,16 +149,21 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
 
     Son comparatif et son superlatif prennent l'adverbe au positif (LA-4 : *severissime* ⇒ *severe*, *abundantius* ⇒ *abundanter*).
 
-    **LD-4. Participes-adjectifs.** Un sous-lemme participe-adjectif (*abditus*, *apertus*, *doctus*) est un lemme du lexique, mais un mot du texte ne le prend que s'il est `ADJ` selon LJ-5. En emploi verbal, le même mot prend le lemme du verbe (LV-5). La catégorie décide, jamais la place dans le dictionnaire : *aperta* `ADJ` « ouverte » (*aperta porta*) ⇒ *apertus* ; *aperta* `VERB` (*porta aperta est*) ⇒ *aperio*. *praedictus* « susdit » n'est pas dans la liste du test 6 : il est `VERB` (test 7), lemme *praedico*, `acl` du nom ([FIX-5](../phaenomena/fixed.md#regle)).
+    **LD-4. Participes-adjectifs.** Un sous-lemme participe-adjectif (*abditus*, *apertus*, *doctus*) est un lemme du lexique, mais un mot du texte ne le prend que s'il est `ADJ` selon LJ-5. En emploi verbal, le même mot prend le lemme du verbe (LV-5). La catégorie décide, jamais la place dans le dictionnaire : *aperta* `ADJ` « ouverte » (*aperta porta*) ⇒ *apertus* ; *aperta* `VERB` (*porta a servo aperta*) ⇒ *aperio*. *praedictus* « susdit » n'est pas dans la liste du test 6 : il est `VERB` (test 7), lemme *praedico*, `acl` du nom ([FIX-5](../phaenomena/fixed.md#regle)).
 
     Pour décider, on applique les tests ci-dessous dans l'ordre. Le premier qui répond décide.
 
-    1. **Entrée.** Le Vocabularium n'a pas d'entrée d'adjectif ou de participe-adjectif pour cette graphie ⇒ `VERB`, lemme du verbe.
-    2. **Forme verbale.** Le participe forme un temps composé ou une périphrase avec *sum* (*amatus est*, *amaturus erat*), ou il est le prédicat d'un ablatif absolu (*urbe capta*). C'est aussi le cas d'un participe futur en *-urus* ou d'un adjectif verbal en *-ndus* ⇒ `VERB`. *futurus* « à venir » (*res futurae*) ne fait pas exception, malgré son entrée au Vocabularium : Pinkster y voit l'emploi attributif du participe futur (I, § 7.80 : *rerum futurarum* ; § 11.43), et c'est une forme de *sum* : lemme *sum* ([LV-2](verba.md)), `AUX` comme toutes les formes de *sum* ([COP-2](../phaenomena/copula.md#regle)), `acl` du nom ([PTC-1](../phaenomena/participium.md#regle)).
-    3. **Valence verbale.** Le participe a un dépendant que seul le verbe peut avoir : objet direct (`obj`), datif du destinataire (`obl:arg`, [OBQ-2](../phaenomena/obliqui.md#regle)), complément d'agent (`obl:agent`), complétive (`ccomp`, `xcomp`) ou complément oblique régi par le verbe ⇒ `VERB` (*homines rem publicam amantes* ⇒ *amo*).
-    4. **Degré.** Le mot est au comparatif ou au superlatif (*doctior*, *notissimus*, *apertius*) ⇒ `ADJ`. Un verbe n'a pas de degré : le degré est une flexion d'adjectif.
-    5. **Coordination.** Le mot est coordonné à un adjectif qui n'est pas un participe (*doctus et prudens*, *tacitus ac tristis*) ⇒ `ADJ`.
-    6. **Liste fermée.** Aucun des tests 2 à 5 ne s'applique. On prend la catégorie par défaut que donne la [liste des participes-adjectifs](#7-liste-fermee-des-participes-adjectifs) (§ 7) :
+    1. **Degré.** Le mot est au comparatif ou au superlatif (*doctior*, *notissimus*, *amantissimus*) ⇒ `ADJ`. Un verbe n'a pas de degré : le degré est une flexion d'adjectif. Le lemme est l'entrée d'adjectif du Vocabularium, ou, s'il n'y en a pas, le positif construit par LX-8.
+    2. **Forme verbale.** ⇒ `VERB` dans trois cas :
+        - un participe futur en *-urus* ou un adjectif verbal en *-ndus*, seuls ou avec *sum* (*amaturus erat*, *delenda est*). *futurus* « à venir » (*res futurae*) ne fait pas exception, malgré son entrée au Vocabularium : Pinkster y voit l'emploi attributif du participe futur (I, § 7.80 : *rerum futurarum* ; § 11.43), et c'est une forme de *sum* : lemme *sum* ([LV-2](verba.md)), `AUX` comme toutes les formes de *sum* ([COP-2](../phaenomena/copula.md#regle)), `acl` du nom ([PTC-1](../phaenomena/participium.md#regle)) ;
+        - le prédicat d'un ablatif absolu (*urbe capta*, *porta aperta* « la porte une fois ouverte ») ;
+        - le participe parfait d'un déponent ou d'un semi-déponent avec *sum* (*profectus est*, *meritus est*, *ausus est*) : c'est le seul parfait de ces verbes. *tutus* n'en est pas : c'est un adjectif, que rien ne rattache plus à *tueor* (495 fois `ADJ` et jamais participe dans le LASLA).
+    3. **Valence verbale.** Le participe a un dépendant que seul le verbe peut avoir : objet direct (`obj`), complément d'agent avec *ab* (`obl:agent`), complétive (`ccomp`) ⇒ `VERB` (*homines rem publicam amantes* ⇒ *amo*). Un datif, un ablatif, un groupe prépositionnel ou un infinitif ne décident pas : un adjectif les admet aussi (*invisus deis*, *contentus parvo*, *paratus ad omnia*, *paratus mori*, comme *carus deis*, *dignus laude*).
+    4. **Entrée.** Le Vocabularium n'a pas d'entrée d'adjectif ou de participe-adjectif pour cette graphie ⇒ `VERB`, lemme du verbe.
+    5. **Syntaxe d'adjectif.** ⇒ `ADJ` dans deux cas :
+        - le mot est coordonné à un adjectif qui n'est pas un participe (*doctus et prudens*, *tacitus ac tristis*) ;
+        - un participe présent régit un génitif que son verbe n'admet pas (*amans patriae*, *patiens laborum*, *appetens gloriae*, contre *amans patriam*).
+    6. **Liste fermée.** Aucun des tests 1 à 5 ne s'applique. On prend la catégorie par défaut que donne la [liste des participes-adjectifs](#7-liste-fermee-des-participes-adjectifs) (§ 7) :
         - `ADJ` si plus de la moitié des mots de ce lemme sont `ADJ` dans le LASLA (*doctus* 86 %, *notus* 93 %, *apertus* 81 %, *paratus* 71 %) ;
         - `VERB` sinon (*natus* 14 %, *absolutus* 28 %, *abditus* 41 %).
 
@@ -166,17 +171,20 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
     7. **Hors liste.** Un participe-adjectif du Vocabularium qui n'est pas dans la liste est `VERB`. Le participe est d'abord une forme du verbe (LD-2), et c'est le choix majoritaire de tous les corpus (Passarotti et al. 2025 : 128 325 `VERB` contre 26 162 `ADJ`).
 
     Les sept tests sont formels. Ils se lisent sur le Vocabularium, la morphologie, l'arbre syntaxique et une liste fermée. Aucun ne demande de juger du sens, et ils couvrent tous les cas : deux annotateurs aboutissent au même lemme. Exemples :
-    - *aperta porta* seul ⇒ *apertus* (test 6) ;
-    - *porta a servo aperta* ⇒ *aperio* (test 3, complément d'agent) ;
-    - *porta aperta est* ⇒ *aperio* (test 2) ;
-    - *apertior* ⇒ *apertus* (test 4) ;
+
+    - *aperta porta*, *porta aperta est* ⇒ *apertus* (test 6) ;
+    - *porta a servo aperta*, *porta a servo aperta est* ⇒ *aperio* (test 3, complément d'agent) ;
+    - *urbs capta est* ⇒ *capio* (test 6 : *captus* est `VERB` par défaut) ;
+    - *apertior* ⇒ *apertus* (test 1) ;
     - *annos natus* ⇒ *nascor* (test 6).
+
+    **Avec *sum*.** *sum* n'est pas un test, sauf pour les déponents. Un participe `ADJ` avec *sum* est un attribut (`cop`, [COP-1](../phaenomena/copula.md#regle)) ; un participe `VERB` forme avec *sum* un temps composé (`aux:pass` ou `aux`, [COP-3](../phaenomena/copula.md#regle)). La même procédure vaut ainsi pour le participe présent (*sapiens est*, [COP-7](../phaenomena/copula.md#regle)) et pour le participe parfait. Si *sum* imposait `VERB`, *notus est* « il est connu » et *homo notus* auraient deux lemmes. Le LASLA fait comme la norme : à côté d'une forme de *sum*, les participes `ADJ` par défaut de la liste sont `ADJ` 845 fois et `VERB` 281 fois ; les participes `VERB` par défaut sont `VERB` 2 041 fois et `ADJ` 154 fois. La liste donne donc la catégorie du LASLA dans 87 % des cas, contre 70 % si *sum* imposait `VERB`.
 
     La liste est tirée de l'usage mesuré du LASLA, le seul grand corpus qui a déjà tranché participe par participe. Elle est donc fixée par un corpus vérifié à la main, et non par l'annotateur.
 
     **LD-5. Noms tirés d'un adjectif ou d'un participe.** Un sous-lemme nom (*bonum*, *acceptum*, *subjectum*, *abortivum*) est le lemme d'un mot `NOUN` employé dans ce sens (LS-6). Un emploi substantivé occasionnel, sans entrée de nom, garde le lemme de l'adjectif (*boni viri* ⇒ *bonus* ; *bona* « les biens » ⇒ *bonum*).
 
-    **LD-6. Dérivés de noms propres.** L'adjectif (*Romanus*, `ADJ`), le nom d'habitants (*Germani* ⇒ *Germanus*, au singulier ; *Abellani* ⇒ *Abellani*, au pluriel, parce que la liste des peuples ne l'a pas : [LS-4](substantiua.md)) et le patronyme (*Abantiades*) ont chacun leur lemme, distinct du nom de lieu ou de personne de l'article (*Roma*, *Abella*, *Abas*). Quand l'adjectif et le nom de peuple ont la même graphie, le Vocabularium les distingue par l'identifiant (*Romanus* `ADJ` L061481, *Romanus* `PROPN` L061482).
+    **LD-6. Dérivés de noms propres.** L'adjectif (*Romanus*, `ADJ`), le nom d'habitants (au singulier : *Germani* ⇒ *Germanus*, *Abellani* ⇒ *Abellanus*, [LS-4](substantiua.md)) et le patronyme (*Abantiades*) ont chacun leur lemme, distinct du nom de lieu ou de personne de l'article (*Roma*, *Abella*, *Abas*). Quand l'adjectif et le nom de peuple ont la même graphie, le Vocabularium les distingue par l'identifiant (*Romanus* `ADJ` L061481, *Romanus* `PROPN` L061482).
 
     **LD-7. Doublons.** Un mot défini à la fois en sous-lemme et en article (*doctus*, *incitatus*) n'a qu'un lemme, celui du Vocabularium. L'autre vedette est un renvoi `doublon`. `LS=` donne la vedette principale.
 
@@ -185,14 +193,14 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
     **LD-9. Défauts du Vocabularium.** Quand le Vocabularium fond un adverbe dérivé dans une autre entrée, l'adverbe garde sa propre forme de citation. Deux cas se présentent.
 
     - **Fondu dans un nom ou un adjectif.** *occulte* n'est qu'une vedette de *occultum* `NOUN` (L048233). Le mot reçoit alors le lemme construit *occulte* (LX-8), sans identifiant et avec `Doute=lemme_hors_vocabularium`. Il en va de même de ses degrés (*occultius*, *occultissime* ⇒ *occulte*).
-    - **Publié au superlatif.** L'adverbe *multum* n'a pas d'entrée propre : le Vocabularium le range sous *plurimum* (L054792, sur la foi du Georges). Le lemme est le positif *multum* (LA-4, LD-2), avec l'identifiant de cette entrée.
+    - **Publié sous une autre forme.** L'adverbe *multum* n'a pas d'entrée propre : le Vocabularium le range sous *plurimum* (L054792, sur la foi du Georges). Le lemme est le positif *multum* (LA-4, LD-2), avec l'identifiant de cette entrée. De même, l'adverbe *noctu*, que le Vocabularium range sous *nocte* (L046897), garde sa forme et prend cet identifiant (LA-3).
 
-    Ces défauts ne changent pas le lemme d'un nom. Un nom ou un déterminant n'est jamais lemmatisé sous un adverbe : *multum* « beaucoup de choses » ⇒ *multus*, `DET` ([SUB-3](../phaenomena/substantiuum.md#regle)). En revanche, *noctu* reste sous *nocte*, parce que le Vocabularium en fait une graphie de *nocte* (LG).
+    Ces défauts ne changent pas le lemme d'un nom. Un nom ou un déterminant n'est jamais lemmatisé sous un adverbe : *multum* « beaucoup de choses » ⇒ *multus*, `DET` ([SUB-3](../phaenomena/substantiuum.md#regle)).
 
 ## 5. Tests
 
 1. **Le mot change-t-il de catégorie ?** Si oui, c'est un autre lemme (*docte* adverbe ≠ *doceo* verbe).
-2. **Peut-on le placer dans le paradigme du mot de l'article ?** Si oui (cas, degré, temps, voix, participe en emploi verbal), c'est une forme de ce mot (*maxime* ⇒ *magnopere* par LA-4 ; *doctum* `VERB` ⇒ *doceo*).
+2. **Peut-on le placer dans le paradigme du mot de l'article ?** Si oui (cas, degré, temps, voix, participe en emploi verbal), c'est une forme de ce mot (*maxime* ⇒ *magis* par LA-4 ; *doctum* `VERB` ⇒ *doceo*).
 3. **Le dictionnaire lui donne-t-il un énoncé et un sens propres ?** Si oui, c'est un lemme. S'il ne donne qu'un autre genre ou un autre nombre, sans définition, c'est un renvoi (*caelus* ⇒ *caelum*).
 
 ## 6. Limites de l'enquête
@@ -203,11 +211,11 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
   Aucune ressource lue ne fait de la place dans un dictionnaire un critère de lemme. Ni le Forcellini lui-même, ni le LASLA, qui le suit, ne le font.
 - **Classes résiduelles.** La classe « autres » du § 1 a été dépouillée mot par mot, du plus fréquent au moins fréquent. Chaque cas relève d'une règle existante :
     - pronoms pluriels traités dans l'article du singulier (*vos* dans *tu*) : lemmes propres (LP-2, décision du 11/12). Cela explique que Perseus et UDante écrivent *vos* ⇒ *tu*. *nobiscum*, que le Lewis & Short traite dans *ego*, est découpé en deux mots (SEG-2) ;
-    - composés et soudures traités dans l'article d'un de leurs éléments (*unusquisque* dans *unus*, *prout* dans *pro*, *antequam* dans *ante*, *crucifigo* dans *crux*, *satisfacio* dans *satis*, *hujuscemodi* dans *modus*) : lemmes propres (SEG-5 : un composé que le Vocabularium a garde son lemme) ;
+    - composés et soudures traités dans l'article d'un de leurs éléments (*unusquisque* dans *unus*, *prout* dans *pro*, *antequam* dans *ante*, *crucifigo* dans *crux*, *satisfacio* dans *satis*, *hujusmodi* dans *modus*) : lemmes propres (SEG-5 : un composé que le Vocabularium a garde son lemme) ;
     - cas figés pris comme adverbes (*forte* dans *fors*, *numero* dans *numerus*, *partim* dans *pars*) : lemmes propres (LA-3) ;
-    - noms propres tirés d'un nom commun ou d'un adjectif (*Campus*, *Superi*, *Tertius*) : lemmes propres (LR-7) ;
+    - noms propres tirés d'un nom commun ou d'un adjectif (*Campus*, *Tertius*) : lemmes propres (LR-7) ;
     - variantes de voix (*adstipulo* / *astipulor*) : deux lemmes au Vocabularium, comme les *lemma variants* de LiLa ;
-    - superlatif défini dans l'article du positif (*novissimus* dans *novus*, 57 mots) : un degré, donc le positif (LD-2, LJ-3), même si le Vocabularium en fait une entrée `lemme`. *ultimus*, *potior* et les autres degrés sans positif usuel gardent leur lemme (liste fermée de LJ-3) ;
+    - superlatif défini dans l'article du positif (*novissimus* dans *novus*, 57 mots) : un degré, donc le positif (LD-2, LJ-3), même si le Vocabularium en fait une entrée `lemme`. *ultimus*, *potior* et les autres degrés sans positif adjectif sont des lemmes (liste fermée de LJ-3) ;
     - natures douteuses héritées des dictionnaires (*assiduissime* noté adjectif) : LX-7 s'applique, le lemme vient du Vocabularium et la catégorie des fiches.
 - **Mesures.** Les comptes sont reproductibles : `scripts/lemmatisatio.py` les produit à partir du Vocabularium, de UD 2.18 et, s'il est présent dans `.cache/lasla`, du corpus du LASLA. La classe d'un sous-lemme est définie par convention : catégorie du sous-lemme, puis catégorie de l'entrée du Vocabularium dont le lemme est la vedette de l'article. Quand aucune entrée ne porte cette vedette, on prend la graphie la plus proche. Le relevé des vedettes du Forcellini dépend de l'océrisation, d'où le témoin du § 2.6.
 

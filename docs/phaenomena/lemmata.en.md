@@ -18,7 +18,7 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
 
     **LEM-2.** Verbs:
 
-    - the lemma is the first person singular present indicative, active (*dico*), or passive in form for deponents (*sequor*); an impersonal verb keeps the third person if that is the Vocabularium's headword (*oportet*, *licet*, [LV-1](../lemmatisatio/verba.md));
+    - the lemma is the first person singular present indicative, active (*dico*), or passive in form for deponents (*sequor*); an impersonal verb with no common personal use has the third person as lemma (*oportet*, *licet*, *pudet*, closed list in [LV-1](../lemmatisatio/verba.md)), the others the first person (*pluo*, *accido*);
     - every form of "to be" has the lemma *sum*, including the *st* split off *certumst*;
     - *possum*, *fio*, *nolo* and *malo* have their own lemma, and so does *videor* "seem" (adnotationes-latinae standard; Pinkster treats it as a copular and near-auxiliary verb, I, § 4.97–4.98), but "be seen", a true passive, is *video*;
     - participles, gerunds, gerundives and supines take the verb's lemma, except lexicalised participles ([PTC-5](participium.md#rule)).
@@ -26,15 +26,15 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
     **LEM-3.** Nouns:
 
     - the lemma is the nominative singular, or the plural for *pluralia tantum* (*arma*, *castra*, *tenebrae*);
-    - peoples take the singular (*Germanus*, not *Germani*), except those missing from the list of peoples, kept as the Vocabularium publishes them (*Quirites*, [LS-4](../lemmatisatio/substantiua.md));
+    - peoples take the singular (*Germanus*, not *Germani*; *Quiris*, not *Quirites*; [LS-4](../lemmatisatio/substantiua.md));
     - a proper name keeps the nominative of its own declension, Greek included (*Dido*, *Giton*); a woman's name is its own lemma (*Iulia*, not *Iulius*);
     - a nominalised adjective follows [SUB-1](substantiuum.md#rule).
 
     **LEM-4.** Adjectives, pronouns and determiners:
 
     - the lemma is the masculine nominative singular;
-    - comparatives and superlatives take the lemma of the positive when there is one: *maior*, *maximus* → *magnus*; *melior*, *optimus* → *bonus*; *summus*, *superior* → *superus*; *extremus* → *exter*; *infimus*, *imus* → *inferus*; *plurimus* → *multus*; *propior*, *proximus* → *propinquus*. *prior*, *primus*, *ultimus* and *intimus* keep their own lemma;
-    - the same holds for adverbs: *magis*, *maxime* → *magnopere*; *melius*, *optime* → *bene*; *minus*, *minime* → *parum*; *diutius* → *diu*;
+    - comparatives and superlatives take the lemma of the positive when there is one: *maior*, *maximus* → *magnus*; *melior*, *optimus* → *bonus*; *summus*, *superior* → *superus*; *extremus* → *exter*; *infimus*, *imus* → *inferus*; *plurimus* → *multus*; without a positive adjective, the comparative is the lemma: *propior*, *proximus* → *propior*; *interior*, *intimus* → *interior*; *prior*, *primus*, *ulterior* and *ultimus* keep their own lemma ([LJ-3](../lemmatisatio/adiectiua.md));
+    - the same holds for adverbs: *magis*, *maxime* → *magis*; *melius*, *optime* → *bene*; *minus*, *minime* → *parum*; *diutius* → *diu*;
     - derived adverbs keep their own lemma (*fortiter*, *valde*).
 
     **LEM-5.** Normalised lemmas:
@@ -100,7 +100,9 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
 - The lemma conventions are those of the adnotationes-latinae standard.
 - The feature set is UD Latin's harmonised set (CIRCSE, ITTB, LLCT, UDante), without the features peculiar to a few treebanks.
 
-**Compared with adnotationes-latinae.** That standard settles lemmas (LEM-1 to LEM-6) and encodes morphology as nine-character positional tags. This page keeps its lemmas and translates its tags into UD features. It does not depart from it.
+**Compared with adnotationes-latinae.** That standard settles lemmas (LEM-1 to LEM-6) and encodes morphology as nine-character positional tags. This page keeps its lemmas and translates its tags into UD features.
+
+**Departures** (22 December 2026): a few lemmas published by the Vocabularium change, because corpus usage and the regularity of the series speak against them. They are *magis* (not *magnopere*), *propior* (not *propinquus*), *pudet* and *piget* (not *pudeo*, *pigeo*), *spons* (not *sponte*), *noctu* (not *nocte*), the multiplicatives in *-iens*, and the singular for every people. The `Lemme=` identifier is still the Vocabularium's. The reasons are in the [decisions of 22 December 2026](../lemmatisatio/index.md#decisions-du-22122026) (in French).
 
 ## Summary
 
@@ -113,7 +115,7 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
 | [ITTB](../normes/ittb.md) | *sui* | *atque* | ***magne*** | u/i | Pass | `Aspect` |
 | [LLCT](../normes/llct.md) | *sui* | ***hic*** or *atque* | — | u/i | — | `Aspect` |
 | [UDante](../normes/udante.md) | *sui* | *atque* | *magis* | u/i | Pass | `Aspect` |
-| [adnotationes-latinae](../normes/adnotationes.md) | *sui* | *atque* | *magnopere* | v/j (Lewis & Short) | `p` (Pass) | — |
+| [adnotationes-latinae](../normes/adnotationes.md) | *sui* | *atque* | *magnopere* (this page: *magis*) | v/j (Lewis & Short) | `p` (Pass) | — |
 
 ### Points of divergence
 

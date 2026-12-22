@@ -19,8 +19,8 @@ uenit venio VERB 0 root
 intelligit intellego VERB 0 root _ Lemme=L036992 @LX-1:LM
 
 § lx-02a LX-2 LA-4
-# note = une liste fermée l'emporte sur le Vocabularium : maxime a une entrée (degré de magnus), mais le lemme est magnopere
-maxime magnopere ADV 2 advmod _ Lemme=L041961 @LX-2:LM
+# note = une liste fermée l'emporte sur le Vocabularium : maxime a une entrée (degré de magnus), mais le lemme est magis
+maxime magis ADV 2 advmod _ Lemme=L041894 @LX-2:LM
 gaudeo gaudeo VERB 0 root
 
 § lx-04a LX-4

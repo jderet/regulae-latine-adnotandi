@@ -1,6 +1,6 @@
 # Banc d'essai
 
-Le [vérificateur](verification.md) contrôle ce qu'on peut tester mécaniquement : la forme de l'arbre, les catégories fermées, les mots-outils. Il ne dit pas si `mihi` est `obl:arg` ou `obl`, ni si *maxime* a pour lemme *magnopere*. Le banc d'essai répond à une autre question : **un annotateur, humain ou automatique, applique-t-il la norme ?** Il se compose d'un corpus d'or de phrases minimales et d'un script qui mesure la conformité règle par règle.
+Le [vérificateur](verification.md) contrôle ce qu'on peut tester mécaniquement : la forme de l'arbre, les catégories fermées, les mots-outils. Il ne dit pas si `mihi` est `obl:arg` ou `obl`, ni si *maxime* a pour lemme *magis*. Le banc d'essai répond à une autre question : **un annotateur, humain ou automatique, applique-t-il la norme ?** Il se compose d'un corpus d'or de phrases minimales et d'un script qui mesure la conformité règle par règle.
 
 ```bash
 python3 scripts/benchmark.py valider                       # contrôle l'or et régénère les fichiers
@@ -52,7 +52,7 @@ Sans lettres, la sonde vaut `HD`. Une règle est réussie quand toutes ses sonde
 § imp-03a IMP-3
 # note = verbe de sentiment : personne obj, cause au génitif obl:arg
 me ego PRON 2 obj Case=Acc @IMP-3
-pudet pudeo VERB 0 root @LV-1:L
+pudet pudet VERB 0 root @LV-1:L
 stultitiae stultitia NOUN 2 obl:arg Case=Gen @IMP-3
 ```
 
@@ -69,7 +69,7 @@ Une phrase ambiguë a un arbre de référence et un ou plusieurs arbres alternat
 
 Si le système segmente autrement que l'or, les mots sont alignés par position de caractères ; un mot non aligné fait échouer ses sondes. `--json` écrit le détail pour un traitement ultérieur.
 
-Toutes les règles sont validées par l'auteur et entrent dans le taux de conformité. Une règle en attente de validation serait notée à part. Les règles de procédure (GEN-1, LX-1, LX-2, LX-4, LX-5, LX-9, LH-5, LE-7 : priorités, recherche dans le Vocabularium et le Du Cange, choix entre homonymes) sont sondées par leur effet sur un mot : le lemme et l'identifiant `Lemme=` retenus, la vedette `DuCange=`, l'analyse qu'impose la règle prioritaire. LX-9 (unicité) est une paire : deux graphies du même mot doivent recevoir le même lemme.
+Toutes les règles entrent dans le taux de conformité. Elles sont toutes validées par l'auteur. Une règle en attente de validation serait notée à part. Les règles de procédure (GEN-1, LX-1, LX-2, LX-4, LX-5, LX-9, LH-5, LE-7 : priorités, recherche dans le Vocabularium et le Du Cange, choix entre homonymes) sont sondées par leur effet sur un mot : le lemme et l'identifiant `Lemme=` retenus, la vedette `DuCange=`, l'analyse qu'impose la règle prioritaire. LX-9 (unicité) est une paire : deux graphies du même mot doivent recevoir le même lemme.
 
 ## Validation de l'or
 

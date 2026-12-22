@@ -131,7 +131,7 @@ uenit venio VERB 0 root
 
 § co-08b CO-8 LA-4
 # note = répétition avec coordonnant : coordination ordinaire
-magis magnopere ADV 4 advmod @LA-4:L
-magis magnopere ADV 1 conj @CO-8
+magis magis ADV 4 advmod @LA-4:L
+magis magis ADV 1 conj @CO-8
 ~que que CCONJ 2 cc @CO-8
 crescit cresco VERB 0 root

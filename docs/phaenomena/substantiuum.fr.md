@@ -5,7 +5,7 @@
 ## Règle
 
 !!! abstract "Norme"
-    **SUB-1.** Un adjectif ou un participe employé comme nom est `NOUN`, sous le lemme du nom, si le Vocabularium a pour ce sens une entrée de nom ([LS-6](../lemmatisatio/substantiua.md)). Une entrée tirée d'un simple renvoi du Lewis & Short suffit (*mălum, i, v. malus*). C'est le cas de *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* « fils », *amicus*, *uicinus*, *superi*.
+    **SUB-1.** Un adjectif ou un participe employé comme nom est `NOUN`, sous le lemme du nom, si le Vocabularium a pour ce sens une entrée de nom ([LS-6](../lemmatisatio/substantiua.md)). Une entrée tirée d'un simple renvoi du Lewis & Short suffit (*mălum, i, v. malus*). C'est le cas de *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* « fils », *amicus*, *uicinus*, *superi*. Quelques noms très courants, que le Vocabularium ne donne que comme adjectifs ou participes, sont `NOUN` quand ils sont employés seuls et `ADJ` avec un nom, sous le même lemme : *senex*, *adulescens*, *ueteranus*, *amans* « amant », *oriens*… (liste fermée de [LS-6](../lemmatisatio/substantiua.md)).
 
     **SUB-2.** Sinon, il garde la catégorie (`ADJ`, `VERB` ou `DET`) et le lemme de l'adjectif ou du verbe. Il prend la relation de sa fonction (`nsubj`, `obj`, `obl`…) : *fortes fortuna adiuuat*, *miseri*, *omnia*.
 
@@ -24,7 +24,7 @@ SUB-3 fait exception au critère du dictionnaire pour les quantifiants :
 - **Les treebanks sont presque unanimes.** Ces formes substantivées sont `DET` (`ADJ` ou `PRON` dans PROIEL) sous le singulier : *omnia* l'est 1 407 fois. `NOUN` n'apparaît que dans quelques dizaines de cas de Perseus (*omnia* 10, *omnes* 7, *multa* 4) et une fois dans CIRCSE (*multi*).
 - SUB-4 suit I, § 11.8 (infinitif) et 11.21–11.23 (groupe prépositionnel, adverbe, autres expressions prises comme têtes).
 
-**Par rapport à adnotationes-latinae.** La norme est la même (décision 11). Elle ajoute la condition de sens (le sens du passage doit être celui de l'entrée de nom) et le cas des pluriels des quantifiants, que la décision 16 range déjà parmi les `DET`.
+**Par rapport à adnotationes-latinae.** La norme est la même (décision 11), sauf pour les noms de la liste de LS-6 (*senex*, *adulescens*), ajoutés le 22 décembre 2026. Elle ajoute la condition de sens (le sens du passage doit être celui de l'entrée de nom) et le cas des pluriels des quantifiants, que la décision 16 range déjà parmi les `DET`.
 
 ## En bref
 

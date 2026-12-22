@@ -50,8 +50,8 @@
 | **harena** | PROPN | `L031537` | 6 |  |  |  |  | Arena 6 |  |
 | **harenarium** | PROPN | `L031540` | 1 |  |  |  |  | Arenarium 1 |  |
 | **harenosus** | ADJ | `L031553` | 1 |  |  | harenosus 1 |  |  |  |
-| **Harii** | NOUN | `L031555` | 2 | harii 2 |  |  |  |  |  |
 | **hariolus** | NOUN | `L031558` | 3 |  | hariolus 2 |  | ariolus 1 |  |  |
+| **Harius** | NOUN | `L031555` | 2 | harii 2 |  |  |  |  |  |
 | **harmonia** | NOUN | `L031566` | 20 |  |  |  | harmonia 18 |  | armonia 2 |
 | **Harpyiae** | PROPN | `L031590` | 1 | harpyia 1 |  |  |  |  |  |
 | **Harudes** | NOUN | `L031591` | 2 |  |  | Harudes 2 |  |  |  |
@@ -176,7 +176,7 @@
 | **Hieronymus** | PROPN | `L032262` | 1 |  |  |  |  | Hieronymus 1 |  |
 | **Hierosolyma** | PROPN | `L032267` | 138 |  |  | Hierosolyma 138 |  |  |  |
 | **Hierosolymarius** | ADJ | `L032269` | 1 |  |  | Hierosolymarius 1 |  |  |  |
-| **Hierosolymitae** | NOUN | `L032271` | 1 |  |  | Hierosolymitae 1 |  |  |  |
+| **Hierosolymita** | NOUN | `L032271` | 1 |  |  | Hierosolymitae 1 |  |  |  |
 | **Hierusalem** | PROPN | `L032275` | 16 |  | Hierusalem 1 |  | ierusalem 10 |  | ierusalem 5 |
 | **Hiezabel** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Hiezabel 1 |  |  |  |
 | **hilaria** | NOUN | `L032281,L032282` | 1 |  | hilaria 1 |  |  |  |  |
@@ -331,8 +331,8 @@
 | **hucusque** | ADV | `L032833` | 3 |  |  |  |  |  | hucusque 3 |
 | **Hugo** (LE-7, Du Cange : HUGO) | PROPN | — | 2 |  |  |  | hugo 2 |  |  |
 | **hui** | INTJ | `L032834` | 2 |  |  | hui 2 |  |  |  |
-| **hujuscemodi** | ADV | `L032835` | 3 |  |  |  | modus 2, huiuscemodi 1 |  |  |
-| **hujuscemodi** | DET | `L032835` | 652 |  |  |  | huiusmodi 629 |  | huiusmodi 23 |
+| **hujusmodi** | ADV | `L032835` | 3 |  |  |  | modus 2, huiuscemodi 1 |  |  |
+| **hujusmodi** | DET | `L032835` | 652 |  |  |  | huiusmodi 629 |  | huiusmodi 23 |
 | **humana** | ADJ | `L032837,L032838` | 1 | humana 1 |  |  |  |  |  |
 | **humana** | NOUN | `L032837,L032838` | 1 | humana 1 |  |  |  |  |  |
 | **humanatio** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  | humanatio 1 |  |  |

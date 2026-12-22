@@ -17,7 +17,8 @@ from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, PARTICULES, PLUR
 SOUS_TYPES = {"expl": None}
 # PRE-4 : mots tantôt préposition, tantôt adverbe ; en case, ils régissent le nom : ADP
 PREP_ADV = {"ante", "post", "contra", "circa", "circum", "prope", "iuxta", "supra", "infra", "intra", "extra", "ultra",
-            "citra", "coram", "pone", "subter", "super", "propter", "praeter", "secundum", "usque", "clam", "palam"}
+            "citra", "coram", "pone", "subter", "super", "propter", "praeter", "secundum", "usque", "clam", "palam",
+            "aduersus", "aduersum", "circiter", "subtus", "simul", "procul", "foras", "foris"}
 # LA-3 : neutres et ablatifs figés pris comme adverbes, sous l'entrée d'adverbe (DA-9, LD-9 pour multum)
 ADV_FIGES = {"multum", "tantum", "quantum"}
 

@@ -1,6 +1,6 @@
 # Graphie
 
-Le lemme a toujours la graphie du Vocabularium (LX-3). Ce chapitre dit comment reconnaître, sous une graphie du texte, le lemme du Vocabularium. Les 35 530 renvois du Vocabularium sont listés dans [Graphies et formes de renvoi](lexicon/graphiae.md). Les règles qui suivent servent quand une graphie n'y figure pas.
+Le lemme a toujours la graphie du Vocabularium (LX-3). Ce chapitre dit comment reconnaître, sous une graphie du texte, le lemme du Vocabularium. Les 36 053 renvois du Vocabularium sont listés dans [Graphies et formes de renvoi](lexicon/graphiae.md). Les règles qui suivent servent quand une graphie n'y figure pas.
 
 ## Règles
 
@@ -35,7 +35,7 @@ Le lemme a toujours la graphie du Vocabularium (LX-3). Ce chapitre dit comment r
     - *ph* / *f*, *th* / *t*, *ch* / *c* (*Fenix* / *Phoenix*, *triumfus*) ;
     - *mn* / *mpn* (*dampnum* / *damnum*, *sollempnis* / *sollemnis*) ;
     - *x* / *xs* / *cs* ; *qu* / *c* (*quotidie* / *cottidie*, *loquutus* / *locutus*) ; *-nct-* / *-nt-* ;
-    - *-iens* / *-ies* des adverbes multiplicatifs et corrélatifs (*deciens* / *decies*, *toties* / *totiens*, *quoties* / *quotiens*) : vedette du Vocabularium ([LN-4](numeralia.md)).
+    - *-iens* / *-ies* des adverbes multiplicatifs et corrélatifs (*deciens* / *decies*, *toties* / *totiens*, *quoties* / *quotiens*) : toujours *-iens* ([LN-4](numeralia.md)).
 
     Toutes ces équivalences sont des graphies du **même** mot : elles ne changent jamais le lemme choisi.
 

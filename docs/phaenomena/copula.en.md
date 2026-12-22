@@ -35,11 +35,11 @@
 
     **COP-6.** Cleft sentences. *Charilaus fuit qui uenit*, *quis est qui reuocat?*: the subject complement of *sum* is an autonomous relative clause; *sum* is the head (COP-2), the highlighted term is `nsubj` and the relative is `xcomp:relcl`. The same holds for *hoc est quod*, *quid est quod*, *quid est cur* "that is why, why on earth", where *quod* is an adverbial accusative of the relative pronoun, `obl` in its own clause. If the relative only says what sort of person or thing exists (*nemo est qui nesciat*, *nihil est quod timeas*, subjunctive), it is `acl:relcl` of the pronoun ([REL-1](relativa.md#rule)). If the highlighted term is an adverb or an adjunct phrase (*non temere est quod coruos cantat*, *iam diu est cum…*, *tertius dies est quod…*, *inde est quod*), it is the predicate, hence the head, *est* is `cop`, and the *quod* or *cum* clause is `csubj`, with its subordinator as `mark`.
 
-    **COP-7.** *sum* + present participle. If the participle is `ADJ` under [PTC-5](participium.md#rule) (*sapiens est*, *patiens est*), *sum* is `cop` (COP-1). If it is `VERB` (*bibentes sunt*, *erat docens*), the sequence is a single verbal expression: the participle is the head and *sum* is `aux`. In the perfect passive, *sum* stays `aux:pass` in all its tenses (*laudatus fui*, *deletum fuisse*), including the infinitive *fore* (*dices deceptum fore*).
+    **COP-7.** *sum* + participle. If the participle is `ADJ` under [PTC-5](participium.md#rule) (*sapiens est*, *patiens est*, *doctus est*, *paratus est*), *sum* is `cop` (COP-1). If it is `VERB`, the sequence is a single verbal expression: the participle is the head, and *sum* is `aux` with a present participle (*bibentes sunt*, *erat docens*), `aux:pass` or `aux` with a perfect participle (COP-3). In the perfect passive, *sum* stays `aux:pass` in all its tenses (*laudatus fui*, *deletum fuisse*), including the infinitive *fore* (*dices deceptum fore*).
 
 **Tests.**
 
-1. Participle with *sum* (perfect passive, perfect of a deponent, or future). Ask whether it can take an agent or a time adjunct of the action (*urbs a Gallis capta est*, *cras profecturus est*). If so, it is verbal (COP-3). If not, it is adjectival (COP-1): *doctus est* "he is learned". When in doubt, apply COP-3.
+1. Participle with *sum*: its category decides, and it follows the same procedure as without *sum* ([PTC-5](participium.md#rule), [LD-4](../lemmatisatio/subordinata.md#4-regles)). If it is `VERB`, *sum* is an auxiliary (COP-3): this always holds for a future participle, a gerundive, a deponent, or a participle with an *ab* agent (*urbs a Gallis capta est*, *cras profecturus est*, *porta a seruo aperta est*). If it is `ADJ`, *sum* is a copula (COP-1): *doctus est* "he is learned", *porta aperta est* "the door is open", *notum est*.
 2. An ablative or prepositional phrase with non-auxiliary *sum* is a predicate (COP-1), unless a higher-ranking candidate is present: it is then an adjunct of that candidate (*Caesar Romae consul erat*). It is an adjunct of existential *sum* only when it answers "when?" or "why?".
 3. Inside an infinitive clause (*Orestem se esse*) the same rules apply: *Orestem* is the head, *se* `nsubj`, *esse* `cop`.
 4. A dative and an adjective with *sum*. If the adjective requires the dative (*carus*, *similis*, *utilis*, *amicus*), the adjective is the predicate (rank 1). Otherwise, if the clause can be rendered with *habeo* and the adjective as an attribute (*Samia mihi mater fuit* ⇒ *Samiam matrem habui*), it is a possessive dative (rank 3). When in doubt, the adjective is the predicate.
@@ -68,7 +68,7 @@ COP-5 follows the appendix to § 13.18 (I), which gives the three agreement patt
 
 **Departures from Pinkster.** Two analyses knowingly depart from Pinkster: *sum* with a place or a possessive dative stays `cop` (COP-1), and *fio* with a perfect participle is not an auxiliary (COP-4). The reasons are summed up on the [Rules](../regulae.md#departures-from-pinkster) page.
 
-**Compared with adnotationes-latinae.** The rule is the same. This page only spells out the participle test, the list of predicates and their order when there are several.
+**Compared with adnotationes-latinae.** The rule is the same. This page only spells out the participle test (since 22 December 2026, that of LD-4, with or without *sum*), the list of predicates and their order when there are several.
 
 ## Summary
 

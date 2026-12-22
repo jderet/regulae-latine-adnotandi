@@ -1,4 +1,4 @@
-955 entrées.
+956 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -7,7 +7,7 @@
 | **Maath** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Maath 1 |  |  |  |
 | **Macarius** | NOUN | `L041630` | 2 |  |  |  | macarius 2 |  |  |
 | **Macarius** | PROPN | `L041630` | 3 |  |  |  |  | Macharius 3 |  |
-| **Macedo** | NOUN | `L041637,L041638` | 7 |  |  | Macedo 4, Macedones 1 |  |  | macedo 2 |
+| **Macedo** | NOUN | `L041639` | 7 |  |  | Macedo 4, Macedones 1 |  |  | macedo 2 |
 | **Macedonia** | PROPN | `L041640` | 28 |  | Macedonia 1 | Macedonia 27 |  |  |  |
 | **Macedonianus** | ADJ | `L041642` | 1 |  |  |  | macedonianus 1 |  |  |
 | **Macedonianus** | NOUN | `L041642` | 1 |  |  |  | macedonianus 1 |  |  |
@@ -57,6 +57,7 @@
 | **Magetobria** | PROPN | `L041881` | 1 |  |  | Magetobriga 1 |  |  |  |
 | **magice** | NOUN | `L041885` | 1 |  |  | magice 1 |  |  |  |
 | **magicus** | ADJ | `L041886` | 12 | magicus 1 |  |  | magicus 11 |  |  |
+| **magis** | ADV | `L041894` | 1267 | magis 24 | magis 19, magnus 13 | magis 283 | magis 613, magne 166 | magis 46 | magis 103 |
 | **magister** | NOUN | `L041897` | 91 | magister 2 | magister 1 | magister 59 | magister 17 | magister 5 | magister 7 |
 | **magisterium** | NOUN | `L041898` | 1 |  | magisterium 1 |  |  |  |  |
 | **magistero** | VERB | `L041900` | 2 |  |  |  |  |  | magistro 2 |
@@ -83,7 +84,7 @@
 | **Magniprandus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Magniprandus 2 |  |
 | **magnitudo** | NOUN | `L041959` | 101 | magnitudo 3 | magnitudo 2 | magnitudo 48 | magnitudo 46 |  | magnitudo 2 |
 | **Magnolfus** (LX-8, hors Vocabularium) | PROPN | — | 4 |  |  |  |  | Magnolfus 4 |  |
-| **magnopere** | ADV | `L041961` | 1279 | magis 24 | magis 19, magnus 13, magnopere 2 | magis 283, magnopere 10 | magis 613, magne 166 | magis 46 | magis 103 |
+| **magnopere** | ADV | `L041961` | 12 |  | magnopere 2 | magnopere 10 |  |  |  |
 | **Magnulus** (LX-8, hors Vocabularium) | PROPN | — | 6 |  |  |  |  | Magnulus 6 |  |
 | **magnum** (LX-8, hors Vocabularium) | NOUN | — | 3 | magnum 3 |  |  |  |  |  |
 | **Magnus** | NOUN | `L041963` | 9 |  |  |  | magnus 9 |  |  |
@@ -282,7 +283,7 @@
 | **massaricius** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  | massaricius 1 |  |
 | **massarius** (LE-7, Du Cange : MASSARIUS) | NOUN | — | 61 |  |  |  |  | massarius 61 |  |
 | **Massilia** | PROPN | `L042713` | 1 |  | Massilia 1 |  |  |  |  |
-| **Massilienses** | PROPN | `L042715` | 1 |  | Massilienses 1 |  |  |  |  |
+| **Massiliensis** | PROPN | `L042715` | 1 |  | Massilienses 1 |  |  |  |  |
 | **matara** | NOUN | `L042758` | 1 |  |  | matara 1 |  |  |  |
 | **mate** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | mate 1 |
 | **matella** | NOUN | `L042759` | 4 |  | matella 4 |  |  |  |  |
@@ -556,7 +557,7 @@
 | **millenarius** | NOUN | `L044126` | 1 |  |  |  | millenarius 1 |  |  |
 | **milleni** | ADJ | `L044127` | 1 |  |  |  |  |  | millenus 1 |
 | **millesimus** | ADJ | `L044131` | 3 | millesimus 1 |  | mille(n)simus 1 |  |  | millesimus 1 |
-| **millies** | ADV | `L044132` | 6 |  | millies 2 | miliens 3, milies 1 |  |  |  |
+| **milliens** | ADV | `L044132` | 6 |  | millies 2 | miliens 3, milies 1 |  |  |  |
 | **millium** (LE-7, Du Cange : MILLIUM) | NUM | — | 1 |  |  | millium 1 |  |  |  |
 | **Milo** | PROPN | `L044137,L044138` | 19 |  |  | Milo 19 |  |  |  |
 | **milua** | NOUN | `L044150` | 1 |  | milva 1 |  |  |  |  |

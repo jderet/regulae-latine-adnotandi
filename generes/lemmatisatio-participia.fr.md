@@ -1,4 +1,4 @@
-617 participes-adjectifs du LASLA (lemmes `ADJ` reliés à un hypolemme de LiLa). 277 sont `ADJ` par défaut (plus de la moitié de leurs mots sont `ADJ` dans le LASLA), 340 sont `VERB` par défaut, dont 33 parce que le Vocabularium n'a pas d'entrée d'adjectif pour cette graphie (test 1).
+617 participes-adjectifs du LASLA (lemmes `ADJ` reliés à un hypolemme de LiLa). 277 sont `ADJ` par défaut (plus de la moitié de leurs mots sont `ADJ` dans le LASLA), 340 sont `VERB` par défaut, dont 33 parce que le Vocabularium n'a pas d'entrée d'adjectif pour cette graphie (test 4).
 
 | Participe-adjectif | Identifiant | Verbe | Mots `ADJ` | Participes `VERB` | Part `ADJ` | Par défaut |
 |---|---|---|---:|---:|---:|---|
@@ -18,7 +18,7 @@
 | *actus* | `L000994` | *ago* | 9 | 352 | 2 % | `VERB` |
 | *acutus* | `L001034` | ** | 116 | 0 | 100 % | `ADJ` |
 | *adductus* | `L001148` | *adduco* | 2 | 193 | 1 % | `VERB` |
-| *adiacens* | — | *adiaceo* | 1 | 7 | 12 % | `VERB` (test 1) |
+| *adiacens* | — | *adiaceo* | 1 | 7 | 12 % | `VERB` (test 4) |
 | *adjunctus* | `L001323` | *adiungo* | 5 | 56 | 8 % | `VERB` |
 | *admirandus* | `L001399` | ** | 5 | 0 | 100 % | `ADJ` |
 | *adversus* | `L001665` | *aduerto* | 371 | 5 | 99 % | `ADJ` |
@@ -71,7 +71,7 @@
 | *cavatus* | `L012291` | *cauo* | 3 | 11 | 21 % | `VERB` |
 | *cautus* | `L012440` | *caueo* | 68 | 28 | 71 % | `ADJ` |
 | *celebratus* | `L012504` | *celebro* | 13 | 37 | 26 % | `VERB` |
-| *cenatus* | — | *ceno* | 1 | 8 | 11 % | `VERB` (test 1) |
+| *cenatus* | — | *ceno* | 1 | 8 | 11 % | `VERB` (test 4) |
 | *centuriatus* | `L012745` | *centurio* | 19 | 1 | 95 % | `ADJ` |
 | *circumcisus* | `L013942` | *circumcido* | 6 | 4 | 60 % | `ADJ` |
 | *circumlucens* | `L014055` | ** | 1 | 0 | 100 % | `ADJ` |
@@ -87,7 +87,7 @@
 | *comatus* | `L015460` | ** | 6 | 0 | 100 % | `ADJ` |
 | *comitatus* | `L015524` | *comitor* | 19 | 34 | 36 % | `VERB` |
 | *commendatus* | `L015615` | *commendo* | 3 | 30 | 9 % | `VERB` |
-| *commissus* | — | *committo* | 1 | 119 | 1 % | `VERB` (test 1) |
+| *commissus* | — | *committo* | 1 | 119 | 1 % | `VERB` (test 4) |
 | *commotus* | `L015777` | *commoueo* | 10 | 109 | 8 % | `VERB` |
 | *compactus* | `L015836` | *compingo* | 3 | 4 | 43 % | `VERB` |
 | *compertus* | `L015933` | *comperio* | 10 | 55 | 15 % | `VERB` |
@@ -109,8 +109,8 @@
 | *congestus* | `L016855` | *congero* | 2 | 50 | 4 % | `VERB` |
 | *congruens* | `L016897` | *congruo* | 9 | 12 | 43 % | `VERB` |
 | *conjunctus* | `L016968` | *coniungo* | 166 | 57 | 74 % | `ADJ` |
-| *coniuratus* | — | *coniuro* | 6 | 1 | 86 % | `VERB` (test 1) |
-| *connexus* | — | *connecto* | 1 | 1 | 50 % | `VERB` (test 1) |
+| *coniuratus* | — | *coniuro* | 6 | 1 | 86 % | `VERB` (test 4) |
+| *connexus* | — | *connecto* | 1 | 1 | 50 % | `VERB` (test 4) |
 | *conquisitus* | `L017023` | *conquiro* | 1 | 12 | 8 % | `VERB` |
 | *consceleratus* | `L017054` | ** | 21 | 0 | 100 % | `ADJ` |
 | *consecratus* | `L017080` | *consecro* | 2 | 23 | 8 % | `VERB` |
@@ -120,7 +120,7 @@
 | *conspectus* | `L017266` | *conspicio* | 5 | 34 | 13 % | `VERB` |
 | *constans* | `L017311` | *consto* | 92 | 3 | 97 % | `ADJ` |
 | *constitutus* | `L017348` | *constituo* | 1 | 259 | 0 % | `VERB` |
-| *constratus* | — | *consterno* | 2 | 17 | 11 % | `VERB` (test 1) |
+| *constratus* | — | *consterno* | 2 | 17 | 11 % | `VERB` (test 4) |
 | *constrictus* | `L017363` | *constringo* | 3 | 27 | 10 % | `VERB` |
 | *consuetus* | `L017400` | *consuesco* | 6 | 21 | 22 % | `VERB` |
 | *consultus* | `L017422` | *consulo* | 10 | 38 | 21 % | `VERB` |
@@ -144,13 +144,13 @@
 | *cunctans* | `L019229` | *cunctor* | 5 | 36 | 12 % | `VERB` |
 | *cupiens* | `L019289` | *cupio* | 8 | 81 | 9 % | `VERB` |
 | *curatus* | `L019332` | *curo* | 5 | 16 | 24 % | `VERB` |
-| *damnatus* | — | *damno* | 6 | 219 | 3 % | `VERB` (test 1) |
+| *damnatus* | — | *damno* | 6 | 219 | 3 % | `VERB` (test 4) |
 | *decens* | `L020147` | ** | 27 | 0 | 100 % | `ADJ` |
 | *dedicatus* | `L020385` | *dedico* | 1 | 9 | 10 % | `VERB` |
 | *deditus* | `L020397` | *dedo* | 57 | 51 | 53 % | `ADJ` |
 | *deductus* | `L020414` | *deduco* | 2 | 117 | 2 % | `VERB` |
 | *defectus* | `L020443` | *deficio* | 5 | 11 | 31 % | `VERB` |
-| *defessus* | — | *defetiscor* | 29 | 27 | 52 % | `VERB` (test 1) |
+| *defessus* | — | *defetiscor* | 29 | 27 | 52 % | `VERB` (test 4) |
 | *definitus* | `L020496` | *definio* | 1 | 4 | 20 % | `VERB` |
 | *deformatus* | `L020537` | *deformo* | 2 | 9 | 18 % | `VERB` |
 | *defunctus* | `L020579` | *defungor* | 28 | 67 | 29 % | `VERB` |
@@ -176,7 +176,7 @@
 | *dilectus* | `L022291` | *diligo* | 11 | 29 | 28 % | `VERB` |
 | *diligens* | `L022298` | *diligo* | 104 | 2 | 98 % | `ADJ` |
 | *dilutus* | `L022321` | *diluo* | 5 | 7 | 42 % | `VERB` |
-| *dimensus* | — | *dimetior* | 1 | 12 | 8 % | `VERB` (test 1) |
+| *dimensus* | — | *dimetior* | 1 | 12 | 8 % | `VERB` (test 4) |
 | *dimidiatus* | `L022349` | *dimidio* | 1 | 3 | 25 % | `VERB` |
 | *directus* | `L022531` | *dirigo* | 18 | 1 | 95 % | `ADJ` |
 | *discinctus* | `L022597` | *discingo* | 2 | 11 | 15 % | `VERB` |
@@ -249,7 +249,7 @@
 | *exspectatus* | `L027222` | *exspecto* | 6 | 34 | 15 % | `VERB` |
 | *exsuctus* | `L027268` | ** | 1 | 0 | 100 % | `ADJ` |
 | *extentus* | `L027340` | *extendo* | 6 | 11 | 35 % | `VERB` |
-| *exterritus* | — | *exterreo* | 21 | 33 | 39 % | `VERB` (test 1) |
+| *exterritus* | — | *exterreo* | 21 | 33 | 39 % | `VERB` (test 4) |
 | *falsus* | `L027744` | *fallo* | 403 | 2 | 100 % | `ADJ` |
 | *fandus* | `L027805` | ** | 2 | 0 | 100 % | `ADJ` |
 | *fastigatus* | `L027912` | *fastigo* | 1 | 2 | 33 % | `VERB` |
@@ -293,7 +293,7 @@
 | *impensus* | `L034167` | *impendo* | 8 | 3 | 73 % | `ADJ` |
 | *implicatus* | `L034307` | *implico* | 3 | 18 | 14 % | `VERB` |
 | *implicitus* | `L034311` | *implico* | 1 | 17 | 6 % | `VERB` |
-| *impollitus* | — | ** | 1 | 0 | 100 % | `VERB` (test 1) |
+| *impollitus* | — | ** | 1 | 0 | 100 % | `VERB` (test 4) |
 | *impuratus* | `L034482` | ** | 1 | 0 | 100 % | `ADJ` |
 | *inaequatus* | `L034557` | ** | 1 | 0 | 100 % | `ADJ` |
 | *incensus* | `L034754` | *incendo* | 5 | 97 | 5 % | `VERB` |
@@ -318,7 +318,7 @@
 | *instans* | `L036794` | *insto* | 16 | 49 | 25 % | `VERB` |
 | *instructus* | `L036857` | *instruo* | 36 | 107 | 25 % | `VERB` |
 | *insuefactus* | `L036887` | ** | 1 | 0 | 100 % | `ADJ` |
-| *intelligens* | — | ** | 7 | 0 | 100 % | `VERB` (test 1) |
+| *intelligens* | — | ** | 7 | 0 | 100 % | `VERB` (test 4) |
 | *intentus* | `L037038` | *intendo* | 141 | 31 | 82 % | `ADJ` |
 | *interdatus* | `L037119` | ** | 1 | 0 | 100 % | `ADJ` |
 | *interfusus* | `L037182` | *interfundo* | 2 | 5 | 29 % | `VERB` |
@@ -370,7 +370,7 @@
 | *munitus* | `L045382` | *munio* | 73 | 62 | 54 % | `ADJ` |
 | *natus* | `L046036` | *nascor* | 81 | 488 | 14 % | `VERB` |
 | *neglectus* | `L046302` | *negligo* | 5 | 48 | 9 % | `VERB` |
-| *negligens* | — | ** | 41 | 0 | 100 % | `VERB` (test 1) |
+| *negligens* | — | ** | 41 | 0 | 100 % | `VERB` (test 4) |
 | *nigrans* | `L046706` | *nigro* | 3 | 6 | 33 % | `VERB` |
 | *nitens* | `L046818` | *nitor* | 29 | 37 | 44 % | `VERB` |
 | *nivatus* | `L046848` | ** | 1 | 0 | 100 % | `ADJ` |
@@ -400,7 +400,7 @@
 | *oneratus* | `L048931` | *onero* | 3 | 35 | 8 % | `VERB` |
 | *operatus* | `L049006` | *operor* | 3 | 25 | 11 % | `VERB` |
 | *opertus* | `L049024` | *operio* | 11 | 40 | 22 % | `VERB` |
-| *opinans* | — | *opinor* | 15 | 1 | 94 % | `VERB` (test 1) |
+| *opinans* | — | *opinor* | 15 | 1 | 94 % | `VERB` (test 4) |
 | *oppessulatus* | `L049151` | ** | 1 | 0 | 100 % | `ADJ` |
 | *oppositus* | `L049188` | *oppono* | 14 | 50 | 22 % | `VERB` |
 | *optatus* | `L049232` | *opto* | 47 | 21 | 69 % | `ADJ` |
@@ -412,12 +412,12 @@
 | *pallens* | `L050220` | *palleo* | 31 | 14 | 69 % | `ADJ` |
 | *palliatus* | `L050224` | ** | 4 | 0 | 100 % | `ADJ` |
 | *paratus* | `L050705` | *paro* | 331 | 137 | 71 % | `ADJ` |
-| *parcens* | — | *parco* | 1 | 2 | 33 % | `VERB` (test 1) |
+| *parcens* | — | *parco* | 1 | 2 | 33 % | `VERB` (test 4) |
 | *parens* | `L050739` | *pareo* | 2 | 17 | 11 % | `VERB` |
 | *passus* | `L051070` | *patior* | 7 | 198 | 3 % | `VERB` |
 | *patens* | `L051137` | *pateo* | 35 | 43 | 45 % | `VERB` |
 | *patiens* | `L051174` | *patior* | 85 | 9 | 90 % | `ADJ` |
-| *peditus* | — | *pedio* | 1 | 1 | 50 % | `VERB` (test 1) |
+| *peditus* | — | *pedio* | 1 | 1 | 50 % | `VERB` (test 4) |
 | *pendens* | `L051696` | *pendeo* | 1 | 82 | 1 % | `VERB` |
 | *pensus* | `L051787` | *pendo* | 8 | 2 | 80 % | `ADJ` |
 | *peracutus* | `L051875` | ** | 5 | 0 | 100 % | `ADJ` |
@@ -513,7 +513,7 @@
 | *rostratus* | `L061551` | ** | 4 | 0 | 100 % | `ADJ` |
 | *rubens* | `L061596` | *rubeo* | 30 | 11 | 73 % | `ADJ` |
 | *Rubricatus* | `L061628` | ** | 1 | 0 | 100 % | `ADJ` |
-| *rutilans* | — | ** | 2 | 0 | 100 % | `VERB` (test 1) |
+| *rutilans* | — | ** | 2 | 0 | 100 % | `VERB` (test 4) |
 | *saccatum* | `L061965` | *sacco* | 1 | 1 | 50 % | `VERB` |
 | *sacratus* | `L062024` | *sacro* | 36 | 20 | 64 % | `ADJ` |
 | *salsus* | `L062371` | ** | 48 | 0 | 100 % | `ADJ` |
@@ -528,8 +528,8 @@
 | *secretus* | `L063738` | *secerno* | 132 | 9 | 94 % | `ADJ` |
 | *sedatus* | `L063814` | *sedo* | 3 | 11 | 21 % | `VERB` |
 | *seductus* | `L063854` | *seduco* | 7 | 8 | 47 % | `VERB` |
-| *seiunctus* | — | *seiungo* | 3 | 18 | 14 % | `VERB` (test 1) |
-| *selectus* | — | *seligo* | 2 | 6 | 25 % | `VERB` (test 1) |
+| *seiunctus* | — | *seiungo* | 3 | 18 | 14 % | `VERB` (test 4) |
+| *selectus* | — | *seligo* | 2 | 6 | 25 % | `VERB` (test 4) |
 | *semotus* | `L064266` | *semoueo* | 9 | 6 | 60 % | `ADJ` |
 | *semustulo* | `L064291` | ** | 1 | 0 | 100 % | `ADJ` |
 | *separatus* | `L064414` | *separo* | 9 | 9 | 50 % | `VERB` |
@@ -537,33 +537,33 @@
 | *sequens* | `L064564` | *sequor* | 49 | 77 | 39 % | `VERB` |
 | *serratus* | `L064710` | ** | 2 | 0 | 100 % | `ADJ` |
 | *servans* | `L064729` | *seruo* | 1 | 19 | 5 % | `VERB` |
-| *seruatus* | — | *seruo* | 1 | 127 | 1 % | `VERB` (test 1) |
+| *seruatus* | — | *seruo* | 1 | 127 | 1 % | `VERB` (test 4) |
 | *sigillatus* | `L065144` | ** | 1 | 0 | 100 % | `ADJ` |
 | *signatus* | `L065163` | *signo* | 1 | 35 | 3 % | `VERB` |
 | *silens* | `L065215` | *sileo* | 29 | 13 | 69 % | `ADJ` |
 | *simulans* | `L065367` | *simulo* | 1 | 24 | 4 % | `VERB` |
 | *sitiens* | `L065607` | *sitio* | 2 | 24 | 8 % | `VERB` |
 | *situs* | `L065634` | *sino* | 101 | 7 | 94 % | `ADJ` |
-| *solens* | — | ** | 2 | 0 | 100 % | `VERB` (test 1) |
+| *solens* | — | ** | 2 | 0 | 100 % | `VERB` (test 4) |
 | *solitus* | `L065825` | *soleo* | 116 | 189 | 38 % | `VERB` |
 | *solutus* | `L065893` | *soluo* | 113 | 108 | 51 % | `ADJ` |
 | *sonans* | `L065918` | *sono* | 22 | 34 | 39 % | `VERB` |
-| *soporatus* | — | *soporo* | 1 | 3 | 25 % | `VERB` (test 1) |
+| *soporatus* | — | *soporo* | 1 | 3 | 25 % | `VERB` (test 4) |
 | *sordidatus* | `L066007` | ** | 12 | 0 | 100 % | `ADJ` |
 | *sparsus* | `L066132` | *spargo* | 29 | 95 | 23 % | `VERB` |
 | *spectatus* | `L066215` | *specto* | 42 | 25 | 63 % | `ADJ` |
 | *speratus* | `L066259` | *spero* | 1 | 14 | 7 % | `VERB` |
-| *spernendus* | — | ** | 5 | 0 | 100 % | `VERB` (test 1) |
+| *spernendus* | — | ** | 5 | 0 | 100 % | `VERB` (test 4) |
 | *splendens* | `L066383` | *splendeo* | 2 | 6 | 25 % | `VERB` |
 | *spoliatus* | `L066417` | *spolio* | 2 | 82 | 2 % | `VERB` |
-| *spumans* | — | *spumo* | 17 | 14 | 55 % | `VERB` (test 1) |
+| *spumans* | — | *spumo* | 17 | 14 | 55 % | `VERB` (test 4) |
 | *spurcatus* | `L066499` | *spurco* | 1 | 1 | 50 % | `VERB` |
-| *squalens* | — | *squaleo* | 3 | 9 | 25 % | `VERB` (test 1) |
-| *stagnans* | — | *stagno* | 2 | 3 | 40 % | `VERB` (test 1) |
+| *squalens* | — | *squaleo* | 3 | 9 | 25 % | `VERB` (test 4) |
+| *stagnans* | — | *stagno* | 2 | 3 | 40 % | `VERB` (test 4) |
 | *status* | `L066697` | *sto* | 34 | 2 | 94 % | `ADJ` |
 | *stipatus* | `L066865` | *stipo* | 3 | 31 | 9 % | `VERB` |
 | *strictus* | `L067066` | *stringo* | 6 | 56 | 10 % | `VERB` |
-| *stridens* | — | *strideo* | 1 | 33 | 3 % | `VERB` (test 1) |
+| *stridens* | — | *strideo* | 1 | 33 | 3 % | `VERB` (test 4) |
 | *subauratus* | `L067340` | ** | 1 | 0 | 100 % | `ADJ` |
 | *subjectus* | `L067477` | *subicio* | 20 | 85 | 19 % | `VERB` |
 | *subitus* | `L067525` | ** | 220 | 0 | 100 % | `ADJ` |
@@ -571,13 +571,13 @@
 | *subnixus* | `L067624` | *subnitor* | 11 | 3 | 79 % | `ADJ` |
 | *subtusus* | `L067866` | ** | 1 | 0 | 100 % | `ADJ` |
 | *succinctus* | `L067971` | *succingo* | 3 | 32 | 9 % | `VERB` |
-| *sudans* | — | *sudo* | 1 | 9 | 10 % | `VERB` (test 1) |
+| *sudans* | — | *sudo* | 1 | 9 | 10 % | `VERB` (test 4) |
 | *suetus* | `L068108` | *suesco* | 32 | 5 | 86 % | `ADJ` |
 | *sufficiens* | `L068138` | *sufficio* | 3 | 6 | 33 % | `VERB` |
 | *sufflatus* | `L068158` | *sufflo* | 1 | 1 | 50 % | `VERB` |
 | *summissus* | `L068336` | *submitto* | 15 | 12 | 56 % | `ADJ` |
 | *superans* | `L068430` | *supero* | 4 | 10 | 29 % | `VERB` |
-| *superfluens* | — | *superfluo* | 3 | 4 | 43 % | `VERB` (test 1) |
+| *superfluens* | — | *superfluo* | 3 | 4 | 43 % | `VERB` (test 4) |
 | *suppressus* | `L068867` | *supprimo* | 1 | 10 | 9 % | `VERB` |
 | *suspectus* | `L069035` | *suspicio* | 108 | 12 | 90 % | `ADJ` |
 | *suspensus* | `L069043` | *suspendo* | 53 | 53 | 50 % | `VERB` |
@@ -589,7 +589,7 @@
 | *tersus* | `L070411` | ** | 3 | 0 | 100 % | `ADJ` |
 | *testatus* | `L070478` | *testor* | 9 | 23 | 28 % | `VERB` |
 | *timens* | `L071345` | *timeo* | 2 | 80 | 2 % | `VERB` |
-| *tolerandus* | — | ** | 2 | 0 | 100 % | `VERB` (test 1) |
+| *tolerandus* | — | ** | 2 | 0 | 100 % | `VERB` (test 4) |
 | *tolerans* | `L071585` | *tolero* | 1 | 8 | 11 % | `VERB` |
 | *Tonans* | `L071635` | *tono* | 22 | 7 | 76 % | `ADJ` |
 | *torrens* | `L071753` | *torreo* | 32 | 7 | 82 % | `ADJ` |
@@ -605,12 +605,12 @@
 | *versatus* | `L074344` | *uersor* | 1 | 86 | 1 % | `VERB` |
 | *versus* | `L074367` | *uerto* | 2 | 196 | 1 % | `VERB` |
 | *vestitus* | `L074534` | *uestio* | 4 | 23 | 15 % | `VERB` |
-| *uibrans* | — | *uibro* | 4 | 12 | 25 % | `VERB` (test 1) |
+| *uibrans* | — | *uibro* | 4 | 12 | 25 % | `VERB` (test 4) |
 | *vietus* | `L074831` | ** | 6 | 0 | 100 % | `ADJ` |
-| *uigens* | — | *uigeo* | 3 | 9 | 25 % | `VERB` (test 1) |
+| *uigens* | — | *uigeo* | 3 | 9 | 25 % | `VERB` (test 4) |
 | *vigilans* | `L074842` | *uigilo* | 16 | 45 | 26 % | `VERB` |
 | *virens* | `L075054` | *uireo* | 23 | 8 | 74 % | `ADJ` |
-| *uiridans* | — | *uirido* | 5 | 4 | 56 % | `VERB` (test 1) |
+| *uiridans* | — | *uirido* | 5 | 4 | 56 % | `VERB` (test 4) |
 | *viscatus* | `L075161` | *uisco* | 1 | 3 | 25 % | `VERB` |
 | *vittatus* | `L075288` | ** | 3 | 0 | 100 % | `ADJ` |
 | *unctus* | `L075534` | *ungo* | 13 | 34 | 28 % | `VERB` |

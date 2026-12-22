@@ -261,9 +261,9 @@ optimus bonus ADJ 0 root Degree=Sup @LD-2:L
 est sum AUX 1 cop
 
 § ld-07b LD-7
-# note = doublon sous-lemme / article : incitatus ADJ
+# note = doublon sous-lemme / article : un seul lemme ; ADJ au comparatif (LD-4, test 1)
+incitatior incitatus ADJ 2 amod Degree=Cmp @LD-7:UL
 equus equus NOUN 3 nsubj
-incitatus incitatus ADJ 3 xcomp @LD-7:UL
 currit curro VERB 0 root
 
 § ls-02b LS-2

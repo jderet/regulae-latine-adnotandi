@@ -1,4 +1,4 @@
-1935 entrées.
+1934 entrées.
 
 | Lemme normatif | UPOS | Lemme= | Occ. | CIRCSE | Perseus | PROIEL | ITTB | LLCT | UDante |
 |---|---|---|---:|---|---|---|---|---|---|
@@ -184,7 +184,7 @@
 | **canon** | NOUN | `L011212` | 2 |  |  |  | canon 2 |  |  |
 | **canonicus** | ADJ | `L011219` | 17 |  |  |  | canonicus 4 | canonicus 13 |  |
 | **canorus** | ADJ | `L011235` | 5 | canorus 1 | canorus 2 |  |  |  | canorus 2 |
-| **Cantabri** | NOUN | `L011243` | 1 |  |  | Cantabri 1 |  |  |  |
+| **Cantaber** | NOUN | `L011243` | 1 |  |  | Cantabri 1 |  |  |  |
 | **cantar** (LE-7, Du Cange : CANTAR) | X | — | 1 |  |  |  |  |  | cantar 1 |
 | **cantarz** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | cantarz 1 |
 | **cantharis** | NOUN | `L011266` | 2 |  |  | cantharis 2 |  |  |  |
@@ -569,7 +569,7 @@
 | **chartula** | NOUN | `L013273` | 1422 |  |  |  |  | chartula 1421 | chartula 1 |
 | **chasma** | NOUN | `L013278` | 1 |  |  | chasma 1 |  |  |  |
 | **Chattus** | NOUN | `L013284` | 12 | chatti 12 |  |  |  |  |  |
-| **Chaucus** | NOUN | — | 3 | chauci 3 |  |  |  |  |  |
+| **Chaucus** | NOUN | `L013285` | 3 | chauci 3 |  |  |  |  |  |
 | **che** (LX-8, hors Vocabularium) | X | — | 20 |  |  |  |  |  | che 20 |
 | **Cheideradus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Cheideradus 1 |  |
 | **Cheifridus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  | Cheifridus 5 |  |
@@ -583,13 +583,13 @@
 | **chesto** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | chesto 1 |
 | **chiangesse** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | chiangesse 1 |
 | **chignamente** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | chignamente 1 |
-| **Chii** | PROPN | `L013343` | 1 |  |  | Chius 1 |  |  |  |
 | **chiliasta** (LX-8, hors Vocabularium) | NOUN | — | 2 |  |  |  | chiliasta 2 |  |  |
 | **chirographum** | NOUN | `L013380` | 2 |  |  | chirographus 1, chirographum 1 |  |  |  |
 | **Chiron** | PROPN | `L013382` | 2 | chiron 1 |  |  |  |  | chiron 1 |
 | **chirurgia** | NOUN | `L013392` | 1 |  |  | chirurgia 1 |  |  |  |
 | **Chiseratus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Chiseratus 1 |  |
 | **Chius** | ADJ | `L013399` | 1 |  | Chius 1 |  |  |  |  |
+| **Chius** | PROPN | `L013343` | 1 |  |  | Chius 1 |  |  |  |
 | **chlamys** | NOUN | `L013406` | 2 |  |  | clamys 2 |  |  |  |
 | **Chloe** | PROPN | `L013410` | 1 |  |  | Chloe 1 |  |  |  |
 | **Cho** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  | Cho 1 |  |  |  |
@@ -1615,9 +1615,8 @@
 | **coriandrum** | NOUN | `L018079` | 1 |  |  | coriandrum 1 |  |  |  |
 | **coriarius** | NOUN | `L018081` | 3 |  |  | coriarius 3 |  |  |  |
 | **Corintheus** | ADJ | `L018089` | 1 |  | Corintheus 1 |  |  |  |  |
-| **Corinthii** | NOUN | `L018095` | 2 |  |  | Corinthii 2 |  |  |  |
 | **Corinthius** | ADJ | `L018096` | 95 | corinthius 1 |  | Corinthius 1 | corinthius 91 |  | corinthius 2 |
-| **Corinthius** | NOUN | `L018096` | 1 |  |  |  | corinthius 1 |  |  |
+| **Corinthius** | NOUN | `L018095` | 3 |  |  | Corinthii 2 | corinthius 1 |  |  |
 | **Corinthus** | PROPN | `L018097` | 9 |  | Corinthus 2 | Corinthus 7 |  |  |  |
 | **coriosolitae** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  | Coriosolitae 1 |  |  |  |
 | **corium** | NOUN | `L018107` | 8 |  | corium 1 | corium 7 |  |  |  |
@@ -1747,7 +1746,7 @@
 | **creta** | NOUN | `L018713` | 4 |  |  | creta 4 |  |  |  |
 | **creta** | X | `L018713` | 1 |  |  |  |  |  | creta 1 |
 | **cretatus** | ADJ | `L018720` | 1 |  |  | cretatus 1 |  |  |  |
-| **Cretenses** | NOUN | `L018722` | 1 |  |  | Cretenses 1 |  |  |  |
+| **Cretensis** | NOUN | `L018722` | 1 |  |  | Cretenses 1 |  |  |  |
 | **Creti** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Creti 1 |  |
 | **Creticus** | PROPN | `L018733` | 1 |  |  | Creticus 1 |  |  |  |
 | **cretosus** | ADJ | `L018738` | 1 |  |  | cretosus 1 |  |  |  |

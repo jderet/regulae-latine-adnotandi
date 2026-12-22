@@ -325,14 +325,113 @@ placet placeo VERB 0 root
 
 § ld-04b LD-4 LD-8
 # paire = ld-4
-# note = même mot dans un temps composé (test 2) : lemme du verbe
-porta porta NOUN 2 nsubj:pass
-aperta aperio VERB 0 root VerbForm=Part|Voice=Pass @LD-4:UL @LD-8:L
-est sum AUX 2 aux:pass
+# note = même mot avec un agent (test 3) : lemme du verbe
+porta porta NOUN 4 nsubj:pass
+a ab ADP 3 case
+seruo servus NOUN 4 obl:agent
+aperta aperio VERB 0 root VerbForm=Part|Voice=Pass @LD-4:UL @LD-8:L @COP-3:HD
+est sum AUX 4 aux:pass
+
+§ ld-04m LD-4 COP-1 COP-7
+# note = sum ne décide pas : le participe ADJ par défaut est attribut (test 6)
+porta porta NOUN 2 nsubj
+aperta apertus ADJ 0 root @LD-4:UL @COP-7:UHD
+est sum AUX 2 cop @COP-7
+
+§ ld-04n LD-4 COP-3
+# note = participe VERB par défaut avec sum : parfait passif (test 6)
+urbs urbs NOUN 2 nsubj:pass
+capta capio VERB 0 root VerbForm=Part|Voice=Pass @LD-4:UL
+erat sum AUX 2 aux:pass
+
+§ ld-04e LD-4 OBQ-4
+# note = un datif ne fait pas un verbe (test 3) : ADJ par défaut
+homo homo NOUN 3 nsubj
+deis deus NOUN 3 obl:arg Case=Dat
+inuisus invisus ADJ 0 root @LD-4:UL
+est sum AUX 3 cop
+
+§ ld-04f LD-4 PTC-5
+# note = participe présent et génitif que le verbe n'admet pas (test 5) : ADJ
+amans amans ADJ 0 root @LD-4:UL @PTC-5:U
+patriae patria NOUN 1 obl:arg Case=Gen
+est sum AUX 1 cop
+
+§ ld-04g LD-4 COP-3
+# note = déponent avec sum : toujours le parfait (test 2)
+bene bene ADV 2 advmod
+meritus mereor VERB 0 root VerbForm=Part @LD-4:UL
+est sum AUX 2 aux
+
+§ ls-04c LS-4 LEM-3
+# note = peuple publié au pluriel : singulier que le Vocabularium a comme adjectif de même sens ; Lemme= reste celui du peuple
+Athenienses Atheniensis PROPN 2 nsubj _ Lemme=L007233 @LS-4:LM @LEM-3:L
+uicerunt vinco VERB 0 root
+
+§ ls-06c LS-6 SUB-1
+# paire = ls-6-senex
+# note = senex avec un nom : ADJ ; employé seul : NOUN
+senex senex ADJ 2 amod @LS-6:UL
+miles miles NOUN 3 nsubj
+dormit dormio VERB 0 root
+
+§ ls-06d LS-6 SUB-1
+# paire = ls-6-senex
+senex senex NOUN 2 nsubj @LS-6:UL
+dormit dormio VERB 0 root
+
+§ ls-03s LS-3
+# note = superi : nom commun, sans majuscule, malgré le Vocabularium
+superos superi NOUN 2 obj _ Lemme=L068561 @LS-3:LM
+oro oro VERB 0 root
+
+§ lj-03p LJ-3 LEM-4
+# note = comparatif sans positif : il est le lemme, et son superlatif le suit
+proximam propior ADJ 2 amod Degree=Sup @LJ-3:L @LEM-4:L
+uillam villa NOUN 3 obj
+emit emo VERB 0 root
+
+§ lv-01n LV-1 IMP-6
+# note = verbe de météorologie : première personne, quoique le Vocabularium publie ningit
+ningit ningo VERB 0 root _ Lemme=L046768 @LV-1:LM
+
+§ la-03n LA-3 LD-9
+# paire = la-3-noctu
+# note = noctu adverbe, nocte nom
+noctu noctu ADV 2 advmod:tmod _ Lemme=L046897 @LA-3:ULM @LD-9:L
+uenit venio VERB 0 root
+
+§ la-03o LA-3 LT-2
+# paire = la-3-noctu
+nocte nox NOUN 2 obl:tmod @LA-3:UL
+uenit venio VERB 0 root
+
+§ ln-04i LN-4 LG-6 NUM-6
+# note = adverbe multiplicatif : toujours -iens
+decies deciens ADV 2 advmod NumType=Mult Lemme=L020194 @LN-4:LMF @LG-6:L @NUM-6:UD
+clamauit clamo VERB 0 root
+
+§ lp-07h LP-7 DET-1
+# note = composé de modus en un mot : DET, comme talis
+huiusmodi hujusmodi DET 2 det @LP-7:UL @DET-1:U
+rem res NOUN 3 obj
+timeo timeo VERB 0 root
+
+§ det-01q DET-1
+# note = quotus interrogatif : DET, comme quot
+quota quotus DET 2 det @DET-1:U
+hora hora NOUN 0 root
+est sum AUX 2 cop
+
+§ cmp-06q CMP-6 DET-1
+# note = aliquanto, mesure de la différence : DET obl
+aliquanto aliquantus DET 2 obl Case=Abl @CMP-6:UL @DET-1:U
+maior magnus ADJ 0 root Degree=Cmp
+est sum AUX 2 cop
 
 § ld-05 LD-5 LJ-6
 # note = sous-lemme nom : NOUN sous ce lemme ; emploi occasionnel : lemme de l'adjectif
-summum summus ADJ 2 amod
+summum superus ADJ 2 amod Degree=Sup
 bonum bonum NOUN 0 root @LD-5:UL
 est sum AUX 2 cop
 

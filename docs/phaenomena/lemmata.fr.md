@@ -18,7 +18,7 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
 
     **LEM-2.** Verbes :
 
-    - lemme à la première personne du singulier de l'indicatif présent, à l'actif (*dico*) ou à la forme passive pour les déponents (*sequor*) ; un impersonnel garde la troisième personne si c'est la vedette du Vocabularium (*oportet*, *licet*, [LV-1](../lemmatisatio/verba.md)) ;
+    - lemme à la première personne du singulier de l'indicatif présent, à l'actif (*dico*) ou à la forme passive pour les déponents (*sequor*) ; un impersonnel sans emploi personnel courant a pour lemme la troisième personne (*oportet*, *licet*, *pudet*, liste fermée de [LV-1](../lemmatisatio/verba.md)), les autres la première (*pluo*, *accido*) ;
     - toutes les formes d'« être » ont pour lemme *sum*, y compris *st* détaché de *certumst* ;
     - *possum*, *fio*, *nolo* et *malo* ont leur propre lemme ; *videor* « sembler » aussi (norme adnotationes-latinae ; Pinkster en fait un verbe copulatif et un quasi-auxiliaire, I, § 4.97–4.98), mais « être vu », vrai passif, est *video* ;
     - participes, gérondifs, adjectifs verbaux et supins ont le lemme du verbe, sauf les participes lexicalisés ([PTC-5](participium.md#regle)).
@@ -26,15 +26,15 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
     **LEM-3.** Noms :
 
     - lemme au nominatif singulier, au pluriel pour les *pluralia tantum* (*arma*, *castra*, *tenebrae*) ;
-    - les peuples prennent le singulier (*Germanus*, non *Germani*), sauf ceux que la liste des peuples n'a pas, gardés comme le Vocabularium les publie (*Quirites*, [LS-4](../lemmatisatio/substantiua.md)) ;
+    - les peuples prennent le singulier (*Germanus*, non *Germani* ; *Quiris*, non *Quirites* ; [LS-4](../lemmatisatio/substantiua.md)) ;
     - un nom propre garde le nominatif de sa propre déclinaison, grecque comprise (*Dido*, *Giton*) ; un nom de femme est son propre lemme (*Iulia*, non *Iulius*) ;
     - un adjectif substantivé suit [SUB-1](substantiuum.md#regle).
 
     **LEM-4.** Adjectifs, pronoms et déterminants :
 
     - lemme au masculin nominatif singulier ;
-    - le comparatif et le superlatif ont le lemme du positif s'il existe : *maior*, *maximus* → *magnus* ; *melior*, *optimus* → *bonus* ; *summus*, *superior* → *superus* ; *extremus* → *exter* ; *infimus*, *imus* → *inferus* ; *plurimus* → *multus* ; *propior*, *proximus* → *propinquus* ; *prior*, *primus*, *ultimus* et *intimus* gardent leur lemme ;
-    - de même pour les adverbes : *magis*, *maxime* → *magnopere* ; *melius*, *optime* → *bene* ; *minus*, *minime* → *parum* ; *diutius* → *diu* ;
+    - le comparatif et le superlatif ont le lemme du positif s'il existe : *maior*, *maximus* → *magnus* ; *melior*, *optimus* → *bonus* ; *summus*, *superior* → *superus* ; *extremus* → *exter* ; *infimus*, *imus* → *inferus* ; *plurimus* → *multus* ; sans positif adjectif, le comparatif est le lemme : *propior*, *proximus* → *propior* ; *interior*, *intimus* → *interior* ; *prior*, *primus*, *ulterior* et *ultimus* gardent leur lemme ([LJ-3](../lemmatisatio/adiectiua.md)) ;
+    - de même pour les adverbes : *magis*, *maxime* → *magis* ; *melius*, *optime* → *bene* ; *minus*, *minime* → *parum* ; *diutius* → *diu* ;
     - les adverbes dérivés gardent leur lemme (*fortiter*, *valde*).
 
     **LEM-5.** Lemmes normalisés :
@@ -96,7 +96,9 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
 
 Les conventions de lemme sont celles de la norme adnotationes-latinae. Le jeu de traits est le jeu harmonisé d'UD Latin (CIRCSE, ITTB, LLCT, UDante), sans les traits propres à quelques treebanks.
 
-**Par rapport à adnotationes-latinae.** La norme fixe les lemmes (LEM-1 à LEM-6) et code la morphologie en étiquettes positionnelles de neuf caractères. La présente fiche reprend ses lemmes et traduit ses étiquettes en traits UD. Elle ne s'en écarte pas.
+**Par rapport à adnotationes-latinae.** La norme fixe les lemmes (LEM-1 à LEM-6) et code la morphologie en étiquettes positionnelles de neuf caractères. La présente fiche reprend ses lemmes et traduit ses étiquettes en traits UD.
+
+**Écarts** (22 décembre 2026) : quelques lemmes publiés par le Vocabularium changent, parce que l'usage des corpus et la régularité des séries les contredisent. Ce sont *magis* (et non *magnopere*), *propior* (et non *propinquus*), *pudet* et *piget* (et non *pudeo*, *pigeo*), *spons* (et non *sponte*), *noctu* (et non *nocte*), les multiplicatifs en *-iens*, et le singulier pour tous les peuples. L'identifiant `Lemme=` reste celui du Vocabularium. Les raisons sont dans les [décisions du 22/12/2026](../lemmatisatio/index.md#decisions-du-22122026).
 
 ## En bref
 
@@ -109,7 +111,7 @@ Les conventions de lemme sont celles de la norme adnotationes-latinae. Le jeu de
 | [ITTB](../normes/ittb.md) | *sui* | *atque* | ***magne*** | u/i | Pass | `Aspect` |
 | [LLCT](../normes/llct.md) | *sui* | ***hic*** ou *atque* | — | u/i | — | `Aspect` |
 | [UDante](../normes/udante.md) | *sui* | *atque* | *magis* | u/i | Pass | `Aspect` |
-| [adnotationes-latinae](../normes/adnotationes.md) | *sui* | *atque* | *magnopere* | v/j (Lewis & Short) | `p` (Pass) | — |
+| [adnotationes-latinae](../normes/adnotationes.md) | *sui* | *atque* | *magnopere* (la fiche : *magis*) | v/j (Lewis & Short) | `p` (Pass) | — |
 
 ### Points de divergence
 

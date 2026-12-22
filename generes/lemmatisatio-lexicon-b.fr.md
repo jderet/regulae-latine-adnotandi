@@ -218,7 +218,7 @@
 | **biffurcor** (LX-8, hors Vocabularium) | VERB | — | 1 |  |  |  |  |  | biffurcor 1 |
 | **bigae** | NOUN | `L009074` | 1 | biga 1 |  |  |  |  |  |
 | **bigatus** | ADJ | `L009078` | 1 | bigatus 1 |  |  |  |  |  |
-| **Bigerrio** | NOUN | — | 1 |  |  | Bigerriones 1 |  |  |  |
+| **Bigerrio** | NOUN | `L009087` | 1 |  |  | Bigerriones 1 |  |  |  |
 | **bilanx** | NOUN | `L009096` | 1 |  |  |  |  |  | bilanx 1 |
 | **Bilianum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Bilianum 2 |  |
 | **bilibris** | ADJ | `L009103` | 2 |  |  | bilibris 2 |  |  |  |
@@ -245,7 +245,7 @@
 | **bithalassus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  | bithalassus 1 |  |  |  |
 | **Bithynia** | PROPN | `L009237` | 1 |  |  | Bithynia 1 |  |  |  |
 | **bitumen** | NOUN | `L009251` | 1 |  |  | bitumen 1 |  |  |  |
-| **Biturix** | NOUN | — | 2 |  |  | Bituriges 2 |  |  |  |
+| **Biturix** | NOUN | `L009261` | 2 |  |  | Bituriges 2 |  |  |  |
 | **bivium** | NOUN | `L009266` | 1 |  |  | bivium 1 |  |  |  |
 | **blandiloquus** | ADJ | `L009295` | 1 | blandiloquus 1 |  |  |  |  |  |
 | **blandimentum** | NOUN | `L009296` | 1 | blandimentum 1 |  |  |  |  |  |
@@ -266,7 +266,7 @@
 | **Boethius** | NOUN | `L009406` | 1 |  |  |  | boetius 1 |  |  |
 | **Boethius** | PROPN | `L009406` | 46 |  |  |  | boetius 43 |  | boetius 3 |
 | **Boihaemum** | PROPN | `L009419` | 1 | boihaemum 1 |  |  |  |  |  |
-| **Boius** | NOUN | `L009423` | 6 | boii 2 |  | Boii 4 |  |  |  |
+| **Boius** | NOUN | `L076748` | 6 | boii 2 |  | Boii 4 |  |  |  |
 | **Bolace** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Bolace 1 |  |
 | **boletus** | NOUN | `L009436` | 1 |  | boletus 1 |  |  |  |  |
 | **bolontate** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | bolontate 1 |
@@ -339,7 +339,7 @@
 | **Brixianus** | ADJ | `L009781` | 2 |  |  |  |  |  | brixianus 2 |
 | **Bromius** | PROPN | `L009797` | 1 |  |  |  |  |  | bromius 1 |
 | **Brona** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Brona 1 |  |
-| **Bructerus** | NOUN | `L009817` | 2 | bructeri 2 |  |  |  |  |  |
+| **Bructerus** | NOUN | `L009816` | 2 | bructeri 2 |  |  |  |  |  |
 | **bruma** | NOUN | `L009821` | 1 | bruma 1 |  |  |  |  |  |
 | **brumalis** | ADJ | `L009822` | 2 |  | brumalis 1 | brumalis 1 |  |  |  |
 | **Brunarus** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Brunarus 2 |  |

@@ -15,7 +15,7 @@ uenerunt venio VERB 0 root
 § foc-01c FOC-1 FOC-3
 # paire = foc-1-tantum
 # note = particule exclusive solum : advmod:emph, dépend du mot qui précède (Pinkster § 22.20, § 22.23)
-sapiens sapiens ADJ 3 nsubj
+sapiens sapiens NOUN 3 nsubj
 solum solum ADV 1 advmod:emph @FOC-1:DU @FOC-3:H
 uiuit vivo VERB 0 root
 
@@ -64,7 +64,7 @@ habet habeo VERB 0 root
 
 § foc-04e FOC-4 LJ-3
 # note = maxime adverbe de degré : advmod
-maxime magnopere ADV 2 advmod @FOC-4 @LA-4:L
+maxime magis ADV 2 advmod @FOC-4 @LA-4:L
 utilis utilis ADJ 0 root
 est sum AUX 2 cop
 

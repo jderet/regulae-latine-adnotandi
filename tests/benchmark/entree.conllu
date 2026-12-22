@@ -992,9 +992,9 @@
 4	scripsit	_	_	_	_	_	_	_	_
 
 # sent_id = ptc-04
-# text = amantes amentes sunt
-1	amantes	_	_	_	_	_	_	_	_
-2	amentes	_	_	_	_	_	_	_	_
+# text = currentes fessi sunt
+1	currentes	_	_	_	_	_	_	_	_
+2	fessi	_	_	_	_	_	_	_	_
 3	sunt	_	_	_	_	_	_	_	_
 
 # sent_id = ptc-05
@@ -3814,9 +3814,106 @@
 3	placet	_	_	_	_	_	_	_	_
 
 # sent_id = ld-04b
+# text = porta a seruo aperta est
+1	porta	_	_	_	_	_	_	_	_
+2	a	_	_	_	_	_	_	_	_
+3	seruo	_	_	_	_	_	_	_	_
+4	aperta	_	_	_	_	_	_	_	_
+5	est	_	_	_	_	_	_	_	_
+
+# sent_id = ld-04m
 # text = porta aperta est
 1	porta	_	_	_	_	_	_	_	_
 2	aperta	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
+
+# sent_id = ld-04n
+# text = urbs capta erat
+1	urbs	_	_	_	_	_	_	_	_
+2	capta	_	_	_	_	_	_	_	_
+3	erat	_	_	_	_	_	_	_	_
+
+# sent_id = ld-04e
+# text = homo deis inuisus est
+1	homo	_	_	_	_	_	_	_	_
+2	deis	_	_	_	_	_	_	_	_
+3	inuisus	_	_	_	_	_	_	_	_
+4	est	_	_	_	_	_	_	_	_
+
+# sent_id = ld-04f
+# text = amans patriae est
+1	amans	_	_	_	_	_	_	_	_
+2	patriae	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
+
+# sent_id = ld-04g
+# text = bene meritus est
+1	bene	_	_	_	_	_	_	_	_
+2	meritus	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
+
+# sent_id = ls-04c
+# text = Athenienses uicerunt
+1	Athenienses	_	_	_	_	_	_	_	_
+2	uicerunt	_	_	_	_	_	_	_	_
+
+# sent_id = ls-06c
+# text = senex miles dormit
+1	senex	_	_	_	_	_	_	_	_
+2	miles	_	_	_	_	_	_	_	_
+3	dormit	_	_	_	_	_	_	_	_
+
+# sent_id = ls-06d
+# text = senex dormit
+1	senex	_	_	_	_	_	_	_	_
+2	dormit	_	_	_	_	_	_	_	_
+
+# sent_id = ls-03s
+# text = superos oro
+1	superos	_	_	_	_	_	_	_	_
+2	oro	_	_	_	_	_	_	_	_
+
+# sent_id = lj-03p
+# text = proximam uillam emit
+1	proximam	_	_	_	_	_	_	_	_
+2	uillam	_	_	_	_	_	_	_	_
+3	emit	_	_	_	_	_	_	_	_
+
+# sent_id = lv-01n
+# text = ningit
+1	ningit	_	_	_	_	_	_	_	_
+
+# sent_id = la-03n
+# text = noctu uenit
+1	noctu	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = la-03o
+# text = nocte uenit
+1	nocte	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = ln-04i
+# text = decies clamauit
+1	decies	_	_	_	_	_	_	_	_
+2	clamauit	_	_	_	_	_	_	_	_
+
+# sent_id = lp-07h
+# text = huiusmodi rem timeo
+1	huiusmodi	_	_	_	_	_	_	_	_
+2	rem	_	_	_	_	_	_	_	_
+3	timeo	_	_	_	_	_	_	_	_
+
+# sent_id = det-01q
+# text = quota hora est
+1	quota	_	_	_	_	_	_	_	_
+2	hora	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
+
+# sent_id = cmp-06q
+# text = aliquanto maior est
+1	aliquanto	_	_	_	_	_	_	_	_
+2	maior	_	_	_	_	_	_	_	_
 3	est	_	_	_	_	_	_	_	_
 
 # sent_id = ld-05
@@ -4677,9 +4774,9 @@
 2	est	_	_	_	_	_	_	_	_
 
 # sent_id = ld-07b
-# text = equus incitatus currit
-1	equus	_	_	_	_	_	_	_	_
-2	incitatus	_	_	_	_	_	_	_	_
+# text = incitatior equus currit
+1	incitatior	_	_	_	_	_	_	_	_
+2	equus	_	_	_	_	_	_	_	_
 3	currit	_	_	_	_	_	_	_	_
 
 # sent_id = ls-02b

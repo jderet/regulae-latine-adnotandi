@@ -1,6 +1,6 @@
 # Homonymes
 
-Le Vocabularium compte 2 598 groupes d'homonymes : des lemmes de même graphie, que le Vocabularium numérote. Ils ont le même LEMMA et un `Lemme=` différent (décision 45). Ils sont tous listés dans [Homonymes du Vocabularium](lexicon/homonyma.md).
+Le Vocabularium compte 2 565 groupes d'homonymes : des lemmes de même graphie, que le Vocabularium numérote. Ils ont le même LEMMA et un `Lemme=` différent (décision 45). Ils sont tous listés dans [Homonymes du Vocabularium](lexicon/homonyma.md).
 
 ## Règles
 

@@ -5,7 +5,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **SUB-1.** An adjective or participle used as a noun is `NOUN`, under the noun's lemma, if the Vocabularium has a noun entry for that sense ([LS-6](../lemmatisatio/substantiua.md)). An entry drawn from a bare Lewis & Short cross-reference is enough (*mălum, i, v. malus*). Examples: *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* "son", *amicus*, *uicinus*, *superi*.
+    **SUB-1.** An adjective or participle used as a noun is `NOUN`, under the noun's lemma, if the Vocabularium has a noun entry for that sense ([LS-6](../lemmatisatio/substantiua.md)). An entry drawn from a bare Lewis & Short cross-reference is enough (*mălum, i, v. malus*). Examples: *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* "son", *amicus*, *uicinus*, *superi*. A few very common nouns that the Vocabularium records only as adjectives or participles are `NOUN` when they stand alone and `ADJ` with a noun, under the same lemma: *senex*, *adulescens*, *ueteranus*, *amans* "lover", *oriens*… (closed list in [LS-6](../lemmatisatio/substantiua.md)).
 
     **SUB-2.** Otherwise it keeps the category (`ADJ`, `VERB` or `DET`) and the lemma of the adjective or verb. It takes the relation of its function (`nsubj`, `obj`, `obl`…): *fortes fortuna adiuuat*, *miseri*, *omnia*.
 
@@ -27,7 +27,7 @@
 
 SUB-4 follows I, § 11.8 (infinitive) and 11.21–11.23 (prepositional phrase, adverb, other expressions used as heads).
 
-**Compared with adnotationes-latinae.** The rule is the same (decision 11). It adds the sense condition (the passage must have the sense of the noun entry) and the case of the plurals of quantifiers, which decision 16 already classes as `DET`.
+**Compared with adnotationes-latinae.** The rule is the same (decision 11), except for the nouns in the LS-6 list (*senex*, *adulescens*), added on 22 December 2026. It adds the sense condition (the passage must have the sense of the noun entry) and the case of the plurals of quantifiers, which decision 16 already classes as `DET`.
 
 ## At a glance
 

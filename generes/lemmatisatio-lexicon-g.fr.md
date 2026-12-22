@@ -41,8 +41,8 @@
 | **Galenus** | PROPN | `L029886` | 1 |  |  |  | galenus 1 |  |  |
 | **Galienus** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  |  | galienus 1 |
 | **Galilaea** | PROPN | `L029903` | 62 |  |  | Galilaea 62 |  |  |  |
-| **Galilaei** | NOUN | `L029904` | 11 |  |  | Galilaei 11 |  |  |  |
 | **Galilaeus** | ADJ | `L029905` | 1 |  |  | Galilaeus 1 |  |  |  |
+| **Galilaeus** | NOUN | `L029904` | 11 |  |  | Galilaei 11 |  |  |  |
 | **Gallerina** (LX-8, hors Vocabularium) | PROPN | — | 1 |  |  |  |  | Gallerina 1 |  |
 | **galleta** (LE-7, Du Cange : GALLETA) | NOUN | — | 2 |  |  |  |  | galleta 2 |  |
 | **Gallia** | NOUN | `L029916` | 1 |  |  | Gallia 1 |  |  |  |
@@ -55,7 +55,7 @@
 | **Gallio** | PROPN | `L029946` | 3 |  |  | Gallio 3 |  |  |  |
 | **Gallius** | PROPN | `L029950` | 1 |  | Gallius 1 |  |  |  |  |
 | **Gallus** | ADJ | `L029961` | 12 | gallus 6 |  | Gallus 2 |  |  | gallus 4 |
-| **Gallus** | NOUN | `L029959,L029960,L029962` | 51 |  |  | Galli 51 |  |  |  |
+| **Gallus** | NOUN | `L029915` | 51 |  |  | Galli 51 |  |  |  |
 | **Gallus** | PROPN | `L029959,L029960,L029962` | 5 |  | Gallus 5 |  |  |  |  |
 | **gallus** | NOUN | `L029965` | 14 |  | gallus 1 | gallus 13 |  |  |  |
 | **galoniaticus** (LX-8, hors Vocabularium) | ADJ | — | 1 |  |  |  |  | Galoniaticus 1 |  |
@@ -161,7 +161,7 @@
 | **geometricus** | ADJ | `L030342` | 1 |  |  |  |  |  | geometricus 1 |
 | **Georgius** (LX-8, hors Vocabularium) | PROPN | — | 142 |  |  |  |  | Georgius 142 |  |
 | **Gerardus** (LX-8, hors Vocabularium) | PROPN | — | 5 |  |  |  |  |  | gerardus 5 |
-| **Geraseni** | NOUN | `L030360` | 4 |  |  | Geraseni 4 |  |  |  |
+| **Gerasenus** | NOUN | `L030360` | 4 |  |  | Geraseni 4 |  |  |  |
 | **germana** | PROPN | `L030372` | 2 |  |  |  |  | Germana 2 |  |
 | **Germania** | PROPN | `L030374` | 24 | germania 18 | Germania 1 | Germania 5 |  |  |  |
 | **Germanianum** (LX-8, hors Vocabularium) | PROPN | — | 2 |  |  |  |  | Germanianum 2 |  |
@@ -315,7 +315,7 @@
 | **Graecus** | NOUN | `L030935,L030936` | 33 |  |  | Graeci 33 |  |  |  |
 | **Graiocelus** | NOUN | `L030939` | 1 |  |  | Graioceli 1 |  |  |  |
 | **Graius** | ADJ | `L030942` | 5 | graius 4 |  |  |  |  | graius 1 |
-| **Graius** | PROPN | `L030941` | 4 | grai 1 | Graii 1 |  |  |  | graius 2 |
+| **Graius** | PROPN | `L030938` | 4 | grai 1 | Graii 1 |  |  |  | graius 2 |
 | **gramatica** (LX-8, hors Vocabularium) | NOUN | — | 6 |  |  |  |  |  | gramatica 6 |
 | **gramaticus** (LE-7, Du Cange : GRAMATICUS) | ADJ | — | 1 |  |  |  |  |  | gramaticus 1 |
 | **gramen** | NOUN | `L030946` | 6 | gramen 2 | gramen 2 | gramen 1 |  |  | gramen 1 |

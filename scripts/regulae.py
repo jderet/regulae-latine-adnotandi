@@ -58,7 +58,12 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 - **Ambiguïté du texte** ([AMB-1 à AMB-7](phaenomena/ambiguitas.md#regle)) : chaque autre lecture est gardée comme arbre alternatif dans un fichier `.alt.conllu`, au lieu d'un simple doute dans NOTE.
 - **Mots collés par erreur** ([SEG-8](lemmatisatio/segmentatio.md#regles)) : séparés en tokens, au lieu d'un seul token `X` avec `Doute=mots_soudés`.
 
-Aucun écart ne reste en attente de validation.
+Quatre autres écarts viennent de l'audit des lemmes et des catégories du 22 décembre 2026. Ils suivent l'usage mesuré des corpus et la régularité des séries. Ils ont tous été validés le même jour :
+
+- **Lemmes publiés sous une autre forme** ([LEM-2 à LEM-4](phaenomena/lemmata.md#regle)) : *magis* et non *magnopere*, *propior* et non *propinquus* (décision 71), *pudet*, *piget*, *ningo*, *spons*, *noctu*, les multiplicatifs en *-iens*, et le singulier pour tous les peuples.
+- **Participe avec *sum*** ([COP-7](phaenomena/copula.md#regle), [LD-4](lemmatisatio/subordinata.md#4-regles)) : la même procédure qu'ailleurs, donc `ADJ` et `cop` pour *notus est*, *porta aperta est*.
+- **Noms que le Vocabularium n'a que comme adjectifs** ([SUB-1](phaenomena/substantiuum.md#regle)) : `NOUN` employés seuls (*senex*, *adulescens*, *ueteranus*).
+- **Quantitatifs** ([DET-1](phaenomena/determinans.md#regle)) : *aliquantus*, *quotus*, *tantulus*, *eiusmodi* et leurs pareils sont `DET`.
 
 ## Écarts avec Pinkster
 
@@ -116,7 +121,12 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 - **Textual ambiguity** ([AMB-1 to AMB-7](phaenomena/ambiguitas.md#rule)): each other reading is kept as an alternative tree in a `.alt.conllu` file, instead of a mere doubt in NOTE.
 - **Words run together by mistake** ([SEG-8](lemmatisatio/segmentatio.md#regles)): split into tokens, instead of a single `X` token with `Doute=mots_soudés`.
 
-No departure is still awaiting validation.
+Four further departures come from the audit of lemmas and categories of 22 December 2026. They follow measured corpus usage and the regularity of the series. All were validated the same day:
+
+- **Lemmas published in another form** ([LEM-2 to LEM-4](phaenomena/lemmata.md#rule)): *magis*, not *magnopere*; *propior*, not *propinquus* (decision 71); *pudet*, *piget*, *ningo*, *spons*, *noctu*, the multiplicatives in *-iens*, and the singular for every people.
+- **Participle with *sum*** ([COP-7](phaenomena/copula.md#rule), [LD-4](lemmatisatio/subordinata.md#4-regles)): the same procedure as elsewhere, hence `ADJ` and `cop` in *notus est*, *porta aperta est*.
+- **Nouns that the Vocabularium records only as adjectives** ([SUB-1](phaenomena/substantiuum.md#rule)): `NOUN` when they stand alone (*senex*, *adulescens*, *ueteranus*).
+- **Quantifiers** ([DET-1](phaenomena/determinans.md#rule)): *aliquantus*, *quotus*, *tantulus*, *eiusmodi* and the like are `DET`.
 
 ## Departures from Pinkster
 

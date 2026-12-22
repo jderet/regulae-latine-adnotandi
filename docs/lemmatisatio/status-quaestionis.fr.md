@@ -135,11 +135,11 @@ Les organisateurs relèvent eux-mêmes des incohérences entre données d'entra�
 
 La [norme adnotationes-latinae](../normes/adnotationes.md) est la seule à avoir explicité ses choix un par un : 113 décisions, dont une quarantaine sur les lemmes. Elle prend pour graphie la vedette de référence du Lewis & Short. Elle a construit pour cela le **Vocabularium** (`lemmes.tsv`, `vedettes.tsv`), une liste commune des lemmes du Lewis & Short, du Gaffiot et du Georges :
 
-- 73 031 entrées, dont 71 488 lemmes et 1 172 locutions ;
+- 72 465 entrées, dont 70 915 lemmes et 1 172 locutions ;
 - chacune avec un identifiant stable (`L000001`…), jamais réutilisé ;
 - la graphie publiée, en *v* et *j*, sans quantités, et un numéro d'homonyme ;
 - la nature, l'UPOS, le genre, la déclinaison ou la conjugaison, et un énoncé ;
-- 220 700 vedettes rattachées, dont 35 530 renvois de graphie, de genre ou nombre, de forme ou de doublon.
+- 220 204 vedettes rattachées, dont 36 053 renvois de graphie, de genre ou nombre, de forme ou de doublon.
 
 Le Vocabularium départage tous les homonymes par l'identifiant (`Lemme=` en MISC). Il réunit en un seul lemme les graphies que les dictionnaires séparent, et publie les degrés sous leur positif. C'est la seule ressource disponible qui donne à chaque mot un lemme et un seul.
 
@@ -173,7 +173,7 @@ Il y a 726 formes dont le lemme majoritaire diffère entre au moins deux treeban
 5. **Pronom et déterminant.** *aliqui* ou *aliquis* pour le déterminant, *qui* ou *quis* pour l'interrogatif adjectif.
 6. **Degrés.**
     - Comparatifs et superlatifs d'adjectif : *summus* → *superus* ou *summus*, *superior* → *superus* ou *superior*.
-    - Adverbes : *maxime* → *magis*, *magnus*, *magne* ou *magnopere* ; *minus* → *parum*, *parvus*, *parue* ou *minus* ; *amplius* → *ample* ou *amplius*.
+    - Adverbes : *maxime* → *magis*, *magnus* ou *magne* ; *minus* → *parum*, *parvus*, *parue* ou *minus* ; *amplius* → *ample* ou *amplius*.
 7. **Adverbes et dérivés.** Perseus rattache l'adverbe à l'adjectif (*similiter* → *similis*, *certe* → *certus*), les autres lui donnent son propre lemme. Il en va de même pour les neutres pris comme adverbes : *tantum*, *quantum*, *multum*, *primum*.
 8. **Nombre du lemme.**
     - *Pluralia tantum* : *castra* / *castrum*, *litterae* / *littera*.

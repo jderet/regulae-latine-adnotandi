@@ -20,7 +20,7 @@
 | **ebur** | NOUN | `L023930` | 1 |  |  | ebur 1 |  |  |  |
 | **eburnus** | ADJ | `L023940` | 1 |  | eburnus 1 |  |  |  |  |
 | **Eburo** | NOUN | `L023942` | 11 |  |  | Eburones 11 |  |  |  |
-| **Eburovices** | NOUN | `L023948` | 1 |  |  | Eburovices 1 |  |  |  |
+| **Eburovix** | NOUN | `L023948` | 1 |  |  | Eburovices 1 |  |  |  |
 | **ecce** | ADV | `L023962` | 10 |  |  |  | ecce 10 |  |  |
 | **ecce** | INTJ | `L023962` | 249 | ecce 18 |  | ecce 231 |  |  |  |
 | **ecce** | PART | `L023962` | 44 |  | ecce 7 |  | ecce 9 | ecce 18 | ecce 10 |
@@ -120,7 +120,7 @@
 | **el** (LX-8, hors Vocabularium) | NOUN | — | 1 |  |  |  |  |  | el 1 |
 | **elabor** | VERB | `L024388` | 2 |  |  | elabor 2 |  |  |  |
 | **elaboro** | VERB | `L024392` | 4 |  |  | elaboro 4 |  |  |  |
-| **Elamitae** | NOUN | `L024411` | 1 |  |  | Elamitae 1 |  |  |  |
+| **Elamita** | NOUN | `L024411` | 1 |  |  | Elamitae 1 |  |  |  |
 | **elargior** | VERB | `L024424` | 1 |  |  |  | elargior 1 |  |  |
 | **elate** | ADV | `L024429` | 1 |  |  |  |  |  | elate 1 |
 | **elatio** | NOUN | `L024435` | 5 |  |  | elatio 2 | elatio 2 |  | elatio 1 |
@@ -237,7 +237,7 @@
 | **endormiz** (LX-8, hors Vocabularium) | X | — | 1 |  |  |  |  |  | endormiz 1 |
 | **enervis** | ADJ | `L025015` | 1 |  |  |  |  |  | eneruis 1 |
 | **enervo** | VERB | `L025017` | 1 |  |  | enervo 1 |  |  |  |
-| **Eneti** | NOUN | `L025020` | 8 |  |  | Veneti 8 |  |  |  |
+| **Enetus** | NOUN | `L025020` | 8 |  |  | Veneti 8 |  |  |  |
 | **enim** | ADV | `L025037` | 1072 |  |  | enim 1072 |  |  |  |
 | **enim** | CCONJ | `L025037` | 1 |  |  | enim 1 |  |  |  |
 | **enim** | PART | `L025037` | 3201 | enim 18 | enim 29 |  | enim 3019 | enim 6 | enim 129 |

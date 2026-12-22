@@ -17,19 +17,19 @@ La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md
 
     **LX-2. Priorité.** On applique la première règle qui s'applique, dans cet ordre :
 
-    1. les listes fermées de la présente norme (pronoms LP, degrés LJ-3 et LA-4, doublets LI-2, nombres LN, formes hors lexique LE) ;
+    1. les listes fermées de la présente norme (pronoms LP, degrés LJ-3 et LA-4, impersonnels LV-1, peuples LS-4, doublets LI-2, nombres LN, formes hors lexique LE) ;
     2. le Vocabularium (LX-4 à LX-6) ;
     3. le Du Cange, pour attester un mot hors Vocabularium (LE-7) ;
     4. la règle des mots hors lexique (LX-8).
 
-    Une liste fermée l'emporte sur le Vocabularium, même quand celui-ci a une entrée pour la forme. Ainsi *maxime* a une entrée (degré de *magnus*), mais la norme le publie sous *magnopere* (LA-4).
+    Une liste fermée l'emporte sur le Vocabularium, même quand celui-ci a une entrée pour la forme. Ainsi *maxime* a une entrée (degré de *magnus*), mais la norme le publie sous *magis* (LA-4). La liste peut aussi changer la forme publiée d'une entrée sans changer d'entrée : *pudet* a l'identifiant de *pudeo* (LV-1), *deciens* celui de *decies* (LN-4). `Lemme=` garde alors l'identifiant du Vocabularium, qui n'est pas en cause.
 
     **LX-3. Graphie du lemme.** Le lemme publié a la graphie du Vocabularium :
 
     - pas de quantités ni de tréma ;
     - *v* et *j* consonantiques comme le Lewis & Short (*venio*, *jam*, *juvenis*, *volvo*), mais *i* et *u* voyelles dans les mots grecs (*Iason*, *iambus*, *Euander*) ;
     - *J* à l'initiale des noms hébreux (*Joseph*) et des noms propres latins que le Vocabularium écrit ainsi (*Julius*), et *-ejus* dans les gentilices (*Pompejus*) : pour un nom propre aussi, c'est la graphie du Vocabularium qui fait foi (LX-1) ;
-    - la casse du Vocabularium : majuscule initiale pour un nom propre, un adjectif de nom propre et les quelques noms que le Lewis & Short écrit avec majuscule (*Roma*, *Romanus*, *Kalendae*, *Nonae*, *Idus*, *Superi*), minuscules sinon ;
+    - la casse du Vocabularium : majuscule initiale pour un nom propre, un adjectif de nom propre et les quelques noms que le Lewis & Short écrit avec majuscule (*Roma*, *Romanus*, *Kalendae*, *Nonae*, *Idus*), minuscules sinon. *superi* « les dieux d'en haut » s'écrit sans majuscule, comme *inferi* et *posteri*, bien que le Vocabularium la lui donne ;
     - préfixes assimilés ou non selon la vedette de référence du Lewis & Short (*affero*, *adsum*, *impono*, *inlustris* ⇒ voir [Graphie](graphia.md)).
 
     La graphie du texte n'entre jamais dans le lemme : *uoltis*, *quom* et *intelligit* donnent *volo*, *cum* et *intellego*.
@@ -111,7 +111,7 @@ Pour chaque mot syntaxique, après la tokenisation ([Segmentation](segmentatio.m
 | Graphie | Lewis & Short, *v*, *j* | idem (décision 13) | *u*, *i* (4 treebanks sur 6) |
 | Noms propres | majuscule | majuscule (décision 44) | minuscule (CIRCSE, ITTB, UDante), majuscule (Perseus, PROIEL, LLCT) |
 | Homonymes | même lemme, `Lemme=` différent | idem (décision 45) | même lemme ; `LASLAVariant=` dans CIRCSE |
-| Degrés | positif, listes fermées | idem (décision 6) | variable |
+| Degrés | positif, listes fermées ; à défaut de positif, le comparatif | positif (décision 6), *magnopere* et *propinquus* compris | variable |
 | Hors lexique | forme de citation, `Doute=` | idem (décision 104) | lemme du treebank |
 
-La norme reprend les décisions de lemme d'adnotationes-latinae. Elle s'en écarte sur un point : elle ajoute des listes fermées (degrés d'adverbes, LA-4 ; pronoms en *qu-*, LP-5) qui tranchent des cas que la chaîne d'adnotationes laisse au modèle. LP-5 applique la décision d'adnotationes (« *quid*, *quis* interrogatifs → *quis* ; relatif → *qui* ») à toutes les formes et l'étend à *aliquis*.
+La norme reprend les décisions de lemme d'adnotationes-latinae. Elle s'en écarte sur deux points. Elle ajoute des listes fermées (degrés d'adverbes, LA-4 ; pronoms en *qu-*, LP-5) qui tranchent des cas que la chaîne d'adnotationes laisse au modèle. Et elle corrige quelques lemmes du Vocabularium que l'usage des corpus et la cohérence des séries contredisent : la liste est dans les [décisions du 22/12/2026](index.md#decisions-du-22122026). LP-5 applique la décision d'adnotationes (« *quid*, *quis* interrogatifs → *quis* ; relatif → *qui* ») à toutes les formes et l'étend à *aliquis*.
