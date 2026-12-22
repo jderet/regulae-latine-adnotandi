@@ -2050,7 +2050,8 @@ def famille_verif(ancienne, n):
 # que les produisent d'autres treebanks, et on compare sa sortie à l'analyse que Z3 tire des fiches.
 ConfigC, CCF = enum("ConfigC", ["ATQUE_COMPARATIF", "ATQUE_COORD", "CUM_TEMPOREL", "QUAM_SECOND_TERME", "SED_COORD",
                                 "TUM_TEMPS", "NEC_PAS_MEME", "ET_AUSSI", "PROPE_REGIT", "USQUE_REGIT", "UNA_CUM",
-                                "GDV_ACCORDE", "MULTUM_ADVERBE", "TANTUM_ADVERBE", "GDV_AD", "GDV_CAUSA", "GDV_OBJET"])
+                                "GDV_ACCORDE", "MULTUM_ADVERBE", "TANTUM_ADVERBE", "GDV_AD", "GDV_CAUSA", "GDV_OBJET",
+                                "CLAM_REGIT", "PALAM_REGIT", "QUI_ADVERBE"])
 UposCF, UCF = enum("UposCF", ["CCONJ", "SCONJ", "ADV", "ADP", "VERB", "DET"])
 RelCF, RCF = enum("RelCF", ["cc", "mark", "advmod_emph", "advmod_tmod", "advmod_neg", "advmod", "case", "advcl",
                             "acl", "xcomp", "amod"])
@@ -2098,6 +2099,14 @@ PHRASES_CONV = {
                   mot_c(4, "uenerunt", "venio", "VERB", 0, "root")],               # acl de causa
     "GDV_OBJET": [mot_c(1, "faciendum", "facio", "VERB", 2, "amod", {"VerbForm": "Gdv"}),
                   mot_c(2, "pontem", "pons", "NOUN", 3, "obj"), mot_c(3, "curat", "curo", "VERB", 0, "root")],
+    # LA-5 range clam et palam parmi les mots de PRE-4 ; régissant un cas, ils sont prépositions
+    "CLAM_REGIT": [mot_c(1, "clam", "clam", "ADV", 2, "case"), mot_c(2, "patrem", "pater", "NOUN", 3, "obl"),
+                   mot_c(3, "abiit", "abeo", "VERB", 0, "root")],
+    "PALAM_REGIT": [mot_c(1, "palam", "palam", "ADV", 2, "case"), mot_c(2, "populo", "populus", "NOUN", 3, "obl"),
+                    mot_c(3, "dixit", "dico", "VERB", 0, "root")],
+    # DET-3 : qui « comment » est ADV, lemme qui (homonyme 2), bien qu'interrogatif
+    "QUI_ADVERBE": [mot_c(1, "qui", "qui", "ADV", 2, "advmod", {"PronType": "Int"}),
+                    mot_c(2, "fit", "fio", "VERB", 0, "root")],
     "MULTUM_ADVERBE": [mot_c(1, "multum", "multus", "ADV", 2, "advmod"), mot_c(2, "ualet", "valeo", "VERB", 0, "root")],
     "TANTUM_ADVERBE": [mot_c(1, "tantum", "tantus", "ADV", 2, "advmod"), mot_c(2, "ualet", "valeo", "VERB", 0, "root")],
 }
@@ -2116,6 +2125,9 @@ def regles_conv(ancienne):
     def c(e, *xs):
         return un(e["config"], CCF, xs)
 
+    # correction proposée : PRE-4 nomme clam et palam, que LA-5 range déjà parmi ses mots
+    pre4_ajouts = [] if ancienne else ["CLAM_REGIT", "PALAM_REGIT"]
+
     def a(s, up, rel, lem="DONNE", tete="GARDE"):
         return And(s["upos"] == UCF[up], s["rel"] == RCF[rel], s["lemme"] == LCF[lem], s["tete"] == TCF[tete])
 
@@ -2125,7 +2137,9 @@ def regles_conv(ancienne):
             ("LT-3 (GEN-8)", lambda e, s: Implies(c(e, "TUM_TEMPS"), a(s, "ADV", "advmod_tmod"))),
             ("NEG-5", lambda e, s: Implies(c(e, "NEC_PAS_MEME"), a(s, "CCONJ", "advmod_neg"))),
             ("FOC-2", lambda e, s: Implies(c(e, "ET_AUSSI"), a(s, "ADV", "advmod_emph"))),
-            ("PRE-4/PRE-5", lambda e, s: Implies(c(e, "PROPE_REGIT", "USQUE_REGIT"), a(s, "ADP", "case"))),
+            ("PRE-4/PRE-5", lambda e, s: Implies(c(e, "PROPE_REGIT", "USQUE_REGIT", *pre4_ajouts),
+                                                 a(s, "ADP", "case"))),
+            ("DET-3 (qui adverbe)", lambda e, s: Implies(c(e, "QUI_ADVERBE"), a(s, "ADV", "advmod"))),
             ("FIX-3", lambda e, s: Implies(c(e, "UNA_CUM"), a(s, "ADV", "advmod"))),
             ("GER-2/GER-4", lambda e, s: Implies(c(e, "GDV_ACCORDE", "GDV_AD"), a(s, "VERB", "advcl", tete="MONTE"))),
             ("GER-2/GER-4 (causa)", lambda e, s: Implies(c(e, "GDV_CAUSA"), a(s, "VERB", "acl", tete="MONTE"))),
@@ -2147,6 +2161,9 @@ def famille_conv(ancienne, n):
         if s.check() != sat:
             continue
         mo = s.model()
+        s.add(Or(*[o[k] != mo.eval(o[k], model_completion=True) for k in o]))
+        if s.check() == sat:                    # analyse non déterminée par les fiches : lacune déjà signalée
+            continue
         donne = phrase[0]
         tete_donnee = next(m for m in phrase if m["id"] == donne["tete"])["tete"] if donne["tete"] else 0
         attendu = {"upos": str(mo.eval(o["upos"])), "rel": str(mo.eval(o["rel"])).replace("_", ":"),

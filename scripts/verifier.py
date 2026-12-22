@@ -265,8 +265,8 @@ def verifier(mots):
         if lem in QU and up == "DET" and r != "det" and r != "fixed" \
                 and not any(e["rel"] == "fixed" for e in enfants[m["id"]]):
             E.append(("DET-3", m["id"], f"{lem} DET sans nom ({r})"))
-        if lem == "qui" and m["feats"].get("PronType") in ("Int", "Ind"):
-            E.append(("DET-3", m["id"], "qui interrogatif ou indéfini ⇒ quis"))
+        if lem == "qui" and m["upos"] in ("PRON", "DET") and m["feats"].get("PronType") in ("Int", "Ind"):
+            E.append(("DET-3", m["id"], "qui interrogatif ou indéfini ⇒ quis"))   # qui « comment » ADV garde qui
         if r == "det" and up != "DET" and not (lem == "nescio" and any(e["rel"] == "fixed" for e in enfants[m["id"]])):
             E.append(("DET-3" if lem in QU else "DET-5", m["id"], f"{lem} det {up}"))
         if r == "nummod" and up != "NUM":

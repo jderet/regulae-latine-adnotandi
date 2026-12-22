@@ -335,6 +335,12 @@ quadraginta quadraginta NUM 3 nummod NumType=Card
 milites miles NOUN 4 nsubj
 ceciderunt cado VERB 0 root
 
+§ pre-04f PRE-4 LA-5
+# note = clam « à l'insu de » qui régit l'accusatif : ADP case, même lemme que l'adverbe
+clam clam ADP 2 case @PRE-4:HDU @LA-5:L
+patrem pater NOUN 3 obl
+abiit abeo VERB 0 root
+
 § pre-05a PRE-5 FIX-3
 # note = usque devant une préposition : ADV advmod du nom régi
 usque usque ADV 3 advmod @PRE-5:HDU @FIX-3

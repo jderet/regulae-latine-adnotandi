@@ -2101,6 +2101,14 @@
 2	uocat	voco	VERB	_	_	0	root	_	_
 3	?	?	PUNCT	_	_	2	punct	_	_
 
+# sent_id = det-03g
+# text = qui potui?
+# regles = DET-3, INT-1
+# note = qui adverbe « comment », interrogatif : ADV, lemme qui (homonyme 2), non quis
+1	qui	qui	ADV	_	PronType=Int	2	advmod	_	Proba=DET-3:ULF
+2	potui	possum	VERB	_	_	0	root	_	_
+3	?	?	PUNCT	_	_	2	punct	_	_
+
 # sent_id = det-04
 # text = unus homo uenit
 # regles = DET-4, NUM-1
@@ -3032,6 +3040,14 @@
 2	quadraginta	quadraginta	NUM	_	NumType=Card	3	nummod	_	_
 3	milites	miles	NOUN	_	_	4	nsubj	_	_
 4	ceciderunt	cado	VERB	_	_	0	root	_	_
+
+# sent_id = pre-04f
+# text = clam patrem abiit
+# regles = PRE-4, LA-5
+# note = clam « à l'insu de » qui régit l'accusatif : ADP case, même lemme que l'adverbe
+1	clam	clam	ADP	_	_	2	case	_	Proba=PRE-4:HDU,LA-5:L
+2	patrem	pater	NOUN	_	_	3	obl	_	_
+3	abiit	abeo	VERB	_	_	0	root	_	_
 
 # sent_id = pre-05a
 # text = usque ad mortem pugnauit

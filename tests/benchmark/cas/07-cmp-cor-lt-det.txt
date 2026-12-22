@@ -369,6 +369,12 @@ qui quis PRON 2 nsubj @DET-3:HDUL @LP-5:L
 uocat voco VERB 0 root
 ? ? PUNCT 2 punct
 
+§ det-03g DET-3 INT-1
+# note = qui adverbe « comment », interrogatif : ADV, lemme qui (homonyme 2), non quis
+qui qui ADV 2 advmod PronType=Int @DET-3:ULF
+potui possum VERB 0 root
+? ? PUNCT 2 punct
+
 § det-04 DET-4 NUM-1
 # note = unus : NUM, nummod
 unus unus NUM 2 nummod NumType=Card @DET-4:HDUF

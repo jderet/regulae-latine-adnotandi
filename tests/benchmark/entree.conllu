@@ -1616,6 +1616,12 @@
 2	uocat	_	_	_	_	_	_	_	_
 3	?	_	_	_	_	_	_	_	_
 
+# sent_id = det-03g
+# text = qui potui?
+1	qui	_	_	_	_	_	_	_	_
+2	potui	_	_	_	_	_	_	_	_
+3	?	_	_	_	_	_	_	_	_
+
 # sent_id = det-04
 # text = unus homo uenit
 1	unus	_	_	_	_	_	_	_	_
@@ -2325,6 +2331,12 @@
 2	quadraginta	_	_	_	_	_	_	_	_
 3	milites	_	_	_	_	_	_	_	_
 4	ceciderunt	_	_	_	_	_	_	_	_
+
+# sent_id = pre-04f
+# text = clam patrem abiit
+1	clam	_	_	_	_	_	_	_	_
+2	patrem	_	_	_	_	_	_	_	_
+3	abiit	_	_	_	_	_	_	_	_
 
 # sent_id = pre-05a
 # text = usque ad mortem pugnauit

@@ -29,13 +29,13 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Object complement](#object-complement) | 7 | 16 | 25 |
 | [Place and time](#place-and-time) | 7 | 30 | 33 |
 | [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 19 | 22 |
-| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 31 | 46 |
+| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 32 | 47 |
 | [Reported speech](#reported-speech) | 7 | 17 | 24 |
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
 | [Questions](#questions) | 10 | 31 | 48 |
 | [Negation](#negation) | 10 | 33 | 46 |
 | [Particles and connectives](#particles-and-connectives) | 7 | 21 | 32 |
-| [Prepositions](#prepositions) | 8 | 30 | 38 |
+| [Prepositions](#prepositions) | 8 | 31 | 39 |
 | [The noun phrase](#the-noun-phrase) | 8 | 24 | 29 |
 | [Vocatives and interjections](#vocatives-and-interjections) | 6 | 16 | 21 |
 | [Numbers](#numbers) | 7 | 16 | 23 |
@@ -53,7 +53,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Wishes, injunctions and the middle voice](#wishes-injunctions-and-the-middle-voice) | 7 | 16 | 20 |
 | [Word order, hyperbaton and tmesis](#word-order-hyperbaton-and-tmesis) | 6 | 12 | 15 |
 | [Lemmatisation · Adjectifs et participes](#lemmatisation-adjectifs-et-participes) | 8 | 18 | 20 |
-| [Lemmatisation · Adverbes](#lemmatisation-adverbes) | 7 | 21 | 25 |
+| [Lemmatisation · Adverbes](#lemmatisation-adverbes) | 7 | 22 | 26 |
 | [Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif](#lemmatisation-hors-lexique-mots-etrangers-abreviations-latin-tardif) | 8 | 17 | 19 |
 | [Lemmatisation · Graphie](#lemmatisation-graphie) | 10 | 28 | 35 |
 | [Lemmatisation · Homonymes](#lemmatisation-homonymes) | 6 | 13 | 13 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **792** | **1540** |
+| **Total** | **395** | **794** | **1543** |
 
-Sentences count the 787 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 789 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -2168,6 +2168,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-03d` *qui uocat?*
     - *qui* : head *uocat*, `nsubj`, `PRON`, lemma *quis*
     - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
+- `det-03g` *qui potui?*
+    - *qui* : `ADV`, lemma *qui*, features `PronType=Int`
+    - *qui adverbe « comment », interrogatif : ADV, lemme qui (homonyme 2), non quis*
 - `fix-01a` *quam ob rem abiit*
     - *quam* : `DET`
     - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod) ; quam, accordé à rem, reste DET (DET-3, FIX-1)*
@@ -2982,6 +2985,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `pre-04e` *ad quadraginta milites ceciderunt*
     - *ad* : head *quadraginta*, `advmod`, `ADV`
     - *ad devant un nombre : ADV advmod du nombre*
+- `pre-04f` *clam patrem abiit*
+    - *clam* : head *patrem*, `case`, `ADP`
+    - *clam « à l'insu de » qui régit l'accusatif : ADP case, même lemme que l'adverbe*
 - `gen-08b` *ante uenit*
     - *ante* : head *uenit*, `advmod:tmod`, `ADV`
     - *préposition ou adverbe selon l'emploi : ante sans régime est ADV*
@@ -4863,6 +4869,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `pre-04b` *post uenit*
     - *post* : lemma *post*
     - *post sans régime au sens de temps : ADV advmod:tmod, même lemme*
+- `pre-04f` *clam patrem abiit*
+    - *clam* : lemma *clam*
+    - *clam « à l'insu de » qui régit l'accusatif : ADP case, même lemme que l'adverbe*
 
 #### LA-6
 
@@ -6257,6 +6266,7 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `cir-04` *cum uenerit, tum loquar* | 4 *tum* | upos ADV → CCONJ | FOC-2 | ✓ |
 | `pre-04a` *ante lucem surrexit* | 1 *ante* | upos ADP → ADV | PRE-1 | ✓ |
 | `foc-01d` *tantum ualet* | 1 *tantum* | lemme tantum → tantus | DET-1 | ✓ |
+| `pre-04f` *clam patrem abiit* | 1 *clam* | upos ADP → ADV | PRE-1 | ✓ |
 | `ger-02b` *pacis petendae causa uenerunt* | 2 *petendae* | rel acl → amod | PTC-1 |  |
 | `ger-02a` *ad pacem petendam uenerunt* | 3 *petendam* | rel advcl → amod, tete 4 → 2; #2 *pacem* rel nsubj:pass → obl, tete 3 → 4; #1 *ad* rel mark → case, tete 3 → 2 | PTC-1 | ✓ |
 | `ger-02b` *pacis petendae causa uenerunt* | 2 *petendae* | rel acl → amod, tete 3 → 1; #1 *pacis* rel nsubj:pass → nmod, tete 2 → 3 | PTC-1 | ✓ |

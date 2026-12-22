@@ -241,6 +241,7 @@ det-03f	suum quisque defendit
 det-03b	quis homo uenit?
 det-03c	qui uir uenit?
 det-03d	qui uocat?
+det-03g	qui potui?
 det-04	unus homo uenit
 det-04b	uni tibi credo
 det-05	liber meus est
@@ -348,6 +349,7 @@ pre-04b	post uenit
 pre-04c	circa errant
 pre-04d	multis post annis rediit
 pre-04e	ad quadraginta milites ceciderunt
+pre-04f	clam patrem abiit
 pre-05a	usque ad mortem pugnauit
 pre-05b	usque Romam uenit
 pre-06	de repente uenit

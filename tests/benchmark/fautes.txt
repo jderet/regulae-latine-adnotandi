@@ -56,6 +56,7 @@ cir-04 4 upos=CCONJ                    -> FOC-2 conv
 // Réparations bornées : préposition-adverbe qui régit (PRE-4), neutre adverbial sous l'adjectif (LA-3), adjectif verbal en amod laissé à l'annotateur (GER-2)
 pre-04a 1 upos=ADV                     -> PRE-1 conv
 foc-01d 1 lemme=tantus                 -> DET-1 conv
+pre-04f 1 upos=ADV                     -> PRE-1 conv
 ger-02b 2 rel=amod                     -> PTC-1
 // GER-2 : l'adjectif verbal en amod du nom, comme dans d'autres treebanks ; le convertisseur refait le groupe
 ger-02a 3 rel=amod,tete=2 2 rel=obl,tete=4 1 rel=case,tete=2   -> PTC-1 conv

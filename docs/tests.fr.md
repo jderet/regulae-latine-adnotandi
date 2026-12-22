@@ -27,13 +27,13 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
 | [Lieu et temps](#lieu-et-temps) | 7 | 30 | 33 |
 | [Emplois des cas et des constructions](#emplois-des-cas-et-des-constructions) | 6 | 19 | 22 |
-| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 31 | 46 |
+| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 32 | 47 |
 | [Discours rapporté](#discours-rapporte) | 7 | 17 | 24 |
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
 | [Interrogation](#interrogation) | 10 | 31 | 48 |
 | [Négation](#negation) | 10 | 33 | 46 |
 | [Particules et connecteurs](#particules-et-connecteurs) | 7 | 21 | 32 |
-| [Prépositions](#prepositions) | 8 | 30 | 38 |
+| [Prépositions](#prepositions) | 8 | 31 | 39 |
 | [Groupe nominal](#groupe-nominal) | 8 | 24 | 29 |
 | [Vocatif et interjections](#vocatif-et-interjections) | 6 | 16 | 21 |
 | [Nombres](#nombres) | 7 | 16 | 23 |
@@ -51,7 +51,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Souhaits, injonctions et voix moyenne](#souhaits-injonctions-et-voix-moyenne) | 7 | 16 | 20 |
 | [Ordre des mots, hyperbate et tmèse](#ordre-des-mots-hyperbate-et-tmese) | 6 | 12 | 15 |
 | [Lemmatisation · Adjectifs et participes](#lemmatisation-adjectifs-et-participes) | 8 | 18 | 20 |
-| [Lemmatisation · Adverbes](#lemmatisation-adverbes) | 7 | 21 | 25 |
+| [Lemmatisation · Adverbes](#lemmatisation-adverbes) | 7 | 22 | 26 |
 | [Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif](#lemmatisation-hors-lexique-mots-etrangers-abreviations-latin-tardif) | 8 | 17 | 19 |
 | [Lemmatisation · Graphie](#lemmatisation-graphie) | 10 | 28 | 35 |
 | [Lemmatisation · Homonymes](#lemmatisation-homonymes) | 6 | 13 | 13 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **792** | **1540** |
+| **Total** | **395** | **794** | **1543** |
 
-Les phrases comptent les 787 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 789 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -2166,6 +2166,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `det-03d` *qui uocat?*
     - *qui* : tête *uocat*, `nsubj`, `PRON`, lemme *quis*
     - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
+- `det-03g` *qui potui?*
+    - *qui* : `ADV`, lemme *qui*, traits `PronType=Int`
+    - *qui adverbe « comment », interrogatif : ADV, lemme qui (homonyme 2), non quis*
 - `fix-01a` *quam ob rem abiit*
     - *quam* : `DET`
     - *quam ob rem : expression figée, tête quam avec la relation du mot unique (advmod) ; quam, accordé à rem, reste DET (DET-3, FIX-1)*
@@ -2980,6 +2983,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `pre-04e` *ad quadraginta milites ceciderunt*
     - *ad* : tête *quadraginta*, `advmod`, `ADV`
     - *ad devant un nombre : ADV advmod du nombre*
+- `pre-04f` *clam patrem abiit*
+    - *clam* : tête *patrem*, `case`, `ADP`
+    - *clam « à l'insu de » qui régit l'accusatif : ADP case, même lemme que l'adverbe*
 - `gen-08b` *ante uenit*
     - *ante* : tête *uenit*, `advmod:tmod`, `ADV`
     - *préposition ou adverbe selon l'emploi : ante sans régime est ADV*
@@ -4861,6 +4867,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `pre-04b` *post uenit*
     - *post* : lemme *post*
     - *post sans régime au sens de temps : ADV advmod:tmod, même lemme*
+- `pre-04f` *clam patrem abiit*
+    - *clam* : lemme *clam*
+    - *clam « à l'insu de » qui régit l'accusatif : ADP case, même lemme que l'adverbe*
 
 #### LA-6
 
@@ -6255,6 +6264,7 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `cir-04` *cum uenerit, tum loquar* | 4 *tum* | upos ADV → CCONJ | FOC-2 | ✓ |
 | `pre-04a` *ante lucem surrexit* | 1 *ante* | upos ADP → ADV | PRE-1 | ✓ |
 | `foc-01d` *tantum ualet* | 1 *tantum* | lemme tantum → tantus | DET-1 | ✓ |
+| `pre-04f` *clam patrem abiit* | 1 *clam* | upos ADP → ADV | PRE-1 | ✓ |
 | `ger-02b` *pacis petendae causa uenerunt* | 2 *petendae* | rel acl → amod | PTC-1 |  |
 | `ger-02a` *ad pacem petendam uenerunt* | 3 *petendam* | rel advcl → amod, tete 4 → 2; #2 *pacem* rel nsubj:pass → obl, tete 3 → 4; #1 *ad* rel mark → case, tete 3 → 2 | PTC-1 | ✓ |
 | `ger-02b` *pacis petendae causa uenerunt* | 2 *petendae* | rel acl → amod, tete 3 → 1; #1 *pacis* rel nsubj:pass → nmod, tete 2 → 3 | PTC-1 | ✓ |

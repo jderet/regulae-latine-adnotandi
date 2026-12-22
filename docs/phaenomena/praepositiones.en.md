@@ -22,7 +22,7 @@
 
     In *mea causa* and *tua gratia*, the possessive is `det` ([POS-2](possessiuus.md#rule)). *ergo* (+ genitive, "because of") is `ADP` `case` (`AdpType=Post`).
 
-    **PRE-4.** The same word can be a preposition or an adverb: *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*. Use decides. If it governs a case form, it is `ADP` `case`. Otherwise it is `ADV`, with the adverb relations:
+    **PRE-4.** The same word can be a preposition or an adverb: *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*, *clam*, *palam*. Use decides. If it governs a case form, it is `ADP` `case`. Otherwise it is `ADV`, with the adverb relations:
 
     - `advmod:tmod` in the sense of time (*paulo ante*, *post* "afterwards");
     - `advmod:lmod` in the sense of place (*circa*, *supra*, *infra*, *prope* "nearby");
@@ -50,7 +50,7 @@
 
 - Pinkster (I, § 12.23) defines the prepositional phrase as a unit neither of whose two elements can be omitted. `case` captures this, making the noun the head.
 - He uses "preposition" for prepositions, postpositions, and words that can occupy either position.
-- Many prepositions have an adverb homonym (§ 12.24). His criterion is use with or without a case form, hence PRE-4. *ad* and *circa* "about" before a number are degree adverbs.
+- Many prepositions have an adverb homonym (§ 12.24). *clam* "without the knowledge of" and *palam* "in the presence of" are among them (§ 3.23), hence their place in PRE-4, as in [LA-5](../lemmatisatio/aduerbia.md#regles). His criterion is use with or without a case form, hence PRE-4. *ad* and *circa* "about" before a number are degree adverbs.
 - Two prepositions can govern the same noun (*ante et post brumam*, § 12.23), hence PRE-8.
 - *causa* and *gratia* (§ 12.24, § 12.27) are grammaticalised ablatives, in which the genitive is explained as a noun's complement. They keep the agreement of the possessive, which is the basis of PRE-3.
 - *ergo* + genitive is the only true preposition with the genitive (§ 12.27).
