@@ -9,7 +9,11 @@
 
     **SV-2.** Si le verbe absent est un verbe plein, la règle d'ellipse s'applique (ELL-1). Il peut avoir été écrit dans un membre voisin, ou n'être que suggéré par le sens : *Petrus autem ad eam* (« alla »).
 
-    **SV-3.** Une proposition sans verbe qui ne contient qu'un seul syntagme est la racine de sa phrase, avec ses dépendants. C'est le cas d'un titre, d'une adresse, d'une date ou d'une exclamation (*o tempora*).
+    **SV-3.** Une proposition sans verbe qui ne contient qu'un seul syntagme est la racine de sa phrase, avec ses dépendants. C'est le cas d'un titre, d'une adresse, d'une date, d'un nom écrit seul (enseigne, légende d'une image) ou d'une exclamation (*o tempora*), à quelque cas que soit le nom.
+
+    **SV-4.** Réponse d'un seul mot. Un adverbe ou une particule qui répond à une question ou à un ordre (*ita*, *etiam*, *sane*, *minime*, *non*, *immo*) est la racine de sa phrase et garde sa catégorie. Il en va de même du verbe repris (*Venit ? — Venit.*). Si la réponse contient d'autres restes de la proposition, [ELL-1](ellipsis.md#regle) désigne la tête (*non ego* : [NEG-7](negatio.md#regle)). Suivi d'une proposition complète (*Minime, nam abiit* ; *Ita, uenit*), le mot de réponse est `parataxis` du prédicat si une ponctuation l'en sépare, sinon il a sa relation ordinaire. *immo* suivi d'une proposition reste `advmod` ([PAR-4](particulae.md#regle)), avec ou sans virgule.
+
+    **SV-5.** Formules de lettre. L'adresse *Cicero Attico salutem* (*s.*, *sal.*, *s. d.*) est une phrase dont le verbe manque : *Cicero* est la racine ([ELL-1](ellipsis.md#regle)), *Attico* et *salutem* en dépendent en `orphan`. Si *dicit* (*d.*) est écrit, il est la tête : *Cicero* `nsubj`, *Attico* `obl:arg`, *salutem* `obj`. *Vale* est la racine de sa phrase ([VOC-6](uocatiuus.md#regle)). Le lieu et la date (*Datum Kalendis Maiis Brundisio*) sont une phrase, dont le participe est la racine ; sans participe, [ELL-1](ellipsis.md#regle).
 
 **Tests.**
 
@@ -17,6 +21,8 @@
 2. Quel mot est le prédicat : on remet *est* et on applique [COP-1](copula.md#regle). Le sujet est le nominatif qui désigne ce dont on parle. Si un adjectif et un nom s'accordent (*rari excursus*), l'adjectif est le prédicat. Entre deux noms, le sujet est celui qui est défini (nom propre, pronom, nom accompagné d'un déterminant) ; à défaut, le premier des deux est le prédicat.
 
 **Fondements.** Pinkster (I, § 4.96) décrit les phrases nominales comme des propositions copulatives où la forme de *sum* n'est pas exprimée. UD n'ajoute pas de nœud pour une copule absente, puisque la copule n'a pas de dépendants. CIRCSE applique ce principe à toutes les formes de prédicat, chez Tacite comme chez Sénèque.
+
+SV-3 suit aussi I, § 12.17 (nominatifs isolés : titres, enseignes, légendes) et 6.35 (exclamations). SV-4 suit I, § 6.37, sur les formes de réponse. SV-5 suit II, § 24.50, sur l'ouverture et la clôture des lettres.
 
 **Par rapport à adnotationes-latinae.** La norme est la même (décision 68).
 

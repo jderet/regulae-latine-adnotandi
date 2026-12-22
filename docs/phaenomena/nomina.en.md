@@ -27,7 +27,7 @@ UD attaches the parts of a proper name with no internal structure as `flat:name`
     **NP-6.** Dates:
 
     - *Kalendis Ianuariis*, *Idibus Martiis*: the day noun is `obl:tmod` of the verb, and the month name, an adjective, is its `amod`;
-    - *ante diem tertium Kalendas Apriles* (*a. d. III Kal. Apr.*): *diem* is `obl:tmod` of the verb, *ante* is its `case`, *tertium* (or *III*) its `amod` ([NUM-5](numeri.md#rule)), *Kalendas* its `nmod`, and *Apriles* `amod` of *Kalendas*;
+    - *ante diem tertium Kalendas Apriles* (*a. d. III Kal. Apr.*): *diem* is `obl:tmod` of the verb, *ante* is its `case`, *tertium* (or *III*) its `amod` ([NUM-5](numeri.md#rule)), *Kalendas* its `nmod`, and *Apriles* `amod` of *Kalendas*. The date can itself be governed by another preposition (*in ante diem V Kalendas Nouembris*, *ex ante diem*): this one is also `case` of *diem*, and *ante* stays `case`;
     - *pridie Kalendas Ianuarias*, *postridie Idus*: *pridie* is an adverb, `ADV` `advmod:tmod` of the verb ([LT-3](loca-tempora.md#rule)), and the day noun it governs is its `obl`;
     - a consular date (*M. Messala M. Pisone consulibus*) is an ablative absolute ([ABS-1](ablativus-absolutus.md#rule)): *consulibus* is the `advcl:abs` head, and the consuls' names are its `nsubj`, coordinated with each other.
 
@@ -43,6 +43,7 @@ UD attaches the parts of a proper name with no internal structure as `flat:name`
 - In *pridie Kalendas Ianuarias* he takes *pridie* as an adverb governing a noun phrase, not a preposition, since it is normally used without a case form; he finds the accusative *Kalendas* hard to explain, there as in *ante diem tertium Kalendas* (I, § 12.24).
 - UD provides `flat:name` for multiword person names, headed on the left, and ordinary syntactic analysis for names with internal structure. It provides `Abbr=Yes` for abbreviations, whose written form is kept.
 - The treebanks that annotate the most compound names use `flat:name`: PROIEL 452 same-case cases out of 480, Perseus 17 out of 17.
+- The date governed by a second preposition is described in II, § 23.6 (Cic. *Catil.* 1.7), and I, § 10.29.
 
 **Compared with adnotationes-latinae.** That standard covers neither compound names nor abbreviations. This page does not depart from it.
 

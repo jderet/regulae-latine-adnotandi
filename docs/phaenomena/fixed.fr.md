@@ -17,12 +17,12 @@ La présente fiche donne le critère et la liste fermée.
     **FIX-2.** Liste fermée des expressions `fixed` :
 
     - adverbes relatifs ou interrogatifs écrits en plusieurs mots : *quam ob rem*, *qua re*, *qua propter*, *quo modo*, *quem ad modum*, avec la relation du mot unique correspondant (*quare* `advmod`, *quemadmodum* `mark` selon [COR-1](correlatiuae.md#regle)) ;
-    - adverbes et connecteurs : *nihilo minus*, *nihilo setius*, *id est*, *hoc est* « c'est-à-dire » ([PAR-5](particulae.md#regle)), *ut puta*, *uerbi gratia*, *exempli gratia*, *exempli causa* « par exemple », *usque quaque*, *ad usque* ([PRE-5](praepositiones.md#regle)), *mirum quam*, *mirum quantum*, *sane quam*, *admodum quam* « extrêmement » ([CMP-7](comparatio.md#regle)) ;
+    - adverbes et connecteurs : *nihilo minus*, *nihilo setius*, *id est*, *hoc est* « c'est-à-dire » ([PAR-5](particulae.md#regle)), *ut puta*, *uerbi gratia*, *exempli gratia*, *exempli causa* « par exemple », *usque quaque*, *ad usque* ([PRE-5](praepositiones.md#regle)), *mirum quam*, *mirum quantum*, *nimium quantum*, *incredibile quantum*, *immane quantum*, *sane quam*, *admodum quam*, *nimis quam*, *mire quam* « extrêmement » ([CMP-7](comparatio.md#regle)) ;
     - jurons écrits en deux mots : *me hercule*, *me hercle*, *me dius fidius* (relation `discourse`, [VOC-3](uocatiuus.md#regle)) ;
     - subordonnants composés écrits en plusieurs mots : *simul ac*, *simul atque*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi* ([CIR-5](circumstantiales.md#regle)) ;
     - *ne quidem* écrit en contact ([NEG-4](negatio.md#regle)) ;
     - *nescio quis* et ses variantes employés comme indéfinis ([INT-7](interrogatio.md#regle)) ;
-    - doubles prépositions du latin tardif (*de inter*, *de sub*, *de post*, *in ante*) : la première préposition est la tête et `case` du nom, la seconde est `fixed` ;
+    - doubles prépositions du latin tardif (*de inter*, *de sub*, *de post*, *in ante*) : la première préposition est la tête et `case` du nom, la seconde est `fixed`. *in ante diem* dans une date n'en est pas une ([NP-6](nomina.md#regle)) ;
     - *-cumque*, *-libet* et *-uis* séparés de leur pronom ou adverbe (*quae me cumque*) : [ORD-5](ordo.md#regle).
 
     **FIX-3.** Ne sont pas `fixed` les suites dont un élément fléchit ou se laisse modifier (sauf *nescio quis*, FIX-1). Elles reçoivent leur analyse ordinaire :
@@ -33,6 +33,7 @@ La présente fiche donne le critère et la liste fermée.
     - *usque ad*, *usque in* : [PRE-5](praepositiones.md#regle) ;
     - *una cum* « avec » : *una* est `ADV` `advmod` du nom régi par *cum* ;
     - *non nulli*, *non numquam* écrits séparément : *non* est `advmod:neg` ([NEG-8](negatio.md#regle)) ;
+    - *magno opere*, *tanto opere*, *quanto opere*, *summo opere*, *maximo opere* en deux mots, qu'un autre mot peut séparer (*magno se opere*) : *opere* est `NOUN` `obl`, l'adjectif `amod` ou `det` (*magnopere* en un mot est `ADV` `advmod`) ;
     - *sicut et*, *siue et*, *simul et*, *necnon et* : *et* « aussi » est `ADV` `advmod:emph` du mot qui suit.
 
     **FIX-4.** *quod* devant *si*, *nisi*, *ubi*, *cum*, *ut* ou *utinam* en tête de phrase (*quod si…*, *quod ubi…*) est un connecteur. Il est `PART` (lemme *quod*) et dépend en `discourse` du prédicat principal ([PAR-3](particulae.md#regle)). Ce n'est ni un pronom ni un subordonnant, et il ne forme pas d'expression figée avec *si*.
@@ -51,6 +52,8 @@ La présente fiche donne le critère et la liste fermée.
 **Fondements.** Pinkster refuse de décrire *nescio quis* comme une question indirecte : c'est une expression indéfinie, souvent imprimée en un mot, qui n'agit pas sur le mode (I, § 7.135), d'où l'exception de FIX-1. Il traite *quam ob rem* comme un adverbe relatif de cause, au même titre que *quare* et *cur* (II, § 18.39), d'où la première ligne de FIX-2 et le test 2. Les subordonnants composés en deux mots (*postea quam*, *simul ac*) sont décrits avec leur forme en un mot (§ 16.7–16.18). Les combinaisons nom + génitif ou nom + adjectif plus ou moins figées (*res publica*, *pater familias*) restent des groupes nominaux dont l'ordre et la flexion sont réguliers (§ 23.79 et tableau 23.11), d'où FIX-3. *quod* devant *si* ou *ubi* est un connecteur, issu du relatif de liaison : il ne peut pas se combiner avec *nam* ou *igitur* (§ 24.22), d'où FIX-4.
 
 UD réserve `fixed` aux expressions grammaticalisées, à la tête toujours en premier et sans dépendant interne. La norme adnotationes-latinae cite *quam ob rem* et *ne quidem*.
+
+*magno opere* est donné comme groupe séparable au § 10.67 (I).
 
 **Par rapport à adnotationes-latinae.** La norme donne *quam ob rem* et *ne quidem* comme exemples de `fixed`. La présente fiche dresse la liste complète sans s'en écarter.
 

@@ -17,15 +17,17 @@
     - `advmod:lmod` au sens de lieu (*circa*, *supra*, *infra*, *prope* « auprès ») ;
     - `advmod` dans les autres cas (*contra* « en retour », *iuxta* « de même »).
 
-    *multis post annis* et *paucis ante diebus* : l'ablatif de mesure dépend de l'adverbe *post* / *ante* en `obl`, et l'adverbe est `advmod:tmod` du verbe. *ad* et *circiter* devant un nombre (*ad quadraginta*, *occisis ad hominum milibus quattuor*) sont des adverbes de degré : `ADV` `advmod` du nombre. Il en va de même pour *plus*, *amplius* et *minus* devant un nombre sans *quam* (*cum equis plus quingentis*) : ils ne régissent pas de cas, et le nombre garde celui de sa fonction.
+    *multis post annis* et *paucis ante diebus* : l'ablatif de mesure dépend de l'adverbe *post* / *ante* en `obl`, et l'adverbe est `advmod:tmod` du verbe. *ad* et *circiter* devant un nombre (*ad quadraginta*, *occisis ad hominum milibus quattuor*) sont des adverbes de degré : `ADV` `advmod` du nombre. Il en va de même pour *plus*, *amplius*, *minus*, *longius* et *propius* devant un nombre sans *quam* (*cum equis plus quingentis*) : ils ne régissent pas de cas, et le nombre garde celui de sa fonction.
 
-    **PRE-5.** *usque* devant une préposition (*usque ad mortem*, *usque in finem*) est `ADV` `advmod` du nom régi par cette préposition. Devant un nom sans préposition (*usque Romam*), il relève de PRE-4 et il est `ADP` `case`. *usque quaque*, *usquequo*, *adusque* : voir la fiche des expressions figées.
+    **PRE-5.** *usque* ou *inde* devant une préposition (*usque ad mortem*, *usque in finem*, *inde a principio*) est `ADV` `advmod` du nom régi par cette préposition. Devant un nom sans préposition (*usque Romam*, et en latin tardif *inde* + ablatif), il relève de PRE-4 et il est `ADP` `case`. *usque quaque*, *usquequo*, *adusque* : voir la fiche des expressions figées.
 
     **PRE-6.** Une préposition devant un adverbe (*ex inde*, *de repente*, *a foris*, *in perpetuum*, *de improuiso*) dépend de ce mot en `case`. Le mot garde sa catégorie, et le groupe prend la relation du mot (`advmod`, `advmod:lmod`, `obl` pour un adjectif substantivé). Les adverbes écrits en un mot (*abhinc*, *deinde*, *interea*, *postea*, *quamobrem*) ne sont pas découpés.
 
     **PRE-7.** Une préposition qui régit un infinitif ou une proposition (*inter ualere et aegrotare*, *praeter quod*, *pro eo quod*) dépend de l'infinitif ou du pronom en `case`. Le groupe est `obl`, ou `advcl` si la tête est un verbe fini. Une préposition suivie de *quam* (*antequam*, *postquam*, *priusquam*) est un subordonnant composé ([CIR-5](circumstantiales.md#regle)), même écrit en deux mots. *post* devant un participe de date (*post traditam*) reste une préposition : `ADP` `case` du participe, et non `mark`.
 
     **PRE-8.** Deux prépositions coordonnées qui régissent un seul nom (*ante et post brumam*) : la première est `case` du nom, la seconde est `conj` de la première, et la conjonction est `cc` de la seconde. Une préposition non répétée devant des noms coordonnés (*in urbe et agris*) ne dépend que du premier conjoint ([CO-4](coordinatio.md#regle)).
+
+    **PRE-9.** Mesure auprès d'un groupe prépositionnel (*milibus duobus ultra eum*, *citra Veliam milia passuum III*, *paucis diebus ante Kalendas*) : elle dit la distance entre la chose et le repère. Elle dépend en `obl` du nom que régit la préposition, qui ne peut pas avoir de dépendant propre. Avec *ante* et *post* adverbes, elle dépend de l'adverbe (PRE-4).
 
 **Tests.**
 
@@ -36,6 +38,8 @@
 **Fondements.** Pinkster (I, § 12.23) définit le groupe prépositionnel comme une unité dont aucun des deux éléments ne peut être omis. C'est ce que rend `case`, qui fait du nom la tête. Il emploie « préposition » pour les prépositions, les postpositions et les mots qui peuvent occuper les deux places. Il montre aussi que beaucoup de prépositions ont un homonyme adverbe (§ 12.24). *clam* « à l'insu de » et *palam* « en présence de » en sont (§ 3.23), d'où leur place dans PRE-4, comme dans [LA-5](../lemmatisatio/aduerbia.md#regles). Le critère qu'il retient est l'emploi avec ou sans forme casuelle, d'où PRE-4. *ad* et *circa* « environ » devant un nombre y sont des adverbes de degré. Deux prépositions peuvent régir un même nom (*ante et post brumam*, § 12.23), d'où PRE-8. *causa* et *gratia* (§ 12.24, § 12.27) sont des ablatifs grammaticalisés, où le génitif s'explique comme le complément d'un nom. Ils gardent l'accord du possessif, ce qui fonde PRE-3. *ergo* + génitif est la seule vraie préposition à génitif (§ 12.27). Dans *On Latin Adverbs* (1972, § 9.1), Pinkster fait de la rection d'un cas le seul critère qui sépare la préposition de l'adverbe. *ad* « environ » (*occisis ad hominum milibus quattuor*, où l'ablatif est celui de l'ablatif absolu), *praeter*, *prope* et *iuxta* sont donc des adverbes quand ils ne régissent rien. *plus* dans *cum equis plus quingentis* est aussi un adverbe, comparable à *fere* (n. 6).
 
 UD rattache les prépositions et postpositions en `case` à la tête du groupe nominal. Le trait `AdpType` distingue `Prep` et `Post`. La norme [adnotationes-latinae](../normes/adnotationes.md) donne `AdpType=Prep` et découpe les mots multi-tokens.
+
+*usque* et *inde* devant une préposition sont décrits en I, § 10.35 (*inde a principio*, Pl. *Bac.* 1006). PRE-9 suit I, § 10.3 (appendice) : l'étendue précise un complément qui indique une position relative.
 
 **Par rapport à adnotationes-latinae.** La présente fiche reprend la norme (`case`, `AdpType`, mots multi-tokens) et en précise les cas limites (PRE-3 à PRE-8). Elle ne s'en écarte pas.
 

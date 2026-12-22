@@ -32,6 +32,14 @@
     - a `DET` standing alone takes the relation of its function: `nsubj`, `obj`, `obl`, `nmod`…;
     - a predicative `DET` heads the clause ([COP-1](copula.md#rule)), even when it agrees with the subject (*haec res mea est*: *mea* is the head, *res* `nsubj`).
 
+    **DET-6.** Several determiners or pronouns together. With a noun, each depends on the noun (*hi omnes milites*, *quinto quoque anno*, *unum aliquod uerbum*). Without a noun, the head is the first one present in the following order, and the others depend on it (`det`, *unus* `nummod`, an adjective `amod`):
+
+    1. a personal pronoun (*ego ipse*, *nos omnes*);
+    2. a substantivized adjective (*optimus quisque*, *omnes boni*);
+    3. a `PRON` of DET-2 or DET-3 (*nemo quisquam*, *unus quisque*, *quid aliud*, *alius quis*);
+    4. a demonstrative (*hi omnes*, *ille alter*);
+    5. at equal rank, the first one written.
+
 **Tests.** *qui* or *quis*, for a pronoun or determiner: ask whether the word asks a question (or introduces the indefinite after *si*), or refers back to an antecedent. In the first case the lemma is *quis*, whatever the form (*qui uir?* ⇒ *quis*); in the second, *qui* (*qua de causa* as a connecting relative ⇒ *qui*). For a lemma missing from the lists, follow the category of the Vocabularium ([GEN-8](principia.md#rule)): *similis*, *magnus*, *quotus*, *aliquantus* are `ADJ`. The pronouns *istic* and *illic* are not separate lemmas: they are forms of *iste* and *ille* ([LP-4](../lemmatisatio/pronomina.md)), hence `DET`.
 
 **Grounds.**
@@ -50,6 +58,7 @@
 - For Pinkster, *ambo* is not a proper numeral: it expresses the totality of *duo* and is used as a determiner or a secondary predicate (I, § 11.35). It therefore joins *uterque* in the list of DET-1, as in CIRCSE, Perseus, ITTB, LLCT and UDante (PROIEL: `ADJ`). *alteruter*, *uterlibet* and *utervis* are used like *uter*, as determiners and pronouns (§ 11.116).
 - *aliquot* and *complures* are quantifiers for him, listed with *cuncti*, *nonnulli*, *omnes* and *plerique* (I, § 9.24); *aliquot* is the opposite of *nullus* and *nemo* (§ 11.27). They therefore follow *nonnullus*, not the Vocabularium's `NUM` and `ADJ`.
 - *quicumque* and *quisquis* are indefinite relative "pronouns and determiners" (II, § 18.31–18.33). The relatives of quality, quantity and number (*qualis*, *quantus*, *quot*) and the corresponding indefinites all have both uses (II, § 18.35), hence *qualiscumque*, *quantuscumque* and *quotquot* in DET-1.
+- DET-6 follows I, § 11.25–11.36 (combined determiners, *optimus quisque*, *unus quisque*), and § 8.33 (*nemo quisquam*).
 
 **Compared with adnotationes-latinae.** The rule is the same (decisions 16 and 17). *unus* is `NUM`, as in that standard, which lists it among the cardinals. For the lemma, DET-3 follows that standard, which asks for "*quid*, *quis* interrogative → *quis*; relative → *qui*", as does CIRCSE (71 interrogative determiners lemmatised *quis*). For the category, it departs from it: the standard tags *qui*, *quis* and *aliquis* `PRON` in every case, DET-3 makes them `DET` when they agree with a noun. This departure was validated for *qui* on 11 December 2026, then extended to *quis* and *aliquis* on 12 December 2026. **Departure validated** (15 December 2026): *quidam*, *quisque*, *unusquisque*, *quilibet* and *quiuis* move from DET-1 to DET-3. They are `PRON` standing alone and `DET` when attributive, whereas that standard tags them `DET` in every case (decision 105 for *quidam*). Otherwise the DET-1 list takes over that standard's list, which already tags *quicumque* `DET`; it adds *uter* "which of the two", which the standard does not name, on the model of *uterque* and *neuter*. This addition was validated on 13 December 2026. Drawn from Pinkster on 22 December 2026: *quisquam*, *quisquis* and *nemo* move from `PRON` in every case to DET-3, and *aliquot* and *complures* join DET-1.
 

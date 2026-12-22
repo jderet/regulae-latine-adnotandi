@@ -27,6 +27,10 @@
 
     **COR-9.** *quasi*, *tamquam* or *uelut* meaning "so to speak" or "about", with no comparison that can be reconstructed (*quasi quidam*, *quasi decem*), are `ADV` `advmod` of the word they modify.
 
+    **COR-10.** Proportion with a superlative or a comparative. *ut quisque… ita* (*ut quisque est optimus, ita minime…*), *quam… tam* (*quam maxime… tam maxime*, *quam magis… tam magis*): the clause in *ut* or *quam* is `advcl:cmp` of the main predicate, as in COR-7, and its introducer is `mark`. *ita* and *tam* are `advmod` of the main predicate, or of the word they grade. *quisque* keeps its function in the first clause.
+
+    **COR-11.** Limiting or explanatory *ut*. With a noun or phrase (*acuti homines, ut Siculi*, *multae, ut in homine Romano, litterae*, "for a Roman"), it follows COR-2: `advcl:cmp` of the qualified word. With a verb (*Clodius, ut erat furiosus*, *ut fit*), the clause is `advcl:cmp` of the predicate it explains. A noun with *ut* "in the capacity of" agreeing with a noun of the clause (*ut consul*) depends on the verb.
+
 **Tests.**
 
 1. Comparison of degree or of manner? If there is a graded word (*tam fortis*, *aeque*, *magis*) or a comparative, it is comparison of degree: the second term depends on that word (COR-4, [CMP-5](comparatio.md#rule)). Otherwise it is manner: the second term depends on the predicate (COR-1, COR-3).
@@ -40,6 +44,7 @@
 - Consecutive clauses are distinct satellites (§ 16.54). Hence COR-8.
 - UD Latin defines `advcl:cmp` for comparative clauses. Four treebanks out of six (CIRCSE, Perseus, LLCT, UDante) mostly use `advcl:cmp` under *sicut*; UDante does so 113 times.
 - The adnotationes-latinae standard explicitly lists *qualis* clauses as `advcl:cmp`. Hence COR-6.
+- COR-10 follows II, § 20.29–20.30. COR-11 follows II, § 16.35 and 20.25–20.26, and § 21.17 for *ut* before a secondary predicate.
 
 **Compared with adnotationes-latinae.** That standard gives `advcl:cmp` to comparatives with *ut*, *sicut*, *quam*, *tamquam* and *qualis*, and `advcl` to consecutives with *tam… ut*. This page keeps those choices and does not depart from it. It settles the attachment, verbless comparatives and coordinating *tam… quam*.
 

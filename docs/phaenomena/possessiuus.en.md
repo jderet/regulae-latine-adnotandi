@@ -13,6 +13,8 @@
 
     **POS-4.** A possessive standing alone (*suos*, *meis*: "his people", "my people") keeps its lemma (*suus*, *meus*) and its category (`DET`). It takes the relation of its function.
 
+    **POS-5.** Genitive in apposition to a possessive (*tuum, hominis simplicis, pectus*, *mea unius opera*, *nostra omnium patria*): the possessive is worth the genitive of the personal pronoun. The genitive noun, adjective or numeral that specifies its referent is `appos` of the possessive, not `nmod` of the noun. A reflexive dative reinforcing the possessive (*suo sibi gladio*) is `obl` of the verb.
+
 **Tests.** Look at agreement. If the genitive agrees with the noun in case, gender and number, apply POS-3. Otherwise, apply POS-1. In *eius modi* both words are genitive and agree, so POS-3 applies.
 
 **Grounds.**
@@ -20,6 +22,7 @@
 - Pinkster (I, § 3.8) separates possessive adjectives, which agree, from pronouns and determiners. The genitive *eius* is not a possessive but the genitive of a pronoun. It works as a genitive complement of the noun, without agreement.
 - For UD, a genitive nominal that complements a noun is `nmod`. `det` implies a relation of determination, which Latin signals by agreement.
 - CIRCSE (14 of 17), Perseus (79 of 79), ITTB (99 %) and UDante (91 %) all use `nmod`. PROIEL makes *eius* `det`; this is an effect of converting its `atr`.
+- POS-5 follows I, § 11.29 and 11.84 (*tuum, hominis simplicis, pectus*, Cic. *Phil.* 2.111), and § 11.30 for *suus sibi*.
 
 **Compared with adnotationes-latinae.** The norm fixed the category (`DET`) but not the relation. POS-1 chooses `nmod`, as CIRCSE does. POS-4 follows decision 101.
 

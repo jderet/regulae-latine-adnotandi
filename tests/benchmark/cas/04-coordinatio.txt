@@ -11,7 +11,7 @@ uenerunt venio VERB 0 root
 pugnant pugno VERB 0 root
 magno magnus ADJ 4 amod
 ~que que CCONJ 5 cc @CO-2:HDU @CO-3:SL @LEM-6:SL
-animo animus NOUN 5 obl
+animo animus NOUN 5 advcl:pred @PRD-6
 uincunt vinco VERB 1 conj @CO-1
 
 § co-02b CO-2 CO-3

@@ -13,7 +13,7 @@
 
     **ELL-4.** If the missing verb is *sum*, the verbless-clause rule applies ([SV-1](sine-verbo.md#rule)), not ELL-1.
 
-    **ELL-5.** Genitive of a god's name without a head noun (*ad Dianae*, *a Vestae*, "to the temple of"): *aedem* is not restored ([GEN-7](principia.md#rule)). The genitive heads the phrase and keeps `Case=Gen`. It takes the relation the missing noun would have (`obl:lmod` for a place, [LT-1](loca-tempora.md#rule)), and the preposition is its `case`.
+    **ELL-5.** Genitive of a god's name without a head noun (*ad Dianae*, *a Vestae*, "to the temple of") or of an owner (*in Quintiliorum*, "on the estate of"): *aedem* is not restored ([GEN-7](principia.md#rule)). The genitive heads the phrase and keeps `Case=Gen`. It takes the relation the missing noun would have (`obl:lmod` for a place, [LT-1](loca-tempora.md#rule)), and the preposition is its `case`.
 
 **Tests.** A word is a remnant only if it would depend on the missing verb. Direct speech is not a remnant: it is `parataxis` of the promoted remnant ([OR-1](oratio.md#rule)). A dependent of a remnant keeps its head: in *partem tributorum*, *tributorum* stays `nmod` of *partem*. A coordinating conjunction (`cc`) attaches to the promoted remnant of its member.
 

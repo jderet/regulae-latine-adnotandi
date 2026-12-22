@@ -13,7 +13,7 @@
 
     **SUP-2.** The supine in *-um* after a verb of motion, or a verb implying motion (*eo*, *uenio*, *mitto*, *proficiscor*, *uoco*, *do*), is `advcl` of that verb: it is a purpose clause. It is not `obj`, `obl:lmod`, `ccomp` or `xcomp`. Its complements depend on it (*rogatum auxilium*: *auxilium* is `obj` of *rogatum*).
 
-    **SUP-3.** The supine in *-u* that specifies an adjective or an evaluative expression (*facilis*, *difficilis*, *mirabilis*, *incredibilis*, *dignus*, *horribilis*, *optimus*, *fas*, *nefas*, *opus est*) is `advcl` of that adjective or predicate noun. It is neither `obl` nor `nmod`.
+    **SUP-3.** The supine in *-u* that specifies an adjective or an evaluative expression (*facilis*, *difficilis*, *mirabilis*, *incredibilis*, *dignus*, *horribilis*, *optimus*, *fas*, *nefas*, *opus est*) is `advcl` of that adjective or predicate noun. It is neither `obl` nor `nmod`. The phrase inserted as a comment (*mirabile dictu*) is `parataxis` ([EX-5](extra.md#rule)), with the supine as `advcl` of the adjective.
 
     **SUP-4.** Future passive infinitive (*urbem captum iri*, *se occisum iri*): *iri* is a `VERB` in the infinitive and heads the clause, taking the clause's relation (`ccomp` in an infinitive clause, [ACI-1](accusativus-cum-infinitivo.md#rule)). The supine depends on it as `advcl`, under SUP-2. The accusative noun (*urbem*) is the `obj` of the supine, not the subject of *iri*, which is impersonal. `aux` is not used: only *sum* is an auxiliary ([COP-3](copula.md#rule)).
 

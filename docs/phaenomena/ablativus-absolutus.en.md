@@ -5,7 +5,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **ABS-1.** The predicate of the ablative absolute heads the group. It depends on the predicate of the main clause as `advcl:abs`. The predicate may be a participle (*urbe capta*), a noun (*Caesare duce*, *me consule*) or an adjective (*Hannibale uiuo*).
+    **ABS-1.** The predicate of the ablative absolute heads the group. It depends on the predicate of the main clause as `advcl:abs`. The predicate may be a participle (*urbe capta*), a noun (*Caesare duce*, *me consule*) or an adjective (*Hannibale uiuo*). A noun for the subject's mind, body or clothing with a participle (*demisso capite discessit*) comes under [PRD-6](praedicatiuum.md#rule).
 
     **ABS-2.** The ablative noun is the subject of that predicate:
 
@@ -18,6 +18,8 @@
 
     **ABS-5.** A connective relative inside an ablative absolute (*quibus rebus cognitis*) keeps its subject function (`nsubj:pass` of *cognitis*). Its clause is the root of the sentence ([REL-4](relativa.md#rule)).
 
+    **ABS-6.** A subordinator inside the ablative absolute (*quasi re bene gesta*, *nisi munitis castris*, *quamuis repugnante populo*) is `mark` of the predicate, as before a finite verb, and the group stays `advcl:abs`, since this subtype depends on form ([GEN-6](principia.md#rule)). Before a participle or adjective agreeing with a noun of the main clause (*quamquam fessus*, *quasi praeteriens*) there is no ablative absolute: [CIR-6](circumstantiales.md#rule) or [COR-2](correlatiuae.md#rule).
+
 **Tests.** Ablative absolute or ablative complement? Apply ABS-1 if two conditions hold: the group can be removed without making the sentence ungrammatical, and the noun is not an argument of the main verb. In *urbe potitus*, *urbe* is the ablative object of *potior* (`obl:arg`). It is not an ablative absolute.
 
 **Grounds.**
@@ -28,6 +30,7 @@
     - absolutes in other cases (§ 16.95–16.97, § 16.118).
 - The noun is the subject of that clause, not a complement of the main verb (§ 16.90).
 - The subtype `advcl:abs` is used by CIRCSE, Perseus, ITTB, UDante and LLCT. PROIEL does not distinguish it. The standard follows the majority.
+- ABS-6 follows II, § 14.18 and 16.88–16.93: a subordinator specifies the relation of the ablative absolute to the main clause without changing the construction.
 
 **Compared with adnotationes-latinae.** The rule is the same. This page extends it to participles without a noun and to the other cases.
 

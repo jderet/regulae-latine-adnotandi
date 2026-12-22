@@ -25,16 +25,18 @@ Our rule [OBQ-2](obliqui.md#rule) excludes `iobj` in Latin. This page therefore 
 
     **DA-6.** It is not a double accusative when the second accusative is the object complement (*eum consulem creant*, *me miserum facis*). That falls under [OC-1](complementum-obiecti.md#rule) (`xcomp`), and both accusatives become nominatives in the passive.
 
-    **DA-7.** The accusative of respect, naming the body part or aspect concerned, is `obl` of the verb or adjective it specifies, even with a passive participle: *tremit artus*, *os umerosque deo similis*, *nuda pedem*. It is not an object.
+    **DA-7.** The accusative of respect, naming the body part or aspect concerned, is `obl` of the verb or adjective it specifies, even with a passive participle: *tremit artus*, *os umerosque deo similis*, *nuda pedem*. It is not an object. Of two accusatives naming a whole and its part (*Latagum occupat os*), the whole is `obj` and the part `obl`.
 
     **DA-8.** With a verb of dressing in the autocausative passive (*induor*, *exuor*, *cingor*, *accingor*, *amicior*), the accusative of the garment is `obj`: *indutus togam*, *galeam induitur*. The subject stays `nsubj:pass` ([MOD-5](modus.md#rule)).
 
     **DA-9.** A neuter accusative used as a manner or quantity adjunct ("adverbial accusative"):
 
     - if the Vocabularium has an adverb entry for the form (*multum*, *plurimum*, *paulum*, *nimium*, *tantum*, *facile*), it is that adverb, `ADV` `advmod` ([LA-2](../lemmatisatio/aduerbia.md#regles));
-    - otherwise the neuter keeps its category and lemma (`ADJ`, `DET`) and depends on the verb as `obl`, like adverbial *nihil* ([NEG-6](negatio.md#rule)): *dulce ridentem*, *acerba tuens*, *horrendum stridens*.
+    - otherwise the neuter keeps its category and lemma (`ADJ`, `DET`) and depends on the verb as `obl`, like adverbial *nihil* ([NEG-6](negatio.md#rule)): *dulce ridentem*, *acerba tuens*, *horrendum stridens*. A neuter pronoun with a verb that is complete without it is also `obl`: *quid rides?* "why are you laughing?", *id gaudeo*, *quid prodest?* "in what way?".
 
     A neuter that the verb requires stays `obj` (*pauca loquitur*) or `obl:arg` (DA-2).
+
+    **DA-10.** An object incorporated into the verb: *animum aduertere rem* "notice something", *ludos facere aliquem* "make fun of someone". Noun and verb together amount to a transitive verb. The object of the whole, which becomes the subject in the passive (*id animum aduersum est*), is `obj`; the incorporated noun is `obl:arg`, like the second accusative of DA-1. If the noun is the only accusative (*animum aduerte*, *ludos facere alicui*), it is `obj`.
 
 **Tests.**
 
@@ -49,6 +51,7 @@ Our rule [OBQ-2](obliqui.md#rule) excludes `iobj` in Latin. This page therefore 
 - Verbs whose two accusatives both become nominatives in the passive are a different type (§ 4.87). Hence DA-6.
 - UD allows only one `obj` per predicate and reserves `iobj` for a second bare object. Our rule OBQ-2 does not use `iobj` in Latin, so the third argument takes the relation of the other non-object arguments, `obl:arg` ([OBQ-1](obliqui.md#rule)).
 - Pinkster files the accusative of respect among respect adjuncts (I, § 10.92: *tremit artus*), including with a passive participle, whose status is "much disputed" (§ 5.7); hence DA-7. With verbs of dressing, by contrast, he speaks of an autocausative passive "governing an accusative object" (§ 5.20: *indutus*); hence DA-8. He treats neuter accusatives as manner adjuncts (§ 10.45, "inner objects" or "adverbial accusatives") or quantity adjuncts (§ 10.63: *multum*, *plurimum*); hence DA-9. The treebanks make *multum*, *plurimum* and *nimium* `ADV` `advmod` (PROIEL 31 times for *multum*).
+- DA-10 follows I, § 4.79 (object incorporation). Whole and part in the accusative are treated in § 10.92 (I; Verg. *Aen.* 10.698–699), the adverbial neuter pronoun in § 4.98 (appendix) and 10.89.
 
 **Compared with adnotationes-latinae.** That standard does not cover the double accusative, so this page does not depart from it. It departs from CIRCSE, which makes the person `iobj`, for consistency with OBQ-2.
 

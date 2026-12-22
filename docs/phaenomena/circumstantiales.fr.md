@@ -9,11 +9,11 @@
 
     **CIR-2.** Sont `SCONJ` :
 
-    - temps : *cum*, *ubi*, *ut*, *quando*, *quotiens*, *postquam*, *posteaquam*, *antequam*, *priusquam*, *dum*, *donec*, *quoad*, *simul* (*ac*) ;
-    - cause : *quia*, *quoniam*, *quod*, *quandoquidem*, *siquidem*, et *cum* ;
+    - temps : *cum*, *ubi*, *ut*, *quando*, *quotiens*, *postquam*, *posteaquam*, *antequam*, *priusquam*, *dum*, *donec*, *quoad*, *simul* (*ac*), *quandoque*, *quandocumque*, et, au sens de « dès que », *mox*, *statim*, *primum* devant un verbe fini subordonné (latin tardif) ;
+    - cause : *quia*, *quoniam*, *quod*, *quandoquidem*, *siquidem*, *quatenus*, et *cum* ;
     - condition : *si*, *nisi*, *ni*, *sin*, *siue*, *seu*, et *dum*, *modo*, *dummodo* « pourvu que » ([FOC-4](focus.md#regle)) ;
     - concession : *etsi*, *etiamsi*, *tametsi*, *quamquam*, *quamuis* (sauf l'adverbe de degré, [CMP-7](comparatio.md#regle)), et *licet* employé comme conjonction ;
-    - but et conséquence : *ut*, *ne*, *quo*, *quominus*, *quin* ([UT-2](ut-completiva.md#regle)).
+    - but et conséquence : *ut*, *ne*, *quo*, *quominus*, *quin* ([UT-2](ut-completiva.md#regle)), *qui* au sens d'*ut* en latin archaïque (*efficite qui detur tibi*, [UT-1](ut-completiva.md#regle)) et *quatenus* au même sens en latin tardif.
 
     **CIR-3.** Au sens de lieu, *ubi*, *unde*, *quo* et *qua* sont des adverbes relatifs, non des subordonnants. Ils sont `ADV`, avec la relation `advmod:lmod` dans leur propre proposition. Leur proposition est `acl:relcl` de l'antécédent (*locus ubi…*), ou `advcl:relcl` s'il n'y en a pas (*ubi me recondam* interrogatif : voir REL-5). Au sens de temps (« quand », « dès que »), *ubi* relève de CIR-2.
 
@@ -31,6 +31,18 @@
 
     **CIR-8.** Deux subordonnées coordonnées : la seconde dépend de la première en `conj` ([CO-1](coordinatio.md#regle)). Chacune garde son propre subordonnant (*siue… siue*, *si… sin*). Un subordonnant qui n'est pas répété ne se rattache qu'au premier conjoint.
 
+    **CIR-9.** Subordination « inversée » : quand *cum*, *donec* ou *ni* introduisent l'événement principal (*uix agmen processerat, cum Galli…* ; *labebar longius, ni me retinuissem*), la forme décide, non le sens. La proposition introduite par le subordonnant est `advcl` du prédicat de l'autre.
+
+    **CIR-10.** Subordonnants accumulés (*nisi si*, *nisi quod*, *praeterquam quod*, *praeterquam si*, *quasi si*, *tamquam si*, *ut si*, *ac si*, *ut ne*) : ils ne forment pas une expression figée ([FIX-2](fixed.md#regle)). Chacun est `mark` du prédicat de la subordonnée. La relation de celle-ci est `advcl:cmp` si le premier est un comparatif (*quasi*, *tamquam*, *ut*, *ac* : [COR-1](correlatiuae.md#regle), [CMP-3](comparatio.md#regle)), `advcl` sinon. Un adverbe de renfort garde sa relation : *praesertim cum* et *maxime cum* ([FOC-3](focus.md#regle)), *quippe cum* ([PAR-2](particulae.md#regle)), *utpote cum* (`ADV` `advmod` du prédicat de la subordonnée).
+
+    **CIR-11.** Cause niée puis cause vraie (*non quo… sed quia*, *non quod… sed*, *non quin… sed quia*) : les deux propositions sont coordonnées. La première est `advcl` du prédicat principal, *non* en est `advmod:neg`, et la seconde est `conj` de la première (CIR-8), avec *sed* pour `cc`. *quo*, *quod*, *quin* et *quia* sont `mark`.
+
+    **CIR-12.** Mot de liaison en tête d'une principale qui suit sa subordonnée (*si…, at…*, *cum…, et…*, *si…, ergo…*, *ubi…, tum…*) : il n'y a pas de coordination entre la subordonnée et la principale. Le mot dépend du prédicat principal selon sa catégorie : *at*, *et*, *atque*, *sed* `cc` ([PAR-1](particulae.md#regle)), *ergo*, *igitur*, *itaque* `discourse` ([PAR-2](particulae.md#regle)), *tum*, *iam* `advmod:tmod`, *tamen*, *certe* `advmod` ([PAR-4](particulae.md#regle)).
+
+    **CIR-13.** Subordonnée qui commente l'énoncé et non le fait (*ut ita dicam*, *ne multa dicam*, *nisi fallor*, *si quaeris*, *si me amas*) : elle garde la relation que lui donne son subordonnant, `advcl` du prédicat principal, et `advcl` du mot commenté si elle ne porte que sur lui. Elle n'est pas `parataxis` : seule une incise sans subordonnant l'est ([EX-5](extra.md#regle)). *ut opinor*, *ut ait*, *ut uidetur* sont `advcl:cmp` ([COR-1](correlatiuae.md#regle)), *quod sciam*, *quantum scio* `advcl:relcl` ([REL-2](relativa.md#regle)).
+
+    **CIR-14.** Condition sans subordonnant. Avec *et* (*dic… et eris magnus*), l'arbre suit la conjonction : le second verbe est `conj` du premier ([CO-1](coordinatio.md#regle)). Sans aucun mot de liaison, les deux propositions suivent [CO-5](coordinatio.md#regle). Le tour figé *absque te esset* « sans toi » est la seule exception : *esset* est la tête, `advcl` du prédicat principal, et *te* est son `obl`, avec *absque* pour `case`.
+
 **Tests.**
 
 1. *ubi* temps ou lieu ? Si on peut le remplacer par *cum* ou *postquam*, on applique CIR-2. Si on peut le remplacer par *in quo loco*, on applique CIR-3.
@@ -41,6 +53,10 @@
 **Fondements.** Pinkster (II, ch. 16) classe les propositions satellites selon leur sens : lieu (§ 16.6), temps (§ 16.7–16.18), manière (§ 16.33), cause (§ 16.39), but (§ 16.49), conséquence (§ 16.54), condition (§ 16.55), concession (§ 16.68–16.80). Le subordonnant y indique la relation de sens avec la principale, relation qu'un corrélatif de la principale peut rendre explicite : *ideo quia* (§ 16.2). Dans les propositions de lieu, le subordonnant a en outre une fonction dans sa propre proposition. *unde* est alors un adverbe relatif, comme les pronoms relatifs (§ 16.2). D'où CIR-3. Les subordonnants composés en préposition + *quod* sont décrits au § 16.84 : le groupe prépositionnel ne peut pas être supprimé, ce qui en fait le constituant de la principale, que la proposition en *quod* précise. Les propositions satellites sans verbe sont décrites aux § 16.114–16.119.
 
 UD rattache toute proposition circonstancielle en `advcl` et son subordonnant en `mark`. Les sous-types de sens (temps, cause) ne sont pas prévus pour le latin. Tous les treebanks suivent ce principe : `SCONJ` `mark` · `advcl` est l'analyse la plus fréquente partout (de 45 % dans LLCT à 87 % dans Perseus).
+
+Pour les règles suivantes, Pinkster (II) : § 16.10 et 16.62, *cum* inversé et *ni* de rupture (CIR-9) ; § 14.18 et 16.66, subordonnants renforcés, et § 16.84, *nisi quod*, *praeterquam quod* (CIR-10) ; § 16.46–16.47, cause niée (CIR-11) ; § 16.57, 19.24, 24.43 et 24.45, mots de liaison dans l'apodose (CIR-12) ; § 16.35–16.36, 16.49 et 16.63, propositions disjointes, qu'il tient pour des subordonnées (CIR-13) ; § 19.27, *et* de sens conditionnel, et I, § 4.15, *absque te esset* (CIR-14). Les subordonnants ajoutés à CIR-2 viennent des § 16.12–16.13, 16.25 et 16.37.
+
+*qui* et *quatenus* au sens d'*ut* sont décrits en II, § 15.88 et 16.52 (Ter. *An.* 334–335).
 
 **Par rapport à adnotationes-latinae.** La norme est la même pour le principe (`advcl`, `mark`). Elle précise *ubi* au sens de lieu (CIR-3), les subordonnants composés (CIR-5), *nisi* « sauf » (CIR-6) et *quamquam* en tête de phrase (CIR-7).
 

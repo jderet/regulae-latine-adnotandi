@@ -15,6 +15,8 @@
 
     **AG-5.** *per* + accusative of a person, naming the intermediary through whom the action is done, is `obl`, never `obl:agent`, even under a passive (*per exploratores Caesar certior factus est*, *quod dictum est a Domino per prophetam*). This also holds when the *per* phrase names the party responsible for the action (*factae per Caesarem*). *per* is `case`.
 
+    **AG-6.** *a/ab* + ablative outside the passive. With an active or deponent verb of passive meaning (*pereo*, *intereo*, *occido*, *cado*, *morior*, *uapulo*, *ueneo*, *fio*), a phrase naming a person is `obl:agent` (*perire ab hoste*), one naming a thing `obl` (*interire ab ardore*, AG-3). With an adjective (*a me pudica est*) the phrase is `obl`. With a verbal noun (*declaratio a populo*) it is `nmod` ([NOM-1](nomen.md#rule)).
+
 **Tests.** Turn the sentence into the active. If the complement becomes the subject (*Caesar uicit*), apply AG-1 or AG-2. Otherwise, apply AG-3 or AG-4. A bare ablative is never `obl:agent`, even when it names a person. Neither is a *per* phrase, even if the test would make it the subject of the active (*exploratores Caesarem certiorem fecerunt*): only *a/ab* and the dative mark the agent (AG-5).
 
 **Grounds.**
@@ -26,6 +28,7 @@
 - A *per* + accusative phrase naming a person usually denotes an "intermediate agent" (I, § 5.9: *per monitorem appellandi sunt*); Pinkster files it with instruments, *per* "through the agency of" (I, § 10.53: *seu qui ipse ambissit seu per internuntium*). He notes that it sometimes names the responsible party itself (*factae per Caesarem*, Caes. *Civ.* 2.5.1), and that this use becomes common in Late Latin. The standard does not follow this shade of meaning. It keeps to the marking: *a Domino per prophetam* (Matt. 1:22) shows both roles in one clause, and the agent is then the *a/ab* phrase alone.
 - UD offers the subtype `obl:agent` for the agent of a passive.
 - PROIEL and ITTB reserve it for *a/ab* (and the dative), and so follow Pinkster's distinction.
+- AG-6 follows I, § 5.8, which extends *ab* to non-passive processes and states (*Alii a latronibus… dicebant*, with *mortuum* understood, Cic. *Fam.* 15.17.2), to an adjective (*tam a me pudica est*, Pl. *Cur.* 51) and, rarely, to a verbal noun (Cic. *Sest.* 122).
 
 **Compared with adnotationes-latinae.** The rule is the same for AG-1 and AG-2 (decision 34). AG-5 does not depart from it: decision 105 leaves instrument and means as `obl`, and does not mention *per*. **Validated departure** (11 December 2026): it departs from the norm for AG-3 and AG-4. CIRCSE and decision 105 give `obl:agent` to the ablative of a force and to the parent after *natus*. The present standard follows Pinkster: the bare ablative is a cause (`obl`). This is also a formal criterion, whereas the line between force and instrument depended on meaning.
 

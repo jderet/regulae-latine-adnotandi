@@ -25,6 +25,12 @@ The middle voice (*lauor* "I wash myself", *uertitur* "it turns") has passive fo
 
     **MOD-7.** An *ut* clause used as an indignant question (*tu ut umquam te corrigas?*, *egone ut te interpellem?*) is the root of its sentence. *ut* is `SCONJ` `mark` of its predicate, like sentence-initial *quamquam* ([CIR-7](circumstantiales.md#rule)), and *-ne* follows [INT-2](interrogatio.md#rule).
 
+    **MOD-8.** An independent clause opened by a subordinator: a wish with *ut* (*ut te di perdant*), a comparison with *quasi* (*quasi tu nescias!*), a condition with *si* on its own, a direct question with *si* (*si licet sabbato curare?*, Late Latin). The subordinator is `SCONJ` `mark` and the clause is the root, as in MOD-1 and MOD-7. *qui* in a wish (*qui illum di perdant*) is the adverb *qui*, `ADV` `advmod`, like *utinam*.
+
+    **MOD-9.** Oaths and set phrases in the subjunctive. A phrase inserted without a link (*ita me di ament*, *ita uiuam*, *pace tua dixerim*) is `parataxis` of the predicate of the sentence, like a parenthesis ([EX-5](extra.md#rule)); *ita* is `advmod` of the verb of the phrase. If the sworn statement depends on the phrase through a subordinator (*peream ni piscem putaui esse*, *moriar si…*, *ita me di ament ut ego laetor*), the phrase is the main clause; the clause in *ni*, *nisi*, *si* is `advcl`, the one in *ut* `advcl:cmp` ([COR-3](correlatiuae.md#rule)).
+
+    **MOD-10.** Subject of an imperative. A nominative that says who is to act is `nsubj`, even when the verb is in the second person (*aperite aliquis*, *tu abi*). It is `vocative` only if it serves as an address ([VOC-1](uocatiuus.md#rule)). The third-person future imperative (*seruus esto*) has an ordinary subject.
+
 **Tests.**
 
 1. Coordination or complement? If the second verb in the subjunctive states the content of the first verb's will (*fac uenias* = "see to it that you come"), it is MOD-3. If it adds a second action, it is a coordination.
@@ -37,6 +43,7 @@ The middle voice (*lauor* "I wash myself", *uertitur* "it turns") has passive fo
 - Verbs of will in the subjunctive construed with a subjunctive without *ut* take argument clauses (II, § 15.64). Hence MOD-3.
 - Chapter 5 (I) describes intransitivisation through the passive and the reflexive: the passive form without an agent expresses the middle. Hence MOD-5.
 - Pinkster describes *ut* clauses used on their own as indignant questions, often with *-ne* on *ego* or *tu* (§ 6.26); hence MOD-7.
+- MOD-8 follows I, § 6.17 (direct question with *si*; Vulg. *Luc.* 14.3) and 7.57 (wishes with *ut* and *qui*), and II, § 16.66 (*quasi* without a main clause). MOD-9 follows I, § 7.57, and II, § 22.47 (oaths). MOD-10 follows I, § 7.63 (*aperite aliquis*, Pl. *Mer.* 131).
 
 **Compared with adnotationes-latinae.** That standard makes every verb other than *sum* a `VERB` (*age*), and the subject of a passive verb, but not of a deponent, an `nsubj:pass`. This page keeps those choices and does not depart from it.
 

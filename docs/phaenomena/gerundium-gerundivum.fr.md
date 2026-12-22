@@ -18,7 +18,7 @@
     - complément d'un adjectif (*cupidus uidendi*) : `xcomp` ;
     - objet de *curo*, *loco*, ou de *do* « donner à faire » (*curo pontem faciendum*) : `xcomp`, avec le nom en `obj` du verbe ;
     - autre argument d'un verbe, au génitif, au datif, à l'ablatif ou sous une préposition (*agris colendis praeest*, *studet armis componendis*) : `xcomp` aussi, mais le nom n'est pas l'objet du verbe : il reste `nsubj:pass` de l'adjectif verbal (GER-2) ;
-    - attribut au génitif avec *sum* (*quae res euertendae rei publicae solent esse*) : l'adjectif verbal est la tête, comme tout attribut ([COP-1](copula.md#regle)), et *rei publicae* est son `nsubj:pass`.
+    - attribut au génitif ou au datif avec *sum* (*quae res euertendae rei publicae solent esse*, *soluendo non erat*, *oneri ferendo est*) : l'adjectif verbal est la tête, comme tout attribut ([COP-1](copula.md#regle)), et *rei publicae* est son `nsubj:pass`.
 
     **GER-5.** Périphrase obligative (*delenda est Carthago*) : l'adjectif verbal est tête, *sum* est `aux:pass` ([COP-3](copula.md#regle)). Le datif d'agent est `obl:agent` ([AG-2](agens.md#regle)).
 
@@ -27,6 +27,10 @@
     - Épithète, au sens de « digne de, qui doit être » (*facta miranda*, *uir laudandus*, *pudendis uulneribus*, *ius iurandum*) : `acl` du nom, comme le participe épithète ([PTC-1](participium.md#regle)). Il reste `VERB`, jamais `amod`.
     - Prédicatif, auprès de l'objet d'un verbe comme *do*, *trado*, *mitto*, *relinquo*, *accipio*, *suscipio*, *conduco*, *rogo*, *habeo* (*libros legendos misit*, *filium adoptandum dedit*, *agrum colendum habebat*), ou du sujet au passif (*res publica mihi traditur sustinenda*) : `advcl:pred` du verbe, comme tout prédicat secondaire ([PRD-1](praedicatiuum.md#regle)).
 
+    **GER-7.** Forme en *-ndum est* impersonnelle avec un objet à l'accusatif (*agitandum est uigilias*, *aeternas poenas timendum est*) : la forme en *-ndum* est la tête, *est* est `aux:pass` (GER-5), et l'accusatif est `obj`. Il n'y a pas de sujet. *habeo* + gérondif (*pugnandum habebam* « je devais combattre ») : le gérondif est `xcomp` de *habeo*.
+
+    **GER-8.** Nom au génitif auprès d'un gérondif au génitif qui ne s'accorde pas avec lui (*lucis tuendi copia*, *eius uidendi cupidus*) : le gérondif suit GER-4 (`acl` du nom, `xcomp` de l'adjectif), et le génitif dépend du même nom ou adjectif, en `nmod` ou `obl:arg`. Il n'est pas `obj` du gérondif, qui demanderait l'accusatif.
+
 **Tests.** Gérondif ou adjectif verbal : une forme neutre au singulier, sans nom accordé, est un gérondif. Une forme accordée à un nom est un adjectif verbal.
 
 Épithète ou dominant ? Si l'adjectif verbal peut être remplacé par un adjectif en *-bilis* (*laudandus* → *laudabilis*), il est épithète (GER-6). S'il se traduit par un nom d'action (*ad pacem petendam* « pour la demande de paix »), il est dominant (GER-2).
@@ -34,6 +38,8 @@
 Objet de *curo* ou prédicatif ? Si la chose résulte de l'action de l'adjectif verbal, ou si le verbe veut dire « faire faire » (*pontem faciendum curat* : le pont n'existe pas encore), c'est `xcomp` (GER-4). Si la chose existe déjà et que le verbe la donne, l'envoie ou la reçoit (*filium adoptandum dedit*), c'est `advcl:pred` (GER-6).
 
 **Fondements.** Pinkster (II, § 14.14 ; § 15.135–15.142) décrit les propositions gérondives et les propositions à adjectif verbal « dominantes ». Ce sont des propositions dont l'adjectif verbal est le prédicat et le nom le sujet, comme *ab urbe condita* pour le participe (§ 15.132). Pinkster les oppose ainsi à un groupe nominal épithète. Au § 15.141, il donne la proposition à adjectif verbal comme argument au datif (*bello gerendo M. Catonem praefecisti*, Cic. *Dom.* 20) et comme attribut au génitif (ex. i, Cic. *Ver.* 2.132). Il y limite l'emploi comme objet à *curo*, *do* et *loco*, dont l'objet est le plus souvent le résultat de l'action (« effected »), et l'oppose au prédicat secondaire, dont l'objet existe avant elle (« affected »). Ce prédicat secondaire est décrit au § 21.9 : *do*, *mitto*, *rogo*, *suscipio*, et *habeo* (*agrum colendum habebat*, Ter. *Ph.* 364–365) ; il s'accorde avec l'objet, ou avec le sujet au passif (Cic. *Mur.* 3). Un prédicat secondaire dépend du verbe (PRD-1), d'où `advcl:pred`. L'épithète est décrite au § 11.44 du vol. I : l'adjectif verbal y vient presque toujours d'un verbe d'appréciation (*contemnendus*, *laudandus*, *mirandus*, mais pas *aedificandus*) et a le sens d'un adjectif en *-bilis*. *ius iurandum*, formule figée par l'usage, suit la même analyse. Il range la périphrase *laudandus sum* parmi les emplois auxiliaires de *sum* (I, § 4.93). UD rattache en `mark` un mot qui introduit une proposition, même s'il s'agit d'une préposition. La distinction morphologique `Ger` / `Gdv` est celle des deux formats d'origine, de CIRCSE et de PROIEL.
+
+GER-7 suit I, § 5.39 et 5.41. GER-8 suit II, § 17.18 : *tuendi* dépend de *copia*, et *lucis* complète l'ensemble. L'attribut au datif est décrit en II, § 15.137.
 
 **Par rapport à adnotationes-latinae.** La morphologie et la périphrase sont celles de la norme. La norme ne règle pas l'adjectif verbal accordé hors de la périphrase. GER-2 en fait la tête, comme le participe dominant de [PTC-3](participium.md#regle) : **écart validé** (11 décembre 2026). La norme écrite ne réglait pas le groupe prépositionnel. GER-3 tranche pour `mark`, comme CIRCSE, LLCT et UDante, et contre PROIEL et ITTB (`case`).
 

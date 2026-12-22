@@ -12,7 +12,7 @@ UD attaches an argument clause as `ccomp` or `csubj`, and a clause that explains
 !!! abstract "Standard"
     **QQ-1.** A clause with *quod*, *quia* or *quoniam* that is the object of the verb is `ccomp`, and its subordinator is `SCONJ` `mark`. This covers:
 
-    - verbs of saying, knowing and seeing (Late Latin: *dico quod*, *scio quia*);
+    - verbs of saying, knowing and seeing (Late Latin: *dico quod*, *scio quia*, and likewise *quomodo* and *quemadmodum* "that", when they no longer express manner);
     - *praetereo*, *mitto*, *omitto* ("I pass over the fact that");
     - verbs of feeling (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*);
     - verbs of praising, blaming, congratulating and thanking (*laudo*, *uitupero*, *accuso*, *obiurgo*, *excuso*, *gratulor*, *gratias ago*).
@@ -62,6 +62,7 @@ UD attaches an argument clause as `ccomp` or `csubj`, and a clause that explains
 - The preparatory pronoun announces the clause (§ 14.16): it is the pronoun that has the function in the main clause. Hence `acl`.
 - UD gives `ccomp` and `csubj` to argument clauses, and `acl` to a clause that modifies a noun or pronoun.
 - ITTB, the treebank with the most *quod* complement clauses, uses `csubj` (2,499), `acl` (1,214), `csubj:pass` (1,057) and `ccomp` (840).
+- *quomodo* and *quemadmodum* "that" are described in II, § 15.24: from the fourth century on, some uses are no longer interrogative.
 
 **Compared with adnotationes-latinae.** That standard does not cover *quod* and *quin* complement clauses. This page does not depart from it.
 

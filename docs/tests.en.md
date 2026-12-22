@@ -8,50 +8,50 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 
 | Rule sheet | Rules | Sentences | Probes |
 |---|---:|---:|---:|
-| [Decision principles](#decision-principles) | 9 | 20 | 20 |
+| [Decision principles](#decision-principles) | 10 | 21 | 22 |
 | [Textual ambiguity: alternative trees](#textual-ambiguity-alternative-trees) | 7 | 12 | 40 |
-| [Copula: *sum*](#copula-sum) | 4 | 29 | 51 |
-| [Ablative absolute](#ablative-absolute) | 5 | 13 | 25 |
-| [Accusative and infinitive](#accusative-and-infinitive) | 5 | 19 | 33 |
-| [Gerund and gerundive](#gerund-and-gerundive) | 6 | 15 | 33 |
-| [Coordination with *-que*](#coordination-with-que) | 10 | 29 | 51 |
-| [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
+| [Copula: *sum*](#copula-sum) | 7 | 35 | 65 |
+| [Ablative absolute](#ablative-absolute) | 6 | 14 | 27 |
+| [Accusative and infinitive](#accusative-and-infinitive) | 6 | 20 | 34 |
+| [Gerund and gerundive](#gerund-and-gerundive) | 8 | 17 | 37 |
+| [Coordination with *-que*](#coordination-with-que) | 15 | 36 | 63 |
+| [Verbless clauses](#verbless-clauses) | 5 | 10 | 17 |
 | [Verb ellipsis](#verb-ellipsis) | 5 | 14 | 26 |
-| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 7 | 27 | 27 |
-| [Participles](#participles) | 5 | 12 | 17 |
-| [Relative clauses](#relative-clauses) | 5 | 21 | 33 |
-| [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 4 | 14 | 19 |
-| [Predicative adjectives](#predicative-adjectives) | 3 | 11 | 11 |
-| [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 11 | 11 |
-| [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 11 | 13 |
-| [Agent complement](#agent-complement) | 5 | 13 | 15 |
-| [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 22 | 35 |
-| [Object complement](#object-complement) | 7 | 16 | 25 |
-| [Place and time](#place-and-time) | 7 | 39 | 42 |
+| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 10 | 34 | 36 |
+| [Participles](#participles) | 7 | 15 | 24 |
+| [Relative clauses](#relative-clauses) | 14 | 31 | 46 |
+| [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 6 | 16 | 24 |
+| [Predicative adjectives](#predicative-adjectives) | 6 | 19 | 21 |
+| [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 4 | 12 | 13 |
+| [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 5 | 12 | 14 |
+| [Agent complement](#agent-complement) | 6 | 14 | 16 |
+| [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 12 | 27 | 41 |
+| [Object complement](#object-complement) | 9 | 18 | 28 |
+| [Place and time](#place-and-time) | 11 | 43 | 48 |
 | [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 19 | 22 |
-| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 40 | 57 |
+| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 6 | 42 | 61 |
 | [Reported speech](#reported-speech) | 7 | 18 | 25 |
-| [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
-| [Questions](#questions) | 10 | 35 | 53 |
-| [Negation](#negation) | 10 | 33 | 46 |
+| [Adverbial clauses](#adverbial-clauses) | 14 | 28 | 56 |
+| [Questions](#questions) | 11 | 37 | 55 |
+| [Negation](#negation) | 12 | 35 | 50 |
 | [Particles and connectives](#particles-and-connectives) | 7 | 24 | 36 |
-| [Prepositions](#prepositions) | 8 | 31 | 39 |
-| [The noun phrase](#the-noun-phrase) | 8 | 24 | 29 |
-| [Vocatives and interjections](#vocatives-and-interjections) | 6 | 17 | 24 |
+| [Prepositions](#prepositions) | 9 | 33 | 41 |
+| [The noun phrase](#the-noun-phrase) | 12 | 29 | 37 |
+| [Vocatives and interjections](#vocatives-and-interjections) | 7 | 18 | 25 |
 | [Numbers](#numbers) | 7 | 16 | 23 |
 | [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 16 | 28 |
-| [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 25 | 32 |
-| [The double accusative](#the-double-accusative) | 9 | 18 | 28 |
+| [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 11 | 30 | 43 |
+| [The double accusative](#the-double-accusative) | 10 | 19 | 30 |
 | [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 20 | 27 |
-| [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 19 | 42 |
-| [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 30 | 42 |
+| [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 11 | 21 | 45 |
+| [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 10 | 31 | 44 |
 | [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 21 | 35 |
 | [The supine](#the-supine) | 5 | 9 | 17 |
-| [Focus adverbs](#focus-adverbs) | 5 | 18 | 33 |
+| [Focus adverbs](#focus-adverbs) | 6 | 19 | 34 |
 | [Lemmas and morphological features](#lemmas-and-morphological-features) | 9 | 30 | 38 |
-| [Noun and adjective complement clauses](#noun-and-adjective-complement-clauses) | 5 | 12 | 14 |
-| [Wishes, injunctions and the middle voice](#wishes-injunctions-and-the-middle-voice) | 7 | 16 | 20 |
-| [Word order, hyperbaton and tmesis](#word-order-hyperbaton-and-tmesis) | 6 | 13 | 16 |
+| [Noun and adjective complement clauses](#noun-and-adjective-complement-clauses) | 6 | 13 | 15 |
+| [Wishes, injunctions and the middle voice](#wishes-injunctions-and-the-middle-voice) | 10 | 22 | 30 |
+| [Word order, hyperbaton and tmesis](#word-order-hyperbaton-and-tmesis) | 7 | 15 | 18 |
 | [Lemmatisation · Adjectifs et participes](#lemmatisation-adjectifs-et-participes) | 8 | 18 | 20 |
 | [Lemmatisation · Adverbes](#lemmatisation-adverbes) | 7 | 21 | 25 |
 | [Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif](#lemmatisation-hors-lexique-mots-etrangers-abreviations-latin-tardif) | 8 | 18 | 20 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 19 | 25 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 28 | 32 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 34 | 37 |
-| **Total** | **396** | **839** | **1650** |
+| **Total** | **473** | **941** | **1819** |
 
-Sentences count the 834 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 936 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -184,6 +184,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `gen-09c` *librum Marcus legit*
     - *librum* : head *legit*, `obj`
     - *objet focalisé en tête : l'ordre n'est pas encodé, obj ordinaire*
+
+#### GEN-10
+
+[GEN-10](phaenomena/principia.md#rule): Agreement.
+
+- `gen-10a` *Syrus cum illo consusurrant*
+    - *Syrus* : head *consusurrant*, `nsubj`
+    - *illo* : head *consusurrant*, `obl`
+    - *cum + ablatif et verbe pluriel : jamais une coordination*
 
 ### Textual ambiguity: alternative trees
 
@@ -407,6 +416,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `rel-02e` *hoc est quod uolo*
     - *est* : root, `AUX`
     - *relative autonome attribut de sum : sum tête, la relative xcomp:relcl*
+- `cop-06a` *Charilaus fuit qui ad Publilium uenit*
+    - *fuit* : root
+    - *clivée à relative : fuit tête, relative xcomp:relcl*
 
 #### COP-3
 
@@ -449,6 +461,46 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cop-04d` *Romulus appellatur rex*
     - *appellatur* : `VERB`
     - *appellor : verbe plein, attribut xcomp*
+
+#### COP-5
+
+[COP-5](phaenomena/copula.md#rule): A name with *nomen est* (*nomen mihi est Phronesium*, *cui Veterum nomen est*): the name given is the predicate, hence the head, whether it agrees with *nomen* (nominative), agrees with the person (dative) or is in the genitive.
+
+- `cop-05a` *nomen mihi Phronesium est*
+    - *nomen* : head *Phronesium*, `nsubj`
+    - *Phronesium* : root
+    - *le nom donné est le prédicat, même accordé avec la personne au datif*
+- `cop-05b` *Gelasimo nomen mi indidit pater*
+    - *Gelasimo* : head *indidit*, `xcomp`
+    - *nomen* : head *indidit*, `obj`
+    - *nomen indo : nomen obj, le nom donné xcomp*
+
+#### COP-6
+
+[COP-6](phaenomena/copula.md#rule): Cleft sentences.
+
+- `cop-06a` *Charilaus fuit qui ad Publilium uenit*
+    - *Charilaus* : head *fuit*, `nsubj`
+    - *uenit* : head *fuit*, `xcomp:relcl`
+    - *clivée à relative : fuit tête, relative xcomp:relcl*
+- `cop-06b` *non temere est quod coruos cantat*
+    - *temere* : root
+    - *est* : head *temere*, `cop`
+    - *quod* : head *cantat*, `mark`
+    - *cantat* : head *temere*, `csubj`
+    - *adverbe mis en relief : non temere est quod*
+
+#### COP-7
+
+[COP-7](phaenomena/copula.md#rule): *sum* + present participle.
+
+- `cop-07a` *milites bibentes sunt*
+    - *bibentes* : root
+    - *sunt* : head *bibentes*, `aux`
+    - *sum + participe présent verbal : aux*
+- `cop-07c` *dices deceptum fore*
+    - *fore* : head *deceptum*, `aux:pass`
+    - *fore + participe parfait : infinitif futur antérieur (Pl. St. 610 ; I, § 7.75)*
 
 ### Ablative absolute
 
@@ -543,6 +595,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *audita* : head *fugerunt*, `advcl:abs`
     - *fugerunt* : root
     - *relatif de liaison au singulier dans un ablatif absolu*
+
+#### ABS-6
+
+[ABS-6](phaenomena/ablativus-absolutus.md#rule): A subordinator inside the ablative absolute (*quasi re bene gesta*, *nisi munitis castris*, *quamuis repugnante populo*) is `mark` of the predicate, as before a finite verb, and the group stays `advcl:abs`, since this subtype depends on form ([GEN-6](phaenomena/principia.md#rule)).
+
+- `abs-06a` *quasi re bene gesta abeunt*
+    - *quasi* : head *gesta*, `mark`
+    - *gesta* : head *abeunt*, `advcl:abs`
+    - *quasi dans un ablatif absolu : advcl:abs, non advcl:cmp*
 
 ### Accusative and infinitive
 
@@ -646,6 +707,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *ego* : head *illum*, `nsubj`
     - *sequi* : root
     - *infinitif de narration : racine, sujet au nominatif nsubj*
+
+#### ACI-6
+
+[ACI-6](phaenomena/accusativus-cum-infinitivo.md#rule): Infinitive of purpose, after a verb of movement or after *do*, *ministro* (*abiit uisere*, *bibere da*, *aurum arcessere ibit*): it is `advcl` of the verb, like the supine ([SUP-2](phaenomena/supinum.md#rule)), not `xcomp`.
+
+- `aci-06a` *abiit aedem uisere*
+    - *uisere* : head *abiit*, `advcl`
+    - *infinitif de but*
 
 ### Gerund and gerundive
 
@@ -761,6 +830,24 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ger-06c` *res publica mihi traditur sustinenda*
     - *sustinenda* : head *traditur*, `advcl:pred`
     - *au passif, l'adjectif verbal prédicatif s'accorde avec le sujet (Cic. Mur. 3 ; II, § 21.9)*
+
+#### GER-7
+
+[GER-7](phaenomena/gerundium-gerundivum.md#rule): Impersonal *-ndum est* with an accusative object (*agitandum est uigilias*, *aeternas poenas timendum est*): the form in *-ndum* is the head, *est* is `aux:pass` (GER-5), and the accusative is `obj`.
+
+- `ger-07a` *agitandum est uigilias*
+    - *est* : head *agitandum*, `aux:pass`
+    - *uigilias* : head *agitandum*, `obj`
+    - *agitandum est + accusatif*
+
+#### GER-8
+
+[GER-8](phaenomena/gerundium-gerundivum.md#rule): A genitive noun with a genitive gerund that does not agree with it (*lucis tuendi copia*, *eius uidendi cupidus*): the gerund follows GER-4 (`acl` of the noun, `xcomp` of the adjective), and the genitive depends on the same noun or adjective, as `nmod` or `obl:arg`.
+
+- `ger-08a` *lucis das tuendi copiam*
+    - *lucis* : head *copiam*, `nmod`
+    - *tuendi* : head *copiam*, `acl`
+    - *lucis tuendi copia : lucis dépend du nom*
 
 ### Coordination with *-que*
 
@@ -941,6 +1028,57 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *duriter* : head *parce*, `conj`
     - *se habere + adverbe : advmod, pas attribut de l'objet (Pinkster 1972, § 6.1.2.2)*
 
+#### CO-11
+
+[CO-11](phaenomena/coordinatio.md#rule): Layered coordination: a group of conjuncts is itself coordinated with another term (*peditesque equitesque et classis*, *ferro ignique uel fame*, *a et b, aut c et d*).
+
+- `co-11a` *ferro ignique uel fame perit*
+    - *igni* : head *ferro*, `conj`
+    - *fame* : head *ferro*, `conj`
+    - *deux étages : (ferro ignique) uel fame*
+- `co-11b` *arma aut equos uirosque quaerit*
+    - *equos* : head *arma*, `conj`
+    - *uiros* : head *equos*, `conj`
+    - *deux étages : arma, puis (equos uirosque)*
+
+#### CO-12
+
+[CO-12](phaenomena/coordinatio.md#rule): *nedum* "let alone" is a coordinator between two terms or two clauses: `CCONJ` `cc` of the second, which is `conj` of the first (*satrapa numquam sufferre queat, nedum tu possis*, *in uestitu, nedum in uita*).
+
+- `co-12a` *satrapa non sufferat nedum tu possis*
+    - *nedum* : head *possis*, `cc`, `CCONJ`
+    - *possis* : head *sufferat*, `conj`
+    - *nedum coordonnant*
+
+#### CO-13
+
+[CO-13](phaenomena/coordinatio.md#rule): Coordination of different functions.
+
+- `co-13a` *quo tempore aut qua in re fecit*
+    - *re* : head *tempore*, `conj`
+    - *temps et lieu coordonnés*
+
+#### CO-14
+
+[CO-14](phaenomena/coordinatio.md#rule): *ut… ita* (*sic*) between two constituents with the same function, without a verb of its own in the *ut* member (*Dolabellam ut Tarsenses ita Laodiceni arcessierunt*), is a coordination, like *tam… quam* ([COR-5](phaenomena/correlatiuae.md#rule)).
+
+- `co-14a` *ut Tarsenses ita Laodiceni ueniunt*
+    - *ut* : head *Tarsenses*, `cc`, `CCONJ`
+    - *ita* : head *Laodiceni*, `cc`, `CCONJ`
+    - *Laodiceni* : head *Tarsenses*, `conj`
+    - *ut… ita entre deux sujets*
+
+#### CO-15
+
+[CO-15](phaenomena/coordinatio.md#rule): Figures of coordination.
+
+- `co-15a` *in urbe et in eadem mente permanent*
+    - *mente* : head *urbe*, `conj`
+    - *zeugme : un seul verbe pour deux compléments de sens différent*
+- `co-15b` *molem et montes imposuit*
+    - *montes* : head *molem*, `conj`
+    - *hendiadyin : deux noms coordonnés, non nmod*
+
 ### Verbless clauses
 
 [Verbless clauses](phaenomena/sine-verbo.md#rule)
@@ -988,6 +1126,24 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `sv-03c` *o tempora*
     - *tempora* : root
     - *exclamation introduite par o ; o INTJ dépend du nom qui suit (VOC-3)*
+
+#### SV-4
+
+[SV-4](phaenomena/sine-verbo.md#rule): One-word answer.
+
+- `sv-04a` *minime.*
+    - *minime* : root
+    - *réponse d'un seul adverbe*
+
+#### SV-5
+
+[SV-5](phaenomena/sine-verbo.md#rule): Letter formulas.
+
+- `sv-05a` *Cicero Bruto salutem*
+    - *Cicero* : root
+    - *Bruto* : head *Cicero*, `orphan`
+    - *salutem* : head *Cicero*, `orphan`
+    - *adresse de lettre sans verbe*
 
 ### Verb ellipsis
 
@@ -1066,7 +1222,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### ELL-5
 
-[ELL-5](phaenomena/ellipsis.md#rule): Genitive of a god's name without a head noun (*ad Dianae*, *a Vestae*, "to the temple of"): *aedem* is not restored ([GEN-7](phaenomena/principia.md#rule)).
+[ELL-5](phaenomena/ellipsis.md#rule): Genitive of a god's name without a head noun (*ad Dianae*, *a Vestae*, "to the temple of") or of an owner (*in Quintiliorum*, "on the estate of"): *aedem* is not restored ([GEN-7](phaenomena/principia.md#rule)).
 
 - `ell-05` *ad Dianae uenit*
     - *Dianae* : head *uenit*, `obl:lmod`, features `Case=Gen`
@@ -1101,6 +1257,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `gen-05c` *hasta utitur*
     - *hasta* : head *utitur*, `obl:arg`
     - *utor régit l'ablatif : argument obl:arg*
+- `obq-01w` *nauem mercibus onerat*
+    - *mercibus* : head *onerat*, `obl:arg`
+    - *troisième argument à l'ablatif (Pl. Men. 25 ; I, § 4.53-4.54)*
+- `obq-01x` *furti seruum accusat*
+    - *furti* : head *accusat*, `obl:arg`
+    - *chef d'accusation au génitif (I, § 4.63)*
 
 #### OBQ-2
 
@@ -1135,6 +1297,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `voc-04c` *ecce tibi Sebosus*
     - *tibi* : head *Sebosus*, `obl`
     - *ecce tibi + nominatif : le nom racine, tibi datif éthique obl (Cic. Att. 2.15.3 ; II, § 22.51)*
+- `cop-05a` *nomen mihi Phronesium est*
+    - *mihi* : head *Phronesium*, `obl`
+    - *le nom donné est le prédicat, même accordé avec la personne au datif*
 
 #### OBQ-4
 
@@ -1189,6 +1354,35 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `obq-07` *beatam uitam uiuit*
     - *uitam* : head *uiuit*, `obj`
     - *objet interne d'un verbe intransitif : obj (Pinkster I, § 4.10, § 4.21)*
+
+#### OBQ-8
+
+[OBQ-8](phaenomena/obliqui.md#rule): Verbs of emotion.
+
+- `obq-08a` *gaudent uictoria*
+    - *uictoria* : head *gaudent*, `obl`
+    - *cause d'une émotion : circonstant*
+
+#### OBQ-9
+
+[OBQ-9](phaenomena/obliqui.md#rule): Verbs with two constructions: *caueo*, *consulo*, *conuenio*, *cupio*, *maneo*, *metuo*, *prospicio*, *prouideo*, *tempero*, *timeo*, *uereor*, *uolo* (*bene*).
+
+- `obq-09a` *consulo tibi non te consulo*
+    - *tibi* : head *consulo*, `obl:arg`
+    - *te* : head *consulo*, `obj`
+    - *datif et accusatif du même verbe*
+
+#### OBQ-10
+
+[OBQ-10](phaenomena/obliqui.md#rule): Dative and ablative together.
+
+- `obq-10a` *Ciceroni interdixit aqua et igni*
+    - *Ciceroni* : head *interdixit*, `obl:arg`
+    - *aqua* : head *interdixit*, `obl:arg`
+    - *interdico : datif et ablatif exigés*
+- `obq-10b` *quid me fiet*
+    - *me* : head *fiet*, `obl`
+    - *quid me fiet : ablatif circonstant*
 
 ### Participles
 
@@ -1263,6 +1457,29 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ptc-05` *uir doctus*
     - *doctus* : `ADJ`, lemma *doctus*
     - *participe lexicalisé à article d'adjectif, employé dans ce sens : ADJ sous son propre lemme*
+
+#### PTC-6
+
+[PTC-6](phaenomena/participium.md#rule): A dominant noun or adjective under a preposition, without a participle (*ante me censorem* "before I was censor", *post liberam ciuitatem* "after the freeing of the state") has the same analysis as PTC-3.
+
+- `ptc-06a` *anno ante me censorem decessit*
+    - *ante* : head *censorem*, `case`
+    - *me* : head *censorem*, `nsubj`
+    - *censorem* : head *decessit*, `obl:tmod`
+    - *ante me censorem : prédicat nominal dominant sous préposition*
+- `ptc-06b` *augebat metum gnarus seditionis hostis*
+    - *gnarus* : head *augebat*, `nsubj`
+    - *hostis* : head *gnarus*, `nsubj`
+    - *prédicat nominal dominant sujet (Tac. Ann. 1.36.2 ; II, § 15.144)*
+
+#### PTC-7
+
+[PTC-7](phaenomena/participium.md#rule): Accusative and participle after a verb of perception or representation (*tibicinam cantantem audio*, *uidi eum uenientem*, *Homerus Laertam facit colentem agrum*): the accusative is `obj` of the verb and the participle `advcl:pred` of the verb, like any predicative participle (PTC-2).
+
+- `ptc-07a` *tibicinam cantantem audio*
+    - *tibicinam* : head *audio*, `obj`
+    - *cantantem* : head *audio*, `advcl:pred`
+    - *accusatif et participe après un verbe de perception*
 
 ### Relative clauses
 
@@ -1388,6 +1605,84 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *sit* : head *scio*, `ccomp`
     - *l'adverbe interrogatif garde sa fonction : pas de mark*
 
+#### REL-6
+
+[REL-6](phaenomena/relativa.md#rule): Interlaced relative clause: the relative pronoun belongs to a clause subordinate to the relative clause (*quem qui audiunt mirantur*, *quae ne fieri possent perfecerat*, *quem scio uenisse*).
+
+- `rel-06a` *Orpheus quem qui audiunt mirantur*
+    - *quem* : head *audiunt*, `obj`
+    - *mirantur* : head *Orpheus*, `acl:relcl`
+    - *relative entrelacée : quem dans la proposition la plus basse*
+
+#### REL-7
+
+[REL-7](phaenomena/relativa.md#rule): Attraction.
+
+- `rel-07a` *urbem quam statuo uestra est*
+    - *urbem* : head *uestra*, `nsubj`
+    - *antécédent attiré au cas du relatif*
+
+#### REL-8
+
+[REL-8](phaenomena/relativa.md#rule): *quae tua prudentia est*, *qua es prudentia* "such is your wisdom": an autonomous relative clause commenting on the utterance, `advcl:relcl` of the main predicate (REL-2).
+
+- `rel-08a` *quae tua prudentia est tacebis*
+    - *quae* : head *tacebis*, `advcl:relcl`
+    - *prudentia* : head *quae*, `nsubj`
+    - *quae tua prudentia est : relative de commentaire*
+
+#### REL-9
+
+[REL-9](phaenomena/relativa.md#rule): A noun or adjective inside the relative clause.
+
+- `rel-09a` *uasa quae pulcherrima uiderat*
+    - *pulcherrima* : head *uiderat*, `advcl:pred`
+    - *superlatif placé dans la relative*
+
+#### REL-10
+
+[REL-10](phaenomena/relativa.md#rule): Relative pronoun not repeated, or resumed.
+
+- `rel-10a` *milites quos adduxerat neque adfuerant*
+    - *adfuerant* : head *adduxerat*, `conj`
+    - *relatif non répété : rien n'est restitué*
+
+#### REL-11
+
+[REL-11](phaenomena/relativa.md#rule): *quisquis*, *quicumque*, *utercumque*, *ubicumque*, *quoquo* introduce relative clauses like any other.
+
+- `rel-11a` *quidquid id est, Danaos timeo*
+    - *quidquid* : head *timeo*, `advcl:relcl`
+    - *quisquis concessif*
+
+#### REL-12
+
+[REL-12](phaenomena/relativa.md#rule): Relative adverbs of time, cause and person.
+
+- `rel-12a` *fuit tempus cum homines uagabantur*
+    - *cum* : head *uagabantur*, `advmod:tmod`, `ADV`
+    - *uagabantur* : head *tempus*, `acl:relcl`
+    - *tempus cum : adverbe relatif*
+
+#### REL-13
+
+[REL-13](phaenomena/relativa.md#rule): Other slots of the autonomous relative clause.
+
+- `rel-13a` *o qui regis terras, audi*
+    - *regis* : head *audi*, `vocative`
+    - *relative autonome employée pour appeler*
+
+#### REL-14
+
+[REL-14](phaenomena/relativa.md#rule): Several relative clauses.
+
+- `rel-14a` *leges quibus parent, quas obseruant*
+    - *obseruant* : head *parent*, `conj`
+    - *relatives coordonnées sans conjonction*
+- `rel-14b` *qui fruges inuenerunt, a quibus exculti sumus*
+    - *exculti* : head *inuenerunt*, `acl:relcl`
+    - *relative qui complète une relative autonome*
+
 ### Completive *ut* and *ne* clauses
 
 [Completive *ut* and *ne* clauses](phaenomena/ut-completiva.md#rule)
@@ -1458,6 +1753,25 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *esse* : head *futurum*, `aux`
     - *futurum esse ut : futurum tête, esse aux*
 
+#### UT-5
+
+[UT-5](phaenomena/ut-completiva.md#rule): Subjunctive without a subordinator after a verb of asking or wanting (*te oro adiutor sis*, *rogauit uenires*, *sine ueniat*): the clause is `ccomp` of the verb, as with *ut* ([MOD-3](phaenomena/modus.md#rule)), and `csubj` if the verb is impersonal ([IMP-1](phaenomena/impersonalia.md#rule)).
+
+- `ut-05a` *te oro adiutor sis*
+    - *oro* : root
+    - *adiutor* : head *oro*, `ccomp`
+    - *subjonctif sans ut après oro, avec son propre complément*
+
+#### UT-6
+
+[UT-6](phaenomena/ut-completiva.md#rule): *tantum abest ut… ut…* (*tantum abest ut nostra miremur, ut…*): the first *ut* clause is the subject, `csubj` of *abest*; the second is a result clause, `advcl` of *abest* ([COR-8](phaenomena/correlatiuae.md#rule)).
+
+- `ut-06a` *tantum abest ut nostra miremur ut nobis non satisfaciat Demosthenes*
+    - *tantum* : head *abest*, `advmod`
+    - *miremur* : head *abest*, `csubj`
+    - *satisfaciat* : head *abest*, `advcl`
+    - *tantum abest ut… ut*
+
 ### Predicative adjectives
 
 [Predicative adjectives](phaenomena/praedicatiuum.md#rule)
@@ -1481,7 +1795,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### PRD-2
 
-[PRD-2](phaenomena/praedicatiuum.md#rule): The complement of a copular verb other than *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*, *dicor*) is obligatory.
+[PRD-2](phaenomena/praedicatiuum.md#rule): The complement of a copular verb other than *sum* (*fio*, *uideor*, *maneo*, *euado*, *exsisto*, *appareo*, *nascor*, *appellor*, *dicor*, *clueo*, *audio* "be reputed") is obligatory.
 
 - `cop-04a` *consul fit*
     - *consul* : head *fit*, `xcomp`
@@ -1497,6 +1811,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `prd-02` *poeta nascitur*
     - *poeta* : head *nascitur*, `xcomp`
     - *attribut obligatoire d'un verbe copulatif autre que sum : xcomp*
+- `prd-02e` *gallus coctus fiat*
+    - *coctus* : head *fiat*, `xcomp`
+    - *fio + participe parfait : xcomp, fio reste la tête*
 
 #### PRD-3
 
@@ -1507,6 +1824,44 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `prd-03b` *eum sapientem iudico*
     - *sapientem* : head *iudico*, `xcomp`
     - *attribut de l'objet avec un verbe de jugement : xcomp*
+
+#### PRD-4
+
+[PRD-4](phaenomena/praedicatiuum.md#rule): Secondary predicate in another case.
+
+- `prd-04a` *legionem Caesari auxilio misit*
+    - *auxilio* : head *misit*, `advcl:pred`
+    - *datif prédicatif facultatif*
+
+#### PRD-5
+
+[PRD-5](phaenomena/praedicatiuum.md#rule): *idem* and *ipse* referring to a subject or object already expressed and separated from it (*Caesar haec idem fecit* "also did this"): *idem* "at the same time, also" and *ipse* "in person" are `advcl:pred` of the verb, whatever their case.
+
+- `prd-05a` *Caesar haec idem fecit*
+    - *idem* : head *fecit*, `advcl:pred`
+    - *idem séparé de son référent*
+
+#### PRD-6
+
+[PRD-6](phaenomena/praedicatiuum.md#rule): Secondary predicate in the ablative or under a preposition.
+
+- `co-02a` *pugnant magnoque animo uincunt*
+    - *animo* : head *uincunt*, `advcl:pred`
+    - *-que dépend de la tête du conjoint qu'il introduit, non de son hôte*
+- `prd-06a` *infesto animo uenerunt*
+    - *infesto* : head *animo*, `amod`
+    - *animo* : head *uenerunt*, `advcl:pred`
+    - *état d'esprit à l'ablatif (Cic. Ver. 2.149 ; II, § 21.12)*
+- `prd-06b` *stetit cum telo*
+    - *telo* : head *stetit*, `advcl:pred`
+    - *arme sous cum (Cic. Catil. 1.15 ; II, § 21.13)*
+- `prd-06c` *demisso capite discesserat*
+    - *demisso* : head *capite*, `acl`
+    - *capite* : head *discesserat*, `advcl:pred`
+    - *partie du corps et participe : ni ablatif absolu, ni obl (Cic. Clu. 58)*
+- `prd-06d` *magna cura scribit*
+    - *cura* : head *scribit*, `obl`
+    - *nom de qualité ou d'action : manière, obl (I, § 10.44)*
 
 ### Adjectives and participles used as nouns
 
@@ -1557,6 +1912,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-01m` *complures uenerunt*
     - *complures* : `DET`
     - *complures seul : DET, quantifiant (I, § 9.24), jamais NOUN*
+
+#### SUB-4
+
+[SUB-4](phaenomena/substantiuum.md#rule): An infinitive, adverb, prepositional phrase or quoted word used as a noun.
+
+- `sub-04a` *illum cum armis aureis uideo*
+    - *illum* : head *uideo*, `obj`
+    - *armis* : head *illum*, `nmod`
+    - *groupe prépositionnel qui complète un démonstratif au nom sous-entendu*
 
 ### Possessive genitive: *eius*, *illius*
 
@@ -1619,6 +1983,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lp-03c` *nostri uenerunt*
     - *nostri* : lemma *noster*
     - *nostri nominatif pluriel de l'adjectif : noster*
+
+#### POS-5
+
+[POS-5](phaenomena/possessiuus.md#rule): Genitive in apposition to a possessive (*tuum, hominis simplicis, pectus*, *mea unius opera*, *nostra omnium patria*): the possessive is worth the genitive of the personal pronoun.
+
+- `pos-05a` *tuum hominis simplicis pectus uidimus*
+    - *hominis* : head *tuum*, `appos`
+    - *génitif apposé au possessif*
 
 ### Agent complement
 
@@ -1690,6 +2062,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ag-05b` *dictum est a Domino per prophetam*
     - *prophetam* : head *dictum*, `obl`
     - *l'agent en a/ab et l'intermédiaire en per dans la même proposition (Mt 1.22) : obl:agent et obl*
+
+#### AG-6
+
+[AG-6](phaenomena/agens.md#rule): *a/ab* + ablative outside the passive.
+
+- `ag-06a` *ab hoste perierunt*
+    - *hoste* : head *perierunt*, `obl:agent`
+    - *ab + personne avec un verbe actif de sens passif*
 
 ### Comparison: *quam* and the ablative of comparison
 
@@ -1831,6 +2211,47 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *quam* : head *mirum*, `fixed`
     - *mirum quam « extrêmement » : fixed, advmod du mot gradué (Pinkster I, § 11.98)*
 
+#### CMP-8
+
+[CMP-8](phaenomena/comparatio.md#rule): A number with a comparative without *quam*.
+
+- `cmp-08a` *nemo maior annos sexaginta*
+    - *annos* : head *maior*, `obl:cmp`
+    - *limite numérique sans quam*
+
+#### CMP-9
+
+[CMP-9](phaenomena/comparatio.md#rule): Second term in another form: dative (*nulli inferior*), genitive (Late Latin), phrase in *ab* (*alter ab illo*, *alius ab*), *prae* (*minoris prae illo*), *praeter*, *supra*, *ultra* (*praeter ceteros*, with a degree).
+
+- `cmp-09a` *tu eris alter ab illo*
+    - *illo* : head *alter*, `obl:cmp`
+    - *second terme en ab*
+
+#### CMP-10
+
+[CMP-10](phaenomena/comparatio.md#rule): Other uses of *quam*.
+
+- `cmp-10a` *longior quam latior acies fuit*
+    - *latior* : head *longior*, `obl:cmp`
+    - *deux comparatifs*
+
+#### CMP-11
+
+[CMP-11](phaenomena/comparatio.md#rule): Words that reinforce a comparative.
+
+- `cmp-11a` *magis aptior est forma*
+    - *magis* : head *aptior*, `advmod`
+    - *magis superflu devant un comparatif*
+
+#### CMP-12
+
+[CMP-12](phaenomena/comparatio.md#rule): Reinforced superlative.
+
+- `cmp-12a` *quam maximas potest copias armat*
+    - *quam* : head *potest*, `mark`
+    - *potest* : head *maximas*, `advcl:cmp`
+    - *quam potest + superlatif*
+
 ### Object complement
 
 [Object complement](phaenomena/complementum-obiecti.md#rule)
@@ -1907,7 +2328,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### OC-6
 
-[OC-6](phaenomena/complementum-obiecti.md#rule): An object complement that is not in the accusative is also `xcomp` of the verb: predicative dative (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), genitive (*aliquid sui iuris facere*) or adverb (*tepide habere*, *ita habere*).
+[OC-6](phaenomena/complementum-obiecti.md#rule): An object complement that is not in the accusative is also `xcomp` of the verb: predicative dative (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), genitive (*aliquid sui iuris facere*), adverb (*tepide habere*, *ita habere*) or ablative with *utor* (*eo amico utebatur*: *eo* `obl:arg`, *amico* `xcomp`).
 
 - `oc-06a` *hoc mihi uitio dant*
     - *uitio* : head *dant*, `xcomp`
@@ -1924,6 +2345,23 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *parce* : head *habet*, `advmod`
     - *se* : head *habet*, `obj`
     - *se habere + adverbe : advmod, pas attribut de l'objet (Pinkster 1972, § 6.1.2.2)*
+
+#### OC-8
+
+[OC-8](phaenomena/complementum-obiecti.md#rule): *lucri facere* "gain", *compendi facere* "save", *sumpti facere* "spend" (*aliquid lucri facere*): the genitive is frozen and does not say what the object becomes.
+
+- `oc-08a` *talentum lucri fecit*
+    - *lucri* : head *fecit*, `obl:arg`
+    - *lucri facere : génitif figé, non attribut*
+
+#### OC-9
+
+[OC-9](phaenomena/complementum-obiecti.md#rule): *habeo*, *teneo* + object + perfect passive participle (*compertum habeo*, *exploratum habeo*, *uinctum habere aliquem*): the verb stays the head, the object is `obj` and the participle `xcomp`, like any object complement (OC-1).
+
+- `oc-09a` *rem compertam habeo*
+    - *rem* : head *habeo*, `obj`
+    - *compertam* : head *habeo*, `xcomp`
+    - *compertum habeo + objet*
 
 ### Place and time
 
@@ -2086,6 +2524,40 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lt-07b` *flumen transitur*
     - *flumen* : head *transitur*, `nsubj:pass`
     - *au passif, l'accusatif devient sujet : c'était bien l'objet*
+
+#### LT-8
+
+[LT-8](phaenomena/loca-tempora.md#rule): Frozen accusative of direction (*infitias ire* "deny", *suppetias uenire* "come to help", *malam crucem ire*, *uenum dare*): the noun does not name a real place.
+
+- `lt-08a` *infitias it*
+    - *infitias* : head *it*, `obl:arg`, MISC `LocFig=Yes`
+    - *infitias ire*
+
+#### LT-9
+
+[LT-9](phaenomena/loca-tempora.md#rule): Several place or time expressions, one specifying the other (*apud Heium Messanae*, *hic in urbe*, *postero die mane*, *cras hora sexta*): each depends on the verb, with its own relation.
+
+- `lt-09a` *apud Heium Messanae deuersatus est*
+    - *Messanae* : head *deuersatus*, `obl:lmod`
+    - *deux lieux, chacun dépend du verbe*
+
+#### LT-10
+
+[LT-10](phaenomena/loca-tempora.md#rule): *abhinc* + accusative or ablative (*abhinc annos trecentos*, *abhinc triennium*): *abhinc* is `ADV` `advmod:tmod` of the verb, and the time elapsed depends on it as `obl`, like the measure with the adverbs *ante* and *post* ([PRE-4](phaenomena/praepositiones.md#rule)).
+
+- `lt-10a` *abhinc annos trecentos fuit Demosthenes*
+    - *abhinc* : head *fuit*, `advmod:tmod`
+    - *annos* : head *abhinc*, `obl`
+    - *abhinc + durée écoulée*
+
+#### LT-11
+
+[LT-11](phaenomena/loca-tempora.md#rule): Weather and conditions of the moment: *caelum*, *aer*, *mare*, *uentus*, *aestus*, *annona*, *uilitas*, *caritas*, *otium*, *tumultus* in the ablative, alone or with *in* (*mari tranquillo*, *caelo sereno*, *hac annona*, *in otio*).
+
+- `lt-11a` *aquam sumito mari tranquillo*
+    - *mari* : head *sumito*, `obl`
+    - *tranquillo* : head *mari*, `amod`
+    - *état de la mer : obl, ni temps ni ablatif absolu*
 
 ### Uses of cases and constructions
 
@@ -2365,6 +2837,19 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *nemo* : `det`
     - *nemo épithète : DET det, comme quis homo (I, § 11.27)*
 
+#### DET-6
+
+[DET-6](phaenomena/determinans.md#rule): Several determiners or pronouns together.
+
+- `det-06a` *nemo quisquam uenit*
+    - *nemo* : head *uenit*, `nsubj`
+    - *quisquam* : head *nemo*, `det`
+    - *nemo quisquam : nemo tête*
+- `det-06b` *optimus quisque tacet*
+    - *optimus* : head *tacet*, `nsubj`
+    - *quisque* : head *optimus*, `det`
+    - *optimus quisque : adjectif substantivé tête*
+
 ### Reported speech
 
 [Reported speech](phaenomena/oratio.md#rule)
@@ -2509,6 +2994,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cir-02c` *ubi uenit, dixit*
     - *ubi* : head *uenit*, `mark`, `SCONJ`
     - *ubi temporel : SCONJ mark*
+- `cir-02e` *efficite qui detur tibi*
+    - *qui* : head *detur*, `mark`, `SCONJ`
+    - *qui archaïque au sens d'ut*
 
 #### CIR-3
 
@@ -2599,6 +3087,61 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *si* : head *uenies*, `mark`
     - *manebis* : head *uenies*, `conj`
     - *subordonnant non répété : il ne se rattache qu'au premier conjoint*
+
+#### CIR-9
+
+[CIR-9](phaenomena/circumstantiales.md#rule): "Inverted" subordination: when *cum*, *donec* or *ni* introduces the main event (*uix agmen processerat, cum Galli…*; *labebar longius, ni me retinuissem*), form decides, not meaning.
+
+- `cir-09a` *uix agmen processerat cum Galli instant*
+    - *processerat* : root
+    - *instant* : head *processerat*, `advcl`
+    - *cum inversé : la forme décide*
+
+#### CIR-10
+
+[CIR-10](phaenomena/circumstantiales.md#rule): Stacked subordinators (*nisi si*, *nisi quod*, *praeterquam quod*, *praeterquam si*, *quasi si*, *tamquam si*, *ut si*, *ac si*, *ut ne*) are not a fixed expression ([FIX-2](phaenomena/fixed.md#rule)).
+
+- `cir-10a` *non ibo nisi si iusseris*
+    - *nisi* : head *iusseris*, `mark`
+    - *si* : head *iusseris*, `mark`
+    - *nisi si : deux mark*
+
+#### CIR-11
+
+[CIR-11](phaenomena/circumstantiales.md#rule): Rejected cause followed by the true one (*non quo… sed quia*, *non quod… sed*, *non quin… sed quia*): the two clauses are coordinated.
+
+- `cir-11a` *taceo non quo timeam sed quia pudet*
+    - *non* : head *timeam*, `advmod:neg`
+    - *quo* : head *timeam*, `mark`
+    - *timeam* : head *taceo*, `advcl`
+    - *pudet* : head *timeam*, `conj`
+    - *cause niée, puis cause vraie*
+
+#### CIR-12
+
+[CIR-12](phaenomena/circumstantiales.md#rule): A linking word at the start of a main clause that follows its subordinate clause (*si…, at…*, *cum…, et…*, *si…, ergo…*, *ubi…, tum…*): subordinate and main clause are not coordinated.
+
+- `cir-12a` *si non potes at certe uelis*
+    - *potes* : head *uelis*, `advcl`
+    - *at* : head *uelis*, `cc`
+    - *at en tête de l'apodose : cc sans conj*
+
+#### CIR-13
+
+[CIR-13](phaenomena/circumstantiales.md#rule): A subordinate clause that comments on the utterance rather than the event (*ut ita dicam*, *ne multa dicam*, *nisi fallor*, *si quaeris*, *si me amas*) keeps the relation its subordinator gives it: `advcl` of the main predicate, or `advcl` of the word commented on if it bears on that word alone.
+
+- `cir-13a` *ut ita dicam mors dormit*
+    - *dicam* : head *dormit*, `advcl`
+    - *ut ita dicam : advcl, non parataxis*
+
+#### CIR-14
+
+[CIR-14](phaenomena/circumstantiales.md#rule): Condition without a subordinator.
+
+- `cir-14a` *absque te esset perissem*
+    - *te* : head *esset*, `obl`
+    - *esset* : head *perissem*, `advcl`
+    - *absque te esset*
 
 ### Questions
 
@@ -2782,6 +3325,17 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *tardus* : head *nosti*, `ccomp`
     - *accusatif proleptique : obj du verbe principal, la question indirecte reste ccomp (Pinkster I, § 9.17)*
 
+#### INT-11
+
+[INT-11](phaenomena/interrogatio.md#rule): *si*, *quasi*, *tamquam*: argument or adjunct.
+
+- `int-11a` *circumfunduntur si aditum reperiant*
+    - *reperiant* : head *circumfunduntur*, `advcl`
+    - *si « pour voir si » après un verbe d'action*
+- `int-11b` *simulat quasi eat*
+    - *eat* : head *simulat*, `ccomp`
+    - *simulo quasi : argument*
+
 ### Negation
 
 [Negation](phaenomena/negatio.md#rule)
@@ -2955,6 +3509,24 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `neg-10b` *si minus, scribe*
     - *minus* : head *scribe*, `advcl`
     - *si minus « sinon » : minus reste promu, advcl*
+
+#### NEG-11
+
+[NEG-11](phaenomena/negatio.md#rule): *nullus* "not at all" agreeing with a definite subject or object (*is nullus uenit*, *tu nullus affueris*) does not quantify the noun: it negates the action.
+
+- `neg-11a` *is nullus uenit*
+    - *nullus* : head *uenit*, `advcl:pred`
+    - *nullus « pas du tout »*
+
+#### NEG-12
+
+[NEG-12](phaenomena/negatio.md#rule): Itemized negation: after a negative word, *neque… neque*, *nec… nec* or *aut… aut* list what it negates (*neminem, neque amicum neque cognatum*).
+
+- `neg-12a` *neminem habeo neque amicum neque cognatum*
+    - *neque* : head *amicum*, `cc`
+    - *amicum* : head *neminem*, `appos`
+    - *cognatum* : head *amicum*, `conj`
+    - *négation détaillée par neque… neque*
 
 ### Particles and connectives
 
@@ -3180,7 +3752,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### PRE-5
 
-[PRE-5](phaenomena/praepositiones.md#rule): *usque* before a preposition (*usque ad mortem*, *usque in finem*) is `ADV` `advmod` of the noun governed by that preposition.
+[PRE-5](phaenomena/praepositiones.md#rule): *usque* or *inde* before a preposition (*usque ad mortem*, *usque in finem*, *inde a principio*) is `ADV` `advmod` of the noun governed by that preposition.
 
 - `pre-05a` *usque ad mortem pugnauit*
     - *usque* : head *mortem*, `advmod`, `ADV`
@@ -3188,6 +3760,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `pre-05b` *usque Romam uenit*
     - *usque* : head *Romam*, `case`, `ADP`
     - *usque devant un nom sans préposition : ADP case*
+- `pre-05d` *inde a principio impudens uidetur*
+    - *inde* : head *principio*, `advmod`, `ADV`
+    - *inde devant une préposition (Pl. Bac. 1006 ; I, § 10.35)*
 
 #### PRE-6
 
@@ -3231,6 +3806,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `pre-08b` *in urbe et agris uiuunt*
     - *in* : head *urbe*, `case`
     - *préposition non répétée : elle ne dépend que du premier conjoint*
+
+#### PRE-9
+
+[PRE-9](phaenomena/praepositiones.md#rule): A measure with a prepositional phrase (*milibus duobus ultra eum*, *citra Veliam milia passuum III*, *paucis diebus ante Kalendas*) gives the distance from the landmark.
+
+- `pre-09a` *milibus duobus ultra eum constitit*
+    - *milibus* : head *eum*, `obl`
+    - *mesure auprès d'un groupe prépositionnel*
 
 ### The noun phrase
 
@@ -3351,6 +3934,44 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *partim* : head *manent*, `nsubj`, `ADV`
     - *partim + génitif partitif : partim tête du groupe, le génitif nmod*
 
+#### NOM-9
+
+[NOM-9](phaenomena/nomen.md#rule): Distributive terms.
+
+- `nom-09a` *alius alium percontamur*
+    - *alius* : head *percontamur*, `advcl:pred`
+    - *alium* : head *percontamur*, `obj`
+    - *alius alium avec un verbe pluriel*
+
+#### NOM-10
+
+[NOM-10](phaenomena/nomen.md#rule): Complements of an action noun.
+
+- `nom-10a` *domum reditus Heluetiorum*
+    - *domum* : head *reditus*, `nmod`
+    - *accusatif de direction auprès d'un nom d'action*
+
+#### NOM-11
+
+[NOM-11](phaenomena/nomen.md#rule): Neuter, adverb of place or of quantity + genitive (*hoc noctis*, *id aetatis*, *quid noui*, *ubi terrarum*, *largiter auri*): the first word is the head, with the relation of its function, and the genitive is `nmod` (NOM-2).
+
+- `nom-11a` *quid hoc uenis noctis*
+    - *hoc* : head *uenis*, `obl:tmod`
+    - *noctis* : head *hoc*, `nmod`
+    - *pronom neutre + génitif, adverbial*
+- `nom-11d` *intus aedium latent*
+    - *intus* : head *latent*, `advmod:lmod`, `ADV`
+    - *aedium* : head *intus*, `nmod`
+    - *adverbe + génitif : l'adverbe est tête (Apul. Met. 8.29.6 ; I, § 12.27)*
+
+#### NOM-12
+
+[NOM-12](phaenomena/nomen.md#rule): Enallage.
+
+- `nom-12a` *Alexandri Phrygio sub pectore ardet*
+    - *Phrygio* : head *pectore*, `amod`
+    - *énallage : l'adjectif dépend du nom avec lequel il s'accorde*
+
 ### Vocatives and interjections
 
 [Vocatives and interjections](phaenomena/uocatiuus.md#rule)
@@ -3388,7 +4009,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### VOC-3
 
-[VOC-3](phaenomena/uocatiuus.md#rule): Interjections are `INTJ`: *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *ehem*, *euge*, *eia*, *ei*, and the oaths *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*.
+[VOC-3](phaenomena/uocatiuus.md#rule): Interjections are `INTJ`: *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *hem*, *ehem*, *euge*, *eia*, *ei*, and the oaths *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*.
 
 - `sv-03c` *o tempora*
     - *o* : head *tempora*, `discourse`, `INTJ`
@@ -3446,6 +4067,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `voc-06c` *dic, quaeso, quid uelis*
     - *quaeso* : head *dic*, `parataxis:reporting`
     - *quaeso en incise : parataxis:reporting*
+
+#### VOC-7
+
+[VOC-7](phaenomena/uocatiuus.md#rule): Vocative outside address.
+
+- `voc-07a` *exspectate uenis*
+    - *exspectate* : head *uenis*, `advcl:pred`
+    - *participe au vocatif par attraction*
 
 ### Numbers
 
@@ -3753,6 +4382,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `imp-07c` *sibi placet*
     - *sibi* : head *placet*, `obl:arg`, `PRON`, lemma *sui*
     - *sibi datif exigé : obl:arg*
+- `imp-07e` *milites inuicem appellant*
+    - *inuicem* : head *appellant*, `advmod`, `ADV`
+    - *inuicem réciproque : adverbe (I, § 5.26)*
 
 #### IMP-8
 
@@ -3765,6 +4397,39 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `imp-08b` *bene habet*
     - *habet* : root, `VERB`
     - *bene habet : habeo sans sujet (Pinkster I, § 4.16)*
+
+#### IMP-9
+
+[IMP-9](phaenomena/impersonalia.md#rule): *uenit mihi in mentem*: *in mentem* is `obl:arg` of *uenit*, with `LocFig=Yes` ([LT-4](phaenomena/loca-tempora.md#rule)), and the person in the dative is `obl`.
+
+- `imp-09a` *uenit mihi mortis in mentem*
+    - *mihi* : head *uenit*, `obl`
+    - *mortis* : head *uenit*, `obl:arg`
+    - *mentem* : head *uenit*, `obl:arg`, MISC `LocFig=Yes`
+    - *uenit in mentem + génitif de la chose*
+
+#### IMP-10
+
+[IMP-10](phaenomena/impersonalia.md#rule): *coeptus sum*, *desitus sum* + passive infinitive (*urbs coepta est oppugnari*, *desitum est disputari*): the participle is the head, *sum* is `aux:pass`, and the infinitive is `xcomp` ([ACI-2](phaenomena/accusativus-cum-infinitivo.md#rule)), never `csubj:pass`.
+
+- `imp-10a` *urbs coepta est oppugnari*
+    - *est* : head *coepta*, `aux:pass`
+    - *oppugnari* : head *coepta*, `xcomp`
+    - *coeptus sum + infinitif passif*
+
+#### IMP-11
+
+[IMP-11](phaenomena/impersonalia.md#rule): *opus est*, *usus est* "there is need of": *opus* (or *usus*), `NOUN`, is the head and *est* is `cop`.
+
+- `imp-11a` *dux nobis opus est*
+    - *dux* : head *opus*, `nsubj`
+    - *nobis* : head *opus*, `obl`
+    - *opus* : root
+    - *opus est + nominatif et datif*
+- `imp-11b` *opus est istuc exquisito*
+    - *istuc* : head *exquisito*, `obj`
+    - *exquisito* : head *opus*, `obl:arg`
+    - *opus est + participe à l'ablatif, qui garde son objet*
 
 ### The double accusative
 
@@ -3876,6 +4541,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `da-09` *dulce ridet*
     - *dulce* : head *ridet*, `obl`, `ADJ`, lemma *dulcis*
     - *neutre adverbial sans entrée d'adverbe : ADJ obl (Pinkster I, § 10.45)*
+
+#### DA-10
+
+[DA-10](phaenomena/accusatiuus-duplex.md#rule): An object incorporated into the verb: *animum aduertere rem* "notice something", *ludos facere aliquem* "make fun of someone".
+
+- `da-10a` *rem animum aduertit*
+    - *rem* : head *aduertit*, `obj`
+    - *animum* : head *aduertit*, `obl:arg`
+    - *animum aduertere rem*
 
 ### *quod* and *quin* complement clauses
 
@@ -4115,6 +4789,23 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *quasi* : head *quidam*, `advmod`, `ADV`
     - *quasi « pour ainsi dire » : ADV advmod du mot modifié ; quidam seul : PRON*
 
+#### COR-10
+
+[COR-10](phaenomena/correlatiuae.md#rule): Proportion with a superlative or a comparative.
+
+- `cor-10a` *ut quisque optime dicit ita timet*
+    - *optime* : head *timet*, `advcl:cmp`
+    - *ita* : head *timet*, `advmod`
+    - *ut quisque… ita*
+
+#### COR-11
+
+[COR-11](phaenomena/correlatiuae.md#rule): Limiting or explanatory *ut*.
+
+- `cor-11a` *Clodius ut erat furiosus respondit*
+    - *furiosus* : head *respondit*, `advcl:cmp`
+    - *ut explicatif avec un verbe*
+
 ### Dislocation, parenthesis, punctuation and root
 
 [Dislocation, parenthesis, punctuation and root](phaenomena/extra.md#rule)
@@ -4271,6 +4962,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `ex-09b` *et et Marcus uenit*
     - *et* : head *et*, `reparandum`, `CCONJ`
     - *dittographie : le premier mot est reparandum du second, garde sa catégorie*
+
+#### EX-10
+
+[EX-10](phaenomena/extra.md#rule): Word announcing a sentence: *hoc*, *illud*, *ita*, *sic* followed, without a subordinator, by an independent clause that spells them out (*sic est factum: seruus uenit*; *hoc scio: non redibit*).
+
+- `ex-10a` *hoc scio: non redibit*
+    - *hoc* : head *scio*, `obj`
+    - *redibit* : head *scio*, `parataxis`
+    - *hoc annonce une phrase*
 
 ### Fixed expressions and compound subordinators
 
@@ -4568,6 +5268,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *etiam* : `advmod:emph`, `ADV`
     - *non modo… sed etiam : modo et etiam advmod:emph, non advmod:neg, sed cc ; modo dépend du premier terme, non de modo*
 
+#### FOC-6
+
+[FOC-6](phaenomena/focus.md#rule): *praecipue*, *potissimum*, *maxime* "especially", *utique*, *certe* "at least": when they bear on a constituent (*haec potissimum causa*, *hoc certe tempore*), they are `ADV` `advmod:emph` of its head, like *praesertim*.
+
+- `foc-06a` *hac causa potissimum uenit*
+    - *potissimum* : head *causa*, `advmod:emph`
+    - *potissimum porte sur le constituant qui précède*
+
 ### Lemmas and morphological features
 
 [Lemmas and morphological features](phaenomena/lemmata.md#rule)
@@ -4784,6 +5492,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *dicendum* : head *apte*, `advcl`
     - *proposition qui complète un adverbe : advcl de l'adverbe*
 
+#### CN-6
+
+[CN-6](phaenomena/complementa.md#rule): *certiorem facere* and *certior fieri* + clause (*certiorem me fecit te uenisse*, *certior factus est quid ageretur*): the clause complements the adjective, `ccomp` of *certiorem* (CN-2).
+
+- `cn-06a` *certiorem me fecit te uenisse*
+    - *uenisse* : head *certiorem*, `ccomp`
+    - *certiorem facere + infinitive*
+
 ### Wishes, injunctions and the middle voice
 
 [Wishes, injunctions and the middle voice](phaenomena/modus.md#rule)
@@ -4874,6 +5590,43 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *interpellem* : root
     - *question indignée en ut : la proposition est racine, ut mark (Pinkster I, § 6.26)*
 
+#### MOD-8
+
+[MOD-8](phaenomena/modus.md#rule): An independent clause opened by a subordinator: a wish with *ut* (*ut te di perdant*), a comparison with *quasi* (*quasi tu nescias!*), a condition with *si* on its own, a direct question with *si* (*si licet sabbato curare?*, Late Latin).
+
+- `mod-08a` *ut te di perdant*
+    - *ut* : head *perdant*, `mark`
+    - *perdant* : root
+    - *ut de souhait : mark de la racine*
+- `mod-08b` *qui illum di perdant*
+    - *qui* : head *perdant*, `advmod`, `ADV`
+    - *qui de souhait : adverbe*
+- `mod-08c` *si licet sabbato curare*
+    - *si* : head *licet*, `mark`
+    - *licet* : root
+    - *question directe en si, latin tardif (Vulg. Luc. 14.3 ; I, § 6.17)*
+
+#### MOD-9
+
+[MOD-9](phaenomena/modus.md#rule): Oaths and set phrases in the subjunctive.
+
+- `mod-09a` *peream ni piscem eum putaui*
+    - *peream* : root
+    - *putaui* : head *peream*, `advcl`
+    - *serment suivi de ni : la formule est la principale*
+- `mod-09b` *ita me di ament, gaudeo*
+    - *ita* : head *ament*, `advmod`
+    - *ament* : head *gaudeo*, `parataxis`
+    - *formule insérée sans lien : parataxis*
+
+#### MOD-10
+
+[MOD-10](phaenomena/modus.md#rule): Subject of an imperative.
+
+- `mod-10a` *aperite aliquis*
+    - *aliquis* : head *aperite*, `nsubj`
+    - *sujet indéfini d'un impératif de deuxième personne*
+
 ### Word order, hyperbaton and tmesis
 
 [Word order, hyperbaton and tmesis](phaenomena/ordo.md#rule)
@@ -4948,6 +5701,17 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `par-03a` *cum autem uenisset, abiit*
     - *autem* : head *abiit*, `discourse`
     - *connecteur dans une subordonnée initiale : il dépend du prédicat principal*
+
+#### ORD-7
+
+[ORD-7](phaenomena/ordo.md#rule): Constituent written outside its clause, or on the boundary of two clauses.
+
+- `ord-07a` *unam rem uereor ne non probes*
+    - *rem* : head *probes*, `obj`
+    - *constituant écrit avant le subordonnant dont il dépend*
+- `ord-07b` *Agamemnon cum filiam deuouisset immolauit*
+    - *Agamemnon* : head *immolauit*, `nsubj`
+    - *constituant initial commun aux deux propositions*
 
 ### Lemmatisation · Adjectifs et participes
 

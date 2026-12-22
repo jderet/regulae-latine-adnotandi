@@ -17,11 +17,18 @@ Dependency analysis follows the grammar, not word position, so non-projective tr
 
     **ORD-3.** Discontinuous conjunct (*Gallos uicit et Belgas*): the second conjunct depends on the first as `conj`, and its conjunction is `cc` ([CO-1](coordinatio.md#rule), [CO-2](coordinatio.md#rule)), even if the verb separates them.
 
-    **ORD-4.** Tmesis of a compound verb (*collo dare bracchia circum*, *inter enim iecta est*, *de me hortatur*): tokens follow the text. The isolated preverb is `ADV`, lemmatised under its own form (*circum*, *inter*, *de*), and depends on the verb as `advmod`. The verb keeps the lemma of its written form (*do*, *iacio*, *hortor*). The intensive prefix *per* separated from its adjective or adverb (*per mihi gratum*) is also `ADV` `advmod` of that word.
+    **ORD-4.** Tmesis of a compound verb (*collo dare bracchia circum*, *inter enim iecta est*, *de me hortatur*): tokens follow the text. The isolated preverb is `ADV`, lemmatised under its own form (*circum*, *inter*, *de*), and depends on the verb as `advmod`. The verb keeps the lemma of its written form (*do*, *iacio*, *hortor*). The intensive prefix *per* separated from its adjective or adverb (*per mihi gratum*) is also `ADV` `advmod` of that word. The negative prefix *in-* separated by *-que* (*inque salutatam*) is likewise `ADV` `advmod` of the participle. Poetic splits that do not detach a preverb (*cere comminuit brum*, *conque tubernalem*) follow the segmentation of the text ([SEG-6](../lemmatisatio/segmentatio.md#regles)).
 
     **ORD-5.** *-cumque*, *-libet* and *-uis* separated from their pronoun or adverb (*quae me cumque*, *qua te libet*) are `PART`, lemmatised *cumque*, *libet*, *uis*, and depend on the pronoun or adverb as `fixed`. This is the only exception to the contiguity requirement of [FIX-1](fixed.md#rule).
 
     **ORD-6.** Second-position enclitics (*-que*, *-ue*, *-ne*, *enim*, *autem*, *uero*, *quidem*) attach by function, not to their host: [CO-2](coordinatio.md#rule), [INT-2](interrogatio.md#rule), [PAR-3](particulae.md#rule), [FOC-4](focus.md#rule).
+
+    **ORD-7.** Constituent written outside its clause, or on the boundary of two clauses.
+
+    - It is written before the subordinator or in the main clause, but has a function only in the subordinate clause (*unam rem uereor ne non probes*): it depends on the predicate of the subordinate clause.
+    - It opens the sentence, is followed by a subordinate clause, and fits both clauses (*Agamemnon, cum deuouisset Dianae filiam, immolauit*): it depends on the main predicate.
+    - An initial dative or accusative required by the subordinate clause alone (*Caesari cum id nuntiatum esset, maturat*) depends on that clause.
+    - Nominative *quisque* or *ipse* written inside an ablative absolute (*relictis suis quisque stationibus concurrerunt*) depend on the main predicate, as `advcl:pred` or `nsubj` ([NOM-9](nomen.md#rule)).
 
 **Tests.**
 
@@ -34,6 +41,7 @@ Dependency analysis follows the grammar, not word position, so non-projective tr
 - Discontinuity of coordinated constituents is described in § 23.101. Hence ORD-3.
 - § 23.102 describes tmesis in the strict sense (separation of preverb and verb), and also that of *per-* and of *-cumque*, *-libet*, *-uis*. Hence ORD-4 and ORD-5.
 - The position of the enclitics (*-que*, *-ue*, *-ne*) is described in § 23.36–23.37. Hence ORD-6.
+- ORD-7 follows II, § 23.65 and 23.67 (*Agamemnon, cum deuouisset…*, Cic. *Off.* 3.95; *relictis suis quisque stationibus*, Liv. 32.24.4). Tmesis of negative *in-* is described in § 23.102–23.103.
 
 **Compared with adnotationes-latinae.** That standard does not deal with word order. It sets no rule on projectivity or tmesis. This page does not depart from it.
 

@@ -19,9 +19,13 @@
 
     **OC-5.** A complement introduced by *pro* or *tamquam* (*pro hoste habere*) is still `xcomp`, with *pro* as its `case`.
 
-    **OC-6.** An object complement that is not in the accusative is also `xcomp` of the verb: predicative dative (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), genitive (*aliquid sui iuris facere*) or adverb (*tepide habere*, *ita habere*). The dative of the person (*mihi*, *tibi*) keeps its relation (`obl:arg` or `obl`, [OBQ-2](obliqui.md#rule), [OBQ-3](obliqui.md#rule)).
+    **OC-6.** An object complement that is not in the accusative is also `xcomp` of the verb: predicative dative (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), genitive (*aliquid sui iuris facere*), adverb (*tepide habere*, *ita habere*) or ablative with *utor* (*eo amico utebatur*: *eo* `obl:arg`, *amico* `xcomp`). The dative of the person (*mihi*, *tibi*) keeps its relation (`obl:arg` or `obl`, [OBQ-2](obliqui.md#rule), [OBQ-3](obliqui.md#rule)).
 
     **OC-7.** *se habere* "to be in such a state, to behave" + manner adverb (*bene se habet*, *res sic se habet*, *parce ac duriter se habere*) is not an object complement: the adverb is `advmod` of the verb, even though it is required, and *se* is `obj` ([IMP-7](impersonalia.md#rule)). OC-6 applies only when the adverb qualifies an object other than the subject (*aliquem tepide habere* "to treat coldly").
+
+    **OC-8.** *lucri facere* "gain", *compendi facere* "save", *sumpti facere* "spend" (*aliquid lucri facere*): the genitive is frozen and does not say what the object becomes. It is not an object complement (OC-6) but `obl:arg` of the verb. It keeps this relation in the passive (*pecunia lucri facta est*).
+
+    **OC-9.** *habeo*, *teneo* + object + perfect passive participle (*compertum habeo*, *exploratum habeo*, *uinctum habere aliquem*): the verb stays the head, the object is `obj` and the participle `xcomp`, like any object complement (OC-1). *habeo* is never `aux` ([COP-4](copula.md#rule)). If the object is a clause (*compertum habeo te errare*), it is `ccomp` of *habeo*.
 
 **Tests.** Object complement or free predicative? Remove the second accusative. If the meaning of the verb changes (*reddo* "render" → "give back"; *facio* "make (into)" → "do"), apply OC-1. If it does not, the word is a free predicative ([PRD-1](praedicatiuum.md#rule)).
 
@@ -35,6 +39,7 @@
 - The presence of *esse* is the formal criterion that separates the object complement from the AcI (OC-4).
 - Pinkster also counts as object complements the genitive (§ 9.42), the predicative dative (§ 9.43: *ludibrio … me habuisti*, *vitio dabis*), the ablative (§ 9.44), the adverb (§ 9.45: *tepide habeantur*) and the prepositional phrase (§ 9.46); hence OC-5 and OC-6.
 - With *se habere*, the manner adverb is obligatory (*parce ac duriter se habere*, Ter. *Ad.* 45–6), but it is an adjunct required by the verb, not a complement: Pinkster compares it with the object required by transitive verbs (*On Latin Adverbs*, 1972, § 6.1.2.2); hence OC-7. The treebanks agree: `advmod` in ITTB (60 times), UDante (20) and PROIEL (7 against 6 `xcomp`).
+- OC-8 follows I, § 4.67: these genitives are idioms outside the case system. OC-9 follows I, § 4.88 and 7.37, where the participle is an object complement and not part of a perfect. *utor* with a second ablative is described in § 4.89.
 
 **Compared with adnotationes-latinae.** The rule is the same (decision 28). **Validated departure** (11 December 2026): it also rules out `advcl:pred`, which CIRCSE uses 4 times with *reddo*, *praesto* and *habeo*.
 

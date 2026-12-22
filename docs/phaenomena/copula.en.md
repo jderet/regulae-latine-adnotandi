@@ -31,6 +31,12 @@
 
     **COP-4.** Only *sum* is a copula. *fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor* and *dicor* are full verbs: they are heads, and their complement is `xcomp`.
 
+    **COP-5.** A name with *nomen est* (*nomen mihi est Phronesium*, *cui Veterum nomen est*): the name given is the predicate, hence the head, whether it agrees with *nomen* (nominative), agrees with the person (dative) or is in the genitive. *nomen* is its `nsubj` and the person in the dative its `obl` ([OBQ-3](obliqui.md#rule)). This rule overrides the order of COP-1, which would make the proper name the subject. With *nomen do*, *indo*, *impono* (*Gelasimo nomen mi indidit*), *nomen* is `obj`, the person `obl:arg`, and the name given is `xcomp` of the verb, whatever its case ([OC-6](complementum-obiecti.md#rule)); in the passive, *nomen* is `nsubj:pass`.
+
+    **COP-6.** Cleft sentences. *Charilaus fuit qui uenit*, *quis est qui reuocat?*: the subject complement of *sum* is an autonomous relative clause; *sum* is the head (COP-2), the highlighted term is `nsubj` and the relative is `xcomp:relcl`. The same holds for *hoc est quod*, *quid est quod*, *quid est cur* "that is why, why on earth", where *quod* is an adverbial accusative of the relative pronoun, `obl` in its own clause. If the relative only says what sort of person or thing exists (*nemo est qui nesciat*, *nihil est quod timeas*, subjunctive), it is `acl:relcl` of the pronoun ([REL-1](relativa.md#rule)). If the highlighted term is an adverb or an adjunct phrase (*non temere est quod coruos cantat*, *iam diu est cum…*, *tertius dies est quod…*, *inde est quod*), it is the predicate, hence the head, *est* is `cop`, and the *quod* or *cum* clause is `csubj`, with its subordinator as `mark`.
+
+    **COP-7.** *sum* + present participle. If the participle is `ADJ` under [PTC-5](participium.md#rule) (*sapiens est*, *patiens est*), *sum* is `cop` (COP-1). If it is `VERB` (*bibentes sunt*, *erat docens*), the sequence is a single verbal expression: the participle is the head and *sum* is `aux`. In the perfect passive, *sum* stays `aux:pass` in all its tenses (*laudatus fui*, *deletum fuisse*), including the infinitive *fore* (*dices deceptum fore*).
+
 **Tests.**
 
 1. Participle with *sum* (perfect passive, perfect of a deponent, or future). Ask whether it can take an agent or a time adjunct of the action (*urbs a Gallis capta est*, *cras profecturus est*). If so, it is verbal (COP-3). If not, it is adjectival (COP-1): *doctus est* "he is learned". When in doubt, apply COP-3.
@@ -57,6 +63,10 @@
     - **Rank 3 and test 4.** Pinkster lists *Samia mihi mater fuit* (Terence, *Eun.* 106) and *sunt mihi bis septem praestanti corpore Nymphae* (Virgil, *Aen.* 1.71) among possessive datives (§ 4.26): the adjective and the ablative of quality describe the subject. He compares the construction with *habeo* (§ 4.26), hence the test.
     - **Complement of the subject complement.** The valency of *sum* plus its subject complement is that of the subject complement (§ 4.92: *dignus* with the ablative). An adjective's complement therefore depends on it.
     - Pinkster hesitates over an adverb on its own: he treats *bene fui* as two-place *sum* (§ 4.95), but takes several adverbs of this type as manner adjuncts (§ 9.36). The standard keeps the adverb as predicate when it is alone (rank 4).
+
+COP-5 follows the appendix to § 13.18 (I), which gives the three agreement patterns of the name with *nomen est* and *nomen do*: the name says what the *nomen* is, so it is the complement. COP-6 follows II, § 22.12 (*Charilaus fuit qui…*, Liv. 8.25.10; *non temere est quod*, Pl. *Aul.* 624) and, for *hoc est quod* and *quid est cur*, II, § 15.14 and 18.39. *fore* with the perfect participle is described in I, § 7.75 (Pl. *St.* 610). COP-7 follows I, § 7.79: *sum* and the present participle form a complex verbal expression there; the medieval treebanks (ITTB, LLCT) use `aux`.
+
+**Departures from Pinkster.** Two analyses knowingly depart from Pinkster: *sum* with a place or a possessive dative stays `cop` (COP-1), and *fio* with a perfect participle is not an auxiliary (COP-4). The reasons are summed up on the [Rules](../regulae.md#departures-from-pinkster) page.
 
 **Compared with adnotationes-latinae.** The rule is the same. This page only spells out the participle test, the list of predicates and their order when there are several.
 

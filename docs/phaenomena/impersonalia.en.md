@@ -20,10 +20,10 @@ UD attaches a subject clause as `csubj`. The treebanks diverge:
     **IMP-3.** Verbs of feeling (*pudet*, *piget*, *paenitet*, *taedet*, *miseret*):
 
     - the person who feels, in the accusative, is `obj`;
-    - the cause, in the genitive, is `obl:arg`;
+    - the cause, in the genitive, is `obl:arg`; so is the genitive of the person before whom one feels shame (*deum me pudet*);
     - if the cause is a clause or a neuter pronoun (*facti nec facti piget*, *hoc me pudet*), it is `csubj` or `nsubj`.
 
-    **IMP-4.** *interest* and *refert*: the person concerned, in the genitive (*aratoris interest*), or the possessive in the feminine ablative (*mea*, *tua*, *sua*), is `obl:arg`; the possessive stays `DET`. The thing that matters is `csubj` (a clause) or `nsubj` (a neuter pronoun).
+    **IMP-4.** *interest* and *refert*: the person concerned, in the genitive (*aratoris interest*), or the possessive in the feminine ablative (*mea*, *tua*, *sua*), is `obl:arg`; the possessive stays `DET`. The thing that matters is `csubj` (a clause) or `nsubj` (a neuter pronoun). The degree is an adjunct: `obl` for a genitive (*magni*, *tanti interest*), `advmod` for an adverb (*multum*, *maxime*). So is the purpose in *ad* + accusative, `obl` (*ad honorem nostrum interest*).
 
     **IMP-5.** Impersonal passive (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*): the participle is the head, *est* is `aux:pass`, and there is no subject. A clause depending on the verb (*dictum est quod…*, *persuasum est ut…*) is `csubj:pass`. A dative required by the verb is `obl:arg` ([OBQ-1](obliqui.md#rule): *mihi persuasum est*). The dative of agent is `obl:agent` ([AG-2](agens.md#rule): *mihi deliberatum est*), and a free dative `obl` ([OBQ-3](obliqui.md#rule)).
 
@@ -36,9 +36,15 @@ UD attaches a subject clause as `csubj`. The treebanks diverge:
     - `obl` (*secum*, *inter se*);
     - `nsubj` in an infinitive clause (*dixit se uenturum*, [ACI-1](accusativus-cum-infinitivo.md#rule)).
 
-    It is never `expl`, even with a middle meaning (*se mouere*, *se recipere*). *inter se* "mutually" is `obl`. The possessive *suus* is `DET` with `Reflex=Yes` ([POS-2](possessiuus.md#rule)).
+    It is never `expl`, even with a middle meaning (*se mouere*, *se recipere*). *inter se* "mutually" is `obl`. *inuicem* "mutually, in turn" is `ADV` `advmod`; *in uicem*, in two words, is `obl`. The superfluous reflexive dative (*tibi habe*, *sibi uelle*) is `obl` too. The possessive *suus* is `DET` with `Reflex=Yes` ([POS-2](possessiuus.md#rule)).
 
     **IMP-8.** Impersonal *est* ("it is possible, it is allowed, it is the case that") + infinitive or clause (*scire est*, *est ut*): *est* is the head (`AUX`, [COP-2](copula.md#rule)), and the infinitive or clause is its `csubj` (IMP-1). Impersonal *habet* (*bene habet* "that's good") is `VERB` with no subject. In Late Latin, *habet* "there is" (and *facit*) takes an accusative: it is `obj`, unless it is an extent of space or time (`obl:lmod`, `obl:tmod`, [LT-1, LT-2](loca-tempora.md#rule)).
+
+    **IMP-9.** *uenit mihi in mentem*: *in mentem* is `obl:arg` of *uenit*, with `LocFig=Yes` ([LT-4](loca-tempora.md#rule)), and the person in the dative is `obl`. The thing thought of is `nsubj` in the nominative (*haec mihi in mentem ueniunt*), `csubj` if it is a clause (*in mentem uenit ut…*), and `obl:arg` in the genitive: the verb is then impersonal (*uenit mihi Platonis in mentem*), as in IMP-3.
+
+    **IMP-10.** *coeptus sum*, *desitus sum* + passive infinitive (*urbs coepta est oppugnari*, *desitum est disputari*): the participle is the head, *sum* is `aux:pass`, and the infinitive is `xcomp` ([ACI-2](accusativus-cum-infinitivo.md#rule)), never `csubj:pass`. The passive of the first verb merely repeats that of the infinitive. The subject is `nsubj:pass` of *coeptus*; with an impersonal infinitive there is no subject.
+
+    **IMP-11.** *opus est*, *usus est* "there is need of": *opus* (or *usus*), `NOUN`, is the head and *est* is `cop`. The thing needed is `obl:arg` in the ablative (*opus est pecunia*) and `nsubj` in the nominative (*dux nobis opus est*). The person in the dative is `obl`. A neuter participle in the ablative (*mature facto opus est*, *opus est istuc exquisito*) is itself `obl:arg` and keeps its complements: *istuc* `obj`, a clause `ccomp`. An infinitive or a clause is `csubj` (IMP-1).
 
 **Tests.**
 
@@ -55,6 +61,7 @@ UD attaches a subject clause as `csubj`. The treebanks diverge:
 - UD defines `csubj` for a subject clause, and reserves `expl` for languages with an empty subject. Latin has none.
 - Four treebanks out of six use `csubj` under *licet* and *oportet* (CIRCSE, Perseus, LLCT, UDante).
 - He also describes existential *est* with an infinitive or a clause as subject (§ 4.15: *scire est*), and impersonal *habet* (§ 4.16: *bene habet*; in Late Latin, *habet* and *facit* as "one-place verbs with an accusative argument", close to the *sujet réel* of French *il y a*); hence IMP-8.
+- *deum me pudet* is described in § 4.48 (I, appendix), degree and purpose with *interest* in § 4.49, the superfluous reflexive dative in § 10.70 (appendix). *inuicem* is described in § 5.26. IMP-9 follows I, § 4.36 (genitive or nominative subject; Cic. *Fin.* 5.2). IMP-10 follows I, § 5.13, which treats *coepi* and *desino* as phasal auxiliaries put in the passive to match the infinitive. IMP-11 follows I, § 4.33 and 5.14, and II, § 15.133 (*opus mi est istuc exquisito*).
 
 **Compared with adnotationes-latinae.** That standard does not detail impersonal verbs. This page extends rule [ACI-1](accusativus-cum-infinitivo.md#rule) (`csubj`) and does not depart from it.
 

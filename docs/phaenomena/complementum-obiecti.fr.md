@@ -19,13 +19,19 @@
 
     **OC-5.** Un attribut introduit par *pro* ou *tamquam* (*pro hoste habere*) est encore `xcomp`. *pro* est son `case`.
 
-    **OC-6.** Un attribut de l'objet qui n'est pas à l'accusatif est aussi `xcomp` du verbe : datif prédicatif (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), génitif (*aliquid sui iuris facere*) ou adverbe (*tepide habere*, *ita habere*). Le datif de la personne (*mihi*, *tibi*) garde sa relation (`obl:arg` ou `obl`, [OBQ-2](obliqui.md#regle), [OBQ-3](obliqui.md#regle)).
+    **OC-6.** Un attribut de l'objet qui n'est pas à l'accusatif est aussi `xcomp` du verbe : datif prédicatif (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), génitif (*aliquid sui iuris facere*), adverbe (*tepide habere*, *ita habere*) ou ablatif avec *utor* (*eo amico utebatur* : *eo* `obl:arg`, *amico* `xcomp`). Le datif de la personne (*mihi*, *tibi*) garde sa relation (`obl:arg` ou `obl`, [OBQ-2](obliqui.md#regle), [OBQ-3](obliqui.md#regle)).
 
     **OC-7.** *se habere* « être dans tel état, se comporter » + adverbe de manière (*bene se habet*, *res sic se habet*, *parce ac duriter se habere*) n'est pas un attribut de l'objet : l'adverbe est `advmod` du verbe, même s'il est exigé, et *se* est `obj` ([IMP-7](impersonalia.md#regle)). OC-6 ne s'applique que si l'adverbe qualifie un objet autre que le sujet (*aliquem tepide habere* « traiter froidement »).
+
+    **OC-8.** *lucri facere* « gagner », *compendi facere* « épargner », *sumpti facere* « dépenser » (*aliquid lucri facere*) : le génitif est figé et ne dit pas ce que devient l'objet. Il n'est pas attribut (OC-6), mais `obl:arg` du verbe. Au passif (*pecunia lucri facta est*), il garde cette relation.
+
+    **OC-9.** *habeo*, *teneo* + objet + participe parfait passif (*compertum habeo*, *exploratum habeo*, *uinctum habere aliquem*) : le verbe reste la tête, l'objet est `obj` et le participe `xcomp`, comme tout attribut de l'objet (OC-1). *habeo* n'est jamais `aux` ([COP-4](copula.md#regle)). Si l'objet est une proposition (*compertum habeo te errare*), elle est `ccomp` de *habeo*.
 
 **Tests.** Attribut de l'objet ou prédicatif libre : si on supprime le second accusatif et que le verbe change de sens (*reddo* « rendre » → « restituer » ; *facio* « rendre » → « faire »), on applique OC-1. Si le sens reste le même, c'est un prédicatif libre ([PRD-1](praedicatiuum.md#regle)).
 
 **Fondements.** Pinkster (I, § 4.87–4.89) fait de l'attribut de l'objet un troisième argument du verbe (« object complement »). Il note l'ambiguïté avec l'infinitive sans *esse* après *puto* (§ 4.87). La catégorie qui peut être attribut de l'objet est donnée au tableau 9.7 (§ 9.20). UD rend l'attribut obligatoire par `xcomp` (page `xcomp` : *I consider her honest*). C'est l'analyse de tous les treebanks UD, CIRCSE compris dans 17 cas sur 21. La présence de *esse* est le critère formel qui sépare l'attribut de l'objet de l'infinitive (OC-4). Pinkster compte aussi parmi les attributs de l'objet le génitif (§ 9.42), le datif prédicatif (§ 9.43 : *ludibrio … me habuisti*, *vitio dabis*), l'ablatif (§ 9.44), l'adverbe (§ 9.45 : *tepide habeantur*) et le groupe prépositionnel (§ 9.46), d'où OC-5 et OC-6. Avec *se habere*, l'adverbe de manière est obligatoire (*parce ac duriter se habere*, Ter. *Ad.* 45–6), mais c'est un satellite exigé par le verbe, non un attribut : Pinkster le compare à l'objet qu'exigent les verbes transitifs (*On Latin Adverbs*, 1972, § 6.1.2.2), d'où OC-7. C'est l'analyse des treebanks : `advmod` dans ITTB (60 fois), UDante (20) et PROIEL (7 contre 6 `xcomp`).
+
+OC-8 suit I, § 4.67 : ces génitifs sont des tours figés, hors du système des cas. OC-9 suit I, § 4.88 et 7.37, où le participe est attribut de l'objet et non partie d'un parfait. *utor* avec un second ablatif est décrit au § 4.89.
 
 **Par rapport à adnotationes-latinae.** La norme est la même (décision 28). **Écart validé** (11 décembre 2026) : elle exclut en plus `advcl:pred`, que CIRCSE emploie 4 fois avec *reddo*, *praesto* et *habeo*.
 

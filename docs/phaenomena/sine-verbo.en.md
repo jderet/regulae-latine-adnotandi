@@ -9,7 +9,11 @@
 
     **SV-2.** If the missing verb is a full verb, the ellipsis rule applies (ELL-1). The verb may be written in a neighbouring member, or only suggested by the sense: *Petrus autem ad eam* ("went").
 
-    **SV-3.** A verbless clause made of a single phrase is the root of its sentence, with its dependents. This covers titles, addresses, dates and exclamations (*o tempora*).
+    **SV-3.** A verbless clause made of a single phrase is the root of its sentence, with its dependents. This covers titles, addresses, dates, a name written alone (a shop sign, the caption of a picture) and exclamations (*o tempora*), whatever the case of the noun.
+
+    **SV-4.** One-word answer. An adverb or particle answering a question or an order (*ita*, *etiam*, *sane*, *minime*, *non*, *immo*) is the root of its sentence and keeps its category. So is the repeated verb (*Venit? — Venit.*). If the answer contains other remains of the clause, [ELL-1](ellipsis.md#rule) designates the head (*non ego*: [NEG-7](negatio.md#rule)). When a full clause follows (*Minime, nam abiit*; *Ita, uenit*), the answer word is `parataxis` of the predicate if punctuation separates them; otherwise it has its ordinary relation. *immo* followed by a clause stays `advmod` ([PAR-4](particulae.md#rule)), with or without a comma.
+
+    **SV-5.** Letter formulas. The heading *Cicero Attico salutem* (*s.*, *sal.*, *s. d.*) is a sentence whose verb is missing: *Cicero* is the root ([ELL-1](ellipsis.md#rule)), and *Attico* and *salutem* depend on it as `orphan`. If *dicit* (*d.*) is written, it is the head: *Cicero* `nsubj`, *Attico* `obl:arg`, *salutem* `obj`. *Vale* is the root of its sentence ([VOC-6](uocatiuus.md#rule)). Place and date (*Datum Kalendis Maiis Brundisio*) form a sentence whose root is the participle; without a participle, [ELL-1](ellipsis.md#rule).
 
 **Tests.**
 
@@ -24,6 +28,7 @@
 - Pinkster (I, § 4.96) describes nominal sentences as copular clauses in which the form of *sum* is not expressed.
 - UD adds no node for a missing copula, since the copula has no dependents.
 - CIRCSE applies this principle to every form of predicate, in Tacitus as in Seneca.
+- SV-3 also follows I, § 12.17 (isolated nominatives: titles, signs, captions) and 6.35 (exclamations). SV-4 follows I, § 6.37, on the forms of answers. SV-5 follows II, § 24.50, on the opening and closing of letters.
 
 **Compared with adnotationes-latinae.** The rule is the same (decision 68).
 

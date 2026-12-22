@@ -18,7 +18,7 @@
     **NP-6.** Dates :
 
     - *Kalendis Ianuariis*, *Idibus Martiis* : le nom du jour est `obl:tmod` du verbe, et le nom du mois, un adjectif, en est `amod` ;
-    - *ante diem tertium Kalendas Apriles* (*a. d. III Kal. Apr.*) : *diem* est `obl:tmod` du verbe, *ante* est son `case`, *tertium* (ou *III*) son `amod` ([NUM-5](numeri.md#regle)), *Kalendas* son `nmod`, et *Apriles* `amod` de *Kalendas* ;
+    - *ante diem tertium Kalendas Apriles* (*a. d. III Kal. Apr.*) : *diem* est `obl:tmod` du verbe, *ante* est son `case`, *tertium* (ou *III*) son `amod` ([NUM-5](numeri.md#regle)), *Kalendas* son `nmod`, et *Apriles* `amod` de *Kalendas*. La date ainsi formée peut être régie par une autre préposition (*in ante diem V Kalendas Nouembris*, *ex ante diem*) : elle est aussi `case` de *diem*, et *ante* reste `case` ;
     - *pridie Kalendas Ianuarias*, *postridie Idus* : *pridie* est un adverbe, `ADV` `advmod:tmod` du verbe ([LT-3](loca-tempora.md#regle)), et le nom du jour, qu'il régit, en est `obl` ;
     - la date consulaire (*M. Messala M. Pisone consulibus*) est un ablatif absolu ([ABS-1](ablativus-absolutus.md#regle)) : *consulibus* est la tête `advcl:abs`, et les noms des consuls sont ses `nsubj`, coordonnés entre eux.
 
@@ -28,6 +28,8 @@
 2. Une personne ou deux ? Si l'on peut insérer *et* sans changer le sens, ce sont deux personnes (`conj`). Dans *Castor Pollux*, ce sont deux dieux, et le test l'indique.
 
 **Fondements.** Pinkster décrit les noms propres dans le groupe nominal (I, ch. 11) et les combinaisons de noms qui ressemblent à des appositions (§ 11.81, § 11.89). Le nom propre et le nom de fonction forment une apposition restrictive (§ 11.81), d'où NP-4. *pridie* dans *pridie Kalendas Ianuarias* est pour lui un adverbe qui régit un groupe nominal, et non une préposition, puisqu'il s'emploie normalement sans forme casuelle ; il juge l'accusatif de *Kalendas* difficile à expliquer, là comme dans *ante diem tertium Kalendas* (I, § 12.24). UD prévoit `flat:name` pour les noms de personne en plusieurs mots, la tête à gauche, et l'analyse syntaxique ordinaire pour les noms qui ont une structure interne. Il prévoit `Abbr=Yes` pour les abréviations, dont la forme écrite est conservée. Les treebanks qui annotent le plus de noms composés emploient `flat:name` : PROIEL 452 cas au même cas sur 480, Perseus 17 sur 17.
+
+La date régie par une seconde préposition est décrite en II, § 23.6 (Cic. *Catil.* 1.7), et I, § 10.29.
 
 **Par rapport à adnotationes-latinae.** La norme ne traite pas les noms composés ni les abréviations. La présente fiche ne s'en écarte pas.
 

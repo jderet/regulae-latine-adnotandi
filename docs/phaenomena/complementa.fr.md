@@ -18,6 +18,8 @@
 
     **CN-5.** Une proposition qui complète un adverbe (*apte ad dicendum*, *satis ad uiuendum*) en dépend en `advcl`. Une comparative relève de [COR-1](correlatiuae.md#regle).
 
+    **CN-6.** *certiorem facere* et *certior fieri* + proposition (*certiorem me fecit te uenisse*, *certior factus est quid ageretur*) : la proposition complète l'adjectif, `ccomp` de *certiorem* (CN-2). *certiorem* est `xcomp` du verbe ([OC-1](complementum-obiecti.md#regle), [OC-3](complementum-obiecti.md#regle)). Avec un nom et un verbe support (*spem habeo fore ut*, *consilium cepit abire*, *potestatem fecit ut*), la proposition est `acl` du nom (CN-1), et non un argument du verbe.
+
 **Tests.**
 
 1. Complément du nom ou du verbe ? Si la proposition ne peut pas se rattacher au verbe sans changer de sens (*nuntium accepi te…* : *accepi te…* est impossible), elle complète le nom (CN-1).
@@ -25,6 +27,8 @@
 3. Sujet ou complément ? Avec *sum*, on remplace la proposition par *hoc*. Si *hoc tempus est*, *hoc necesse est* conviennent, la proposition est le sujet (CN-4).
 
 **Fondements.** Pinkster (II, § 17.1) note que les propositions qui dépendent d'un nom, d'un adjectif ou d'un adverbe sont pour la plupart exigées par le sens de ce mot, « comparables à des arguments ». Ces mots appartiennent aux mêmes classes que les verbes qui régissent une proposition (*nuntius* comme *nuntio*, *cupiditas* comme *cupio*). D'où un traitement parallèle à celui des verbes, avec les relations qu'UD permet sous un nom (`acl`) ou un adjectif (`xcomp`, `ccomp`) : CN-1 et CN-2. Les adjectifs à deux places (§ 4.99–4.104) se construisent avec un adjectif verbal, une proposition en *ut* ou une relative autonome (*dignus*, *indignus*, § 17.21 et § 18.19), d'où CN-3. Les propositions au niveau de l'adverbe sont décrites au § 17.35, d'où CN-5.
+
+CN-6 suit II, § 17.22–17.28, qui traite la proposition après *certior* au niveau du groupe adjectival, et § 17.2–17.16 pour les noms avec verbe support.
 
 **Par rapport à adnotationes-latinae.** La norme fait de l'infinitif ou de la proposition sujet d'un prédicat un `csubj` (*necesse est* + infinitif), comme CN-4. Elle ne traite pas les compléments de nom et d'adjectif. La présente fiche ne s'en écarte pas.
 

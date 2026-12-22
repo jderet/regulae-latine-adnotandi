@@ -17,16 +17,18 @@
 
     **DA-6.** Ce n'est pas un double accusatif quand le second accusatif est l'attribut de l'objet (*eum consulem creant*, *me miserum facis*). Il relève de [OC-1](complementum-obiecti.md#regle) (`xcomp`), et les deux accusatifs deviennent nominatifs au passif.
 
-    **DA-7.** L'accusatif de relation, qui désigne la partie du corps ou l'aspect concerné, est `obl` du verbe ou de l'adjectif qu'il précise, même auprès d'un participe passif : *tremit artus*, *os umerosque deo similis*, *nuda pedem*. Ce n'est pas un objet.
+    **DA-7.** L'accusatif de relation, qui désigne la partie du corps ou l'aspect concerné, est `obl` du verbe ou de l'adjectif qu'il précise, même auprès d'un participe passif : *tremit artus*, *os umerosque deo similis*, *nuda pedem*. Ce n'est pas un objet. De deux accusatifs qui désignent un tout et sa partie (*Latagum occupat os*), le tout est `obj` et la partie `obl`.
 
     **DA-8.** Avec un verbe d'habillement au passif autocausatif (*induor*, *exuor*, *cingor*, *accingor*, *amicior*), l'accusatif du vêtement est `obj` : *indutus togam*, *galeam induitur*. Le sujet reste `nsubj:pass` ([MOD-5](modus.md#regle)).
 
     **DA-9.** Un neutre à l'accusatif employé comme circonstant de manière ou de quantité (« accusatif adverbial ») :
 
     - si le Vocabularium a pour cette forme une entrée d'adverbe (*multum*, *plurimum*, *paulum*, *nimium*, *tantum*, *facile*), c'est cet adverbe, `ADV` `advmod` ([LA-2](../lemmatisatio/aduerbia.md#regles)) ;
-    - sinon, le neutre garde sa catégorie et son lemme (`ADJ`, `DET`) et dépend du verbe en `obl`, comme *nihil* adverbial ([NEG-6](negatio.md#regle)) : *dulce ridentem*, *acerba tuens*, *horrendum stridens*.
+    - sinon, le neutre garde sa catégorie et son lemme (`ADJ`, `DET`) et dépend du verbe en `obl`, comme *nihil* adverbial ([NEG-6](negatio.md#regle)) : *dulce ridentem*, *acerba tuens*, *horrendum stridens*. Un pronom neutre auprès d'un verbe qui a un sens complet sans lui est aussi `obl` : *quid rides ?* « pourquoi ris-tu ? », *id gaudeo*, *quid prodest ?* « en quoi ? ».
 
     Un neutre que le verbe exige reste `obj` (*pauca loquitur*) ou `obl:arg` (DA-2).
+
+    **DA-10.** Objet incorporé au verbe : *animum aduertere rem* « remarquer une chose », *ludos facere aliquem* « se jouer de quelqu'un ». Le nom et le verbe valent ensemble un verbe transitif. L'objet de l'ensemble, qui devient sujet au passif (*id animum aduersum est*), est `obj` ; le nom incorporé est `obl:arg`, comme le second accusatif de DA-1. Si le nom est le seul accusatif (*animum aduerte*, *ludos facere alicui*), il est `obj`.
 
 **Tests.**
 
@@ -38,6 +40,8 @@
 Pinkster range l'accusatif de relation parmi les circonstants de relation (I, § 10.92 : *tremit artus*), y compris auprès d'un participe passif, dont le statut est « très discuté » (§ 5.7), d'où DA-7. Avec les verbes d'habillement, il parle au contraire d'un passif autocausatif « qui régit un objet à l'accusatif » (§ 5.20 : *indutus*), d'où DA-8. Il traite enfin les neutres à l'accusatif comme des circonstants de manière (§ 10.45, « *inner objects* » ou « accusatifs adverbiaux ») ou de quantité (§ 10.63 : *multum*, *plurimum*), d'où DA-9. Les treebanks font de *multum*, *plurimum* et *nimium* des `ADV` `advmod` (PROIEL 31 fois pour *multum*).
 
 UD n'admet qu'un `obj` par prédicat et réserve `iobj` au second objet nu. Notre règle OBQ-2 n'emploie pas `iobj` en latin, et le troisième argument prend donc la relation des autres arguments non objets, `obl:arg` ([OBQ-1](obliqui.md#regle)).
+
+DA-10 suit I, § 4.79 (incorporation de l'objet). Le tout et la partie à l'accusatif sont traités au § 10.92 (I ; Verg. *Aen.* 10.698–699), le pronom neutre adverbial aux § 4.98 (appendice) et 10.89.
 
 **Par rapport à adnotationes-latinae.** La norme ne traite pas le double accusatif. La présente fiche ne s'en écarte pas. Elle s'écarte de CIRCSE, qui met la personne en `iobj`, par cohérence avec OBQ-2.
 

@@ -13,9 +13,13 @@
 
     **POS-4.** Un possessif employé seul (*suos*, *meis* : « les siens », « les miens ») garde son lemme (*suus*, *meus*) et sa catégorie (`DET`). Il prend la relation de sa fonction.
 
+    **POS-5.** Génitif apposé à un possessif (*tuum, hominis simplicis, pectus*, *mea unius opera*, *nostra omnium patria*) : le possessif vaut le génitif du pronom personnel. Le nom, l'adjectif ou le numéral au génitif qui en précise le référent est `appos` du possessif, et non `nmod` du nom. Un datif réfléchi qui renforce le possessif (*suo sibi gladio*) est `obl` du verbe.
+
 **Tests.** On regarde l'accord. Si le génitif s'accorde avec le nom en cas, genre et nombre, on applique POS-3. Sinon, on applique POS-1. Dans *eius modi*, les deux mots sont au génitif et s'accordent : POS-3.
 
 **Fondements.** Pinkster (I, § 3.8) sépare les adjectifs possessifs, qui s'accordent, des pronoms et déterminants. Le génitif *eius* n'est pas un possessif mais le génitif d'un pronom : il fonctionne comme un génitif complément du nom, sans accord. Pour UD, un nominal au génitif qui complète un nom est `nmod` ; `det` suppose une relation de détermination, que l'accord signale en latin. C'est l'analyse de CIRCSE (14 sur 17), Perseus (79 sur 79), ITTB (99 %) et UDante (91 %). PROIEL fait de *eius* un `det` : c'est un effet de la conversion de son `atr`.
+
+POS-5 suit I, § 11.29 et 11.84 (*tuum, hominis simplicis, pectus*, Cic. *Phil.* 2.111), et § 11.30 pour *suus sibi*.
 
 **Par rapport à adnotationes-latinae.** La norme fixait la catégorie (`DET`) mais pas la relation. POS-1 tranche pour `nmod`, comme CIRCSE. POS-4 suit la décision 101.
 

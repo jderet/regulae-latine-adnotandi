@@ -11,6 +11,8 @@
 
     **SUB-3.** Substantival plurals of the quantifiers of [DET-1](determinans.md#rule) are `DET`, under the lemma of the singular, even when Lewis & Short or the Vocabularium gives them a noun entry (an exception to SUB-1 and to [LS-3](../lemmatisatio/substantiua.md)): *omnes*, *omnia* ⇒ *omnis*; *cuncti*, *cuncta* ⇒ *cunctus*; *multi*, *multa* ⇒ *multus*; *pauci*, *pauca* ⇒ *paucus*; *ceteri*, *cetera* ⇒ *ceterus*; *reliqui* ⇒ *reliquus*; *plerique* ⇒ *plerusque*; *nonnulli* ⇒ *nonnullus*; *complures* and *aliquot*, which have no singular, keep their form. They are never `NOUN`. Homographs with an unrelated sense keep their own entry: *multa* "fine" (`NOUN`), *ceterum* "besides", a `CCONJ` coordinator ([PAR-1](particulae.md#rule)).
 
+    **SUB-4.** An infinitive, adverb, prepositional phrase or quoted word used as a noun. With a neuter determiner or adjective (*hoc ridere meum*, *mane nouum*, *istud "fortasse"*), it is the head, keeps its category and lemma, and takes the relation of its function (`csubj` or `ccomp` for the infinitive, `nsubj`, `obj`… for the others, [OR-7](oratio.md#rule)). The determiner is its `det`, the adjective its `amod`. If the determiner refers to an understood noun whose gender and number it has (*illum cum armis aureis*, *illa supra*), the determiner is the head: the phrase is its `nmod`, the adverb its `advmod`.
+
 **Tests.** Open the Lewis & Short article. If a noun entry matches the sense of the passage, apply SUB-1. If there is only the adjective, or if the passage does not have the sense of the noun entry, apply SUB-2. For example, *mala* "bad things" does not match the entry *malum* "misfortune".
 
 **Grounds.**
@@ -22,6 +24,8 @@
     - **Pinkster treats them as quantifiers, not nouns.** In § 11.11 (*Substantival use of quantifiers*), *multi*, *pauci*, *plerique* used as the head of a noun phrase remain quantifiers, and a determiner can modify them: *ex illis paucis* (Fron. Str. 4.6.1). In § 11.157 he treats *omnes*, *omnia*, *cuncti*, *cuncta* likewise, as the substantival use of the "quantifying pronouns" *omnis* and *cunctus*.
     - **Their noun entry does not mark another word.** The sense it gives ("the few", "all things", "the many") is that of the substantival use itself. SUB-1's criterion aims instead at a change of lexeme (*bonum* "the good", *natus* "son").
     - **The treebanks are almost unanimous.** These substantival forms are `DET` (`ADJ` or `PRON` in PROIEL) under the singular: *omnia* 1,407 times. `NOUN` appears only in a few dozen Perseus cases (*omnia* 10, *omnes* 7, *multa* 4) and once in CIRCSE (*multi*).
+
+SUB-4 follows I, § 11.8 (infinitive) and 11.21–11.23 (prepositional phrase, adverb, other expressions used as heads).
 
 **Compared with adnotationes-latinae.** The rule is the same (decision 11). It adds the sense condition (the passage must have the sense of the noun entry) and the case of the plurals of quantifiers, which decision 16 already classes as `DET`.
 

@@ -33,6 +33,10 @@
 
     **NEG-10.** *minus* employé comme négation atténuée (*minus probari* « ne pas être approuvé ») reste l'adverbe *minus* (lemme *parum*, `ADV`) en `advmod` du mot qu'il modifie, sans `Polarity=Neg` : seuls les négateurs de NEG-1 (*non*, *haud*, *ne* adverbe) et *nec* « pas même » (NEG-5) sont `advmod:neg`. Dans *si minus* « sinon », *minus* est le reste promu (NEG-7) : `advcl`, avec *si* pour `mark`. *quominus* relève de [UT-1](ut-completiva.md#regle).
 
+    **NEG-11.** *nullus* « pas du tout » accordé avec un sujet ou un objet déterminé (*is nullus uenit*, *tu nullus affueris*) ne quantifie pas le nom : il nie l'action. Il est `DET` `advcl:pred` du verbe, comme les autres quantificateurs prédicatifs ([PRD-1](praedicatiuum.md#regle)). Épithète d'un nom (*nullus homo uenit*), il est `det` ; seul sans autre sujet, `nsubj`.
+
+    **NEG-12.** Négation détaillée : après un mot négatif, *neque… neque*, *nec… nec* ou *aut… aut* énumèrent ce qu'il nie (*neminem, neque amicum neque cognatum*). Le premier terme est `appos` du mot négatif ([NOM-3](nomen.md#regle)), les suivants `conj` du premier, et chaque *neque* est `cc` de son terme (NEG-5). Si les termes détaillent une proposition niée par *non*, le premier est `conj:expl` du mot qu'il précise ([CO-7](coordinatio.md#regle)).
+
 **Tests.**
 
 1. Négation de proposition ou négation locale ? On cherche une antonyme simple ou un contraste explicite. Si le mot nié peut être remplacé par un antonyme (*non magnum* → *paruum*, *haud dubie* → *certe*) ou si un *sed* oppose ce seul constituant à un autre (*non uxor… sed maritus*), la négation est locale. Sinon, elle porte sur la proposition.
@@ -43,6 +47,8 @@
 **Fondements.** Pinkster (I, ch. 8) distingue la négation de la proposition (§ 8.2–8.5) et la négation locale (§ 8.7). Dans la seconde, le négateur forme une unité syntaxique avec le mot qu'il modifie, qu'il précède d'ordinaire immédiatement. Un adjectif simple peut remplacer *non magnum* : *paruum*. C'est le fondement de NEG-2 et du test 1. La « montée » de la négation (§ 8.6) est un phénomène de sens : la négation écrite dans la principale porte sur l'infinitive. La syntaxe la laisse où elle est. *haud* et *non* sont décrits au § 8.11. *nec* et *neque*, avec leur emploi « pas même », au § 8.12. *ne* adverbe au § 8.13, distinct du subordonnant *ne* (§ 8.23–8.25). *ne… quidem* au § 8.14 : un « focus subjunct » qui porte sur le mot mis en relief, d'où NEG-4. *nihil* adverbial au § 8.18. Pinkster décrit les négations multiples aux § 8.41–8.47. Chaque négateur y garde sa portée propre, d'où NEG-8. *minus* est pour Pinkster une négation atténuée, employée au niveau de la proposition, avec un adjectif ou un adverbe, et dans les conditionnelles et les propositions elliptiques (§ 8.20 : *si minus*). Ce n'est pas un négateur au sens de NEG-1 : son lemme reste *parum* (LA-4), d'où NEG-10. Les treebanks en font un `ADV` `advmod` (ITTB 81 fois, PROIEL 63 fois).
 
 UD prévoit le trait `Polarity=Neg` pour les particules de négation, et `PronType=Neg` pour les pronoms, déterminants et adverbes négatifs. Cinq treebanks latins sur six emploient `PART` et `advmod:neg` pour *non* (de 99 % dans CIRCSE à 100 % dans LLCT).
+
+NEG-11 suit I, § 8.33 (*is nullus uenit*, Pl. *As.* 408), et II, § 21.23. NEG-12 suit I, § 8.46 (négation épexégétique ; *neminem neque amicum neque cognatum*, Ter. *Eu.* 147–148).
 
 **Par rapport à adnotationes-latinae.** La norme met *non*, *haud* et *ne* adverbe en `PART` `advmod:neg`, et *quidem* en `PART` `discourse`. Elle fait de *ne quidem* une expression `fixed`, ce que NEG-4 reprend pour *ne quidem* écrit en contact. La présente fiche ne s'en écarte pas et règle le reste.
 

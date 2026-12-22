@@ -7,9 +7,25 @@
 !!! abstract "Standard"
     **PRD-1.** An adjective, noun or quantifier used as a (free) secondary predicate states the condition of its referent during the action of the main verb. It depends on that verb as `advcl:pred`: *laetus uenit*, *nudus asto*, *abeunt securi domum*, *quaestorem consul ornaram*, *quos omnes uicit*. It never depends on the noun.
 
-    **PRD-2.** The complement of a copular verb other than *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*, *dicor*) is obligatory. It depends on the verb as `xcomp`.
+    **PRD-2.** The complement of a copular verb other than *sum* (*fio*, *uideor*, *maneo*, *euado*, *exsisto*, *appareo*, *nascor*, *appellor*, *dicor*, *clueo*, *audio* "be reputed") is obligatory. It depends on the verb as `xcomp`. So does the perfect participle with *fio* (*coctus fieret*, Late Latin), and with *deuenio* meaning "become": neither is ever `aux:pass` ([COP-4](copula.md#rule)). With *uenio*, a verb of motion, the participle is a free secondary predicate (PRD-1).
 
     **PRD-3.** The object complement is `xcomp` ([OC-1](complementum-obiecti.md#rule)).
+
+    **PRD-4.** Secondary predicate in another case. A genitive of quality (*annorum octoginta profectus est*) and an optional predicative dative (*auxilio uenit*, *dono dedit*, *praesidio reliquit*) are `advcl:pred` of the verb, like an agreeing noun. The dative of the person stays `obl:arg` or `obl`. If the dative is required (*laudi ducere*), it is `xcomp` ([OC-6](complementum-obiecti.md#rule)). A dative with a genitive or a possessive saying for whom the action is done (*librum lego meae uoluptati*) is `obl`. The ablative and the prepositional phrase come under PRD-6.
+
+    **PRD-5.** *idem* and *ipse* referring to a subject or object already expressed and separated from it (*Caesar haec idem fecit* "also did this"): *idem* "at the same time, also" and *ipse* "in person" are `advcl:pred` of the verb, whatever their case. Next to the noun or pronoun (*Caesar ipse*, *ego idem*), they are its `det` ([DET-5](determinans.md#rule), [DET-6](determinans.md#rule)). Alone, with no other subject in the sentence (*ipse uenit*), they are `nsubj`.
+
+    **PRD-6.** Secondary predicate in the ablative or under a preposition. An optional phrase that says in what state, with what appearance or equipment the subject or object is during the action is `advcl:pred` of the verb. The noun is its head, the adjective its `amod`, the preposition its `case`. The class of the noun decides:
+
+    - *animus*, *mens*, *pectus* in the ablative with a modifier (*infesto animo uenit*, *magno animo pugnat*, *obstinata mente perfer*);
+    - a body part, garment or attire in the ablative with a modifier (*turbido uultu stabat*, *ueste famulari se inmisit*), if test 5 is positive;
+    - the same nouns and weapons under *cum* or *sine* (*stetit cum telo*, *cum gladio cruento comprensus*, *sine mente iacet*);
+    - a noun of feeling under *cum* or *sine* with *sum* and a verb of position, *sto*, *sedeo*, *iaceo* (*cum timore domi esse*: `advcl:pred` of *domi*);
+    - *pro* and *in* "in the capacity of, by way of" (*pro consule missus est*, *in magno munere dedit*).
+
+    A participle agreeing with a noun of these classes is its `acl` ([PTC-1](participium.md#rule)): *demisso capite discessit*, *crinibus passis ibant* are not ablative absolutes. They are if the participle has an agent or complement of its own, or if the body part does not belong to the subject or object ([ABS-1](ablativus-absolutus.md#rule)).
+
+    These stay `obl`: manner, expressed by a noun of action, quality or feeling (*magna cura scribit*, *mira celeritate*, *cum dignitate uiuit*, *hoc modo*), the company of a person (*cum amicis uenit*) and the instrument (*sua manu scripsit*, *oculis uidit*).
 
 **Tests**, applied in order:
 
@@ -17,6 +33,7 @@
 2. Secondary predicate or adverb? An agreeing adjective is a predicate (PRD-1), even when English renders it with an adverb (*laetus* "gladly").
 3. Secondary predicate or apposition? A noun limited to the time of the action (*consul*, "when I was consul") is a predicate (PRD-1). A noun that identifies the referent permanently is an apposition (`appos`).
 4. Optional or obligatory? If removing the word changes the meaning of the verb (*fit*, *uidetur*), apply PRD-2. Otherwise, apply PRD-1.
+5. State or instrument, for a body part or garment? If the phrase can be set apart with *sum* (*turbido uultu erat*, *demisso capite erat*), apply PRD-6. Otherwise (*sua manu scripsit*), it is an instrument, `obl`.
 
 **Grounds.**
 
@@ -26,8 +43,10 @@
     - UD has no double attachment in the basic tree;
     - the verb is the only head that gives the same tree whether the noun is expressed or not.
 - Pinkster contrasts this optional constituent with the obligatory complements of copular verbs (I, § 4.97) and the object complement (I, § 4.87). This is UD's distinction between `advcl` and `xcomp`.
+- PRD-4 follows II, § 21.10 (genitive) and 21.11, table 21.1 (optional predicative dative). PRD-6 follows II, § 21.12 (ablative: Pl. *Aul.* 79; Cic. *Ver.* 2.149; Turp. *com.* 167–168) and 21.13 (preposition: Cic. *Catil.* 1.15; Cic. *Att.* 16.6.2). Pinkster gives the classes of nouns there, and treats *demisso capite* (Cic. *Clu.* 58) and *crinibus passis* (Verg. *Aen.* 1.480) with secondary predicates, noting that one may hesitate with the ablative absolute. Nouns of action, quality and feeling form manner adjuncts (I, § 10.44 and 10.46). PRD-5 follows I, § 11.142–11.146, and II, § 21.24. The copular verbs added to PRD-2 come from I, § 4.97.
+- *fio* with a perfect participle is described in I, § 5.17 (Petr. 74.4), with *uenio* and *deuenio* in the appendix. Pinkster sees an incipient auxiliary there; the standard departs from him, because *fio* is not in UD's list of Latin auxiliaries ([Departures from Pinkster](../regulae.md#departures-from-pinkster)).
 
-**Compared with adnotationes-latinae.** The rule is the same for adjectives (decisions 25 and 28). This page adds quantifier predicates and the tests. **Validated departure** (11 December 2026; the same as [NOM-5](nomen.md#rule)): that standard makes a noun predicated of a pronoun or of an unexpressed subject `xcomp` (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). PRD-1 makes it `advcl:pred` (*quaestorem consul ornaram*), like the adjective, because Pinkster treats these nouns as secondary predicates (ch. 21), not as complements required by the verb.
+**Compared with adnotationes-latinae.** The rule is the same for adjectives (decisions 25 and 28). This page adds quantifier predicates and the tests. **Validated departure** (11 December 2026; the same as [NOM-5](nomen.md#rule)): that standard makes a noun predicated of a pronoun or of an unexpressed subject `xcomp` (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). PRD-1 makes it `advcl:pred` (*quaestorem consul ornaram*), like the adjective, because Pinkster treats these nouns as secondary predicates (ch. 21), not as complements required by the verb. PRD-4 and PRD-5 settle points the standard does not deal with. **Departure validated** (22 December 2026): the standard marks every adjunct in the ablative or under a preposition `obl`; PRD-6 takes out those that Pinkster places among the secondary predicates.
 
 ## At a glance
 

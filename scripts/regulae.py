@@ -31,7 +31,7 @@ La norme cherche à donner **une seule analyse** à chaque construction, sans la
 
 ## Écarts avec la norme adnotationes-latinae
 
-La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur vingt-trois points (les dates sont dans les fiches). Tous ont été validés un par un, sauf celui de *quisquam*, *quisquis* et *nemo*, tranché le 22 décembre 2026 d'après Pinkster, qui atteste les deux emplois (I, § 11.27 ; II, § 18.33). Dix-neuf suivent Pinkster (*Oxford Latin Syntax* ; *On Latin Adverbs*, 1972), dont un (PAR-2) avec la majorité des treebanks. Un suit la page latine d'UD et CIRCSE (OR-1). Les trois derniers gardent une information que la norme laisse perdre (CO-9, AMB, SEG-8) :
+La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur vingt-quatre points (les dates sont dans les fiches). Tous ont été validés un par un, sauf celui de *quisquam*, *quisquis* et *nemo*, tranché le 22 décembre 2026 d'après Pinkster, qui atteste les deux emplois (I, § 11.27 ; II, § 18.33). Vingt suivent Pinkster (*Oxford Latin Syntax* ; *On Latin Adverbs*, 1972), dont un (PAR-2) avec la majorité des treebanks. Un suit la page latine d'UD et CIRCSE (OR-1). Les trois derniers gardent une information que la norme laisse perdre (CO-9, AMB, SEG-8) :
 
 - **Participe apposé** ([PTC-2](phaenomena/participium.md#regle)) : rattaché au verbe en `advcl:pred`, et non au nom en `acl`.
 - **Ablatif sans préposition d'une force** et origine après *natus* ([AG-3, AG-4](phaenomena/agens.md#regle)) : `obl`, et non `obl:agent`.
@@ -43,6 +43,7 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 - **Discours direct avec *inquit* en incise** ([OR-1](phaenomena/oratio.md#regle)) : le discours dépend du verbe en `ccomp:reported`, quelle que soit la place du verbe.
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#regle)) : connecteurs `discourse`, et non `CCONJ` `cc` (décisions 15 et 38), pour suivre Pinkster et tous les treebanks hors CIRCSE.
 - **Nom accordé avec un pronom ou un sujet non exprimé** ([NOM-5](phaenomena/nomen.md#regle), [PRD-1](phaenomena/praedicatiuum.md#regle)) : `advcl:pred` s'il est borné au temps de l'action, sinon `appos` du pronom ou `nsubj`, et non `xcomp`.
+- **Ablatif et groupe prépositionnel prédicatifs** ([PRD-6](phaenomena/praedicatiuum.md#regle)) : `advcl:pred`, et non `obl`, pour un état d'esprit, le corps, le vêtement, l'arme ou la qualité du sujet ou de l'objet (*infesto animo uenit*, *demisso capite discessit*, *stetit cum telo*, *pro consule*).
 - **Participe dominant** ([PTC-3](phaenomena/participium.md#regle), [GER-2](phaenomena/gerundium-gerundivum.md#regle)) : le participe est la tête, et le nom son `nsubj:pass`, au lieu du participe `acl` du nom.
 - ***ergo*, *quippe*** ([PAR-2](phaenomena/particulae.md#regle)) : `PART` `discourse`, et non `ADV`.
 - ***uero*** ([PAR-2](phaenomena/particulae.md#regle)) : connecteur `PART` `discourse`, adverbe `ADV` `advmod` (réponse, *sed uero*).
@@ -50,7 +51,7 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 - ***an* coordonnant** ([INT-4](phaenomena/interrogatio.md#regle)) : `CCONJ` `cc`, et non `PART`.
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#regle)) : `INTJ` `discourse`, et non `PART` `advmod:emph` (décision 18), car Pinkster en fait une interjection d'appel et d'expression (§ 22.50, § 22.52).
 - **Particule d'une question indirecte** ([INT-5](phaenomena/interrogatio.md#regle)) : `mark`, et non `discourse`, car Pinkster y voit la marque de la subordination, comme *si* (§ 15.49–15.50, § 15.57).
-- **Particules exclusives et particularisantes** (*solum*, *tantum*, *saltem*) ([FOC-1](phaenomena/focus.md#regle)) : `advmod:emph`, et non `advmod`, car Pinkster en fait une seule classe avec *etiam* et *quoque* (§ 22.20).
+- **Particules exclusives et particularisantes** (*solum*, *tantum*, *saltem*, et *praecipue*, *potissimum* portant sur un constituant) ([FOC-1, FOC-6](phaenomena/focus.md#regle)) : `advmod:emph`, et non `advmod`, car Pinkster en fait une seule classe avec *etiam* et *quoque* (§ 22.20).
 - **Proposition juxtaposée explicative** ([CO-5](phaenomena/coordinatio.md#regle)) : `parataxis`, et non `conj`, car Pinkster distingue la coordination asyndétique de la connexion explicative de phrases (§ 19.14, § 24.47).
 - **Apostrophe dans une subordonnée** ([VOC-1](phaenomena/uocatiuus.md#regle)) : rattachée au prédicat principal, et non à celui de la subordonnée, car Pinkster en fait une unité indépendante adressée à toute la phrase (§ 22.56).
 - **Arguments partagés par des prédicats coordonnés** ([CO-9](phaenomena/coordinatio.md#regle)) : notés dans la couche enrichie (`DEPS`), que la norme laisse vide.
@@ -58,6 +59,13 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 - **Mots collés par erreur** ([SEG-8](lemmatisatio/segmentatio.md#regles)) : séparés en tokens, au lieu d'un seul token `X` avec `Doute=mots_soudés`.
 
 Aucun écart ne reste en attente de validation.
+
+## Écarts avec Pinkster
+
+La norme suit Pinkster partout où UD le permet. Elle s'en écarte sciemment sur deux analyses :
+
+- ***fio* avec un participe parfait** (*coctus fieret*, latin tardif) ([COP-4](phaenomena/copula.md#regle), [PRD-2](phaenomena/praedicatiuum.md#regle)) : *fio* est la tête et le participe son `xcomp`. Pinkster y voit un auxiliaire naissant (I, § 5.17), mais *fio* n'est pas dans la liste des auxiliaires latins d'UD.
+- ***sum* avec un lieu ou un datif de possession** (*Romae est*, *mihi liber est*) ([COP-1](phaenomena/copula.md#regle)) : *sum* reste `cop`, et le lieu ou le datif est la tête. Pinkster en fait des emplois distincts de la copule (I, § 4.42 et 4.26). La norme garde un même arbre, que *sum* soit écrit ou non, comme la plupart des treebanks.
 
 ## Règles par fiche
 """,
@@ -81,7 +89,7 @@ The standard aims to give **a single analysis** to every construction, leaving t
 
 ## Departures from the adnotationes-latinae norm
 
-Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on twenty-three points (the dates are given on each page). All were validated one by one except that of *quisquam*, *quisquis* and *nemo*, settled on 22 December 2026 from Pinkster, who attests both uses (I, § 11.27; II, § 18.33). Nineteen follow Pinkster (*Oxford Latin Syntax*; *On Latin Adverbs*, 1972), one of them (PAR-2) together with most treebanks. One follows UD's Latin page and CIRCSE (OR-1). The last three keep information that the standard lets drop (CO-9, AMB, SEG-8):
+Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on twenty-four points (the dates are given on each page). All were validated one by one except that of *quisquam*, *quisquis* and *nemo*, settled on 22 December 2026 from Pinkster, who attests both uses (I, § 11.27; II, § 18.33). Twenty follow Pinkster (*Oxford Latin Syntax*; *On Latin Adverbs*, 1972), one of them (PAR-2) together with most treebanks. One follows UD's Latin page and CIRCSE (OR-1). The last three keep information that the standard lets drop (CO-9, AMB, SEG-8):
 
 - **Appositive participle** ([PTC-2](phaenomena/participium.md#rule)): attached to the verb as `advcl:pred`, not to the noun as `acl`.
 - **Bare ablative of a force** and origin after *natus* ([AG-3, AG-4](phaenomena/agens.md#rule)): `obl`, not `obl:agent`.
@@ -93,6 +101,7 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 - **Direct speech with inserted *inquit*** ([OR-1](phaenomena/oratio.md#rule)): the speech depends on the verb as `ccomp:reported`, wherever the verb stands.
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#rule)): `discourse` connectives, not `CCONJ` `cc` (decisions 15 and 38), to follow Pinkster and every treebank but CIRCSE.
 - **Noun agreeing with a pronoun or an unexpressed subject** ([NOM-5](phaenomena/nomen.md#rule), [PRD-1](phaenomena/praedicatiuum.md#rule)): `advcl:pred` if it is limited to the time of the action, otherwise `appos` of the pronoun or `nsubj`, not `xcomp`.
+- **Predicative ablative and prepositional phrase** ([PRD-6](phaenomena/praedicatiuum.md#rule)): `advcl:pred`, not `obl`, for the state of mind, body, clothing, weapon or capacity of the subject or object (*infesto animo uenit*, *demisso capite discessit*, *stetit cum telo*, *pro consule*).
 - **Dominant participle** ([PTC-3](phaenomena/participium.md#rule), [GER-2](phaenomena/gerundium-gerundivum.md#rule)): the participle is the head and the noun its `nsubj:pass`, instead of the participle as `acl` of the noun.
 - ***ergo*, *quippe*** ([PAR-2](phaenomena/particulae.md#rule)): `PART` `discourse`, not `ADV`.
 - ***uero*** ([PAR-2](phaenomena/particulae.md#rule)): connective `PART` `discourse`, adverb `ADV` `advmod` (answers, *sed uero*).
@@ -100,7 +109,7 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 - ***an* as a coordinator** ([INT-4](phaenomena/interrogatio.md#rule)): `CCONJ` `cc`, not `PART`.
 - ***o*** ([VOC-3](phaenomena/uocatiuus.md#rule)): `INTJ` `discourse`, not `PART` `advmod:emph` (decision 18), because Pinkster treats it as a summons and expressive interjection (§ 22.50, § 22.52).
 - **Particle of an indirect question** ([INT-5](phaenomena/interrogatio.md#rule)): `mark`, not `discourse`, because Pinkster sees it as the mark of subordination, like *si* (§ 15.49–15.50, § 15.57).
-- **Exclusive and particularizing particles** (*solum*, *tantum*, *saltem*) ([FOC-1](phaenomena/focus.md#rule)): `advmod:emph`, not `advmod`, because Pinkster puts them in a single class with *etiam* and *quoque* (§ 22.20).
+- **Exclusive and particularizing particles** (*solum*, *tantum*, *saltem*, and *praecipue*, *potissimum* bearing on a constituent) ([FOC-1, FOC-6](phaenomena/focus.md#rule)): `advmod:emph`, not `advmod`, because Pinkster puts them in a single class with *etiam* and *quoque* (§ 22.20).
 - **Explanatory juxtaposed clause** ([CO-5](phaenomena/coordinatio.md#rule)): `parataxis`, not `conj`, because Pinkster separates asyndetic coordination from explanatory sentence connexion (§ 19.14, § 24.47).
 - **Address inside a subordinate clause** ([VOC-1](phaenomena/uocatiuus.md#rule)): attached to the main predicate, not to the subordinate one, because Pinkster treats it as an independent unit addressed to the whole sentence (§ 22.56).
 - **Arguments shared by coordinated predicates** ([CO-9](phaenomena/coordinatio.md#rule)): recorded in the enhanced layer (`DEPS`), which that standard leaves empty.
@@ -108,6 +117,13 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 - **Words run together by mistake** ([SEG-8](lemmatisatio/segmentatio.md#regles)): split into tokens, instead of a single `X` token with `Doute=mots_soudés`.
 
 No departure is still awaiting validation.
+
+## Departures from Pinkster
+
+The standard follows Pinkster wherever UD allows it. It knowingly departs from him on two analyses:
+
+- ***fio* with a perfect participle** (*coctus fieret*, Late Latin) ([COP-4](phaenomena/copula.md#rule), [PRD-2](phaenomena/praedicatiuum.md#rule)): *fio* is the head and the participle its `xcomp`. Pinkster sees an incipient auxiliary there (I, § 5.17), but *fio* is not in UD's list of Latin auxiliaries.
+- ***sum* with a place or a possessive dative** (*Romae est*, *mihi liber est*) ([COP-1](phaenomena/copula.md#rule)): *sum* stays `cop`, and the place or the dative is the head. Pinkster treats these as uses distinct from the copula (I, § 4.42 and 4.26). The standard keeps one and the same tree whether or not *sum* is written, as most treebanks do.
 
 ## Rules by page
 """,

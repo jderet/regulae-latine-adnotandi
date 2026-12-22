@@ -27,6 +27,10 @@
 
     **COR-9.** *quasi*, *tamquam* ou *uelut* au sens de « pour ainsi dire » ou « environ », sans comparaison reconstructible (*quasi quidam*, *quasi decem*), sont `ADV` `advmod` du mot qu'ils modifient.
 
+    **COR-10.** Proportion avec un superlatif ou un comparatif. *ut quisque… ita* (*ut quisque est optimus, ita minime…*), *quam… tam* (*quam maxime… tam maxime*, *quam magis… tam magis*) : la proposition en *ut* ou *quam* est `advcl:cmp` du prédicat principal, comme en COR-7, et son introducteur est `mark`. *ita* et *tam* sont `advmod` du prédicat principal, ou du mot qu'ils graduent. *quisque* garde sa fonction dans la première proposition.
+
+    **COR-11.** *ut* restrictif ou explicatif. Avec un nom ou un groupe (*acuti homines, ut Siculi*, *multae, ut in homine Romano, litterae*, « pour un Romain »), il suit COR-2 : `advcl:cmp` du mot qualifié. Avec un verbe (*Clodius, ut erat furiosus*, *ut fit*, *ut temporibus illis*), la proposition est `advcl:cmp` du prédicat qu'elle explique. Un nom en *ut* « en qualité de » accordé avec un nom de la proposition (*ut consul*) dépend du verbe.
+
 **Tests.**
 
 1. Comparaison de degré ou de manière ? S'il y a un mot gradué (*tam fortis*, *aeque*, *magis*) ou un comparatif, c'est la comparaison de degré : le second terme dépend de ce mot (COR-4, [CMP-5](comparatio.md#regle)). Sinon, c'est la manière : le second terme dépend du prédicat (COR-1, COR-3).
@@ -36,6 +40,8 @@
 **Fondements.** Pinkster (II, § 16.33) décrit les propositions de manière, souvent appelées « comparatives de manière », comme des satellites. Un corrélatif de la principale (*sic*, *ita*, *proinde*) peut les annoncer, et elles peuvent aussi servir d'attribut (*sic est ut narro*). D'où COR-1 et COR-3. Les comparatives de degré, elles, sont des constituants exigés par l'élément comparatif, *tam* compris (§ 20.2). Elles ressemblent à la coordination (§ 20.2), d'où COR-4 et le test 1. Les consécutives sont des satellites distincts (§ 16.54), d'où COR-8.
 
 UD Latin définit `advcl:cmp` pour les propositions comparatives. Quatre treebanks sur six (CIRCSE, Perseus, LLCT, UDante) emploient majoritairement `advcl:cmp` sous *sicut*, et UDante 113 fois. La norme adnotationes-latinae range expressément les propositions en *qualis* parmi les `advcl:cmp`, d'où COR-6.
+
+COR-10 suit II, § 20.29–20.30. COR-11 suit II, § 16.35 et 20.25–20.26, et § 21.17 pour *ut* devant un prédicat secondaire.
 
 **Par rapport à adnotationes-latinae.** La norme donne `advcl:cmp` aux comparatives en *ut*, *sicut*, *quam*, *tamquam* et *qualis*, et `advcl` aux consécutives en *tam… ut*. La présente fiche reprend ces choix et ne s'en écarte pas. Elle précise le rattachement, les comparatives sans verbe et *tam… quam* coordinatif.
 

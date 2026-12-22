@@ -14,11 +14,11 @@
 
     **CIR-2.** The following are `SCONJ`:
 
-    - time: *cum*, *ubi*, *ut*, *quando*, *quotiens*, *postquam*, *posteaquam*, *antequam*, *priusquam*, *dum*, *donec*, *quoad*, *simul* (*ac*);
-    - cause: *quia*, *quoniam*, *quod*, *quandoquidem*, *siquidem*, and *cum*;
+    - time: *cum*, *ubi*, *ut*, *quando*, *quotiens*, *postquam*, *posteaquam*, *antequam*, *priusquam*, *dum*, *donec*, *quoad*, *simul* (*ac*), *quandoque*, *quandocumque*, and, in the sense "as soon as", *mox*, *statim*, *primum* before a subordinate finite verb (Late Latin);
+    - cause: *quia*, *quoniam*, *quod*, *quandoquidem*, *siquidem*, *quatenus*, and *cum*;
     - condition: *si*, *nisi*, *ni*, *sin*, *siue*, *seu*, and *dum*, *modo*, *dummodo* "provided that" ([FOC-4](focus.md#rule));
     - concession: *etsi*, *etiamsi*, *tametsi*, *quamquam*, *quamuis* (except the degree adverb, [CMP-7](comparatio.md#rule)), and *licet* used as a conjunction;
-    - purpose and result: *ut*, *ne*, *quo*, *quominus*, *quin* ([UT-2](ut-completiva.md#rule)).
+    - purpose and result: *ut*, *ne*, *quo*, *quominus*, *quin* ([UT-2](ut-completiva.md#rule)), *qui* in the sense of *ut* in Early Latin (*efficite qui detur tibi*, [UT-1](ut-completiva.md#rule)) and *quatenus* in the same sense in Late Latin.
 
     **CIR-3.** In the sense of place, *ubi*, *unde*, *quo* and *qua* are relative adverbs, not subordinators. They are `ADV`, with the relation `advmod:lmod` inside their own clause. Their clause is `acl:relcl` of the antecedent (*locus ubi…*), or `advcl:relcl` if there is none. Interrogative *ubi* (*ubi me recondam*) falls under REL-5. In the sense of time ("when", "as soon as"), *ubi* falls under CIR-2.
 
@@ -36,6 +36,18 @@
 
     **CIR-8.** Two coordinated subordinate clauses: the second depends on the first as `conj` ([CO-1](coordinatio.md#rule)). Each keeps its own subordinator (*siue… siue*, *si… sin*). A subordinator that is not repeated attaches only to the first conjunct.
 
+    **CIR-9.** "Inverted" subordination: when *cum*, *donec* or *ni* introduces the main event (*uix agmen processerat, cum Galli…*; *labebar longius, ni me retinuissem*), form decides, not meaning. The clause introduced by the subordinator is `advcl` of the predicate of the other one.
+
+    **CIR-10.** Stacked subordinators (*nisi si*, *nisi quod*, *praeterquam quod*, *praeterquam si*, *quasi si*, *tamquam si*, *ut si*, *ac si*, *ut ne*) are not a fixed expression ([FIX-2](fixed.md#rule)). Each is `mark` of the predicate of the subordinate clause. The clause is `advcl:cmp` if the first subordinator is comparative (*quasi*, *tamquam*, *ut*, *ac*: [COR-1](correlatiuae.md#rule), [CMP-3](comparatio.md#rule)), otherwise `advcl`. A reinforcing adverb keeps its own relation: *praesertim cum* and *maxime cum* ([FOC-3](focus.md#rule)), *quippe cum* ([PAR-2](particulae.md#rule)), *utpote cum* (`ADV` `advmod` of the predicate of the subordinate clause).
+
+    **CIR-11.** Rejected cause followed by the true one (*non quo… sed quia*, *non quod… sed*, *non quin… sed quia*): the two clauses are coordinated. The first is `advcl` of the main predicate, with *non* as its `advmod:neg`, and the second is `conj` of the first (CIR-8), with *sed* as `cc`. *quo*, *quod*, *quin* and *quia* are `mark`.
+
+    **CIR-12.** A linking word at the start of a main clause that follows its subordinate clause (*si…, at…*, *cum…, et…*, *si…, ergo…*, *ubi…, tum…*): subordinate and main clause are not coordinated. The word depends on the main predicate according to its category: *at*, *et*, *atque*, *sed* `cc` ([PAR-1](particulae.md#rule)), *ergo*, *igitur*, *itaque* `discourse` ([PAR-2](particulae.md#rule)), *tum*, *iam* `advmod:tmod`, *tamen*, *certe* `advmod` ([PAR-4](particulae.md#rule)).
+
+    **CIR-13.** A subordinate clause that comments on the utterance rather than the event (*ut ita dicam*, *ne multa dicam*, *nisi fallor*, *si quaeris*, *si me amas*) keeps the relation its subordinator gives it: `advcl` of the main predicate, or `advcl` of the word commented on if it bears on that word alone. It is not `parataxis`: only a parenthetical without a subordinator is ([EX-5](extra.md#rule)). *ut opinor*, *ut ait*, *ut uidetur* are `advcl:cmp` ([COR-1](correlatiuae.md#rule)), *quod sciam*, *quantum scio* `advcl:relcl` ([REL-2](relativa.md#rule)).
+
+    **CIR-14.** Condition without a subordinator. With *et* (*dic… et eris magnus*) the tree follows the conjunction: the second verb is `conj` of the first ([CO-1](coordinatio.md#rule)). With no linking word at all, the two clauses follow [CO-5](coordinatio.md#rule). The set phrase *absque te esset* "but for you" is the only exception: *esset* is the head, `advcl` of the main predicate, and *te* is its `obl`, with *absque* as `case`.
+
 **Tests.**
 
 1. *ubi* of time or of place? If it can be replaced by *cum* or *postquam*, apply CIR-2. If it can be replaced by *in quo loco*, apply CIR-3.
@@ -52,6 +64,8 @@
 - Verbless satellite clauses are described in § 16.114–16.119.
 - UD attaches every adverbial clause as `advcl` and its subordinator as `mark`. Semantic subtypes (time, cause) are not defined for Latin.
 - Every treebank follows this principle: `SCONJ` `mark` · `advcl` is the most frequent analysis everywhere, from 45 % in LLCT to 87 % in Perseus.
+- For the following rules, Pinkster (II): § 16.10 and 16.62, inverted *cum* and *ni* "de rupture" (CIR-9); § 14.18 and 16.66, reinforced subordinators, and § 16.84, *nisi quod*, *praeterquam quod* (CIR-10); § 16.46–16.47, rejected cause (CIR-11); § 16.57, 19.24, 24.43 and 24.45, linking words in the apodosis (CIR-12); § 16.35–16.36, 16.49 and 16.63, disjunct clauses, which he treats as subordinate (CIR-13); § 19.27, conditional *et*, and I, § 4.15, *absque te esset* (CIR-14). The subordinators added to CIR-2 come from § 16.12–16.13, 16.25 and 16.37.
+- *qui* and *quatenus* in the sense of *ut* are described in II, § 15.88 and 16.52 (Ter. *An.* 334–335).
 
 **Compared with adnotationes-latinae.** The principle is the same (`advcl`, `mark`). This page settles *ubi* of place (CIR-3), compound subordinators (CIR-5), *nisi* "except" (CIR-6) and sentence-initial *quamquam* (CIR-7).
 

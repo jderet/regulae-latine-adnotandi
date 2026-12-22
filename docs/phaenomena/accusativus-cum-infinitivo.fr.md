@@ -7,7 +7,7 @@
 !!! abstract "Norme"
     **ACI-1.** La proposition infinitive (accusatif + infinitif) a pour tête l'infinitif. Celui-ci dépend du verbe principal en `ccomp` si la proposition est objet, en `csubj` si elle est sujet (*necesse est*, *oportet*, *constat*), et en `csubj:pass` si elle est sujet d'un verbe passif (*traditur*, *dicitur*, *creditur*), comme en [IMP-5](impersonalia.md#regle). L'accusatif est le sujet de l'infinitif : `nsubj`, ou `nsubj:pass` si l'infinitif est passif. Cela vaut aussi sans accusatif exprimé, quand le sujet de l'infinitif n'est pas celui du verbe principal : sujet laissé au contexte (*iubet abire*, ACI-3) ou infinitif sans sujet (*spero fore ut uincas*, [UT-4](ut-completiva.md#regle)). Si le sujet est celui du verbe principal, ACI-2 s'applique. Si un pronom annonce l'infinitive (*illud scio, te errare*), elle dépend de ce pronom en `acl` ([QQ-3](quod-quin.md#regle)).
 
-    **ACI-2.** Un infinitif sans sujet propre, dont le sujet est celui du verbe principal (*possum*, *uolo* sans accusatif, *incipio*, *debeo*, *statuo*), est `xcomp`.
+    **ACI-2.** Un infinitif sans sujet propre, dont le sujet est celui du verbe principal (*possum*, *uolo* sans accusatif, *incipio*, *debeo*, *statuo*), est `xcomp`. Il l'est aussi après *habeo* « avoir à, pouvoir » (*habeo dicere*).
 
     **ACI-3.** Verbes d'ordre et de permission. L'accusatif peut être le destinataire de l'ordre ou de la permission : il est alors l'objet du verbe principal, et l'infinitif est `xcomp`.
 
@@ -17,11 +17,15 @@
 
     **ACI-4.** Nominatif + infinitif (*dicitur esse*, *uidetur fecisse*) : le nominatif est le sujet du verbe principal (`nsubj:pass` de *dicitur*, `nsubj` de *uidetur*), et l'infinitif est `xcomp`.
 
-    **ACI-5.** Un infinitif racine reste racine : discours indirect continu, infinitif de narration. L'accusatif y garde la relation `nsubj`.
+    **ACI-5.** Un infinitif racine reste racine : discours indirect continu, infinitif de narration, infinitif d'ordre. L'accusatif y garde la relation `nsubj`.
+
+    **ACI-6.** Infinitif de but, après un verbe de mouvement ou après *do*, *ministro* (*abiit uisere*, *bibere da*, *aurum arcessere ibit*) : il est `advcl` du verbe, comme le supin ([SUP-2](supinum.md#regle)), et non `xcomp`. Test : on peut le remplacer par *ut* + subjonctif ou par un supin.
 
 **Tests.** Pour un verbe absent des listes d'ACI-3, on cherche s'il a un sens avec l'accusatif seul (*iubeo te* « je te donne un ordre », *cogo te*). Si oui, on applique `obj` + `xcomp`. Si non (*uolo te*), on applique `ccomp`.
 
 **Fondements.** Pinkster (II, § 15.91–15.110) traite l'infinitive comme une proposition argument dont l'accusatif est le sujet. C'est l'analyse de toutes les normes. Pour *iubeo*, il retient deux cadres (§ 15.100 (vi)) : un cadre à trois places, avec un objet (le destinataire) et un infinitif prolatif, et un cadre à deux places, dont l'argument est une infinitive non déclarative, active ou passive. Pour *patior*, il ne trouve aucun indice du cadre à trois places. Pour *sino* et *ueto*, il reprend les deux cadres de l'OLD. La norme rend cette distinction applicable par un critère formel : la voix de l'infinitif. L'infinitif passif ne peut pas avoir pour sujet le destinataire, ce qui exclut le cadre à trois places. Les verbes de volonté (§ 15.100 (i)) prennent l'infinitive (`ccomp`). La règle d'UD est la même : `xcomp` pour un sujet contrôlé, `ccomp` pour une proposition qui a son sujet propre.
+
+ACI-6 suit II, § 16.86, qui range cet infinitif parmi les satellites de but. *habeo* + infinitif est décrit en I, § 7.27, l'infinitif d'ordre en I, § 6.32.
 
 **Par rapport à adnotationes-latinae.** Le principe est le même. La norme tranche le cas des verbes d'ordre, que la norme écrite laissait ouvert. Sur ce point, CIRCSE préfère `xcomp`, Perseus et PROIEL `ccomp`.
 

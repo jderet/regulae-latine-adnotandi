@@ -54,6 +54,10 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
 
     **NEG-10.** *minus* used as a mild negation (*minus probari* "not to be approved") remains the adverb *minus* (lemma *parum*, `ADV`), `advmod` of the word it modifies, without `Polarity=Neg`: only the negators of NEG-1 (*non*, *haud*, adverbial *ne*) and *nec* "not even" (NEG-5) are `advmod:neg`. In *si minus* "otherwise", *minus* is the promoted remnant (NEG-7): `advcl`, with *si* as `mark`. *quominus* falls under [UT-1](ut-completiva.md#rule).
 
+    **NEG-11.** *nullus* "not at all" agreeing with a definite subject or object (*is nullus uenit*, *tu nullus affueris*) does not quantify the noun: it negates the action. It is `DET` `advcl:pred` of the verb, like other predicative quantifiers ([PRD-1](praedicatiuum.md#rule)). As an attribute of a noun (*nullus homo uenit*) it is `det`; alone, with no other subject, `nsubj`.
+
+    **NEG-12.** Itemized negation: after a negative word, *neque… neque*, *nec… nec* or *aut… aut* list what it negates (*neminem, neque amicum neque cognatum*). The first item is `appos` of the negative word ([NOM-3](nomen.md#rule)), the others are `conj` of the first, and each *neque* is `cc` of its own item (NEG-5). If the items spell out a clause negated by *non*, the first is `conj:expl` of the word it specifies ([CO-7](coordinatio.md#rule)).
+
 **Tests.**
 
 1. Clausal or local negation? The negation is local in either of two cases:
@@ -79,6 +83,7 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
 - UD provides the feature `Polarity=Neg` for negation particles, and `PronType=Neg` for negative pronouns, determiners and adverbs.
 - Five Latin treebanks out of six use `PART` and `advmod:neg` for *non* (from 99 % in CIRCSE to 100 % in LLCT).
 - For Pinkster, *minus* is a mild negation, used at clause level, with an adjective or adverb, and in conditional and elliptical clauses (§ 8.20: *si minus*). It is not a negator in the sense of NEG-1: its lemma stays *parum* (LA-4); hence NEG-10. The treebanks make it `ADV` `advmod` (ITTB 81 times, PROIEL 63).
+- NEG-11 follows I, § 8.33 (*is nullus uenit*, Pl. *As.* 408), and II, § 21.23. NEG-12 follows I, § 8.46 (epexegetic negation; *neminem neque amicum neque cognatum*, Ter. *Eu.* 147–148).
 
 **Compared with adnotationes-latinae.** That standard makes *non*, *haud* and adverbial *ne* `PART` `advmod:neg`, and *quidem* `PART` `discourse`. It treats *ne quidem* as a `fixed` expression, which NEG-4 adopts for *ne quidem* written side by side. This page does not depart from it and settles the rest.
 

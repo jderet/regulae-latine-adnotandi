@@ -31,6 +31,12 @@
 
     **COP-4.** Seul *sum* est copule. *fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor* et *dicor* sont des verbes pleins : ils sont têtes, et leur attribut est `xcomp`.
 
+    **COP-5.** Nom propre avec *nomen est* (*nomen mihi est Phronesium*, *cui Veterum nomen est*) : le nom donné est le prédicat, donc la tête, qu'il s'accorde avec *nomen* (nominatif), avec la personne (datif) ou qu'il soit au génitif. *nomen* est son `nsubj`, la personne au datif son `obl` ([OBQ-3](obliqui.md#regle)). Cette règle l'emporte sur l'ordre de COP-1, qui ferait du nom propre le sujet. Avec *nomen do*, *indo*, *impono* (*Gelasimo nomen mi indidit*), *nomen* est `obj`, la personne `obl:arg`, et le nom donné est `xcomp` du verbe, à quelque cas qu'il soit ([OC-6](complementum-obiecti.md#regle)) ; au passif, *nomen* est `nsubj:pass`.
+
+    **COP-6.** Phrases clivées. *Charilaus fuit qui uenit*, *quis est qui reuocat ?* : *sum* a pour attribut une relative autonome ; il est la tête (COP-2), le terme mis en relief est `nsubj`, la relative `xcomp:relcl`. Il en va de même de *hoc est quod*, *quid est quod*, *quid est cur* « voilà pourquoi, pourquoi donc », où *quod* est un accusatif adverbial du relatif, `obl` dans sa proposition. Si la relative dit seulement quelle sorte de personne ou de chose existe (*nemo est qui nesciat*, *nihil est quod timeas*, subjonctif), elle est `acl:relcl` du pronom ([REL-1](relativa.md#regle)). Si le terme mis en relief est un adverbe ou un groupe circonstanciel (*non temere est quod coruos cantat*, *iam diu est cum…*, *tertius dies est quod…*, *inde est quod*), il est le prédicat, donc la tête, *est* est `cop`, et la proposition en *quod* ou *cum* est `csubj`, avec son subordonnant pour `mark`.
+
+    **COP-7.** *sum* + participe présent. Si le participe est `ADJ` selon [PTC-5](participium.md#regle) (*sapiens est*, *patiens est*), *sum* est `cop` (COP-1). S'il est `VERB` (*bibentes sunt*, *erat docens*), la suite est une seule expression verbale : le participe est la tête et *sum* est `aux`. Au parfait passif, *sum* reste `aux:pass` à tous ses temps (*laudatus fui*, *deletum fuisse*), y compris à l'infinitif *fore* (*dices deceptum fore*).
+
 **Tests.**
 
 1. Un participe avec *sum* (parfait passif, parfait de déponent ou futur) : il est verbal (COP-3) si on peut lui donner un agent ou un circonstant de temps propre à l'action (*urbs a Gallis capta est*, *cras profecturus est*). Sinon, il est adjectival (COP-1) : *doctus est* « il est savant ». Dans le doute, on applique COP-3.
@@ -48,6 +54,10 @@ L'ordre des candidats suit l'analyse de Pinkster. Ces emplois de *sum* sont dist
 - **Complément de l'attribut.** La valence de l'ensemble formé par *sum* et l'attribut est celle de l'attribut (§ 4.92 : *dignus* avec l'ablatif). Le complément d'un adjectif en dépend donc.
 
 Pour un adverbe seul, Pinkster hésite : il fait de *bene fui* un emploi de *sum* à deux arguments (§ 4.95), mais tient plusieurs adverbes de ce type pour des circonstants de manière (§ 9.36). La norme garde l'adverbe prédicat quand il est seul (rang 4).
+
+COP-5 suit l'appendice du § 13.18 (I), qui donne les trois accords du nom avec *nomen est* et *nomen do* : le nom dit ce qu'est le *nomen*, c'est donc lui l'attribut. COP-6 suit II, § 22.12 (*Charilaus fuit qui…*, Liv. 8.25.10 ; *non temere est quod*, Pl. *Aul.* 624) et, pour *hoc est quod* et *quid est cur*, II, § 15.14 et 18.39. *fore* avec le participe parfait est décrit en I, § 7.75 (Pl. *St.* 610). COP-7 suit I, § 7.79 : *sum* et le participe présent y forment une expression verbale complexe ; les treebanks médiévaux (ITTB, LLCT) y notent `aux`.
+
+**Écarts avec Pinkster.** Deux analyses s'écartent sciemment de Pinkster : *sum* avec un lieu ou un datif de possession reste `cop` (COP-1), et *fio* avec un participe parfait n'est pas auxiliaire (COP-4). Les raisons sont résumées dans la page [Règles](../regulae.md#ecarts-avec-pinkster).
 
 **Par rapport à adnotationes-latinae.** La norme est la même. Elle précise seulement le test du participe, la liste des prédicats et leur ordre quand il y en a plusieurs.
 

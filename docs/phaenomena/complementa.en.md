@@ -29,6 +29,8 @@
 
     **CN-5.** A clause that complements an adverb (*apte ad dicendum*, *satis ad uiuendum*) depends on it as `advcl`. A comparative clause falls under [COR-1](correlatiuae.md#rule).
 
+    **CN-6.** *certiorem facere* and *certior fieri* + clause (*certiorem me fecit te uenisse*, *certior factus est quid ageretur*): the clause complements the adjective, `ccomp` of *certiorem* (CN-2). *certiorem* is `xcomp` of the verb ([OC-1](complementum-obiecti.md#rule), [OC-3](complementum-obiecti.md#rule)). With a noun and a support verb (*spem habeo fore ut*, *consilium cepit abire*, *potestatem fecit ut*), the clause is `acl` of the noun (CN-1), not an argument of the verb.
+
 **Tests.**
 
 1. Noun complement or verb complement? If the clause cannot attach to the verb without changing the meaning (*nuntium accepi te…*: *accepi te…* is impossible), it complements the noun (CN-1).
@@ -41,6 +43,7 @@
 - Hence a treatment parallel to that of verbs, using the relations UD allows under a noun (`acl`) or an adjective (`xcomp`, `ccomp`): CN-1 and CN-2.
 - Two-place adjectives (§ 4.99–4.104) take a gerundive, an *ut* clause or a free relative (*dignus*, *indignus*, § 17.21 and § 18.19). Hence CN-3.
 - Clauses at the adverb level are described in § 17.35. Hence CN-5.
+- CN-6 follows II, § 17.22–17.28, which treats the clause after *certior* at the level of the adjective phrase, and § 17.2–17.16 for nouns with a support verb.
 
 **Compared with adnotationes-latinae.** That standard makes an infinitive or clause that is the subject of a predicate `csubj` (*necesse est* + infinitive), as CN-4 does. It does not cover noun and adjective complements. This page does not depart from it.
 

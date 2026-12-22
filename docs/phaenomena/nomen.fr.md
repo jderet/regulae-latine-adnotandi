@@ -25,6 +25,14 @@
 
     **NOM-8.** *partim* est `ADV`, en `advmod` du prédicat de chaque membre (*partim in pompa, partim in acie*). Suivi d'un génitif partitif dont il désigne une partie (*eorum partim … uoluerunt*), il est la tête du groupe ([NOM-2](nomen.md#regle)) et prend la relation de sa fonction (`nsubj`). Le génitif est son `nmod`.
 
+    **NOM-9.** Termes distributifs. *alius alium*, *alter alterum*, *quisque*, *uterque* avec un verbe au pluriel (*alius alium percontamur*, *pro se quisque pugnant*) disent comment l'action se répartit dans le sujet : le nominatif est `advcl:pred` du verbe ([PRD-1](praedicatiuum.md#regle)), et l'autre terme garde sa fonction (*alium* `obj`). Avec un verbe au singulier, le nominatif est le sujet (`nsubj`). Quand les parties développent un nom du même cas (*classes, alteram Misenensem, alteram Rauennatem*), la première est `appos` du nom (NOM-3) et les suivantes `conj` de la première.
+
+    **NOM-10.** Compléments d'un nom d'action. Ils gardent le cas ou la préposition qu'ils auraient avec le verbe (*receptui signum*, *domum reditus*, *supplicatio dies quindecim*, *hanc rem curatio*), mais dépendent du nom en `nmod`, jamais en `obj` ni en `obl` (NOM-1). Un adverbe y est `advmod` (NOM-6 : *bis die frictio*, *deinceps anni*).
+
+    **NOM-11.** Neutre, adverbe de lieu ou de quantité + génitif (*hoc noctis*, *id aetatis*, *quid noui*, *ubi terrarum*, *largiter auri*) : le premier mot est la tête, avec la relation de sa fonction, et le génitif est `nmod` (NOM-2). Il en va de même de *intus*, *foras*, *longe* et *altrinsecus* avec un génitif (*intus aedium*) : ils restent `ADV`, et ne sont pas `case`. *id aetatis*, *id temporis* adverbiaux sont `obl` ou `obl:tmod`. Un adjectif accordé au neutre (*quid laetabile*, *nihil magnificum*) est `amod` du pronom. Les adjectifs *summus*, *medius*, *extremus*, *reliquus* « le haut de, le milieu de » (*summus mons*) sont épithètes du nom, qui reste la tête.
+
+    **NOM-12.** Énallage. Un adjectif accordé avec un nom, mais qui qualifie par le sens un autre nom du groupe (*Alexandri Phrygio sub pectore*, *angusti claustra Pelori*), est `amod` du nom avec lequel il s'accorde. On ne le rattache pas à l'autre. De même, quand un adjectif épithète vaut un génitif (*pugna Cannensis*, *erilis filius*), il reste `amod`.
+
 **Tests.**
 
 1. Apposition ou complément ? Les critères de Pinkster (§ 11.80) : même fonction, même cas, même référent, et chacun des deux noms peut être supprimé sans changer la structure. Si tous sont remplis, c'est `appos`. Si les noms ont des cas différents, c'est `nmod`.
@@ -34,6 +42,10 @@
 **Fondements.** Pinkster (I, § 11.79–11.90) définit l'apposition nominale par quatre critères (§ 11.80) : même fonction, possibilité d'omettre l'un ou l'autre, même référent, et donc même cas. C'est le test 1. Il distingue l'apposition restrictive (nom propre + nom de fonction ou de parenté, § 11.81), non restrictive (§ 11.82), avec une première ou deuxième personne non exprimée (§ 11.86), d'où NOM-5. Il traite aussi l'apposition partitive des noms de mesure (§ 11.88) et l'apposition de proposition (§ 11.90), d'où NOM-7. L'ordre *urbs Roma* est de loin le plus fréquent (plus de 150 contre 1, § 11.81), mais l'ordre est libre. Pour que la règle ne dépende pas du sens, NOM-3 prend toujours le premier nom pour tête, comme le veut UD. Les arguments adnominaux des noms verbaux (*amor patriae*, *amor in patriam*) sont décrits aux § 11.70–11.74, et l'ambiguïté entre prédicat secondaire et apposition au § 21.21. *partim* « en partie » partage pour Pinkster certains traits du nom *pars* : il peut porter un génitif partitif et commander l'accord au pluriel (I, § 13.38 : *eorum partim … voluerunt*), d'où NOM-8. Les treebanks en font un `ADV` `advmod` (ITTB 14 fois, PROIEL 11 fois).
 
 UD définit `appos` comme un nom qui suit immédiatement un autre nom et le définit ou le modifie. La relation va toujours de gauche à droite. `nmod` couvre tout autre dépendant nominal d'un nom. Les six treebanks annotent le génitif adnominal en `nmod` (CIRCSE 1 044 cas sur 1 048, ITTB 15 895 sur 16 439).
+
+NOM-9 suit I, § 5.26, 11.85 et 13.11, et II, § 21.23. NOM-10 suit I, § 11.65–11.72. NOM-11 suit I, § 11.13, 11.59–11.60 et 11.77. *intus aedium* (Apul. *Met.* 8.29.6) et les adverbes de même emploi sont décrits en I, § 12.27.
+
+NOM-12 suit I, § 11.78 (Lucr. 1.474 ; Verg. *Aen.* 3.411) : l'adjectif est transféré à l'autre nom, et Pinkster y voit un fait de style.
 
 **Par rapport à adnotationes-latinae.** **Écart validé** (11 décembre 2026). La norme fait du nom accordé avec un pronom ou avec un sujet non exprimé un `xcomp`, « jamais `appos` » (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). NOM-5 applique à la place le test du prédicat secondaire, comme [PRD-1](praedicatiuum.md#regle) et [OC-2](complementum-obiecti.md#regle) : `advcl:pred` si le nom est borné au temps de l'action ; s'il identifie le référent, `appos` du pronom ou, sans pronom, `nsubj` ; jamais `xcomp`. Pinkster traite ces noms comme des appositions (§ 11.86) ou des prédicats secondaires, non comme des compléments exigés par le verbe.
 

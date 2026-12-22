@@ -1,0 +1,756 @@
+// Règles ajoutées après la lecture suivie de Pinkster (OLS I et II), décembre 2026
+
+§ cop-05a COP-5
+# note = le nom donné est le prédicat, même accordé avec la personne au datif
+nomen nomen NOUN 3 nsubj @COP-5
+mihi ego PRON 3 obl @OBQ-3
+Phronesium Phronesium PROPN 0 root @COP-5
+est sum AUX 3 cop
+
+§ cop-05b COP-5 OC-6
+# note = nomen indo : nomen obj, le nom donné xcomp
+Gelasimo Gelasimus PROPN 4 xcomp @COP-5
+nomen nomen NOUN 4 obj @COP-5
+mi ego PRON 4 obl:arg
+indidit indo VERB 0 root
+pater pater NOUN 4 nsubj
+
+§ cop-06a COP-6 COP-2
+# note = clivée à relative : fuit tête, relative xcomp:relcl
+Charilaus Charilaus PROPN 2 nsubj @COP-6
+fuit sum AUX 0 root @COP-2:HD
+qui qui PRON 6 nsubj
+ad ad ADP 5 case
+Publilium Publilius PROPN 6 obl:lmod
+uenit venio VERB 2 xcomp:relcl @COP-6
+
+§ cop-06b COP-6
+# note = adverbe mis en relief : non temere est quod
+non non PART 2 advmod:neg
+temere temere ADV 0 root @COP-6
+est sum AUX 2 cop @COP-6
+quod quod SCONJ 6 mark @COP-6
+coruos corvus NOUN 6 nsubj
+cantat canto VERB 2 csubj @COP-6
+
+§ cop-07a COP-7
+# note = sum + participe présent verbal : aux
+milites miles NOUN 2 nsubj
+bibentes bibo VERB 0 root Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act @COP-7
+sunt sum AUX 2 aux @COP-7
+
+§ imp-09a IMP-9 LT-4
+# note = uenit in mentem + génitif de la chose
+uenit venio VERB 0 root
+mihi ego PRON 1 obl @IMP-9
+mortis mors NOUN 1 obl:arg @IMP-9
+in in ADP 5 case
+mentem mens NOUN 1 obl:arg _ LocFig=Yes @IMP-9:HDM
+
+§ imp-10a IMP-10 ACI-2
+# note = coeptus sum + infinitif passif
+urbs urbs NOUN 2 nsubj:pass
+coepta coepio VERB 0 root Case=Nom|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass
+est sum AUX 2 aux:pass @IMP-10
+oppugnari oppugno VERB 2 xcomp @IMP-10
+
+§ imp-11a IMP-11
+# note = opus est + nominatif et datif
+dux dux NOUN 3 nsubj @IMP-11
+nobis nos PRON 3 obl @IMP-11
+opus opus NOUN 0 root @IMP-11
+est sum AUX 3 cop
+
+§ imp-11b IMP-11
+# note = opus est + participe à l'ablatif, qui garde son objet
+opus opus NOUN 0 root
+est sum AUX 1 cop
+istuc iste DET 4 obj @IMP-11
+exquisito exquiro VERB 1 obl:arg Case=Abl|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass @IMP-11
+
+§ obq-08a OBQ-8
+# note = cause d'une émotion : circonstant
+gaudent gaudeo VERB 0 root
+uictoria victoria NOUN 1 obl @OBQ-8
+
+§ obq-09a OBQ-9
+# note = datif et accusatif du même verbe
+consulo consulo VERB 0 root
+tibi tu PRON 1 obl:arg @OBQ-9
+non non PART 5 advmod:neg
+te tu PRON 5 obj @OBQ-9
+consulo consulo VERB 1 conj
+
+§ obq-10a OBQ-10
+# note = interdico : datif et ablatif exigés
+Ciceroni Cicero PROPN 2 obl:arg @OBQ-10
+interdixit interdico VERB 0 root
+aqua aqua NOUN 2 obl:arg @OBQ-10
+et et CCONJ 5 cc
+igni ignis NOUN 3 conj
+
+§ obq-10b OBQ-10
+# note = quid me fiet : ablatif circonstant
+quid quis PRON 3 nsubj
+me ego PRON 3 obl @OBQ-10
+fiet fio VERB 0 root
+
+§ oc-08a OC-8
+# note = lucri facere : génitif figé, non attribut
+talentum talentum NOUN 3 obj
+lucri lucrum NOUN 3 obl:arg @OC-8
+fecit facio VERB 0 root
+
+§ oc-09a OC-9
+# note = compertum habeo + objet
+rem res NOUN 3 obj @OC-9
+compertam comperio VERB 3 xcomp Case=Acc|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass @OC-9
+habeo habeo VERB 0 root
+
+§ da-10a DA-10
+# note = animum aduertere rem
+rem res NOUN 3 obj @DA-10
+animum animus NOUN 3 obl:arg @DA-10
+aduertit adverto VERB 0 root
+
+§ lt-08a LT-8 LT-4
+# note = infitias ire
+infitias infitiae NOUN 2 obl:arg _ LocFig=Yes @LT-8:HDM
+it eo VERB 0 root
+
+§ lt-09a LT-9
+# note = deux lieux, chacun dépend du verbe
+apud apud ADP 2 case
+Heium Hejus PROPN 4 obl:lmod
+Messanae Messana PROPN 4 obl:lmod @LT-9
+deuersatus deversor VERB 0 root Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part
+est sum AUX 4 aux
+
+§ lt-10a LT-10
+# note = abhinc + durée écoulée
+abhinc abhinc ADV 4 advmod:tmod @LT-10
+annos annus NOUN 1 obl @LT-10
+trecentos trecenti NUM 2 nummod
+fuit sum AUX 0 root
+Demosthenes Demosthenes PROPN 4 nsubj
+
+§ pre-09a PRE-9
+# note = mesure auprès d'un groupe prépositionnel
+milibus mille NUM 4 obl @PRE-9
+duobus duo NUM 1 nummod
+ultra ultra ADP 4 case
+eum is DET 5 obl:lmod
+constitit consisto VERB 0 root
+
+§ ag-06a AG-6
+# note = ab + personne avec un verbe actif de sens passif
+ab ab ADP 2 case
+hoste hostis NOUN 3 obl:agent @AG-6
+perierunt pereo VERB 0 root
+
+§ aci-06a ACI-6
+# note = infinitif de but
+abiit abeo VERB 0 root
+aedem aedes NOUN 3 obj
+uisere viso VERB 1 advcl @ACI-6
+
+§ mod-08a MOD-8
+# note = ut de souhait : mark de la racine
+ut ut SCONJ 4 mark @MOD-8
+te tu PRON 4 obj
+di deus NOUN 4 nsubj
+perdant perdo VERB 0 root @MOD-8:H
+
+§ mod-08b MOD-8
+# note = qui de souhait : adverbe
+qui qui ADV 4 advmod @MOD-8:HDU
+illum ille DET 4 obj
+di deus NOUN 4 nsubj
+perdant perdo VERB 0 root
+
+§ mod-09a MOD-9
+# note = serment suivi de ni : la formule est la principale
+peream pereo VERB 0 root @MOD-9
+ni ni SCONJ 5 mark
+piscem piscis NOUN 5 xcomp
+eum is DET 5 obj
+putaui puto VERB 1 advcl @MOD-9
+
+§ mod-09b MOD-9
+# note = formule insérée sans lien : parataxis
+ita ita ADV 4 advmod @MOD-9
+me ego PRON 4 obj
+di deus NOUN 4 nsubj
+ament amo VERB 6 parataxis Mood=Sub @MOD-9
+, , PUNCT 4 punct
+gaudeo gaudeo VERB 0 root
+
+§ mod-10a MOD-10
+# note = sujet indéfini d'un impératif de deuxième personne
+aperite aperio VERB 0 root
+aliquis aliquis PRON 1 nsubj @MOD-10
+
+§ ut-05a UT-5 MOD-3
+# note = subjonctif sans ut après oro, avec son propre complément
+te tu PRON 2 obj
+oro oro VERB 0 root @UT-5
+adiutor adjutor NOUN 2 ccomp @UT-5
+sis sum AUX 3 cop
+
+§ ut-06a UT-6
+# note = tantum abest ut… ut
+tantum tantum ADV 2 advmod @UT-6
+abest absum VERB 0 root
+ut ut SCONJ 5 mark
+nostra noster DET 5 obj
+miremur miror VERB 2 csubj @UT-6
+ut ut SCONJ 9 mark
+nobis nos PRON 9 obl:arg
+non non PART 9 advmod:neg
+satisfaciat satisfacio VERB 2 advcl @UT-6
+Demosthenes Demosthenes PROPN 9 nsubj
+
+§ cir-09a CIR-9
+# note = cum inversé : la forme décide
+uix vix ADV 3 advmod
+agmen agmen NOUN 3 nsubj
+processerat procedo VERB 0 root @CIR-9
+cum cum SCONJ 6 mark
+Galli Gallus PROPN 6 nsubj
+instant insto VERB 3 advcl @CIR-9
+
+§ cir-10a CIR-10
+# note = nisi si : deux mark
+non non PART 2 advmod:neg
+ibo eo VERB 0 root
+nisi nisi SCONJ 5 mark @CIR-10
+si si SCONJ 5 mark @CIR-10
+iusseris jubeo VERB 2 advcl
+
+§ cir-11a CIR-11 CIR-8
+# note = cause niée, puis cause vraie
+taceo taceo VERB 0 root
+non non PART 4 advmod:neg @CIR-11
+quo quo SCONJ 4 mark @CIR-11
+timeam timeo VERB 1 advcl @CIR-11
+sed sed CCONJ 7 cc
+quia quia SCONJ 7 mark
+pudet pudeo VERB 4 conj @CIR-11
+
+§ cir-12a CIR-12
+# note = at en tête de l'apodose : cc sans conj
+si si SCONJ 3 mark
+non non PART 3 advmod:neg
+potes possum VERB 6 advcl @CIR-12
+at at CCONJ 6 cc @CIR-12
+certe certe ADV 6 advmod
+uelis volo VERB 0 root
+
+§ cir-13a CIR-13
+# note = ut ita dicam : advcl, non parataxis
+ut ut SCONJ 3 mark
+ita ita ADV 3 advmod
+dicam dico VERB 5 advcl @CIR-13
+mors mors NOUN 5 nsubj
+dormit dormio VERB 0 root
+
+§ cir-14a CIR-14
+# note = absque te esset
+absque absque ADP 2 case
+te tu PRON 3 obl @CIR-14
+esset sum AUX 4 advcl @CIR-14
+perissem pereo VERB 0 root
+
+§ int-11a INT-11
+# note = si « pour voir si » après un verbe d'action
+circumfunduntur circumfundo VERB 0 root Voice=Pass
+si si SCONJ 4 mark
+aditum aditus NOUN 4 obj
+reperiant reperio VERB 1 advcl @INT-11
+
+§ int-11b INT-11
+# note = simulo quasi : argument
+simulat simulo VERB 0 root
+quasi quasi SCONJ 3 mark
+eat eo VERB 1 ccomp @INT-11
+
+§ abs-06a ABS-6
+# note = quasi dans un ablatif absolu : advcl:abs, non advcl:cmp
+quasi quasi SCONJ 4 mark @ABS-6
+re res NOUN 4 nsubj:pass
+bene bene ADV 4 advmod
+gesta gero VERB 5 advcl:abs Case=Abl|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass @ABS-6
+abeunt abeo VERB 0 root
+
+§ ptc-06a PTC-6
+# note = ante me censorem : prédicat nominal dominant sous préposition
+anno annus NOUN 5 obl:tmod
+ante ante ADP 4 case @PTC-6
+me ego PRON 4 nsubj @PTC-6
+censorem censor NOUN 5 obl:tmod @PTC-6
+decessit decedo VERB 0 root
+
+§ ptc-07a PTC-7
+# note = accusatif et participe après un verbe de perception
+tibicinam tibicina NOUN 3 obj @PTC-7
+cantantem canto VERB 3 advcl:pred Case=Acc|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act @PTC-7
+audio audio VERB 0 root
+
+§ ger-07a GER-7 GER-5
+# note = agitandum est + accusatif
+agitandum agito VERB 0 root Case=Nom|Gender=Neut|Number=Sing|VerbForm=Gdv|Voice=Pass
+est sum AUX 1 aux:pass @GER-7
+uigilias vigilia NOUN 1 obj @GER-7
+
+§ ger-08a GER-8 GER-4
+# note = lucis tuendi copia : lucis dépend du nom
+lucis lux NOUN 4 nmod @GER-8
+das do VERB 0 root
+tuendi tueor VERB 4 acl Case=Gen|VerbForm=Ger @GER-8
+copiam copia NOUN 2 obj
+
+§ cn-06a CN-6 CN-2
+# note = certiorem facere + infinitive
+certiorem certus ADJ 3 xcomp Case=Acc|Degree=Cmp|Gender=Masc|Number=Sing
+me ego PRON 3 obj
+fecit facio VERB 0 root
+te tu PRON 5 nsubj
+uenisse venio VERB 1 ccomp @CN-6
+
+§ rel-06a REL-6 REL-1
+# note = relative entrelacée : quem dans la proposition la plus basse
+Orpheus Orpheus PROPN 0 root
+quem qui PRON 4 obj @REL-6
+qui qui PRON 4 nsubj
+audiunt audio VERB 5 csubj:relcl
+mirantur miror VERB 1 acl:relcl @REL-6
+
+§ rel-07a REL-7
+# note = antécédent attiré au cas du relatif
+urbem urbs NOUN 4 nsubj Case=Acc|Gender=Fem|Number=Sing @REL-7
+quam qui PRON 3 obj
+statuo statuo VERB 1 acl:relcl
+uestra vester DET 0 root
+est sum AUX 4 cop
+
+§ rel-08a REL-8 REL-2
+# note = quae tua prudentia est : relative de commentaire
+quae qui PRON 5 advcl:relcl @REL-8
+tua tuus DET 3 det
+prudentia prudentia NOUN 1 nsubj @REL-8
+est sum AUX 1 cop
+tacebis taceo VERB 0 root
+
+§ rel-09a REL-9 PRD-1
+# note = superlatif placé dans la relative
+uasa vas NOUN 0 root
+quae qui PRON 4 obj
+pulcherrima pulcher ADJ 4 advcl:pred @REL-9
+uiderat video VERB 1 acl:relcl
+
+§ rel-10a REL-10
+# note = relatif non répété : rien n'est restitué
+milites miles NOUN 0 root
+quos qui PRON 3 obj
+adduxerat adduco VERB 1 acl:relcl
+neque neque CCONJ 5 cc
+adfuerant adsum VERB 3 conj @REL-10
+
+§ rel-11a REL-11
+# note = quisquis concessif
+quidquid quisquis PRON 6 advcl:relcl @REL-11
+id is DET 1 nsubj
+est sum AUX 1 cop
+, , PUNCT 1 punct
+Danaos Danaus PROPN 6 obj
+timeo timeo VERB 0 root
+
+§ rel-12a REL-12
+# note = tempus cum : adverbe relatif
+fuit sum AUX 0 root
+tempus tempus NOUN 1 nsubj
+cum cum ADV 5 advmod:tmod @REL-12:HDU
+homines homo NOUN 5 nsubj
+uagabantur vagor VERB 2 acl:relcl @REL-12
+
+§ rel-13a REL-13
+# note = relative autonome employée pour appeler
+o o INTJ 3 discourse
+qui qui PRON 3 nsubj
+regis rego VERB 6 vocative @REL-13
+terras terra NOUN 3 obj
+, , PUNCT 3 punct
+audi audio VERB 0 root
+
+§ det-06a DET-6
+# note = nemo quisquam : nemo tête
+nemo nemo PRON 3 nsubj @DET-6
+quisquam quisquam DET 1 det @DET-6
+uenit venio VERB 0 root
+
+§ det-06b DET-6
+# note = optimus quisque : adjectif substantivé tête
+optimus bonus ADJ 3 nsubj @DET-6
+quisque quisque DET 1 det @DET-6
+tacet taceo VERB 0 root
+
+§ pos-05a POS-5
+# note = génitif apposé au possessif
+tuum tuus DET 4 det
+hominis homo NOUN 1 appos @POS-5
+simplicis simplex ADJ 2 amod
+pectus pectus NOUN 5 obj
+uidimus video VERB 0 root
+
+§ nom-09a NOM-9 PRD-1
+# note = alius alium avec un verbe pluriel
+alius alius DET 3 advcl:pred @NOM-9
+alium alius DET 3 obj @NOM-9
+percontamur percontor VERB 0 root
+
+§ nom-10a NOM-10
+# note = accusatif de direction auprès d'un nom d'action
+domum domus NOUN 2 nmod @NOM-10
+reditus reditus NOUN 0 root
+Heluetiorum Helvetius PROPN 2 nmod
+
+§ nom-11a NOM-11 NOM-2
+# note = pronom neutre + génitif, adverbial
+quid quis PRON 3 obl
+hoc hic DET 3 obl:tmod @NOM-11
+uenis venio VERB 0 root
+noctis nox NOUN 2 nmod @NOM-11
+
+§ sub-04a SUB-4
+# note = groupe prépositionnel qui complète un démonstratif au nom sous-entendu
+illum ille DET 5 obj @SUB-4
+cum cum ADP 3 case
+armis arma NOUN 1 nmod @SUB-4
+aureis aureus ADJ 3 amod
+uideo video VERB 0 root
+
+§ prd-04a PRD-4
+# note = datif prédicatif facultatif
+legionem legio NOUN 4 obj
+Caesari Caesar PROPN 4 obl
+auxilio auxilium NOUN 4 advcl:pred @PRD-4
+misit mitto VERB 0 root
+
+§ prd-05a PRD-5
+# note = idem séparé de son référent
+Caesar Caesar PROPN 4 nsubj
+haec hic DET 4 obj
+idem idem DET 4 advcl:pred @PRD-5
+fecit facio VERB 0 root
+
+§ neg-11a NEG-11
+# note = nullus « pas du tout »
+is is DET 3 nsubj
+nullus nullus DET 3 advcl:pred PronType=Neg @NEG-11
+uenit venio VERB 0 root
+
+§ neg-12a NEG-12
+# note = négation détaillée par neque… neque
+neminem nemo PRON 2 obj
+habeo habeo VERB 0 root
+neque neque CCONJ 4 cc @NEG-12
+amicum amicus NOUN 1 appos @NEG-12
+neque neque CCONJ 6 cc
+cognatum cognatus NOUN 4 conj @NEG-12
+
+§ sv-04a SV-4
+# note = réponse d'un seul adverbe
+minime parum ADV 0 root @SV-4
+. . PUNCT 1 punct
+
+§ sv-05a SV-5 ELL-1
+# note = adresse de lettre sans verbe
+Cicero Cicero PROPN 0 root @SV-5
+Bruto Brutus PROPN 1 orphan @SV-5
+salutem salus NOUN 1 orphan @SV-5
+
+§ cmp-08a CMP-8
+# note = limite numérique sans quam
+nemo nemo PRON 0 root
+maior magnus ADJ 1 amod Case=Nom|Degree=Cmp|Gender=Masc|Number=Sing
+annos annus NOUN 2 obl:cmp @CMP-8
+sexaginta sexaginta NUM 3 nummod
+
+§ cmp-09a CMP-9
+# note = second terme en ab
+tu tu PRON 3 nsubj
+eris sum AUX 3 cop
+alter alter DET 0 root
+ab ab ADP 5 case
+illo ille DET 3 obl:cmp @CMP-9
+
+§ cmp-10a CMP-10
+# note = deux comparatifs
+longior longus ADJ 0 root Case=Nom|Degree=Cmp|Gender=Fem|Number=Sing
+quam quam SCONJ 3 mark
+latior latus ADJ 1 obl:cmp Case=Nom|Degree=Cmp|Gender=Fem|Number=Sing @CMP-10
+acies acies NOUN 1 nsubj
+fuit sum AUX 1 cop
+
+§ cmp-11a CMP-11
+# note = magis superflu devant un comparatif
+magis magnopere ADV 2 advmod @CMP-11
+aptior aptus ADJ 0 root Case=Nom|Degree=Cmp|Gender=Fem|Number=Sing
+est sum AUX 2 cop
+forma forma NOUN 2 nsubj
+
+§ cmp-12a CMP-12
+# note = quam potest + superlatif
+quam quam SCONJ 3 mark @CMP-12
+maximas magnus ADJ 4 amod Case=Acc|Degree=Sup|Gender=Fem|Number=Plur
+potest possum VERB 2 advcl:cmp @CMP-12
+copias copia NOUN 5 obj
+armat armo VERB 0 root
+
+§ cor-10a COR-10 COR-3
+# note = ut quisque… ita
+ut ut SCONJ 3 mark
+quisque quisque PRON 3 nsubj
+optime bene ADV 6 advcl:cmp @COR-10
+dicit dico VERB 3 orphan
+ita ita ADV 6 advmod @COR-10
+timet timeo VERB 0 root
+
+§ cor-11a COR-11
+# note = ut explicatif avec un verbe
+Clodius Clodius PROPN 5 nsubj
+ut ut SCONJ 4 mark
+erat sum AUX 4 cop
+furiosus furiosus ADJ 5 advcl:cmp @COR-11
+respondit respondeo VERB 0 root
+
+§ co-11a CO-11
+# note = deux étages : (ferro ignique) uel fame
+ferro ferrum NOUN 6 obl
+igni ignis NOUN 1 conj @CO-11
+~que que CCONJ 2 cc
+uel vel CCONJ 5 cc
+fame fames NOUN 1 conj @CO-11
+perit pereo VERB 0 root
+
+§ co-11b CO-11
+# note = deux étages : arma, puis (equos uirosque)
+arma arma NOUN 6 obj
+aut aut CCONJ 3 cc
+equos equus NOUN 1 conj @CO-11
+uiros vir NOUN 3 conj @CO-11
+~que que CCONJ 4 cc
+quaerit quaero VERB 0 root
+
+§ co-12a CO-12
+# note = nedum coordonnant
+satrapa satrapes NOUN 3 nsubj
+non non PART 3 advmod:neg
+sufferat suffero VERB 0 root
+nedum nedum CCONJ 6 cc @CO-12:HDU
+tu tu PRON 6 nsubj
+possis possum VERB 3 conj @CO-12
+
+§ co-13a CO-13
+# note = temps et lieu coordonnés
+quo qui DET 2 det
+tempore tempus NOUN 7 obl:tmod
+aut aut CCONJ 6 cc
+qua qui DET 6 det
+in in ADP 6 case
+re res NOUN 2 conj @CO-13
+fecit facio VERB 0 root
+
+§ co-14a CO-14
+# note = ut… ita entre deux sujets
+ut ut CCONJ 2 cc @CO-14:HDU
+Tarsenses Tarsenses PROPN 5 nsubj
+ita ita CCONJ 4 cc @CO-14:HDU
+Laodiceni Laodiceni PROPN 2 conj @CO-14
+ueniunt venio VERB 0 root
+
+§ foc-06a FOC-6
+# note = potissimum porte sur le constituant qui précède
+hac hic DET 2 det
+causa causa NOUN 4 obl
+potissimum potissimum ADV 2 advmod:emph @FOC-6
+uenit venio VERB 0 root
+
+§ gen-10a GEN-10 CO-2
+# note = cum + ablatif et verbe pluriel : jamais une coordination
+Syrus Syrus PROPN 4 nsubj @GEN-10
+cum cum ADP 3 case
+illo ille DET 4 obl @GEN-10
+consusurrant consusurro VERB 0 root
+
+§ voc-07a VOC-7 PRD-1
+# note = participe au vocatif par attraction
+exspectate exspecto VERB 2 advcl:pred Case=Voc|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass @VOC-7
+uenis venio VERB 0 root
+
+§ ord-07a ORD-7
+# note = constituant écrit avant le subordonnant dont il dépend
+unam unus NUM 2 nummod
+rem res NOUN 6 obj @ORD-7
+uereor vereor VERB 0 root
+ne ne SCONJ 6 mark
+non non PART 6 advmod:neg
+probes probo VERB 3 ccomp
+
+§ ord-07b ORD-7
+# note = constituant initial commun aux deux propositions
+Agamemnon Agamemnon PROPN 5 nsubj @ORD-7
+cum cum SCONJ 4 mark
+filiam filia NOUN 4 obj
+deuouisset devoveo VERB 5 advcl
+immolauit immolo VERB 0 root
+
+§ ex-10a EX-10
+# note = hoc annonce une phrase
+hoc hic DET 2 obj @EX-10
+scio scio VERB 0 root
+: : PUNCT 5 punct
+non non PART 5 advmod:neg
+redibit redeo VERB 2 parataxis @EX-10
+
+§ co-15a CO-15
+# note = zeugme : un seul verbe pour deux compléments de sens différent
+in in ADP 2 case
+urbe urbs NOUN 7 obl:lmod
+et et CCONJ 6 cc
+in in ADP 6 case
+eadem idem DET 6 det
+mente mens NOUN 2 conj @CO-15
+permanent permaneo VERB 0 root
+
+§ co-15b CO-15
+# note = hendiadyin : deux noms coordonnés, non nmod
+molem moles NOUN 4 obj
+et et CCONJ 3 cc
+montes mons NOUN 1 conj @CO-15
+imposuit impono VERB 0 root
+
+§ nom-12a NOM-12
+# note = énallage : l'adjectif dépend du nom avec lequel il s'accorde
+Alexandri Alexander PROPN 4 nmod
+Phrygio Phrygius ADJ 4 amod @NOM-12
+sub sub ADP 4 case
+pectore pectus NOUN 5 obl:lmod
+ardet ardeo VERB 0 root
+
+§ rel-14a REL-14
+# note = relatives coordonnées sans conjonction
+leges lex NOUN 0 root
+quibus qui PRON 3 obl:arg
+parent pareo VERB 1 acl:relcl
+, , PUNCT 6 punct
+quas qui PRON 6 obj
+obseruant observo VERB 3 conj @REL-14
+
+§ rel-14b REL-14
+# note = relative qui complète une relative autonome
+qui qui PRON 3 nsubj
+fruges frux NOUN 3 obj
+inuenerunt invenio VERB 0 root
+, , PUNCT 7 punct
+a ab ADP 6 case
+quibus qui PRON 7 obl:agent
+exculti excolo VERB 3 acl:relcl Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass @REL-14
+sumus sum AUX 7 aux:pass
+
+§ lt-11a LT-11
+# note = état de la mer : obl, ni temps ni ablatif absolu
+aquam aqua NOUN 2 obj
+sumito sumo VERB 0 root
+mari mare NOUN 2 obl @LT-11
+tranquillo tranquillus ADJ 3 amod @LT-11
+
+§ cir-02e CIR-2 UT-1
+# note = qui archaïque au sens d'ut
+efficite efficio VERB 0 root
+qui qui SCONJ 3 mark @CIR-2:HDU
+detur do VERB 1 ccomp
+tibi tu PRON 3 obl:arg
+
+§ prd-02e PRD-2 COP-4
+# note = fio + participe parfait : xcomp, fio reste la tête
+gallus gallus NOUN 3 nsubj
+coctus coquo VERB 3 xcomp Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass @PRD-2
+fiat fio VERB 0 root
+
+§ prd-06a PRD-6
+# note = état d'esprit à l'ablatif (Cic. Ver. 2.149 ; II, § 21.12)
+infesto infestus ADJ 2 amod @PRD-6
+animo animus NOUN 3 advcl:pred @PRD-6
+uenerunt venio VERB 0 root
+
+§ prd-06b PRD-6
+# note = arme sous cum (Cic. Catil. 1.15 ; II, § 21.13)
+stetit sto VERB 0 root
+cum cum ADP 3 case
+telo telum NOUN 1 advcl:pred @PRD-6
+
+§ prd-06c PRD-6 PTC-1
+# note = partie du corps et participe : ni ablatif absolu, ni obl (Cic. Clu. 58)
+demisso demitto VERB 2 acl Case=Abl|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass @PRD-6
+capite caput NOUN 3 advcl:pred @PRD-6
+discesserat discedo VERB 0 root
+
+§ prd-06d PRD-6
+# note = nom de qualité ou d'action : manière, obl (I, § 10.44)
+magna magnus ADJ 2 amod
+cura cura NOUN 3 obl @PRD-6
+scribit scribo VERB 0 root
+
+§ obq-01w OBQ-1
+# note = troisième argument à l'ablatif (Pl. Men. 25 ; I, § 4.53-4.54)
+nauem navis NOUN 3 obj
+mercibus merx NOUN 3 obl:arg @OBQ-1
+onerat onero VERB 0 root
+
+§ obq-01x OBQ-1
+# note = chef d'accusation au génitif (I, § 4.63)
+furti furtum NOUN 3 obl:arg @OBQ-1
+seruum servus NOUN 3 obj
+accusat accuso VERB 0 root
+
+§ mod-08c MOD-8
+# note = question directe en si, latin tardif (Vulg. Luc. 14.3 ; I, § 6.17)
+si si SCONJ 2 mark @MOD-8:HD
+licet licet VERB 0 root @MOD-8:H
+sabbato sabbatum NOUN 4 obl:tmod
+curare curo VERB 2 csubj
+
+§ imp-07e IMP-7
+# note = inuicem réciproque : adverbe (I, § 5.26)
+milites miles NOUN 3 nsubj
+inuicem invicem ADV 3 advmod @IMP-7:UHD
+appellant appello VERB 0 root
+
+§ cop-07c COP-7
+# note = fore + participe parfait : infinitif futur antérieur (Pl. St. 610 ; I, § 7.75)
+dices dico VERB 0 root
+deceptum decipio VERB 1 ccomp Case=Acc|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass
+fore sum AUX 2 aux:pass @COP-7
+
+§ pre-05d PRE-5
+# note = inde devant une préposition (Pl. Bac. 1006 ; I, § 10.35)
+inde inde ADV 3 advmod @PRE-5:HDU
+a ab ADP 3 case
+principio principium NOUN 5 obl:tmod
+impudens impudens ADJ 5 xcomp
+uidetur videor VERB 0 root
+
+§ nom-11d NOM-11
+# note = adverbe + génitif : l'adverbe est tête (Apul. Met. 8.29.6 ; I, § 12.27)
+intus intus ADV 3 advmod:lmod @NOM-11:UHD
+aedium aedes NOUN 1 nmod @NOM-11
+latent lateo VERB 0 root
+
+§ ptc-06b PTC-6
+# note = prédicat nominal dominant sujet (Tac. Ann. 1.36.2 ; II, § 15.144)
+augebat augeo VERB 0 root
+metum metus NOUN 1 obj
+gnarus gnarus ADJ 1 nsubj @PTC-6
+seditionis seditio NOUN 3 obl:arg
+hostis hostis NOUN 3 nsubj @PTC-6

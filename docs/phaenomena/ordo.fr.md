@@ -11,11 +11,18 @@
 
     **ORD-3.** Conjoint disjoint (*Gallos uicit et Belgas*) : le second conjoint dépend du premier en `conj`, et la conjonction du second conjoint en `cc` ([CO-1](coordinatio.md#regle), [CO-2](coordinatio.md#regle)), même si le verbe les sépare.
 
-    **ORD-4.** Tmèse d'un verbe composé (*collo dare bracchia circum*, *inter enim iecta est*, *de me hortatur*) : on segmente selon le texte. Le préverbe isolé est `ADV`, lemmatisé sous sa forme (*circum*, *inter*, *de*), et dépend du verbe en `advmod`. Le verbe garde le lemme de sa forme écrite (*do*, *iacio*, *hortor*). Le préfixe intensif *per* séparé de son adjectif ou adverbe (*per mihi gratum*) est aussi `ADV` `advmod` de ce mot.
+    **ORD-4.** Tmèse d'un verbe composé (*collo dare bracchia circum*, *inter enim iecta est*, *de me hortatur*) : on segmente selon le texte. Le préverbe isolé est `ADV`, lemmatisé sous sa forme (*circum*, *inter*, *de*), et dépend du verbe en `advmod`. Le verbe garde le lemme de sa forme écrite (*do*, *iacio*, *hortor*). Le préfixe intensif *per* séparé de son adjectif ou adverbe (*per mihi gratum*) est aussi `ADV` `advmod` de ce mot. Le préfixe négatif *in-* séparé par *-que* (*inque salutatam*) est de même `ADV` `advmod` du participe. Les coupures poétiques qui ne séparent pas un préverbe (*cere comminuit brum*, *conque tubernalem*) suivent la segmentation du texte ([SEG-6](../lemmatisatio/segmentatio.md#regles)).
 
     **ORD-5.** *-cumque*, *-libet* et *-uis* séparés de leur pronom ou adverbe (*quae me cumque*, *qua te libet*) sont `PART`, lemmatisés *cumque*, *libet*, *uis*, et dépendent du pronom ou de l'adverbe en `fixed`. C'est la seule exception à l'exigence de contiguïté de [FIX-1](fixed.md#regle).
 
     **ORD-6.** Les enclitiques de deuxième position (*-que*, *-ue*, *-ne*, *enim*, *autem*, *uero*, *quidem*) dépendent selon leur fonction, et non de leur hôte : [CO-2](coordinatio.md#regle), [INT-2](interrogatio.md#regle), [PAR-3](particulae.md#regle), [FOC-4](focus.md#regle).
+
+    **ORD-7.** Constituant écrit hors de sa proposition, ou à la limite de deux propositions.
+
+    - Il est écrit avant le subordonnant ou dans la principale, mais n'a de fonction que dans la subordonnée (*unam rem uereor ne non probes*) : il dépend du prédicat de la subordonnée.
+    - Il ouvre la phrase, est suivi d'une subordonnée, et convient aux deux propositions (*Agamemnon, cum deuouisset Dianae filiam, immolauit*) : il dépend du prédicat principal.
+    - Un datif ou un accusatif initial demandé par la seule subordonnée (*Caesari cum id nuntiatum esset, maturat*) dépend de celle-ci.
+    - *quisque* ou *ipse* au nominatif écrits dans un ablatif absolu (*relictis suis quisque stationibus concurrerunt*) dépendent du prédicat principal, en `advcl:pred` ou `nsubj` ([NOM-9](nomen.md#regle)).
 
 **Tests.**
 
@@ -23,6 +30,8 @@
 2. Tmèse ou adverbe ? Si le verbe simple n'a pas le sens voulu et que le composé l'a (*de… hortatur* = *dehortatur*), c'est une tmèse : on applique ORD-4. L'annotation est la même dans les deux cas, seul le lemme du verbe en dépend.
 
 **Fondements.** Pinkster (II, § 23.1) note que les mots d'un constituant n'ont pas à être adjacents : la discontinuité (« hyperbate ») est très fréquente en poésie et n'est pas rare en prose. Une analyse fondée sur les constituants doit donc ignorer l'adjacence, d'où ORD-1 et ORD-2. La disjonction des constituants coordonnés est décrite au § 23.101, d'où ORD-3. La tmèse au sens strict (séparation du préverbe et du verbe), puis celle de *per-* et de *-cumque*, *-libet*, *-uis*, sont décrites au § 23.102, d'où ORD-4 et ORD-5. La position des enclitiques (*-que*, *-ue*, *-ne*) est décrite aux § 23.36–23.37, d'où ORD-6.
+
+ORD-7 suit II, § 23.65 et 23.67 (*Agamemnon, cum deuouisset…*, Cic. *Off.* 3.95 ; *relictis suis quisque stationibus*, Liv. 32.24.4). La tmèse de *in-* négatif est décrite au § 23.102–23.103.
 
 **Par rapport à adnotationes-latinae.** La norme ne traite pas de l'ordre des mots. Elle ne fixe ni la projectivité ni la tmèse. La présente fiche ne s'en écarte pas.
 

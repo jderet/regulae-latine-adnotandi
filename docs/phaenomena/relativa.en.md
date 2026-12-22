@@ -25,6 +25,28 @@
 
     **REL-5.** An indirect question (*nescio quid dicas*) is `ccomp` of the verb that governs it, `csubj` if it is the subject, and `csubj:pass` after a passive verb ([INT-5](interrogatio.md#rule)). It is `acl` if it complements a noun (*quaestio utrum*: [CN-1](complementa.md#rule)). It is not a relative clause.
 
+    **REL-6.** Interlaced relative clause: the relative pronoun belongs to a clause subordinate to the relative clause (*quem qui audiunt mirantur*, *quae ne fieri possent perfecerat*, *quem scio uenisse*). It has its function in that lowest clause and depends on its predicate. The relative clause attaches to the antecedent through its main predicate (*mirantur*, *perfecerat*, *scio*), as `acl:relcl`.
+
+    **REL-7.** Attraction. A relative pronoun in the case of the antecedent (*notante iudice quo nosti*) or an antecedent in the case of the relative pronoun (*urbem quam statuo uestra est*) keeps the relation its function calls for: *urbem* is `nsubj` of *uestra* although accusative. The `Case` feature records the written form. The same holds for a relative pronoun agreeing with its complement (*animal, quem uocamus hominem*).
+
+    **REL-8.** *quae tua prudentia est*, *qua es prudentia* "such is your wisdom": an autonomous relative clause commenting on the utterance, `advcl:relcl` of the main predicate (REL-2). Its head is its predicate under [COP-1](copula.md#rule): *quae* in the nominative (*prudentia* `nsubj`), *prudentia* in the ablative of quality (*qua* `det`).
+
+    **REL-9.** A noun or adjective inside the relative clause. A relative agreeing with a noun is always `DET` `det` of that noun (REL-3).
+
+    - The antecedent is repeated (*iter, quo itinere uenit*) or taken up by an apposition (*Cumae, quam urbem tenebat*): the relative clause is `acl:relcl` of the first noun, and the second keeps its function inside the relative clause.
+    - The antecedent is written only inside the relative clause (*quam urbem statuo, uestra est*): the relative clause is autonomous (REL-2).
+    - An adjective, often a superlative (*uasa quae pulcherrima uiderat*), is a secondary predicate inside the relative clause, `advcl:pred` of its verb ([PRD-1](praedicatiuum.md#rule)).
+
+    **REL-10.** Relative pronoun not repeated, or resumed. When a second coordinated clause would need a relative in another case (*quos adduxerat neque adfuerant*), its predicate is `conj` of the first and the relative is not restored ([GEN-7](principia.md#rule)). A personal or anaphoric pronoun that resumes the relative within the same clause (*cuius fructus eius*, Late Latin) is its `appos` ([EX-4](extra.md#rule)); the relative keeps its function.
+
+    **REL-11.** *quisquis*, *quicumque*, *utercumque*, *ubicumque*, *quoquo* introduce relative clauses like any other. If the clause fills a slot in the main clause (*quidquid rogaueris dabo*), REL-2 applies. If it is concessive ("whatever…", *quidquid id est, timeo Danaos*), it is `advcl:relcl` of the main predicate. The word keeps its function in its own clause.
+
+    **REL-12.** Relative adverbs of time, cause and person. After a noun of time, *cum* "when" (*fuit tempus cum*), after *causa*, *ratio*, *res*, the words *cur*, *quare*, *quamobrem* (*causa cur*), and *unde*, *ubi*, *quo* referring to a person (*is unde petitur*) are relative adverbs: `ADV`, `advmod:tmod` for *cum*, `advmod` for cause, `advmod:lmod` for the others. The clause is `acl:relcl` of the noun or pronoun, as in [CIR-3](circumstantiales.md#rule). *ex quo* "since", without an antecedent, is the relative pronoun: *quo* `obl:tmod`, the clause `advcl:relcl`.
+
+    **REL-13.** Other slots of the autonomous relative clause. Coordinated with a noun (*erum et lenonem et qui dedit*), it is `conj` of the noun. As subject of an ablative absolute (*remisso quod erepturi erant*), it is `csubj:relcl` of the participle. Used as an address (*o qui regis terras, audi*), it is `vocative` ([VOC-1](uocatiuus.md#rule)). Under a preposition (*praeter quos nominaui*), it is `advcl:relcl`, with the preposition as `case` ([PRE-7](praepositiones.md#rule)).
+
+    **REL-14.** Several relative clauses. Coordinated, with or without a conjunction, and with the same scope (*leges quibus pareant, quas obseruent*): the second is `conj` of the first ([CO-5](coordinatio.md#rule)), and each relative pronoun keeps its function. Nested, when the second bears on the antecedent as already determined by the first (*eis qui trans Rhenum incolunt, quibuscum bellum gerunt*): each is `acl:relcl` of the antecedent. The test is coordination: if *et* can be added, the first analysis applies. A relative clause that expands an autonomous relative clause (*qui fruges inuenerunt, a quibus exculti sumus*) is `acl:relcl` of the predicate of the latter. A preposition left out before the relative (*in ista sum sententia qua te fuisse scio*) is not restored.
+
 **Tests.**
 
 1. Connective relative or sentence-final relative clause? Follow the edition's sentence division. After a full stop, a question mark or an exclamation mark, apply REL-4: the clause is the root. After a semicolon or a colon, REL-4 also applies, but the clause depends on the preceding main clause. After a comma, the clause is a relative clause (REL-1).
@@ -46,6 +68,8 @@
 - The connective relative stands for *et is*, *sed is* or *is enim* (§ 18.28). These are the links that CO-5 separates, hence `conj` or `parataxis` when the edition does not cut the sentence. Pinkster adds that editors vary in their punctuation.
 - For relatives versus indirect questions, Pinkster (II, § 15.61) gives mood and the form of the pronoun as clues.
 - UD allows the `:relcl` subtype on clausal relations. CIRCSE, ITTB, UDante and LLCT use it for autonomous relatives.
+- For the following rules, Pinkster (II): § 18.2 and 18.10, interlaced relative clauses (REL-6); § 18.8, attraction (REL-7; Verg. *Aen.* 1.573); § 18.27, disjunct relative clauses (REL-8); § 18.14 and 18.18, adjective inside the relative clause and repeated noun (REL-9); § 18.30, relative not repeated or superfluous (REL-10); § 18.31–18.33, indefinite relatives (REL-11); § 18.37–18.39 and 16.26, relative adverbs, *cum* included (REL-12); § 18.16 and 22.56, functions of the autonomous relative clause (REL-13).
+- REL-14 follows II, § 18.13 (multiple relative clauses, coordinated or nested), 18.17 (expanded autonomous relative clause; Cic. *Tusc.* 1.62) and 18.11 (omitted preposition; Cic. *Leg.* 3.33).
 
 **Compared with adnotationes-latinae.** The rule is the same (decision 30). This page adds the tests for connexion and for indirect questions.
 

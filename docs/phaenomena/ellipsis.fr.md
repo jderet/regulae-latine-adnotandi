@@ -13,7 +13,7 @@
 
     **ELL-4.** Si le verbe absent est *sum*, on applique la règle de la proposition sans verbe ([SV-1](sine-verbo.md#regle)), et non ELL-1.
 
-    **ELL-5.** Génitif d'un nom de divinité sans nom tête (*ad Dianae*, *a Vestae*, « au temple de ») : on ne restitue pas *aedem* ([GEN-7](principia.md#regle)). Le génitif est la tête du groupe et garde `Case=Gen`. Il prend la relation qu'aurait le nom absent (`obl:lmod` pour un lieu, [LT-1](loca-tempora.md#regle)), et la préposition est son `case`.
+    **ELL-5.** Génitif d'un nom de divinité sans nom tête (*ad Dianae*, *a Vestae*, « au temple de ») ou de propriétaire (*in Quintiliorum*, « dans le domaine de ») : on ne restitue pas *aedem* ([GEN-7](principia.md#regle)). Le génitif est la tête du groupe et garde `Case=Gen`. Il prend la relation qu'aurait le nom absent (`obl:lmod` pour un lieu, [LT-1](loca-tempora.md#regle)), et la préposition est son `case`.
 
 **Tests.** Un mot n'est un reste que s'il dépendrait du verbe absent. Un discours direct n'en est pas un : il est `parataxis` du reste promu ([OR-1](oratio.md#regle)). Un dépendant d'un reste garde sa tête : dans *partem tributorum*, *tributorum* reste `nmod` de *partem*. Une conjonction de coordination (`cc`) se rattache au reste promu de son membre.
 

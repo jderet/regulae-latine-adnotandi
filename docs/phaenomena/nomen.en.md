@@ -46,6 +46,14 @@ UD gives `nmod` to every nominal dependent of a noun, and `appos` to the second 
 
     **NOM-8.** *partim* is `ADV`, `advmod` of the predicate of each member (*partim in pompa, partim in acie*). Followed by a partitive genitive of which it names a part (*eorum partim … uoluerunt*), it heads the phrase ([NOM-2](nomen.md#rule)) and takes the relation of its function (`nsubj`). The genitive is its `nmod`.
 
+    **NOM-9.** Distributive terms. *alius alium*, *alter alterum*, *quisque*, *uterque* with a plural verb (*alius alium percontamur*, *pro se quisque pugnant*) say how the action is shared out within the subject: the nominative is `advcl:pred` of the verb ([PRD-1](praedicatiuum.md#rule)), and the other term keeps its function (*alium* `obj`). With a singular verb, the nominative is the subject (`nsubj`). When the parts spell out a noun in the same case (*classes, alteram Misenensem, alteram Rauennatem*), the first is `appos` of the noun (NOM-3) and the next ones `conj` of the first.
+
+    **NOM-10.** Complements of an action noun. They keep the case or preposition they would have with the verb (*receptui signum*, *domum reditus*, *supplicatio dies quindecim*, *hanc rem curatio*), but depend on the noun as `nmod`, never as `obj` or `obl` (NOM-1). An adverb is `advmod` (NOM-6: *bis die frictio*, *deinceps anni*).
+
+    **NOM-11.** Neuter, adverb of place or of quantity + genitive (*hoc noctis*, *id aetatis*, *quid noui*, *ubi terrarum*, *largiter auri*): the first word is the head, with the relation of its function, and the genitive is `nmod` (NOM-2). The same holds for *intus*, *foras*, *longe* and *altrinsecus* with a genitive (*intus aedium*): they stay `ADV` and are not `case`. Adverbial *id aetatis*, *id temporis* are `obl` or `obl:tmod`. An agreeing neuter adjective (*quid laetabile*, *nihil magnificum*) is `amod` of the pronoun. The adjectives *summus*, *medius*, *extremus*, *reliquus* "the top of, the middle of" (*summus mons*) are attributes of the noun, which stays the head.
+
+    **NOM-12.** Enallage. An adjective that agrees with one noun but by sense qualifies another noun of the phrase (*Alexandri Phrygio sub pectore*, *angusti claustra Pelori*) is `amod` of the noun it agrees with. It is not attached to the other one. Likewise an attributive adjective worth a genitive (*pugna Cannensis*, *erilis filius*) stays `amod`.
+
 **Tests.**
 
 1. Apposition or complement? Pinkster's criteria (§ 11.80) are: same function, same case, same referent, and either noun can be removed without changing the structure. If all are met, it is `appos`. If the nouns differ in case, it is `nmod`.
@@ -66,6 +74,8 @@ UD gives `nmod` to every nominal dependent of a noun, and `appos` to the second 
 - UD defines `appos` as a noun that immediately follows another noun and defines or modifies it. The relation always goes from left to right. `nmod` covers every other nominal dependent of a noun.
 - All six treebanks annotate the adnominal genitive as `nmod` (CIRCSE 1,044 out of 1,048, ITTB 15,895 out of 16,439).
 - For Pinkster, *partim* "partly" shares some features of the noun *pars*: it can take a partitive genitive and trigger plural agreement (I, § 13.38: *eorum partim … voluerunt*); hence NOM-8. The treebanks make it `ADV` `advmod` (ITTB 14 times, PROIEL 11).
+- NOM-9 follows I, § 5.26, 11.85 and 13.11, and II, § 21.23. NOM-10 follows I, § 11.65–11.72. NOM-11 follows I, § 11.13, 11.59–11.60 and 11.77. *intus aedium* (Apul. *Met.* 8.29.6) and the adverbs used in the same way are described in I, § 12.27.
+- NOM-12 follows I, § 11.78 (Lucr. 1.474; Verg. *Aen.* 3.411): the adjective is transferred to the other noun, which Pinkster regards as a matter of style.
 
 **Compared with adnotationes-latinae.** **Validated departure** (11 December 2026). That standard makes a noun agreeing with a pronoun or with an unexpressed subject `xcomp`, "never `appos`" (*nos consules perferemus*, *ego uideo consul*, *te imperatorem desiderant*). NOM-5 applies the secondary-predicate test instead, like [PRD-1](praedicatiuum.md#rule) and [OC-2](complementum-obiecti.md#rule): `advcl:pred` if the noun is limited to the time of the action; if it identifies the referent, `appos` of the pronoun or, without a pronoun, `nsubj`; never `xcomp`. Pinkster treats these nouns as appositions (§ 11.86) or secondary predicates, not as complements required by the verb.
 

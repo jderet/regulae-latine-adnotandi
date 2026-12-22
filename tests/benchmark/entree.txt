@@ -832,3 +832,105 @@ or-01e	tum Scipio: ueniam
 int-07d	nescio quem uideo
 ord-01d	is olet, cancer
 ld-06d	Abellani ueniunt
+cop-05a	nomen mihi Phronesium est
+cop-05b	Gelasimo nomen mi indidit pater
+cop-06a	Charilaus fuit qui ad Publilium uenit
+cop-06b	non temere est quod coruos cantat
+cop-07a	milites bibentes sunt
+imp-09a	uenit mihi mortis in mentem
+imp-10a	urbs coepta est oppugnari
+imp-11a	dux nobis opus est
+imp-11b	opus est istuc exquisito
+obq-08a	gaudent uictoria
+obq-09a	consulo tibi non te consulo
+obq-10a	Ciceroni interdixit aqua et igni
+obq-10b	quid me fiet
+oc-08a	talentum lucri fecit
+oc-09a	rem compertam habeo
+da-10a	rem animum aduertit
+lt-08a	infitias it
+lt-09a	apud Heium Messanae deuersatus est
+lt-10a	abhinc annos trecentos fuit Demosthenes
+pre-09a	milibus duobus ultra eum constitit
+ag-06a	ab hoste perierunt
+aci-06a	abiit aedem uisere
+mod-08a	ut te di perdant
+mod-08b	qui illum di perdant
+mod-09a	peream ni piscem eum putaui
+mod-09b	ita me di ament, gaudeo
+mod-10a	aperite aliquis
+ut-05a	te oro adiutor sis
+ut-06a	tantum abest ut nostra miremur ut nobis non satisfaciat Demosthenes
+cir-09a	uix agmen processerat cum Galli instant
+cir-10a	non ibo nisi si iusseris
+cir-11a	taceo non quo timeam sed quia pudet
+cir-12a	si non potes at certe uelis
+cir-13a	ut ita dicam mors dormit
+cir-14a	absque te esset perissem
+int-11a	circumfunduntur si aditum reperiant
+int-11b	simulat quasi eat
+abs-06a	quasi re bene gesta abeunt
+ptc-06a	anno ante me censorem decessit
+ptc-07a	tibicinam cantantem audio
+ger-07a	agitandum est uigilias
+ger-08a	lucis das tuendi copiam
+cn-06a	certiorem me fecit te uenisse
+rel-06a	Orpheus quem qui audiunt mirantur
+rel-07a	urbem quam statuo uestra est
+rel-08a	quae tua prudentia est tacebis
+rel-09a	uasa quae pulcherrima uiderat
+rel-10a	milites quos adduxerat neque adfuerant
+rel-11a	quidquid id est, Danaos timeo
+rel-12a	fuit tempus cum homines uagabantur
+rel-13a	o qui regis terras, audi
+det-06a	nemo quisquam uenit
+det-06b	optimus quisque tacet
+pos-05a	tuum hominis simplicis pectus uidimus
+nom-09a	alius alium percontamur
+nom-10a	domum reditus Heluetiorum
+nom-11a	quid hoc uenis noctis
+sub-04a	illum cum armis aureis uideo
+prd-04a	legionem Caesari auxilio misit
+prd-05a	Caesar haec idem fecit
+neg-11a	is nullus uenit
+neg-12a	neminem habeo neque amicum neque cognatum
+sv-04a	minime.
+sv-05a	Cicero Bruto salutem
+cmp-08a	nemo maior annos sexaginta
+cmp-09a	tu eris alter ab illo
+cmp-10a	longior quam latior acies fuit
+cmp-11a	magis aptior est forma
+cmp-12a	quam maximas potest copias armat
+cor-10a	ut quisque optime dicit ita timet
+cor-11a	Clodius ut erat furiosus respondit
+co-11a	ferro ignique uel fame perit
+co-11b	arma aut equos uirosque quaerit
+co-12a	satrapa non sufferat nedum tu possis
+co-13a	quo tempore aut qua in re fecit
+co-14a	ut Tarsenses ita Laodiceni ueniunt
+foc-06a	hac causa potissimum uenit
+gen-10a	Syrus cum illo consusurrant
+voc-07a	exspectate uenis
+ord-07a	unam rem uereor ne non probes
+ord-07b	Agamemnon cum filiam deuouisset immolauit
+ex-10a	hoc scio: non redibit
+co-15a	in urbe et in eadem mente permanent
+co-15b	molem et montes imposuit
+nom-12a	Alexandri Phrygio sub pectore ardet
+rel-14a	leges quibus parent, quas obseruant
+rel-14b	qui fruges inuenerunt, a quibus exculti sumus
+lt-11a	aquam sumito mari tranquillo
+cir-02e	efficite qui detur tibi
+prd-02e	gallus coctus fiat
+prd-06a	infesto animo uenerunt
+prd-06b	stetit cum telo
+prd-06c	demisso capite discesserat
+prd-06d	magna cura scribit
+obq-01w	nauem mercibus onerat
+obq-01x	furti seruum accusat
+mod-08c	si licet sabbato curare
+imp-07e	milites inuicem appellant
+cop-07c	dices deceptum fore
+pre-05d	inde a principio impudens uidetur
+nom-11d	intus aedium latent
+ptc-06b	augebat metum gnarus seditionis hostis

@@ -43,6 +43,8 @@ The treebanks use these relations very unevenly:
 
     **EX-9.** A scribal repetition or correction kept by the edition (dittography, false start): the abandoned form is `reparandum` of the form that replaces it. It keeps its category and has no other dependent.
 
+    **EX-10.** Word announcing a sentence: *hoc*, *illud*, *ita*, *sic* followed, without a subordinator, by an independent clause that spells them out (*sic est factum: seruus uenit*; *hoc scio: non redibit*). The word keeps its function (*sic* `advmod`, *hoc* `obj`), and the clause is `parataxis` of the predicate that contains it. It is neither `appos` nor `ccomp`, unless it is direct speech ([OR-1](oratio.md#rule)). With a subordinator or an infinitive (*hoc scio, eum uenisse*), the clause is `acl` of the pronoun ([QQ-3](quod-quin.md#rule)).
+
 **Tests.**
 
 1. Theme or complement? If the fronted constituent carries the case marking or preposition required by its function in the clause, it is a complement (EX-2). Otherwise, if it is nominative without being the subject, or is resumed by a pronoun, it is a theme (EX-1).
@@ -66,6 +68,7 @@ The treebanks use these relations very unevenly:
     - `reparandum` for repairs;
     - `dep` for what cannot be analysed.
 - The punctuation rule is that of the adnotationes-latinae standard, which follows UD's principles.
+- EX-10 follows II, § 14.16 and 24.13: the demonstrative and the adverb prepare the following sentence without subordinating it.
 
 **Compared with adnotationes-latinae.** That standard keeps `parataxis` for parentheses and inserted clauses, and settles punctuation as EX-6 does. It does not cover themes, tails or lacunae. This page does not depart from it.
 

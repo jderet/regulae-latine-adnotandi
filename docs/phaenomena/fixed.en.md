@@ -17,12 +17,12 @@ This page gives the criterion and the closed list.
     **FIX-2.** Closed list of `fixed` expressions:
 
     - relative or interrogative adverbs written as several words: *quam ob rem*, *qua re*, *qua propter*, *quo modo*, *quem ad modum*, with the relation of the matching single word (*quare* `advmod`, *quemadmodum* `mark` under [COR-1](correlatiuae.md#rule));
-    - adverbs and connectives: *nihilo minus*, *nihilo setius*, *id est*, *hoc est* "that is" ([PAR-5](particulae.md#rule)), *ut puta*, *uerbi gratia*, *exempli gratia*, *exempli causa* "for example", *usque quaque*, *ad usque* ([PRE-5](praepositiones.md#rule)), *mirum quam*, *mirum quantum*, *sane quam*, *admodum quam* "extremely" ([CMP-7](comparatio.md#rule));
+    - adverbs and connectives: *nihilo minus*, *nihilo setius*, *id est*, *hoc est* "that is" ([PAR-5](particulae.md#rule)), *ut puta*, *uerbi gratia*, *exempli gratia*, *exempli causa* "for example", *usque quaque*, *ad usque* ([PRE-5](praepositiones.md#rule)), *mirum quam*, *mirum quantum*, *nimium quantum*, *incredibile quantum*, *immane quantum*, *sane quam*, *admodum quam*, *nimis quam*, *mire quam* "extremely" ([CMP-7](comparatio.md#rule));
     - oaths written as two words: *me hercule*, *me hercle*, *me dius fidius* (relation `discourse`, [VOC-3](uocatiuus.md#rule));
     - compound subordinators written as several words: *simul ac*, *simul atque*, *ut primum*, *postea quam*, *ante quam*, *prius quam*, *etiam si*, *tam etsi* ([CIR-5](circumstantiales.md#rule));
     - *ne quidem* written side by side ([NEG-4](negatio.md#rule));
     - *nescio quis* and its variants used as indefinites ([INT-7](interrogatio.md#rule));
-    - Late Latin double prepositions (*de inter*, *de sub*, *de post*, *in ante*): the first preposition is the head and `case` of the noun, and the second is `fixed`;
+    - Late Latin double prepositions (*de inter*, *de sub*, *de post*, *in ante*): the first preposition is the head and `case` of the noun, and the second is `fixed`. *in ante diem* in a date is not one of them ([NP-6](nomina.md#rule));
     - *-cumque*, *-libet* and *-uis* separated from their pronoun or adverb (*quae me cumque*): [ORD-5](ordo.md#rule).
 
     **FIX-3.** Sequences with a part that inflects or can be modified are not `fixed` (except *nescio quis*, FIX-1). They receive their ordinary analysis:
@@ -33,6 +33,7 @@ This page gives the criterion and the closed list.
     - *usque ad*, *usque in*: [PRE-5](praepositiones.md#rule);
     - *una cum* "together with": *una* is `ADV` `advmod` of the noun governed by *cum*;
     - *non nulli* and *non numquam* written separately: *non* is `advmod:neg` ([NEG-8](negatio.md#rule));
+    - *magno opere*, *tanto opere*, *quanto opere*, *summo opere*, *maximo opere* in two words, which another word can separate (*magno se opere*): *opere* is `NOUN` `obl`, the adjective `amod` or `det` (*magnopere* in one word is `ADV` `advmod`);
     - *sicut et*, *siue et*, *simul et*, *necnon et*: *et* "also" is `ADV` `advmod:emph` of the following word.
 
     **FIX-4.** *quod* before *si*, *nisi*, *ubi*, *cum*, *ut* or *utinam* at the start of a sentence (*quod si…*, *quod ubi…*) is a connective. It is `PART` (lemma *quod*) and depends on the main predicate as `discourse` ([PAR-3](particulae.md#rule)). It is neither a pronoun nor a subordinator, and it does not form a fixed expression with *si*.
@@ -57,6 +58,7 @@ This page gives the criterion and the closed list.
 - *quod* before *si* or *ubi* is a connective that grew out of the connecting relative: it cannot combine with *nam* or *igitur* (§ 24.22). Hence FIX-4.
 - UD keeps `fixed` for grammaticalised expressions, always head-first and with no internal dependents.
 - The adnotationes-latinae standard cites *quam ob rem* and *ne quidem*.
+- *magno opere* is given as a separable phrase in § 10.67 (I).
 
 **Compared with adnotationes-latinae.** That standard gives *quam ob rem* and *ne quidem* as examples of `fixed`. This page draws up the full list without departing from it.
 

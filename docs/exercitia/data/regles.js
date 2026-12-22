@@ -30,11 +30,15 @@ EXERCITIA.regles = {
  },
  "GEN-8": {
   "f": "Principes de décision",
-  "t": "Catégorie et lemme. Les listes fermées des fiches décident d'abord (DET-1, LEM-5). À défaut, on suit l'entrée du Vocabularium qui correspond au sens du passage (LEM-1, SUB-1). En règle générale, la catégorie dépend du lemme, et non de l'emploi. Les fiches nomment elles-mêmes les mots dont la catégorie suit l'emploi : les mots tantôt préposition, tantôt adverbe (PRE-4), l'interrogatif, les indéfinis en *qu-* et le relatif (DET-3), *an* (INT-4), *uero* et *ergo* (PAR-2), *tam* et *quam* (COR-5), les participes lexicalisés (PTC-5), et les coordonnants et subordonnants à plusieurs emplois : *et* et *uel* « aussi, même » `ADV` (FOC-2), *cum* et *tum* `CCONJ` dans *cum… tum* (CO-6), *ut* exclamatif `ADV` (INT-9), *modo* « pourvu que » `SCONJ` (FOC-4), *atque* `SCONJ` après un mot d'identité ou de différence (CMP-1), *licet* « bien que » `SCONJ` (CIR-2), *ubi*, *quo*, *quando* et *quotiens* `SCONJ` quand ils introduisent une circonstancielle, `ADV` ailleurs (CIR-2, CIR-3, INT-1), *quamuis* et *quamlibet* `ADV` de degré (CMP-7), *quin* « pourquoi ne… pas » `ADV` (QQ-5), *quod* `PART` dans *quod si* (FIX-4). Un préverbe séparé de son verbe est `ADV` (ORD-4). *necesse* est `ADJ` et *mane* `ADV`, bien que le Vocabularium les note noms."
+  "t": "Catégorie et lemme. Les listes fermées des fiches décident d'abord (DET-1, LEM-5). À défaut, on suit l'entrée du Vocabularium qui correspond au sens du passage (LEM-1, SUB-1). En règle générale, la catégorie dépend du lemme, et non de l'emploi. Les fiches nomment elles-mêmes les mots dont la catégorie suit l'emploi : les mots tantôt préposition, tantôt adverbe (PRE-4), l'interrogatif, les indéfinis en *qu-* et le relatif (DET-3), *an* (INT-4), *uero* et *ergo* (PAR-2), *tam* et *quam* (COR-5), les participes lexicalisés (PTC-5), et les coordonnants et subordonnants à plusieurs emplois : *et* et *uel* « aussi, même » `ADV` (FOC-2), *cum* et *tum* `CCONJ` dans *cum… tum* (CO-6), *ut* et *ita* `CCONJ` entre deux constituants (CO-14), *cum* « où » `ADV` après un nom de temps (REL-12), *qui* de souhait `ADV` (MOD-8), *ut* exclamatif `ADV` (INT-9), *modo* « pourvu que » `SCONJ` (FOC-4), *atque* `SCONJ` après un mot d'identité ou de différence (CMP-1), *licet* « bien que » `SCONJ` (CIR-2), *ubi*, *quo*, *quando* et *quotiens* `SCONJ` quand ils introduisent une circonstancielle, `ADV` ailleurs (CIR-2, CIR-3, INT-1), *quamuis* et *quamlibet* `ADV` de degré (CMP-7), *quin* « pourquoi ne… pas » `ADV` (QQ-5), *quod* `PART` dans *quod si* (FIX-4). Un préverbe séparé de son verbe est `ADV` (ORD-4). *necesse* est `ADJ` et *mane* `ADV`, bien que le Vocabularium les note noms ; *nedum* est `CCONJ` (CO-12), bien qu'il le note `SCONJ`."
  },
  "GEN-9": {
   "f": "Principes de décision",
   "t": "Structure informationnelle. Thème, focus et topique ne sont annotés que par `dislocated` (EX-1) et `advmod:emph` (FOC-1). L'ordre des mots n'est pas encodé (ORD-1). Aucune autre relation ni aucun trait ne marque la saillance."
+ },
+ "GEN-10": {
+  "f": "Principes de décision",
+  "t": "Accord. L'accord aide à trouver la tête d'un adjectif, mais ne décide jamais d'une relation à lui seul. Un verbe accordé selon le sens (*pars militum capti sunt*), avec le conjoint le plus proche (*dixit hoc Zosippus et Ismenias*), avec l'attribut (*amantium irae amoris integratio est*) ou avec un groupe en *cum* (*Syrus cum illo consusurrant*) garde le même sujet, noté comme si l'accord était régulier. Les traits (`Number`, `Gender`) notent la forme écrite."
  },
  "AMB-1": {
   "f": "Ambiguïté du texte : arbres alternatifs",
@@ -80,9 +84,21 @@ EXERCITIA.regles = {
   "f": "Copule : sum",
   "t": "Seul *sum* est copule. *fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor* et *dicor* sont des verbes pleins : ils sont têtes, et leur attribut est `xcomp`."
  },
+ "COP-5": {
+  "f": "Copule : sum",
+  "t": "Nom propre avec *nomen est* (*nomen mihi est Phronesium*, *cui Veterum nomen est*) : le nom donné est le prédicat, donc la tête, qu'il s'accorde avec *nomen* (nominatif), avec la personne (datif) ou qu'il soit au génitif. *nomen* est son `nsubj`, la personne au datif son `obl` (OBQ-3). Cette règle l'emporte sur l'ordre de COP-1, qui ferait du nom propre le sujet. Avec *nomen do*, *indo*, *impono* (*Gelasimo nomen mi indidit*), *nomen* est `obj`, la personne `obl:arg`, et le nom donné est `xcomp` du verbe, à quelque cas qu'il soit (OC-6) ; au passif, *nomen* est `nsubj:pass`."
+ },
+ "COP-6": {
+  "f": "Copule : sum",
+  "t": "Phrases clivées. *Charilaus fuit qui uenit*, *quis est qui reuocat ?* : *sum* a pour attribut une relative autonome ; il est la tête (COP-2), le terme mis en relief est `nsubj`, la relative `xcomp:relcl`. Il en va de même de *hoc est quod*, *quid est quod*, *quid est cur* « voilà pourquoi, pourquoi donc », où *quod* est un accusatif adverbial du relatif, `obl` dans sa proposition. Si la relative dit seulement quelle sorte de personne ou de chose existe (*nemo est qui nesciat*, *nihil est quod timeas*, subjonctif), elle est `acl:relcl` du pronom (REL-1). Si le terme mis en relief est un adverbe ou un groupe circonstanciel (*non temere est quod coruos cantat*, *iam diu est cum…*, *tertius dies est quod…*, *inde est quod*), il est le prédicat, donc la tête, *est* est `cop`, et la proposition en *quod* ou *cum* est `csubj`, avec son subordonnant pour `mark`."
+ },
+ "COP-7": {
+  "f": "Copule : sum",
+  "t": "*sum* + participe présent. Si le participe est `ADJ` selon PTC-5 (*sapiens est*, *patiens est*), *sum* est `cop` (COP-1). S'il est `VERB` (*bibentes sunt*, *erat docens*), la suite est une seule expression verbale : le participe est la tête et *sum* est `aux`. Au parfait passif, *sum* reste `aux:pass` à tous ses temps (*laudatus fui*, *deletum fuisse*), y compris à l'infinitif *fore* (*dices deceptum fore*)."
+ },
  "ABS-1": {
   "f": "Ablatif absolu",
-  "t": "Le prédicat de l'ablatif absolu est la tête du groupe. Il dépend du prédicat de la proposition principale en `advcl:abs`. Ce prédicat est un participe (*urbe capta*), un nom (*Caesare duce*, *me consule*) ou un adjectif (*Hannibale uiuo*)."
+  "t": "Le prédicat de l'ablatif absolu est la tête du groupe. Il dépend du prédicat de la proposition principale en `advcl:abs`. Ce prédicat est un participe (*urbe capta*), un nom (*Caesare duce*, *me consule*) ou un adjectif (*Hannibale uiuo*). Un nom de l'esprit, du corps ou du vêtement du sujet avec un participe (*demisso capite discessit*) relève de PRD-6."
  },
  "ABS-2": {
   "f": "Ablatif absolu",
@@ -100,13 +116,17 @@ EXERCITIA.regles = {
   "f": "Ablatif absolu",
   "t": "Le relatif de liaison dans un ablatif absolu (*quibus rebus cognitis*) garde sa fonction de sujet (`nsubj:pass` de *cognitis*). Sa proposition est la racine de la phrase (REL-4)."
  },
+ "ABS-6": {
+  "f": "Ablatif absolu",
+  "t": "Subordonnant dans l'ablatif absolu (*quasi re bene gesta*, *nisi munitis castris*, *quamuis repugnante populo*) : il est `mark` du prédicat, comme devant un verbe fini, et le groupe reste `advcl:abs`, puisque ce sous-type dépend de la forme (GEN-6). Devant un participe ou un adjectif accordé avec un nom de la principale (*quamquam fessus*, *quasi praeteriens*), il n'y a pas d'ablatif absolu : CIR-6 ou COR-2."
+ },
  "ACI-1": {
   "f": "Proposition infinitive",
   "t": "La proposition infinitive (accusatif + infinitif) a pour tête l'infinitif. Celui-ci dépend du verbe principal en `ccomp` si la proposition est objet, en `csubj` si elle est sujet (*necesse est*, *oportet*, *constat*), et en `csubj:pass` si elle est sujet d'un verbe passif (*traditur*, *dicitur*, *creditur*), comme en IMP-5. L'accusatif est le sujet de l'infinitif : `nsubj`, ou `nsubj:pass` si l'infinitif est passif. Cela vaut aussi sans accusatif exprimé, quand le sujet de l'infinitif n'est pas celui du verbe principal : sujet laissé au contexte (*iubet abire*, ACI-3) ou infinitif sans sujet (*spero fore ut uincas*, UT-4). Si le sujet est celui du verbe principal, ACI-2 s'applique. Si un pronom annonce l'infinitive (*illud scio, te errare*), elle dépend de ce pronom en `acl` (QQ-3)."
  },
  "ACI-2": {
   "f": "Proposition infinitive",
-  "t": "Un infinitif sans sujet propre, dont le sujet est celui du verbe principal (*possum*, *uolo* sans accusatif, *incipio*, *debeo*, *statuo*), est `xcomp`."
+  "t": "Un infinitif sans sujet propre, dont le sujet est celui du verbe principal (*possum*, *uolo* sans accusatif, *incipio*, *debeo*, *statuo*), est `xcomp`. Il l'est aussi après *habeo* « avoir à, pouvoir » (*habeo dicere*)."
  },
  "ACI-3": {
   "f": "Proposition infinitive",
@@ -118,7 +138,11 @@ EXERCITIA.regles = {
  },
  "ACI-5": {
   "f": "Proposition infinitive",
-  "t": "Un infinitif racine reste racine : discours indirect continu, infinitif de narration. L'accusatif y garde la relation `nsubj`."
+  "t": "Un infinitif racine reste racine : discours indirect continu, infinitif de narration, infinitif d'ordre. L'accusatif y garde la relation `nsubj`."
+ },
+ "ACI-6": {
+  "f": "Proposition infinitive",
+  "t": "Infinitif de but, après un verbe de mouvement ou après *do*, *ministro* (*abiit uisere*, *bibere da*, *aurum arcessere ibit*) : il est `advcl` du verbe, comme le supin (SUP-2), et non `xcomp`. Test : on peut le remplacer par *ut* + subjonctif ou par un supin."
  },
  "GER-1": {
   "f": "Gérondif et adjectif verbal",
@@ -144,13 +168,21 @@ EXERCITIA.regles = {
   "f": "Gérondif et adjectif verbal",
   "t": "Dans deux emplois, l'adjectif verbal accordé n'est pas la tête du groupe : le nom garde sa relation dans la phrase."
  },
+ "GER-7": {
+  "f": "Gérondif et adjectif verbal",
+  "t": "Forme en *-ndum est* impersonnelle avec un objet à l'accusatif (*agitandum est uigilias*, *aeternas poenas timendum est*) : la forme en *-ndum* est la tête, *est* est `aux:pass` (GER-5), et l'accusatif est `obj`. Il n'y a pas de sujet. *habeo* + gérondif (*pugnandum habebam* « je devais combattre ») : le gérondif est `xcomp` de *habeo*."
+ },
+ "GER-8": {
+  "f": "Gérondif et adjectif verbal",
+  "t": "Nom au génitif auprès d'un gérondif au génitif qui ne s'accorde pas avec lui (*lucis tuendi copia*, *eius uidendi cupidus*) : le gérondif suit GER-4 (`acl` du nom, `xcomp` de l'adjectif), et le génitif dépend du même nom ou adjectif, en `nmod` ou `obl:arg`. Il n'est pas `obj` du gérondif, qui demanderait l'accusatif."
+ },
  "CO-1": {
   "f": "Coordination par -que",
   "t": "Le premier conjoint est la tête de la coordination. Chacun des suivants dépend de lui en `conj`."
  },
  "CO-2": {
   "f": "Coordination par -que",
-  "t": "Une conjonction de coordination (`CCONJ`, `cc`) dépend de la tête du conjoint qu'elle introduit, et non du mot auquel elle est attachée. C'est le cas de *et*, *atque*, *ac*, *-que*, *aut*, *uel*, *-ue*, *sed*, *nec*, *neque*. Dans *studiisque ardentibus ausum talia deposcunt*, *que* est rattaché à *deposcunt*. Dans une coordination à deux termes (*et… et*, *neque… neque*, *aut… aut*), chaque conjonction dépend de la tête de son propre conjoint, le premier compris."
+  "t": "Une conjonction de coordination (`CCONJ`, `cc`) dépend de la tête du conjoint qu'elle introduit, et non du mot auquel elle est attachée. C'est le cas de *et*, *atque*, *ac*, *-que*, *aut*, *uel*, *-ue*, *siue*, *seu*, *an* (INT-4), *nec*, *neque*, *neue*, *neu*, *sed*, *at*, *ast*, *atqui*, *uerum*, *ceterum*, *nedum* (CO-12). *cum* + ablatif n'est jamais un coordonnant, même avec un verbe au pluriel (*Syrus cum illo consusurrant* : *illo* `obl`, GEN-10). *immo*, *magis*, *potius* correctifs sont des adverbes, `ADV` `advmod` (PAR-4, CMP-11). Dans *studiisque ardentibus ausum talia deposcunt*, *que* est rattaché à *deposcunt*. Dans une coordination à deux termes (*et… et*, *neque… neque*, *aut… aut*), chaque conjonction dépend de la tête de son propre conjoint, le premier compris."
  },
  "CO-3": {
   "f": "Coordination par -que",
@@ -182,7 +214,27 @@ EXERCITIA.regles = {
  },
  "CO-10": {
   "f": "Coordination par -que",
-  "t": "Les conjoints n'ont pas à être de même catégorie. Il suffit qu'ils aient la même fonction au même niveau : adverbe et nom (*recte atque ordine*), groupe prépositionnel et adverbe (*ex animo ac uere*), adverbe et proposition (*nunc et dum nocte premuntur*), nom et proposition (*consanguinitate et quod…*). Chaque conjoint garde sa catégorie et ses dépendants (`case`, `mark`), et le second est `conj` du premier (CO-1). Une préposition employée sans régime après un groupe prépositionnel (*in urbe et extra*) est un adverbe (PRE-4), `conj` du nom. En revanche, deux mots juxtaposés à des niveaux différents (*ibi tum*, *multi ciues boni*) ne sont pas coordonnés : chacun dépend de sa tête."
+  "t": "Les conjoints n'ont pas à être de même catégorie. Il suffit qu'ils aient la même fonction au même niveau (pour des fonctions différentes, voir CO-13) : adverbe et nom (*recte atque ordine*), groupe prépositionnel et adverbe (*ex animo ac uere*), adverbe et proposition (*nunc et dum nocte premuntur*), nom et proposition (*consanguinitate et quod…*). Chaque conjoint garde sa catégorie et ses dépendants (`case`, `mark`), et le second est `conj` du premier (CO-1). Une préposition employée sans régime après un groupe prépositionnel (*in urbe et extra*) est un adverbe (PRE-4), `conj` du nom. En revanche, deux mots juxtaposés à des niveaux différents (*ibi tum*, *multi ciues boni*) ne sont pas coordonnés : chacun dépend de sa tête."
+ },
+ "CO-11": {
+  "f": "Coordination par -que",
+  "t": "Coordination à étages : un groupe de conjoints est lui-même coordonné à un autre terme (*peditesque equitesque et classis*, *ferro ignique uel fame*, *a et b, aut c et d*). Chaque groupe suit CO-1 : son premier terme en est la tête, et ses autres termes en dépendent. Entre les groupes, la tête du second dépend de la tête du premier en `conj`. La conjonction dépend de la tête de ce qu'elle introduit (CO-2). Les conjonctions et la ponctuation montrent les groupes ; si elles ne les montrent pas, la coordination est à un seul étage."
+ },
+ "CO-12": {
+  "f": "Coordination par -que",
+  "t": "*nedum* « encore moins, sans parler de » est un coordonnant entre deux termes ou deux propositions : `CCONJ` `cc` du second, qui est `conj` du premier (*satrapa numquam sufferre queat, nedum tu possis*, *in uestitu, nedum in uita*). Le verbe subjonctif ne change rien. Dans *nedum ut*, *ut* est `mark` du second conjoint."
+ },
+ "CO-13": {
+  "f": "Coordination par -que",
+  "t": "Coordination de fonctions différentes. Un coordonnant peut relier deux constituants dont chacun aurait sa propre relation avec la même tête (*quo tempore aut qua in re*, *quis et quando*, *et plura et a pluribus dicta*). La forme décide : le second est `conj` du premier, garde son cas et sa préposition, et ne reçoit pas d'autre relation. On ne suppose pas de verbe sous-entendu (GEN-7)."
+ },
+ "CO-14": {
+  "f": "Coordination par -que",
+  "t": "*ut… ita* (*sic*) entre deux constituants de même fonction, sans verbe propre au membre en *ut* (*Dolabellam ut Tarsenses ita Laodiceni arcessierunt*), est une coordination, comme *tam… quam* (COR-5). Le second terme est `conj` du premier, et *ut* et *ita* sont `CCONJ`, chacun `cc` du terme qu'il introduit. Si le membre en *ut* a son verbe, c'est une comparative (COR-1, COR-3), même quand le sens est concessif (« si… du moins »). *sicut*, *quemadmodum*, *uelut* restent comparatifs (COR-2)."
+ },
+ "CO-15": {
+  "f": "Coordination par -que",
+  "t": "Figures de coordination. L'arbre suit la forme, non la paraphrase. Zeugme (*pacem an bellum gerens*, *et in urbe et in eadem mente permanent*) : les conjoints dépendent du seul verbe écrit, même s'il ne convient qu'à l'un d'eux ou change de sens de l'un à l'autre, et on ne restitue pas de second verbe (GEN-7). Hendiadyin (*molem et montes*, *ferro et compagibus*) : les deux noms sont coordonnés, et l'un n'est pas `nmod` de l'autre. Hystéron protéron (*moriamur et in media arma ruamus*) : le premier conjoint est le premier écrit (CO-1), quel que soit l'ordre des faits. Quand les conjoints ont des relations différentes avec le verbe, CO-13 s'applique."
  },
  "SV-1": {
   "f": "Proposition sans verbe",
@@ -194,7 +246,15 @@ EXERCITIA.regles = {
  },
  "SV-3": {
   "f": "Proposition sans verbe",
-  "t": "Une proposition sans verbe qui ne contient qu'un seul syntagme est la racine de sa phrase, avec ses dépendants. C'est le cas d'un titre, d'une adresse, d'une date ou d'une exclamation (*o tempora*)."
+  "t": "Une proposition sans verbe qui ne contient qu'un seul syntagme est la racine de sa phrase, avec ses dépendants. C'est le cas d'un titre, d'une adresse, d'une date, d'un nom écrit seul (enseigne, légende d'une image) ou d'une exclamation (*o tempora*), à quelque cas que soit le nom."
+ },
+ "SV-4": {
+  "f": "Proposition sans verbe",
+  "t": "Réponse d'un seul mot. Un adverbe ou une particule qui répond à une question ou à un ordre (*ita*, *etiam*, *sane*, *minime*, *non*, *immo*) est la racine de sa phrase et garde sa catégorie. Il en va de même du verbe repris (*Venit ? — Venit.*). Si la réponse contient d'autres restes de la proposition, ELL-1 désigne la tête (*non ego* : NEG-7). Suivi d'une proposition complète (*Minime, nam abiit* ; *Ita, uenit*), le mot de réponse est `parataxis` du prédicat si une ponctuation l'en sépare, sinon il a sa relation ordinaire. *immo* suivi d'une proposition reste `advmod` (PAR-4), avec ou sans virgule."
+ },
+ "SV-5": {
+  "f": "Proposition sans verbe",
+  "t": "Formules de lettre. L'adresse *Cicero Attico salutem* (*s.*, *sal.*, *s. d.*) est une phrase dont le verbe manque : *Cicero* est la racine (ELL-1), *Attico* et *salutem* en dépendent en `orphan`. Si *dicit* (*d.*) est écrit, il est la tête : *Cicero* `nsubj`, *Attico* `obl:arg`, *salutem* `obj`. *Vale* est la racine de sa phrase (VOC-6). Le lieu et la date (*Datum Kalendis Maiis Brundisio*) sont une phrase, dont le participe est la racine ; sans participe, ELL-1."
  },
  "ELL-1": {
   "f": "Ellipse du verbe",
@@ -214,11 +274,11 @@ EXERCITIA.regles = {
  },
  "ELL-5": {
   "f": "Ellipse du verbe",
-  "t": "Génitif d'un nom de divinité sans nom tête (*ad Dianae*, *a Vestae*, « au temple de ») : on ne restitue pas *aedem* (GEN-7). Le génitif est la tête du groupe et garde `Case=Gen`. Il prend la relation qu'aurait le nom absent (`obl:lmod` pour un lieu, LT-1), et la préposition est son `case`."
+  "t": "Génitif d'un nom de divinité sans nom tête (*ad Dianae*, *a Vestae*, « au temple de ») ou de propriétaire (*in Quintiliorum*, « dans le domaine de ») : on ne restitue pas *aedem* (GEN-7). Le génitif est la tête du groupe et garde `Case=Gen`. Il prend la relation qu'aurait le nom absent (`obl:lmod` pour un lieu, LT-1), et la préposition est son `case`."
  },
  "OBQ-1": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
-  "t": "Seul l'objet à l'accusatif est `obj`. Un complément exigé par le verbe à un autre cas est `obl:arg`, qu'il soit à l'ablatif (*utor*, *fruor*, *potior*, *careo*, *egeo*, *abundo*), au génitif (*obliuiscor*, *memini*, *misereor*) ou au datif (*parco*, *noceo*, *impero*, *pareo*, *faueo*, *studeo*, *credo*, et les composés : *praesum*, *insto*)."
+  "t": "Seul l'objet à l'accusatif est `obj`. Un complément exigé par le verbe à un autre cas est `obl:arg`, qu'il soit à l'ablatif (*utor*, *fruor*, *potior*, *careo*, *egeo*, *abundo*), au génitif (*obliuiscor*, *memini*, *misereor*) ou au datif (*parco*, *noceo*, *impero*, *pareo*, *faueo*, *studeo*, *credo*, et les composés : *praesum*, *insto*). Il en va de même du troisième argument d'un verbe qui a déjà un objet : à l'ablatif, avec les verbes qui signifient fournir, remplir, priver ou délivrer (*onero*, *compleo*, *afficio*, *priuo*, *spolio*, *libero* : *nauem mercibus onerat*) ; au génitif, avec les verbes judiciaires et ceux d'avertissement (*accuso*, *damno*, *absoluo*, *insimulo*, *admoneo* : *furti accusat*, *capitis damnat*)."
  },
  "OBQ-2": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
@@ -226,11 +286,11 @@ EXERCITIA.regles = {
  },
  "OBQ-3": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
-  "t": "Le datif libre (intérêt, éthique, jugement) est `obl`. Le datif de possession avec *sum* est le prédicat (COP-1), sauf si un attribut ou un lieu est présent : il est alors `obl` de ce prédicat (*mihi domus Romae est* : *Romae* tête, *mihi* `obl`)."
+  "t": "Le datif libre (intérêt, éthique, jugement) est `obl`. Le rare génitif de but, sans *causa* (*commodi* « pour sa commodité »), l'est aussi. Le datif de possession avec *sum* est le prédicat (COP-1), sauf si un attribut ou un lieu est présent : il est alors `obl` de ce prédicat (*mihi domus Romae est* : *Romae* tête, *mihi* `obl`)."
  },
  "OBQ-4": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
-  "t": "Le complément exigé par un adjectif à deux places est aussi `obl:arg` : *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*. Le génitif de quantité (*satis pecuniae*) est `nmod`."
+  "t": "Le complément exigé par un adjectif à deux places est aussi `obl:arg` : *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*. Il en va de même du génitif d'un participe présent employé comme adjectif (*amans patriae*, *appetens gloriae*) et du complément de l'adverbe tiré d'un de ces adjectifs (*dignius cruce*). Le génitif de quantité (*satis pecuniae*) est `nmod`."
  },
  "OBQ-5": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
@@ -238,11 +298,23 @@ EXERCITIA.regles = {
  },
  "OBQ-6": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
-  "t": "Un groupe prépositionnel exigé par le verbe est `obl:arg`, selon le même test qu'OBQ-1. C'est le cas du *cum* associatif des verbes qui supposent deux participants (*coire cum*, *coniurare cum*, *communicare aliquid cum aliquo*), de l'*ab* des verbes de différence (*differre ab*, *dissentire ab*, *abhorrere ab*), et des autres constructions que le Lewis & Short ou Latin-VALLEX donnent au verbe (*pertinere ad*, *temperare a*). Cela vaut aussi pour un lieu figuré exigé (*pertinere ad*). Un lieu au sens propre, même exigé, reste `obl:lmod` (LT-5)."
+  "t": "Un groupe prépositionnel exigé par le verbe est `obl:arg`, selon le même test qu'OBQ-1. C'est le cas du *cum* associatif des verbes qui supposent deux participants (*coire cum*, *coniurare cum*, *communicare aliquid cum aliquo*), de l'*ab* des verbes de différence (*differre ab*, *dissentire ab*, *abhorrere ab*), de la personne à qui l'on demande ou de qui l'on apprend (*quaerere ex*, *petere ab*, *audire ex*), et des autres constructions que le Lewis & Short ou Latin-VALLEX donnent au verbe (*pertinere ad*, *temperare a*). Cela vaut aussi pour un lieu figuré exigé (*pertinere ad*). Un lieu au sens propre, même exigé, reste `obl:lmod` (LT-5)."
  },
  "OBQ-7": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
-  "t": "L'accusatif d'un verbe intransitif employé transitivement est `obj`. C'est le cas de l'objet interne, de même racine que le verbe ou de même sens (*turbas turbare*, *fraudem frausus sit*, *uitam uiuere*), et de l'emploi étendu d'un verbe intransitif (*flere aliquem*). L'accusatif de durée relève de LT-2, et le neutre adverbial de DA-9."
+  "t": "L'accusatif d'un verbe intransitif employé transitivement est `obj`. C'est le cas de l'objet interne, de même racine que le verbe ou de même sens (*turbas turbare*, *fraudem frausus sit*, *uitam uiuere*), et de l'emploi étendu d'un verbe intransitif (*flere aliquem*, *olere unguenta*, *nauigare aequor*, *longam uiam currere*), même si le passif n'est pas attesté. L'accusatif de durée relève de LT-2, et le neutre adverbial de DA-9."
+ },
+ "OBQ-8": {
+  "f": "Compléments régis à l'ablatif, au génitif et au datif",
+  "t": "Verbes d'émotion. Avec *gaudeo*, *laetor*, *doleo*, *maereo*, *glorior*, *ardeo*, *laboro*, l'ablatif sans préposition ou le groupe en *de*, *ex*, *in* qui dit la cause (*gaudeo uictoria*, *de uita glorior*) est circonstant : `obl`, et non `obl:arg`. L'accusatif est `obj` (*meum casum doluerunt*, OBQ-7), la proposition `ccomp` (QQ-1, ACI-1)."
+ },
+ "OBQ-9": {
+  "f": "Compléments régis à l'ablatif, au génitif et au datif",
+  "t": "Verbes à deux constructions : *caueo*, *consulo*, *conuenio*, *cupio*, *maneo*, *metuo*, *prospicio*, *prouideo*, *tempero*, *timeo*, *uereor*, *uolo* (*bene*). Le datif (« veiller sur, craindre pour, vouloir du bien à ») est `obl:arg`, l'accusatif (« prendre garde à, consulter, craindre ») est `obj` : *consulo tibi*, *consulo te*. La relation suit donc le cas, non le sens. Le groupe en *ab*, *pro* ou *de* est `obl:arg` si le Lewis & Short le donne au verbe (*cauere ab*), `obl` sinon."
+ },
+ "OBQ-10": {
+  "f": "Compléments régis à l'ablatif, au génitif et au datif",
+  "t": "Datif et ablatif ensemble. Avec *interdico* (*interdicere alicui aqua et igni*) et *inuideo* (*inuidere laude alicui*), le verbe exige les deux : chacun est `obl:arg`. Avec *facio* et *fio* « faire de, advenir de » (*quid me fiet ?*, *quid hoc homine facias ?*), l'ablatif seul, l'ablatif avec *de* et le datif de la personne sont des circonstants : `obl`."
  },
  "PTC-1": {
   "f": "Participe",
@@ -254,7 +326,7 @@ EXERCITIA.regles = {
  },
  "PTC-3": {
   "f": "Participe",
-  "t": "Un participe dominant porte le sens principal du groupe, et ne peut pas être retiré sans changer ce qui est dit (*ab urbe condita*, *post Christum natum*, *occisus dictator*). Il est la tête du groupe, et le nom est son sujet : `nsubj:pass` si le participe est passif (*ab urbe condita*), `nsubj` s'il est actif ou déponent (*post Christum natum*), comme dans l'ablatif absolu (ABS-2). Le groupe prend la relation qu'aurait le nom : `obl` sous une préposition, `nsubj` en sujet."
+  "t": "Un participe dominant porte le sens principal du groupe, et ne peut pas être retiré sans changer ce qui est dit (*ab urbe condita*, *post Christum natum*, *occisus dictator*). Il est la tête du groupe, et le nom est son sujet : `nsubj:pass` si le participe est passif (*ab urbe condita*), `nsubj` s'il est actif ou déponent (*post Christum natum*), comme dans l'ablatif absolu (ABS-2). Le groupe prend la relation qu'aurait le nom : `obl` sous une préposition, `nsubj` en sujet. Le sujet du participe peut être une proposition, `csubj:pass` d'un participe neutre (*auditum Philippum uenire terruit eos* : *auditum* `nsubj` de *terruit*, *uenire* `csubj:pass` d'*auditum*)."
  },
  "PTC-4": {
   "f": "Participe",
@@ -263,6 +335,14 @@ EXERCITIA.regles = {
  "PTC-5": {
   "f": "Participe",
   "t": "Les participes sont `VERB`, sous le lemme du verbe. Il y a une exception : le participe lexicalisé que les sept tests formels de LD-4 classent `ADJ` (LJ-5). Il est alors `ADJ`, sous son propre lemme. Au comparatif ou au superlatif (*doctior*), ou coordonné à un adjectif (*doctus et prudens*), un participe qui a une entrée d'adjectif au Vocabularium est `ADJ`. Hors de ces deux cas, seuls les participes-adjectifs `ADJ` par défaut de la liste fermée tirée du LASLA le sont (*doctus*, *notus*, *tacitus*, *apertus*, *paratus*, *sapiens*, *patiens*…) : la liste complète est donnée ci-dessous. Un participe substantivé relève de SUB-1 (PTC-4)."
+ },
+ "PTC-6": {
+  "f": "Participe",
+  "t": "Nom ou adjectif dominant sous une préposition, sans participe (*ante me censorem* « avant que je fusse censeur », *post liberam ciuitatem* « après la libération de la cité ») : même analyse que PTC-3. Le prédicat (*censorem*, *liberam*) est la tête et prend la relation du groupe, `obl:tmod` ou `obl` ; l'autre terme est son `nsubj` ; la préposition est `case` du prédicat. Quand le nom désigne seul un âge ou un état (*a puero*, *ab adulescentia*), il est un complément ordinaire, `obl:tmod`. Sans préposition, un groupe de ce type peut être sujet (*augebat metum gnarus seditionis hostis* « le fait que l'ennemi était au courant ») : *gnarus* est `nsubj` d'*augebat*, et *hostis* `nsubj` de *gnarus*. On ne l'admet que si le nom seul ne peut pas être le sujet."
+ },
+ "PTC-7": {
+  "f": "Participe",
+  "t": "Accusatif et participe après un verbe de perception ou de représentation (*tibicinam cantantem audio*, *uidi eum uenientem*, *Homerus Laertam facit colentem agrum*) : l'accusatif est `obj` du verbe, et le participe `advcl:pred` du verbe, comme tout participe prédicatif (PTC-2). Il n'est ni `xcomp` ni `ccomp`. Avec un infinitif (*audio eam cantare*), c'est une infinitive, `ccomp` (ACI-1)."
  },
  "REL-1": {
   "f": "Proposition relative",
@@ -284,6 +364,42 @@ EXERCITIA.regles = {
   "f": "Proposition relative",
   "t": "Une interrogative indirecte (*nescio quid dicas*) est `ccomp` du verbe qui la régit, `csubj` si elle est sujet et `csubj:pass` après un verbe passif (INT-5). Elle est `acl` si elle complète un nom (*quaestio utrum* : CN-1). Ce n'est pas une relative."
  },
+ "REL-6": {
+  "f": "Proposition relative",
+  "t": "Relative entrelacée : le relatif appartient à une proposition subordonnée à l'intérieur de la relative (*quem qui audiunt mirantur*, *quae ne fieri possent perfecerat*, *quem scio uenisse*). Il a sa fonction dans cette proposition, la plus basse, et dépend de son prédicat. La relative dépend de l'antécédent par son prédicat principal (*mirantur*, *perfecerat*, *scio*), en `acl:relcl`."
+ },
+ "REL-7": {
+  "f": "Proposition relative",
+  "t": "Attraction. Le relatif au cas de l'antécédent (*notante iudice quo nosti*) ou l'antécédent au cas du relatif (*urbem quam statuo uestra est*) gardent la relation que demande leur fonction : *urbem* est `nsubj` de *uestra*, bien qu'à l'accusatif. Le trait `Case` note la forme écrite. Il en va de même du relatif accordé avec son attribut (*animal, quem uocamus hominem*)."
+ },
+ "REL-8": {
+  "f": "Proposition relative",
+  "t": "*quae tua prudentia est*, *qua es prudentia* « avec la sagesse que tu as » : relative autonome qui commente l'énoncé, `advcl:relcl` du prédicat principal (REL-2). Sa tête est son prédicat selon COP-1 : *quae* au nominatif (*prudentia* `nsubj`), *prudentia* à l'ablatif de qualité (*qua* `det`)."
+ },
+ "REL-9": {
+  "f": "Proposition relative",
+  "t": "Nom ou adjectif placé dans la relative. Le relatif accordé à un nom est toujours `DET` `det` de ce nom (REL-3)."
+ },
+ "REL-10": {
+  "f": "Proposition relative",
+  "t": "Relatif non répété ou repris. Quand une seconde proposition coordonnée demanderait un relatif à un autre cas (*quos adduxerat neque adfuerant*), son prédicat est `conj` du premier, et on ne restitue pas le relatif (GEN-7). Un pronom personnel ou anaphorique qui reprend le relatif dans la même proposition (*cuius fructus eius*, latin tardif) en est l'`appos` (EX-4) ; le relatif garde sa fonction."
+ },
+ "REL-11": {
+  "f": "Proposition relative",
+  "t": "*quisquis*, *quicumque*, *utercumque*, *ubicumque*, *quoquo* introduisent des relatives comme les autres. Si la proposition occupe une place de la principale (*quidquid rogaueris dabo*), REL-2 s'applique. Si elle a une valeur de concession (« quel que soit… », *quidquid id est, timeo Danaos*), elle est `advcl:relcl` du prédicat principal. Le mot garde sa fonction dans sa proposition."
+ },
+ "REL-12": {
+  "f": "Proposition relative",
+  "t": "Adverbes relatifs de temps, de cause et de personne. Après un nom de temps, *cum* « où » (*fuit tempus cum*), après *causa*, *ratio*, *res*, les mots *cur*, *quare*, *quamobrem* (*causa cur*), et *unde*, *ubi*, *quo* renvoyant à une personne (*is unde petitur*) sont des adverbes relatifs : `ADV`, `advmod:tmod` pour *cum*, `advmod` pour la cause, `advmod:lmod` pour les autres. La proposition est `acl:relcl` du nom ou du pronom, comme en CIR-3. *ex quo* « depuis que », sans antécédent, est le relatif : *quo* `obl:tmod`, la proposition `advcl:relcl`."
+ },
+ "REL-13": {
+  "f": "Proposition relative",
+  "t": "Autres places de la relative autonome. Coordonnée à un nom (*erum et lenonem et qui dedit*), elle est `conj` du nom. Sujet d'un ablatif absolu (*remisso quod erepturi erant*), elle est `csubj:relcl` du participe. Employée pour appeler (*o qui regis terras, audi*), elle est `vocative` (VOC-1). Sous une préposition (*praeter quos nominaui*), elle est `advcl:relcl`, avec la préposition pour `case` (PRE-7)."
+ },
+ "REL-14": {
+  "f": "Proposition relative",
+  "t": "Plusieurs relatives. Coordonnées, avec ou sans conjonction, et de même portée (*leges quibus pareant, quas obseruent*) : la seconde est `conj` de la première (CO-5), et chaque relatif garde sa fonction. Emboîtées, quand la seconde porte sur l'antécédent déjà déterminé par la première (*eis qui trans Rhenum incolunt, quibuscum bellum gerunt*) : chacune est `acl:relcl` de l'antécédent. Le test est la coordination : si *et* peut s'ajouter, la première analyse s'applique. Une relative qui complète une relative autonome (*qui fruges inuenerunt, a quibus exculti sumus*) est `acl:relcl` du prédicat de celle-ci. Une préposition omise devant le relatif (*in ista sum sententia qua te fuisse scio*) n'est pas restituée."
+ },
  "UT-1": {
   "f": "Complétive en ut et ne",
   "t": "Une proposition en *ut*, *ne*, *ut non* ou *quominus* au subjonctif est `ccomp` du verbe dont elle est l'argument, ou `csubj` si elle est sujet, et `csubj:pass` si elle est sujet d'un verbe passif (*imperatum est ut*, *persuasum est ut*). *ut* / *ne* est `SCONJ` `mark`. Si un pronom l'annonce (*id ago ut…*), elle dépend du pronom en `acl` (QQ-3). Cela vaut pour les verbes de :"
@@ -300,17 +416,37 @@ EXERCITIA.regles = {
   "f": "Complétive en ut et ne",
   "t": "*fore ut* et *futurum esse ut* + subjonctif, qui remplacent l'infinitif futur : *fore* ou *futurum* (lemme *sum*, `AUX`) est la tête, comme *sum* existentiel (COP-2), et la proposition en *ut* est son `csubj` (IMP-1). *esse* est `aux` de *futurum* (COP-3). L'ensemble prend la relation de l'infinitive : `ccomp` de *spero*, *puto* (ACI-1)."
  },
+ "UT-5": {
+  "f": "Complétive en ut et ne",
+  "t": "Subjonctif sans subordonnant après un verbe de demande ou de volonté (*te oro adiutor sis*, *rogauit uenires*, *sine ueniat*) : la proposition est `ccomp` du verbe, comme avec *ut* (MOD-3), et `csubj` si le verbe est impersonnel (IMP-1). *oro*, *quaeso*, *rogo*, *obsecro* à la première personne du présent, sans complément propre ni autre dépendant (*pacem faciatis oro*), sont des incises (OR-4) : l'ordre est alors la principale."
+ },
+ "UT-6": {
+  "f": "Complétive en ut et ne",
+  "t": "*tantum abest ut… ut…* (*tantum abest ut nostra miremur, ut…*) : la première proposition en *ut* est le sujet, `csubj` de *abest* ; la seconde est consécutive, `advcl` de *abest* (COR-8). *tantum* est `ADV` `advmod`."
+ },
  "PRD-1": {
   "f": "Adjectif prédicatif",
   "t": "Un adjectif, un nom ou un quantificateur employé comme prédicat secondaire (libre) dit l'état de son référent pendant l'action du verbe principal. Il dépend de ce verbe en `advcl:pred` : *laetus uenit*, *nudus asto*, *abeunt securi domum*, *quaestorem consul ornaram*, *quos omnes uicit*. Il ne dépend jamais du nom."
  },
  "PRD-2": {
   "f": "Adjectif prédicatif",
-  "t": "L'attribut d'un verbe copulatif autre que *sum* (*fio*, *uideor*, *maneo*, *euado*, *nascor*, *appellor*, *dicor*) est obligatoire. Il dépend du verbe en `xcomp`."
+  "t": "L'attribut d'un verbe copulatif autre que *sum* (*fio*, *uideor*, *maneo*, *euado*, *exsisto*, *appareo*, *nascor*, *appellor*, *dicor*, *clueo*, *audio* « passer pour ») est obligatoire. Il dépend du verbe en `xcomp`. Il en va de même du participe parfait avec *fio* (*coctus fieret*, latin tardif), et avec *deuenio* au sens de « devenir » : ni l'un ni l'autre n'est `aux:pass` (COP-4). Avec *uenio*, verbe de mouvement, le participe est un prédicatif libre (PRD-1)."
  },
  "PRD-3": {
   "f": "Adjectif prédicatif",
   "t": "L'attribut de l'objet est `xcomp` (OC-1)."
+ },
+ "PRD-4": {
+  "f": "Adjectif prédicatif",
+  "t": "Prédicat secondaire à un autre cas. Un génitif de qualité (*annorum octoginta profectus est*) et un datif prédicatif facultatif (*auxilio uenit*, *dono dedit*, *praesidio reliquit*) sont `advcl:pred` du verbe, comme un nom accordé. Le datif de la personne reste `obl:arg` ou `obl`. Si le datif est exigé (*laudi ducere*), il est `xcomp` (OC-6). Un datif accompagné d'un génitif ou d'un possessif qui dit pour qui l'action se fait (*librum lego meae uoluptati*) est `obl`. L'ablatif et le groupe prépositionnel relèvent de PRD-6."
+ },
+ "PRD-5": {
+  "f": "Adjectif prédicatif",
+  "t": "*idem* et *ipse* rapportés à un sujet ou à un objet déjà exprimé et séparés de lui (*Caesar haec idem fecit* « fit aussi cela ») : *idem* « en même temps, aussi » et *ipse* « en personne » sont `advcl:pred` du verbe, quel que soit leur cas. Contigus au nom ou au pronom (*Caesar ipse*, *ego idem*), ils en sont `det` (DET-5, DET-6). Seuls, sans autre sujet dans la phrase (*ipse uenit*), ils sont `nsubj`."
+ },
+ "PRD-6": {
+  "f": "Adjectif prédicatif",
+  "t": "Prédicat secondaire à l'ablatif ou sous une préposition. Un groupe facultatif qui dit dans quel état, avec quel aspect ou quel équipement se trouve le sujet ou l'objet pendant l'action est `advcl:pred` du verbe. Le nom en est la tête, l'adjectif son `amod`, la préposition son `case`. La classe du nom décide :"
  },
  "SUB-1": {
   "f": "Adjectif et participe substantivés",
@@ -323,6 +459,10 @@ EXERCITIA.regles = {
  "SUB-3": {
   "f": "Adjectif et participe substantivés",
   "t": "Les pluriels substantivés des quantifiants de DET-1 sont `DET`, sous le lemme du singulier, même quand le Lewis & Short ou le Vocabularium leur donne une entrée de nom (exception à SUB-1 et à LS-3) : *omnes*, *omnia* ⇒ *omnis* ; *cuncti*, *cuncta* ⇒ *cunctus* ; *multi*, *multa* ⇒ *multus* ; *pauci*, *pauca* ⇒ *paucus* ; *ceteri*, *cetera* ⇒ *ceterus* ; *reliqui* ⇒ *reliquus* ; *plerique* ⇒ *plerusque* ; *nonnulli* ⇒ *nonnullus* ; *complures* et *aliquot*, sans singulier, gardent leur forme. Ils ne sont jamais `NOUN`. Les homographes sans rapport de sens gardent leur entrée : *multa* « amende » (`NOUN`), *ceterum* « du reste », coordonnant `CCONJ` (PAR-1)."
+ },
+ "SUB-4": {
+  "f": "Adjectif et participe substantivés",
+  "t": "Infinitif, adverbe, groupe prépositionnel ou mot cité employés comme noms. Accompagnés d'un déterminant ou d'un adjectif neutre (*hoc ridere meum*, *mane nouum*, *istud « fortasse »*), ils sont la tête, gardent leur catégorie et leur lemme, et prennent la relation de leur fonction (`csubj` ou `ccomp` pour l'infinitif, `nsubj`, `obj`… pour les autres, OR-7). Le déterminant en est `det`, l'adjectif `amod`. Si le déterminant renvoie à un nom sous-entendu dont il a le genre et le nombre (*illum cum armis aureis*, *illa supra*), c'est lui la tête : le groupe est son `nmod`, l'adverbe son `advmod`."
  },
  "POS-1": {
   "f": "Génitif possessif : eius, illius",
@@ -339,6 +479,10 @@ EXERCITIA.regles = {
  "POS-4": {
   "f": "Génitif possessif : eius, illius",
   "t": "Un possessif employé seul (*suos*, *meis* : « les siens », « les miens ») garde son lemme (*suus*, *meus*) et sa catégorie (`DET`). Il prend la relation de sa fonction."
+ },
+ "POS-5": {
+  "f": "Génitif possessif : eius, illius",
+  "t": "Génitif apposé à un possessif (*tuum, hominis simplicis, pectus*, *mea unius opera*, *nostra omnium patria*) : le possessif vaut le génitif du pronom personnel. Le nom, l'adjectif ou le numéral au génitif qui en précise le référent est `appos` du possessif, et non `nmod` du nom. Un datif réfléchi qui renforce le possessif (*suo sibi gladio*) est `obl` du verbe."
  },
  "AG-1": {
   "f": "Complément d'agent",
@@ -360,9 +504,13 @@ EXERCITIA.regles = {
   "f": "Complément d'agent",
   "t": "*per* + accusatif d'une personne, qui désigne l'intermédiaire par lequel l'action se fait, est `obl`, jamais `obl:agent`, même sous un passif (*per exploratores Caesar certior factus est*, *quod dictum est a Domino per prophetam*). Cela vaut aussi quand le groupe en *per* désigne le responsable de l'action (*factae per Caesarem*). *per* est `case`."
  },
+ "AG-6": {
+  "f": "Complément d'agent",
+  "t": "*a/ab* + ablatif hors du passif. Avec un verbe actif ou déponent de sens passif (*pereo*, *intereo*, *occido*, *cado*, *morior*, *uapulo*, *ueneo*, *fio*), le nom d'une personne est `obl:agent` (*perire ab hoste*), celui d'une chose `obl` (*interire ab ardore*, AG-3). Avec un adjectif (*a me pudica est*), le groupe est `obl`. Avec un nom verbal (*declaratio a populo*), il est `nmod` (NOM-1)."
+ },
  "CMP-1": {
   "f": "Comparaison : quam et ablatif de comparaison",
-  "t": "*quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *aliter*, *idem*, *aeque*, *par*, *similis*, *contra*, *perinde*, *proinde*, *pariter*, *secus*."
+  "t": "*quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *aliter*, *idem*, *aeque*, *par*, *similis*, *contra*, *perinde*, *proinde*, *pariter*, *secus*, *iuxta*, et d'*et* après les mêmes mots (*aeque et tu*). Dans *ac si* et *quam si*, les deux mots sont `mark` (CIR-10)."
  },
  "CMP-2": {
   "f": "Comparaison : quam et ablatif de comparaison",
@@ -386,7 +534,27 @@ EXERCITIA.regles = {
  },
  "CMP-7": {
   "f": "Comparaison : quam et ablatif de comparaison",
-  "t": "*quam* qui n'introduit pas de second terme est `ADV` `advmod` du mot qu'il gradue : *quam* + superlatif (*quam maximas copias*, *quam primum*, *quam celerrime*), comme *quam* exclamatif (INT-9). *quamuis* et *quamlibet* « aussi … qu'on voudra » devant un adjectif ou un adverbe (*quamuis multi*) sont aussi `ADV` `advmod`, quand on ne peut pas les remplacer par *quamquam* « bien que » ; sinon ils sont subordonnants (CIR-2). *mirum quam*, *mirum quantum*, *sane quam*, *admodum quam* « extrêmement » sont `fixed` (FIX-2), et `advmod` du mot gradué."
+  "t": "*quam* qui n'introduit pas de second terme est `ADV` `advmod` du mot qu'il gradue : *quam* + superlatif (*quam maximas copias*, *quam primum*, *quam celerrime*), comme *quam* exclamatif (INT-9). *quamuis* et *quamlibet* « aussi … qu'on voudra » devant un adjectif ou un adverbe (*quamuis multi*) sont aussi `ADV` `advmod`, quand on ne peut pas les remplacer par *quamquam* « bien que » ; sinon ils sont subordonnants (CIR-2). *mirum quam*, *mirum quantum*, *nimium quantum*, *incredibile quantum*, *immane quantum*, *sane quam*, *admodum quam*, *nimis quam*, *mire quam* « extrêmement » sont `fixed` (FIX-2), et `advmod` du mot gradué."
+ },
+ "CMP-8": {
+  "f": "Comparaison : quam et ablatif de comparaison",
+  "t": "Nombre auprès d'un comparatif sans *quam*. Avec *maior*, *minor* (*maior annos sexaginta*, *minor annis uiginti*), le nom de mesure, à l'accusatif, à l'ablatif ou au génitif, est `obl:cmp` du comparatif : il dit la limite, comme le ferait *quam*, et non la différence (CMP-6). Avec *plus*, *amplius*, *minus*, *longius*, *propius*, c'est l'adverbe qui dépend du nombre (PRE-4)."
+ },
+ "CMP-9": {
+  "f": "Comparaison : quam et ablatif de comparaison",
+  "t": "Second terme sous une autre forme : datif (*nulli inferior*), génitif (latin tardif), groupe en *ab* (*alter ab illo*, *alius ab*), *prae* (*minoris prae illo*), *praeter*, *supra*, *ultra* (*praeter ceteros*, avec un degré). Il est `obl:cmp` du mot qui porte le degré ou la différence, comme l'ablatif (CMP-4), sauf le datif des adjectifs qui exigent ce cas au positif (*par*, *similis* : `obl:arg`, OBQ-4). Sans degré exprimé, le groupe prépositionnel est `obl`."
+ },
+ "CMP-10": {
+  "f": "Comparaison : quam et ablatif de comparaison",
+  "t": "Autres emplois de *quam*. Sans comparatif (*tacita bona est mulier quam loquens* « plutôt que »), le second terme dépend du mot auquel il s'oppose, avec les relations de CMP-2 et CMP-3. Deux comparatifs (*longior quam latior*) : le second est `obl:cmp` du premier. *potius quam ut*, *maior quam ut*, *maior quam qui* : la proposition est `advcl:cmp` du mot gradué, *quam* et *ut* en sont tous deux `mark`, et le relatif garde sa fonction."
+ },
+ "CMP-11": {
+  "f": "Comparaison : quam et ablatif de comparaison",
+  "t": "Mots qui renforcent un comparatif. *magis* superflu (*magis aptior*), *adhuc* et *iam* « encore » (*adhuc melior*) sont `ADV` `advmod` du comparatif ; *etiam* (*etiam maior*) est `advmod:emph` (FOC-1). *magis* et *potius* « plutôt » qui opposent deux termes sont `advmod` du terme préféré."
+ },
+ "CMP-12": {
+  "f": "Comparaison : quam et ablatif de comparaison",
+  "t": "Superlatif renforcé. Avec un verbe de possibilité (*quam maximas potest copias*), *quam* introduit une proposition : il est `SCONJ` `mark` de *potest*, qui est `advcl:cmp` du superlatif. Sans verbe, CMP-7 s'applique. *uel*, *etiam* devant un superlatif sont `advmod:emph`, *longe*, *multo* suivent CMP-6. *unus* « entre tous » (*iustissimus unus*) est `nummod` du superlatif. Le terme de référence est `obl` au génitif (NOM-2), comme avec *ex*, *inter*, *ante*."
  },
  "OC-1": {
   "f": "Attribut de l'objet",
@@ -410,11 +578,19 @@ EXERCITIA.regles = {
  },
  "OC-6": {
   "f": "Attribut de l'objet",
-  "t": "Un attribut de l'objet qui n'est pas à l'accusatif est aussi `xcomp` du verbe : datif prédicatif (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), génitif (*aliquid sui iuris facere*) ou adverbe (*tepide habere*, *ita habere*). Le datif de la personne (*mihi*, *tibi*) garde sa relation (`obl:arg` ou `obl`, OBQ-2, OBQ-3)."
+  "t": "Un attribut de l'objet qui n'est pas à l'accusatif est aussi `xcomp` du verbe : datif prédicatif (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), génitif (*aliquid sui iuris facere*), adverbe (*tepide habere*, *ita habere*) ou ablatif avec *utor* (*eo amico utebatur* : *eo* `obl:arg`, *amico* `xcomp`). Le datif de la personne (*mihi*, *tibi*) garde sa relation (`obl:arg` ou `obl`, OBQ-2, OBQ-3)."
  },
  "OC-7": {
   "f": "Attribut de l'objet",
   "t": "*se habere* « être dans tel état, se comporter » + adverbe de manière (*bene se habet*, *res sic se habet*, *parce ac duriter se habere*) n'est pas un attribut de l'objet : l'adverbe est `advmod` du verbe, même s'il est exigé, et *se* est `obj` (IMP-7). OC-6 ne s'applique que si l'adverbe qualifie un objet autre que le sujet (*aliquem tepide habere* « traiter froidement »)."
+ },
+ "OC-8": {
+  "f": "Attribut de l'objet",
+  "t": "*lucri facere* « gagner », *compendi facere* « épargner », *sumpti facere* « dépenser » (*aliquid lucri facere*) : le génitif est figé et ne dit pas ce que devient l'objet. Il n'est pas attribut (OC-6), mais `obl:arg` du verbe. Au passif (*pecunia lucri facta est*), il garde cette relation."
+ },
+ "OC-9": {
+  "f": "Attribut de l'objet",
+  "t": "*habeo*, *teneo* + objet + participe parfait passif (*compertum habeo*, *exploratum habeo*, *uinctum habere aliquem*) : le verbe reste la tête, l'objet est `obj` et le participe `xcomp`, comme tout attribut de l'objet (OC-1). *habeo* n'est jamais `aux` (COP-4). Si l'objet est une proposition (*compertum habeo te errare*), elle est `ccomp` de *habeo*."
  },
  "LT-1": {
   "f": "Lieu et temps",
@@ -444,6 +620,22 @@ EXERCITIA.regles = {
   "f": "Lieu et temps",
   "t": "Un verbe de mouvement composé d'un préverbe qui régit l'accusatif du lieu sans préposition (*adeo*, *aggredior*, *circumeo*, *exeo*, *ineo*, *ingredior*, *obeo*, *praetereo*, *subeo*, *transeo*, *transgredior*) a cet accusatif pour objet, `obj` : *domum adire*, *flumen transire*, *limen exire*. L'accusatif devient en effet le sujet du passif (*flumen transitur*). Il en va de même de *peto* « gagner, chercher à atteindre », transitif : *Romam petiit*, *caelum petunt*. Si le verbe a aussi un objet déplacé (*milites flumen traducit*), on applique DA-3."
  },
+ "LT-8": {
+  "f": "Lieu et temps",
+  "t": "Accusatif de direction figé (*infitias ire* « nier », *suppetias uenire* « venir au secours », *malam crucem ire*, *uenum dare*) : le nom ne désigne pas un lieu réel. Il est `obl:arg` du verbe, avec `LocFig=Yes` (LT-4), jamais `obj` : il ne devient pas sujet au passif. L'objet, s'il y en a un, est `obj` (*aliquem uenum dare*). *pessum* (*pessum dare*, *pessum ire*) est `ADV` `advmod`."
+ },
+ "LT-9": {
+  "f": "Lieu et temps",
+  "t": "Plusieurs compléments de lieu ou de temps dont l'un précise l'autre (*apud Heium Messanae*, *hic in urbe*, *postero die mane*, *cras hora sexta*) : chacun dépend du verbe, avec sa propre relation. Ils ne dépendent pas l'un de l'autre et ne sont ni coordonnés ni apposés (CO-10). Seuls deux noms au même cas qui désignent le même lieu sont en apposition (NOM-3)."
+ },
+ "LT-10": {
+  "f": "Lieu et temps",
+  "t": "*abhinc* + accusatif ou ablatif (*abhinc annos trecentos*, *abhinc triennium*) : *abhinc* est `ADV` `advmod:tmod` du verbe, et la durée écoulée dépend de lui en `obl`, comme la mesure avec *ante* et *post* adverbes (PRE-4)."
+ },
+ "LT-11": {
+  "f": "Lieu et temps",
+  "t": "Temps qu'il fait et conditions du moment : *caelum*, *aer*, *mare*, *uentus*, *aestus*, *annona*, *uilitas*, *caritas*, *otium*, *tumultus* à l'ablatif, seuls ou avec *in* (*mari tranquillo*, *caelo sereno*, *hac annona*, *in otio*). Le groupe est `obl` du verbe, sans sous-type, et l'adjectif `amod` du nom : ce n'est ni un complément de temps (LT-2), ni un ablatif absolu. Avec un autre nom ou un pronom dont l'adjectif est le prédicat (*me uiuo*, *patre inuito*), ABS-1 s'applique."
+ },
  "US-1": {
   "f": "Emplois des cas et des constructions",
   "t": "Couche facultative. La clé `Usus` de MISC note l'emploi d'un constituant quand ni la relation UD ni le cas ne permettent de le retrouver. Un corpus peut ne pas la remplir ; s'il la remplit, il suit US-1 à US-5. La valeur se met sur la tête du constituant : le nom ou le pronom d'un groupe nominal, le nom régi d'un groupe prépositionnel (*in urbem* : sur *urbem*), l'adverbe, le prédicat pour la voix (US-5). Jamais sur un mot-outil (`case`, `det`, `amod`, `mark`). Si deux valeurs conviennent également (cause ou motif : *odio*), on n'en met pas."
@@ -454,7 +646,7 @@ EXERCITIA.regles = {
  },
  "US-3": {
   "f": "Emplois des cas et des constructions",
-  "t": "On ne note rien là où l'arbre suffit : sujet, objet (`obj`), complément d'agent (`obl:agent`), second terme de comparaison (`obl:cmp`), ablatif absolu (`advcl:abs`), apostrophe (`vocative`), proposition. Deux exceptions : l'objet interne, qui est `obj` mais que l'arbre ne distingue pas de l'objet (`Usus=Int`, OBQ-7) ; le génitif, le datif ou l'ablatif attribut, tête de la proposition avec *sum* ou `xcomp` (OC-6), qui reçoit sa valeur (*hoc regis est* : `Usus=Poss`). Les relations admises sont donc `obl`, ses sous-types `obl:arg`, `obl:lmod`, `obl:tmod`, `nmod`, `advmod`, `advmod:lmod`, `advmod:tmod`, `root`, `xcomp`, `obj` pour `Int` seulement, toute relation de proposition pour l'attribut tête avec *sum* (*dico hoc regis esse* : *regis* `ccomp`, `Usus=Poss`), et, pour un mot qui reprend la fonction d'un autre, `conj`, `appos`, `orphan`, `dislocated`."
+  "t": "On ne note rien là où l'arbre suffit : sujet, objet (`obj`), complément d'agent (`obl:agent`), second terme de comparaison (`obl:cmp`), ablatif absolu (`advcl:abs`), apostrophe (`vocative`), proposition. Deux exceptions : l'objet interne, qui est `obj` mais que l'arbre ne distingue pas de l'objet (`Usus=Int`, OBQ-7) ; le génitif, le datif ou l'ablatif attribut, tête de la proposition avec *sum* ou `xcomp` (OC-6), qui reçoit sa valeur (*hoc regis est* : `Usus=Poss`), et de même le datif, le génitif ou l'ablatif prédicat secondaire, `advcl:pred` (PRD-4, PRD-6, *auxilio mittere* : `Usus=Fin`, *infesto animo uenit* : `Usus=Desc`). Les relations admises sont donc `obl`, ses sous-types `obl:arg`, `obl:lmod`, `obl:tmod`, `nmod`, `advmod`, `advmod:lmod`, `advmod:tmod`, `advcl:pred`, `root`, `xcomp`, `obj` pour `Int` seulement, toute relation de proposition pour l'attribut tête avec *sum* (*dico hoc regis esse* : *regis* `ccomp`, `Usus=Poss`), et, pour un mot qui reprend la fonction d'un autre, `conj`, `appos`, `orphan`, `dislocated`."
  },
  "US-4": {
   "f": "Emplois des cas et des constructions",
@@ -487,6 +679,10 @@ EXERCITIA.regles = {
  "DET-5": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
   "t": "Relation. Un `DET` épithète d'un nom en dépend en `det`. Un `DET` employé seul reçoit la relation de sa fonction : `nsubj`, `obj`, `obl`, `nmod`… Un `DET` attribut est la tête de la proposition (COP-1), même s'il s'accorde avec le sujet (*haec res mea est* : *mea* tête, *res* `nsubj`)."
+ },
+ "DET-6": {
+  "f": "Déterminants et pronoms : hic, ille, is, omnis",
+  "t": "Plusieurs déterminants ou pronoms ensemble. Avec un nom, chacun dépend du nom (*hi omnes milites*, *quinto quoque anno*, *unum aliquod uerbum*). Sans nom, la tête est le premier présent dans l'ordre suivant, et les autres en dépendent (`det`, *unus* `nummod`, un adjectif `amod`) :"
  },
  "OR-1": {
   "f": "Discours rapporté",
@@ -548,6 +744,30 @@ EXERCITIA.regles = {
   "f": "Subordonnées circonstancielles",
   "t": "Deux subordonnées coordonnées : la seconde dépend de la première en `conj` (CO-1). Chacune garde son propre subordonnant (*siue… siue*, *si… sin*). Un subordonnant qui n'est pas répété ne se rattache qu'au premier conjoint."
  },
+ "CIR-9": {
+  "f": "Subordonnées circonstancielles",
+  "t": "Subordination « inversée » : quand *cum*, *donec* ou *ni* introduisent l'événement principal (*uix agmen processerat, cum Galli…* ; *labebar longius, ni me retinuissem*), la forme décide, non le sens. La proposition introduite par le subordonnant est `advcl` du prédicat de l'autre."
+ },
+ "CIR-10": {
+  "f": "Subordonnées circonstancielles",
+  "t": "Subordonnants accumulés (*nisi si*, *nisi quod*, *praeterquam quod*, *praeterquam si*, *quasi si*, *tamquam si*, *ut si*, *ac si*, *ut ne*) : ils ne forment pas une expression figée (FIX-2). Chacun est `mark` du prédicat de la subordonnée. La relation de celle-ci est `advcl:cmp` si le premier est un comparatif (*quasi*, *tamquam*, *ut*, *ac* : COR-1, CMP-3), `advcl` sinon. Un adverbe de renfort garde sa relation : *praesertim cum* et *maxime cum* (FOC-3), *quippe cum* (PAR-2), *utpote cum* (`ADV` `advmod` du prédicat de la subordonnée)."
+ },
+ "CIR-11": {
+  "f": "Subordonnées circonstancielles",
+  "t": "Cause niée puis cause vraie (*non quo… sed quia*, *non quod… sed*, *non quin… sed quia*) : les deux propositions sont coordonnées. La première est `advcl` du prédicat principal, *non* en est `advmod:neg`, et la seconde est `conj` de la première (CIR-8), avec *sed* pour `cc`. *quo*, *quod*, *quin* et *quia* sont `mark`."
+ },
+ "CIR-12": {
+  "f": "Subordonnées circonstancielles",
+  "t": "Mot de liaison en tête d'une principale qui suit sa subordonnée (*si…, at…*, *cum…, et…*, *si…, ergo…*, *ubi…, tum…*) : il n'y a pas de coordination entre la subordonnée et la principale. Le mot dépend du prédicat principal selon sa catégorie : *at*, *et*, *atque*, *sed* `cc` (PAR-1), *ergo*, *igitur*, *itaque* `discourse` (PAR-2), *tum*, *iam* `advmod:tmod`, *tamen*, *certe* `advmod` (PAR-4)."
+ },
+ "CIR-13": {
+  "f": "Subordonnées circonstancielles",
+  "t": "Subordonnée qui commente l'énoncé et non le fait (*ut ita dicam*, *ne multa dicam*, *nisi fallor*, *si quaeris*, *si me amas*) : elle garde la relation que lui donne son subordonnant, `advcl` du prédicat principal, et `advcl` du mot commenté si elle ne porte que sur lui. Elle n'est pas `parataxis` : seule une incise sans subordonnant l'est (EX-5). *ut opinor*, *ut ait*, *ut uidetur* sont `advcl:cmp` (COR-1), *quod sciam*, *quantum scio* `advcl:relcl` (REL-2)."
+ },
+ "CIR-14": {
+  "f": "Subordonnées circonstancielles",
+  "t": "Condition sans subordonnant. Avec *et* (*dic… et eris magnus*), l'arbre suit la conjonction : le second verbe est `conj` du premier (CO-1). Sans aucun mot de liaison, les deux propositions suivent CO-5. Le tour figé *absque te esset* « sans toi » est la seule exception : *esset* est la tête, `advcl` du prédicat principal, et *te* est son `obl`, avec *absque* pour `case`."
+ },
  "INT-1": {
   "f": "Interrogation",
   "t": "Une question directe n'a pas de structure propre. Sa racine est le prédicat, comme dans une phrase déclarative. Un pronom ou un déterminant interrogatif (*quis*, *quid*, *qui*, *uter*, *qualis*, *quantus*, *quot*) garde sa fonction dans la phrase : `nsubj`, `obj`, `obl`, `det`, `nmod`… Un adverbe interrogatif est `ADV` :"
@@ -588,6 +808,10 @@ EXERCITIA.regles = {
   "f": "Interrogation",
   "t": "Accusatif proleptique (« pseudo-objet ») : un accusatif du verbe principal qui est en même temps le sujet de la proposition objet (*nosti Marcellum quam tardus sit*) est `obj` du verbe principal. La proposition reste `ccomp` (INT-5, UT-1), et on ne lui restitue pas de sujet (GEN-7)."
  },
+ "INT-11": {
+  "f": "Interrogation",
+  "t": "*si*, *quasi*, *tamquam* : argument ou circonstant. La proposition est `ccomp` quand elle est l'argument du verbe : *si* après *exspecto*, *conor*, *miror* (*miror si uenit*), *quasi* et *tamquam* après *simulo*, *arguo*, *respondeo* (*simulat quasi eat*). Elle est circonstant dans les autres cas : *si* « pour voir si, au cas où » après un verbe d'action (*circumfunduntur, si aditum reperiant*) est `advcl`, de même que *si* après *mirum est* et *interest* ; *quasi* et *tamquam* de comparaison sont `advcl:cmp` (COR-1)."
+ },
  "NEG-1": {
   "f": "Négation",
   "t": "*non*, *haud* et l'adverbe *nē* (prohibitif, et premier élément de *ne… quidem*) sont `PART`, avec le trait `Polarity=Neg`, et dépendent du mot qu'ils nient en `advmod:neg`."
@@ -627,6 +851,14 @@ EXERCITIA.regles = {
  "NEG-10": {
   "f": "Négation",
   "t": "*minus* employé comme négation atténuée (*minus probari* « ne pas être approuvé ») reste l'adverbe *minus* (lemme *parum*, `ADV`) en `advmod` du mot qu'il modifie, sans `Polarity=Neg` : seuls les négateurs de NEG-1 (*non*, *haud*, *ne* adverbe) et *nec* « pas même » (NEG-5) sont `advmod:neg`. Dans *si minus* « sinon », *minus* est le reste promu (NEG-7) : `advcl`, avec *si* pour `mark`. *quominus* relève de UT-1."
+ },
+ "NEG-11": {
+  "f": "Négation",
+  "t": "*nullus* « pas du tout » accordé avec un sujet ou un objet déterminé (*is nullus uenit*, *tu nullus affueris*) ne quantifie pas le nom : il nie l'action. Il est `DET` `advcl:pred` du verbe, comme les autres quantificateurs prédicatifs (PRD-1). Épithète d'un nom (*nullus homo uenit*), il est `det` ; seul sans autre sujet, `nsubj`."
+ },
+ "NEG-12": {
+  "f": "Négation",
+  "t": "Négation détaillée : après un mot négatif, *neque… neque*, *nec… nec* ou *aut… aut* énumèrent ce qu'il nie (*neminem, neque amicum neque cognatum*). Le premier terme est `appos` du mot négatif (NOM-3), les suivants `conj` du premier, et chaque *neque* est `cc` de son terme (NEG-5). Si les termes détaillent une proposition niée par *non*, le premier est `conj:expl` du mot qu'il précise (CO-7)."
  },
  "PAR-1": {
   "f": "Particules et connecteurs",
@@ -674,7 +906,7 @@ EXERCITIA.regles = {
  },
  "PRE-5": {
   "f": "Prépositions",
-  "t": "*usque* devant une préposition (*usque ad mortem*, *usque in finem*) est `ADV` `advmod` du nom régi par cette préposition. Devant un nom sans préposition (*usque Romam*), il relève de PRE-4 et il est `ADP` `case`. *usque quaque*, *usquequo*, *adusque* : voir la fiche des expressions figées."
+  "t": "*usque* ou *inde* devant une préposition (*usque ad mortem*, *usque in finem*, *inde a principio*) est `ADV` `advmod` du nom régi par cette préposition. Devant un nom sans préposition (*usque Romam*, et en latin tardif *inde* + ablatif), il relève de PRE-4 et il est `ADP` `case`. *usque quaque*, *usquequo*, *adusque* : voir la fiche des expressions figées."
  },
  "PRE-6": {
   "f": "Prépositions",
@@ -687,6 +919,10 @@ EXERCITIA.regles = {
  "PRE-8": {
   "f": "Prépositions",
   "t": "Deux prépositions coordonnées qui régissent un seul nom (*ante et post brumam*) : la première est `case` du nom, la seconde est `conj` de la première, et la conjonction est `cc` de la seconde. Une préposition non répétée devant des noms coordonnés (*in urbe et agris*) ne dépend que du premier conjoint (CO-4)."
+ },
+ "PRE-9": {
+  "f": "Prépositions",
+  "t": "Mesure auprès d'un groupe prépositionnel (*milibus duobus ultra eum*, *citra Veliam milia passuum III*, *paucis diebus ante Kalendas*) : elle dit la distance entre la chose et le repère. Elle dépend en `obl` du nom que régit la préposition, qui ne peut pas avoir de dépendant propre. Avec *ante* et *post* adverbes, elle dépend de l'adverbe (PRE-4)."
  },
  "NOM-1": {
   "f": "Groupe nominal",
@@ -720,6 +956,22 @@ EXERCITIA.regles = {
   "f": "Groupe nominal",
   "t": "*partim* est `ADV`, en `advmod` du prédicat de chaque membre (*partim in pompa, partim in acie*). Suivi d'un génitif partitif dont il désigne une partie (*eorum partim … uoluerunt*), il est la tête du groupe (NOM-2) et prend la relation de sa fonction (`nsubj`). Le génitif est son `nmod`."
  },
+ "NOM-9": {
+  "f": "Groupe nominal",
+  "t": "Termes distributifs. *alius alium*, *alter alterum*, *quisque*, *uterque* avec un verbe au pluriel (*alius alium percontamur*, *pro se quisque pugnant*) disent comment l'action se répartit dans le sujet : le nominatif est `advcl:pred` du verbe (PRD-1), et l'autre terme garde sa fonction (*alium* `obj`). Avec un verbe au singulier, le nominatif est le sujet (`nsubj`). Quand les parties développent un nom du même cas (*classes, alteram Misenensem, alteram Rauennatem*), la première est `appos` du nom (NOM-3) et les suivantes `conj` de la première."
+ },
+ "NOM-10": {
+  "f": "Groupe nominal",
+  "t": "Compléments d'un nom d'action. Ils gardent le cas ou la préposition qu'ils auraient avec le verbe (*receptui signum*, *domum reditus*, *supplicatio dies quindecim*, *hanc rem curatio*), mais dépendent du nom en `nmod`, jamais en `obj` ni en `obl` (NOM-1). Un adverbe y est `advmod` (NOM-6 : *bis die frictio*, *deinceps anni*)."
+ },
+ "NOM-11": {
+  "f": "Groupe nominal",
+  "t": "Neutre, adverbe de lieu ou de quantité + génitif (*hoc noctis*, *id aetatis*, *quid noui*, *ubi terrarum*, *largiter auri*) : le premier mot est la tête, avec la relation de sa fonction, et le génitif est `nmod` (NOM-2). Il en va de même de *intus*, *foras*, *longe* et *altrinsecus* avec un génitif (*intus aedium*) : ils restent `ADV`, et ne sont pas `case`. *id aetatis*, *id temporis* adverbiaux sont `obl` ou `obl:tmod`. Un adjectif accordé au neutre (*quid laetabile*, *nihil magnificum*) est `amod` du pronom. Les adjectifs *summus*, *medius*, *extremus*, *reliquus* « le haut de, le milieu de » (*summus mons*) sont épithètes du nom, qui reste la tête."
+ },
+ "NOM-12": {
+  "f": "Groupe nominal",
+  "t": "Énallage. Un adjectif accordé avec un nom, mais qui qualifie par le sens un autre nom du groupe (*Alexandri Phrygio sub pectore*, *angusti claustra Pelori*), est `amod` du nom avec lequel il s'accorde. On ne le rattache pas à l'autre. De même, quand un adjectif épithète vaut un génitif (*pugna Cannensis*, *erilis filius*), il reste `amod`."
+ },
  "VOC-1": {
   "f": "Vocatif et interjections",
   "t": "Un nom (ou un pronom, un adjectif substantivé) en apostrophe dépend en `vocative` du prédicat de la proposition à laquelle il est adressé. Cela vaut quelle que soit sa place : en tête, en incise ou à la fin. Si l'apostrophe est écrite à l'intérieur d'une subordonnée (*si uenies, Marce, gaudebo*), elle dépend quand même du prédicat principal, car elle s'adresse à toute la phrase. Dans un discours direct, ce prédicat principal est celui du discours, non celui du verbe de parole (OR-1). Seule, sans proposition (*o Romani !*), elle est la racine."
@@ -730,7 +982,7 @@ EXERCITIA.regles = {
  },
  "VOC-3": {
   "f": "Vocatif et interjections",
-  "t": "Les interjections sont `INTJ` : *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *ehem*, *euge*, *eia*, *ei*, ainsi que les jurons *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*. Une interjection dépend en `discourse` du prédicat de la phrase qu'elle précède ou qu'elle interrompt. *o* et *pro* devant une apostrophe ou une exclamation (*o nouercales manus*, *pro di immortales*, *o fortunatos*) dépendent du nom qui suit. Seule, une interjection est la racine."
+  "t": "Les interjections sont `INTJ` : *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *hem*, *ehem*, *euge*, *eia*, *ei*, ainsi que les jurons *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*. Une interjection dépend en `discourse` du prédicat de la phrase qu'elle précède ou qu'elle interrompt. *o* et *pro* devant une apostrophe ou une exclamation (*o nouercales manus*, *pro di immortales*, *o fortunatos*) dépendent du nom qui suit. Seule, une interjection est la racine."
  },
  "VOC-4": {
   "f": "Vocatif et interjections",
@@ -743,6 +995,10 @@ EXERCITIA.regles = {
  "VOC-6": {
   "f": "Vocatif et interjections",
   "t": "Verbes employés comme interjections ou formules :"
+ },
+ "VOC-7": {
+  "f": "Vocatif et interjections",
+  "t": "Vocatif hors de l'apostrophe. Un participe ou un adjectif au vocatif par attraction, qui dit l'état du sujet (*quibus Hector ab oris exspectate uenis ?*), est `advcl:pred` du verbe (PRD-1) et garde `Case=Voc`. Un nom employé comme exclamation, sans s'adresser à quelqu'un, est `discourse` du prédicat et garde sa catégorie : *malum* « diable ! » (*quae, malum, audacia est ?*), *di immortales*."
  },
  "NUM-1": {
   "f": "Nombres",
@@ -810,7 +1066,7 @@ EXERCITIA.regles = {
  },
  "IMP-4": {
   "f": "Verbes impersonnels et réfléchi",
-  "t": "*interest* et *refert* : la personne intéressée, au génitif (*aratoris interest*), ou le possessif à l'ablatif féminin (*mea*, *tua*, *sua*), est `obl:arg`, le possessif restant `DET`. La chose qui importe est `csubj` (proposition) ou `nsubj` (pronom neutre)."
+  "t": "*interest* et *refert* : la personne intéressée, au génitif (*aratoris interest*), ou le possessif à l'ablatif féminin (*mea*, *tua*, *sua*), est `obl:arg`, le possessif restant `DET`. La chose qui importe est `csubj` (proposition) ou `nsubj` (pronom neutre). Le degré est circonstant : `obl` pour un génitif (*magni*, *tanti interest*), `advmod` pour un adverbe (*multum*, *maxime*). Il en va de même du but en *ad* + accusatif, `obl` (*ad honorem nostrum interest*)."
  },
  "IMP-5": {
   "f": "Verbes impersonnels et réfléchi",
@@ -822,11 +1078,23 @@ EXERCITIA.regles = {
  },
  "IMP-7": {
   "f": "Verbes impersonnels et réfléchi",
-  "t": "Le réfléchi *sui* / *sibi* / *se* est `PRON`, avec `Reflex=Yes`. Il prend toujours la relation de sa fonction : `obj` (*se torquet*), `obl:arg` (*sibi*, datif exigé), `obl` (*secum*, *inter se*), et `nsubj` dans une infinitive (*dixit se uenturum*, ACI-1). Il n'est jamais `expl`, même quand le sens est moyen (*se mouere*, *se recipere*). *inter se* « mutuellement » est `obl`. Le possessif *suus* est `DET` avec `Reflex=Yes` (POS-2)."
+  "t": "Le réfléchi *sui* / *sibi* / *se* est `PRON`, avec `Reflex=Yes`. Il prend toujours la relation de sa fonction : `obj` (*se torquet*), `obl:arg` (*sibi*, datif exigé), `obl` (*secum*, *inter se*), et `nsubj` dans une infinitive (*dixit se uenturum*, ACI-1). Il n'est jamais `expl`, même quand le sens est moyen (*se mouere*, *se recipere*). *inter se* « mutuellement » est `obl`. *inuicem* « mutuellement, tour à tour » est `ADV` `advmod` ; *in uicem*, en deux mots, est `obl`. Le datif réfléchi superflu (*tibi habe*, *sibi uelle*) est `obl` aussi. Le possessif *suus* est `DET` avec `Reflex=Yes` (POS-2)."
  },
  "IMP-8": {
   "f": "Verbes impersonnels et réfléchi",
   "t": "*est* impersonnel (« il est possible, il est permis, c'est un fait que ») + infinitif ou proposition (*scire est*, *est ut*) : *est* est la tête (`AUX`, COP-2), et l'infinitif ou la proposition est son `csubj` (IMP-1). *habet* impersonnel (*bene habet* « c'est bien ») est `VERB` sans sujet. En latin tardif, *habet* « il y a » (et *facit*) prend un accusatif : il est `obj`, sauf s'il est une étendue de lieu ou de temps (`obl:lmod`, `obl:tmod`, LT-1, LT-2)."
+ },
+ "IMP-9": {
+  "f": "Verbes impersonnels et réfléchi",
+  "t": "*uenit mihi in mentem* : *in mentem* est `obl:arg` de *uenit*, avec `LocFig=Yes` (LT-4), et la personne au datif est `obl`. Ce à quoi l'on pense est `nsubj` au nominatif (*haec mihi in mentem ueniunt*), `csubj` si c'est une proposition (*in mentem uenit ut…*), et `obl:arg` au génitif : le verbe est alors impersonnel (*uenit mihi Platonis in mentem*), comme en IMP-3."
+ },
+ "IMP-10": {
+  "f": "Verbes impersonnels et réfléchi",
+  "t": "*coeptus sum*, *desitus sum* + infinitif passif (*urbs coepta est oppugnari*, *desitum est disputari*) : le participe est la tête, *sum* est `aux:pass`, et l'infinitif est `xcomp` (ACI-2), jamais `csubj:pass`. Le passif du premier verbe ne fait que répéter celui de l'infinitif. Le sujet est `nsubj:pass` de *coeptus* ; avec un infinitif impersonnel, il n'y a pas de sujet."
+ },
+ "IMP-11": {
+  "f": "Verbes impersonnels et réfléchi",
+  "t": "*opus est*, *usus est* « il faut, on a besoin de » : *opus* (ou *usus*), `NOUN`, est la tête, et *est* est `cop`. La chose nécessaire à l'ablatif est `obl:arg` (*opus est pecunia*) ; au nominatif, elle est `nsubj` (*dux nobis opus est*). La personne au datif est `obl`. Un participe neutre à l'ablatif (*mature facto opus est*, *opus est istuc exquisito*) est lui-même `obl:arg`, et garde ses compléments : *istuc* `obj`, une proposition `ccomp`. Un infinitif ou une proposition est `csubj` (IMP-1)."
  },
  "DA-1": {
   "f": "Double accusatif",
@@ -854,7 +1122,7 @@ EXERCITIA.regles = {
  },
  "DA-7": {
   "f": "Double accusatif",
-  "t": "L'accusatif de relation, qui désigne la partie du corps ou l'aspect concerné, est `obl` du verbe ou de l'adjectif qu'il précise, même auprès d'un participe passif : *tremit artus*, *os umerosque deo similis*, *nuda pedem*. Ce n'est pas un objet."
+  "t": "L'accusatif de relation, qui désigne la partie du corps ou l'aspect concerné, est `obl` du verbe ou de l'adjectif qu'il précise, même auprès d'un participe passif : *tremit artus*, *os umerosque deo similis*, *nuda pedem*. Ce n'est pas un objet. De deux accusatifs qui désignent un tout et sa partie (*Latagum occupat os*), le tout est `obj` et la partie `obl`."
  },
  "DA-8": {
   "f": "Double accusatif",
@@ -864,9 +1132,13 @@ EXERCITIA.regles = {
   "f": "Double accusatif",
   "t": "Un neutre à l'accusatif employé comme circonstant de manière ou de quantité (« accusatif adverbial ») :"
  },
+ "DA-10": {
+  "f": "Double accusatif",
+  "t": "Objet incorporé au verbe : *animum aduertere rem* « remarquer une chose », *ludos facere aliquem* « se jouer de quelqu'un ». Le nom et le verbe valent ensemble un verbe transitif. L'objet de l'ensemble, qui devient sujet au passif (*id animum aduersum est*), est `obj` ; le nom incorporé est `obl:arg`, comme le second accusatif de DA-1. Si le nom est le seul accusatif (*animum aduerte*, *ludos facere alicui*), il est `obj`."
+ },
  "QQ-1": {
   "f": "Complétives en quod et quin",
-  "t": "Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que »), après les verbes de sentiment (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*) et après les verbes d'éloge, de blâme, de félicitation et de remerciement (*laudo*, *uitupero*, *accuso*, *obiurgo*, *excuso*, *gratulor*, *gratias ago*). La place de la proposition n'y change rien (*quod scribis, gaudeo* : `ccomp`). La personne louée ou blâmée non plus, qu'elle soit objet, datif ou sujet du passif : *laudo te quod uenisti*, *gratulor tibi quod uenisti*, *laudor quod ueni* ont une proposition `ccomp`, car elle dit le contenu de l'éloge. Après *damno* et *condemno*, la proposition dit la raison : `advcl` (QQ-4)."
+  "t": "Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*, et de même *quomodo* et *quemadmodum* « que », quand ils ne disent plus la manière), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que »), après les verbes de sentiment (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*) et après les verbes d'éloge, de blâme, de félicitation et de remerciement (*laudo*, *uitupero*, *accuso*, *obiurgo*, *excuso*, *gratulor*, *gratias ago*). La place de la proposition n'y change rien (*quod scribis, gaudeo* : `ccomp`). La personne louée ou blâmée non plus, qu'elle soit objet, datif ou sujet du passif : *laudo te quod uenisti*, *gratulor tibi quod uenisti*, *laudor quod ueni* ont une proposition `ccomp`, car elle dit le contenu de l'éloge. Après *damno* et *condemno*, la proposition dit la raison : `advcl` (QQ-4)."
  },
  "QQ-2": {
   "f": "Complétives en quod et quin",
@@ -924,6 +1196,14 @@ EXERCITIA.regles = {
   "f": "Corrélatives et comparatives de manière",
   "t": "*quasi*, *tamquam* ou *uelut* au sens de « pour ainsi dire » ou « environ », sans comparaison reconstructible (*quasi quidam*, *quasi decem*), sont `ADV` `advmod` du mot qu'ils modifient."
  },
+ "COR-10": {
+  "f": "Corrélatives et comparatives de manière",
+  "t": "Proportion avec un superlatif ou un comparatif. *ut quisque… ita* (*ut quisque est optimus, ita minime…*), *quam… tam* (*quam maxime… tam maxime*, *quam magis… tam magis*) : la proposition en *ut* ou *quam* est `advcl:cmp` du prédicat principal, comme en COR-7, et son introducteur est `mark`. *ita* et *tam* sont `advmod` du prédicat principal, ou du mot qu'ils graduent. *quisque* garde sa fonction dans la première proposition."
+ },
+ "COR-11": {
+  "f": "Corrélatives et comparatives de manière",
+  "t": "*ut* restrictif ou explicatif. Avec un nom ou un groupe (*acuti homines, ut Siculi*, *multae, ut in homine Romano, litterae*, « pour un Romain »), il suit COR-2 : `advcl:cmp` du mot qualifié. Avec un verbe (*Clodius, ut erat furiosus*, *ut fit*, *ut temporibus illis*), la proposition est `advcl:cmp` du prédicat qu'elle explique. Un nom en *ut* « en qualité de » accordé avec un nom de la proposition (*ut consul*) dépend du verbe."
+ },
  "EX-1": {
   "f": "Dislocation, parenthèse, ponctuation et racine",
   "t": "Un thème, c'est-à-dire un groupe nominal placé en tête, sans fonction marquée dans la proposition qui suit et souvent repris par un pronom (*cancer ater, is olet* ; nominatif suspendu), est `dislocated` du prédicat de cette proposition, sans sous-type. Le pronom de reprise garde sa fonction (*is* `nsubj`)."
@@ -960,6 +1240,10 @@ EXERCITIA.regles = {
   "f": "Dislocation, parenthèse, ponctuation et racine",
   "t": "Répétition ou correction de copiste conservée par l'édition (dittographie, faux départ) : la forme abandonnée est `reparandum` de celle qui la remplace. Elle garde sa catégorie et n'a pas d'autre dépendant."
  },
+ "EX-10": {
+  "f": "Dislocation, parenthèse, ponctuation et racine",
+  "t": "Mot qui annonce une phrase : *hoc*, *illud*, *ita*, *sic* suivis, sans subordonnant, d'une proposition indépendante qui les développe (*sic est factum : seruus uenit* ; *hoc scio : non redibit*). Le mot garde sa fonction (*sic* `advmod`, *hoc* `obj`), et la proposition est `parataxis` du prédicat qui le contient. Elle n'est ni `appos` ni `ccomp`, sauf si c'est un discours direct (OR-1). Avec un subordonnant ou un infinitif (*hoc scio, eum uenisse*), la proposition est `acl` du pronom (QQ-3)."
+ },
  "FIX-1": {
   "f": "Expressions figées et subordonnants composés",
   "t": "`fixed` ne s'emploie que pour une suite de mots contigus qui remplit le rôle d'un seul mot grammatical (adverbe, subordonnant, préposition, connecteur, interjection), dont on ne peut ni fléchir, ni modifier, ni séparer les éléments. Seule exception à l'absence de flexion : *nescio quis* et ses variantes, où *quis* se décline (*nescio quem*, INT-7). Le premier mot est la tête : il prend la relation de toute l'expression, et chacun des suivants en dépend directement en `fixed`, sans autre dépendant. Chaque mot garde sa catégorie et son lemme. Seule exception à la contiguïté : *-cumque*, *-libet* et *-uis* séparés de leur pronom (ORD-5)."
@@ -990,7 +1274,7 @@ EXERCITIA.regles = {
  },
  "SUP-3": {
   "f": "Supin",
-  "t": "Le supin en *-u* qui précise un adjectif ou une expression d'évaluation (*facilis*, *difficilis*, *mirabilis*, *incredibilis*, *dignus*, *horribilis*, *optimus*, *fas*, *nefas*, *opus est*) est `advcl` de cet adjectif ou de ce nom prédicat. Ce n'est ni `obl` ni `nmod`."
+  "t": "Le supin en *-u* qui précise un adjectif ou une expression d'évaluation (*facilis*, *difficilis*, *mirabilis*, *incredibilis*, *dignus*, *horribilis*, *optimus*, *fas*, *nefas*, *opus est*) est `advcl` de cet adjectif ou de ce nom prédicat. Ce n'est ni `obl` ni `nmod`. Le groupe inséré comme un commentaire (*mirabile dictu*) est `parataxis` (EX-5), avec le supin `advcl` de l'adjectif."
  },
  "SUP-4": {
   "f": "Supin",
@@ -1019,6 +1303,10 @@ EXERCITIA.regles = {
  "FOC-5": {
   "f": "Adverbes focalisants",
   "t": "*non solum… sed etiam* et *non modo… sed etiam* : *solum*, *modo* et *etiam* sont `advmod:emph`, *non* est `advmod:neg`, et *sed* est `cc` (CO-6). *solum* et *modo* dépendent de la tête du premier terme, qui les suit, et *non* dépend de *solum* ou de *modo*, le mot qu'il nie (NEG-1). *etiam* et *sed* dépendent de la tête du second terme (*non solum Romae sed etiam Athenis* : *solum* → *Romae*, *etiam* → *Athenis*)."
+ },
+ "FOC-6": {
+  "f": "Adverbes focalisants",
+  "t": "*praecipue*, *potissimum*, *maxime* « surtout », *utique*, *certe* « du moins » : quand ils portent sur un constituant (*haec potissimum causa*, *hoc certe tempore*), ils sont `ADV` `advmod:emph` de sa tête, comme *praesertim*. *potissimum* suit d'ordinaire sa portée, les autres la précèdent ; le sens décide si les deux sont possibles. Quand ils portent sur le verbe ou sur toute la phrase (*certe scio*, *maxime uolo*), ils sont `advmod` du prédicat (PAR-4). *hodieque* « encore aujourd'hui » est un seul mot, `ADV` `advmod:tmod`. Dans *non nisi* « seulement », *non* nie le prédicat, et le terme en *nisi* suit CIR-6."
  },
  "LEM-1": {
   "f": "Lemmes et traits morphologiques",
@@ -1076,6 +1364,10 @@ EXERCITIA.regles = {
   "f": "Propositions compléments de nom et d'adjectif",
   "t": "Une proposition qui complète un adverbe (*apte ad dicendum*, *satis ad uiuendum*) en dépend en `advcl`. Une comparative relève de COR-1."
  },
+ "CN-6": {
+  "f": "Propositions compléments de nom et d'adjectif",
+  "t": "*certiorem facere* et *certior fieri* + proposition (*certiorem me fecit te uenisse*, *certior factus est quid ageretur*) : la proposition complète l'adjectif, `ccomp` de *certiorem* (CN-2). *certiorem* est `xcomp` du verbe (OC-1, OC-3). Avec un nom et un verbe support (*spem habeo fore ut*, *consilium cepit abire*, *potestatem fecit ut*), la proposition est `acl` du nom (CN-1), et non un argument du verbe."
+ },
  "MOD-1": {
   "f": "Souhaits, injonctions et voix moyenne",
   "t": "*utinam* est `ADV` et dépend du prédicat de la proposition de souhait en `advmod`. Cette proposition est la racine. *o si* + subjonctif de souhait : *o* suit VOC-3, *si* est `SCONJ` `mark` du prédicat, et la proposition reste la racine, comme une proposition indépendante introduite par un subordonnant (CIR-7)."
@@ -1104,6 +1396,18 @@ EXERCITIA.regles = {
   "f": "Souhaits, injonctions et voix moyenne",
   "t": "Une proposition en *ut* employée comme question indignée (*tu ut umquam te corrigas ?*, *egone ut te interpellem ?*) est la racine de sa phrase. *ut* est `SCONJ` `mark` de son prédicat, comme *quamquam* en tête de phrase (CIR-7), et *-ne* suit INT-2."
  },
+ "MOD-8": {
+  "f": "Souhaits, injonctions et voix moyenne",
+  "t": "Proposition indépendante ouverte par un subordonnant : souhait en *ut* (*ut te di perdant*), comparaison en *quasi* (*quasi tu nescias !*), condition en *si* seule, question directe en *si* (*si licet sabbato curare ?*, latin tardif). Le subordonnant est `SCONJ` `mark` et la proposition est la racine, comme en MOD-1 et MOD-7. *qui* de souhait (*qui illum di perdant*) est l'adverbe *qui*, `ADV` `advmod`, comme *utinam*."
+ },
+ "MOD-9": {
+  "f": "Souhaits, injonctions et voix moyenne",
+  "t": "Serments et formules au subjonctif. Une formule insérée sans lien (*ita me di ament*, *ita uiuam*, *pace tua dixerim*) est `parataxis` du prédicat de la phrase, comme une parenthèse (EX-5) ; *ita* est `advmod` du verbe de la formule. Si l'affirmation jurée dépend de la formule par un subordonnant (*peream ni piscem putaui esse*, *moriar si…*, *ita me di ament ut ego laetor*), la formule est la principale, et la proposition en *ni*, *nisi*, *si* est `advcl`, celle en *ut* `advcl:cmp` (COR-3)."
+ },
+ "MOD-10": {
+  "f": "Souhaits, injonctions et voix moyenne",
+  "t": "Sujet d'un impératif. Un nominatif qui dit qui doit agir est `nsubj`, même quand le verbe est à la deuxième personne (*aperite aliquis*, *tu abi*). Il n'est `vocative` que s'il sert à appeler (VOC-1). L'impératif futur de troisième personne (*seruus esto*) a un sujet ordinaire."
+ },
  "ORD-1": {
   "f": "Ordre des mots, hyperbate et tmèse",
   "t": "La place d'un mot ne change jamais sa relation. Un même constituant reçoit la même analyse quel que soit l'ordre (*Caesar uicit* / *uicit Caesar*). Seules les règles qui le disent expressément tiennent compte de la place. Elle sert à trouver le mot dont on dépend : portée des focalisants (FOC-3), prédicat d'un connecteur (PAR-3) ou d'une interjection (VOC-3), ponctuation (EX-6). Elle sert aussi à choisir la tête entre des mots de même fonction : premier conjoint (CO-1, ELL-2), premier nom (NOM-3, NP-1), à rang égal, reste le plus à gauche (ELL-1), tête la plus proche (GEN-4). Dans aucun de ces cas la place ne change la relation. Seule exception : un groupe hors de la proposition est un thème s'il la précède (`dislocated`, EX-1), une queue s'il la suit (`appos`, EX-4). Pinkster les définit par leur place (II, § 22.14 et 22.16)."
@@ -1118,7 +1422,7 @@ EXERCITIA.regles = {
  },
  "ORD-4": {
   "f": "Ordre des mots, hyperbate et tmèse",
-  "t": "Tmèse d'un verbe composé (*collo dare bracchia circum*, *inter enim iecta est*, *de me hortatur*) : on segmente selon le texte. Le préverbe isolé est `ADV`, lemmatisé sous sa forme (*circum*, *inter*, *de*), et dépend du verbe en `advmod`. Le verbe garde le lemme de sa forme écrite (*do*, *iacio*, *hortor*). Le préfixe intensif *per* séparé de son adjectif ou adverbe (*per mihi gratum*) est aussi `ADV` `advmod` de ce mot."
+  "t": "Tmèse d'un verbe composé (*collo dare bracchia circum*, *inter enim iecta est*, *de me hortatur*) : on segmente selon le texte. Le préverbe isolé est `ADV`, lemmatisé sous sa forme (*circum*, *inter*, *de*), et dépend du verbe en `advmod`. Le verbe garde le lemme de sa forme écrite (*do*, *iacio*, *hortor*). Le préfixe intensif *per* séparé de son adjectif ou adverbe (*per mihi gratum*) est aussi `ADV` `advmod` de ce mot. Le préfixe négatif *in-* séparé par *-que* (*inque salutatam*) est de même `ADV` `advmod` du participe. Les coupures poétiques qui ne séparent pas un préverbe (*cere comminuit brum*, *conque tubernalem*) suivent la segmentation du texte (SEG-6)."
  },
  "ORD-5": {
   "f": "Ordre des mots, hyperbate et tmèse",
@@ -1127,6 +1431,10 @@ EXERCITIA.regles = {
  "ORD-6": {
   "f": "Ordre des mots, hyperbate et tmèse",
   "t": "Les enclitiques de deuxième position (*-que*, *-ue*, *-ne*, *enim*, *autem*, *uero*, *quidem*) dépendent selon leur fonction, et non de leur hôte : CO-2, INT-2, PAR-3, FOC-4."
+ },
+ "ORD-7": {
+  "f": "Ordre des mots, hyperbate et tmèse",
+  "t": "Constituant écrit hors de sa proposition, ou à la limite de deux propositions."
  },
  "LJ-1": {
   "f": "Lemmatisation · Adjectifs et participes",

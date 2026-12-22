@@ -43,6 +43,8 @@ Les treebanks emploient ces relations très inégalement :
 
     **EX-9.** Répétition ou correction de copiste conservée par l'édition (dittographie, faux départ) : la forme abandonnée est `reparandum` de celle qui la remplace. Elle garde sa catégorie et n'a pas d'autre dépendant.
 
+    **EX-10.** Mot qui annonce une phrase : *hoc*, *illud*, *ita*, *sic* suivis, sans subordonnant, d'une proposition indépendante qui les développe (*sic est factum : seruus uenit* ; *hoc scio : non redibit*). Le mot garde sa fonction (*sic* `advmod`, *hoc* `obj`), et la proposition est `parataxis` du prédicat qui le contient. Elle n'est ni `appos` ni `ccomp`, sauf si c'est un discours direct ([OR-1](oratio.md#regle)). Avec un subordonnant ou un infinitif (*hoc scio, eum uenisse*), la proposition est `acl` du pronom ([QQ-3](quod-quin.md#regle)).
+
 **Tests.**
 
 1. Thème ou complément ? Si le constituant en tête porte la marque de cas ou la préposition qu'exige sa fonction dans la proposition, c'est un complément (EX-2). Sinon, s'il est au nominatif sans être le sujet, ou repris par un pronom, c'est un thème (EX-1).
@@ -52,6 +54,8 @@ Les treebanks emploient ces relations très inégalement :
 **Fondements.** Pinkster (II, § 22.13–22.16) distingue trois fonctions extérieures à la proposition. Le thème la précède et oriente le destinataire. Il est souvent repris par un pronom, et la littérature générative l'appelle « dislocation à gauche » (§ 22.14). Le cadre (« setting », comme *de forma*) n'a pas de relation grammaticale avec la proposition. La queue suit la proposition et précise un de ses constituants, « comme les appositions nominales » (§ 22.16). De là viennent EX-1, EX-4 et les tests 1 et 2. EX-2 traite le cadre prépositionnel comme un circonstant, parce que sa préposition porte une relation que UD peut exprimer. La parenthèse est insérée dans une unité hôte sans en affecter la structure (§ 22.44–22.45), d'où EX-5. Pinkster distingue la phrase de la proposition (§ 2.3), d'où EX-7.
 
 UD définit `dislocated` pour les éléments antéposés ou postposés qui n'ont pas de relation centrale dans la proposition, `parataxis` pour les éléments juxtaposés ou insérés, `reparandum` pour les reprises, et `dep` pour ce qu'on ne peut pas analyser. La règle de ponctuation est celle de la norme adnotationes-latinae, qui reprend les principes d'UD.
+
+EX-10 suit II, § 14.16 et 24.13 : le démonstratif et l'adverbe préparent la phrase qui suit, sans la subordonner.
 
 **Par rapport à adnotationes-latinae.** La norme réserve `parataxis` à la parenthèse et à la proposition insérée, et fixe la ponctuation comme EX-6. Elle ne traite ni le thème, ni la queue, ni les lacunes. La présente fiche ne s'en écarte pas.
 

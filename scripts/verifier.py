@@ -62,7 +62,7 @@ USUS = {"Loc": {"Abl", "Loc"}, "Dir": {"Acc", "Dat"}, "Src": {"Abl"}, "Path": {"
 USUS_VOIX = {"Decaus", "Autocaus"}
 USUS_LIEU = {"Loc", "Dir", "Src", "Path", "ExtL"}
 USUS_TEMPS = {"Temp", "Dur", "Intra"}
-USUS_REL = {"obl", "obl:arg", "obl:lmod", "obl:tmod", "nmod", "advmod", "advmod:lmod", "advmod:tmod", "root",
+USUS_REL = {"advcl:pred", "obl", "obl:arg", "obl:lmod", "obl:tmod", "nmod", "advmod", "advmod:lmod", "advmod:tmod", "root",
             "xcomp", "conj", "appos", "orphan", "dislocated"}
 NOMINAUX = {"NOUN", "PROPN", "PRON", "DET", "ADJ", "NUM"}
 

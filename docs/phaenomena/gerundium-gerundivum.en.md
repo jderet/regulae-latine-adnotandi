@@ -18,7 +18,7 @@
     - complement of an adjective (*cupidus uidendi*): `xcomp`;
     - object of *curo*, *loco*, or *do* "give to be done" (*curo pontem faciendum*): `xcomp`, with the noun as `obj` of the verb;
     - another argument of a verb, in the genitive, dative or ablative or with a preposition (*agris colendis praeest*, *studet armis componendis*): also `xcomp`, but the noun is not the verb's object: it stays `nsubj:pass` of the gerundive (GER-2);
-    - genitive predicate with *sum* (*quae res euertendae rei publicae solent esse*): the gerundive is the head, like any predicate ([COP-1](copula.md#rule)), and *rei publicae* is its `nsubj:pass`.
+    - genitive or dative predicate with *sum* (*quae res euertendae rei publicae solent esse*, *soluendo non erat*, *oneri ferendo est*): the gerundive is the head, like any predicate ([COP-1](copula.md#rule)), and *rei publicae* is its `nsubj:pass`.
 
     **GER-5.** In the obligative periphrasis (*delenda est Carthago*), the gerundive is the head and *sum* is `aux:pass` ([COP-3](copula.md#rule)). The dative of agent is `obl:agent` ([AG-2](agens.md#rule)).
 
@@ -26,6 +26,10 @@
 
     - Attribute, meaning "worthy of, that must be" (*facta miranda*, *uir laudandus*, *pudendis uulneribus*, *ius iurandum*): `acl` of the noun, like the attributive participle ([PTC-1](participium.md#rule)). It stays `VERB`, never `amod`.
     - Predicative, with the object of a verb such as *do*, *trado*, *mitto*, *relinquo*, *accipio*, *suscipio*, *conduco*, *rogo*, *habeo* (*libros legendos misit*, *filium adoptandum dedit*, *agrum colendum habebat*), or with the subject in the passive (*res publica mihi traditur sustinenda*): `advcl:pred` of the verb, like any secondary predicate ([PRD-1](praedicatiuum.md#rule)).
+
+    **GER-7.** Impersonal *-ndum est* with an accusative object (*agitandum est uigilias*, *aeternas poenas timendum est*): the form in *-ndum* is the head, *est* is `aux:pass` (GER-5), and the accusative is `obj`. There is no subject. *habeo* + gerund (*pugnandum habebam* "I had to fight"): the gerund is `xcomp` of *habeo*.
+
+    **GER-8.** A genitive noun with a genitive gerund that does not agree with it (*lucis tuendi copia*, *eius uidendi cupidus*): the gerund follows GER-4 (`acl` of the noun, `xcomp` of the adjective), and the genitive depends on the same noun or adjective, as `nmod` or `obl:arg`. It is not `obj` of the gerund, which would require the accusative.
 
 **Tests.** Gerund or gerundive? A neuter singular form with no agreeing noun is a gerund. A form agreeing with a noun is a gerundive.
 
@@ -42,6 +46,7 @@ Object of *curo* or predicative? If the thing results from the action of the ger
 - He lists *laudandus sum* among the auxiliary uses of *sum* (I, § 4.93).
 - UD attaches a word that introduces a clause as `mark`, even when it is a preposition.
 - The `Ger` / `Gdv` distinction is that of both native formats, CIRCSE and PROIEL.
+- GER-7 follows I, § 5.39 and 5.41. GER-8 follows II, § 17.18: *tuendi* depends on *copia*, and *lucis* completes the whole. The dative predicate is described in II, § 15.137.
 
 **Compared with adnotationes-latinae.** The morphology and the periphrasis follow the norm. That standard does not settle the agreeing gerundive outside the periphrasis. GER-2 makes it the head, like the dominant participle of [PTC-3](participium.md#rule): a **validated departure** (11 December 2026). The written norm did not settle the prepositional group. GER-3 chooses `mark`, like CIRCSE, LLCT and UDante, against PROIEL and ITTB (`case`).
 

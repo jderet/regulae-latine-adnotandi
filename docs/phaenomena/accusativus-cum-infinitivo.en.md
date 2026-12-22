@@ -7,7 +7,7 @@
 !!! abstract "Standard"
     **ACI-1.** The infinitive clause (accusative + infinitive) is headed by the infinitive. The infinitive depends on the main verb as `ccomp` if the clause is the object, as `csubj` if it is the subject (*necesse est*, *oportet*, *constat*), and as `csubj:pass` if it is the subject of a passive verb (*traditur*, *dicitur*, *creditur*), as in [IMP-5](impersonalia.md#rule). The accusative is the subject of the infinitive: `nsubj`, or `nsubj:pass` if the infinitive is passive. This also holds with no expressed accusative, when the subject of the infinitive is not that of the main verb: a subject left to the context (*iubet abire*, ACI-3) or an infinitive with no subject (*spero fore ut uincas*, [UT-4](ut-completiva.md#rule)). If the subject is that of the main verb, ACI-2 applies. If a pronoun announces the infinitive clause (*illud scio, te errare*), the clause depends on that pronoun as `acl` ([QQ-3](quod-quin.md#rule)).
 
-    **ACI-2.** An infinitive with no subject of its own, whose subject is the subject of the main verb, is `xcomp`. This is the case after *possum*, *uolo* without an accusative, *incipio*, *debeo* and *statuo*.
+    **ACI-2.** An infinitive with no subject of its own, whose subject is the subject of the main verb, is `xcomp`. This is the case after *possum*, *uolo* without an accusative, *incipio*, *debeo*, *statuo* and *habeo* "have to, be able to" (*habeo dicere*).
 
     **ACI-3.** Verbs of ordering and allowing. The accusative may be the addressee of the order or permission. It is then the object of the main verb, and the infinitive is `xcomp`.
 
@@ -17,7 +17,9 @@
 
     **ACI-4.** Nominative + infinitive (*dicitur esse*, *uidetur fecisse*). The nominative is the subject of the main verb (`nsubj:pass` of *dicitur*, `nsubj` of *uidetur*), and the infinitive is `xcomp`.
 
-    **ACI-5.** A root infinitive stays the root. This covers continuous indirect speech and the historical infinitive. The accusative keeps the `nsubj` relation.
+    **ACI-5.** A root infinitive stays the root. This covers continuous indirect speech, the historical infinitive and the infinitive of command. The accusative keeps the `nsubj` relation.
+
+    **ACI-6.** Infinitive of purpose, after a verb of movement or after *do*, *ministro* (*abiit uisere*, *bibere da*, *aurum arcessere ibit*): it is `advcl` of the verb, like the supine ([SUP-2](supinum.md#rule)), not `xcomp`. Test: it can be replaced by *ut* + subjunctive or by a supine.
 
 **Tests.** For a verb missing from the ACI-3 lists, ask whether it makes sense with the accusative alone. If it does (*iubeo te* "I give you an order", *cogo te*), use `obj` + `xcomp`. If it does not (*uolo te*), use `ccomp`.
 
@@ -31,6 +33,7 @@
 - The standard makes this distinction applicable with a formal criterion: the voice of the infinitive. A passive infinitive cannot have the addressee as its subject, which rules out the three-place frame.
 - Verbs of wishing (§ 15.100 (i)) take the AcI (`ccomp`).
 - UD draws the same line: `xcomp` for a controlled subject, `ccomp` for a clause with its own subject.
+- ACI-6 follows II, § 16.86, which places this infinitive among purpose satellites. *habeo* + infinitive is described in I, § 7.27, the infinitive of command in I, § 6.32.
 
 **Compared with adnotationes-latinae.** The principle is the same. The standard settles the case of verbs of ordering, which the written norm left open. On this point CIRCSE prefers `xcomp`, Perseus and PROIEL `ccomp`.
 

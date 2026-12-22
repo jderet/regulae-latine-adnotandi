@@ -19,9 +19,15 @@
 
     **UT-4.** *fore ut* et *futurum esse ut* + subjonctif, qui remplacent l'infinitif futur : *fore* ou *futurum* (lemme *sum*, `AUX`) est la tête, comme *sum* existentiel ([COP-2](copula.md#regle)), et la proposition en *ut* est son `csubj` ([IMP-1](impersonalia.md#regle)). *esse* est `aux` de *futurum* ([COP-3](copula.md#regle)). L'ensemble prend la relation de l'infinitive : `ccomp` de *spero*, *puto* ([ACI-1](accusativus-cum-infinitivo.md#regle)).
 
+    **UT-5.** Subjonctif sans subordonnant après un verbe de demande ou de volonté (*te oro adiutor sis*, *rogauit uenires*, *sine ueniat*) : la proposition est `ccomp` du verbe, comme avec *ut* ([MOD-3](modus.md#regle)), et `csubj` si le verbe est impersonnel ([IMP-1](impersonalia.md#regle)). *oro*, *quaeso*, *rogo*, *obsecro* à la première personne du présent, sans complément propre ni autre dépendant (*pacem faciatis oro*), sont des incises ([OR-4](oratio.md#regle)) : l'ordre est alors la principale.
+
+    **UT-6.** *tantum abest ut… ut…* (*tantum abest ut nostra miremur, ut…*) : la première proposition en *ut* est le sujet, `csubj` de *abest* ; la seconde est consécutive, `advcl` de *abest* ([COR-8](correlatiuae.md#regle)). *tantum* est `ADV` `advmod`.
+
 **Tests.** On remplace la proposition par *id* ou *hoc*. Si le verbe peut prendre cet objet (*id rogo*, *id timeo*, *id efficio*), on applique UT-1. Si la proposition répond à « pour quoi faire ? » et que le verbe est complet sans elle, on applique UT-2.
 
 **Fondements.** Pinkster (II, § 15.64) appelle ces propositions « finite imperative argument clauses ». Il dit de la proposition en *ne* après *dico* qu'elle « functions as the object of the verb ». Les propositions en *ne* après les verbes de crainte sont pour lui des propositions arguments déclaratives (II, § 15.4 et suivants). Il en va de même des propositions en *ut* après *committo*, *efficio* et *accidit*. Les finales et les consécutives circonstancielles sont des satellites (ch. 16). La distinction d'UD (`ccomp` pour l'argument, `advcl` pour le circonstant) recouvre exactement celle de Pinkster. PROIEL (83 %) et LLCT (76 %) la suivent. CIRCSE annote d'après la forme et met ces propositions en `advcl`. Pinkster décrit *fore ut* et *futurum esse ut* + subjonctif comme des substituts de l'infinitif futur, d'abord pour les verbes sans supin (I, § 7.73), d'où UT-4.
+
+UT-5 suit II, § 15.83 : les tours figés sont dits paratactiques, mais *te oro adiutor sis* a tous les caractères d'une subordination. UT-6 suit II, § 15.31.
 
 **Par rapport à adnotationes-latinae.** La norme est la même. Elle tranche contre CIRCSE la question que la norme laissait ouverte.
 

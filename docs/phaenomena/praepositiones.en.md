@@ -28,9 +28,9 @@
     - `advmod:lmod` in the sense of place (*circa*, *supra*, *infra*, *prope* "nearby");
     - `advmod` otherwise (*contra* "in return", *iuxta* "likewise").
 
-    In *multis post annis* and *paucis ante diebus*, the ablative of measure depends on the adverb *post* / *ante* as `obl`, and the adverb is `advmod:tmod` of the verb. *ad* and *circiter* before a number (*ad quadraginta*, *occisis ad hominum milibus quattuor*) are degree adverbs: `ADV` `advmod` of the number. So are *plus*, *amplius* and *minus* before a number without *quam* (*cum equis plus quingentis*): they govern no case, and the number keeps the case of its function.
+    In *multis post annis* and *paucis ante diebus*, the ablative of measure depends on the adverb *post* / *ante* as `obl`, and the adverb is `advmod:tmod` of the verb. *ad* and *circiter* before a number (*ad quadraginta*, *occisis ad hominum milibus quattuor*) are degree adverbs: `ADV` `advmod` of the number. So are *plus*, *amplius*, *minus*, *longius* and *propius* before a number without *quam* (*cum equis plus quingentis*): they govern no case, and the number keeps the case of its function.
 
-    **PRE-5.** *usque* before a preposition (*usque ad mortem*, *usque in finem*) is `ADV` `advmod` of the noun governed by that preposition. Before a noun without a preposition (*usque Romam*), it falls under PRE-4 and is `ADP` `case`. For *usque quaque*, *usquequo* and *adusque*, see the page on fixed expressions.
+    **PRE-5.** *usque* or *inde* before a preposition (*usque ad mortem*, *usque in finem*, *inde a principio*) is `ADV` `advmod` of the noun governed by that preposition. Before a noun without a preposition (*usque Romam*, and in Late Latin *inde* + ablative), it falls under PRE-4 and is `ADP` `case`. For *usque quaque*, *usquequo* and *adusque*, see the page on fixed expressions.
 
     **PRE-6.** A preposition before an adverb (*ex inde*, *de repente*, *a foris*, *in perpetuum*, *de improuiso*) depends on that word as `case`. The word keeps its category, and the phrase takes the word's relation (`advmod`, `advmod:lmod`, or `obl` for a nominalised adjective). Adverbs written as one word (*abhinc*, *deinde*, *interea*, *postea*, *quamobrem*) are not split.
 
@@ -39,6 +39,8 @@
     A preposition followed by *quam* (*antequam*, *postquam*, *priusquam*) is a compound subordinator ([CIR-5](circumstantiales.md#rule)), even when written as two words. *post* before a dating participle (*post traditam*) remains a preposition: `ADP` `case` of the participle, not `mark`.
 
     **PRE-8.** When two coordinated prepositions govern a single noun (*ante et post brumam*), the first is `case` of the noun, the second is `conj` of the first, and the conjunction is `cc` of the second. A preposition that is not repeated before coordinated nouns (*in urbe et agris*) depends only on the first conjunct ([CO-4](coordinatio.md#rule)).
+
+    **PRE-9.** A measure with a prepositional phrase (*milibus duobus ultra eum*, *citra Veliam milia passuum III*, *paucis diebus ante Kalendas*) gives the distance from the landmark. It depends as `obl` on the noun governed by the preposition, which cannot have dependents of its own. With the adverbs *ante* and *post*, it depends on the adverb (PRE-4).
 
 **Tests.**
 
@@ -57,6 +59,7 @@
 - UD attaches prepositions and postpositions as `case` to the head of the noun phrase. The feature `AdpType` distinguishes `Prep` from `Post`.
 - The [adnotationes-latinae](../normes/adnotationes.md) standard gives `AdpType=Prep` and splits multiword tokens.
 - In *On Latin Adverbs* (1972, § 9.1), Pinkster makes the government of a case the only criterion separating prepositions from adverbs. *ad* "about" (*occisis ad hominum milibus quattuor*, where the ablative is that of the ablative absolute), *praeter*, *prope* and *iuxta* are therefore adverbs when they govern nothing. *plus* in *cum equis plus quingentis* is also an adverb, comparable with *fere* (n. 6).
+- *usque* and *inde* before a preposition are described in I, § 10.35 (*inde a principio*, Pl. *Bac.* 1006). PRE-9 follows I, § 10.3 (appendix): the extent specifies an expression of relative position.
 
 **Compared with adnotationes-latinae.** This page follows the standard (`case`, `AdpType`, multiword tokens) and settles its borderline cases (PRE-3 to PRE-8). It does not depart from it.
 

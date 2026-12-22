@@ -27,6 +27,14 @@
 
     **LT-7.** A compound verb of motion whose preverb governs the accusative of the place without a preposition (*adeo*, *aggredior*, *circumeo*, *exeo*, *ineo*, *ingredior*, *obeo*, *praetereo*, *subeo*, *transeo*, *transgredior*) takes that accusative as its object, `obj`: *domum adire*, *flumen transire*, *limen exire*. The accusative indeed becomes the subject of the passive (*flumen transitur*). The same holds for *peto* "to make for", which is transitive: *Romam petiit*, *caelum petunt*. If the verb also has a moved object (*milites flumen traducit*), apply [DA-3](accusatiuus-duplex.md#rule).
 
+    **LT-8.** Frozen accusative of direction (*infitias ire* "deny", *suppetias uenire* "come to help", *malam crucem ire*, *uenum dare*): the noun does not name a real place. It is `obl:arg` of the verb, with `LocFig=Yes` (LT-4), never `obj`: it does not become the subject in the passive. The object, if there is one, is `obj` (*aliquem uenum dare*). *pessum* (*pessum dare*, *pessum ire*) is `ADV` `advmod`.
+
+    **LT-9.** Several place or time expressions, one specifying the other (*apud Heium Messanae*, *hic in urbe*, *postero die mane*, *cras hora sexta*): each depends on the verb, with its own relation. They do not depend on each other and are neither coordinated nor in apposition ([CO-10](coordinatio.md#rule)). Only two nouns in the same case naming the same place are in apposition ([NOM-3](nomen.md#rule)).
+
+    **LT-10.** *abhinc* + accusative or ablative (*abhinc annos trecentos*, *abhinc triennium*): *abhinc* is `ADV` `advmod:tmod` of the verb, and the time elapsed depends on it as `obl`, like the measure with the adverbs *ante* and *post* ([PRE-4](praepositiones.md#rule)).
+
+    **LT-11.** Weather and conditions of the moment: *caelum*, *aer*, *mare*, *uentus*, *aestus*, *annona*, *uilitas*, *caritas*, *otium*, *tumultus* in the ablative, alone or with *in* (*mari tranquillo*, *caelo sereno*, *hac annona*, *in otio*). The phrase is `obl` of the verb, without a subtype, and the adjective is `amod` of the noun: it is neither a time expression (LT-2) nor an ablative absolute. With another noun or a pronoun of which the adjective is the predicate (*me uiuo*, *patre inuito*), [ABS-1](ablativus-absolutus.md#rule) applies.
+
 **Tests.**
 
 1. Literal or figurative place? Replace the expression with *ibi* / *eo* / *inde*. If the spatial sense survives, apply LT-1. Otherwise, apply LT-4.
@@ -44,6 +52,8 @@
 - Nothing in Pinkster makes *Romam* an object: direction without a preposition has the same function as *in urbem*.
 - The subtypes `obl:lmod`, `obl:tmod`, `advmod:lmod` and `advmod:tmod` are UD's for Latin. CIRCSE, UDante and ITTB use them.
 - Compound verbs of motion that govern the accusative are another matter (*quam urbem adisti*, *limen exirem*): they can be passivized (I, § 4.22), so the accusative is their object; hence LT-7. *peto* "to go after, to make for" likewise has an object (I, § 4.3) and can be passivized (*consulatus petebatur*). It takes the bare accusative of any noun (*orientem petit*), whereas direction without a preposition is mostly limited to town names, *domus* and *rus* (§ 10.8). The treebanks agree: the bare accusative of *transeo*, *adeo*, *praetereo*, *ineo* or *exeo* is `obj` 83 times in PROIEL, 54 in ITTB, 27 in CIRCSE and 24 in Perseus and in UDante; only LLCT makes it `obl` (13 times).
+- LT-8 follows I, § 10.8 (accusative of direction without a preposition). LT-9 follows I, § 10.3 and 10.27: several place or time adjuncts may co-occur, one narrowing the other, each at clause level. LT-10 follows I, § 10.27 (*Demosthenes, qui abhinc annos prope trecentos fuit*, Cic. *Div.* 2.118).
+- LT-11 follows I, § 10.40, which separates these adjuncts from time expressions. II, § 16.117 admits that they are hard to tell from adjectival ablative absolutes: the list of nouns therefore replaces meaning with a formal criterion ([GEN-5](principia.md#rule)).
 
 **Compared with adnotationes-latinae.** The rule is the same (decision 37). It extends `obl:lmod` to town names, origin and route, and `obl:tmod` to the accusative of duration. These points were open in the norm. Finally, it defines the time adverb by its meaning (LT-3): the norm referred to closed lists that it does not give, and cites only six adverbs.
 

@@ -19,6 +19,10 @@
 
     **UT-4.** *fore ut* and *futurum esse ut* + subjunctive, standing in for the future infinitive: *fore* or *futurum* (lemma *sum*, `AUX`) is the head, like existential *sum* ([COP-2](copula.md#rule)), and the *ut* clause is its `csubj` ([IMP-1](impersonalia.md#rule)). *esse* is `aux` of *futurum* ([COP-3](copula.md#rule)). The whole takes the relation of the infinitive clause: `ccomp` of *spero*, *puto* ([ACI-1](accusativus-cum-infinitivo.md#rule)).
 
+    **UT-5.** Subjunctive without a subordinator after a verb of asking or wanting (*te oro adiutor sis*, *rogauit uenires*, *sine ueniat*): the clause is `ccomp` of the verb, as with *ut* ([MOD-3](modus.md#rule)), and `csubj` if the verb is impersonal ([IMP-1](impersonalia.md#rule)). *oro*, *quaeso*, *rogo*, *obsecro* in the first person of the present, with no complement or other dependent of their own (*pacem faciatis oro*), are parentheticals ([OR-4](oratio.md#rule)): the command is then the main clause.
+
+    **UT-6.** *tantum abest ut… ut…* (*tantum abest ut nostra miremur, ut…*): the first *ut* clause is the subject, `csubj` of *abest*; the second is a result clause, `advcl` of *abest* ([COR-8](correlatiuae.md#rule)). *tantum* is `ADV` `advmod`.
+
 **Tests.** Replace the clause with *id* or *hoc*. If the verb can take that object (*id rogo*, *id timeo*, *id efficio*), apply UT-1. If the clause answers "in order to do what?" and the verb is complete without it, apply UT-2.
 
 **Grounds.**
@@ -29,6 +33,7 @@
 - UD's distinction (`ccomp` for an argument, `advcl` for an adjunct) matches Pinkster's exactly.
 - PROIEL (83 %) and LLCT (76 %) follow it. CIRCSE annotates by form and makes these clauses `advcl`.
 - Pinkster describes *fore ut* and *futurum esse ut* + subjunctive as substitutes for the future infinitive, first for verbs without a supine (I, § 7.73); hence UT-4.
+- UT-5 follows II, § 15.83: the stereotyped expressions are called paratactic, but *te oro adiutor sis* has every feature of subordination. UT-6 follows II, § 15.31.
 
 **Compared with adnotationes-latinae.** The rule is the same. It settles, against CIRCSE, the question the norm left open.
 

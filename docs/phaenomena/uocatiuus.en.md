@@ -20,7 +20,7 @@ The treebanks agree on the vocative. They diverge on:
 
     A second address to the same person (*mea dulcis Ipsitilla, meae deliciae*) is `appos` of the first ([NOM-3](nomen.md#rule)). An address to a different person is a second `vocative`.
 
-    **VOC-3.** Interjections are `INTJ`: *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *ehem*, *euge*, *eia*, *ei*, and the oaths *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*.
+    **VOC-3.** Interjections are `INTJ`: *o*, *heu*, *eheu*, *heus*, *eho*, *ecce*, *en*, *em*, *uae*, *pro*, *hem*, *ehem*, *euge*, *eia*, *ei*, and the oaths *hercle*, *mehercule*, *pol*, *edepol*, *ecastor*.
 
     An interjection depends as `discourse` on the predicate of the sentence it precedes or interrupts. *o* and *pro* before an address or an exclamation (*o nouercales manus*, *pro di immortales*, *o fortunatos*) depend on the following noun. On its own, an interjection is the root.
 
@@ -33,6 +33,8 @@ The treebanks agree on the vocative. They diverge on:
     - *age*, *agite* and *agedum* before an imperative or subjunctive (*age, dic*) keep `VERB` and depend on the following verb as `discourse`;
     - inserted *quaeso*, *amabo*, *oro*, *precor* are `parataxis:reporting` ([OR-4](oratio.md#rule)); *sis* and *sodes*, which are frozen, are `ADV` `discourse` ([MOD-2](modus.md#rule));
     - *salue*, *uale*, *aue* are imperatives: the root of their sentence, with the address as `vocative`.
+
+    **VOC-7.** Vocative outside address. A participle or adjective put in the vocative by attraction, giving the state of the subject (*quibus Hector ab oris exspectate uenis?*), is `advcl:pred` of the verb ([PRD-1](praedicatiuum.md#rule)) and keeps `Case=Voc`. A noun used as an exclamation, not addressing anyone, is `discourse` of the predicate and keeps its category: *malum* "the devil!" (*quae, malum, audacia est?*), *di immortales*.
 
 **Tests.**
 
@@ -56,6 +58,7 @@ The treebanks agree on the vocative. They diverge on:
 - *age* and *fac* used as summonses are described in § 6.29, and oaths in § 22.47.
 - UD defines `vocative` for the name of the person addressed, and `discourse` for interjections.
 - All six treebanks use `vocative` for address (CIRCSE 149 nouns out of 197, PROIEL 469 out of 516).
+- VOC-7 follows II, § 22.56 (k) (Verg. *Aen.* 2.282–283), and § 22.47 for swear words.
 
 **Compared with adnotationes-latinae.** **Validated departure** (12 December 2026). (1) That standard attaches the address "to the predicate of the clause it interrupts". VOC-1 attaches it to the main predicate even when it is written inside a subordinate clause, because Pinkster treats it as a constituent outside the clause, addressed to the whole utterance (§ 22.43, § 22.56). The treebanks are divided: of the addresses written inside a subordinate clause, 33 depend on the main predicate (PROIEL 14 of 14, Perseus 12, CIRCSE 4, UDante 3), 26 on the subordinate predicate (Perseus 14, UDante 8, CIRCSE 4). **Validated departure** (12 December 2026). (2) That standard makes *o* `PART` `advmod:emph` attached to the address, like CIRCSE (36 cases), Perseus (8), ITTB (4) and UDante (22). VOC-3 keeps the attachment to the address but makes it `INTJ` `discourse`, like PROIEL (29 cases), because Pinkster classes it among interjections (§ 22.50–22.52). LI-6 is aligned: *o* is `INTJ` in every use.
 
