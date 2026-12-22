@@ -28,7 +28,7 @@ La présente fiche donne le critère et la liste fermée.
     **FIX-3.** Ne sont pas `fixed` les suites dont un élément fléchit ou se laisse modifier. Elles reçoivent leur analyse ordinaire :
 
     - noms composés (*res publica*, *rei publicae*, *ius iurandum*, *pater familias*, *senatus consultum*) : `amod` ou `nmod` ([NOM-1](nomen.md#regle)) ;
-    - corrélatif + subordonnant (*ita ut*, *ita quod*, *sic quod*, *eo quod*, *propterea quod*, *simul cum*, *tunc cum*, *statim ut*) : le corrélatif est `advmod` du prédicat principal, le subordonnant `mark` de sa proposition ([CIR-4](circumstantiales.md#regle), [COR-8](correlatiuae.md#regle)) ;
+    - corrélatif + subordonnant (*ita ut*, *ita quod*, *sic quod*, *eo quod*, *propterea quod*, *simul cum*, *tunc cum*, *statim ut*) : le corrélatif est `advmod` du prédicat principal, ou `advmod:tmod` si c'est un adverbe de temps (*simul*, *tunc*, *statim* : [LT-3](loca-tempora.md#regle)), le subordonnant `mark` de sa proposition ([CIR-4](circumstantiales.md#regle), [COR-8](correlatiuae.md#regle)) ;
     - préposition + pronom + *quod* (*in eo quod*, *pro eo quod*, *in tantum quod*) : *eo* (*tantum*) est `obl` et la proposition est `acl` de *eo* ([CIR-5](circumstantiales.md#regle), [QQ-3](quod-quin.md#regle)) ;
     - *usque ad*, *usque in* : [PRE-5](praepositiones.md#regle) ;
     - *una cum* « avec » : *una* est `ADV` `advmod` du nom régi par *cum* ;

@@ -23,14 +23,14 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 10 | 10 |
 | [Génitif possessif : *eius*, *illius*](#genitif-possessif-eius-illius) | 4 | 11 | 13 |
 | [Complément d'agent](#complement-dagent) | 5 | 13 | 15 |
-| [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 18 | 29 |
+| [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 20 | 33 |
 | [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
-| [Lieu et temps](#lieu-et-temps) | 7 | 30 | 33 |
+| [Lieu et temps](#lieu-et-temps) | 7 | 31 | 34 |
 | [Emplois des cas et des constructions](#emplois-des-cas-et-des-constructions) | 6 | 19 | 22 |
-| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 32 | 47 |
+| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 35 | 51 |
 | [Discours rapporté](#discours-rapporte) | 7 | 17 | 24 |
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
-| [Interrogation](#interrogation) | 10 | 31 | 48 |
+| [Interrogation](#interrogation) | 10 | 33 | 50 |
 | [Négation](#negation) | 10 | 33 | 46 |
 | [Particules et connecteurs](#particules-et-connecteurs) | 7 | 21 | 32 |
 | [Prépositions](#prepositions) | 8 | 31 | 39 |
@@ -41,9 +41,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 23 | 30 |
 | [Double accusatif](#double-accusatif) | 9 | 16 | 26 |
 | [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 15 | 21 |
-| [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 18 | 40 |
+| [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 19 | 42 |
 | [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 29 | 41 |
-| [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 17 | 30 |
+| [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 18 | 32 |
 | [Supin](#supin) | 5 | 9 | 17 |
 | [Adverbes focalisants](#adverbes-focalisants) | 5 | 17 | 32 |
 | [Lemmes et traits morphologiques](#lemmes-et-traits-morphologiques) | 9 | 27 | 35 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **794** | **1543** |
+| **Total** | **395** | **800** | **1558** |
 
-Les phrases comptent les 789 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 795 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -1627,9 +1627,15 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cmp-02a` *hic est melior quam ille*
     - *quam* : tête *ille*, `mark`, `SCONJ`
     - *second terme nominal sans verbe : obl:cmp, quam mark du terme*
+- `cmp-05f` *secus euenit ac putabam*
+    - *ac* : tête *putabam*, `mark`, `SCONJ`, lemme *atque*
+    - *secus ac : le second terme se rattache à secus*
 - `cmp-05c` *idem sentio atque tu*
     - *atque* : tête *tu*, `mark`, `SCONJ`, lemme *atque*
     - *idem… atque : le second terme dépend de idem, obl:cmp*
+- `cor-03b` *perinde euenit ac putabam*
+    - *ac* : tête *putabam*, `mark`, `SCONJ`, lemme *atque*
+    - *perinde ac : ac SCONJ mark, la subordonnée dépend du prédicat, non de perinde*
 
 #### CMP-2
 
@@ -1699,9 +1705,15 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cmp-05b` *malo mori quam seruire*
     - *seruire* : tête *malo*, `advcl:cmp`
     - *avec malo : le terme se rattache au verbe lui-même*
+- `cmp-05f` *secus euenit ac putabam*
+    - *putabam* : tête *secus*
+    - *secus ac : le second terme se rattache à secus*
 - `cmp-05c` *idem sentio atque tu*
     - *tu* : tête *idem*, `obl:cmp`
     - *idem… atque : le second terme dépend de idem, obl:cmp*
+- `cor-03b` *perinde euenit ac putabam*
+    - *putabam* : tête *euenit*
+    - *perinde ac : ac SCONJ mark, la subordonnée dépend du prédicat, non de perinde*
 - `cir-05b` *prius abiit quam uenimus*
     - *uenimus* : tête *abiit*, `advcl`
     - *prius… quam séparés : prius advmod:tmod du prédicat principal, quam mark de la subordonnée*
@@ -1901,6 +1913,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cir-05b` *prius abiit quam uenimus*
     - *prius* : tête *abiit*, `advmod:tmod`
     - *prius… quam séparés : prius advmod:tmod du prédicat principal, quam mark de la subordonnée*
+- `fix-03e` *tunc risit cum uenisti*
+    - *tunc* : `advmod:tmod`
+    - *tunc cum : corrélatif de temps, advmod:tmod du prédicat principal, cum mark de sa proposition*
 - `cor-07b` *quanto diutius manet, tanto magis timet*
     - *diutius* : tête *manet*, `advmod:tmod`
     - *quanto… tanto : quanto obl de sa proposition advcl:cmp, tanto obl du comparatif*
@@ -2099,6 +2114,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `det-01f` *cuncti reliquos uicerunt*
     - *cuncti* : `DET`
     - *reliquos* : `DET`
+- `det-01l` *uniuersus populus totidem naues uidit*
+    - *uniuersus* : `DET`
+    - *totidem* : `DET`
+    - *uniuersus et totidem : DET, comme totus et tot*
 - `det-01g` *plerique fugerunt*
     - *plerique* : `DET`
     - *plerique : DET (DET-1), lemme plerusque (LJ-1, SUB-3)*
@@ -2127,7 +2146,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### DET-3
 
-[DET-3](phaenomena/determinans.md#regle) : L'interrogatif, le relatif et les indéfinis en *qu-* : *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* et *quiuis*.
+[DET-3](phaenomena/determinans.md#regle) : L'interrogatif, le relatif et les indéfinis en *qu-* : *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* et *quiuis*, ainsi que les interrogatifs indéfinis *ecquis* (*ecqui*) et *numquis* ([INT-3](phaenomena/interrogatio.md#regle)), qui gardent leur lemme.
 
 - `abs-05` *quibus rebus cognitis Caesar profectus est*
     - *quibus* : tête *rebus*, `det`, `DET`
@@ -2166,6 +2185,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `det-03d` *qui uocat?*
     - *qui* : tête *uocat*, `nsubj`, `PRON`, lemme *quis*
     - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
+- `det-03h` *ecquis homo uenit?*
+    - *ecquis* : tête *homo*, `det`, `DET`, lemme *ecquis*
+    - *ecquis épithète d'un nom : DET det, lemme ecquis*
+- `det-03i` *ecquis uenit?*
+    - *ecquis* : tête *uenit*, `nsubj`, `PRON`, lemme *ecquis*
+    - *ecquis employé seul : PRON*
 - `det-03g` *qui potui?*
     - *qui* : `ADV`, lemme *qui*, traits `PronType=Int`
     - *qui adverbe « comment », interrogatif : ADV, lemme qui (homonyme 2), non quis*
@@ -2489,6 +2514,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [INT-3](phaenomena/interrogatio.md#regle) : Les particules interrogatives *num*, *nonne*, *numquid*, *ecquid*, *utrum* et *an* sont `PART`.
 
+- `det-03h` *ecquis homo uenit?*
+    - *ecquis* : `DET`
+    - *ecquis épithète d'un nom : DET det, lemme ecquis*
+- `det-03i` *ecquis uenit?*
+    - *ecquis* : `PRON`
+    - *ecquis employé seul : PRON*
 - `int-03` *num dubitas?*
     - *num* : tête *dubitas*, `discourse`, `PART`
     - *num, nonne : PART discourse dans une question directe*
@@ -2962,7 +2993,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### PRE-4
 
-[PRE-4](phaenomena/praepositiones.md#regle) : Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*.
+[PRE-4](phaenomena/praepositiones.md#regle) : Le même mot peut être préposition ou adverbe : *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*, *clam*, *palam*.
 
 - `cmp-06b` *paulo ante uenit*
     - *ante* : tête *uenit*, `advmod:tmod`, `ADV`
@@ -3801,6 +3832,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *ita* : tête *fecit*, `advmod`
     - *dixerat* : tête *fecit*, `advcl:cmp`
     - *ita… ut comparatif : la subordonnée dépend du prédicat, non de ita*
+- `cor-03b` *perinde euenit ac putabam*
+    - *perinde* : tête *euenit*, `advmod`
+    - *putabam* : tête *euenit*
+    - *perinde ac : ac SCONJ mark, la subordonnée dépend du prédicat, non de perinde*
 
 #### COR-4
 
@@ -4112,6 +4147,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *ita* : tête *egit*, `advmod`
     - *ut* : tête *omnes*, `mark`
     - *ita ut : ita advmod du prédicat principal, ut mark de sa proposition*
+- `fix-03e` *tunc risit cum uenisti*
+    - *tunc* : tête *risit*, `advmod:tmod`, `ADV`
+    - *cum* : tête *uenisti*, `mark`
+    - *tunc cum : corrélatif de temps, advmod:tmod du prédicat principal, cum mark de sa proposition*
 - `fix-03c` *una cum amicis uenit*
     - *una* : tête *amicis*, `advmod`, `ADV`
     - *una cum : una ADV advmod du nom régi par cum*
@@ -6262,6 +6301,9 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `cmp-02a` *hic est melior quam ille* | 4 *quam* | upos SCONJ → CCONJ | CO-2 | ✓ |
 | `cir-04` *cum uenerit, tum loquar* | 1 *cum* | upos SCONJ → CCONJ | CO-2 | ✓ |
 | `cir-04` *cum uenerit, tum loquar* | 4 *tum* | upos ADV → CCONJ | FOC-2 | ✓ |
+| `det-01l` *uniuersus populus totidem naues uidit* | 1 *uniuersus* | upos DET → ADJ | DET-1 | ✓ |
+| `det-01l` *uniuersus populus totidem naues uidit* | 3 *totidem* | upos DET → NUM | DET-1 | ✓ |
+| `det-03i` *ecquis uenit?* | 1 *ecquis* | upos PRON → DET | DET-3 | ✓ |
 | `pre-04a` *ante lucem surrexit* | 1 *ante* | upos ADP → ADV | PRE-1 | ✓ |
 | `foc-01d` *tantum ualet* | 1 *tantum* | lemme tantum → tantus | DET-1 | ✓ |
 | `pre-04f` *clam patrem abiit* | 1 *clam* | upos ADP → ADV | PRE-1 | ✓ |

@@ -66,6 +66,13 @@ mori morior VERB 1 xcomp VerbForm=Inf
 quam quam SCONJ 4 mark
 seruire servio VERB 1 advcl:cmp VerbForm=Inf @CMP-5 @CMP-3
 
+§ cmp-05f CMP-5 CMP-1
+# note = secus ac : le second terme se rattache à secus
+secus secus ADV 2 advmod
+euenit evenio VERB 0 root
+ac atque SCONJ 4 mark @CMP-1:HDUL
+putabam puto VERB 1 advcl:cmp @CMP-5:H
+
 § cmp-05c CMP-5 CMP-2 CMP-1
 # note = idem… atque : le second terme dépend de idem, obl:cmp
 idem idem DET 2 obj
@@ -106,6 +113,13 @@ ita ita ADV 2 advmod @COR-3
 fecit facio VERB 0 root
 ut ut SCONJ 4 mark
 dixerat dico VERB 2 advcl:cmp @COR-3 @COR-1
+
+§ cor-03b COR-3 CMP-1 CMP-5
+# note = perinde ac : ac SCONJ mark, la subordonnée dépend du prédicat, non de perinde
+perinde perinde ADV 2 advmod @COR-3
+euenit evenio VERB 0 root
+ac atque SCONJ 4 mark @CMP-1:HDUL
+putabam puto VERB 2 advcl:cmp @COR-3:H @CMP-5:H
 
 § cor-04 COR-4 CMP-2
 # note = tam… quam : tam advmod du mot gradué, le terme obl:cmp de ce mot
@@ -298,6 +312,14 @@ cuncti cunctus DET 3 nsubj @DET-1:U
 reliquos reliquus DET 3 obj @DET-1:U
 uicerunt vinco VERB 0 root
 
+§ det-01l DET-1
+# note = uniuersus et totidem : DET, comme totus et tot
+uniuersus universus DET 2 det @DET-1:U
+populus populus NOUN 5 nsubj
+totidem totidem DET 4 det @DET-1:U
+naues navis NOUN 5 obj
+uidit video VERB 0 root
+
 § det-01g DET-1 LJ-1
 # note = plerique : DET (DET-1), lemme plerusque (LJ-1, SUB-3)
 plerique plerusque DET 2 nsubj @DET-1:U @LJ-1:L
@@ -367,6 +389,19 @@ uenit venio VERB 0 root
 # note = qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis
 qui quis PRON 2 nsubj @DET-3:HDUL @LP-5:L
 uocat voco VERB 0 root
+? ? PUNCT 2 punct
+
+§ det-03h DET-3 INT-3
+# note = ecquis épithète d'un nom : DET det, lemme ecquis
+ecquis ecquis DET 2 det @DET-3:HDUL @INT-3:U
+homo homo NOUN 3 nsubj
+uenit venio VERB 0 root
+? ? PUNCT 3 punct
+
+§ det-03i DET-3 INT-3
+# note = ecquis employé seul : PRON
+ecquis ecquis PRON 2 nsubj @DET-3:HDUL @INT-3:U
+uenit venio VERB 0 root
 ? ? PUNCT 2 punct
 
 § det-03g DET-3 INT-1

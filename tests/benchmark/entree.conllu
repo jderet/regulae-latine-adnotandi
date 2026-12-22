@@ -1310,6 +1310,13 @@
 3	quam	_	_	_	_	_	_	_	_
 4	seruire	_	_	_	_	_	_	_	_
 
+# sent_id = cmp-05f
+# text = secus euenit ac putabam
+1	secus	_	_	_	_	_	_	_	_
+2	euenit	_	_	_	_	_	_	_	_
+3	ac	_	_	_	_	_	_	_	_
+4	putabam	_	_	_	_	_	_	_	_
+
 # sent_id = cmp-05c
 # text = idem sentio atque tu
 1	idem	_	_	_	_	_	_	_	_
@@ -1350,6 +1357,13 @@
 2	fecit	_	_	_	_	_	_	_	_
 3	ut	_	_	_	_	_	_	_	_
 4	dixerat	_	_	_	_	_	_	_	_
+
+# sent_id = cor-03b
+# text = perinde euenit ac putabam
+1	perinde	_	_	_	_	_	_	_	_
+2	euenit	_	_	_	_	_	_	_	_
+3	ac	_	_	_	_	_	_	_	_
+4	putabam	_	_	_	_	_	_	_	_
 
 # sent_id = cor-04
 # text = tam fortis erat quam Caesar
@@ -1547,6 +1561,14 @@
 2	reliquos	_	_	_	_	_	_	_	_
 3	uicerunt	_	_	_	_	_	_	_	_
 
+# sent_id = det-01l
+# text = uniuersus populus totidem naues uidit
+1	uniuersus	_	_	_	_	_	_	_	_
+2	populus	_	_	_	_	_	_	_	_
+3	totidem	_	_	_	_	_	_	_	_
+4	naues	_	_	_	_	_	_	_	_
+5	uidit	_	_	_	_	_	_	_	_
+
 # sent_id = det-01g
 # text = plerique fugerunt
 1	plerique	_	_	_	_	_	_	_	_
@@ -1614,6 +1636,19 @@
 # text = qui uocat?
 1	qui	_	_	_	_	_	_	_	_
 2	uocat	_	_	_	_	_	_	_	_
+3	?	_	_	_	_	_	_	_	_
+
+# sent_id = det-03h
+# text = ecquis homo uenit?
+1	ecquis	_	_	_	_	_	_	_	_
+2	homo	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+4	?	_	_	_	_	_	_	_	_
+
+# sent_id = det-03i
+# text = ecquis uenit?
+1	ecquis	_	_	_	_	_	_	_	_
+2	uenit	_	_	_	_	_	_	_	_
 3	?	_	_	_	_	_	_	_	_
 
 # sent_id = det-03g
@@ -3092,6 +3127,13 @@
 3	ut	_	_	_	_	_	_	_	_
 4	omnes	_	_	_	_	_	_	_	_
 5	laudarent	_	_	_	_	_	_	_	_
+
+# sent_id = fix-03e
+# text = tunc risit cum uenisti
+1	tunc	_	_	_	_	_	_	_	_
+2	risit	_	_	_	_	_	_	_	_
+3	cum	_	_	_	_	_	_	_	_
+4	uenisti	_	_	_	_	_	_	_	_
 
 # sent_id = fix-03c
 # text = una cum amicis uenit

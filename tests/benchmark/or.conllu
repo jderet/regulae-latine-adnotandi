@@ -1704,6 +1704,15 @@
 3	quam	quam	SCONJ	_	_	4	mark	_	_
 4	seruire	servio	VERB	_	VerbForm=Inf	1	advcl:cmp	_	Proba=CMP-5,CMP-3
 
+# sent_id = cmp-05f
+# text = secus euenit ac putabam
+# regles = CMP-5, CMP-1
+# note = secus ac : le second terme se rattache à secus
+1	secus	secus	ADV	_	_	2	advmod	_	_
+2	euenit	evenio	VERB	_	_	0	root	_	_
+3	ac	atque	SCONJ	_	_	4	mark	_	Proba=CMP-1:HDUL
+4	putabam	puto	VERB	_	_	1	advcl:cmp	_	Proba=CMP-5:H
+
 # sent_id = cmp-05c
 # text = idem sentio atque tu
 # regles = CMP-5, CMP-2, CMP-1
@@ -1756,6 +1765,15 @@
 2	fecit	facio	VERB	_	_	0	root	_	_
 3	ut	ut	SCONJ	_	_	4	mark	_	_
 4	dixerat	dico	VERB	_	_	2	advcl:cmp	_	Proba=COR-3,COR-1
+
+# sent_id = cor-03b
+# text = perinde euenit ac putabam
+# regles = COR-3, CMP-1, CMP-5
+# note = perinde ac : ac SCONJ mark, la subordonnée dépend du prédicat, non de perinde
+1	perinde	perinde	ADV	_	_	2	advmod	_	Proba=COR-3
+2	euenit	evenio	VERB	_	_	0	root	_	_
+3	ac	atque	SCONJ	_	_	4	mark	_	Proba=CMP-1:HDUL
+4	putabam	puto	VERB	_	_	2	advcl:cmp	_	Proba=COR-3:H,CMP-5:H
 
 # sent_id = cor-04
 # text = tam fortis erat quam Caesar
@@ -2008,6 +2026,16 @@
 2	reliquos	reliquus	DET	_	_	3	obj	_	Proba=DET-1:U
 3	uicerunt	vinco	VERB	_	_	0	root	_	_
 
+# sent_id = det-01l
+# text = uniuersus populus totidem naues uidit
+# regles = DET-1
+# note = uniuersus et totidem : DET, comme totus et tot
+1	uniuersus	universus	DET	_	_	2	det	_	Proba=DET-1:U
+2	populus	populus	NOUN	_	_	5	nsubj	_	_
+3	totidem	totidem	DET	_	_	4	det	_	Proba=DET-1:U
+4	naues	navis	NOUN	_	_	5	obj	_	_
+5	uidit	video	VERB	_	_	0	root	_	_
+
 # sent_id = det-01g
 # text = plerique fugerunt
 # regles = DET-1, LJ-1
@@ -2099,6 +2127,23 @@
 # note = qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis
 1	qui	quis	PRON	_	_	2	nsubj	_	Proba=DET-3:HDUL,LP-5:L
 2	uocat	voco	VERB	_	_	0	root	_	_
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = det-03h
+# text = ecquis homo uenit?
+# regles = DET-3, INT-3
+# note = ecquis épithète d'un nom : DET det, lemme ecquis
+1	ecquis	ecquis	DET	_	_	2	det	_	Proba=DET-3:HDUL,INT-3:U
+2	homo	homo	NOUN	_	_	3	nsubj	_	_
+3	uenit	venio	VERB	_	_	0	root	_	_
+4	?	?	PUNCT	_	_	3	punct	_	_
+
+# sent_id = det-03i
+# text = ecquis uenit?
+# regles = DET-3, INT-3
+# note = ecquis employé seul : PRON
+1	ecquis	ecquis	PRON	_	_	2	nsubj	_	Proba=DET-3:HDUL,INT-3:U
+2	uenit	venio	VERB	_	_	0	root	_	_
 3	?	?	PUNCT	_	_	2	punct	_	_
 
 # sent_id = det-03g
@@ -4030,6 +4075,15 @@
 3	ut	ut	SCONJ	_	_	4	mark	_	Proba=FIX-3
 4	omnes	omnis	DET	_	_	5	nsubj	_	_
 5	laudarent	laudo	VERB	_	Mood=Sub	2	advcl	_	_
+
+# sent_id = fix-03e
+# text = tunc risit cum uenisti
+# regles = FIX-3, LT-3
+# note = tunc cum : corrélatif de temps, advmod:tmod du prédicat principal, cum mark de sa proposition
+1	tunc	tunc	ADV	_	_	2	advmod:tmod	_	Proba=FIX-3:HDU,LT-3:D
+2	risit	rideo	VERB	_	_	0	root	_	_
+3	cum	cum	SCONJ	_	_	4	mark	_	Proba=FIX-3
+4	uenisti	venio	VERB	_	_	2	advcl	_	_
 
 # sent_id = fix-03c
 # text = una cum amicis uenit

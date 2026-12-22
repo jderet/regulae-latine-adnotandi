@@ -53,6 +53,10 @@ cmp-01 4 upos=CCONJ                    -> CO-2 conv
 cmp-02a 4 upos=CCONJ                   -> CO-2 conv
 cir-04 1 upos=CCONJ                    -> CO-2 conv
 cir-04 4 upos=CCONJ                    -> FOC-2 conv
+// Mots ajoutés aux listes de DET-1 et DET-3
+det-01l 1 upos=ADJ                     -> DET-1 conv
+det-01l 3 upos=NUM                     -> DET-1 conv
+det-03i 1 upos=DET                     -> DET-3 conv
 // Réparations bornées : préposition-adverbe qui régit (PRE-4), neutre adverbial sous l'adjectif (LA-3), adjectif verbal en amod laissé à l'annotateur (GER-2)
 pre-04a 1 upos=ADV                     -> PRE-1 conv
 foc-01d 1 lemme=tantus                 -> DET-1 conv

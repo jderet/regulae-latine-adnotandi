@@ -329,6 +329,13 @@ ut ut SCONJ 4 mark @FIX-3
 omnes omnis DET 5 nsubj
 laudarent laudo VERB 2 advcl Mood=Sub
 
+§ fix-03e FIX-3 LT-3
+# note = tunc cum : corrélatif de temps, advmod:tmod du prédicat principal, cum mark de sa proposition
+tunc tunc ADV 2 advmod:tmod @FIX-3:HDU @LT-3:D
+risit rideo VERB 0 root
+cum cum SCONJ 4 mark @FIX-3
+uenisti venio VERB 2 advcl
+
 § fix-03c FIX-3 LA-3
 # note = una cum : una ADV advmod du nom régi par cum
 una una ADV 3 advmod @FIX-3:HDU @LA-3:L

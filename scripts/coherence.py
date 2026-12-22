@@ -2179,6 +2179,79 @@ def famille_conv(ancienne, n):
     return total + rapport_liste("CONV, corrections de convertir.py contraires aux fiches", fautes, n)
 
 
+# ============================================================================================ LISTES
+# Accord des listes de mots : une fiche nomme un mot qu'une autre liste devrait contenir (PRE-4 et LA-5 divergeaient
+# ainsi sur clam). Z3 cherche les mots que deux fiches traitent autrement, ou qu'aucune ne tranche. Les listes lues
+# dans le texte des fiches sont ensuite soumises à verifier.py, mot par mot.
+ConfigLS, CLS = enum("ConfigLS", ["ADV_TUM_CUM", "ADV_TUNC_CUM", "ADV_STATIM_UT", "ADV_SIMUL_CUM", "ADV_ITA_UT",
+                                  "AC_ALITER", "AC_PERINDE", "AC_PROINDE", "AC_PARITER", "AC_SECUS",
+                                  "TOTUS", "TOT", "VNIVERSVS", "TOTIDEM"])
+UposLS, ULS = enum("UposLS", ["ADV", "SCONJ", "CCONJ", "DET", "ADJ", "NUM"])
+RelLS, RLS = enum("RelLS", ["advmod", "advmod_tmod", "mark", "cc", "det", "amod", "nummod"])
+
+
+def listes_entree():
+    return dict(config=Const("config_ls", ConfigLS))
+
+
+def listes_sortie(s=""):
+    return dict(upos=Const("upos_ls" + s, UposLS), rel=Const("rel_ls" + s, RelLS))
+
+
+def regles_listes(ancienne):
+    corrige = not ancienne
+
+    def r(nom, configs, up, rel):
+        return nom, lambda e, s: Implies(un(e["config"], CLS, configs), And(s["upos"] == ULS[up], s["rel"] == RLS[rel]))
+
+    temps = ["ADV_TUNC_CUM", "ADV_STATIM_UT", "ADV_SIMUL_CUM"]
+    # FIX-3 : « le corrélatif est advmod du prédicat principal » ; corrigé : advmod:tmod s'il est de temps (LT-3)
+    fix3 = [r("FIX-3", ["ADV_ITA_UT"] + ([] if corrige else temps), "ADV", "advmod")]
+    # CMP-1 : alius, aliter, idem, aeque, par, similis, contra ; ajoutés : perinde, proinde, pariter, secus
+    cmp1 = ["AC_ALITER"] + (["AC_PERINDE", "AC_PROINDE", "AC_PARITER", "AC_SECUS"] if corrige else [])
+    # DET-1 ; ajoutés : uniuersus, totidem, que LP-7 et LP-4 rangent avec totus et tot
+    det1 = ["TOTUS", "TOT"] + (["VNIVERSVS", "TOTIDEM"] if corrige else [])
+    return fix3 + [r("CIR-4", ["ADV_TUM_CUM"], "ADV", "advmod_tmod"), r("LT-3", ["ADV_TUM_CUM"] + temps, "ADV",
+                   "advmod_tmod"), r("CMP-1", cmp1, "SCONJ", "mark"), r("DET-1", det1, "DET", "det")]
+
+
+def liste_de_regle(fiche, regle):
+    """Formes en italique du texte d'une règle, telles que la fiche les écrit."""
+    import re
+    texte = (Path(__file__).resolve().parent.parent / "docs" / "phaenomena" / f"{fiche}.fr.md").read_text("utf-8")
+    bloc = re.search(rf"\*\*{regle}\.\*\*(.*?)(?=\n    \*\*[A-Z]+-\d+\.|\n\S)", texte, re.S).group(1)
+    return bloc
+
+
+def mots_listes():
+    """(règle, catégorie imposée, catégorie fautive, mots) : listes fermées que verifier.py contrôle."""
+    import re
+
+    def ital(t):
+        return [m for m in re.findall(r"\*([a-zē]+)\*", t)]
+    det1 = liste_de_regle("determinans", "DET-1").split("Ces lexèmes sont :")[1]
+    det1 = re.sub(r"\([^)]*\)", "", det1)               # « uter, utris » outre, plerique
+    det3 = re.sub(r"\([^)]*\)", "", liste_de_regle("determinans", "DET-3").split("La liste est fermée")[0])
+    return [("DET-1", "ADJ", "amod", ital(det1)),
+            ("DET-2", "NOUN", "nsubj", [x for x in ital(re.sub(r"\([^)]*\)", "", liste_de_regle("determinans", "DET-2"))) if x != "quicquam"]),
+            ("DET-3", "DET", "nsubj", ital(det3)),
+            ("PAR-2", "ADV", "advmod", ital(liste_de_regle("particulae", "PAR-2").split(", et *uero*")[0]))]
+
+
+def famille_listes(ancienne, n):
+    total = famille("LISTES", listes_entree, lambda e: BoolVal(True), regles_listes(ancienne), dict(upos=ULS, rel=RLS),
+                    listes_sortie, ["upos", "rel"], lambda v: str(v["config"]), n)
+    if ancienne:                                        # le vérificateur n'a pas d'ancienne version
+        return total
+    muets = []
+    for regle, upos, rel, mots in mots_listes():
+        for mot in mots:
+            phrase = [mot_c(1, mot, mot, upos, 2, rel), mot_c(2, "homo", "homo", "NOUN", 0, "root")]
+            if not any(i == 1 for r, i, _ in verifier.verifier(phrase) if r == regle):
+                muets.append(f"{regle} : {mot} {upos} {rel}")
+    return total + rapport_liste("LISTES, mots d'une liste que verifier.py ne contrôle pas", muets, n)
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -2517,7 +2590,8 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "sup": "supin ou nom verbal en -um / -u (SUP-2, SUP-3, SUP-5)",
             "cat": "une catégorie par lemme (GEN-8)",
             "verif": "phrases minimales soumises à verifier.py (DET-3, INT-2, VOC-1, OR-1, OR-2)",
-            "conv": "corrections de convertir.py sur des annotations presque conformes"}
+            "conv": "corrections de convertir.py sur des annotations presque conformes",
+            "listes": "accord des listes de mots d'une fiche à l'autre, et de verifier.py avec elles"}
 
 
 def main():
@@ -2530,14 +2604,14 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
                       "usus": famille_usus, "fix": famille_fix, "punct": famille_punct,
                       "pos": famille_pos, "foc": famille_foc, "sup": famille_sup,
                       "cat": famille_cat, "verif": famille_verif,
-                      "conv": famille_conv}[f](ancienne, n)
+                      "conv": famille_conv, "listes": famille_listes}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

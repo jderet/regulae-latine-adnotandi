@@ -194,12 +194,14 @@ cmp-03b	plus Caesar Gallis quam Pompeius Hispanis credebat
 cmp-04	luce clarior est
 cmp-05a	Marcus magis idoneus est quam Gaius
 cmp-05b	malo mori quam seruire
+cmp-05f	secus euenit ac putabam
 cmp-05c	idem sentio atque tu
 cmp-06a	multo maior est
 cmp-06b	paulo ante uenit
 cor-01	ut sementem feceris, ita metes
 cor-02	transit uelut umbra
 cor-03	ita fecit ut dixerat
+cor-03b	perinde euenit ac putabam
 cor-04	tam fortis erat quam Caesar
 cor-05	tam clerici quam laici uenerunt
 cor-06a	talis est qualis semper fuit
@@ -230,6 +232,7 @@ det-01c	nullus miles, nulla manus alia restabat
 det-01d	quidam homo omnem pecuniam amisit
 det-01e	uterque fugit cum toto exercitu
 det-01f	cuncti reliquos uicerunt
+det-01l	uniuersus populus totidem naues uidit
 det-01g	plerique fugerunt
 det-01h	cuique homini aliqua uirtus est
 det-02	ego nemini quicquam credo
@@ -241,6 +244,8 @@ det-03f	suum quisque defendit
 det-03b	quis homo uenit?
 det-03c	qui uir uenit?
 det-03d	qui uocat?
+det-03h	ecquis homo uenit?
+det-03i	ecquis uenit?
 det-03g	qui potui?
 det-04	unus homo uenit
 det-04b	uni tibi credo
@@ -462,6 +467,7 @@ fix-01c	uerbi gratia dico
 fix-02	de sub terra exiit
 fix-03a	res publica floret
 fix-03b	ita egit ut omnes laudarent
+fix-03e	tunc risit cum uenisti
 fix-03c	una cum amicis uenit
 fix-03d	sicut et nos ita faciunt
 fix-04	quod si uenerit, gaudebo

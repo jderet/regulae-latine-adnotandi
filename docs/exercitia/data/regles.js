@@ -358,7 +358,7 @@ EXERCITIA.regles = {
  },
  "CMP-1": {
   "f": "Comparaison : quam et ablatif de comparaison",
-  "t": "*quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *aliter*, *idem*, *aeque*, *par*, *similis*, *contra*."
+  "t": "*quam* qui introduit le second terme d'une comparaison est `SCONJ` `mark`. Il dépend du second terme de la comparaison. Il en va de même d'*atque* / *ac* après *alius*, *aliter*, *idem*, *aeque*, *par*, *similis*, *contra*, *perinde*, *proinde*, *pariter*, *secus*."
  },
  "CMP-2": {
   "f": "Comparaison : quam et ablatif de comparaison",
@@ -466,7 +466,7 @@ EXERCITIA.regles = {
  },
  "DET-1": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
-  "t": "Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. Seuls les mots de DET-3 font exception (*quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet*, *quiuis*) : les autres interrogatifs, relatifs et indéfinis de la liste (*uter*, *qualis*, *quantus*, *quot*, *quicumque*) suivent DET-1. Ces lexèmes sont :"
+  "t": "Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. Seuls les mots de DET-3 font exception (*quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet*, *quiuis*, *ecquis*, *numquis*) : les autres interrogatifs, relatifs et indéfinis de la liste (*uter*, *qualis*, *quantus*, *quot*, *quicumque*) suivent DET-1. Ces lexèmes sont :"
  },
  "DET-2": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
@@ -474,7 +474,7 @@ EXERCITIA.regles = {
  },
  "DET-3": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
-  "t": "L'interrogatif, le relatif et les indéfinis en *qu-* : *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* et *quiuis*. La liste est fermée. Le paradigme de ces mots oppose une forme autonome à une forme déterminative : *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*, *quiddam* / *quoddam*, *quidque* / *quodque*, *quidlibet* / *quodlibet*, *quiduis* / *quoduis*. On les annote ainsi :"
+  "t": "L'interrogatif, le relatif et les indéfinis en *qu-* : *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* et *quiuis*, ainsi que les interrogatifs indéfinis *ecquis* (*ecqui*) et *numquis* (INT-3), qui gardent leur lemme. La liste est fermée. Le paradigme de ces mots oppose une forme autonome à une forme déterminative : *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*, *quiddam* / *quoddam*, *quidque* / *quodque*, *quidlibet* / *quodlibet*, *quiduis* / *quoduis*. On les annote ainsi :"
  },
  "DET-4": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",

@@ -5,19 +5,19 @@
 ## Rule
 
 !!! abstract "Standard"
-    **DET-1.** For lexemes that can stand alone or go with a noun, the category depends on the lemma, not on the use: they are `DET` in both uses. Only the words of DET-3 are exceptions (*quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet*, *quiuis*): the other interrogatives, relatives and indefinites of the list (*uter*, *qualis*, *quantus*, *quot*, *quicumque*) follow DET-1. These lexemes are:
+    **DET-1.** For lexemes that can stand alone or go with a noun, the category depends on the lemma, not on the use: they are `DET` in both uses. Only the words of DET-3 are exceptions (*quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet*, *quiuis*, *ecquis*, *numquis*): the other interrogatives, relatives and indefinites of the list (*uter*, *qualis*, *quantus*, *quot*, *quicumque*) follow DET-1. These lexemes are:
 
     - demonstratives: *hic*, *iste*, *ille*;
     - *is*, *idem*, *ipse*;
     - pronominal adjectives: *alius*, *alter*, *uter* ("which of two"; *uter, utris* "wineskin" is a noun), *uterque*, *neuter*, *alteruter*, *uterlibet*, *utervis*, *ullus*, *nullus*, *solus*, *totus*, *ambo*;
     - indefinite: *quicumque*;
-    - quantifiers: *omnis*, *cunctus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerusque* (*plerique*), *nonnullus*;
-    - correlatives: *talis*, *tantus*, *qualis*, *quantus*, *tot*, *quot*;
+    - quantifiers: *omnis*, *cunctus*, *uniuersus*, *ceterus*, *reliquus*, *multus*, *paucus*, *plerusque* (*plerique*), *nonnullus*;
+    - correlatives: *talis*, *tantus*, *qualis*, *quantus*, *tot*, *totidem*, *quot*;
     - possessives: *meus*, *tuus*, *suus*, *noster*, *uester*.
 
     **DET-2.** Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *quisquam* / *quicquam* (its determiner is *ullus*), *nemo*, *nihil*.
 
-    **DET-3.** The interrogative, the relative and the *qu-* indefinites: *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* and *quiuis*. The list is closed. The paradigm of these words contrasts an independent form with a determiner form: *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*, *quiddam* / *quoddam*, *quidque* / *quodque*, *quidlibet* / *quodlibet*, *quiduis* / *quoduis*. They are annotated as follows:
+    **DET-3.** The interrogative, the relative and the *qu-* indefinites: *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* and *quiuis*, along with the interrogative indefinites *ecquis* (*ecqui*) and *numquis* ([INT-3](interrogatio.md#rule)), which keep their lemma. The list is closed. The paradigm of these words contrasts an independent form with a determiner form: *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*, *quiddam* / *quoddam*, *quidque* / *quodque*, *quidlibet* / *quodlibet*, *quiduis* / *quoduis*. They are annotated as follows:
 
     - **Lemma: one word, one lemma**, whatever the form. The interrogative pronoun and determiner are *quis* in all their uses: *quis uenit?*, *quid uis?*, *quis homo?*, *qui uir?*, *quod facinus?*, *quae mater?*, *qui uocat?*, *qui sunt fratres mei?*. The indefinite after *si*, *nisi*, *ne*, *num* is also *quis*: *si quis*, *si qua res*, *ne quis tumultus*. The indefinite "some, someone" is *aliquis* (*aliquid*, *aliqua res*, *aliquod tempus*), likewise *quispiam*. The relative is *qui* (*qui uenit*, *quae res*, *quo die*). *quidam*, *quisque*, *unusquisque*, *quilibet* and *quiuis* keep their lemma in both uses (*quiddam* ⇒ *quidam*, *quodque* ⇒ *quisque*).
     - **Category: by use.** The word is `DET` when it is attributive, that is, agreeing with a noun it determines within the same phrase (*quis homo?*, *qui uir?*, *aliqua res*, *quo die*, *quidam homo*, *quinto quoque sulco*). It is `PRON` standing alone (*quis uenit?*, *qui uocat?*, *aliquid*, *qui dixit*, *quiddam dixit*, *suum quisque*) or as a predicate, even when it agrees with the subject (*qui sunt fratres mei?*, *quae fuit mater tua?*). This is UD's convention for interrogative and relative words.
@@ -36,7 +36,7 @@
 
 **Grounds.**
 
-- Pinkster (I, § 3.8) contrasts personal pronouns, which can only stand alone, with the other pronouns. These "have in common the fact that they can be used both independently and as determiners", with the same forms apart from a few exceptions: *quis* / *qui*, *quid* / *quod*.
+- Pinkster (I, § 3.8) contrasts personal pronouns, which can only stand alone, with the other pronouns. These "have in common the fact that they can be used both independently and as determiners", with the same forms apart from a few exceptions: *quis* / *qui*, *quid* / *quod*. He treats *ecquis* and *numquis* as indefinite determiners or pronouns (§ 11.149), and likens *uniuersus*, along with *omnis* and *cunctus*, to *totus* in the sense "entire" (§ 11.34).
 - Possessives behave like adjectives (*ibid.*). UD classes them as `DET` when they determine a noun.
 - A fixed category per lemma is what CIRCSE (Seneca), Perseus, ITTB and LLCT do for *hic* and *ille*. It is the only option that gives a constant tag without interpretation.
 - Quantifiers (*omnis*, *multus*) are `DET` in every UD treebank except PROIEL.

@@ -28,7 +28,7 @@ This page gives the criterion and the closed list.
     **FIX-3.** Sequences with a part that inflects or can be modified are not `fixed`. They receive their ordinary analysis:
 
     - compound nouns (*res publica*, *rei publicae*, *ius iurandum*, *pater familias*, *senatus consultum*): `amod` or `nmod` ([NOM-1](nomen.md#rule));
-    - correlative + subordinator (*ita ut*, *ita quod*, *sic quod*, *eo quod*, *propterea quod*, *simul cum*, *tunc cum*, *statim ut*): the correlative is `advmod` of the main predicate and the subordinator is `mark` of its clause ([CIR-4](circumstantiales.md#rule), [COR-8](correlatiuae.md#rule));
+    - correlative + subordinator (*ita ut*, *ita quod*, *sic quod*, *eo quod*, *propterea quod*, *simul cum*, *tunc cum*, *statim ut*): the correlative is `advmod` of the main predicate, or `advmod:tmod` if it is an adverb of time (*simul*, *tunc*, *statim*: [LT-3](loca-tempora.md#rule)), and the subordinator is `mark` of its clause ([CIR-4](circumstantiales.md#rule), [COR-8](correlatiuae.md#rule));
     - preposition + pronoun + *quod* (*in eo quod*, *pro eo quod*, *in tantum quod*): *eo* (*tantum*) is `obl` and the clause is `acl` of *eo* ([CIR-5](circumstantiales.md#rule), [QQ-3](quod-quin.md#rule));
     - *usque ad*, *usque in*: [PRE-5](praepositiones.md#rule);
     - *una cum* "together with": *una* is `ADV` `advmod` of the noun governed by *cum*;

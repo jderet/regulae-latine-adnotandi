@@ -5,7 +5,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **CMP-1.** *quam* introducing the second term of a comparison is `SCONJ` `mark`. It depends on the second term of the comparison. So does *atque* / *ac* after *alius*, *aliter*, *idem*, *aeque*, *par*, *similis* and *contra*.
+    **CMP-1.** *quam* introducing the second term of a comparison is `SCONJ` `mark`. It depends on the second term of the comparison. So does *atque* / *ac* after *alius*, *aliter*, *idem*, *aeque*, *par*, *similis*, *contra*, *perinde*, *proinde*, *pariter* and *secus*.
 
     **CMP-2.** A verbless second term is `obl:cmp`, whether it is a nominal (noun, pronoun, substantivized adjective) or a prepositional phrase: *melior quam reditus*, *plus quam semel*. It keeps the case it would have in the clause, and its own dependents stay attached to it. There is no `orphan`.
 
@@ -18,7 +18,7 @@
     - the synthetic comparative (*melior*, *latius*);
     - with *magis*, *plus*, *minus* or *potius*, the word that this adverb modifies (*magis idoneus quam…*: the term goes under *idoneus*);
     - with *malo* or *praestat*, the verb itself;
-    - with *alius*, *aliter*, *idem*, *par*, *similis* or *contra* + *atque* / *quam*, the word that expresses identity or difference (*aliter ac putabam*, *idem sentio atque tu*).
+    - with *alius*, *aliter*, *idem*, *par*, *similis*, *contra*, *pariter* or *secus* + *atque* / *quam*, the word that expresses identity or difference (*aliter ac putabam*, *idem sentio atque tu*). After *perinde* and *proinde*, the second term depends on the main predicate ([COR-3](correlatiuae.md#rule)).
 
     *prius… quam* and *ante… quam* are not covered by CMP-5: they introduce a temporal clause, `advcl` of the main predicate, even when separated ([CIR-5](circumstantiales.md#rule)). Without a verb, the clause follows [CIR-6](circumstantiales.md#rule).
 

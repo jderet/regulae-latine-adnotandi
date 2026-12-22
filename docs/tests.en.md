@@ -25,14 +25,14 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 10 | 10 |
 | [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 11 | 13 |
 | [Agent complement](#agent-complement) | 5 | 13 | 15 |
-| [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 18 | 29 |
+| [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 20 | 33 |
 | [Object complement](#object-complement) | 7 | 16 | 25 |
-| [Place and time](#place-and-time) | 7 | 30 | 33 |
+| [Place and time](#place-and-time) | 7 | 31 | 34 |
 | [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 19 | 22 |
-| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 32 | 47 |
+| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 35 | 51 |
 | [Reported speech](#reported-speech) | 7 | 17 | 24 |
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
-| [Questions](#questions) | 10 | 31 | 48 |
+| [Questions](#questions) | 10 | 33 | 50 |
 | [Negation](#negation) | 10 | 33 | 46 |
 | [Particles and connectives](#particles-and-connectives) | 7 | 21 | 32 |
 | [Prepositions](#prepositions) | 8 | 31 | 39 |
@@ -43,9 +43,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 23 | 30 |
 | [The double accusative](#the-double-accusative) | 9 | 16 | 26 |
 | [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 15 | 21 |
-| [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 18 | 40 |
+| [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 19 | 42 |
 | [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 29 | 41 |
-| [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 17 | 30 |
+| [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 18 | 32 |
 | [The supine](#the-supine) | 5 | 9 | 17 |
 | [Focus adverbs](#focus-adverbs) | 5 | 17 | 32 |
 | [Lemmas and morphological features](#lemmas-and-morphological-features) | 9 | 27 | 35 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **794** | **1543** |
+| **Total** | **395** | **800** | **1558** |
 
-Sentences count the 789 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 795 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -1629,9 +1629,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cmp-02a` *hic est melior quam ille*
     - *quam* : head *ille*, `mark`, `SCONJ`
     - *second terme nominal sans verbe : obl:cmp, quam mark du terme*
+- `cmp-05f` *secus euenit ac putabam*
+    - *ac* : head *putabam*, `mark`, `SCONJ`, lemma *atque*
+    - *secus ac : le second terme se rattache à secus*
 - `cmp-05c` *idem sentio atque tu*
     - *atque* : head *tu*, `mark`, `SCONJ`, lemma *atque*
     - *idem… atque : le second terme dépend de idem, obl:cmp*
+- `cor-03b` *perinde euenit ac putabam*
+    - *ac* : head *putabam*, `mark`, `SCONJ`, lemma *atque*
+    - *perinde ac : ac SCONJ mark, la subordonnée dépend du prédicat, non de perinde*
 
 #### CMP-2
 
@@ -1701,9 +1707,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cmp-05b` *malo mori quam seruire*
     - *seruire* : head *malo*, `advcl:cmp`
     - *avec malo : le terme se rattache au verbe lui-même*
+- `cmp-05f` *secus euenit ac putabam*
+    - *putabam* : head *secus*
+    - *secus ac : le second terme se rattache à secus*
 - `cmp-05c` *idem sentio atque tu*
     - *tu* : head *idem*, `obl:cmp`
     - *idem… atque : le second terme dépend de idem, obl:cmp*
+- `cor-03b` *perinde euenit ac putabam*
+    - *putabam* : head *euenit*
+    - *perinde ac : ac SCONJ mark, la subordonnée dépend du prédicat, non de perinde*
 - `cir-05b` *prius abiit quam uenimus*
     - *uenimus* : head *abiit*, `advcl`
     - *prius… quam séparés : prius advmod:tmod du prédicat principal, quam mark de la subordonnée*
@@ -1903,6 +1915,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cir-05b` *prius abiit quam uenimus*
     - *prius* : head *abiit*, `advmod:tmod`
     - *prius… quam séparés : prius advmod:tmod du prédicat principal, quam mark de la subordonnée*
+- `fix-03e` *tunc risit cum uenisti*
+    - *tunc* : `advmod:tmod`
+    - *tunc cum : corrélatif de temps, advmod:tmod du prédicat principal, cum mark de sa proposition*
 - `cor-07b` *quanto diutius manet, tanto magis timet*
     - *diutius* : head *manet*, `advmod:tmod`
     - *quanto… tanto : quanto obl de sa proposition advcl:cmp, tanto obl du comparatif*
@@ -2101,6 +2116,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-01f` *cuncti reliquos uicerunt*
     - *cuncti* : `DET`
     - *reliquos* : `DET`
+- `det-01l` *uniuersus populus totidem naues uidit*
+    - *uniuersus* : `DET`
+    - *totidem* : `DET`
+    - *uniuersus et totidem : DET, comme totus et tot*
 - `det-01g` *plerique fugerunt*
     - *plerique* : `DET`
     - *plerique : DET (DET-1), lemme plerusque (LJ-1, SUB-3)*
@@ -2129,7 +2148,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### DET-3
 
-[DET-3](phaenomena/determinans.md#rule): The interrogative, the relative and the *qu-* indefinites: *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* and *quiuis*.
+[DET-3](phaenomena/determinans.md#rule): The interrogative, the relative and the *qu-* indefinites: *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* and *quiuis*, along with the interrogative indefinites *ecquis* (*ecqui*) and *numquis* ([INT-3](phaenomena/interrogatio.md#rule)), which keep their lemma.
 
 - `abs-05` *quibus rebus cognitis Caesar profectus est*
     - *quibus* : head *rebus*, `det`, `DET`
@@ -2168,6 +2187,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-03d` *qui uocat?*
     - *qui* : head *uocat*, `nsubj`, `PRON`, lemma *quis*
     - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
+- `det-03h` *ecquis homo uenit?*
+    - *ecquis* : head *homo*, `det`, `DET`, lemma *ecquis*
+    - *ecquis épithète d'un nom : DET det, lemme ecquis*
+- `det-03i` *ecquis uenit?*
+    - *ecquis* : head *uenit*, `nsubj`, `PRON`, lemma *ecquis*
+    - *ecquis employé seul : PRON*
 - `det-03g` *qui potui?*
     - *qui* : `ADV`, lemma *qui*, features `PronType=Int`
     - *qui adverbe « comment », interrogatif : ADV, lemme qui (homonyme 2), non quis*
@@ -2491,6 +2516,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [INT-3](phaenomena/interrogatio.md#rule): The question particles *num*, *nonne*, *numquid*, *ecquid*, *utrum* and *an* are `PART`.
 
+- `det-03h` *ecquis homo uenit?*
+    - *ecquis* : `DET`
+    - *ecquis épithète d'un nom : DET det, lemme ecquis*
+- `det-03i` *ecquis uenit?*
+    - *ecquis* : `PRON`
+    - *ecquis employé seul : PRON*
 - `int-03` *num dubitas?*
     - *num* : head *dubitas*, `discourse`, `PART`
     - *num, nonne : PART discourse dans une question directe*
@@ -2964,7 +2995,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### PRE-4
 
-[PRE-4](phaenomena/praepositiones.md#rule): The same word can be a preposition or an adverb: *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*.
+[PRE-4](phaenomena/praepositiones.md#rule): The same word can be a preposition or an adverb: *ante*, *post*, *contra*, *circa*, *circum*, *prope*, *iuxta*, *supra*, *infra*, *intra*, *extra*, *ultra*, *citra*, *coram*, *pone*, *subter*, *super*, *propter*, *praeter*, *secundum*, *usque*, *clam*, *palam*.
 
 - `cmp-06b` *paulo ante uenit*
     - *ante* : head *uenit*, `advmod:tmod`, `ADV`
@@ -3803,6 +3834,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *ita* : head *fecit*, `advmod`
     - *dixerat* : head *fecit*, `advcl:cmp`
     - *ita… ut comparatif : la subordonnée dépend du prédicat, non de ita*
+- `cor-03b` *perinde euenit ac putabam*
+    - *perinde* : head *euenit*, `advmod`
+    - *putabam* : head *euenit*
+    - *perinde ac : ac SCONJ mark, la subordonnée dépend du prédicat, non de perinde*
 
 #### COR-4
 
@@ -4114,6 +4149,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *ita* : head *egit*, `advmod`
     - *ut* : head *omnes*, `mark`
     - *ita ut : ita advmod du prédicat principal, ut mark de sa proposition*
+- `fix-03e` *tunc risit cum uenisti*
+    - *tunc* : head *risit*, `advmod:tmod`, `ADV`
+    - *cum* : head *uenisti*, `mark`
+    - *tunc cum : corrélatif de temps, advmod:tmod du prédicat principal, cum mark de sa proposition*
 - `fix-03c` *una cum amicis uenit*
     - *una* : head *amicis*, `advmod`, `ADV`
     - *una cum : una ADV advmod du nom régi par cum*
@@ -6264,6 +6303,9 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `cmp-02a` *hic est melior quam ille* | 4 *quam* | upos SCONJ → CCONJ | CO-2 | ✓ |
 | `cir-04` *cum uenerit, tum loquar* | 1 *cum* | upos SCONJ → CCONJ | CO-2 | ✓ |
 | `cir-04` *cum uenerit, tum loquar* | 4 *tum* | upos ADV → CCONJ | FOC-2 | ✓ |
+| `det-01l` *uniuersus populus totidem naues uidit* | 1 *uniuersus* | upos DET → ADJ | DET-1 | ✓ |
+| `det-01l` *uniuersus populus totidem naues uidit* | 3 *totidem* | upos DET → NUM | DET-1 | ✓ |
+| `det-03i` *ecquis uenit?* | 1 *ecquis* | upos PRON → DET | DET-3 | ✓ |
 | `pre-04a` *ante lucem surrexit* | 1 *ante* | upos ADP → ADV | PRE-1 | ✓ |
 | `foc-01d` *tantum ualet* | 1 *tantum* | lemme tantum → tantus | DET-1 | ✓ |
 | `pre-04f` *clam patrem abiit* | 1 *clam* | upos ADP → ADV | PRE-1 | ✓ |
