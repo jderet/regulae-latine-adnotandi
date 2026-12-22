@@ -13,7 +13,7 @@ Les treebanks emploient ces relations très inégalement :
 !!! abstract "Norme"
     **EX-1.** Un thème, c'est-à-dire un groupe nominal placé en tête, sans fonction marquée dans la proposition qui suit et souvent repris par un pronom (*cancer ater, is olet* ; nominatif suspendu), est `dislocated` du prédicat de cette proposition, sans sous-type. Le pronom de reprise garde sa fonction (*is* `nsubj`).
 
-    **EX-2.** Un constituant en tête qui porte une préposition ou un cas de complément (*de forma*, *quod ad me attinet*, *ceterum de…*) n'est pas un thème : il est `obl` (ou `advcl`) du prédicat principal.
+    **EX-2.** Un constituant en tête qui porte une préposition ou un cas de complément (*de forma*, *ceterum de…*) n'est pas un thème : il est `obl` du prédicat principal. Une proposition en *quod ad… attinet* ou *pertinet* n'est pas non plus `dislocated` : c'est une relative, `advcl:relcl` du prédicat principal ([QQ-4](quod-quin.md#regle)).
 
     **EX-3.** Une relative antéposée reprise par un mot de la principale n'est pas `dislocated` :
 

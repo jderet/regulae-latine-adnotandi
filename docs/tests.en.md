@@ -14,12 +14,12 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Ablative absolute](#ablative-absolute) | 5 | 13 | 25 |
 | [Accusative and infinitive](#accusative-and-infinitive) | 5 | 19 | 33 |
 | [Gerund and gerundive](#gerund-and-gerundive) | 6 | 15 | 33 |
-| [Coordination with *-que*](#coordination-with-que) | 10 | 27 | 49 |
+| [Coordination with *-que*](#coordination-with-que) | 10 | 28 | 50 |
 | [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
 | [Verb ellipsis](#verb-ellipsis) | 5 | 13 | 24 |
 | [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 7 | 26 | 26 |
 | [Participles](#participles) | 5 | 11 | 16 |
-| [Relative clauses](#relative-clauses) | 5 | 20 | 31 |
+| [Relative clauses](#relative-clauses) | 5 | 21 | 33 |
 | [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 4 | 14 | 19 |
 | [Predicative adjectives](#predicative-adjectives) | 3 | 11 | 11 |
 | [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 10 | 10 |
@@ -34,7 +34,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
 | [Questions](#questions) | 10 | 34 | 51 |
 | [Negation](#negation) | 10 | 33 | 46 |
-| [Particles and connectives](#particles-and-connectives) | 7 | 22 | 33 |
+| [Particles and connectives](#particles-and-connectives) | 7 | 23 | 35 |
 | [Prepositions](#prepositions) | 8 | 31 | 39 |
 | [The noun phrase](#the-noun-phrase) | 8 | 24 | 29 |
 | [Vocatives and interjections](#vocatives-and-interjections) | 6 | 16 | 21 |
@@ -42,12 +42,12 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 25 | 32 |
 | [The double accusative](#the-double-accusative) | 9 | 18 | 28 |
-| [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 19 | 25 |
+| [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 20 | 27 |
 | [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 19 | 42 |
 | [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 29 | 41 |
 | [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 18 | 32 |
 | [The supine](#the-supine) | 5 | 9 | 17 |
-| [Focus adverbs](#focus-adverbs) | 5 | 17 | 32 |
+| [Focus adverbs](#focus-adverbs) | 5 | 18 | 33 |
 | [Lemmas and morphological features](#lemmas-and-morphological-features) | 9 | 27 | 35 |
 | [Noun and adjective complement clauses](#noun-and-adjective-complement-clauses) | 5 | 12 | 14 |
 | [Wishes, injunctions and the middle voice](#wishes-injunctions-and-the-middle-voice) | 7 | 16 | 20 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **396** | **819** | **1597** |
+| **Total** | **396** | **821** | **1605** |
 
-Sentences count the 814 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 816 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -863,6 +863,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `co-05c` *nolo uictimas; agninis extis placari uolo*
     - *uolo* : head *nolo*, `conj`
     - *asyndète adversative : on rétablirait sed, un coordonnant : conj (Pinkster § 24.47, ex. f)*
+- `rel-04b` *Caesar uenit; quem uidi.*
+    - *uidi* : head *uenit*, `conj`
+    - *relatif de liaison après un point-virgule : la phrase continue, conj (qui = et is ; II, § 18.28)*
 
 #### CO-6
 
@@ -1350,6 +1353,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *quem* : head *uidisset*, `obj`
     - *fugit* : root
     - *relatif de liaison en tête de phrase : sa proposition est la racine, il garde sa fonction*
+- `rel-04b` *Caesar uenit; quem uidi.*
+    - *quem* : head *uidi*, `obj`
+    - *uidi* : head *uenit*, `conj`
+    - *relatif de liaison après un point-virgule : la phrase continue, conj (qui = et is ; II, § 18.28)*
 
 #### REL-5
 
@@ -3002,7 +3009,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### PAR-6
 
-[PAR-6](phaenomena/particulae.md#rule): When a sentence has several particles (*sed tamen*, *at enim*, *et quidem*, *nam et*), each gets its own analysis, and all depend on the same predicate.
+[PAR-6](phaenomena/particulae.md#rule): When a sentence has several particles (*sed tamen*, *at enim*, *et quidem*), each gets its own analysis, and all depend on the same predicate.
 
 - `par-06` *sed tamen uenit*
     - *sed* : head *uenit*, `cc`
@@ -3012,6 +3019,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *at* : head *uenit*
     - *enim* : head *uenit*
     - *at enim : chaque particule dépend du prédicat, non l'une de l'autre*
+- `par-06c` *nam et Caesar uenit*
+    - *nam* : head *uenit*, `discourse`
+    - *et* : head *Caesar*, `advmod:emph`
+    - *nam et : et « aussi », emphase du mot qui suit, non particule de liaison (II, § 22.21)*
 
 #### PAR-7
 
@@ -3870,6 +3881,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `qq-04b` *quod scribis, mihi mens integra est*
     - *scribis* : head *integra*, `advcl`
     - *quod de relation en tête de phrase : la principale est complète, advcl (d'après Cic. Att. 3.13.2, Pinkster I, § 10.78)*
+- `ex-02b` *quod ad me attinet, consentio*
+    - *quod* : `nsubj`, `PRON`, lemma *qui*
+    - *attinet* : head *consentio*, `advcl:relcl`
+    - *quod ad me attinet : quod relatif, nsubj d'attinet ; relative autonome, non dislocated (II, § 16.38)*
 
 #### QQ-5
 
@@ -4060,14 +4075,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### EX-2
 
-[EX-2](phaenomena/extra.md#rule): A fronted constituent that carries a preposition or a case marking it as a complement (*de forma*, *quod ad me attinet*, *ceterum de…*) is not a theme.
+[EX-2](phaenomena/extra.md#rule): A fronted constituent that carries a preposition or a case marking it as a complement (*de forma*, *ceterum de…*) is not a theme.
 
 - `ex-02` *de forma, nihil dico*
     - *forma* : head *dico*, `obl`
     - *constituant en tête avec préposition : obl, pas un thème*
 - `ex-02b` *quod ad me attinet, consentio*
-    - *attinet* : head *consentio*, `advcl`
-    - *quod ad me attinet en tête : advcl, non dislocated*
+    - *attinet* : head *consentio*, `advcl:relcl`
+    - *quod ad me attinet : quod relatif, nsubj d'attinet ; relative autonome, non dislocated (II, § 16.38)*
 
 #### EX-3
 
@@ -4405,6 +4420,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `foc-02` *ego quoque uenio*
     - *quoque* : head *ego*, `advmod:emph`, `PART`
     - *quoque PART, suit sa portée*
+- `par-06c` *nam et Caesar uenit*
+    - *et* : `ADV`
+    - *nam et : et « aussi », emphase du mot qui suit, non particule de liaison (II, § 22.21)*
 
 #### FOC-3
 

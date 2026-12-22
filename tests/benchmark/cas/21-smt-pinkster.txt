@@ -102,3 +102,19 @@ publica publicus ADJ 1 amod @SEG-7:SL
 mihi ego PRON 4 obl:arg @OBQ-2
 traditur trado VERB 0 root Voice=Pass
 sustinenda sustineo VERB 4 advcl:pred VerbForm=Gdv|Case=Nom @GER-6
+
+§ rel-04b REL-4 EX-7 CO-5
+# note = relatif de liaison après un point-virgule : la phrase continue, conj (qui = et is ; II, § 18.28)
+Caesar Caesar PROPN 2 nsubj
+uenit venio VERB 0 root
+; ; PUNCT 5 punct
+quem qui PRON 5 obj @REL-4
+uidi video VERB 2 conj @REL-4 @CO-5
+. . PUNCT 2 punct
+
+§ par-06c PAR-6 FOC-1 FOC-2
+# note = nam et : et « aussi », emphase du mot qui suit, non particule de liaison (II, § 22.21)
+nam nam PART 4 discourse @PAR-6
+et et ADV 3 advmod:emph @PAR-6 @FOC-2:U
+Caesar Caesar PROPN 4 nsubj
+uenit venio VERB 0 root

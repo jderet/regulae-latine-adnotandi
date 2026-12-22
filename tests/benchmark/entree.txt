@@ -812,3 +812,5 @@ ger-04d	agris colendis praeest
 ger-06a	libros legendos misit
 ger-06b	uirum laudandum uidi
 ger-06c	res publica mihi traditur sustinenda
+rel-04b	Caesar uenit; quem uidi.
+par-06c	nam et Caesar uenit

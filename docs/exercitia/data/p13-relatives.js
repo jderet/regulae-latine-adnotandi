@@ -41,7 +41,7 @@ EXERCITIA.part({
     },
     {
       titre: 'Relatif de liaison et interrogative indirecte',
-      lecon: `- **Relatif de liaison** : il commence une phrase de l'édition (après un point, un point-virgule). Sa proposition est la **racine** de la phrase, et le relatif garde sa fonction (REL-4). Après une virgule, c'est une relative ordinaire.
+      lecon: `- **Relatif de liaison** : il commence une phrase de l'édition (après un point). Sa proposition est la **racine** de la phrase, et le relatif garde sa fonction (REL-4). Après un point-virgule, la phrase continue : la proposition est \`conj\` (ou \`parataxis\`) de la principale qui précède. Après une virgule, c'est une relative ordinaire.
 - **Interrogative indirecte** (*nescio quid dicas*) : \`ccomp\` (ou \`csubj\`), **pas une relative**, donc pas de \`:relcl\` (REL-5). Indices : subjonctif après un verbe de question, de savoir ou de dire ; formes propres à l'interrogatif (*quis*, *quid*, *uter*).`,
       ex: [
         { s: 'quem qui PRON 3 obj; Caesar Caesar PROPN 3 nsubj; laudauit laudo VERB 0 root', fr: '(Phrase précédente.) Celui-ci, César le loua.', ask: [['head', 3], ['rel', 1, ['nsubj', 'det', 'mark']]], n: { 3: 'Relatif de liaison en début de phrase : sa proposition est la racine (REL-4).', 1: 'Le relatif garde sa fonction : `obj` (REL-4).' }, r: 'REL-4' },

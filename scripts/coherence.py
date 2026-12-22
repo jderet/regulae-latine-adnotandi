@@ -3139,6 +3139,67 @@ def regles_gdv(ancienne):
             ("FIX-3", r_fix3), ("COP-1", r_cop1)] + ([] if ancienne else [("GER-6", r_ger6)])
 
 
+# ============================================================================================ LIA
+# Relatif de liaison selon la ponctuation, quod ad me attinet, nam et : d'après Pinkster (II, § 16.38, 18.28, 22.21).
+CtxL_N, CL_N = enum("CtxL_N", ["QUEM_APRES_POINT", "QUEM_APRES_POINT_VIRGULE_ET_IS", "QUEM_APRES_POINT_VIRGULE_IS_ENIM",
+                               "QUEM_APRES_VIRGULE", "QUOD_AD_ME_ATTINET", "QUAE_AD_ME_ATTINENT", "QUOD_SCRIBIS",
+                               "ET_DANS_NAM_ET", "TAMEN_DANS_SED_TAMEN"])
+AnL_N, AL_N = enum("AnL_N", ["racine", "conj", "parataxis", "acl_relcl", "advcl", "advcl_relcl",
+                             "depend_du_predicat", "depend_du_mot_suivant"])
+
+
+def lia_entree():
+    return dict(ctx=Const("ctx_l", CtxL_N))
+
+
+def lia_sortie(s=""):
+    return dict(analyse=Const("analyse_l" + s, AnL_N))
+
+
+def regles_lia(ancienne):
+    def c(e, *cs):
+        return un(e["ctx"], CL_N, cs)
+
+    def a(s, *xs):
+        return un(s["analyse"], AL_N, xs)
+
+    pv = ["QUEM_APRES_POINT_VIRGULE_ET_IS", "QUEM_APRES_POINT_VIRGULE_IS_ENIM"]
+
+    def r_rel4(e, s):      # « après un point ou un point-virgule » : racine ; depuis le 22 décembre, après un point
+        return Implies(c(e, "QUEM_APRES_POINT", *(pv if ancienne else [])), a(s, "racine"))
+
+    def r_rel1(e, s):
+        return Implies(c(e, "QUEM_APRES_VIRGULE"), a(s, "acl_relcl"))
+
+    def r_ex7(e, s):       # EX-7 : une seule racine, le point-virgule ne coupe pas la phrase
+        return Implies(c(e, *pv), Not(a(s, "racine")))
+
+    def r_co5(e, s):       # CO-5 : conj, ou parataxis si le lien se rendrait par enim
+        return And(Implies(c(e, pv[0]), a(s, "conj")), Implies(c(e, pv[1]), a(s, "parataxis")))
+
+    def r_ex2(e, s):       # EX-2 : « obl (ou advcl) »
+        return Implies(c(e, "QUOD_AD_ME_ATTINET"), a(s, "advcl") if ancienne else a(s, "advcl_relcl"))
+
+    def r_rel2(e, s):      # REL-2 : relative autonome circonstant (quae ad... attinent)
+        return Implies(c(e, "QUAE_AD_ME_ATTINENT"), a(s, "advcl_relcl"))
+
+    def r_pinkster(e, s):  # II, § 16.38 : quod attinet et quae attinent sont le même mot, au singulier et au pluriel
+        return Implies(c(e, "QUOD_AD_ME_ATTINET"), a(s, "advcl_relcl"))
+
+    def r_qq4(e, s):
+        return Implies(c(e, "QUOD_SCRIBIS"), a(s, "advcl"))
+
+    def r_par6(e, s):      # « dépendent toutes du même prédicat », nam et compris
+        return Implies(c(e, "TAMEN_DANS_SED_TAMEN", *(["ET_DANS_NAM_ET"] if ancienne else [])),
+                       a(s, "depend_du_predicat"))
+
+    def r_foc(e, s):       # FOC-1, FOC-2, FIX-3 : et « aussi » dépend du mot qui est sa portée
+        return Implies(c(e, "ET_DANS_NAM_ET"), a(s, "depend_du_mot_suivant"))
+
+    return [("REL-4", r_rel4), ("REL-1", r_rel1), ("EX-7", r_ex7), ("CO-5", r_co5), ("EX-2", r_ex2), ("REL-2", r_rel2),
+            ("Pinkster II § 16.38", r_pinkster), ("QQ-4", r_qq4), ("PAR-6", r_par6), ("FOC-1", r_foc)]
+
+
 # familles du 22 décembre 2026 : nom, entrée, domaine, règles, sorties, clés non déterminées à signaler
 def famille_simple(nom, entree, domaine, regles, sorte, sortie, cle):
     def f(ancienne, n):
@@ -3153,6 +3214,7 @@ famille_reg = famille_simple("REG", reg_entree, reg_domaine, regles_reg, RG_N, r
 famille_met = famille_simple("MET", met_entree, lambda e: BoolVal(True), regles_met, RT_N, met_sortie, "rel")
 famille_qui = famille_simple("QUIN", qui_entree, lambda e: BoolVal(True), regles_qui, RQ_N, qui_sortie, "rel")
 famille_gdv = famille_simple("GDV", gdv_entree, lambda e: BoolVal(True), regles_gdv, KV_N, gdv_sortie, "analyse")
+famille_lia = famille_simple("LIA", lia_entree, lambda e: BoolVal(True), regles_lia, AL_N, lia_sortie, "analyse")
 famille_jux = famille_simple("JUX", jux_entree, jux_domaine, regles_jux, RJ_N, jux_sortie, "rel")
 
 
@@ -3185,6 +3247,7 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "quin": "quin après une principale niée (QQ-5, IMP-1)",
             "jux": "termes juxtaposés ou coordonnés (CO-1/2/5/7/8, NOM-3, PAR-5, EX-4, VOC-2)",
             "gdv": "adjectif verbal accordé : dominant, épithète, prédicatif, argument (GER-2/4/6, FIX-3, PRD-1)",
+            "lia": "relatif de liaison, quod attinet, nam et (REL-4, EX-2/7, CO-5, QQ-4, PAR-6, FOC-1)",
             "exemples": "phrases analysées de l'or et des exercices contre les listes et les règles"}
 
 
@@ -3198,7 +3261,7 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples", "mes", "rc", "reg", "met", "quin", "jux", "gdv"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples", "mes", "rc", "reg", "met", "quin", "jux", "gdv", "lia"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
@@ -3207,7 +3270,8 @@ def main():
                       "cat": famille_cat, "verif": famille_verif,
                       "conv": famille_conv, "listes": famille_listes, "or": famille_or, "exemples": famille_exemples,
                       "mes": famille_mes, "rc": famille_rc, "reg": famille_reg, "met": famille_met,
-                      "quin": famille_qui, "jux": famille_jux, "gdv": famille_gdv}[f](ancienne, n)
+                      "quin": famille_qui, "jux": famille_jux, "gdv": famille_gdv,
+                      "lia": famille_lia}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

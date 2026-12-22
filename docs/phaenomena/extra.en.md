@@ -13,7 +13,7 @@ The treebanks use these relations very unevenly:
 !!! abstract "Standard"
     **EX-1.** A theme is a noun phrase placed first, with no marked function in the clause that follows and often resumed by a pronoun (*cancer ater, is olet*; hanging nominative). It is `dislocated` of the predicate of that clause, with no subtype. The resumptive pronoun keeps its function (*is* `nsubj`).
 
-    **EX-2.** A fronted constituent that carries a preposition or a case marking it as a complement (*de forma*, *quod ad me attinet*, *ceterum de…*) is not a theme. It is `obl` (or `advcl`) of the main predicate.
+    **EX-2.** A fronted constituent that carries a preposition or a case marking it as a complement (*de forma*, *ceterum de…*) is not a theme. It is `obl` of the main predicate. A clause in *quod ad… attinet* or *pertinet* is not `dislocated` either: it is a relative clause, `advcl:relcl` of the main predicate ([QQ-4](quod-quin.md#rule)).
 
     **EX-3.** A preposed relative clause resumed by a word in the main clause is not `dislocated`:
 

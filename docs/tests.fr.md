@@ -12,12 +12,12 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Ablatif absolu](#ablatif-absolu) | 5 | 13 | 25 |
 | [Proposition infinitive](#proposition-infinitive) | 5 | 19 | 33 |
 | [Gérondif et adjectif verbal](#gerondif-et-adjectif-verbal) | 6 | 15 | 33 |
-| [Coordination par *-que*](#coordination-par-que) | 10 | 27 | 49 |
+| [Coordination par *-que*](#coordination-par-que) | 10 | 28 | 50 |
 | [Proposition sans verbe](#proposition-sans-verbe) | 3 | 8 | 13 |
 | [Ellipse du verbe](#ellipse-du-verbe) | 5 | 13 | 24 |
 | [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 7 | 26 | 26 |
 | [Participe](#participe) | 5 | 11 | 16 |
-| [Proposition relative](#proposition-relative) | 5 | 20 | 31 |
+| [Proposition relative](#proposition-relative) | 5 | 21 | 33 |
 | [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 4 | 14 | 19 |
 | [Adjectif prédicatif](#adjectif-predicatif) | 3 | 11 | 11 |
 | [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 10 | 10 |
@@ -32,7 +32,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
 | [Interrogation](#interrogation) | 10 | 34 | 51 |
 | [Négation](#negation) | 10 | 33 | 46 |
-| [Particules et connecteurs](#particules-et-connecteurs) | 7 | 22 | 33 |
+| [Particules et connecteurs](#particules-et-connecteurs) | 7 | 23 | 35 |
 | [Prépositions](#prepositions) | 8 | 31 | 39 |
 | [Groupe nominal](#groupe-nominal) | 8 | 24 | 29 |
 | [Vocatif et interjections](#vocatif-et-interjections) | 6 | 16 | 21 |
@@ -40,12 +40,12 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 15 | 25 |
 | [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 25 | 32 |
 | [Double accusatif](#double-accusatif) | 9 | 18 | 28 |
-| [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 19 | 25 |
+| [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 20 | 27 |
 | [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 19 | 42 |
 | [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 29 | 41 |
 | [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 18 | 32 |
 | [Supin](#supin) | 5 | 9 | 17 |
-| [Adverbes focalisants](#adverbes-focalisants) | 5 | 17 | 32 |
+| [Adverbes focalisants](#adverbes-focalisants) | 5 | 18 | 33 |
 | [Lemmes et traits morphologiques](#lemmes-et-traits-morphologiques) | 9 | 27 | 35 |
 | [Propositions compléments de nom et d'adjectif](#propositions-complements-de-nom-et-dadjectif) | 5 | 12 | 14 |
 | [Souhaits, injonctions et voix moyenne](#souhaits-injonctions-et-voix-moyenne) | 7 | 16 | 20 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **396** | **819** | **1597** |
+| **Total** | **396** | **821** | **1605** |
 
-Les phrases comptent les 814 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 816 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -861,6 +861,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `co-05c` *nolo uictimas; agninis extis placari uolo*
     - *uolo* : tête *nolo*, `conj`
     - *asyndète adversative : on rétablirait sed, un coordonnant : conj (Pinkster § 24.47, ex. f)*
+- `rel-04b` *Caesar uenit; quem uidi.*
+    - *uidi* : tête *uenit*, `conj`
+    - *relatif de liaison après un point-virgule : la phrase continue, conj (qui = et is ; II, § 18.28)*
 
 #### CO-6
 
@@ -1348,6 +1351,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *quem* : tête *uidisset*, `obj`
     - *fugit* : racine
     - *relatif de liaison en tête de phrase : sa proposition est la racine, il garde sa fonction*
+- `rel-04b` *Caesar uenit; quem uidi.*
+    - *quem* : tête *uidi*, `obj`
+    - *uidi* : tête *uenit*, `conj`
+    - *relatif de liaison après un point-virgule : la phrase continue, conj (qui = et is ; II, § 18.28)*
 
 #### REL-5
 
@@ -3000,7 +3007,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### PAR-6
 
-[PAR-6](phaenomena/particulae.md#regle) : Plusieurs particules dans une même phrase (*sed tamen*, *at enim*, *et quidem*, *nam et*) reçoivent chacune leur analyse et dépendent toutes du même prédicat.
+[PAR-6](phaenomena/particulae.md#regle) : Plusieurs particules dans une même phrase (*sed tamen*, *at enim*, *et quidem*) reçoivent chacune leur analyse et dépendent toutes du même prédicat.
 
 - `par-06` *sed tamen uenit*
     - *sed* : tête *uenit*, `cc`
@@ -3010,6 +3017,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *at* : tête *uenit*
     - *enim* : tête *uenit*
     - *at enim : chaque particule dépend du prédicat, non l'une de l'autre*
+- `par-06c` *nam et Caesar uenit*
+    - *nam* : tête *uenit*, `discourse`
+    - *et* : tête *Caesar*, `advmod:emph`
+    - *nam et : et « aussi », emphase du mot qui suit, non particule de liaison (II, § 22.21)*
 
 #### PAR-7
 
@@ -3868,6 +3879,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `qq-04b` *quod scribis, mihi mens integra est*
     - *scribis* : tête *integra*, `advcl`
     - *quod de relation en tête de phrase : la principale est complète, advcl (d'après Cic. Att. 3.13.2, Pinkster I, § 10.78)*
+- `ex-02b` *quod ad me attinet, consentio*
+    - *quod* : `nsubj`, `PRON`, lemme *qui*
+    - *attinet* : tête *consentio*, `advcl:relcl`
+    - *quod ad me attinet : quod relatif, nsubj d'attinet ; relative autonome, non dislocated (II, § 16.38)*
 
 #### QQ-5
 
@@ -4058,14 +4073,14 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### EX-2
 
-[EX-2](phaenomena/extra.md#regle) : Un constituant en tête qui porte une préposition ou un cas de complément (*de forma*, *quod ad me attinet*, *ceterum de…*) n'est pas un thème : il est `obl` (ou `advcl`) du prédicat principal.
+[EX-2](phaenomena/extra.md#regle) : Un constituant en tête qui porte une préposition ou un cas de complément (*de forma*, *ceterum de…*) n'est pas un thème : il est `obl` du prédicat principal.
 
 - `ex-02` *de forma, nihil dico*
     - *forma* : tête *dico*, `obl`
     - *constituant en tête avec préposition : obl, pas un thème*
 - `ex-02b` *quod ad me attinet, consentio*
-    - *attinet* : tête *consentio*, `advcl`
-    - *quod ad me attinet en tête : advcl, non dislocated*
+    - *attinet* : tête *consentio*, `advcl:relcl`
+    - *quod ad me attinet : quod relatif, nsubj d'attinet ; relative autonome, non dislocated (II, § 16.38)*
 
 #### EX-3
 
@@ -4403,6 +4418,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `foc-02` *ego quoque uenio*
     - *quoque* : tête *ego*, `advmod:emph`, `PART`
     - *quoque PART, suit sa portée*
+- `par-06c` *nam et Caesar uenit*
+    - *et* : `ADV`
+    - *nam et : et « aussi », emphase du mot qui suit, non particule de liaison (II, § 22.21)*
 
 #### FOC-3
 

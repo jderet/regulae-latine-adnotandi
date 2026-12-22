@@ -381,13 +381,13 @@ Marcus Marcus PROPN 4 dislocated @EX-1
 eum is DET 4 obj @EX-1
 uidi video VERB 0 root
 
-§ ex-02b EX-2
+§ ex-02b EX-2 QQ-4
 # paire = ex-2
-# note = quod ad me attinet en tête : advcl, non dislocated
-quod quod SCONJ 4 mark
+# note = quod ad me attinet : quod relatif, nsubj d'attinet ; relative autonome, non dislocated (II, § 16.38)
+quod qui PRON 4 nsubj @QQ-4:LUD
 ad ad ADP 3 case
 me ego PRON 4 obl
-attinet attineo VERB 6 advcl @EX-2
+attinet attineo VERB 6 advcl:relcl @EX-2 @QQ-4
 , , PUNCT 4 punct
 consentio consentio VERB 0 root
 

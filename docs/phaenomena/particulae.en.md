@@ -36,7 +36,7 @@ UD gives `cc` to coordinators, `discourse` to particles that play no role in the
     - *scilicet* and *uidelicet* are `ADV` `advmod`; *nempe* is `PART` `discourse` (PAR-2);
     - *id est* and *hoc est* are fixed expressions: *id* (or *hoc*) is the head, *est* depends on it as `fixed`, and the whole is `advmod`.
 
-    **PAR-6.** When a sentence has several particles (*sed tamen*, *at enim*, *et quidem*, *nam et*), each gets its own analysis, and all depend on the same predicate. They do not depend on one another.
+    **PAR-6.** When a sentence has several particles (*sed tamen*, *at enim*, *et quidem*), each gets its own analysis, and all depend on the same predicate. In *nam et*, *et* "also" is not a connective but an emphasizing particle: it is `ADV` `advmod:emph` of the word in its scope ([FOC-1](focus.md#rule)). They do not depend on one another.
 
     **PAR-7.** Particles (`PART`). An invariable word that is neither a preposition (`ADP`), nor a coordinator (`CCONJ`), nor a subordinator (`SCONJ`), nor an interjection (`INTJ`) is `PART` if it is not part of the content of its clause: it has a fixed place (first, second, or right after its scope), it never hosts an enclitic (*-ne*, *-que*), it never forms an answer on its own, and it can be neither negated nor questioned. Otherwise it is `ADV` (*tamen*, *contra*, *ideo*, *certe*, *profecto*, *etiam*, *solum*). This rule adds no word beyond the closed lists of the pages, which are, for the whole standard:
 
@@ -58,6 +58,7 @@ UD gives `cc` to coordinators, `discourse` to particles that play no role in the
 
 **Grounds.**
 
+- *et* in the sense of *etiam* is an additive emphasizing particle, distinct from the connective (II, § 19.1, § 22.21).
 - Pinkster (II, ch. 24) studies the devices that link a sentence to the previous one (§ 24.14). He distinguishes three groups:
     - coordinators used between sentences, i.e. syndetic connexion (*-que*, *atque*, *et*, *nec*: § 24.15–24.20; *ast*, *at*, *atqui*, *sed*, *uerum*: § 24.23–24.29);
     - connectives: *autem* (§ 24.26), *ceterum* (§ 24.27), *uero* (§ 24.33), *nam* (§ 24.36), *namque* (§ 24.37), *etenim* (§ 24.38), *quippe* (§ 24.39), *igitur* (§ 24.43), *itaque* (§ 24.44);

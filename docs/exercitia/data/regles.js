@@ -278,7 +278,7 @@ EXERCITIA.regles = {
  },
  "REL-4": {
   "f": "Proposition relative",
-  "t": "Un relatif de liaison commence une phrase de l'édition (*Quae cum ita sint…*, *Quibus rebus cognitis…*). Sa proposition est la racine de cette phrase, et le relatif garde sa fonction."
+  "t": "Un relatif de liaison commence une phrase de l'édition (*Quae cum ita sint…*, *Quibus rebus cognitis…*). Sa proposition est la racine de cette phrase, et le relatif garde sa fonction. Après un point-virgule ou un deux-points, l'édition ne coupe pas la phrase (EX-7) : la proposition du relatif de liaison se rattache alors à la principale qui précède, comme une seconde principale (CO-5), en `conj` si le relatif se rendrait par *et is* ou *sed is*, en `parataxis` s'il se rendrait par *is enim*."
  },
  "REL-5": {
   "f": "Proposition relative",
@@ -650,7 +650,7 @@ EXERCITIA.regles = {
  },
  "PAR-6": {
   "f": "Particules et connecteurs",
-  "t": "Plusieurs particules dans une même phrase (*sed tamen*, *at enim*, *et quidem*, *nam et*) reçoivent chacune leur analyse et dépendent toutes du même prédicat. Elles ne dépendent pas les unes des autres."
+  "t": "Plusieurs particules dans une même phrase (*sed tamen*, *at enim*, *et quidem*) reçoivent chacune leur analyse et dépendent toutes du même prédicat. Dans *nam et*, *et* « aussi » n'est pas une particule de liaison, mais une particule d'emphase : il est `ADV` `advmod:emph` du mot qui est sa portée (FOC-1). Elles ne dépendent pas les unes des autres."
  },
  "PAR-7": {
   "f": "Particules et connecteurs",
@@ -878,7 +878,7 @@ EXERCITIA.regles = {
  },
  "QQ-4": {
   "f": "Complétives en quod et quin",
-  "t": "*quod* causal (« parce que ») est `advcl` (CIR-1), y compris après *damno* et *condemno* (*damnatus est quod…*). *quod* de relation en tête de phrase (« quant au fait que ») est aussi `advcl` du prédicat principal, quand celui-ci n'a pas de place pour la proposition (*quod scribis…, mihi mens integra est*). *quod* en tête d'une phrase sans principale (*quod nihil… praedicatur*, titre ou thèse) a sa proposition pour racine."
+  "t": "*quod* causal (« parce que ») est `advcl` (CIR-1), y compris après *damno* et *condemno* (*damnatus est quod…*). *quod* de relation en tête de phrase (« quant au fait que ») est aussi `advcl` du prédicat principal, quand celui-ci n'a pas de place pour la proposition (*quod scribis…, mihi mens integra est*). Dans *quod ad me attinet* « en ce qui me concerne » (et avec *pertinet*), *quod* n'est pas un subordonnant : c'est le relatif (`PRON`, lemme *qui*), `nsubj` d'*attinet*, et la proposition est une relative autonome, `advcl:relcl` (REL-2). Il en va de même de *quae ad… attinent* et de *quantum ad… attinet*. *quod* en tête d'une phrase sans principale (*quod nihil… praedicatur*, titre ou thèse) a sa proposition pour racine."
  },
  "QQ-5": {
   "f": "Complétives en quod et quin",
@@ -930,7 +930,7 @@ EXERCITIA.regles = {
  },
  "EX-2": {
   "f": "Dislocation, parenthèse, ponctuation et racine",
-  "t": "Un constituant en tête qui porte une préposition ou un cas de complément (*de forma*, *quod ad me attinet*, *ceterum de…*) n'est pas un thème : il est `obl` (ou `advcl`) du prédicat principal."
+  "t": "Un constituant en tête qui porte une préposition ou un cas de complément (*de forma*, *ceterum de…*) n'est pas un thème : il est `obl` du prédicat principal. Une proposition en *quod ad… attinet* ou *pertinet* n'est pas non plus `dislocated` : c'est une relative, `advcl:relcl` du prédicat principal (QQ-4)."
  },
  "EX-3": {
   "f": "Dislocation, parenthèse, ponctuation et racine",

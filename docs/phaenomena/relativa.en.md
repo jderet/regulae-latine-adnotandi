@@ -21,13 +21,13 @@
 
     **REL-3.** The relative pronoun, determiner or adverb keeps its function inside the relative clause (*quae* `obj` of *agitaui*). The relative pronoun is `PRON`. The relative determiner (*quae res*, *quo die*) is `DET` `det` ([DET-3](determinans.md#rule)).
 
-    **REL-4.** A connective relative starts a sentence of the edition (*Quae cum ita sint…*, *Quibus rebus cognitis…*). Its clause is the root of that sentence, and the relative keeps its function.
+    **REL-4.** A connective relative starts a sentence of the edition (*Quae cum ita sint…*, *Quibus rebus cognitis…*). Its clause is the root of that sentence, and the relative keeps its function. After a semicolon or a colon the edition does not cut the sentence ([EX-7](extra.md#rule)): the clause of the connective relative then attaches to the preceding main clause, like a second main clause ([CO-5](coordinatio.md#rule)), as `conj` if the relative stands for *et is* or *sed is*, as `parataxis` if it stands for *is enim*.
 
     **REL-5.** An indirect question (*nescio quid dicas*) is `ccomp` of the verb that governs it, `csubj` if it is the subject, and `csubj:pass` after a passive verb ([INT-5](interrogatio.md#rule)). It is `acl` if it complements a noun (*quaestio utrum*: [CN-1](complementa.md#rule)). It is not a relative clause.
 
 **Tests.**
 
-1. Connective relative or sentence-final relative clause? Follow the edition's sentence division. After a full stop, a question mark or a semicolon, apply REL-4. After a comma, the clause is a relative clause (REL-1).
+1. Connective relative or sentence-final relative clause? Follow the edition's sentence division. After a full stop, a question mark or an exclamation mark, apply REL-4: the clause is the root. After a semicolon or a colon, REL-4 also applies, but the clause depends on the preceding main clause. After a comma, the clause is a relative clause (REL-1).
 2. Autonomous relative or indirect question, with the shared forms (*quae*, *quod*, *ubi*)?
     - The subjunctive after a verb of asking, knowing or saying points to an indirect question (REL-5).
     - The indicative points to a relative clause (REL-2).
@@ -43,6 +43,7 @@
     - autonomous relative clauses, which fill the same functions as noun phrases: subject, object, adjunct (§ 18.15–18.16);
     - relative connexion, which links independent sentences (§ 18.28).
 - He admits that the line between connexion and an afterthought relative is not always certain (§ 18.28). The standard therefore relies on the edition's punctuation.
+- The connective relative stands for *et is*, *sed is* or *is enim* (§ 18.28). These are the links that CO-5 separates, hence `conj` or `parataxis` when the edition does not cut the sentence. Pinkster adds that editors vary in their punctuation.
 - For relatives versus indirect questions, Pinkster (II, § 15.61) gives mood and the form of the pronoun as clues.
 - UD allows the `:relcl` subtype on clausal relations. CIRCSE, ITTB, UDante and LLCT use it for autonomous relatives.
 
