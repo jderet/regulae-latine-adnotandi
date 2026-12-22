@@ -44,7 +44,7 @@ UD attaches a subject clause as `csubj`. The treebanks diverge:
 
     **IMP-10.** *coeptus sum*, *desitus sum* + passive infinitive (*urbs coepta est oppugnari*, *desitum est disputari*): the participle is the head, *sum* is `aux:pass`, and the infinitive is `xcomp` ([ACI-2](accusativus-cum-infinitivo.md#rule)), never `csubj:pass`. The passive of the first verb merely repeats that of the infinitive. The subject is `nsubj:pass` of *coeptus*; with an impersonal infinitive there is no subject.
 
-    **IMP-11.** *opus est*, *usus est* "there is need of": *opus* (or *usus*), `NOUN`, is the head and *est* is `cop`. The thing needed is `obl:arg` in the ablative (*opus est pecunia*) and `nsubj` in the nominative (*dux nobis opus est*). The person in the dative is `obl`. A neuter participle in the ablative (*mature facto opus est*, *opus est istuc exquisito*) is itself `obl:arg` and keeps its complements: *istuc* `obj`, a clause `ccomp`. An infinitive or a clause is `csubj` (IMP-1).
+    **IMP-11.** *opus est*, *usus est* "there is need of": *opus* (or *usus*), `NOUN`, is the head and *est* is `cop`. The thing needed is `obl:arg` in the ablative (*opus est pecunia*) and `nsubj` in the nominative (*dux nobis opus est*). The person in the dative is `obl`. A neuter participle in the ablative (*mature facto opus est*, *opus est istuc exquisito*) is a clause: `ccomp`. It keeps its complements: *istuc* `obj`, a clause `ccomp`. An infinitive or a clause is `csubj` (IMP-1).
 
 **Tests.**
 

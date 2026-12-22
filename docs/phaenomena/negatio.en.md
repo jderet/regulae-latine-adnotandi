@@ -30,7 +30,7 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
 
     **NEG-4.** In *ne… quidem*, *ne* (`PART` `advmod:neg`) and *quidem* (`PART` `discourse`) both depend on the word they enclose, which is the word in focus (in *ne epistula quidem*, it is *epistula*). If that word is the predicate, they depend on the predicate. *ne quidem* written side by side, with no word between, is a fixed expression: *quidem* depends on *ne* as `fixed`, and *ne* depends on the word in focus as `advmod:neg` (adnotationes-latinae standard).
 
-    **NEG-5.** *nec*, *neque*, *neue* and *neu* are `CCONJ` with `Polarity=Neg`, and are never split ([CO-3](coordinatio.md#rule)). As coordinators they are `cc` of the conjunct they introduce ([CO-2](coordinatio.md#rule)). In *nec… nec*, each *nec* is `cc` of its conjunct, the first included. *nec* meaning "not even" (= *ne… quidem*), with no conjunct, is `advmod:neg` of the word it puts in focus.
+    **NEG-5.** *nec*, *neque*, *neue* and *neu* are `CCONJ` with `Polarity=Neg`, and are never split ([CO-3](coordinatio.md#rule)). As coordinators they are `cc` of the conjunct they introduce ([CO-2](coordinatio.md#rule)). In *nec… nec*, each *nec* is `cc` of its conjunct, the first included. *nec* meaning "not even" (= *ne… quidem*), with no conjunct, no longer coordinates: it is `PART` `advmod:neg` of the word it puts in focus, like the other negators (NEG-1).
 
     **NEG-6.** Negative words keep their category and function, with the feature `PronType=Neg`:
 
@@ -75,7 +75,7 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
 - Negator climbing (§ 8.6) is a matter of meaning: the negation written in the main clause bears on the infinitive clause. Syntax leaves it where it is.
 - Pinkster describes:
     - *haud* and *non* in § 8.11;
-    - *nec* and *neque*, with their "not even" use, in § 8.12;
+    - *nec* and *neque*, with their "not even" use, in § 8.12: with no conjunct, `CCONJ` would not fit, and NEG-5 treats it like the other negators, just as *et* "also" is `ADV` (FOC-2);
     - adverb *ne* in § 8.13, distinct from the subordinator *ne* (§ 8.23–8.25);
     - *ne… quidem* in § 8.14, as a focus subjunct bearing on the word in focus, hence NEG-4;
     - adverbial *nihil* in § 8.18.
@@ -85,7 +85,7 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
 - For Pinkster, *minus* is a mild negation, used at clause level, with an adjective or adverb, and in conditional and elliptical clauses (§ 8.20: *si minus*). It is not a negator in the sense of NEG-1: its lemma stays *parum* (LA-4); hence NEG-10. The treebanks make it `ADV` `advmod` (ITTB 81 times, PROIEL 63).
 - NEG-11 follows I, § 8.33 (*is nullus uenit*, Pl. *As.* 408), and II, § 21.23. NEG-12 follows I, § 8.46 (epexegetic negation; *neminem neque amicum neque cognatum*, Ter. *Eu.* 147–148).
 
-**Compared with adnotationes-latinae.** That standard makes *non*, *haud* and adverbial *ne* `PART` `advmod:neg`, and *quidem* `PART` `discourse`. It treats *ne quidem* as a `fixed` expression, which NEG-4 adopts for *ne quidem* written side by side. This page does not depart from it and settles the rest.
+**Compared with adnotationes-latinae.** That standard makes *non*, *haud* and adverbial *ne* `PART` `advmod:neg`, and *quidem* `PART` `discourse`. It treats *ne quidem* as a `fixed` expression, which NEG-4 adopts for *ne quidem* written side by side. This page departs from it only for *nec* "not even": `PART`, not `CCONJ` (NEG-5, 22 December 2026). It settles the rest.
 
 ## Summary
 

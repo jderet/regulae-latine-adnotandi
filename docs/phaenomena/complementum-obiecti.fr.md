@@ -17,7 +17,7 @@
     - avec *esse* (*te felicem esse puto*), c'est une infinitive : *felicem* est tête et `ccomp`, *te* `nsubj`, *esse* `cop` ;
     - avec un participe parfait passif sans *esse* (*urbem captam puto*), on applique encore `obj` + `xcomp`.
 
-    **OC-5.** Un attribut introduit par *pro* ou *tamquam* (*pro hoste habere*) est encore `xcomp`. *pro* est son `case`.
+    **OC-5.** Un attribut introduit par *pro* ou *tamquam* (*pro hoste habere*, *tamquam patrem colit*) est encore `xcomp`. *pro* est son `case`, *tamquam* son `mark`, comme en [COR-2](correlatiuae.md#regle).
 
     **OC-6.** Un attribut de l'objet qui n'est pas à l'accusatif est aussi `xcomp` du verbe : datif prédicatif (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), génitif (*aliquid sui iuris facere*), adverbe (*tepide habere*, *ita habere*) ou ablatif avec *utor* (*eo amico utebatur* : *eo* `obl:arg`, *amico* `xcomp`). Le datif de la personne (*mihi*, *tibi*) garde sa relation (`obl:arg` ou `obl`, [OBQ-2](obliqui.md#regle), [OBQ-3](obliqui.md#regle)).
 

@@ -22,7 +22,7 @@ The *adnotationes-latinae* project automatically annotates the whole Perseus Lat
 | *propior*, *proximus* | lemma *propior* for both | positive *propinquus*, like other degrees (decision 6) |
 | Comparatives, superlatives | positive | positive as well (*maior* → *magnus*); MISC gives the Gaffiot headword for degrees that have an entry of their own |
 | Punctuation | absent | present (`punct`), with UD rules written into the standard |
-| Roman numerals | — | NUM, `NumForm=Roman`, value in MISC; ordinals (*legio X*) are `amod` with `NumType=Ord` |
+| Roman numerals | — | NUM, `NumForm=Roman`, value in MISC; ordinals (*legio X*) are `amod` with `NumType=Ord` (`ADJ` in the present standard, [NUM-5](../phaenomena/numeri.md#rule)) |
 | Abbreviations | — | the period stays attached to the word; the lemma is the full word (*M.* → *Marcus*), `Abbr=Yes` |
 | Figurative place | — | `obl`, with `LocFig=Yes` in MISC (*in animo*) |
 | Prodelision | — | *certumst* split into *certum* + *st* (lemma *sum*) |

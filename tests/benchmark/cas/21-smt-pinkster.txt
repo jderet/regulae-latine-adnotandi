@@ -75,10 +75,10 @@ uirum vir NOUN 3 obj
 malis malo VERB 0 root Mood=Sub
 ? ? PUNCT 3 punct
 
-§ ger-04d GER-4 GER-2
-# note = argument au datif : xcomp, mais le nom reste le sujet de l'adjectif verbal (Cic. Dom. 20 ; II, § 15.141)
+§ ger-04d GER-4 GER-2 GEN-11
+# note = argument au datif : le nom est le sujet propre de l'adjectif verbal, donc ccomp (Cic. Dom. 20 ; II, § 15.141)
 agris ager NOUN 2 nsubj:pass Case=Dat @GER-2
-colendis colo VERB 3 xcomp VerbForm=Gdv|Case=Dat @GER-4
+colendis colo VERB 3 ccomp VerbForm=Gdv|Case=Dat @GER-4 @GEN-11
 praeest praesum VERB 0 root
 
 § ger-06a GER-6 PRD-1
@@ -218,11 +218,11 @@ quem quis PRON 1 fixed Case=Acc @INT-7
 uideo video VERB 0 root
 
 § ord-01d ORD-1 EX-4
-# note = queue : groupe hors de la proposition, après elle, appos (II, § 22.16)
+# note = queue : dislocated, comme le thème qui précède (II, § 22.16)
 is is DET 2 nsubj
 olet oleo VERB 0 root
 , , PUNCT 4 punct
-cancer cancer NOUN 1 appos @EX-4:HD @ORD-1:D
+cancer cancer NOUN 2 dislocated @EX-4:HD @ORD-1:D
 
 § ld-06d LD-6 LS-4
 # note = habitants absents de la liste des peuples : singulier régulier (-i ⇒ -us)

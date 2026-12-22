@@ -12,15 +12,15 @@ import sys
 from collections import Counter, defaultdict
 
 RELATIONS = {
-    "root", "nsubj", "nsubj:pass", "csubj", "csubj:pass", "csubj:relcl", "csubj:reported", "obj", "obl:arg",
+    "root", "nsubj", "nsubj:pass", "nsubj:outer", "csubj", "csubj:pass", "csubj:outer", "csubj:relcl", "csubj:reported", "obj", "obl:arg",
     "ccomp", "ccomp:relcl", "ccomp:reported", "xcomp", "xcomp:relcl", "obl", "obl:lmod", "obl:tmod",
     "obl:agent", "obl:cmp", "advcl", "advcl:cmp", "advcl:pred", "advcl:abs", "advcl:relcl", "advmod",
     "advmod:tmod", "advmod:lmod", "advmod:neg", "advmod:emph", "discourse", "vocative", "dislocated",
     "nmod", "amod", "det", "nummod", "appos", "acl", "acl:relcl", "flat", "flat:name", "flat:redup",
-    "fixed", "conj", "conj:expl", "cc", "case", "mark", "cop", "aux", "aux:pass", "parataxis",
+    "fixed", "conj", "conj:expl", "cc", "case", "mark", "cop", "cop:outer", "aux", "aux:pass", "parataxis",
     "parataxis:reporting", "orphan", "reparandum", "punct", "dep",
 }
-FEUILLES = {"case", "mark", "cc", "cop", "aux", "aux:pass", "punct"}
+FEUILLES = {"case", "mark", "cc", "cop", "cop:outer", "aux", "aux:pass", "punct"}
 # reparandum : une forme abandonnée dépend de celle qui la remplace, même d'un mot-outil (EX-9)
 DEP_FEUILLES = {"fixed", "conj", "punct", "reparandum"}
 DET = {"hic", "ille", "iste", "ipse", "idem", "is", "omnis", "totus", "cunctus", "solus", "alius", "alter",
@@ -200,6 +200,23 @@ def verifier_usus(m, par, enfants, E):
 
 
 RESTES_NEG = {"mark", "cc", "orphan", "discourse", "punct"}
+# CMP-1 : introducteurs d'un second terme de comparaison, case devant un seul terme, mark devant une proposition
+COMPARATIFS = {"quam", "atque", "et"}
+# GEN-11 : relation d'une proposition qui occupe la place d'un groupe nominal
+PROPOSITION = {"nsubj": "csubj", "nsubj:pass": "csubj:pass", "obj": "ccomp", "obl:arg": "ccomp", "obl": "advcl",
+               "obl:tmod": "advcl", "nmod": "acl"}
+
+
+def propositionnel(m, enfants):
+    """GEN-11 : le mot est-il à coup sûr la tête d'une proposition ? Verbe à l'infinitif, au gérondif ou à l'adjectif
+    verbal, verbe d'une relative, ou verbe qui a son propre sujet (participe dominant)."""
+    return m["upos"] == "VERB" and (
+        m["feats"].get("VerbForm") in ("Inf", "Ger", "Gdv") or m["rel"].endswith(":relcl")
+        or any(e["rel"].split(":")[0] in ("nsubj", "csubj") for e in enfants[m["id"]]))
+
+
+def sujet_propre(m, enfants):
+    return any(e["rel"].split(":")[0] in ("nsubj", "csubj") for e in enfants[m["id"]])
 
 
 def u_i(s):
@@ -267,7 +284,7 @@ def verifier(mots):
             E.append(("EX-6", m["id"], f"{up} {r}"))
         if r == "dep" and up != "X":
             E.append(("EX-8", m["id"], "dep sur un mot non endommagé"))
-        if r == "cop" and lem != "sum":
+        if r in ("cop", "cop:outer") and lem != "sum":
             E.append(("COP-4", m["id"], f"copule {lem}"))
         if lem == "sum" and up != "AUX":
             E.append(("COP-1", m["id"], f"sum {up}"))
@@ -294,6 +311,9 @@ def verifier(mots):
             E.append(("DET-3", m["id"], "qui interrogatif ou indéfini ⇒ quis"))   # qui « comment » ADV garde qui
         if r == "det" and up != "DET" and not (lem == "nescio" and any(e["rel"] == "fixed" for e in enfants[m["id"]])):
             E.append(("DET-3" if lem in QU else "DET-5", m["id"], f"{lem} det {up}"))
+        # NUM-5 : le chiffre romain a la catégorie du mot qu'on lirait
+        if m["feats"].get("NumForm") == "Roman" and (m["feats"].get("NumType") == "Ord") != (up == "ADJ"):
+            E.append(("NUM-5", m["id"], f"chiffre romain {m['feats'].get('NumType')} {up}"))
         if r == "nummod" and up != "NUM":
             E.append(("NUM-1", m["id"], f"nummod {up}"))
         if r == "flat:name" and (up != "PROPN" or (h and h["upos"] != "PROPN")):
@@ -339,15 +359,35 @@ def verifier(mots):
             E.append(("LEM-5", m["id"], f"{forme} lemmatisé {lem}"))
         if up == "ADP" and r not in ("case", "mark", "fixed", "conj", "reparandum"):
             E.append(("PRE-1", m["id"], f"ADP {r}"))
-        if up == "ADP" and r == "case" and h and h["feats"].get("VerbForm") in ("Ger", "Gdv"):
-            E.append(("GER-3", m["id"], "préposition case d'un gérondif"))
-        if up == "SCONJ" and r not in ("mark", "fixed", "conj", "reparandum"):
-            E.append(("CIR-1", m["id"], f"SCONJ {r}"))
-        # NEG-5 : nec « pas même », sans conjoint, est CCONJ advmod:neg
-        if up == "CCONJ" and r not in ("cc", "fixed", "conj", "reparandum") and not (r == "advmod:neg" and lem in ("neque", "neue")):
+        # PRE-7, GER-3 : la préposition qui introduit une proposition est mark
+        if up == "ADP" and r == "case" and h and propositionnel(h, enfants):
+            E.append(("GER-3" if h["feats"].get("VerbForm") in ("Ger", "Gdv") else "PRE-7", m["id"],
+                      "préposition case d'une proposition"))
+        # CMP-1 : quam, atque : case d'un seul terme (obl:cmp), mark d'une proposition (advcl:cmp)
+        second = h and h["rel"] == "obl:cmp" and lem in COMPARATIFS and up == "SCONJ"
+        if second and r == "mark":
+            E.append(("CMP-1", m["id"], f"{lem} mark d'un seul terme"))
+        if up == "SCONJ" and r not in ("mark", "fixed", "conj", "reparandum") and not (second and r == "case"):
+            E.append(("CMP-1" if r == "case" and lem in COMPARATIFS else "CIR-1", m["id"], f"SCONJ {r}"))
+        # NEG-5 : nec « pas même », sans conjoint, est PART advmod:neg ; coordonnant, il est CCONJ
+        if lem in ("neque", "neue") and r != "fixed" and (up == "PART" or r.startswith("advmod")) \
+                and (up, r) != ("PART", "advmod:neg"):
+            E.append(("NEG-5", m["id"], f"{lem} {up} {r}"))
+        elif up == "CCONJ" and r not in ("cc", "fixed", "conj", "reparandum"):
             E.append(("FOC-2" if r.startswith("advmod") else "CO-2", m["id"], f"{lem} CCONJ {r}"))
-        if r == "case" and up != "ADP":
+        if r == "case" and up not in ("ADP", "SCONJ"):
             E.append(("PRE-1", m["id"], f"case {up}"))
+        # GEN-11 : une proposition n'a pas de relation nominale, et xcomp n'a pas de sujet propre
+        if sujet_propre(m, enfants) and (r == "xcomp" or r in PROPOSITION):
+            E.append(("GEN-11", m["id"], f"{r} avec un sujet propre"))
+        # NOM-7 : appos ne relie que deux groupes nominaux (une relative autonome vaut un nom : quem misisti, Christum)
+        if r == "appos" and h and h["upos"] in ("VERB", "AUX") and h["feats"].get("VerbForm") != "Part" \
+                and (not h["rel"].endswith(":relcl") or h["rel"] == "acl:relcl"):
+            E.append(("NOM-7", m["id"], "appos d'un prédicat"))
+        # COP-2 : le sum du niveau supérieur est cop:outer
+        if r == "cop" and any(e is not m and e["rel"] == "cop" for e in enfants[m["tete"]]) \
+                and m["id"] == min(e["id"] for e in enfants[m["tete"]] if e["rel"] == "cop"):
+            E.append(("COP-2", m["id"], "deux cop pour un prédicat"))
         if r == "obl:agent":
             prep = [e for e in enfants[m["id"]] if e["rel"] == "case"]
             if not prep and m["feats"].get("Case") != "Dat":

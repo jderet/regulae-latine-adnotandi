@@ -18,7 +18,7 @@ const UPOS = {
 
 const RELS = [
   ['Noyau de la proposition', {
-    'nsubj': 'sujet', 'nsubj:pass': 'sujet d\'un verbe passif', 'obj': 'objet à l\'accusatif',
+    'nsubj': 'sujet', 'nsubj:pass': 'sujet d\'un verbe passif', 'nsubj:outer': 'sujet de sum quand l\'attribut est une proposition', 'obj': 'objet à l\'accusatif',
     'obl:arg': 'complément exigé à un autre cas (ou datif du destinataire)', 'csubj': 'proposition sujet',
     'csubj:pass': 'proposition sujet d\'un verbe passif', 'ccomp': 'proposition argument (objet)',
     'xcomp': 'argument sans sujet propre / attribut obligatoire', 'root': 'racine'
@@ -42,13 +42,14 @@ const RELS = [
     'flat:name': 'suite d\'un nom propre', 'flat:redup': 'répétition'
   }],
   ['Mots grammaticaux', {
-    'case': 'préposition', 'mark': 'subordonnant', 'cc': 'coordonnant', 'cop': 'copule',
+    'case': 'introducteur d\'un groupe nominal', 'mark': 'introducteur d\'une proposition', 'cc': 'coordonnant', 'cop': 'copule',
+    'cop:outer': 'copule dont l\'attribut est une proposition',
     'aux': 'auxiliaire', 'aux:pass': 'auxiliaire du passif', 'fixed': 'expression figée'
   }],
   ['Autres', {
     'conj': 'conjoint', 'conj:expl': 'coordination épitactique', 'parataxis': 'juxtaposition, parenthèse',
     'orphan': 'reste d\'une ellipse', 'discourse': 'connecteur, particule, interjection', 'vocative': 'apostrophe',
-    'dislocated': 'thème disloqué', 'reparandum': 'faux départ', 'punct': 'ponctuation', 'dep': 'mot mutilé'
+    'dislocated': 'thème ou queue qui double un pronom', 'reparandum': 'faux départ', 'punct': 'ponctuation', 'dep': 'mot mutilé'
   }]
 ];
 const GLOSE = {};

@@ -62,7 +62,7 @@ errauit erro VERB 0 root
 nihil nihil PRON 3 nsubj
 est sum AUX 3 cop
 melius bonus ADJ 0 root Degree=Cmp
-quam quam SCONJ 5 mark @CMP-1:HDU
+quam quam SCONJ 5 case @CMP-1:HDU
 otium otium NOUN 3 obl:cmp @GEN-7 @CMP-2
 
 § gen-08 GEN-8 DET-1 DET-5

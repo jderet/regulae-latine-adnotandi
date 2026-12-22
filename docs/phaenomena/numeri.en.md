@@ -27,10 +27,10 @@ The treebanks agree on simple cardinals (`NUM` `nummod`). They diverge on:
 
     A compound ordinal (*uicesimus sextus*) follows NUM-3: the first word is the head, the others are `flat`. The adverbial forms *primum*, *primo*, *secundo*, *tertio*, *postremo* ("firstly") are `ADV` `advmod`.
 
-    **NUM-5.** A Roman numeral is `NUM`, with `NumForm=Roman` and its value in MISC (`NumValue=10`):
+    **NUM-5.** A Roman numeral has the category and relation of the word one would read, with `NumForm=Roman` and its value in MISC (`NumValue=10`):
 
-    - used as a cardinal (*milia passuum XX*), it is `nummod`;
-    - used as an ordinal (*legio X*, *anno XII*, *Kal. Ian. III*), it is `amod`, with `NumType=Ord`.
+    - read as a cardinal (*milia passuum XX*), it is `NUM` `nummod`;
+    - read as an ordinal (*legio X*, *anno XII*, *Kal. Ian. III*), it is `ADJ` `amod`, with `NumType=Ord`, like *decimus* (NUM-4).
 
     Choose the ordinal when Latin would read an ordinal (*legio decima*, *anno duodecimo*).
 
@@ -45,7 +45,7 @@ The treebanks agree on simple cardinals (`NUM` `nummod`). They diverge on:
 **Tests.**
 
 1. Cardinal or number noun? If the word governs a genitive or carries a multiplier (*milia*, *centena milia*), it is the head (NUM-2). Otherwise it is `nummod`.
-2. Cardinal or ordinal Roman numeral? Read it aloud. If Latin would say *decem*, it is `nummod`. If it would say *decimus*, it is `amod`.
+2. Cardinal or ordinal Roman numeral? Read it aloud. If Latin would say *decem*, it is `NUM` `nummod`. If it would say *decimus*, it is `ADJ` `amod`.
 
 **Grounds.**
 
@@ -53,9 +53,9 @@ The treebanks agree on simple cardinals (`NUM` `nummod`). They diverge on:
 - He treats *milia* + genitive as a partitive construction, alongside the partitive apposition of measure nouns (§ 11.88). Hence NUM-2.
 - UD defines `nummod` for a number modifying a noun. It uses `NumType` (`Card`, `Ord`, `Dist`, `Mult`) and `NumForm` for the class and spelling of a number.
 - For compound numbers, UD uses `flat` in languages where no element is clearly the head, or `compound`. The Latin treebanks that annotate the most compound numbers use `flat` (Perseus, LLCT). Hence NUM-3.
-- The [adnotationes-latinae](../normes/adnotationes.md) standard fixes Roman numerals: `NUM`, `NumForm=Roman`, value in MISC, ordinals as `amod` with `NumType=Ord`. NUM-5 follows it.
+- The [adnotationes-latinae](../normes/adnotationes.md) standard fixes Roman numerals: `NUM`, `NumForm=Roman`, value in MISC, ordinals as `amod` with `NumType=Ord`. NUM-5 follows it, except for the category of the ordinal: UD puts ordinals among `ADJ` whatever their spelling, and *legio X* thus has the same tree as *legio decima*.
 
-**Compared with adnotationes-latinae.** This page follows that standard for Roman numerals (NUM-5). It settles the other cases without departing from it.
+**Compared with adnotationes-latinae.** This page follows that standard for Roman numerals, except the ordinal, `ADJ` and not `NUM` (NUM-5, 22 December 2026). It settles the other cases without departing from it.
 
 ## Summary
 

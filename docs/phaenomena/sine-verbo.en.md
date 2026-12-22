@@ -18,7 +18,7 @@
 **Tests.**
 
 1. Missing *sum* or missing full verb: put *est* / *sunt* back. If the sentence keeps its meaning, apply SV-1. If it needs another verb (*ait*, *uenit*, *dedit*), apply SV-2.
-2. Which word is the predicate: put *est* back and apply [COP-1](copula.md#rule). The subject is the nominative that names what is being talked about.
+2. Which word is the predicate: put *est* back and apply [COP-1](copula.md#rule). The subject is the nominative that names what is being talked about. An interrogative pronoun is always the predicate (*quis hic?*).
     - If an adjective and a noun agree (*rari excursus*), the adjective is the predicate.
     - Between two nouns, the subject is the definite one: a proper noun, a pronoun, or a noun with a determiner.
     - Failing that, the first noun is the predicate.

@@ -456,7 +456,7 @@ ex-01	cancer ater, is male olet
 ex-02	de forma, nihil dico
 ex-03a	qui uenit, is laudem meretur
 ex-03b	ubi fuit, ibi manet
-ex-04	hanc dedi, urnam sacram
+ex-04	eam dedi, urnam sacram
 ex-05	Caesar (nec quisquam alius affuit) uicit
 ex-06	Caesar uenit.
 ex-06b	uenisti, Marce.
@@ -951,3 +951,16 @@ cop-07c	dices deceptum fore
 pre-05d	inde a principio impudens uidetur
 nom-11d	intus aedium latent
 ptc-06b	augebat metum gnarus seditionis hostis
+gen-11a	ab urbe condita multi anni fluxerunt
+gen-11c	ab urbe uenit
+gen-11b	cupidus urbis uidendae est
+cop-02d	hoc est quod bonum est
+cop-02e	uiuere est cogitare
+cop-06e	quis est qui me uocat
+cop-06f	quid est quod rides
+cop-01q	quis est hic
+rel-13e	praeter quos nominaui nemo uenit
+cor-06f	quantum scio, abiit
+cir-13f	quod sciam, abiit
+qq-04g	quantum ad me attinet, abeat
+pre-07g	parati ad pugnandum erant

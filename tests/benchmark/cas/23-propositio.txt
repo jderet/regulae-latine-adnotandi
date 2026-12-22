@@ -1,0 +1,101 @@
+// Proposition ou groupe nominal (GEN-11), attribut propositionnel (COP-2, COP-6) : révision du 22 décembre 2026
+
+§ gen-11a GEN-11 PTC-3
+# paire = gen-11
+# note = participe dominant : proposition, donc advcl et mark
+ab ab ADP 3 mark @GEN-11 @PRE-7
+urbe urbs NOUN 3 nsubj:pass @PTC-3
+condita condo VERB 6 advcl Case=Abl|VerbForm=Part|Voice=Pass @GEN-11 @PTC-3
+multi multus DET 5 det
+anni annus NOUN 6 nsubj
+fluxerunt fluo VERB 0 root
+
+§ gen-11c GEN-11 PRE-1
+# paire = gen-11
+# note = même préposition devant un nom : obl et case
+ab ab ADP 2 case @GEN-11 @PRE-1
+urbe urbs NOUN 3 obl:lmod @GEN-11
+uenit venio VERB 0 root
+
+§ gen-11b GEN-11 GER-4 CN-2
+# note = l'adjectif verbal a son propre sujet : ccomp de l'adjectif, et non xcomp
+cupidus cupidus ADJ 0 root
+urbis urbs NOUN 3 nsubj:pass @GER-2
+uidendae video VERB 1 ccomp Case=Gen|VerbForm=Gdv @GEN-11 @GER-4
+est sum AUX 1 cop
+
+§ cop-02d COP-2 COP-1
+# note = l'attribut est une relative qui a sa propre copule : deux sum, l'un cop:outer, l'autre cop
+hoc hic DET 4 nsubj:outer @COP-2
+est sum AUX 4 cop:outer @COP-2
+quod qui PRON 4 nsubj
+bonum bonus ADJ 0 root @COP-2
+est sum AUX 4 cop @COP-1
+
+§ cop-02e COP-2
+# note = infinitif sujet, infinitif attribut
+uiuere vivo VERB 3 csubj:outer VerbForm=Inf @COP-2
+est sum AUX 3 cop:outer @COP-2
+cogitare cogito VERB 0 root VerbForm=Inf @COP-2
+
+§ cop-06e COP-6 COP-1
+# paire = cop-6
+# note = terme interrogatif : il est le prédicat, la relative est sujet
+quis quis PRON 0 root @COP-6 @COP-1
+est sum AUX 1 cop @COP-6
+qui qui PRON 5 nsubj
+me ego PRON 5 obj
+uocat voco VERB 1 csubj:relcl @COP-6
+
+§ cop-06f COP-6
+# note = quid est quod causal : quid prédicat, quod accusatif adverbial
+quid quis PRON 0 root @COP-6
+est sum AUX 1 cop
+quod qui PRON 4 obl @COP-6
+rides rideo VERB 1 csubj:relcl @COP-6
+
+§ cop-01q COP-1 DET-3
+# note = l'interrogatif est toujours le prédicat
+quis quis PRON 0 root @COP-1 @DET-3:U
+est sum AUX 1 cop
+hic hic DET 1 nsubj @COP-1
+
+§ rel-13e REL-13 PRE-7
+# note = relative autonome sous préposition : advcl:relcl, préposition mark
+praeter praeter ADP 3 mark @REL-13 @PRE-7
+quos qui PRON 3 obj
+nominaui nomino VERB 5 advcl:relcl @REL-13 @PRE-7
+nemo nemo PRON 5 nsubj
+uenit venio VERB 0 root
+
+§ cor-06f COR-6 CIR-13
+# paire = cor-6/rel-2
+# note = quantum scio : comparative, comme quantum potest
+quantum quantus DET 2 obj
+scio scio VERB 4 advcl:cmp @COR-6 @CIR-13
+, , PUNCT 2 punct
+abiit abeo VERB 0 root
+
+§ cir-13f CIR-13 REL-2
+# paire = cor-6/rel-2
+# note = quod sciam : relative autonome
+quod qui PRON 2 obj
+sciam scio VERB 4 advcl:relcl @CIR-13 @REL-2
+, , PUNCT 2 punct
+abiit abeo VERB 0 root
+
+§ qq-04g QQ-4 COR-6
+# note = quantum ad me attinet : comparative de quantus
+quantum quantus DET 4 nsubj
+ad ad ADP 3 case
+me ego PRON 4 obl:arg
+attinet attineo VERB 6 advcl:cmp @QQ-4 @COR-6
+, , PUNCT 4 punct
+abeat abeo VERB 0 root
+
+§ pre-07g PRE-7 GER-4 GEN-11
+# note = gérondif exigé par un adjectif, sous une préposition : sans sujet propre, donc xcomp ; ad mark
+parati paratus ADJ 0 root
+ad ad ADP 3 mark @PRE-7 @GER-3
+pugnandum pugno VERB 1 xcomp VerbForm=Ger|Case=Acc @GER-4 @GEN-11 @PRE-7
+erant sum AUX 1 cop

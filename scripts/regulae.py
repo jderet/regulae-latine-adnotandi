@@ -44,7 +44,7 @@ La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnot
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#regle)) : connecteurs `discourse`, et non `CCONJ` `cc` (décisions 15 et 38), pour suivre Pinkster et tous les treebanks hors CIRCSE.
 - **Nom accordé avec un pronom ou un sujet non exprimé** ([NOM-5](phaenomena/nomen.md#regle), [PRD-1](phaenomena/praedicatiuum.md#regle)) : `advcl:pred` s'il est borné au temps de l'action, sinon `appos` du pronom ou `nsubj`, et non `xcomp`.
 - **Ablatif et groupe prépositionnel prédicatifs** ([PRD-6](phaenomena/praedicatiuum.md#regle)) : `advcl:pred`, et non `obl`, pour un état d'esprit, le corps, le vêtement, l'arme ou la qualité du sujet ou de l'objet (*infesto animo uenit*, *demisso capite discessit*, *stetit cum telo*, *pro consule*).
-- **Participe dominant** ([PTC-3](phaenomena/participium.md#regle), [GER-2](phaenomena/gerundium-gerundivum.md#regle)) : le participe est la tête, et le nom son `nsubj:pass`, au lieu du participe `acl` du nom.
+- **Participe dominant** ([PTC-3](phaenomena/participium.md#regle), [GER-2](phaenomena/gerundium-gerundivum.md#regle)) : le participe est la tête, et le nom son `nsubj:pass`, au lieu du participe `acl` du nom. Le groupe est une proposition (`advcl`, `csubj`), et sa préposition est `mark` ([GEN-11](phaenomena/principia.md#regle)).
 - ***ergo*, *quippe*** ([PAR-2](phaenomena/particulae.md#regle)) : `PART` `discourse`, et non `ADV`.
 - ***uero*** ([PAR-2](phaenomena/particulae.md#regle)) : connecteur `PART` `discourse`, adverbe `ADV` `advmod` (réponse, *sed uero*).
 - ***ceterum* « mais »** ([PAR-1](phaenomena/particulae.md#regle)) : `CCONJ` `cc`, et non `ADV` `advmod`.
@@ -65,12 +65,21 @@ Quatre autres écarts viennent de l'audit des lemmes et des catégories du 22 d�
 - **Noms que le Vocabularium n'a que comme adjectifs** ([SUB-1](phaenomena/substantiuum.md#regle)) : `NOUN` employés seuls (*senex*, *adulescens*, *ueteranus*).
 - **Quantitatifs** ([DET-1](phaenomena/determinans.md#regle)) : *aliquantus*, *quotus*, *tantulus*, *eiusmodi* et leurs pareils sont `DET`.
 
+Quatre derniers écarts viennent de la révision d'ensemble du même jour, qui a confronté chaque règle aux pages d'UD et aux treebanks. Ils suivent les principes généraux d'UD, premier fondement de la norme :
+
+- ***quam*, *atque* devant un seul terme** ([CMP-1](phaenomena/comparatio.md#regle)) : `case`, et non `mark` (*melior quam reditus*). Devant une proposition, `mark`.
+- **Chiffre romain ordinal** ([NUM-5](phaenomena/numeri.md#regle)) : `ADJ`, comme *decimus*, et non `NUM` (*legio X*).
+- ***nec* « pas même »** ([NEG-5](phaenomena/negatio.md#regle)) : `PART` `advmod:neg`, comme *non*, et non `CCONJ`.
+- **Attribut propositionnel** ([COP-2](phaenomena/copula.md#regle)) : dans *hoc est quod uolo*, *uolo* est la tête, *hoc* `nsubj:outer` et *est* `cop:outer`. La norme d'adnotationes-latinae ne traite pas ce tour.
+
 ## Écarts avec Pinkster
 
-La norme suit Pinkster partout où UD le permet. Elle s'en écarte sciemment sur deux analyses :
+La norme suit Pinkster partout où UD le permet. Elle s'en écarte sciemment sur quatre analyses :
 
 - ***fio* avec un participe parfait** (*coctus fieret*, latin tardif) ([COP-4](phaenomena/copula.md#regle), [PRD-2](phaenomena/praedicatiuum.md#regle)) : *fio* est la tête et le participe son `xcomp`. Pinkster y voit un auxiliaire naissant (I, § 5.17), mais *fio* n'est pas dans la liste des auxiliaires latins d'UD.
 - ***sum* avec un lieu ou un datif de possession** (*Romae est*, *mihi liber est*) ([COP-1](phaenomena/copula.md#regle)) : *sum* reste `cop`, et le lieu ou le datif est la tête. Pinkster en fait des emplois distincts de la copule (I, § 4.42 et 4.26). La norme garde un même arbre, que *sum* soit écrit ou non, comme la plupart des treebanks.
+- **Queue qui double un pronom** (*eum laudo, Marcum*) ([EX-4](phaenomena/extra.md#regle)) : `dislocated`, comme le thème. Pinkster la compare à une apposition (II, § 22.16), mais UD range ensemble les éléments antéposés et postposés qui doublent un pronom.
+- **Apposition de proposition** (*uicit, rem non difficilem*) ([NOM-7](phaenomena/nomen.md#regle)) : `advcl:pred` du prédicat. Pinkster y voit une apposition (I, § 11.90), mais `appos` ne relie en UD que deux groupes nominaux.
 
 ## Règles par fiche
 """,
@@ -107,7 +116,7 @@ Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, whic
 - ***igitur*, *ergo*, *itaque*** ([PAR-2](phaenomena/particulae.md#rule)): `discourse` connectives, not `CCONJ` `cc` (decisions 15 and 38), to follow Pinkster and every treebank but CIRCSE.
 - **Noun agreeing with a pronoun or an unexpressed subject** ([NOM-5](phaenomena/nomen.md#rule), [PRD-1](phaenomena/praedicatiuum.md#rule)): `advcl:pred` if it is limited to the time of the action, otherwise `appos` of the pronoun or `nsubj`, not `xcomp`.
 - **Predicative ablative and prepositional phrase** ([PRD-6](phaenomena/praedicatiuum.md#rule)): `advcl:pred`, not `obl`, for the state of mind, body, clothing, weapon or capacity of the subject or object (*infesto animo uenit*, *demisso capite discessit*, *stetit cum telo*, *pro consule*).
-- **Dominant participle** ([PTC-3](phaenomena/participium.md#rule), [GER-2](phaenomena/gerundium-gerundivum.md#rule)): the participle is the head and the noun its `nsubj:pass`, instead of the participle as `acl` of the noun.
+- **Dominant participle** ([PTC-3](phaenomena/participium.md#rule), [GER-2](phaenomena/gerundium-gerundivum.md#rule)): the participle is the head and the noun its `nsubj:pass`, instead of the participle as `acl` of the noun. The group is a clause (`advcl`, `csubj`), and its preposition is `mark` ([GEN-11](phaenomena/principia.md#rule)).
 - ***ergo*, *quippe*** ([PAR-2](phaenomena/particulae.md#rule)): `PART` `discourse`, not `ADV`.
 - ***uero*** ([PAR-2](phaenomena/particulae.md#rule)): connective `PART` `discourse`, adverb `ADV` `advmod` (answers, *sed uero*).
 - ***ceterum* "but"** ([PAR-1](phaenomena/particulae.md#rule)): `CCONJ` `cc`, not `ADV` `advmod`.
@@ -128,12 +137,21 @@ Four further departures come from the audit of lemmas and categories of 22 Decem
 - **Nouns that the Vocabularium records only as adjectives** ([SUB-1](phaenomena/substantiuum.md#rule)): `NOUN` when they stand alone (*senex*, *adulescens*, *ueteranus*).
 - **Quantifiers** ([DET-1](phaenomena/determinans.md#rule)): *aliquantus*, *quotus*, *tantulus*, *eiusmodi* and the like are `DET`.
 
+The last four departures come from the overall revision of the same day, which checked every rule against UD's pages and the treebanks. They follow UD's general principles, the first basis of the standard:
+
+- ***quam*, *atque* before a single term** ([CMP-1](phaenomena/comparatio.md#rule)): `case`, not `mark` (*melior quam reditus*). Before a clause, `mark`.
+- **Ordinal Roman numeral** ([NUM-5](phaenomena/numeri.md#rule)): `ADJ`, like *decimus*, not `NUM` (*legio X*).
+- ***nec* "not even"** ([NEG-5](phaenomena/negatio.md#rule)): `PART` `advmod:neg`, like *non*, not `CCONJ`.
+- **Clausal predicate** ([COP-2](phaenomena/copula.md#rule)): in *hoc est quod uolo*, *uolo* is the head, *hoc* `nsubj:outer` and *est* `cop:outer`. The adnotationes-latinae norm does not cover this construction.
+
 ## Departures from Pinkster
 
-The standard follows Pinkster wherever UD allows it. It knowingly departs from him on two analyses:
+The standard follows Pinkster wherever UD allows it. It knowingly departs from him on four analyses:
 
 - ***fio* with a perfect participle** (*coctus fieret*, Late Latin) ([COP-4](phaenomena/copula.md#rule), [PRD-2](phaenomena/praedicatiuum.md#rule)): *fio* is the head and the participle its `xcomp`. Pinkster sees an incipient auxiliary there (I, § 5.17), but *fio* is not in UD's list of Latin auxiliaries.
 - ***sum* with a place or a possessive dative** (*Romae est*, *mihi liber est*) ([COP-1](phaenomena/copula.md#rule)): *sum* stays `cop`, and the place or the dative is the head. Pinkster treats these as uses distinct from the copula (I, § 4.42 and 4.26). The standard keeps one and the same tree whether or not *sum* is written, as most treebanks do.
+- **Tail that doubles a pronoun** (*eum laudo, Marcum*) ([EX-4](phaenomena/extra.md#rule)): `dislocated`, like the theme. Pinkster compares it to an apposition (II, § 22.16), but UD groups together the preposed and postposed elements that double a pronoun.
+- **Clausal apposition** (*uicit, rem non difficilem*) ([NOM-7](phaenomena/nomen.md#rule)): `advcl:pred` of the predicate. Pinkster sees an apposition there (I, § 11.90), but in UD `appos` links two nominals only.
 
 ## Rules by page
 """,

@@ -13,9 +13,10 @@
     - object: `ccomp:relcl` (*quae mente agitaui, audistis*);
     - argument in the dative, genitive or ablative: also `ccomp:relcl` (*resolui argentum cui debeo*);
     - secondary predicate (the relative clause of purpose): `advcl:relcl` of the verb, even when the noun the relative refers to is expressed (*legatos misit qui pacem peterent*: *peterent* depends on *misit*), as in [PRD-1](praedicatiuum.md#rule);
-    - apposition to a whole clause: `advcl:relcl` of that clause's predicate (*quod non spero*, *quod caput est*). With a pronoun (*id quod non spero*), *id* is `appos` ([NOM-7](nomen.md#rule)) and the relative is `acl:relcl` of *id* (REL-1);
+    - apposition to a whole clause: `advcl:relcl` of that clause's predicate (*quod non spero*, *quod caput est*). With a pronoun (*id quod non spero*), *id* is `advcl:pred` ([NOM-7](nomen.md#rule)) and the relative is `acl:relcl` of *id* (REL-1);
     - adjunct: `advcl:relcl`;
-    - complement of a copular verb, or object complement: `xcomp:relcl` (*fio quod es*). With *sum*, a relative subject complement is not a predicate under [COP-1](copula.md#rule): *sum* is the head, and the relative depends on it as `xcomp:relcl` (*hoc est quod uolo*; [COP-2](copula.md#rule));
+    - complement of a copular verb, or object complement: `xcomp:relcl` (*fio quod es*);
+    - complement of *sum*: the relative clause is the predicate, hence the head, and the subject of *sum* is `nsubj:outer` (*hoc est quod uolo*: *uolo* is the head; [COP-2](copula.md#rule));
     - complement of a noun: `acl:relcl`;
     - complement of an adjective (*dignus qui imperet*): `ccomp:relcl` ([CN-3](complementa.md#rule)).
 
@@ -37,13 +38,13 @@
     - The antecedent is written only inside the relative clause (*quam urbem statuo, uestra est*): the relative clause is autonomous (REL-2).
     - An adjective, often a superlative (*uasa quae pulcherrima uiderat*), is a secondary predicate inside the relative clause, `advcl:pred` of its verb ([PRD-1](praedicatiuum.md#rule)).
 
-    **REL-10.** Relative pronoun not repeated, or resumed. When a second coordinated clause would need a relative in another case (*quos adduxerat neque adfuerant*), its predicate is `conj` of the first and the relative is not restored ([GEN-7](principia.md#rule)). A personal or anaphoric pronoun that resumes the relative within the same clause (*cuius fructus eius*, Late Latin) is its `appos` ([EX-4](extra.md#rule)); the relative keeps its function.
+    **REL-10.** Relative pronoun not repeated, or resumed. When a second coordinated clause would need a relative in another case (*quos adduxerat neque adfuerant*), its predicate is `conj` of the first and the relative is not restored ([GEN-7](principia.md#rule)). A personal or anaphoric pronoun that resumes the relative within the same clause (*cuius fructus eius*, Late Latin) is its `appos` ([NOM-3](nomen.md#rule)); the relative keeps its function.
 
     **REL-11.** *quisquis*, *quicumque*, *utercumque*, *ubicumque*, *quoquo* introduce relative clauses like any other. If the clause fills a slot in the main clause (*quidquid rogaueris dabo*), REL-2 applies. If it is concessive ("whatever…", *quidquid id est, timeo Danaos*), it is `advcl:relcl` of the main predicate. The word keeps its function in its own clause.
 
     **REL-12.** Relative adverbs of time, cause and person. After a noun of time, *cum* "when" (*fuit tempus cum*), after *causa*, *ratio*, *res*, the words *cur*, *quare*, *quamobrem* (*causa cur*), and *unde*, *ubi*, *quo* referring to a person (*is unde petitur*) are relative adverbs: `ADV`, `advmod:tmod` for *cum*, `advmod` for cause, `advmod:lmod` for the others. The clause is `acl:relcl` of the noun or pronoun, as in [CIR-3](circumstantiales.md#rule). *ex quo* "since", without an antecedent, is the relative pronoun: *quo* `obl:tmod`, the clause `advcl:relcl`.
 
-    **REL-13.** Other slots of the autonomous relative clause. Coordinated with a noun (*erum et lenonem et qui dedit*), it is `conj` of the noun. As subject of an ablative absolute (*remisso quod erepturi erant*), it is `csubj:relcl` of the participle. Used as an address (*o qui regis terras, audi*), it is `vocative` ([VOC-1](uocatiuus.md#rule)). Under a preposition (*praeter quos nominaui*), it is `advcl:relcl`, with the preposition as `case` ([PRE-7](praepositiones.md#rule)).
+    **REL-13.** Other slots of the autonomous relative clause. Coordinated with a noun (*erum et lenonem et qui dedit*), it is `conj` of the noun. As subject of an ablative absolute (*remisso quod erepturi erant*), it is `csubj:relcl` of the participle. Used as an address (*o qui regis terras, audi*), it is `vocative` ([VOC-1](uocatiuus.md#rule)). Under a preposition (*praeter quos nominaui*), it is `advcl:relcl` (`ccomp:relcl` if the verb requires the phrase), with the preposition as `mark` ([PRE-7](praepositiones.md#rule)).
 
     **REL-14.** Several relative clauses. Coordinated, with or without a conjunction, and with the same scope (*leges quibus pareant, quas obseruent*): the second is `conj` of the first ([CO-5](coordinatio.md#rule)), and each relative pronoun keeps its function. Nested, when the second bears on the antecedent as already determined by the first (*eis qui trans Rhenum incolunt, quibuscum bellum gerunt*): each is `acl:relcl` of the antecedent. The test is coordination: if *et* can be added, the first analysis applies. A relative clause that expands an autonomous relative clause (*qui fruges inuenerunt, a quibus exculti sumus*) is `acl:relcl` of the predicate of the latter. A preposition left out before the relative (*in ista sum sententia qua te fuisse scio*) is not restored.
 

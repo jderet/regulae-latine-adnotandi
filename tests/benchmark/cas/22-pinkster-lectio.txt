@@ -16,13 +16,14 @@ indidit indo VERB 0 root
 pater pater NOUN 4 nsubj
 
 § cop-06a COP-6 COP-2
-# note = clivée à relative : fuit tête, relative xcomp:relcl
-Charilaus Charilaus PROPN 2 nsubj @COP-6
-fuit sum AUX 0 root @COP-2:HD
+# paire = cop-6
+# note = clivée à terme défini : le prédicat de la relative est la tête, Charilaus nsubj:outer, fuit cop:outer
+Charilaus Charilaus PROPN 6 nsubj:outer @COP-6
+fuit sum AUX 6 cop:outer @COP-2:HD
 qui qui PRON 6 nsubj
 ad ad ADP 5 case
 Publilium Publilius PROPN 6 obl:lmod
-uenit venio VERB 2 xcomp:relcl @COP-6
+uenit venio VERB 0 root @COP-6
 
 § cop-06b COP-6
 # note = adverbe mis en relief : non temere est quod
@@ -62,11 +63,11 @@ opus opus NOUN 0 root @IMP-11
 est sum AUX 3 cop
 
 § imp-11b IMP-11
-# note = opus est + participe à l'ablatif, qui garde son objet
+# note = opus est + participe à l'ablatif, qui garde son objet : proposition, ccomp
 opus opus NOUN 0 root
 est sum AUX 1 cop
 istuc iste DET 4 obj @IMP-11
-exquisito exquiro VERB 1 obl:arg Case=Abl|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass @IMP-11
+exquisito exquiro VERB 1 ccomp Case=Abl|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass @IMP-11
 
 § obq-08a OBQ-8
 # note = cause d'une émotion : circonstant
@@ -282,12 +283,12 @@ bene bene ADV 4 advmod
 gesta gero VERB 5 advcl:abs Case=Abl|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass @ABS-6
 abeunt abeo VERB 0 root
 
-§ ptc-06a PTC-6
-# note = ante me censorem : prédicat nominal dominant sous préposition
+§ ptc-06a PTC-6 GEN-11
+# note = ante me censorem : prédicat nominal dominant sous préposition, proposition advcl
 anno annus NOUN 5 obl:tmod
-ante ante ADP 4 case @PTC-6
+ante ante ADP 4 mark @PTC-6 @GEN-11
 me ego PRON 4 nsubj @PTC-6
-censorem censor NOUN 5 obl:tmod @PTC-6
+censorem censor NOUN 5 advcl @PTC-6 @GEN-11
 decessit decedo VERB 0 root
 
 § ptc-07a PTC-7
@@ -487,7 +488,7 @@ illo ille DET 3 obl:cmp @CMP-9
 § cmp-10a CMP-10
 # note = deux comparatifs
 longior longus ADJ 0 root Case=Nom|Degree=Cmp|Gender=Fem|Number=Sing
-quam quam SCONJ 3 mark
+quam quam SCONJ 3 case
 latior latus ADJ 1 obl:cmp Case=Nom|Degree=Cmp|Gender=Fem|Number=Sing @CMP-10
 acies acies NOUN 1 nsubj
 fuit sum AUX 1 cop
@@ -748,9 +749,9 @@ aedium aedes NOUN 1 nmod @NOM-11
 latent lateo VERB 0 root
 
 § ptc-06b PTC-6
-# note = prédicat nominal dominant sujet (Tac. Ann. 1.36.2 ; II, § 15.144)
+# note = prédicat nominal dominant sujet (Tac. Ann. 1.36.2 ; II, § 15.144) : csubj
 augebat augeo VERB 0 root
 metum metus NOUN 1 obj
-gnarus gnarus ADJ 1 nsubj @PTC-6
+gnarus gnarus ADJ 1 csubj @PTC-6
 seditionis seditio NOUN 3 obl:arg
 hostis hostis NOUN 3 nsubj @PTC-6

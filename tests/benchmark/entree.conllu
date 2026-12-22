@@ -3046,8 +3046,8 @@
 5	manet	_	_	_	_	_	_	_	_
 
 # sent_id = ex-04
-# text = hanc dedi, urnam sacram
-1	hanc	_	_	_	_	_	_	_	_
+# text = eam dedi, urnam sacram
+1	eam	_	_	_	_	_	_	_	_
 2	dedi	_	_	_	_	_	_	_	_
 3	,	_	_	_	_	_	_	_	_
 4	urnam	_	_	_	_	_	_	_	_
@@ -6206,3 +6206,98 @@
 3	gnarus	_	_	_	_	_	_	_	_
 4	seditionis	_	_	_	_	_	_	_	_
 5	hostis	_	_	_	_	_	_	_	_
+
+# sent_id = gen-11a
+# text = ab urbe condita multi anni fluxerunt
+1	ab	_	_	_	_	_	_	_	_
+2	urbe	_	_	_	_	_	_	_	_
+3	condita	_	_	_	_	_	_	_	_
+4	multi	_	_	_	_	_	_	_	_
+5	anni	_	_	_	_	_	_	_	_
+6	fluxerunt	_	_	_	_	_	_	_	_
+
+# sent_id = gen-11c
+# text = ab urbe uenit
+1	ab	_	_	_	_	_	_	_	_
+2	urbe	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = gen-11b
+# text = cupidus urbis uidendae est
+1	cupidus	_	_	_	_	_	_	_	_
+2	urbis	_	_	_	_	_	_	_	_
+3	uidendae	_	_	_	_	_	_	_	_
+4	est	_	_	_	_	_	_	_	_
+
+# sent_id = cop-02d
+# text = hoc est quod bonum est
+1	hoc	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+3	quod	_	_	_	_	_	_	_	_
+4	bonum	_	_	_	_	_	_	_	_
+5	est	_	_	_	_	_	_	_	_
+
+# sent_id = cop-02e
+# text = uiuere est cogitare
+1	uiuere	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+3	cogitare	_	_	_	_	_	_	_	_
+
+# sent_id = cop-06e
+# text = quis est qui me uocat
+1	quis	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+3	qui	_	_	_	_	_	_	_	_
+4	me	_	_	_	_	_	_	_	_
+5	uocat	_	_	_	_	_	_	_	_
+
+# sent_id = cop-06f
+# text = quid est quod rides
+1	quid	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+3	quod	_	_	_	_	_	_	_	_
+4	rides	_	_	_	_	_	_	_	_
+
+# sent_id = cop-01q
+# text = quis est hic
+1	quis	_	_	_	_	_	_	_	_
+2	est	_	_	_	_	_	_	_	_
+3	hic	_	_	_	_	_	_	_	_
+
+# sent_id = rel-13e
+# text = praeter quos nominaui nemo uenit
+1	praeter	_	_	_	_	_	_	_	_
+2	quos	_	_	_	_	_	_	_	_
+3	nominaui	_	_	_	_	_	_	_	_
+4	nemo	_	_	_	_	_	_	_	_
+5	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = cor-06f
+# text = quantum scio, abiit
+1	quantum	_	_	_	_	_	_	_	_
+2	scio	_	_	_	_	_	_	_	_
+3	,	_	_	_	_	_	_	_	_
+4	abiit	_	_	_	_	_	_	_	_
+
+# sent_id = cir-13f
+# text = quod sciam, abiit
+1	quod	_	_	_	_	_	_	_	_
+2	sciam	_	_	_	_	_	_	_	_
+3	,	_	_	_	_	_	_	_	_
+4	abiit	_	_	_	_	_	_	_	_
+
+# sent_id = qq-04g
+# text = quantum ad me attinet, abeat
+1	quantum	_	_	_	_	_	_	_	_
+2	ad	_	_	_	_	_	_	_	_
+3	me	_	_	_	_	_	_	_	_
+4	attinet	_	_	_	_	_	_	_	_
+5	,	_	_	_	_	_	_	_	_
+6	abeat	_	_	_	_	_	_	_	_
+
+# sent_id = pre-07g
+# text = parati ad pugnandum erant
+1	parati	_	_	_	_	_	_	_	_
+2	ad	_	_	_	_	_	_	_	_
+3	pugnandum	_	_	_	_	_	_	_	_
+4	erant	_	_	_	_	_	_	_	_

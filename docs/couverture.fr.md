@@ -175,7 +175,7 @@ Le tableau suit la numérotation de Pinkster et couvre toutes les sections des d
 | 15.104–15.110 | Infinitive indépendante, exclamative, dans une relative | [ACI-5](phaenomena/accusativus-cum-infinitivo.md#regle), [MOD-4](phaenomena/modus.md#regle), [OR-6](phaenomena/oratio.md#regle), [COR-1](phaenomena/correlatiuae.md#regle) |
 | 15.111–15.113 | Nominatif et infinitif | [ACI-4](phaenomena/accusativus-cum-infinitivo.md#regle) |
 | 15.114–15.131 | Infinitif seul | [ACI-2](phaenomena/accusativus-cum-infinitivo.md#regle), [ACI-3](phaenomena/accusativus-cum-infinitivo.md#regle), [ACI-4](phaenomena/accusativus-cum-infinitivo.md#regle) |
-| 15.132–15.134 | Participe dominant argument | [PTC-3](phaenomena/participium.md#regle), [IMP-11](phaenomena/impersonalia.md#regle) |
+| 15.132–15.134 | Participe dominant argument | [PTC-3](phaenomena/participium.md#regle), [GEN-11](phaenomena/principia.md#regle), [IMP-11](phaenomena/impersonalia.md#regle) |
 | 15.135–15.142 | Gérondif et adjectif verbal arguments | [GER-4](phaenomena/gerundium-gerundivum.md#regle), [GER-3](phaenomena/gerundium-gerundivum.md#regle) |
 | 15.143–15.144 | Relative argument, proposition nominale | [REL-2](phaenomena/relativa.md#regle), [PTC-6](phaenomena/participium.md#regle) |
 | 16.1–16.6 | Circonstancielles, lieu | [CIR-1](phaenomena/circumstantiales.md#regle), [CIR-3](phaenomena/circumstantiales.md#regle) |

@@ -1,6 +1,6 @@
 # Prepositions
 
-*in urbem*, *mecum*, *magna cum laude*, *Tauro tenus*, *honoris causa*, *multis post annis*, *ante et post brumam*, *usque ad mortem*: in UD, a preposition is a function word. It depends as `case` on the noun it governs, and that noun carries the relation of the phrase (`obl`, `nmod`, `obl:lmod`…). The Latin treebanks apply this principle without exception. They diverge on:
+*in urbem*, *mecum*, *magna cum laude*, *Tauro tenus*, *honoris causa*, *multis post annis*, *ante et post brumam*, *usque ad mortem*: in UD, a preposition is a function word. It depends as `case` on the noun it governs, and that noun carries the relation of the phrase (`obl`, `nmod`, `obl:lmod`…). The Latin treebanks all apply this principle before a nominal. They diverge on:
 
 - *mecum* (fused or split);
 - *causa* and *gratia*;
@@ -10,7 +10,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **PRE-1.** A preposition is `ADP`, with the feature `AdpType=Prep`. It depends as `case` on the head of the phrase it governs: the noun, pronoun or nominalised word, never an adjective or determiner in that phrase. The head carries the relation of the phrase.
+    **PRE-1.** A preposition is `ADP`, with the feature `AdpType=Prep`. It depends as `case` on the head of the noun phrase it governs: the noun, pronoun or nominalised word, never an adjective or determiner in that phrase. Before a clause, it is `mark` (PRE-7). The head carries the relation of the phrase.
 
     The position of the preposition changes nothing. In *magna cum laude*, *cum* is `case` of *laude*; in *qua de causa*, *de* is `case` of *causa*.
 
@@ -34,9 +34,16 @@
 
     **PRE-6.** A preposition before an adverb (*ex inde*, *de repente*, *a foris*, *in perpetuum*, *de improuiso*) depends on that word as `case`. The word keeps its category, and the phrase takes the word's relation (`advmod`, `advmod:lmod`, or `obl` for a nominalised adjective). Adverbs written as one word (*abhinc*, *deinde*, *interea*, *postea*, *quamobrem*) are not split.
 
-    **PRE-7.** A preposition governing an infinitive or a clause (*inter ualere et aegrotare*, *praeter quod*, *pro eo quod*) depends on the infinitive or pronoun as `case`. The phrase is `obl`, or `advcl` if its head is a finite verb.
+    **PRE-7.** A preposition that introduces a clause is `mark` of the clause's predicate, not `case` ([GEN-11](principia.md#rule)). It remains `ADP`. This is the case before:
 
-    A preposition followed by *quam* (*antequam*, *postquam*, *priusquam*) is a compound subordinator ([CIR-5](circumstantiales.md#rule)), even when written as two words. *post* before a dating participle (*post traditam*) remains a preposition: `ADP` `case` of the participle, not `mark`.
+    - an infinitive (*inter ualere et aegrotare*);
+    - an autonomous relative clause (*praeter quos nominaui*) or a *quod* clause (*praeter quod*);
+    - a dominant participle or predicate (*ab urbe condita*, *ante me censorem*, [PTC-3](participium.md#rule), [PTC-6](participium.md#rule)), and the dating participle of Late Latin (*post traditam*);
+    - a gerund or gerundive ([GER-3](gerundium-gerundivum.md#rule)).
+
+    The group is `advcl` if it is an adjunct, `acl` if it complements a noun. If the verb or adjective requires it, it is `ccomp`, or `xcomp` for a gerund or an infinitive without a subject of its own ([GER-4](gerundium-gerundivum.md#rule)). When a pronoun carries the clause (*pro eo quod*), the preposition is `case` of the pronoun, which is `obl`, and the clause is its `acl` ([QQ-3](quod-quin.md#rule)).
+
+    A preposition followed by *quam* (*antequam*, *postquam*, *priusquam*) is a compound subordinator ([CIR-5](circumstantiales.md#rule)), even when written as two words.
 
     **PRE-8.** When two coordinated prepositions govern a single noun (*ante et post brumam*), the first is `case` of the noun, the second is `conj` of the first, and the conjunction is `cc` of the second. A preposition that is not repeated before coordinated nouns (*in urbe et agris*) depends only on the first conjunct ([CO-4](coordinatio.md#rule)).
 
@@ -56,7 +63,7 @@
 - Two prepositions can govern the same noun (*ante et post brumam*, § 12.23), hence PRE-8.
 - *causa* and *gratia* (§ 12.24, § 12.27) are grammaticalised ablatives, in which the genitive is explained as a noun's complement. They keep the agreement of the possessive, which is the basis of PRE-3.
 - *ergo* + genitive is the only true preposition with the genitive (§ 12.27).
-- UD attaches prepositions and postpositions as `case` to the head of the noun phrase. The feature `AdpType` distinguishes `Prep` from `Post`.
+- UD attaches prepositions and postpositions as `case` to the head of the noun phrase, and as `mark` to the predicate of the clause they introduce (PRE-7). Before an infinitive, ITTB and LLCT use `mark`. The feature `AdpType` distinguishes `Prep` from `Post`.
 - The [adnotationes-latinae](../normes/adnotationes.md) standard gives `AdpType=Prep` and splits multiword tokens.
 - In *On Latin Adverbs* (1972, § 9.1), Pinkster makes the government of a case the only criterion separating prepositions from adverbs. *ad* "about" (*occisis ad hominum milibus quattuor*, where the ablative is that of the ablative absolute), *praeter*, *prope* and *iuxta* are therefore adverbs when they govern nothing. *plus* in *cum equis plus quingentis* is also an adverb, comparable with *fere* (n. 6).
 - *usque* and *inde* before a preposition are described in I, § 10.35 (*inde a principio*, Pl. *Bac.* 1006). PRE-9 follows I, § 10.3 (appendix): the extent specifies an expression of relative position.
@@ -82,7 +89,7 @@
 - ***causa*, *gratia*.** Every treebank leaves them `NOUN`, which PRE-3 follows. Pinkster classes them as prepositions, but the agreement of the possessive argues against this.
 - **Prepositions with no complement.** Every treebank makes *ante* and *post* with no complement adverbs. ITTB tags *supra* "above" as `ADV` `advmod` (633 cases), and LLCT as `ADV` `fixed` in *supra scriptus* (968 cases).
 - ***usque*.** PROIEL and Perseus make it an adverb (`ADV` `advmod`, 141 cases in PROIEL). ITTB and UDante make it a second preposition (`ADP` `case`), so that the noun has two `case` dependents. LLCT mixes `ADV` `case` and `ADP` `case`.
-- ***post* + participle.** LLCT makes *post* the `mark` of a dating participle (*post traditam completa*, 412 cases), as if *traditam* were a clause. The other treebanks keep `case`.
+- ***post* + participle.** LLCT makes *post* the `mark` of a dating participle (*post traditam completa*, 412 cases), because *traditam* has the value of a clause ("after it was handed over"). The standard does the same (PRE-7). PROIEL keeps `case`.
 
 ## Frequencies
 

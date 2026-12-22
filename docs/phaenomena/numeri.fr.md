@@ -13,7 +13,7 @@
 
     **NUM-4.** Les ordinaux (*primus*, *secundus*… *millesimus*) sont `ADJ`, avec le trait `NumType=Ord`. Ils dépendent du nom en `amod`, ou prennent leur fonction quand ils sont seuls ([SUB-2](substantiuum.md#regle)) : *ad sextum dicendum*, *sextum* est `obl`. Seule exception : la fraction ou l'impôt nommés sans *pars* (*tertia* « le tiers », *decuma* « la dîme »), qui ont une entrée de nom, sont `NOUN` ([SUB-1](substantiuum.md#regle)) ; dans *tertia pars*, *tertia* est `ADJ` `amod`. Un ordinal composé (*uicesimus sextus*) suit NUM-3 : le premier mot est la tête, les suivants sont `flat`. Les formes adverbiales *primum*, *primo*, *secundo*, *tertio*, *postremo* (« premièrement ») sont `ADV` `advmod`.
 
-    **NUM-5.** Un chiffre romain est `NUM`, avec `NumForm=Roman`, et sa valeur dans MISC (`NumValue=10`). Employé comme cardinal (*milia passuum XX*), il est `nummod`. Employé comme ordinal (*legio X*, *anno XII*, *Kal. Ian. III*), il est `amod`, avec `NumType=Ord`. On prend l'ordinal quand le latin lirait un ordinal (*legio decima*, *anno duodecimo*).
+    **NUM-5.** Un chiffre romain a la catégorie et la relation du mot qu'on lirait, avec `NumForm=Roman`, et sa valeur dans MISC (`NumValue=10`). Lu comme cardinal (*milia passuum XX*), il est `NUM` `nummod`. Lu comme ordinal (*legio X*, *anno XII*, *Kal. Ian. III*), il est `ADJ` `amod`, avec `NumType=Ord`, comme *decimus* (NUM-4). On prend l'ordinal quand le latin lirait un ordinal (*legio decima*, *anno duodecimo*).
 
     **NUM-6.** Les distributifs (*singuli*, *bini*, *terni*) sont `ADJ` avec `NumType=Dist`, et `amod` du nom. Les adverbes multiplicatifs (*semel*, *bis*, *ter*, *quater*, *deciens*, *milliens*, lemme toujours en *-iens*, [LN-4](../lemmatisatio/numeralia.md)) sont `ADV` avec `NumType=Mult`, et `advmod` du verbe ou du nombre qu'ils multiplient (*bis mille*).
 
@@ -22,11 +22,11 @@
 **Tests.**
 
 1. Cardinal ou nom de nombre ? Si le mot régit un génitif ou porte un multiplicateur (*milia*, *centena milia*), c'est la tête (NUM-2). Sinon c'est un `nummod`.
-2. Chiffre romain cardinal ou ordinal ? On le lit à voix haute. Si le latin dirait *decem*, il est `nummod`. S'il dirait *decimus*, il est `amod`.
+2. Chiffre romain cardinal ou ordinal ? On le lit à voix haute. Si le latin dirait *decem*, il est `NUM` `nummod`. S'il dirait *decimus*, il est `ADJ` `amod`.
 
-**Fondements.** Pinkster décrit les numéraux parmi les classes de mots (I, ch. 3) et parmi les modificateurs du groupe nominal (I, ch. 11). Il traite *milia* + génitif comme une construction partitive, à côté de l'apposition partitive des noms de mesure (§ 11.88), d'où NUM-2. UD définit `nummod` pour un nombre qui modifie un nom, et `NumType` (`Card`, `Ord`, `Dist`, `Mult`) et `NumForm` pour la classe et la graphie du nombre. Pour les nombres composés, UD emploie `flat` dans les langues où aucun des éléments n'est clairement la tête, ou `compound`. Les treebanks latins qui annotent le plus de nombres composés emploient `flat` (Perseus, LLCT), d'où NUM-3. La norme [adnotationes-latinae](../normes/adnotationes.md) fixe le chiffre romain : `NUM`, `NumForm=Roman`, valeur dans MISC, ordinaux en `amod` avec `NumType=Ord`. NUM-5 la suit.
+**Fondements.** Pinkster décrit les numéraux parmi les classes de mots (I, ch. 3) et parmi les modificateurs du groupe nominal (I, ch. 11). Il traite *milia* + génitif comme une construction partitive, à côté de l'apposition partitive des noms de mesure (§ 11.88), d'où NUM-2. UD définit `nummod` pour un nombre qui modifie un nom, et `NumType` (`Card`, `Ord`, `Dist`, `Mult`) et `NumForm` pour la classe et la graphie du nombre. Pour les nombres composés, UD emploie `flat` dans les langues où aucun des éléments n'est clairement la tête, ou `compound`. Les treebanks latins qui annotent le plus de nombres composés emploient `flat` (Perseus, LLCT), d'où NUM-3. La norme [adnotationes-latinae](../normes/adnotationes.md) fixe le chiffre romain : `NUM`, `NumForm=Roman`, valeur dans MISC, ordinaux en `amod` avec `NumType=Ord`. NUM-5 la suit, sauf pour la catégorie de l'ordinal : UD range les ordinaux parmi les `ADJ`, quelle que soit leur graphie, et *legio X* a ainsi le même arbre que *legio decima*.
 
-**Par rapport à adnotationes-latinae.** La présente fiche reprend la norme pour les chiffres romains (NUM-5). Elle tranche les autres cas sans s'en écarter.
+**Par rapport à adnotationes-latinae.** La présente fiche reprend la norme pour les chiffres romains, sauf l'ordinal, `ADJ` et non `NUM` (NUM-5, 22 décembre 2026). Elle tranche les autres cas sans s'en écarter.
 
 ## En bref
 

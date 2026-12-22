@@ -9,18 +9,18 @@ ac atque SCONJ 5 mark @CMP-1:HDUL
 putabam puto VERB 2 advcl:cmp @CMP-3 @CMP-5
 
 § cmp-02a CMP-2 CMP-1
-# note = second terme nominal sans verbe : obl:cmp, quam mark du terme
+# note = second terme nominal sans verbe : obl:cmp, quam case du terme
 hic hic DET 3 nsubj
 est sum AUX 3 cop
 melior bonus ADJ 0 root Degree=Cmp @LJ-3:L
-quam quam SCONJ 5 mark @CMP-1:HDU
+quam quam SCONJ 5 case @CMP-1:HDU
 ille ille DET 3 obl:cmp Case=Nom @CMP-2
 
 § cmp-02b CMP-2
 # note = second terme prépositionnel sans verbe : obl:cmp, pas d'orphan
 libentius libenter ADV 6 advmod Degree=Cmp @LA-4:L
 Romae Roma PROPN 6 obl:lmod Case=Loc
-quam quam SCONJ 5 mark
+quam quam SCONJ 5 case
 in in ADP 5 case
 agris ager NOUN 1 obl:cmp @CMP-2 @CMP-5
 uiuit vivo VERB 0 root
@@ -56,7 +56,7 @@ Marcus Marcus PROPN 3 nsubj
 magis magis ADV 3 advmod @LA-4:L @LEM-4:L
 idoneus idoneus ADJ 0 root
 est sum AUX 3 cop
-quam quam SCONJ 6 mark
+quam quam SCONJ 6 case
 Gaius Gaius PROPN 3 obl:cmp @CMP-5
 
 § cmp-05b CMP-5 ACI-2
@@ -77,7 +77,7 @@ putabam puto VERB 1 advcl:cmp @CMP-5:H
 # note = idem… atque : le second terme dépend de idem, obl:cmp
 idem idem DET 2 obj
 sentio sentio VERB 0 root
-atque atque SCONJ 4 mark @CMP-1:HDUL
+atque atque SCONJ 4 case @CMP-1:HDUL
 tu tu PRON 1 obl:cmp @CMP-5 @CMP-2
 
 § cmp-06a CMP-6
@@ -137,7 +137,7 @@ putabam puto VERB 2 advcl:cmp @COR-3:H @CMP-5:H
 tam tam ADV 2 advmod @COR-4
 fortis fortis ADJ 0 root
 erat sum AUX 2 cop
-quam quam SCONJ 5 mark
+quam quam SCONJ 5 case @COR-4
 Caesar Caesar PROPN 2 obl:cmp @COR-4
 
 § cor-05 COR-5 CO-6

@@ -175,7 +175,7 @@ The table follows Pinkster's numbering and covers every section of both volumes,
 | 15.104–15.110 | Independent, exclamatory, relative accusative and infinitive | [ACI-5](phaenomena/accusativus-cum-infinitivo.md#rule), [MOD-4](phaenomena/modus.md#rule), [OR-6](phaenomena/oratio.md#rule), [COR-1](phaenomena/correlatiuae.md#rule) |
 | 15.111–15.113 | Nominative and infinitive | [ACI-4](phaenomena/accusativus-cum-infinitivo.md#rule) |
 | 15.114–15.131 | Prolative infinitive | [ACI-2](phaenomena/accusativus-cum-infinitivo.md#rule), [ACI-3](phaenomena/accusativus-cum-infinitivo.md#rule), [ACI-4](phaenomena/accusativus-cum-infinitivo.md#rule) |
-| 15.132–15.134 | Dominant participle as argument | [PTC-3](phaenomena/participium.md#rule), [IMP-11](phaenomena/impersonalia.md#rule) |
+| 15.132–15.134 | Dominant participle as argument | [PTC-3](phaenomena/participium.md#rule), [GEN-11](phaenomena/principia.md#rule), [IMP-11](phaenomena/impersonalia.md#rule) |
 | 15.135–15.142 | Gerundial and gerundival argument clauses | [GER-4](phaenomena/gerundium-gerundivum.md#rule), [GER-3](phaenomena/gerundium-gerundivum.md#rule) |
 | 15.143–15.144 | Relative clause as argument, nominal clause | [REL-2](phaenomena/relativa.md#rule), [PTC-6](phaenomena/participium.md#rule) |
 | 16.1–16.6 | Satellite clauses, space | [CIR-1](phaenomena/circumstantiales.md#rule), [CIR-3](phaenomena/circumstantiales.md#rule) |

@@ -26,16 +26,16 @@ hostem hostis NOUN 3 obj
 fugientem fugio VERB 3 advcl:pred VerbForm=Part @PTC-2
 cepit capio VERB 0 root
 
-§ ptc-03a PTC-3
-# note = participe dominant sous préposition : tête du groupe, nom nsubj:pass, groupe obl
-de de ADP 3 case
+§ ptc-03a PTC-3 GEN-11
+# note = participe dominant sous préposition : tête d'une proposition advcl, nom nsubj:pass, préposition mark
+de de ADP 3 mark @GEN-11
 urbe urbs NOUN 3 nsubj:pass @PTC-3
-capta capio VERB 4 obl VerbForm=Part|Voice=Pass @PTC-3
+capta capio VERB 4 advcl VerbForm=Part|Voice=Pass @PTC-3 @GEN-11
 narrat narro VERB 0 root
 
 § ptc-03b PTC-3
-# note = participe dominant en fonction de sujet
-occisus occido VERB 4 nsubj VerbForm=Part|Voice=Pass @PTC-3
+# note = participe dominant en fonction de sujet : csubj
+occisus occido VERB 4 csubj VerbForm=Part|Voice=Pass @PTC-3
 dictator dictator NOUN 1 nsubj:pass @PTC-3
 pulcherrimum pulcher ADJ 5 amod Degree=Sup @LJ-3:L @LEM-4:L
 uidebatur video VERB 0 root Voice=Pass
@@ -43,9 +43,9 @@ facinus facinus NOUN 4 xcomp
 
 § ptc-03c PTC-3 PRE-7
 # note = participe dominant déponent : le nom est nsubj, non nsubj:pass
-post post ADP 3 case
+post post ADP 3 mark
 Christum Christus PROPN 3 nsubj @PTC-3
-natum nascor VERB 4 obl:tmod VerbForm=Part|Voice=Pass @PTC-3:H
+natum nascor VERB 4 advcl VerbForm=Part|Voice=Pass @PTC-3
 scripsit scribo VERB 0 root
 
 § ptc-04 PTC-4 SUB-2
@@ -103,11 +103,11 @@ quod qui PRON 1 xcomp:relcl @REL-2
 es sum AUX 2 cop
 
 § rel-02e REL-2 COP-2
-# note = relative autonome attribut de sum : sum tête, la relative xcomp:relcl
-hoc hic DET 2 nsubj
-est sum AUX 0 root @COP-2:HDU
+# note = relative autonome attribut de sum : son prédicat est la tête, le sujet de sum nsubj:outer, sum cop:outer
+hoc hic DET 4 nsubj:outer @COP-2
+est sum AUX 4 cop:outer @COP-2:HDU
 quod qui PRON 4 obj @REL-3
-uolo volo VERB 2 xcomp:relcl @REL-2
+uolo volo VERB 0 root @REL-2
 
 § rel-03 REL-3 DET-3 EX-6
 # note = relatif déterminant : DET det sous le lemme qui

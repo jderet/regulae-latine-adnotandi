@@ -5,9 +5,9 @@
 ## Rule
 
 !!! abstract "Standard"
-    **CMP-1.** *quam* introducing the second term of a comparison is `SCONJ` `mark`. It depends on the second term of the comparison. So does *atque* / *ac* after *alius*, *aliter*, *idem*, *aeque*, *par*, *similis*, *contra*, *perinde*, *proinde*, *pariter*, *secus* and *iuxta*, and *et* after the same words (*aeque et tu*). In *ac si* and *quam si*, both words are `mark` ([CIR-10](circumstantiales.md#rule)).
+    **CMP-1.** *quam* introducing the second term of a comparison is `SCONJ` and depends on that second term: as `case` if it is a single term (CMP-2), as `mark` if it is a clause (CMP-3), like any introducer ([GEN-11](principia.md#rule)). So does *atque* / *ac* after *alius*, *aliter*, *idem*, *aeque*, *par*, *similis*, *contra*, *perinde*, *proinde*, *pariter*, *secus* and *iuxta*, and *et* after the same words (*aeque et tu*). In *ac si* and *quam si*, both words are `mark` ([CIR-10](circumstantiales.md#rule)).
 
-    **CMP-2.** A verbless second term is `obl:cmp`, whether it is a nominal (noun, pronoun, substantivized adjective) or a prepositional phrase: *melior quam reditus*, *plus quam semel*. It keeps the case it would have in the clause, and its own dependents stay attached to it. There is no `orphan`.
+    **CMP-2.** A verbless second term is `obl:cmp`, whether it is a nominal (noun, pronoun, substantivized adjective) or a prepositional phrase: *melior quam reditus*, *plus quam semel*. *quam* is its `case`. The term keeps the case it would have in the clause, and its own dependents stay attached to it. There is no `orphan`.
 
     **CMP-3.** A second term that contains a verb (finite, infinitive or participle) is `advcl:cmp`: *maior quam putabam*. So is a verbless second term that keeps two constituents, each of which would depend on the verb: *plus Caesar equitibus quam Pompeius peditibus ualebat*. It is `advcl:cmp`, with the remnant promoted by the order of [ELL-1](ellipsis.md#rule) and the others as `orphan`.
 
@@ -43,19 +43,19 @@
 - Pinkster (II, ch. 20; § 14.1 (iii)) describes degree comparison as a relation "between two constituents within the same clause". It resembles coordination, and the verb is rarely expressed after *quam* (§ 20.5).
 - *atque* is used after expressions of identity and difference (§ 20.6).
 - The ablative of comparison is mostly restricted to comparative adjectives and adverbs (§ 20.7).
-- A single term is therefore not a reduced clause: it is `obl:cmp`, not `advcl:cmp`.
+- A single term is therefore not a reduced clause: it is `obl:cmp`, not `advcl:cmp`. UD says the same: the introducer of the second term is `case` before a nominal and `mark` before a clause, hence CMP-1. The Latin treebanks keep `mark` and `advcl:cmp` in both cases.
 - UD attaches the second term to the word that carries the degree (in English, *than John* depends on *taller*, not on *more*).
 - The subtype `obl:cmp` is used by CIRCSE and UDante for the ablative.
 - For Pinkster, *quam* + superlative, *quamuis* and *quamlibet* "however", and expressions like *mirum quam* are degree modifiers of the adjective (I, § 11.97–11.98: *admodum quam saevos*, *mirum quam inimicus*). The concessive use of *quamuis* derives from this (§ 11.97). Hence CMP-7. For Pinkster, *multo*, *paulo*, *tanto*, *quanto*, *aliquanto*, *nimio* and *nihilo* with a comparative are adjectives of amount in the ablative of measure, also used with *malo*, *praesto* and *ante* (II, § 20.10; *On Latin Adverbs*, p. 14, on *multo maius*). Hence CMP-6. *longe* is an adverb there. *multum* (*multum maius*) is an adverb in *On Latin Adverbs* (p. 14) and a neuter accusative in II, § 20.10; this standard follows LA-3. PROIEL makes *quam* + superlative `ADV` `advmod` (29 times out of 37).
 - For the following rules, Pinkster (II): § 20.9, numerical limit (CMP-8); § 20.8, second term in the dative, in the genitive or under a preposition (CMP-9); § 20.5, 20.10–20.14 and 16.53, *quam* without a comparative, double comparative and *quam ut* (CMP-10); § 19.61 and 20.10, *magis* "rather" and superfluous *magis* (CMP-11); § 20.31–20.32, reinforced superlative (CMP-12). *mirum quantum* and its variants are described in I, § 7.135, 10.65 and 11.98.
 
-**Compared with adnotationes-latinae.** The rule is the same (decision 33). This page settles the attachment after *magis* (CMP-5), on which CIRCSE (on the verb) and Perseus (on the comparative) disagree, and the threshold for an elliptical clause (CMP-3).
+**Compared with adnotationes-latinae.** The rule is the same for the relation of the second term (decision 33). It departs from that standard on *quam* before a single term: `case`, not `mark` (22 December 2026), to follow UD. This page settles the attachment after *magis* (CMP-5), on which CIRCSE (on the verb) and Perseus (on the comparative) disagree, and the threshold for an elliptical clause (CMP-3).
 
 ## At a glance
 
 | Standard | *bove latior* (ablative) | *melior quam reditus* (noun) | *magis … quam* (adverb) |
 |---|---|---|---|
-| UD (general rule) | `obl`; `obl:cmp` subtype specific to Latin | no common rule | — |
+| UD (general rule) | `obl`; `obl:cmp` subtype specific to Latin | `obl`, introducer `case`; the Latin page also has `advcl:cmp` | — |
 | [CIRCSE](../normes/circse.md) | **`obl:cmp`** | `advcl:cmp` (16), `obl:cmp` (2); *quam* SCONJ `mark` | term on **the verb** |
 | [Perseus](../normes/perseus.md) | `obl` | `advcl:cmp`; *quam* SCONJ `mark` | term on the comparative |
 | [PROIEL (UD)](../normes/proiel-ud.md) | `obl` or `obl:arg` | **term under *quam***, with the relation of its case (`nsubj`, `obj`, `obl`); *quam* ADV `advmod` of the comparative | term under *quam* |

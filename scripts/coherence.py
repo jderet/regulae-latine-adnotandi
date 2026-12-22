@@ -338,7 +338,8 @@ Forme, FO = enum("Forme", ["PRES", "PPP", "PPP_DEP", "FUT", "GDV", "GER"])
 NomP, NO = enum("NomP", ["AUCUN", "SUJET", "OBJET", "ARG_AUTRE", "NON_ARG", "ABL_ABS", "ABL_SANS_NOM"])
 Cadre, CA = enum("Cadre", ["CIRC", "NOM", "ADJ", "VERBE"])
 UposP, UPP = enum("UposP", ["VERB", "ADJ", "NOUN"])
-RelP, RLP = enum("RelP", ["acl", "amod", "advcl_pred", "advcl_abs", "advcl", "xcomp", "nominale", "fonction"])
+RelP, RLP = enum("RelP", ["acl", "amod", "advcl_pred", "advcl_abs", "advcl", "xcomp", "ccomp", "nominale", "proposition",
+                             "fonction"])
 NomRel, NR = enum("NomRel", ["aucun", "propre", "nsubj", "nsubj_pass"])
 PARTICIPES = ["PRES", "PPP", "PPP_DEP", "FUT"]
 
@@ -403,7 +404,9 @@ def regles_ptc(ancienne):
     def r_ptc3(e, s):      # PTC-3 : tête du groupe, le nom nsubj:pass, le groupe prend la relation du nom
         # depuis le 15 décembre 2026 : nsubj:pass ou nsubj selon la voix, comme ABS-2
         sujet = un(s["nomrel"], NR, ["nsubj", "nsubj_pass"]) if corrige else s["nomrel"] == NR["nsubj_pass"]
-        return Implies(And(part(e), e["dom"], Not(absolu(e))), And(s["rel"] == RLP["nominale"], sujet))
+        # depuis le 22 décembre 2026 : une proposition (advcl, csubj, ccomp, acl), et non la relation du nom (GEN-11)
+        rel = RLP["proposition"] if corrige else RLP["nominale"]
+        return Implies(And(part(e), e["dom"], Not(absolu(e))), And(s["rel"] == rel, sujet))
 
     def r_ptc4(e, s):
         return Implies(e["subst"], s["rel"] == RLP["fonction"])
@@ -438,7 +441,9 @@ def regles_ptc(ancienne):
         c = e["cadre"]
         return Implies(nd, And(Implies(c == CA["CIRC"], s["rel"] == RLP["advcl"]),
                                Implies(c == CA["NOM"], s["rel"] == RLP["acl"]),
-                               Implies(c == CA["ADJ"], s["rel"] == RLP["xcomp"]),
+                               # depuis le 22 décembre 2026 : ccomp de l'adjectif si l'adjectif verbal a son sujet (CN-2)
+                               Implies(c == CA["ADJ"], s["rel"] == (If(e["forme"] == FO["GDV"], RLP["ccomp"], RLP["xcomp"])
+                                                                    if corrige else RLP["xcomp"])),
                                Implies(c == CA["VERBE"], s["rel"] == RLP["xcomp"]),
                                Implies(And(c == CA["VERBE"], e["forme"] == FO["GDV"]), s["nomrel"] == NR["propre"])))
 
@@ -462,12 +467,17 @@ def regles_ptc(ancienne):
                    # complète un autre nom (pacis petendae causa) et peut avoir son sujet
                    Implies(And(un(s["rel"], RLP, ["acl", "amod", "advcl_pred"]), part_ou_adj(e)),
                            un(s["nomrel"], NR, ["propre", "aucun"])),
-                   Implies(s["rel"] == RLP["nominale"], un(s["nomrel"], NR, ["nsubj", "nsubj_pass"])),
+                   Implies(un(s["rel"], RLP, ["nominale", "proposition"]), un(s["nomrel"], NR, ["nsubj", "nsubj_pass"])),
                    Implies(s["rel"] == RLP["fonction"], e["subst"]))
+
+    def r_gen11(e, s):     # GEN-11 : un sujet propre exclut xcomp et les relations nominales ; xcomp n'en a pas
+        if ancienne:
+            return BoolVal(True)
+        return Implies(un(s["nomrel"], NR, ["nsubj", "nsubj_pass"]), Not(un(s["rel"], RLP, ["xcomp", "nominale", "fonction"])))
 
     regles = [("PTC-1", r_ptc1), ("PTC-2", r_ptc2), ("PTC-3", r_ptc3), ("PTC-4", r_ptc4), ("PTC-5", r_ptc5),
               ("SUB-1/2", r_sub), ("ABS-1/2/3", r_abs), ("GER-1", r_ger1), ("GER-2", r_ger2), ("GER-4", r_ger4),
-              ("or et verifier.py", r_or), ("arbre", r_arbre)]
+              ("or et verifier.py", r_or), ("arbre", r_arbre), ("GEN-11", r_gen11)]
     return regles + [("voix (ABS-2, COP-3)", r_voix)]
 
 
@@ -589,8 +599,9 @@ def regles_par(ancienne):
         return Implies(And(mot(e, "et", "aut", "uel", "sed", "nec", "uerum", "ceterum"), emploi(e, "PHRASE", "COORD")),
                        cc(s))
 
-    def r_neg5(e, s):      # NEG-5 : nec CCONJ ; « pas même » : advmod:neg
-        return Implies(mot(e, "nec"), And(s["upos"] == UQ["CCONJ"],
+    def r_neg5(e, s):      # NEG-5 : nec CCONJ ; « pas même » : advmod:neg, PART depuis le 22 décembre 2026
+        pas_meme = UQ["CCONJ"] if ancienne else UQ["PART"]
+        return Implies(mot(e, "nec"), And(s["upos"] == If(emploi(e, "PAS_MEME"), pas_meme, UQ["CCONJ"]),
                                           Implies(emploi(e, "PAS_MEME"), s["rel"] == RQ["advmod_neg"])))
 
     def r_par2(e, s):      # PAR-2 : connecteurs PART discourse, jamais cc ni advmod ; uero ADV advmod hors connecteur
@@ -618,7 +629,8 @@ def regles_par(ancienne):
         return BoolVal(True) if corrige else Implies(mot(e, "ceterum"), s["upos"] == UQ["ADV"])
 
     def r_par7(e, s):      # PAR-7 : liste fermée des PART
-        return Implies(s["upos"] == UQ["PART"], mot(e, "quidem", "uero", "enim", "igitur", "quoque"))
+        return Implies(s["upos"] == UQ["PART"], Or(mot(e, "quidem", "uero", "enim", "igitur", "quoque"),
+                                                   And(mot(e, "nec"), emploi(e, "PAS_MEME"))))
 
     return [("CO-2/CO-6", r_co2), ("PAR-1", r_par1), ("NEG-5", r_neg5), ("PAR-2", r_par2), ("NEG-4", r_neg4),
             ("PAR-4", r_par4), ("FOC (test 2)", r_foc), ("SUB-3", r_sub3), ("PAR-7", r_par7)]
@@ -649,7 +661,7 @@ TeteP, TE = enum("TeteP", ["VERBE", "VERBE_PASSIF", "IMPERSONNEL", "SUM_PRED", "
 FonctionP, FP = enum("FonctionP", ["ARG", "SUJET", "CIRC", "ATTRIBUT"])
 ClasseV, CV = enum("ClasseV", ["ORDINAIRE", "VOLONTE", "PAROLE"])   # VOLONTE : patior, uolo, nolo, malo, cupio
 RelPr, RP = enum("RelPr", ["ccomp", "csubj", "csubj_pass", "xcomp", "acl", "advcl", "ccomp_relcl", "csubj_relcl",
-                           "advcl_relcl", "xcomp_relcl", "acl_relcl", "ccomp_reported", "csubj_reported"])
+                           "advcl_relcl", "xcomp_relcl", "acl_relcl", "ccomp_reported", "csubj_reported", "tete"])
 
 
 def prop_entree():
@@ -745,7 +757,7 @@ def regles_prop(ancienne):
 
     def r_rel2(e, s):      # REL-2 : relative autonome, relation de sa fonction + :relcl
         r = ty(e, "REL_AUTONOME")
-        attr_sum = s["rel"] == RP["xcomp_relcl"]   # depuis le 20 décembre : attribut de sum (COP-2), xcomp:relcl
+        attr_sum = s["rel"] == RP["tete"]   # depuis le 22 décembre : attribut de sum, donc tête (COP-1, COP-2)
         return And(Implies(And(r, fo(e, "SUJET")), s["rel"] == RP["csubj_relcl"]),
                    Implies(And(r, fo(e, "ARG"), verbal(e)), s["rel"] == RP["ccomp_relcl"]),
                    Implies(And(r, fo(e, "CIRC")), s["rel"] == RP["advcl_relcl"]),
@@ -1000,7 +1012,7 @@ TermeC, TMC = enum("TermeC", ["ABL", "NOMINAL", "PREP", "VERBE", "DEUX"])
 RelC, RC = enum("RelC", ["obl_cmp", "advcl_cmp", "advcl", "conj"])
 TeteC, TTC = enum("TeteC", ["DEGRE", "MODIFIE", "PREDICAT", "CORRELATIF", "PREMIER_TERME"])
 # DEGRE : le mot qui porte le degré (comparatif, malo, prius, alius…) ; MODIFIE : le mot gradué par magis, tam
-IntroC, IC = enum("IntroC", ["SCONJ_mark", "CCONJ_cc", "relatif", "aucun"])
+IntroC, IC = enum("IntroC", ["SCONJ_mark", "SCONJ_case", "CCONJ_cc", "relatif", "aucun"])
 
 
 def cmp_entree():
@@ -1038,7 +1050,15 @@ def regles_cmp(ancienne):
     degre = ["SYNTH", "ANALYT", "VERBE_PREF", "EGAL", "IDENTITE"] + ([] if corrige else ["TEMPS"])
 
     def r_cmp1(e, s):      # CMP-1 : quam (atque après alius, idem…) qui introduit le second terme : SCONJ mark
-        return Implies(And(ty(e, *degre), Not(tm(e, "ABL"))), s["intro"] == IC["SCONJ_mark"])
+        # depuis le 22 décembre 2026 : case devant un seul terme, mark devant une proposition (GEN-11)
+        intro = If(tm(e, "NOMINAL", "PREP"), IC["SCONJ_case"], IC["SCONJ_mark"]) if corrige else IC["SCONJ_mark"]
+        return Implies(And(ty(e, *degre), Not(tm(e, "ABL"))), s["intro"] == intro)
+
+    def r_gen11(e, s):     # GEN-11 : l'introducteur d'une proposition est mark, celui d'un seul terme est case
+        if ancienne:
+            return BoolVal(True)
+        return And(Implies(s["intro"] == IC["SCONJ_case"], s["rel"] == RC["obl_cmp"]),
+                   Implies(s["intro"] == IC["SCONJ_mark"], s["rel"] != RC["obl_cmp"]))
 
     def r_cmp23(e, s):     # CMP-2 : terme sans verbe obl:cmp ; CMP-3 : verbe ou deux constituants advcl:cmp
         return And(Implies(And(ty(e, *degre), tm(e, "NOMINAL", "PREP")), s["rel"] == RC["obl_cmp"]),
@@ -1089,7 +1109,7 @@ def regles_cmp(ancienne):
 
     return [("CMP-1", r_cmp1), ("CMP-2/3", r_cmp23), ("CMP-4", r_cmp4), ("CMP-5", r_cmp5), ("CIR-5", r_cir5),
             ("CMP-5 identité", r_identite), ("COR-1/2/3", r_cor1), ("COR-4", r_cor4), ("COR-5", r_cor5),
-            ("COR-6", r_cor6), ("COR-7", r_cor7), ("COR-8", r_cor8)]
+            ("COR-6", r_cor6), ("COR-7", r_cor7), ("COR-8", r_cor8), ("GEN-11", r_gen11)]
 
 
 # ============================================================================================= PRED
@@ -1333,10 +1353,9 @@ def regles_neg(ancienne):
                    Implies(em(e, "SUBORD"), a(s, "SCONJ", "mark", "PREDICAT_SUBORDONNEE")),
                    Implies(em(e, "NE_QUIDEM"), a(s, "PART", "advmod_neg", "MOT")))
 
-    def r_neg5(e, s):      # NEG-5 : nec CCONJ ; cc du conjoint ; « pas même » advmod:neg du mot mis en relief
-        return And(Implies(m(e, "nec"), s["upos"] == UPN["CCONJ"]),
-                   Implies(em(e, "COORD"), a(s, "CCONJ", "cc", "CONJOINT")),
-                   Implies(em(e, "PAS_MEME"), a(s, "CCONJ", "advmod_neg", "MOT")))
+    def r_neg5(e, s):      # NEG-5 : nec CCONJ cc du conjoint ; « pas même » PART (depuis le 22 décembre 2026) advmod:neg
+        return And(Implies(em(e, "COORD"), a(s, "CCONJ", "cc", "CONJOINT")),
+                   Implies(em(e, "PAS_MEME"), a(s, "PART" if corrige else "CCONJ", "advmod_neg", "MOT")))
 
     def r_neg6(e, s):      # NEG-6 : nemo, nihil PRON ; nullus DET ; numquam, nusquam, nequaquam ADV ; nihil adverbial obl
         # (ces mots gardent leur fonction : leur tête est celle de la fonction, notée PREDICAT par convention)
@@ -1566,9 +1585,9 @@ def regles_num(ancienne):
                    Implies(em(e, "ORD_SEUL"), a(s, "ADJ", "fonction", "PROPRE")),
                    Implies(em(e, "ORDRE"), a(s, "ADV", "advmod", "VERBE")))
 
-    def r_num56(e, s):     # NUM-5 : chiffre romain NUM, nummod ou amod ; NUM-6 : distributifs ADJ amod, bis ADV
+    def r_num56(e, s):     # NUM-5 : chiffre romain NUM nummod ou ADJ amod ; NUM-6 : distributifs ADJ amod, bis ADV
         return And(Implies(em(e, "ROMAIN_CARD"), a(s, "NUM", "nummod", "NOM")),
-                   Implies(em(e, "ROMAIN_ORD"), a(s, "NUM", "amod", "NOM")),
+                   Implies(em(e, "ROMAIN_ORD"), a(s, "ADJ" if corrige else "NUM", "amod", "NOM")),   # 22 déc.
                    Implies(m(e, "singuli"), a(s, "ADJ", "amod", "NOM")),
                    Implies(em(e, "MULT_NOMBRE"), a(s, "ADV", "advmod", "NOMBRE")),
                    Implies(em(e, "MULT_VERBE"), a(s, "ADV", "advmod", "VERBE")))
@@ -2238,7 +2257,7 @@ CATEGORIES = {   # mot : [(emploi, catégorie, règle)]
     "ergo": [("connecteur", "PART", "PAR-2"), ("+ génitif", "ADP", "PAR-2")],
     "quam": [("second terme", "SCONJ", "CMP-1"), ("+ superlatif", "ADV", "CMP-7")],
     "ante": [("+ accusatif", "ADP", "PRE-4"), ("« auparavant »", "ADV", "PRE-4")],
-    "neque": [("coordonnant", "CCONJ", "NEG-5"), ("« pas même »", "CCONJ", "NEG-5")],
+    "neque": [("coordonnant", "CCONJ", "NEG-5"), ("« pas même »", "PART", "NEG-5")],
     "ubi": [("de lieu", "ADV", "CIR-3"), ("de temps", "SCONJ", "CIR-2")],
     "quo": [("de lieu", "ADV", "CIR-3"), ("but", "SCONJ", "CIR-2")],
     "quando": [("interrogatif", "ADV", "INT-1"), ("de temps", "SCONJ", "CIR-2")],
@@ -2253,7 +2272,7 @@ CAT_NOMMES_GEN8 = ["uero", "ergo", "quam", "ante"]          # PAR-2, COR-5, PRE-
 # depuis le 21 décembre : GEN-8 nomme aussi les coordonnants et subordonnants à plusieurs emplois
 CAT_NOMMES_CORRIGE = ["et", "uel", "tum", "cum", "ut", "modo", "atque", "licet"]
 # depuis le 22 décembre : et ceux que CIR-2, CIR-3, INT-1, CMP-7, QQ-5, FIX-4 et ORD-4 traitent selon l'emploi
-CAT_NOMMES_CORRIGE += ["ubi", "quo", "quando", "quotiens", "quamuis", "quin", "quod", "inter"]
+CAT_NOMMES_CORRIGE += ["ubi", "quo", "quando", "quotiens", "quamuis", "quin", "quod", "inter", "neque"]
 
 
 def famille_cat(ancienne, n):
@@ -2358,7 +2377,7 @@ ConfigC, CCF = enum("ConfigC", ["ATQUE_COMPARATIF", "ATQUE_COORD", "CUM_TEMPOREL
                                 "TUM_TEMPS", "NEC_PAS_MEME", "ET_AUSSI", "PROPE_REGIT", "USQUE_REGIT", "UNA_CUM",
                                 "GDV_ACCORDE", "MULTUM_ADVERBE", "TANTUM_ADVERBE", "GDV_AD", "GDV_CAUSA", "GDV_OBJET",
                                 "CLAM_REGIT", "PALAM_REGIT", "QUI_ADVERBE"])
-UposCF, UCF = enum("UposCF", ["CCONJ", "SCONJ", "ADV", "ADP", "VERB", "DET"])
+UposCF, UCF = enum("UposCF", ["CCONJ", "SCONJ", "ADV", "ADP", "VERB", "DET", "PART"])
 RelCF, RCF = enum("RelCF", ["cc", "mark", "advmod_emph", "advmod_tmod", "advmod_neg", "advmod", "case", "advcl",
                             "acl", "xcomp", "amod"])
 TeteCF, TCF = enum("TeteCF", ["GARDE", "MONTE"])     # le mot garde sa tête, ou prend celle de sa tête (GER-2)
@@ -2438,10 +2457,10 @@ def regles_conv(ancienne):
         return And(s["upos"] == UCF[up], s["rel"] == RCF[rel], s["lemme"] == LCF[lem], s["tete"] == TCF[tete])
 
     return [("CO-2", lambda e, s: Implies(c(e, "ATQUE_COORD", "SED_COORD"), a(s, "CCONJ", "cc"))),
-            ("CMP-1/CIR-2 (GEN-8)", lambda e, s: Implies(c(e, "ATQUE_COMPARATIF", "CUM_TEMPOREL", "QUAM_SECOND_TERME"),
-                                                         a(s, "SCONJ", "mark"))),
+            ("CMP-1/CIR-2 (GEN-8)", lambda e, s: Implies(c(e, "ATQUE_COMPARATIF", "CUM_TEMPOREL"), a(s, "SCONJ", "mark"))),
+            ("CMP-1/CMP-2", lambda e, s: Implies(c(e, "QUAM_SECOND_TERME"), a(s, "SCONJ", "case"))),
             ("LT-3 (GEN-8)", lambda e, s: Implies(c(e, "TUM_TEMPS"), a(s, "ADV", "advmod_tmod"))),
-            ("NEG-5", lambda e, s: Implies(c(e, "NEC_PAS_MEME"), a(s, "CCONJ", "advmod_neg"))),
+            ("NEG-5", lambda e, s: Implies(c(e, "NEC_PAS_MEME"), a(s, "PART", "advmod_neg"))),
             ("FOC-2", lambda e, s: Implies(c(e, "ET_AUSSI"), a(s, "ADV", "advmod_emph"))),
             ("PRE-4/PRE-5", lambda e, s: Implies(c(e, "PROPE_REGIT", "USQUE_REGIT", *pre4_ajouts),
                                                  a(s, "ADP", "case"))),
@@ -2606,15 +2625,15 @@ def noms_ls6():
 NOMMES_OR = {
     "ADV": {"ORD-4": "inter per", "PRE-4": "ad ante", "FOC-2": "et", "PAR-7": "etiam", "LA-3": "multum mane", "QQ-5": "quin",
             "MOD-2": "sodes", "LD-9": "occulte", "REL-12": "cum"},
-    "ADP": {"PRE-4": "contra clam post ultra usque", "PRE-1": "inter", "PAR-2": "ergo"},
+    "ADP": {"PRE-4": "contra clam post praeter ultra usque", "PRE-1": "inter", "PAR-2": "ergo"},
     "CCONJ": {"PAR-1": "ceterum", "CO-6": "cum tum", "NEG-5": "neque", "COR-5": "quam tam", "CO-2": "ue uel", "CO-12": "nedum",
               "CO-14": "ut ita"},
     "SCONJ": {"CMP-1": "atque quam", "CIR-2": "licet ni qui quo quotiens ubi", "FOC-4": "modo", "COR-1": "quasi sicut tamquam uelut ut",
               "NEG-3": "ne"},
     "PART": {"ORD-5": "cumque", "NEG-1": "non haud ne", "FIX-4": "quod", "FOC-2": "quoque", "PAR-2": "uero",
-             "INT-3": "an"},
+             "INT-3": "an", "NEG-5": "neque"},
     "NOUN": {"LS-6": noms_ls6(), "LS-3": "superi"}, "PROPN": {"LS-4": "atheniensis"},
-    "INTJ": {"VOC-3": "ecce hercle"}, "NUM": {"DET-4": "unus", "NUM-1": "quingenti trecenti"}, "ADJ": {"NP-6": "aprilis", "GEN-8": "necesse"},
+    "INTJ": {"VOC-3": "ecce hercle"}, "NUM": {"DET-4": "unus", "NUM-1": "quingenti trecenti"}, "ADJ": {"NP-6": "aprilis", "GEN-8": "necesse", "NUM-5": "x iii"},
     "VERB": {"COP-4": "fio", "LX-7": "aio"}, "AUX": {"COP-1": "sum"},
 }
 
@@ -3092,7 +3111,7 @@ def famille_mots(ancienne, n):
 CtxV_N, CV_N = enum("CtxV_N", ["AD_PACEM_PETENDAM", "PACIS_PETENDAE_CAUSA", "CUPIDUS_VRBIS_VIDENDAE",
                                "PONTEM_FACIENDVM_CVRAT", "AGRIS_COLENDIS_PRAEEST", "LIBROS_LEGENDOS_MISIT",
                                "VIR_LAVDANDVS", "IVS_IVRANDVM", "EVERTENDAE_REI_PVBLICAE_EST"])
-RelV_N, RV_N = enum("RelV_N", ["advcl", "acl", "xcomp", "advcl_pred", "amod", "tete"])
+RelV_N, RV_N = enum("RelV_N", ["advcl", "acl", "xcomp", "ccomp", "advcl_pred", "amod", "tete"])
 NomV_N, NV_N = enum("NomV_N", ["nsubj_pass", "obj_du_verbe", "sa_place"])
 # relation et place se décident ensemble : une seule sortie, le couple
 CoupleV_N, KV_N = enum("CoupleV_N", [f"{a}__{b}" for a in RV_N for b in NV_N])
@@ -3124,7 +3143,9 @@ def regles_gdv(ancienne):
     def r_ger4(e, s):
         arg = c(e, "PONTEM_FACIENDVM_CVRAT", "AGRIS_COLENDIS_PRAEEST")
         r = And(Implies(c(e, "AD_PACEM_PETENDAM"), rel(s, "advcl")), Implies(c(e, "PACIS_PETENDAE_CAUSA"), rel(s, "acl")),
-                Implies(Or(arg, c(e, "CUPIDUS_VRBIS_VIDENDAE")), rel(s, "xcomp")))
+                Implies(c(e, "PONTEM_FACIENDVM_CVRAT"), rel(s, "xcomp")),
+                # depuis le 22 décembre 2026 : le nom reste sujet de l'adjectif verbal, donc ccomp (GEN-11, CN-2)
+                Implies(c(e, "AGRIS_COLENDIS_PRAEEST", "CUPIDUS_VRBIS_VIDENDAE"), rel(s, "xcomp" if ancienne else "ccomp")))
         if ancienne:       # « argument d'un verbe : xcomp, avec l'objet du verbe en obj », quel que soit le cas
             return And(r, Implies(arg, nom(s, "obj_du_verbe")))
         return And(r, Implies(c(e, "PONTEM_FACIENDVM_CVRAT"), nom(s, "obj_du_verbe")))
@@ -3139,6 +3160,9 @@ def regles_gdv(ancienne):
     def r_prd1(e, s):      # PRD-1 : le prédicat secondaire dépend du verbe en advcl:pred
         return Implies(c(e, "LIBROS_LEGENDOS_MISIT"), rel(s, "advcl_pred"))
 
+    def r_gen11(e, s):     # GEN-11 : xcomp n'a pas de sujet propre
+        return BoolVal(True) if ancienne else Implies(rel(s, "xcomp"), Not(nom(s, "nsubj_pass")))
+
     def r_ptc1(e, s):      # PTC-1, GER-1 : un VERB n'est jamais amod
         return Not(rel(s, "amod"))
 
@@ -3149,7 +3173,7 @@ def regles_gdv(ancienne):
         return Implies(c(e, "EVERTENDAE_REI_PVBLICAE_EST"), rel(s, "tete"))
 
     return [("GER-2", r_ger2), ("GER-4", r_ger4), ("OBQ-1", r_obl), ("PRD-1", r_prd1), ("PTC-1", r_ptc1),
-            ("FIX-3", r_fix3), ("COP-1", r_cop1)] + ([] if ancienne else [("GER-6", r_ger6)])
+            ("FIX-3", r_fix3), ("COP-1", r_cop1), ("GEN-11", r_gen11)] + ([] if ancienne else [("GER-6", r_ger6)])
 
 
 # ============================================================================================ LIA
@@ -3329,7 +3353,27 @@ VOISINES = {
     "mari tranquillo (mari)": {"LT-11": "obl", "GEN-6": "obl"},
     "nomen mihi Phronesium est (nom donné)": {"COP-5": "tête", "COP-1": "tête"},
     "nomen indidit Gelasimo (nom donné)": {"COP-5": "xcomp", "OC-6": "xcomp"},
-    "Charilaus fuit qui uenit (relative)": {"COP-6": "xcomp:relcl", "COP-2": "xcomp:relcl", "REL-2": "xcomp:relcl"},
+    "Charilaus fuit qui uenit (relative)": {"COP-6": "xcomp:relcl > tête", "COP-2": "xcomp:relcl > tête",
+                                            "REL-2": "xcomp:relcl > tête", "COP-1": "tête"},
+    # révision du 22 décembre 2026 (cas 23)
+    "hoc est quod uolo (hoc)": {"COP-2": "nsubj > nsubj:outer", "REL-2": "nsubj > nsubj:outer"},
+    "uiuere est cogitare (uiuere)": {"COP-2": "csubj:outer", "COP-1": "csubj:outer"},
+    "quis est qui uocat (quis)": {"COP-6": "nsubj > tête", "COP-1": "nsubj > tête", "DET-3": "tête"},
+    "quis est qui uocat (relative)": {"COP-6": "xcomp:relcl > csubj:relcl", "REL-2": "csubj:relcl", "CN-4": "csubj:relcl"},
+    "ab urbe condita (ab)": {"PTC-3": "case > mark", "PRE-7": "mark", "GEN-11": "mark"},
+    "ab urbe condita (condita)": {"PTC-3": "obl > advcl", "GEN-11": "advcl", "PRE-7": "advcl"},
+    "ante me censorem (censorem)": {"PTC-6": "obl:tmod > advcl", "GEN-11": "advcl", "PTC-3": "advcl"},
+    "praeter quos nominaui (praeter)": {"REL-13": "case > mark", "PRE-7": "case > mark", "GEN-11": "mark"},
+    "parati ad pugnandum (pugnandum)": {"PRE-7": "ccomp > xcomp", "GER-4": "xcomp", "GEN-11": "xcomp", "CN-2": "xcomp"},
+    "cupidus urbis uidendae (uidendae)": {"GER-4": "xcomp > ccomp", "CN-2": "ccomp", "GEN-11": "ccomp"},
+    "opus est istuc exquisito (exquisito)": {"IMP-11": "obl:arg > ccomp", "GEN-11": "ccomp"},
+    "melior quam reditus (quam)": {"CMP-1": "mark > case", "CMP-2": "mark > case", "GEN-11": "case"},
+    "maior quam putabam (quam)": {"CMP-1": "mark", "CMP-3": "mark", "GEN-11": "mark"},
+    "tamquam patrem colit (tamquam)": {"OC-5": "mark", "COR-2": "mark"},
+    "quantum scio (proposition)": {"CIR-13": "advcl:relcl > advcl:cmp", "COR-6": "advcl:cmp"},
+    "quantum ad me attinet (proposition)": {"QQ-4": "advcl:relcl > advcl:cmp", "COR-6": "advcl:cmp"},
+    "legio X (X)": {"NUM-5": "NUM amod > ADJ amod", "NUM-4": "ADJ amod", "NP-5": "ADJ amod"},
+    "uicit, rem non difficilem (rem)": {"NOM-7": "appos > advcl:pred", "PRD-1": "advcl:pred"},
     "bibentes sunt (sunt)": {"COP-7": "aux", "PTC-5": "aux"},
     "uenit in mentem (in mentem)": {"IMP-9": "obl:arg", "LT-4": "obl:arg", "OBQ-6": "obl:arg"},
     "coepta est oppugnari (oppugnari)": {"IMP-10": "xcomp", "ACI-2": "xcomp"},
@@ -3425,7 +3469,7 @@ VOISINES = {
     # expressions figées, ordre
     "nescio quem uideo (quem)": {"INT-7": "fixed", "FIX-2": "fixed", "FIX-1": "non fixed > fixed", "FIX-3": "non fixed > fixed"},
     "cancer ater, is olet (cancer)": {"EX-1": "dislocated", "ORD-1": "appos > dislocated"},
-    "is olet, cancer (cancer)": {"EX-4": "appos", "ORD-1": "appos"},
+    "is olet, cancer (cancer)": {"EX-4": "appos > dislocated", "ORD-1": "appos > dislocated"},
     "Gallos uicit et Belgas (Belgas)": {"ORD-3": "conj", "CO-1": "conj"},
     "magnum nobis attulit dolorem (magnum)": {"ORD-2": "amod"},
     "inter enim iecta est (inter)": {"ORD-4": "ADV advmod", "SEG-6": "ADV advmod", "GEN-8": "ADV advmod"},
@@ -3440,8 +3484,8 @@ VOISINES = {
     "pertinet ad rem (rem)": {"LT-4": "obl:arg", "OBQ-6": "obl:arg"},
     "honoris causa uenit (causa)": {"PRE-3": "NOUN obl"},
     "ad pugnandum uenit (ad)": {"GER-3": "mark"},
-    "post traditam epistulam (post)": {"PRE-7": "case"},
-    "inter ualere et aegrotare (inter)": {"PRE-7": "case"},
+    "post traditam epistulam (post)": {"PRE-7": "case > mark", "PTC-3": "case > mark"},
+    "inter ualere et aegrotare (inter)": {"PRE-7": "case > mark", "GEN-11": "mark"},
     "de repente uenit (repente)": {"PRE-6": "ADV advmod:tmod", "LT-3": "ADV advmod:tmod"},
     "delenda est Carthago (est)": {"GER-5": "aux:pass", "COP-3": "aux:pass"},
     "quibus rebus cognitis (rebus)": {"ABS-5": "nsubj:pass", "ABS-2": "nsubj:pass"},

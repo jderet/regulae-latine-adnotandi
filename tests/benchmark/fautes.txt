@@ -82,6 +82,20 @@ imp-07c 1 lemme=sibi                   -> LEM-5 conv
 lh-01 1 rel=advmod                     -> PRE-1
 li-01 1 upos=ADV                       -> PRE-1
 cn-05 2 rel=case                       -> GER-3 conv
+pre-07a 1 rel=case                     -> PRE-7 conv
+ptc-03c 1 rel=case                     -> PRE-7 conv
+rel-13e 1 rel=case                     -> PRE-7 conv
+
+// Proposition ou groupe nominal (GEN-11), introducteurs de comparaison, copule du niveau supérieur
+ptc-03c 3 rel=obl                      -> GEN-11 conv
+ptc-03b 1 rel=nsubj                    -> GEN-11 conv
+ger-04d 2 rel=xcomp                    -> GEN-11 conv
+gen-11b 3 rel=xcomp                    -> GEN-11 conv
+cmp-02a 4 rel=mark                     -> CMP-1 conv
+cmp-03a 3 rel=case                     -> CMP-1
+cop-02d 2 rel=cop                      -> COP-2
+nom-07 4 rel=appos                     -> NOM-7
+num-05a 2 upos=NUM                     -> NUM-5 conv
 lh-01b 1 rel=advmod                    -> CIR-1
 ag-01 1 rel=advmod                     -> AG-3
 ag-01 1 tete=3                         -> AG-3
@@ -89,10 +103,11 @@ ag-05a 3 rel=obl:agent                 -> AG-5 conv
 ag-05b 6 rel=obl:agent                 -> AG-5 conv
 fix-01a 2 rel=case,tete=3              -> FIX-1
 
-// Bornes des exemptions : une négation promue ne porte que des restes (NEG-7), nec « pas même » seul est admis en advmod:neg (NEG-5), nescio en det seulement s'il est figé (INT-7)
+// Bornes des exemptions : une négation promue ne porte que des restes (NEG-7), nec est PART advmod:neg « pas même », CCONJ ailleurs (NEG-5), nescio en det seulement s'il est figé (INT-7)
 neg-07b 1 rel=nsubj                    -> NEG-1
-neg-05 1 rel=advmod                    -> FOC-2 conv
-neg-05 1 lemme=et,traits=_             -> FOC-2
+neg-05 1 upos=CCONJ                    -> NEG-5 conv
+neg-05 1 upos=CCONJ,rel=advmod         -> NEG-5 conv
+neg-05 1 lemme=et,upos=CCONJ,traits=_  -> FOC-2
 int-07c 2 rel=obj,tete=4               -> DET-5
 
 // Borne de l'exemption reparandum (EX-9) : un coordonnant hors de cc, fixed, conj et reparandum reste signalé

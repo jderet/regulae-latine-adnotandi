@@ -13,7 +13,7 @@
 
     Le Vocabularium n'a qu'une entrée par adverbe, mais il y publie tantôt une graphie, tantôt l'autre (*quinquiens*, *viciens*, *centiens*, mais *decies*, *septies*, *millies*). La norme garde l'identifiant de l'entrée et rend la série régulière. *-iens* est la finale du LASLA et de presque tous les treebanks de textes classiques. *pluries*, *multoties*, *paucies* et *bifaries*, qui ne viennent pas d'un nombre, gardent la graphie du Vocabularium.
 
-    **LN-5. Chiffres.** Un nombre écrit en chiffres romains (*XII*, *III*, *iii*) ou arabes (*12*) a sa forme pour lemme, telle qu'écrite, avec `NumForm=Roman` pour les chiffres romains et la valeur en MISC (`NumValue=12`) (décision 53). On ne le remplace jamais par le nombre en lettres (PROIEL : *III* ⇒ *tres*). Un chiffre romain suivi d'une abréviation ordinale reste un seul mot.
+    **LN-5. Chiffres.** Un nombre écrit en chiffres romains (*XII*, *III*, *iii*) ou arabes (*12*) a sa forme pour lemme, telle qu'écrite, avec `NumForm=Roman` pour les chiffres romains et la valeur en MISC (`NumValue=12`) (décision 53). Un chiffre romain est `NUM` s'il se lit comme un cardinal, `ADJ` s'il se lit comme un ordinal ([NUM-5](../phaenomena/numeri.md#regle)). On ne le remplace jamais par le nombre en lettres (PROIEL : *III* ⇒ *tres*). Un chiffre romain suivi d'une abréviation ordinale reste un seul mot.
 
     **LN-6. Composés.** Un nombre composé écrit en plusieurs mots (*viginti quinque*) : chaque mot a son lemme ; écrit en un mot (*duodeviginti*, *undeviginti*), lemme = la vedette du Vocabularium.
 

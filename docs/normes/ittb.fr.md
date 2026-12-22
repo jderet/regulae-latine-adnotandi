@@ -14,7 +14,7 @@
 - **Latin scolastique** : le phénomène le plus visible est la proposition infinitive sujet d'un verbe impersonnel (*oportet*, *necesse est*) : l'infinitif y est `csubj`, plus souvent que `ccomp` (voir la [fiche](../phaenomena/accusativus-cum-infinitivo.md)).
 - **Lemmes en minuscules et en u/i**. L'XPOS reprend le code morphologique de l'*Index Thomisticus* de R. Busa (`C1|grn1|casD|gen2`). MISC ajoute `TraditionalMood` et `TraditionalTense`, les noms latins des modes et des temps.
 - **Gérondif et adjectif verbal** sont rendus par `VerbForm=Part` avec `Aspect=Prosp` et `Voice=Pass`, sans distinction entre les deux.
-- **Sous-types de l'harmonisation** : `advcl:abs`, `advcl:pred`, `obl:arg`, `obl:agent`, `obl:lmod`, relatives sans antécédent en `:relcl`, ainsi que des sous-types propres (`cop:outer`, `nsubj:outer`, `csubj:cleft`).
+- **Sous-types de l'harmonisation** : `advcl:abs`, `advcl:pred`, `obl:arg`, `obl:agent`, `obl:lmod`, relatives sans antécédent en `:relcl`, ainsi que d'autres sous-types : `cop:outer` et `nsubj:outer`, que la norme emploie aussi ([COP-2](../phaenomena/copula.md#regle)), et `csubj:cleft`.
 - Les découpages *dev* et *test* sont pris dans la *Summa contra Gentiles*.
 
 ## Références

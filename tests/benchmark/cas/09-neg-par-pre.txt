@@ -60,8 +60,8 @@ quidem quidem PART 1 fixed @NEG-4 @FIX-2
 uenit venio VERB 0 root
 
 § neg-05 NEG-5
-# note = nec « pas même », sans conjoint : advmod:neg du mot mis en relief
-nec neque CCONJ 2 advmod:neg Polarity=Neg @NEG-5:HDUF
+# note = nec « pas même », sans conjoint : PART advmod:neg du mot mis en relief
+nec neque PART 2 advmod:neg Polarity=Neg @NEG-5:HDUF
 Caesar Caesar PROPN 3 nsubj
 uenit venio VERB 0 root
 
@@ -366,9 +366,9 @@ postea postea ADV 2 advmod:tmod @PRE-6:S @SEG-2:S
 uenit venio VERB 0 root
 
 § pre-07a PRE-7
-# note = préposition qui régit un infinitif : case de l'infinitif, groupe obl
-inter inter ADP 2 case @PRE-7
-ualere valeo VERB 6 obl VerbForm=Inf @PRE-7
+# note = préposition qui introduit un infinitif : mark de l'infinitif, groupe advcl
+inter inter ADP 2 mark @PRE-7
+ualere valeo VERB 6 advcl VerbForm=Inf @PRE-7
 et et CCONJ 4 cc
 aegrotare aegroto VERB 2 conj VerbForm=Inf
 multum multum ADV 6 advmod
@@ -383,10 +383,10 @@ uenit venio VERB 5 advcl
 abiit abeo VERB 0 root
 
 § pre-07c PRE-7 PTC-3
-# note = post + participe de date : case
-post post ADP 3 case @PRE-7:HDU
+# note = post + participe de date : ADP mark
+post post ADP 3 mark @PRE-7:HDU
 urbem urbs NOUN 3 nsubj:pass
-conditam condo VERB 4 obl:tmod VerbForm=Part|Voice=Pass
+conditam condo VERB 4 advcl VerbForm=Part|Voice=Pass @PRE-7
 regnauit regno VERB 0 root
 
 § pre-08a PRE-8

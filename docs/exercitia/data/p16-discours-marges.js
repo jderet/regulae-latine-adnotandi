@@ -1,7 +1,7 @@
 /* Partie 16 : discours rapporté, apostrophe, marges de la phrase, ponctuation, expressions figées, ordre des mots. */
 EXERCITIA.part({
   id: 'marges', num: 16, titre: 'Discours, marges de la phrase et ponctuation',
-  resume: 'ccomp:reported, csubj:reported, parataxis:reporting ; vocatif, ecce, uae ; thème (dislocated), queue ; ponctuation ; fixed ; hyperbate.',
+  resume: 'ccomp:reported, csubj:reported, parataxis:reporting ; vocatif, ecce, uae ; thème et queue (dislocated) ; ponctuation ; fixed ; hyperbate.',
   regles: ['OR-1…7', 'VOC-2', 'VOC-4', 'VOC-5', 'EX-1…7', 'FIX-1…4', 'ORD-1', 'ORD-2'],
   intro: `Cette partie traite de ce qui entoure la proposition : le **discours rapporté** et son verbe introducteur, l'**apostrophe** et les interjections, le **thème** détaché, la **ponctuation**, les **expressions figées**. Ici, la ponctuation est écrite et annotée.`,
   sections: [
@@ -43,13 +43,13 @@ EXERCITIA.part({
       titre: 'Thème, queue, racine',
       lecon: `- **Thème** : groupe nominal en tête, sans fonction marquée dans la proposition qui suit, souvent repris par un pronom (*ille uir, eum non noui*) : \`dislocated\` du prédicat. Le pronom de reprise garde sa fonction (EX-1).
 - Un constituant en tête qui porte une **préposition** ou un cas de complément (*de amicitia…*) n'est **pas** un thème : \`obl\` (EX-2).
-- **Queue** : précision ajoutée après la proposition, de même référent qu'un constituant (*eum laudo, Marcum*) : \`appos\` de ce constituant (EX-4).
+- **Queue** : groupe ajouté après la proposition, de même référent qu'un constituant. Il double un **pronom** (*eum laudo, Marcum*) : \`dislocated\` du prédicat, comme le thème. Il précise un **nom** (*pretium recepi, denarios decem*) : \`appos\` de ce nom (EX-4).
 - Une **parenthèse** sans lien grammatical est \`parataxis\` du prédicat hôte (EX-5).
 - Chaque phrase a **une seule racine**, le prédicat de sa principale ; le point-virgule et le deux-points ne coupent pas la phrase (EX-7).`,
       ex: [
         { s: 'ille ille DET 2 det; uir vir NOUN 5 dislocated; eum is DET 5 obj; non non PART 5 advmod:neg; noui nosco VERB 0 root', fr: 'Cet homme-là, je ne le connais pas.', ask: [['rel', 2, ['obj', 'nsubj', 'appos']], ['rel', 3]], n: { 2: 'Groupe en tête sans fonction marquée, repris par *eum* : `dislocated` (EX-1).', 3: 'Le pronom de reprise garde sa fonction (EX-1).', 5: '*noui* « je connais » : lemme *nosco* (LV-6).' }, r: 'EX-1 LV-6' },
         { s: 'de de ADP 2 case; amicitia amicitia NOUN 4 obl; multa multus DET 4 obj; dixit dico VERB 0 root', fr: 'Sur l\'amitié, il a dit beaucoup de choses.', ask: [['rel', 2, ['dislocated', 'nmod', 'obl:arg']]], n: { 2: 'Un constituant en tête avec une préposition n\'est pas un thème : `obl` (EX-2).' }, r: 'EX-2' },
-        { s: 'eum is DET 2 obj; laudo laudo VERB 0 root; Marcum Marcus PROPN 1 appos', fr: 'Je le loue, Marcus.', ask: [['rel', 3, ['dislocated', 'obj', 'vocative']], ['head', 3]], n: { 3: 'Queue de même référent que *eum* : `appos` de ce constituant, même pronom (EX-4).' }, r: 'EX-4' },
+        { s: 'eum is DET 2 obj; laudo laudo VERB 0 root; Marcum Marcus PROPN 2 dislocated', fr: 'Je le loue, Marcus.', ask: [['rel', 3, ['appos', 'obj', 'vocative']], ['head', 3]], n: { 3: 'Queue qui double le pronom *eum*, déjà objet : `dislocated` du prédicat, comme un thème (EX-4).' }, r: 'EX-4' },
         { t: 'qcm', q: 'Une phrase de l\'édition contient deux propositions principales séparées par un point-virgule. Combien de racines ?', o: ['Une : le point-virgule ne coupe pas la phrase ; la seconde principale dépend de la première', 'Deux : une par principale', 'Autant que de verbes', 'Aucune : on choisit la ponctuation comme tête'], a: 0, e: 'Chaque phrase a une seule racine ; le point, le point d\'interrogation et le point d\'exclamation seuls la délimitent (EX-7).', r: 'EX-7' },
       ]
     },

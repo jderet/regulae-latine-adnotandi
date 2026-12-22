@@ -32,7 +32,7 @@ scripsit scribo VERB 0 root
 pater pater NOUN 3 nsubj
 est sum AUX 3 cop
 maior magnus ADJ 0 root Degree=Cmp
-quam quam SCONJ 5 mark
+quam quam SCONJ 5 case
 filius filius NOUN 3 obl:cmp @GEN-7 @CMP-2
 
 § gen-08b GEN-8 PRE-4
@@ -63,7 +63,7 @@ fugerunt fugio VERB 0 root @ABS-5
 
 § aci-05b ACI-5 MOD-4
 # note = infinitif de narration : racine, sujet au nominatif nsubj
-ego ego PRON 2 nsubj @ACI-5
+ego ego PRON 3 nsubj @ACI-5
 illum ille DET 3 obj
 sequi sequor VERB 0 root VerbForm=Inf @ACI-5
 
@@ -279,10 +279,10 @@ enim enim PART 3 discourse @PAR-6:H
 uenit venio VERB 0 root
 
 § nom-07b NOM-7
-# note = id quod… en apposition de proposition : appos du prédicat
+# note = id quod… en apposition de proposition : advcl:pred du prédicat
 uicit vinco VERB 0 root
 , , PUNCT 3 punct
-id is DET 1 appos @NOM-7
+id is DET 1 advcl:pred @NOM-7
 quod qui PRON 5 nsubj
 decuit decet VERB 3 acl:relcl
 
@@ -348,7 +348,7 @@ loquimur loquor VERB 0 root
 tam tam ADV 2 advmod @COR-4:HDU
 doctus doctus ADJ 0 root
 est sum AUX 2 cop
-quam quam SCONJ 5 mark
+quam quam SCONJ 5 case
 frater frater NOUN 2 obl:cmp @COR-4
 
 § cor-07b COR-7
@@ -386,12 +386,13 @@ uidi video VERB 0 root
 # note = quod ad me attinet : quod relatif, nsubj d'attinet ; relative autonome, non dislocated (II, § 16.38)
 quod qui PRON 4 nsubj @QQ-4:LUD
 ad ad ADP 3 case
-me ego PRON 4 obl
+me ego PRON 4 obl:arg
 attinet attineo VERB 6 advcl:relcl @EX-2 @QQ-4
 , , PUNCT 4 punct
 consentio consentio VERB 0 root
 
 § ex-04b EX-4
+# paire = ex-4
 # note = queue après la proposition, référent d'un nom : appos
 pretium pretium NOUN 2 obj
 recepi recipio VERB 0 root

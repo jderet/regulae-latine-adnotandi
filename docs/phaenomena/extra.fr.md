@@ -20,7 +20,12 @@ Les treebanks emploient ces relations très inégalement :
     - reprise par un pronom (*qui… is*, *quae… ea*, *quicumque… ei*), elle est `acl:relcl` de ce pronom ([REL-1](relativa.md#regle)) ;
     - reprise par un adverbe (*ubi… ibi*, *quocumque… illic*, *cum… tum*, *ut… ita*), elle dépend du prédicat principal ([REL-2](relativa.md#regle), [CIR-3](circumstantiales.md#regle), [CIR-4](circumstantiales.md#regle)), et l'adverbe garde sa relation (`advmod:lmod`, `advmod:tmod`, `advmod`).
 
-    **EX-4.** Une queue, c'est-à-dire une précision ajoutée après la proposition et qui désigne le même référent qu'un de ses constituants (*hanc… sacram urnam Veneris* ; *pretium recepi, argento soledos dece*), est `appos` de ce constituant ([NOM-3](nomen.md#regle)), même si c'est un pronom. Elle n'est pas `dislocated`. Une queue introduite par *dico* (« je veux dire ») a *dico* pour tête, en `parataxis`.
+    **EX-4.** Une queue est un groupe ajouté après la proposition et qui désigne le même référent qu'un de ses constituants. Ce constituant décide.
+
+    - C'est un pronom (*eum laudo, Marcum*) : le pronom remplit la fonction et le groupe la double. Il est `dislocated` du prédicat, comme le thème (EX-1), dont il est le symétrique.
+    - C'est un nom (*pretium recepi, argento soledos dece*) : le groupe le précise. Il en est l'`appos` ([NOM-3](nomen.md#regle)), même séparé par le verbe.
+
+    Une proposition qui développe un pronom (*hoc scio, eum uenisse*) reste `acl` de ce pronom ([QQ-3](quod-quin.md#regle)). Une queue introduite par *dico* (« je veux dire ») a *dico* pour tête, en `parataxis`.
 
     **EX-5.** Une parenthèse, c'est-à-dire une phrase ou une proposition insérée sans lien grammatical (*balbi non sumus*, *nec quisquam alius affuit*), est `parataxis` du prédicat de la proposition hôte. Exceptions :
 
@@ -48,10 +53,10 @@ Les treebanks emploient ces relations très inégalement :
 **Tests.**
 
 1. Thème ou complément ? Si le constituant en tête porte la marque de cas ou la préposition qu'exige sa fonction dans la proposition, c'est un complément (EX-2). Sinon, s'il est au nominatif sans être le sujet, ou repris par un pronom, c'est un thème (EX-1).
-2. Queue ou `dislocated` ? Si le constituant ajouté a le même cas et le même référent qu'un constituant de la proposition, c'est une apposition (EX-4).
+2. Queue `dislocated` ou `appos` ? On supprime le groupe ajouté et on regarde ce qu'il reprend : un pronom, c'est `dislocated` ; un nom, c'est `appos` (EX-4). Un démonstratif séparé du nom qu'il détermine n'est pas repris (*hanc… urnam* « cette urne ») : il est `det` ([ORD-2](ordo.md#regle)).
 3. Parenthèse ou coordination ? Si l'insertion coupe la proposition hôte, ou si elle commente l'énoncé sans le continuer, c'est une parenthèse (EX-5). Sinon, voir [CO-5](coordinatio.md#regle).
 
-**Fondements.** Pinkster (II, § 22.13–22.16) distingue trois fonctions extérieures à la proposition. Le thème la précède et oriente le destinataire. Il est souvent repris par un pronom, et la littérature générative l'appelle « dislocation à gauche » (§ 22.14). Le cadre (« setting », comme *de forma*) n'a pas de relation grammaticale avec la proposition. La queue suit la proposition et précise un de ses constituants, « comme les appositions nominales » (§ 22.16). De là viennent EX-1, EX-4 et les tests 1 et 2. EX-2 traite le cadre prépositionnel comme un circonstant, parce que sa préposition porte une relation que UD peut exprimer. La parenthèse est insérée dans une unité hôte sans en affecter la structure (§ 22.44–22.45), d'où EX-5. Pinkster distingue la phrase de la proposition (§ 2.3), d'où EX-7.
+**Fondements.** Pinkster (II, § 22.13–22.16) distingue trois fonctions extérieures à la proposition. Le thème la précède et oriente le destinataire. Il est souvent repris par un pronom, et la littérature générative l'appelle « dislocation à gauche » (§ 22.14). Le cadre (« setting », comme *de forma*) n'a pas de relation grammaticale avec la proposition. La queue suit la proposition et précise un de ses constituants, « comme les appositions nominales » (§ 22.16). De là viennent EX-1, EX-4 et les tests 1 et 2. La norme s'écarte de Pinkster pour la queue d'un pronom : il la compare à une apposition, mais UD la range avec le thème, en `dislocated` (« dislocation à droite »), et la place ne doit pas changer la relation ([ORD-1](ordo.md#regle)). EX-2 traite le cadre prépositionnel comme un circonstant, parce que sa préposition porte une relation que UD peut exprimer. La parenthèse est insérée dans une unité hôte sans en affecter la structure (§ 22.44–22.45), d'où EX-5. Pinkster distingue la phrase de la proposition (§ 2.3), d'où EX-7.
 
 UD définit `dislocated` pour les éléments antéposés ou postposés qui n'ont pas de relation centrale dans la proposition, `parataxis` pour les éléments juxtaposés ou insérés, `reparandum` pour les reprises, et `dep` pour ce qu'on ne peut pas analyser. La règle de ponctuation est celle de la norme adnotationes-latinae, qui reprend les principes d'UD.
 
@@ -63,7 +68,7 @@ EX-10 suit II, § 14.16 et 24.13 : le démonstratif et l'adverbe préparent la p
 
 | Norme | thème (*cancer ater, is…*) | relative reprise (*qui…, is*) | queue (*pretium…, soledos dece*) | parenthèse | ponctuation finale |
 |---|---|---|---|---|---|
-| UD (règle générale) | `dislocated` | — | `dislocated` ou `appos` | `parataxis` | racine |
+| UD (règle générale) | `dislocated` | — | `dislocated` d'un pronom, `appos` d'un nom | `parataxis` | racine |
 | [CIRCSE](../normes/circse.md) | `dislocated:nsubj` | — | — | `parataxis` | pas de ponctuation |
 | [Perseus](../normes/perseus.md) | — | — | — | `parataxis` | racine |
 | [PROIEL (UD)](../normes/proiel-ud.md) | `dislocated` | **`dislocated`** | — | `parataxis` | pas de ponctuation |

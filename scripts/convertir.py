@@ -12,7 +12,7 @@ import sys
 from collections import defaultdict
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
-from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, PARTICULES, PLURIELS_Q, QU, Q_PART, Q_SEULES, EMPHASE, MESURE, ACHAT, mesure, u_i  # noqa: E402
+from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, PARTICULES, PLURIELS_Q, QU, Q_PART, Q_SEULES, EMPHASE, MESURE, ACHAT, COMPARATIFS, PROPOSITION, mesure, propositionnel, sujet_propre, u_i  # noqa: E402
 
 SOUS_TYPES = {"expl": None}
 # PRE-4 : mots tantôt préposition, tantôt adverbe ; en case, ils régissent le nom : ADP
@@ -74,15 +74,18 @@ def corriger(mots):
             fixer("upos", "PART", "NEG-1")
             if r.startswith("advmod") or r == "discourse":
                 fixer("rel", "advmod:neg", "NEG-1")
-        if m["upos"] == "CCONJ" and r.startswith("advmod") and not (r == "advmod:neg" and lem in ("neque", "neue")):
+        if m["upos"] == "CCONJ" and r.startswith("advmod"):
             if lem in ("et", "uel"):                    # FOC-2 : « aussi, même »
                 fixer("upos", "ADV", "FOC-2")
                 fixer("rel", "advmod:emph", "FOC-2")
             elif lem in ("neque", "neue"):              # NEG-5 : nec « pas même »
+                fixer("upos", "PART", "NEG-5")
                 fixer("rel", "advmod:neg", "NEG-5")
             elif lem == "tum":                          # LT-3 : adverbe de temps (GEN-8)
                 fixer("upos", "ADV", "LT-3")
                 fixer("rel", "advmod:tmod", "LT-3")
+        if m["upos"] == "CCONJ" and r == "case" and lem in COMPARATIFS and h and h["rel"] == "obl:cmp":
+            fixer("upos", "SCONJ", "GEN-8")
         if m["upos"] == "CCONJ" and r == "mark" and lem not in CONNECTEURS:
             # GEN-8 : subordonnants dans cet emploi (CMP-1, CIR-2), quand leur tête est une subordonnée ou un second
             # terme de comparaison ; sinon coordonnants mal rattachés (ac entre deux conjoints)
@@ -126,8 +129,12 @@ def corriger(mots):
             fixer("rel", "mark", "INT-5")
         if lem == "an" and m["rel"] == "cc":
             fixer("upos", "CCONJ", "INT-4")
-        if m["rel"] == "case" and h and h["feats"].get("VerbForm") in ("Ger", "Gdv"):
-            fixer("rel", "mark", "GER-3")
+        if m["rel"] == "case" and m["upos"] == "ADP" and h and propositionnel(h, enfants):
+            fixer("rel", "mark", "GER-3" if h["feats"].get("VerbForm") in ("Ger", "Gdv") else "PRE-7")
+        if m["rel"] == "mark" and m["upos"] == "SCONJ" and lem in COMPARATIFS and h and h["rel"] == "obl:cmp":
+            fixer("rel", "case", "CMP-1")
+        if m["upos"] == "NUM" and m["feats"].get("NumForm") == "Roman" and m["feats"].get("NumType") == "Ord":
+            fixer("upos", "ADJ", "NUM-5")
         if lem == "aliqui":
             fixer("lemme", "aliquis", "DET-3")
             lem = "aliquis"
@@ -158,6 +165,11 @@ def corriger(mots):
             fixer("rel", m["rel"].split(":")[0], "inventaire")
         if regles:
             m["regles"] = regles
+    # GEN-11 : une proposition qui a son propre sujet prend une relation de proposition
+    for m in mots:
+        if sujet_propre(m, enfants) and m["upos"] == "VERB" and (m["rel"] == "xcomp" or m["rel"] in PROPOSITION):
+            m["rel"] = PROPOSITION.get(m["rel"], "ccomp")
+            m.setdefault("regles", []).append("GEN-11")
     # VOC-1 : apostrophe rattachée à un prédicat subordonné -> prédicat principal
     for m in mots:
         h = par.get(m["tete"])

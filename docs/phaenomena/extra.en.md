@@ -20,7 +20,12 @@ The treebanks use these relations very unevenly:
     - resumed by a pronoun (*qui… is*, *quae… ea*, *quicumque… ei*), it is `acl:relcl` of that pronoun ([REL-1](relativa.md#rule));
     - resumed by an adverb (*ubi… ibi*, *quocumque… illic*, *cum… tum*, *ut… ita*), it depends on the main predicate ([REL-2](relativa.md#rule), [CIR-3](circumstantiales.md#rule), [CIR-4](circumstantiales.md#rule)), and the adverb keeps its relation (`advmod:lmod`, `advmod:tmod`, `advmod`).
 
-    **EX-4.** A tail is a detail added after the clause that refers to the same thing as one of its constituents (*hanc… sacram urnam Veneris*; *pretium recepi, argento soledos dece*). It is `appos` of that constituent ([NOM-3](nomen.md#rule)), even if that constituent is a pronoun. It is not `dislocated`. A tail introduced by *dico* ("I mean") has *dico* as its head, as `parataxis`.
+    **EX-4.** A tail is a phrase added after the clause that refers to the same thing as one of its constituents. That constituent decides.
+
+    - It is a pronoun (*eum laudo, Marcum*): the pronoun fills the function and the phrase doubles it. The phrase is `dislocated` of the predicate, like the theme (EX-1), of which it is the mirror image.
+    - It is a noun (*pretium recepi, argento soledos dece*): the phrase specifies it. It is its `appos` ([NOM-3](nomen.md#rule)), even when the verb separates them.
+
+    A clause that spells out a pronoun (*hoc scio, eum uenisse*) stays `acl` of that pronoun ([QQ-3](quod-quin.md#rule)). A tail introduced by *dico* ("I mean") has *dico* as its head, as `parataxis`.
 
     **EX-5.** A parenthesis is a sentence or clause inserted with no grammatical link (*balbi non sumus*, *nec quisquam alius affuit*). It is `parataxis` of the predicate of the host clause. Exceptions:
 
@@ -48,7 +53,7 @@ The treebanks use these relations very unevenly:
 **Tests.**
 
 1. Theme or complement? If the fronted constituent carries the case marking or preposition required by its function in the clause, it is a complement (EX-2). Otherwise, if it is nominative without being the subject, or is resumed by a pronoun, it is a theme (EX-1).
-2. Tail or `dislocated`? If the added constituent has the same case and the same referent as a constituent of the clause, it is an apposition (EX-4).
+2. Is the tail `dislocated` or `appos`? Remove the added phrase and look at what it takes up: a pronoun, it is `dislocated`; a noun, it is `appos` (EX-4). A demonstrative separated from the noun it determines is not taken up (*hanc… urnam* "this urn"): it is `det` ([ORD-2](ordo.md#rule)).
 3. Parenthesis or coordination? If the insertion breaks into the host clause, or comments on the utterance without continuing it, it is a parenthesis (EX-5). Otherwise, see [CO-5](coordinatio.md#rule).
 
 **Grounds.**
@@ -58,7 +63,7 @@ The treebanks use these relations very unevenly:
     - the setting (such as *de forma*) has no grammatical relation with the clause;
     - the tail follows the clause and specifies one of its constituents, "in the same way as nominal appositives do" (§ 22.16).
 
-  Hence EX-1, EX-4 and tests 1 and 2.
+  Hence EX-1, EX-4 and tests 1 and 2. The standard departs from Pinkster for the tail of a pronoun: he compares it to an apposition, but UD puts it with the theme, as `dislocated` ("right dislocation"), and position must not change the relation ([ORD-1](ordo.md#rule)).
 - EX-2 treats a prepositional setting as an adjunct, because its preposition carries a relation that UD can express.
 - A parenthesis is inserted into a host unit without affecting its structure (§ 22.44–22.45). Hence EX-5.
 - Pinkster distinguishes the sentence from the clause (§ 2.3). Hence EX-7.
@@ -76,7 +81,7 @@ The treebanks use these relations very unevenly:
 
 | Standard | theme (*cancer ater, is…*) | resumed relative (*qui…, is*) | tail (*pretium…, soledos dece*) | parenthesis | final punctuation |
 |---|---|---|---|---|---|
-| UD (general rule) | `dislocated` | — | `dislocated` or `appos` | `parataxis` | root |
+| UD (general rule) | `dislocated` | — | `dislocated` for a pronoun, `appos` for a noun | `parataxis` | root |
 | [CIRCSE](../normes/circse.md) | `dislocated:nsubj` | — | — | `parataxis` | no punctuation |
 | [Perseus](../normes/perseus.md) | — | — | — | `parataxis` | root |
 | [PROIEL (UD)](../normes/proiel-ud.md) | `dislocated` | **`dislocated`** | — | `parataxis` | no punctuation |

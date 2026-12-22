@@ -81,10 +81,10 @@ function parseS(str) {
 }
 
 const UPOS = new Set('NOUN PROPN PRON DET ADJ NUM VERB AUX ADV ADP SCONJ CCONJ PART INTJ PUNCT X'.split(' '));
-const RELS = new Set(`root nsubj nsubj:pass csubj csubj:pass csubj:relcl csubj:reported obj obl:arg ccomp ccomp:relcl
+const RELS = new Set(`root nsubj nsubj:pass nsubj:outer csubj csubj:pass csubj:outer csubj:relcl csubj:reported obj obl:arg ccomp ccomp:relcl
 ccomp:reported xcomp xcomp:relcl obl obl:lmod obl:tmod obl:agent obl:cmp advcl advcl:cmp advcl:pred advcl:abs
 advcl:relcl advmod advmod:tmod advmod:lmod advmod:neg advmod:emph discourse vocative dislocated nmod amod det nummod
-appos acl acl:relcl flat flat:name flat:redup fixed conj conj:expl cc case mark cop aux aux:pass parataxis
+appos acl acl:relcl flat flat:name flat:redup fixed conj conj:expl cc case mark cop cop:outer aux aux:pass parataxis
 parataxis:reporting orphan reparandum punct dep`.split(/\s+/));
 const FEATVALS = {
   Case: ['Nom', 'Gen', 'Dat', 'Acc', 'Abl', 'Voc', 'Loc'], Gender: ['Masc', 'Fem', 'Neut'], Number: ['Sing', 'Plur'],

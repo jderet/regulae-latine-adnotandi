@@ -1,11 +1,11 @@
 # Prépositions
 
-*in urbem*, *mecum*, *magna cum laude*, *Tauro tenus*, *honoris causa*, *multis post annis*, *ante et post brumam*, *usque ad mortem* : en UD, la préposition est un mot grammatical. Elle dépend en `case` du nom qu'elle régit, et c'est ce nom qui porte la relation du groupe (`obl`, `nmod`, `obl:lmod`…). Les treebanks latins appliquent ce principe sans exception. Ils divergent sur *mecum* (soudé ou découpé), sur *causa* et *gratia*, sur les prépositions employées sans régime (*ante*, *post*, *contra*, *supra*) et sur *usque*.
+*in urbem*, *mecum*, *magna cum laude*, *Tauro tenus*, *honoris causa*, *multis post annis*, *ante et post brumam*, *usque ad mortem* : en UD, la préposition est un mot grammatical. Elle dépend en `case` du nom qu'elle régit, et c'est ce nom qui porte la relation du groupe (`obl`, `nmod`, `obl:lmod`…). Les treebanks latins appliquent tous ce principe devant un groupe nominal. Ils divergent sur *mecum* (soudé ou découpé), sur *causa* et *gratia*, sur les prépositions employées sans régime (*ante*, *post*, *contra*, *supra*) et sur *usque*.
 
 ## Règle
 
 !!! abstract "Norme"
-    **PRE-1.** Une préposition est `ADP`, avec le trait `AdpType=Prep`. Elle dépend en `case` de la tête du groupe qu'elle régit, c'est-à-dire du nom, du pronom ou du mot substantivé, jamais d'un adjectif ou d'un déterminant de ce groupe. C'est la tête qui porte la relation du groupe. La place de la préposition n'y change rien : dans *magna cum laude*, *cum* est `case` de *laude* ; dans *qua de causa*, *de* est `case` de *causa*.
+    **PRE-1.** Une préposition est `ADP`, avec le trait `AdpType=Prep`. Elle dépend en `case` de la tête du groupe nominal qu'elle régit, c'est-à-dire du nom, du pronom ou du mot substantivé, jamais d'un adjectif ou d'un déterminant de ce groupe. Devant une proposition, elle est `mark` (PRE-7). C'est la tête qui porte la relation du groupe. La place de la préposition n'y change rien : dans *magna cum laude*, *cum* est `case` de *laude* ; dans *qua de causa*, *de* est `case` de *causa*.
 
     **PRE-2.** Une postposition reçoit la même analyse, avec `AdpType=Post` : *tenus* (*Tauro tenus*), *uersus* (*Romam uersus*), et une préposition placée après son régime (*quem contra*, *his de rebus* restent `Prep`). *cum* soudé à un pronom (*mecum*, *tecum*, *secum*, *nobiscum*, *uobiscum*, *quocum*, *quacum*, *quicum*, *quibuscum*) forme un mot multi-tokens, comme les enclitiques ([CO-3](coordinatio.md#regle)) : *me* + *cum*. Le pronom porte la relation du groupe, et *cum* est son `case` (`AdpType=Post`).
 
@@ -23,7 +23,14 @@
 
     **PRE-6.** Une préposition devant un adverbe (*ex inde*, *de repente*, *a foris*, *in perpetuum*, *de improuiso*) dépend de ce mot en `case`. Le mot garde sa catégorie, et le groupe prend la relation du mot (`advmod`, `advmod:lmod`, `obl` pour un adjectif substantivé). Les adverbes écrits en un mot (*abhinc*, *deinde*, *interea*, *postea*, *quamobrem*) ne sont pas découpés.
 
-    **PRE-7.** Une préposition qui régit un infinitif ou une proposition (*inter ualere et aegrotare*, *praeter quod*, *pro eo quod*) dépend de l'infinitif ou du pronom en `case`. Le groupe est `obl`, ou `advcl` si la tête est un verbe fini. Une préposition suivie de *quam* (*antequam*, *postquam*, *priusquam*) est un subordonnant composé ([CIR-5](circumstantiales.md#regle)), même écrit en deux mots. *post* devant un participe de date (*post traditam*) reste une préposition : `ADP` `case` du participe, et non `mark`.
+    **PRE-7.** Une préposition qui introduit une proposition est `mark` du prédicat de celle-ci, et non `case` ([GEN-11](principia.md#regle)). Elle reste `ADP`. C'est le cas devant :
+
+    - un infinitif (*inter ualere et aegrotare*) ;
+    - une relative autonome (*praeter quos nominaui*) ou une proposition en *quod* (*praeter quod*) ;
+    - un participe ou un prédicat dominant (*ab urbe condita*, *ante me censorem*, [PTC-3](participium.md#regle), [PTC-6](participium.md#regle)), et le participe de date du latin tardif (*post traditam*) ;
+    - un gérondif ou un adjectif verbal ([GER-3](gerundium-gerundivum.md#regle)).
+
+    Le groupe est `advcl` s'il est circonstant, `acl` s'il complète un nom. Si le verbe ou l'adjectif l'exige, il est `ccomp`, ou `xcomp` au gérondif et à l'infinitif sans sujet propre ([GER-4](gerundium-gerundivum.md#regle)). Quand un pronom porte la proposition (*pro eo quod*), la préposition est `case` du pronom, qui est `obl`, et la proposition en est l'`acl` ([QQ-3](quod-quin.md#regle)). Une préposition suivie de *quam* (*antequam*, *postquam*, *priusquam*) est un subordonnant composé ([CIR-5](circumstantiales.md#regle)), même écrit en deux mots.
 
     **PRE-8.** Deux prépositions coordonnées qui régissent un seul nom (*ante et post brumam*) : la première est `case` du nom, la seconde est `conj` de la première, et la conjonction est `cc` de la seconde. Une préposition non répétée devant des noms coordonnés (*in urbe et agris*) ne dépend que du premier conjoint ([CO-4](coordinatio.md#regle)).
 
@@ -37,7 +44,7 @@
 
 **Fondements.** Pinkster (I, § 12.23) définit le groupe prépositionnel comme une unité dont aucun des deux éléments ne peut être omis. C'est ce que rend `case`, qui fait du nom la tête. Il emploie « préposition » pour les prépositions, les postpositions et les mots qui peuvent occuper les deux places. Il montre aussi que beaucoup de prépositions ont un homonyme adverbe (§ 12.24). *clam* « à l'insu de » et *palam* « en présence de » en sont (§ 3.23), d'où leur place dans PRE-4, comme dans [LA-5](../lemmatisatio/aduerbia.md#regles). Le critère qu'il retient est l'emploi avec ou sans forme casuelle, d'où PRE-4. *ad* et *circa* « environ » devant un nombre y sont des adverbes de degré. Deux prépositions peuvent régir un même nom (*ante et post brumam*, § 12.23), d'où PRE-8. *causa* et *gratia* (§ 12.24, § 12.27) sont des ablatifs grammaticalisés, où le génitif s'explique comme le complément d'un nom. Ils gardent l'accord du possessif, ce qui fonde PRE-3. *ergo* + génitif est la seule vraie préposition à génitif (§ 12.27). Dans *On Latin Adverbs* (1972, § 9.1), Pinkster fait de la rection d'un cas le seul critère qui sépare la préposition de l'adverbe. *ad* « environ » (*occisis ad hominum milibus quattuor*, où l'ablatif est celui de l'ablatif absolu), *praeter*, *prope* et *iuxta* sont donc des adverbes quand ils ne régissent rien. *plus* dans *cum equis plus quingentis* est aussi un adverbe, comparable à *fere* (n. 6).
 
-UD rattache les prépositions et postpositions en `case` à la tête du groupe nominal. Le trait `AdpType` distingue `Prep` et `Post`. La norme [adnotationes-latinae](../normes/adnotationes.md) donne `AdpType=Prep` et découpe les mots multi-tokens.
+UD rattache les prépositions et postpositions en `case` à la tête du groupe nominal, et en `mark` au prédicat de la proposition qu'elles introduisent (PRE-7). Devant un infinitif, ITTB et LLCT emploient `mark`. Le trait `AdpType` distingue `Prep` et `Post`. La norme [adnotationes-latinae](../normes/adnotationes.md) donne `AdpType=Prep` et découpe les mots multi-tokens.
 
 *usque* et *inde* devant une préposition sont décrits en I, § 10.35 (*inde a principio*, Pl. *Bac.* 1006). PRE-9 suit I, § 10.3 (appendice) : l'étendue précise un complément qui indique une position relative.
 
@@ -62,7 +69,7 @@ UD rattache les prépositions et postpositions en `case` à la tête du groupe n
 - ***causa*, *gratia*.** Tous les treebanks les laissent `NOUN`, ce que suit PRE-3. Pinkster les range parmi les prépositions, mais l'accord du possessif s'y oppose.
 - **Prépositions sans régime.** Tous les treebanks font de *ante* et *post* sans régime des adverbes. ITTB met *supra* « ci-dessus » en `ADV` `advmod` (633 cas), et LLCT en `ADV` `fixed` dans *supra scriptus* (968 cas).
 - ***usque*.** PROIEL et Perseus en font un adverbe (`ADV` `advmod`, 141 cas dans PROIEL). ITTB et UDante en font une seconde préposition (`ADP` `case`), si bien que le nom a deux `case`. LLCT mélange `ADV` `case` et `ADP` `case`.
-- ***post* + participe.** LLCT fait de *post* le `mark` d'un participe de date (*post traditam completa*, 412 cas), comme si *traditam* était une proposition. Les autres treebanks gardent `case`.
+- ***post* + participe.** LLCT fait de *post* le `mark` d'un participe de date (*post traditam completa*, 412 cas), parce que *traditam* a la valeur d'une proposition (« après qu'elle a été remise »). La norme fait de même (PRE-7). PROIEL garde `case`.
 
 ## Fréquences
 

@@ -23,7 +23,7 @@
 
     **PAR-7.** Particules (`PART`). Un mot invariable qui n'est ni préposition (`ADP`), ni coordonnant (`CCONJ`), ni subordonnant (`SCONJ`), ni interjection (`INTJ`) est `PART` s'il n'appartient pas au contenu de sa proposition : il a une place fixe (en tête, en deuxième position ou juste après sa portée), il ne porte jamais d'enclitique (*-ne*, *-que*), il ne forme jamais seul une réponse, et il ne peut être ni nié ni mis en question. Sinon il est `ADV` (*tamen*, *contra*, *ideo*, *certe*, *profecto*, *etiam*, *solum*). Cette règle n'ajoute aucun mot au-delà des listes fermées des fiches, qui sont, pour toute la norme :
 
-    - négation : *non*, *haud*, *ne* adverbe ([NEG-1](negatio.md#regle)) ;
+    - négation : *non*, *haud*, *ne* adverbe ([NEG-1](negatio.md#regle)), *nec* « pas même » ([NEG-5](negatio.md#regle)) ;
     - interrogation : *-ne* ([INT-2](interrogatio.md#regle)), *num*, *nonne*, *numquid*, *ecquid*, *utrum*, *utrumne*, et *an* quand il ouvre une question simple ([INT-3](interrogatio.md#regle)) ;
     - connecteurs et particules d'interaction : la liste de PAR-2 ;
     - emphase : *quoque* ([FOC-2](focus.md#regle)) ;

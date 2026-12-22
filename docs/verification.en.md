@@ -14,9 +14,11 @@ The checker covers tree shape, the relation inventory, closed categories, functi
 |---|---|
 | [AG-3](phaenomena/agens.md#rule) | `obl:agent` with neither *a/ab* nor dative |
 | [AG-5](phaenomena/agens.md#rule) | `obl:agent` in *per* |
-| [CIR-1](phaenomena/circumstantiales.md#rule) | `SCONJ` outside `mark` |
+| [CIR-1](phaenomena/circumstantiales.md#rule) | `SCONJ` outside `mark` (*quam*, *atque* as `case` allowed before a single term, CMP-1) |
+| [CMP-1](phaenomena/comparatio.md#rule) | *quam*, *atque* as `mark` before a single term (`obl:cmp`), or as `case` before a clause |
 | [CO-2](phaenomena/coordinatio.md#rule) | *-que*/*-ue* or `CCONJ` outside `cc` |
 | [COP-1](phaenomena/copula.md#rule) | *sum* not `AUX` |
+| [COP-2](phaenomena/copula.md#rule) | two `cop` for one predicate, instead of `cop:outer` and `cop` |
 | [COP-3](phaenomena/copula.md#rule) | `aux` or `aux:pass` other than *sum* |
 | [COP-4](phaenomena/copula.md#rule) | copula or `AUX` other than *sum* |
 | [DET-1](phaenomena/determinans.md#rule) | lemma from the determiner list not `DET` |
@@ -26,12 +28,16 @@ The checker covers tree shape, the relation inventory, closed categories, functi
 | [EX-8](phaenomena/extra.md#rule) | `dep` on an undamaged word |
 | [FIX-1](phaenomena/fixed.md#rule) | non-contiguous `fixed` |
 | [FOC-1](phaenomena/focus.md#rule) | *solum*, *solummodo*, *tantummodo*, *dumtaxat*, *saltem* as `advmod` or `discourse` |
-| [FOC-2](phaenomena/focus.md#rule) | *et*/*uel* "even" as `CCONJ` (*nec* "not even" `advmod:neg` allowed, NEG-5) |
+| [FOC-2](phaenomena/focus.md#rule) | *et*/*uel* "even" as `CCONJ` |
+| [GEN-11](phaenomena/principia.md#rule) | verb or predicate with a subject of its own, as `xcomp` or in a nominal relation (`nsubj`, `obj`, `obl`, `nmod`) |
 | [GER-3](phaenomena/gerundium-gerundivum.md#rule) | preposition as `case` of a gerund |
 | [LEM-5](phaenomena/lemmata.md#rule) | non-normalised lemma (*se*, *ac*, *nec*, *e*, *abs*, *nil*) |
 | [NEG-1](phaenomena/negatio.md#rule) | *non*/*haud* outside `PART` `advmod:neg`, except a promoted negation (NEG-7: *si non*) |
+| [NEG-5](phaenomena/negatio.md#rule) | *nec* "not even" outside `PART` `advmod:neg` |
+| [NOM-7](phaenomena/nomen.md#rule) | `appos` of a verbal predicate |
 | [NP-1](phaenomena/nomina.md#rule) | `flat:name` outside `PROPN` |
 | [NUM-1](phaenomena/numeri.md#rule) | `nummod` on a non-`NUM` word |
+| [NUM-5](phaenomena/numeri.md#rule) | ordinal Roman numeral not `ADJ`, or cardinal `ADJ` |
 | [OBQ-2](phaenomena/obliqui.md#rule) | `iobj` |
 | [PAR-1](phaenomena/particulae.md#rule) | *ceterum* other than `CCONJ` `cc` |
 | [PAR-2](phaenomena/particulae.md#rule) | *igitur*, *ergo*, *itaque* as `cc`; listed connective not `PART`; *uero* neither `PART` `discourse` nor `ADV` `advmod` |
@@ -40,10 +46,11 @@ The checker covers tree shape, the relation inventory, closed categories, functi
 | [VOC-1](phaenomena/uocatiuus.md#rule) | `vocative` attached to a subordinate predicate (`advcl`, `acl`, `csubj`) |
 | [VOC-3](phaenomena/uocatiuus.md#rule) | *o* not `INTJ` |
 | [SUB-3](phaenomena/substantiuum.md#rule) | plural of a quantifier lemmatised as a plural (*omnes*, *pauci*…) |
-| [PRE-1](phaenomena/praepositiones.md#rule) | `ADP` outside `case`, or `case` on a non-`ADP` word |
+| [PRE-1](phaenomena/praepositiones.md#rule) | `ADP` outside `case` and `mark`, or `case` on a word that is neither `ADP` nor `SCONJ` |
+| [PRE-7](phaenomena/praepositiones.md#rule) | preposition as `case` of a clause (infinitive, autonomous relative, dominant participle) |
 | [PTC-1](phaenomena/participium.md#rule) | participle as `amod` |
 | [IMP-6](phaenomena/impersonalia.md#rule) | `expl` relation |
-| inventory | relation not in the standard (`nsubj:outer`, `flat:gov`, `dislocated:csubj`…) |
+| inventory | relation not in the standard (`nmod:poss`, `flat:gov`, `dislocated:csubj`…) |
 | inventory | dependent of a function word (`case`, `mark`, `cc`, `cop`, `aux`, `punct`) |
 | [EX-6](phaenomena/extra.md#rule), [EX-7](phaenomena/extra.md#rule) | `PUNCT` without `punct` or the reverse; number of roots other than 1 |
 
@@ -53,41 +60,50 @@ Deviations per 1,000 words, with the raw count in brackets. These figures measur
 
 | Rule | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **22.7 (661)** | **30.3 (884)** | **111.4 (22901)** | **31.4 (14157)** | **48.5 (11751)** | **31.6 (1753)** |
+| **Total** | **25.4 (738)** | **31.8 (929)** | **117.3 (24123)** | **33.4 (15036)** | **48.6 (11773)** | **31.2 (1733)** |
 | AG-3 | 3.9 (112) | — | 0.2 (34) | 0.1 (35) | — | 1.9 (105) |
 | AG-5 | — | — | 0.1 (14) | 0.0 (1) | — | 0.1 (4) |
 | CIR-1 | 0.2 (7) | 0.8 (24) | 1.0 (207) | 0.1 (32) | 0.0 (9) | 0.2 (11) |
+| CMP-1 | 0.1 (2) | — | — | — | — | 0.1 (3) |
+| CMP-6 | 0.2 (7) | 0.2 (7) | 0.4 (90) | 0.6 (282) | — | 0.2 (12) |
 | CO-2 | — | 0.1 (4) | 0.1 (15) | 2.6 (1164) | 0.7 (163) | 0.1 (3) |
 | COP-1 | — | 0.0 (1) | — | — | — | — |
+| COP-2 | 0.0 (1) | 0.0 (1) | 0.0 (6) | 0.0 (16) | — | 0.0 (2) |
 | COP-3 | — | — | 0.1 (12) | — | 0.1 (14) | — |
 | COP-4 | — | — | 0.1 (12) | — | 0.1 (14) | — |
-| DET-1 | 1.7 (49) | 8.0 (235) | 56.7 (11662) | 11.0 (4942) | 9.9 (2404) | 5.7 (315) |
-| DET-2 | 0.3 (9) | 1.4 (42) | 0.2 (44) | 0.0 (15) | 0.0 (6) | 0.3 (18) |
-| DET-3 | 4.2 (122) | 3.6 (104) | 1.9 (388) | 6.8 (3064) | 5.5 (1345) | 4.7 (263) |
-| DET-5 | 0.8 (24) | 0.1 (2) | 6.2 (1270) | 0.2 (83) | 23.2 (5622) | 0.3 (15) |
+| DET-1 | 1.8 (53) | 8.3 (242) | 57.4 (11801) | 11.0 (4946) | 10.1 (2453) | 5.7 (315) |
+| DET-2 | 0.3 (9) | 0.1 (4) | 0.1 (25) | 0.0 (9) | 0.0 (6) | 0.1 (8) |
+| DET-3 | 5.8 (168) | 4.1 (120) | 1.9 (390) | 6.8 (3076) | 5.3 (1286) | 4.9 (271) |
+| DET-5 | 0.8 (23) | 0.0 (1) | 6.2 (1267) | 0.2 (77) | 23.2 (5622) | 0.3 (15) |
 | EX-8 | — | — | 0.2 (48) | — | — | — |
 | FIX-1 | — | — | 0.0 (8) | 0.0 (2) | — | — |
 | FOC-1 | 0.1 (2) | 0.1 (3) | 0.2 (47) | 1.3 (565) | 0.0 (2) | 0.2 (11) |
-| FOC-2 | 1.1 (31) | 2.3 (67) | 0.0 (1) | 2.5 (1136) | 2.0 (495) | 1.4 (78) |
+| FOC-2 | 1.1 (31) | 1.8 (52) | 0.0 (1) | 2.5 (1136) | 2.0 (495) | 1.4 (76) |
+| GEN-11 | 0.4 (11) | 1.9 (56) | 3.9 (806) | 1.0 (430) | 0.1 (21) | 0.6 (36) |
 | GER-3 | — | — | 1.3 (262) | — | — | — |
+| INT-3 | 0.2 (6) | 0.1 (2) | 0.8 (162) | 0.1 (61) | — | 0.3 (14) |
 | INT-4 | 1.1 (31) | 0.2 (7) | — | — | — | — |
-| INT-5 | 0.0 (1) | 0.0 (1) | — | — | — | 0.1 (8) |
+| INT-5 | 0.0 (1) | 0.0 (1) | — | — | — | 0.1 (5) |
 | LEM-5 | 5.1 (147) | — | 4.9 (1012) | 1.8 (812) | 0.2 (50) | 0.8 (47) |
-| NEG-1 | 0.0 (1) | — | 13.3 (2735) | 0.2 (77) | — | 0.5 (25) |
+| NEG-1 | 0.0 (1) | — | 13.3 (2735) | 0.1 (36) | — | 0.2 (13) |
+| NEG-5 | — | 0.5 (15) | 0.5 (94) | 0.1 (40) | — | 0.1 (3) |
+| NOM-7 | — | 0.0 (1) | 0.1 (14) | 0.0 (2) | — | — |
 | NP-1 | 0.0 (1) | — | — | — | — | 0.1 (3) |
 | NUM-1 | — | — | — | — | — | 0.0 (1) |
 | OBQ-2 | 0.3 (8) | 0.1 (4) | — | 0.0 (6) | 0.1 (28) | 0.0 (1) |
+| OBQ-5 | — | — | 0.0 (4) | — | 0.0 (11) | — |
 | PAR-1 | 0.2 (7) | 0.3 (9) | — | 0.0 (1) | — | — |
 | PAR-2 | 0.5 (15) | 1.6 (46) | 23.8 (4890) | 4.1 (1826) | 0.9 (227) | 5.2 (291) |
-| PRE-1 | 0.2 (5) | 0.5 (14) | 0.4 (77) | 0.3 (119) | 2.4 (578) | 0.2 (12) |
+| PRE-1 | 0.2 (5) | 0.2 (7) | 0.4 (77) | 0.3 (117) | 2.4 (578) | 0.2 (10) |
+| PRE-7 | 0.0 (1) | 0.1 (3) | 0.1 (12) | 0.7 (297) | — | 0.1 (5) |
 | PTC-1 | 0.4 (12) | 7.4 (215) | 0.0 (7) | — | — | — |
 | SUB-3 | 0.3 (10) | 0.9 (25) | — | — | — | 0.0 (1) |
-| VOC-1 | 0.3 (8) | 0.3 (8) | — | 0.0 (1) | — | 0.1 (8) |
+| VOC-1 | 0.3 (8) | 0.3 (8) | — | 0.0 (1) | — | 0.1 (6) |
 | VOC-3 | 1.2 (36) | 0.3 (8) | — | 0.0 (4) | — | 0.4 (23) |
-| inventaire | 0.7 (20) | 0.2 (5) | 0.7 (153) | 0.6 (255) | 3.3 (792) | 8.6 (476) |
-| mots-outils | 0.1 (3) | 2.1 (60) | 0.0 (3) | 0.0 (17) | 0.0 (2) | 0.6 (34) |
+| inventory | 0.7 (20) | 0.1 (3) | 0.3 (68) | 0.1 (45) | 3.3 (792) | 7.3 (404) |
+| function words | 0.1 (3) | 2.1 (60) | 0.0 (3) | 0.0 (17) | 0.0 (2) | 0.6 (34) |
 
-The largest items come from category choices (DET-1: PROIEL and ITTB make *is*, *ille*, *hic* `PRON`) and from relations specific to one treebank (`nsubj:outer`, `flat:gov`). To convert a treebank to the standard, these are the first corrections to automate.
+The largest items come from category choices (DET-1: PROIEL and ITTB make *is*, *ille*, *hic* `PRON`) and from relations specific to one treebank (`nmod:poss`, `flat:gov`). To convert a treebank to the standard, these are the first corrections to automate.
 
 ## Reference corpus
 

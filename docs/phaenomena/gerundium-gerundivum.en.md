@@ -15,9 +15,9 @@
 
     - adjunct of a verb (purpose, means): `advcl`;
     - complement of a noun (*ars dicendi*, *causa*): `acl`;
-    - complement of an adjective (*cupidus uidendi*): `xcomp`;
+    - complement of an adjective: `xcomp` for a gerund, which has no subject of its own (*cupidus uidendi*), `ccomp` for a gerundive, whose noun is its subject (*cupidus urbis uidendae*), as in [CN-2](complementa.md#rule);
     - object of *curo*, *loco*, or *do* "give to be done" (*curo pontem faciendum*): `xcomp`, with the noun as `obj` of the verb;
-    - another argument of a verb, in the genitive, dative or ablative or with a preposition (*agris colendis praeest*, *studet armis componendis*): also `xcomp`, but the noun is not the verb's object: it stays `nsubj:pass` of the gerundive (GER-2);
+    - another argument of a verb, in the genitive, dative or ablative or with a preposition (*agris colendis praeest*, *studet armis componendis*): `ccomp`, because the noun is not the verb's object: it is `nsubj:pass` of the gerundive (GER-2), which thus has its own subject. With a gerund (*studet scribendo*), `xcomp`;
     - genitive or dative predicate with *sum* (*quae res euertendae rei publicae solent esse*, *soluendo non erat*, *oneri ferendo est*): the gerundive is the head, like any predicate ([COP-1](copula.md#rule)), and *rei publicae* is its `nsubj:pass`.
 
     **GER-5.** In the obligative periphrasis (*delenda est Carthago*), the gerundive is the head and *sum* is `aux:pass` ([COP-3](copula.md#rule)). The dative of agent is `obl:agent` ([AG-2](agens.md#rule)).
@@ -40,6 +40,7 @@ Object of *curo* or predicative? If the thing results from the action of the ger
 **Grounds.**
 
 - Pinkster (II, § 14.14; § 15.135–15.142) describes "dominant" gerundial and gerundival clauses. In these clauses the gerundive is the predicate and the noun its subject, like *ab urbe condita* for the participle (§ 15.132). He sets them apart from a noun phrase with an attribute.
+- A clause with its own subject is `ccomp`, not `xcomp` ([GEN-11](principia.md#rule)), hence GER-4.
 - In § 15.141 he gives the gerundival clause as a dative argument (*bello gerendo M. Catonem praefecisti*, Cic. *Dom.* 20) and as a genitive predicate (ex. i, Cic. *Ver.* 2.132). He limits its use as object to *curo*, *do* and *loco*, whose object is mostly the result of the action ("effected"), and contrasts it with the secondary predicate, whose object exists beforehand ("affected").
 - That secondary predicate is described in § 21.9: *do*, *mitto*, *rogo*, *suscipio*, and *habeo* (*agrum colendum habebat*, Ter. *Ph.* 364–365). It agrees with the object, or with the subject in the passive (Cic. *Mur.* 3). A secondary predicate depends on the verb (PRD-1), hence `advcl:pred`.
 - The attributive use is described in I, § 11.44: the gerundive almost always comes from a verb of evaluation (*contemnendus*, *laudandus*, *mirandus*, but not *aedificandus*) and means the same as an adjective in *-bilis*. The set phrase *ius iurandum* follows the same analysis.

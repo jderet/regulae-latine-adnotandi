@@ -5,7 +5,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **ELL-1.** When a full verb is missing, one remnant is promoted to head. Take the first one available in this order: `nsubj` > `obj` > `obl:arg` > `obl` > `advmod` > `ccomp` / `xcomp` / `advcl` > others. At equal rank, take the leftmost. The other remnants depend on the promoted one as `orphan`. The promoted remnant takes the relation the verb would have had (`conj`, `advcl`, root…).
+    **ELL-1.** When a full verb is missing, one remnant is promoted to head. Take the first one available in this order: `nsubj` > `obj` > `obl:arg` > `obl` > `advmod` > `csubj` > `xcomp` > `ccomp` > `advcl` > `dislocated` > `vocative`. This is UD's order. At equal rank, take the leftmost. The other remnants depend on the promoted one as `orphan`. Function words and marginal elements (`cc`, `mark`, `discourse`, `punct`) depend on it with their ordinary relation. The promoted remnant takes the relation the verb would have had (`conj`, `advcl`, root…).
 
     **ELL-2.** The order of the members decides the structure, not where the verb is. In *partem tributorum Sarmatae, partem Quadi… imponunt*, the verb is written only in the second member. The first, verbless member is then the head of the coordination. The member that contains the verb depends on it as `conj`.
 
@@ -19,7 +19,7 @@
 
 **Grounds.**
 
-- These are UD's ellipsis rules: promotion along the function hierarchy, and `orphan` for the other remnants.
+- These are UD's ellipsis rules: promotion along the function hierarchy (with `obl:arg` in place of `iobj`), and `orphan` for the other remnants.
 - Pinkster (II, ch. 19) describes coordination as joining constituents of the same level, the second of which may be reduced.
 - The standard does not rebuild the verb, as PROIEL does in its native format. Nor does it record it in a label, like the LDT's `ExD` suffix. UD requires a tree without empty nodes.
 - Pinkster describes genitives of gods' names used without the word for the temple, mostly after a preposition (I, § 11.20: *ubi ad Dianae veneris*); hence ELL-5.

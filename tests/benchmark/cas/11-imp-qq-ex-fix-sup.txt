@@ -236,11 +236,12 @@ ibi ibi ADV 5 advmod:lmod @EX-3
 manet maneo VERB 0 root
 
 § ex-04 EX-4
-# note = queue : appos du constituant qu'elle reprend, même pronom, pas dislocated
-hanc hic DET 2 obj
+# paire = ex-4
+# note = queue qui double un pronom : dislocated du prédicat, comme le thème
+eam is DET 2 obj
 dedi do VERB 0 root
 , , PUNCT 4 punct
-urnam urna NOUN 1 appos @EX-4
+urnam urna NOUN 2 dislocated @EX-4
 sacram sacer ADJ 4 amod
 
 § ex-05 EX-5 EX-6
@@ -342,7 +343,7 @@ floret floreo VERB 0 root
 # note = ita ut : ita advmod du prédicat principal, ut mark de sa proposition
 ita ita ADV 2 advmod @FIX-3
 egit ago VERB 0 root
-ut ut SCONJ 4 mark @FIX-3
+ut ut SCONJ 5 mark @FIX-3
 omnes omnis DET 5 nsubj
 laudarent laudo VERB 2 advcl Mood=Sub
 

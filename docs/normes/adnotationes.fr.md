@@ -22,7 +22,7 @@ Le projet *adnotationes-latinae* annote automatiquement l'ensemble du corpus lat
 | *propior*, *proximus* | lemme *propior* pour les deux | positif *propinquus*, comme les autres degrés (décision 6) |
 | Comparatifs, superlatifs | positif | positif aussi (*maior* → *magnus*) ; le Gaffiot nomme en MISC les degrés qui ont une vedette à part |
 | Ponctuation | absente | présente (`punct`), règles UD écrites dans la norme |
-| Chiffres romains | — | NUM, `NumForm=Roman`, valeur en MISC ; ordinaux (*legio X*) `amod` et `NumType=Ord` |
+| Chiffres romains | — | NUM, `NumForm=Roman`, valeur en MISC ; ordinaux (*legio X*) `amod` et `NumType=Ord` (`ADJ` dans la présente norme, [NUM-5](../phaenomena/numeri.md#regle)) |
 | Abréviations | — | point collé au mot ; lemme développé (*M.* → *Marcus*), `Abbr=Yes` |
 | Lieu figuré | — | `obl`, avec `LocFig=Yes` en MISC (*in animo*) |
 | Prodélision | — | *certumst* découpé en *certum* + *st* (lemme *sum*) |

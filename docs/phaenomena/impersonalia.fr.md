@@ -29,7 +29,7 @@
 
     **IMP-10.** *coeptus sum*, *desitus sum* + infinitif passif (*urbs coepta est oppugnari*, *desitum est disputari*) : le participe est la tête, *sum* est `aux:pass`, et l'infinitif est `xcomp` ([ACI-2](accusativus-cum-infinitivo.md#regle)), jamais `csubj:pass`. Le passif du premier verbe ne fait que répéter celui de l'infinitif. Le sujet est `nsubj:pass` de *coeptus* ; avec un infinitif impersonnel, il n'y a pas de sujet.
 
-    **IMP-11.** *opus est*, *usus est* « il faut, on a besoin de » : *opus* (ou *usus*), `NOUN`, est la tête, et *est* est `cop`. La chose nécessaire à l'ablatif est `obl:arg` (*opus est pecunia*) ; au nominatif, elle est `nsubj` (*dux nobis opus est*). La personne au datif est `obl`. Un participe neutre à l'ablatif (*mature facto opus est*, *opus est istuc exquisito*) est lui-même `obl:arg`, et garde ses compléments : *istuc* `obj`, une proposition `ccomp`. Un infinitif ou une proposition est `csubj` (IMP-1).
+    **IMP-11.** *opus est*, *usus est* « il faut, on a besoin de » : *opus* (ou *usus*), `NOUN`, est la tête, et *est* est `cop`. La chose nécessaire à l'ablatif est `obl:arg` (*opus est pecunia*) ; au nominatif, elle est `nsubj` (*dux nobis opus est*). La personne au datif est `obl`. Un participe neutre à l'ablatif (*mature facto opus est*, *opus est istuc exquisito*) est une proposition : `ccomp`. Il garde ses compléments : *istuc* `obj`, une proposition `ccomp`. Un infinitif ou une proposition est `csubj` (IMP-1).
 
 **Tests.**
 

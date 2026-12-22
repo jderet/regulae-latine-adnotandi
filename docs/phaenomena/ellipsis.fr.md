@@ -5,7 +5,7 @@
 ## Règle
 
 !!! abstract "Norme"
-    **ELL-1.** Quand un verbe plein manque, on promeut l'un des restes au rang de tête. On choisit le premier disponible dans cet ordre : `nsubj` > `obj` > `obl:arg` > `obl` > `advmod` > `ccomp` / `xcomp` / `advcl` > autres. À rang égal, on prend le reste le plus à gauche. Les autres restes dépendent du reste promu en `orphan`. Le reste promu prend la relation qu'aurait eue le verbe (`conj`, `advcl`, racine…).
+    **ELL-1.** Quand un verbe plein manque, on promeut l'un des restes au rang de tête. On choisit le premier disponible dans cet ordre : `nsubj` > `obj` > `obl:arg` > `obl` > `advmod` > `csubj` > `xcomp` > `ccomp` > `advcl` > `dislocated` > `vocative`. C'est l'ordre d'UD. À rang égal, on prend le reste le plus à gauche. Les autres restes dépendent du reste promu en `orphan`. Les mots-outils et les marges (`cc`, `mark`, `discourse`, `punct`) en dépendent avec leur relation ordinaire. Le reste promu prend la relation qu'aurait eue le verbe (`conj`, `advcl`, racine…).
 
     **ELL-2.** L'ordre des membres décide de la structure, non la présence du verbe. Si le verbe n'est écrit que dans le second membre (*partem tributorum Sarmatae, partem Quadi… imponunt*), le premier membre, sans verbe, est la tête de la coordination. Le membre qui contient le verbe en dépend en `conj`.
 
@@ -17,7 +17,7 @@
 
 **Tests.** Un mot n'est un reste que s'il dépendrait du verbe absent. Un discours direct n'en est pas un : il est `parataxis` du reste promu ([OR-1](oratio.md#regle)). Un dépendant d'un reste garde sa tête : dans *partem tributorum*, *tributorum* reste `nmod` de *partem*. Une conjonction de coordination (`cc`) se rattache au reste promu de son membre.
 
-**Fondements.** Ce sont les règles d'UD pour l'ellipse : promotion selon l'ordre de la hiérarchie des fonctions, `orphan` pour les autres restes. Pinkster (II, ch. 19) décrit la coordination comme la jonction de constituants de même niveau, dont le second peut être réduit. La norme ne recrée pas le verbe, comme le fait PROIEL dans son format d'origine. Elle ne garde pas non plus sa trace dans une étiquette, comme le suffixe `ExD` du LDT. UD exige un arbre sans nœud vide. Pinkster décrit les génitifs de noms de dieux employés sans le nom du temple, le plus souvent après une préposition (I, § 11.20 : *ubi ad Dianae veneris*), d'où ELL-5.
+**Fondements.** Ce sont les règles d'UD pour l'ellipse : promotion selon l'ordre de la hiérarchie des fonctions (avec `obl:arg` à la place d'`iobj`), `orphan` pour les autres restes. Pinkster (II, ch. 19) décrit la coordination comme la jonction de constituants de même niveau, dont le second peut être réduit. La norme ne recrée pas le verbe, comme le fait PROIEL dans son format d'origine. Elle ne garde pas non plus sa trace dans une étiquette, comme le suffixe `ExD` du LDT. UD exige un arbre sans nœud vide. Pinkster décrit les génitifs de noms de dieux employés sans le nom du temple, le plus souvent après une préposition (I, § 11.20 : *ubi ad Dianae veneris*), d'où ELL-5.
 
 **Par rapport à adnotationes-latinae.** La norme est la même (décision 50). Elle y ajoute l'ordre complet de promotion et l'exception de la comparaison.
 

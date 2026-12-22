@@ -113,11 +113,11 @@ homines homo NOUN 4 nsubj
 uenerunt venio VERB 0 root
 
 § nom-07 NOM-7 EX-6
-# note = apposition de proposition : appos du prédicat de la proposition
+# note = apposition de proposition : prédicat secondaire du fait, advcl:pred du prédicat
 Caesar Caesar PROPN 2 nsubj
 uicit vinco VERB 0 root
 , , PUNCT 4 punct
-rem res NOUN 2 appos @NOM-7
+rem res NOUN 2 advcl:pred @NOM-7
 non non PART 6 advmod:neg Polarity=Neg
 difficilem difficilis ADJ 4 amod
 
@@ -258,9 +258,9 @@ primum primum ADV 2 advmod @NUM-4:HDU
 dicam dico VERB 0 root
 
 § num-05a NUM-5 LN-5
-# note = chiffre romain ordinal : NUM amod, NumType=Ord, NumForm=Roman, valeur en MISC
+# note = chiffre romain ordinal : ADJ amod, NumType=Ord, NumForm=Roman, valeur en MISC
 legio legio NOUN 3 nsubj
-X X NUM 1 amod NumForm=Roman|NumType=Ord NumValue=10 @NUM-5:HDUFM @LN-5:LFM
+X X ADJ 1 amod NumForm=Roman|NumType=Ord NumValue=10 @NUM-5:HDUFM @LN-5:LFM
 uenit venio VERB 0 root
 
 § num-05b NUM-5 LT-1
@@ -359,7 +359,7 @@ uenit venio VERB 0 root
 # note = a. d. III Kal. Apr. : diem obl:tmod, ante case, III amod, Kalendas nmod, Apriles amod de Kalendas
 a. ante ADP 2 case Abbr=Yes @NP-6:HDUL
 d. dies NOUN 6 obl:tmod Abbr=Yes @NP-6:HDUL
-III III NUM 2 amod NumForm=Roman|NumType=Ord NumValue=3 @NP-6 @NUM-5
+III III ADJ 2 amod NumForm=Roman|NumType=Ord NumValue=3 @NP-6 @NUM-5:HDU
 Kal. Kalendae PROPN 2 nmod Abbr=Yes @NP-6
 Apr. Aprilis ADJ 4 amod Abbr=Yes @NP-6
 uenit venio VERB 0 root

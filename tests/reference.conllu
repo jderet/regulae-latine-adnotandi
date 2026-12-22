@@ -132,7 +132,7 @@
 1	nihil	nihil	PRON	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Neg	3	nsubj	_	_
 2	est	sum	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Aspect=Imp|VerbForm=Fin	3	cop	_	_
 3	melius	bonus	ADJ	_	Case=Nom|Gender=Neut|Number=Sing|Degree=Cmp	0	root	_	_
-4	quam	quam	SCONJ	_	_	5	mark	_	_
+4	quam	quam	SCONJ	_	_	5	case	_	_
 5	pax	pax	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	obl:cmp	_	_
 6	.	.	PUNCT	_	_	3	punct	_	_
 

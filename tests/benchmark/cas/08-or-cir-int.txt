@@ -297,7 +297,7 @@ ueniat venio VERB 1 csubj Mood=Sub @INT-5
 § int-05c INT-5
 # note = question indirecte après un passif : csubj:pass
 quaeritur quaero VERB 0 root Voice=Pass
-utrum utrum PART 3 mark
+utrum utrum PART 4 mark
 mundus mundus NOUN 4 nsubj
 aeternus aeternus ADJ 1 csubj:pass @INT-5
 sit sum AUX 4 cop

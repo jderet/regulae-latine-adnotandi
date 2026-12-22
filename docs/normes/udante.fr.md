@@ -13,7 +13,7 @@
 
 - **Latin littéraire du XIVe siècle**, en prose (traités, lettres) et en vers (églogues). Graphies médiévales dans le texte (*Bononie*, *que* pour *quae*), lemmes normalisés.
 - **Lemmes en minuscules et en u/i**, noms propres compris (*bononia*). L'XPOS est le code morphologique de DanteSearch (`snp2b`).
-- **Annoté à Milan, comme CIRCSE**, et selon les mêmes principes : `advcl:abs`, `advcl:pred`, `obl:arg`, `obl:lmod`, relatives sans antécédent en `:relcl`, `ccomp:reported`. Il a en plus quelques sous-types propres (`nmod:poss`, `csubj:cleft`, `cop:outer`).
+- **Annoté à Milan, comme CIRCSE**, et selon les mêmes principes : `advcl:abs`, `advcl:pred`, `obl:arg`, `obl:lmod`, relatives sans antécédent en `:relcl`, `ccomp:reported`. Il a en plus quelques sous-types : `nmod:poss`, `csubj:cleft`, et `cop:outer`, que la norme emploie aussi ([COP-2](../phaenomena/copula.md#regle)).
 - **Gérondif et adjectif verbal** sont rendus par `VerbForm=Part` avec `Aspect=Prosp`, comme dans ITTB.
 - `# citation_hierarchy` donne le livre et le paragraphe.
 

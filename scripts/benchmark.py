@@ -396,7 +396,7 @@ def valider():
                     pb.append(f"{q} : sonde E sans DEPS dans l'or")
                 if "M" in ch and m["misc"] == "_":
                     pb.append(f"{q} : sonde M sans MISC dans l'or")
-            if vocab is not None and m["upos"] not in ("PUNCT", "X", "NUM") and m["lemme"] not in vocab and m["lemme"] not in LEMMES_IMPOSES \
+            if vocab is not None and m["upos"] not in ("PUNCT", "X", "NUM") and "NumForm=Roman" not in m["traits"] and m["lemme"] not in vocab and m["lemme"] not in LEMMES_IMPOSES \
                     and "Doute=" not in m["misc"] and "DuCange=" not in m["misc"] \
                     and "Foreign=Yes" not in m["traits"]:
                 absents[m["lemme"]].append(p["id"])

@@ -13,7 +13,7 @@
 
 - **Fourteenth-century literary Latin**, in prose (treatises, letters) and verse (eclogues). The text keeps medieval spellings (*Bononie*, *que* for *quae*), and the lemmas are normalised.
 - **Lemmas are lowercase and spelled with u/i**, proper nouns included (*bononia*). XPOS is the DanteSearch morphological code (`snp2b`).
-- **It was annotated in Milan, like CIRCSE**, and follows the same principles: `advcl:abs`, `advcl:pred`, `obl:arg`, `obl:lmod`, free relatives as `:relcl`, `ccomp:reported`. It adds a few subtypes of its own (`nmod:poss`, `csubj:cleft`, `cop:outer`).
+- **It was annotated in Milan, like CIRCSE**, and follows the same principles: `advcl:abs`, `advcl:pred`, `obl:arg`, `obl:lmod`, free relatives as `:relcl`, `ccomp:reported`. It adds a few subtypes: `nmod:poss`, `csubj:cleft`, and `cop:outer`, which the standard also uses ([COP-2](../phaenomena/copula.md#rule)).
 - **Gerund and gerundive** are rendered as `VerbForm=Part` with `Aspect=Prosp`, as in ITTB.
 - `# citation_hierarchy` gives the book and paragraph.
 

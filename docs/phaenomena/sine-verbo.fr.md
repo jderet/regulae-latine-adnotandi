@@ -18,7 +18,7 @@
 **Tests.**
 
 1. *sum* absent ou verbe plein absent : on remet *est* / *sunt* dans la phrase. Si la phrase garde son sens, on applique SV-1. Si elle demande un autre verbe (*ait*, *uenit*, *dedit*), on applique SV-2.
-2. Quel mot est le prédicat : on remet *est* et on applique [COP-1](copula.md#regle). Le sujet est le nominatif qui désigne ce dont on parle. Si un adjectif et un nom s'accordent (*rari excursus*), l'adjectif est le prédicat. Entre deux noms, le sujet est celui qui est défini (nom propre, pronom, nom accompagné d'un déterminant) ; à défaut, le premier des deux est le prédicat.
+2. Quel mot est le prédicat : on remet *est* et on applique [COP-1](copula.md#regle). Le sujet est le nominatif qui désigne ce dont on parle. Si un adjectif et un nom s'accordent (*rari excursus*), l'adjectif est le prédicat. Un pronom interrogatif est toujours le prédicat (*quis hic ?*). Entre deux noms, le sujet est celui qui est défini (nom propre, pronom, nom accompagné d'un déterminant) ; à défaut, le premier des deux est le prédicat.
 
 **Fondements.** Pinkster (I, § 4.96) décrit les phrases nominales comme des propositions copulatives où la forme de *sum* n'est pas exprimée. UD n'ajoute pas de nœud pour une copule absente, puisque la copule n'a pas de dépendants. CIRCSE applique ce principe à toutes les formes de prédicat, chez Tacite comme chez Sénèque.
 

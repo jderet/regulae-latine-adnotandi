@@ -14,9 +14,11 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 |---|---|
 | [AG-3](phaenomena/agens.md#regle) | `obl:agent` sans *a/ab* ni datif |
 | [AG-5](phaenomena/agens.md#regle) | `obl:agent` en *per* |
-| [CIR-1](phaenomena/circumstantiales.md#regle) | `SCONJ` hors de `mark` |
+| [CIR-1](phaenomena/circumstantiales.md#regle) | `SCONJ` hors de `mark` (*quam*, *atque* `case` admis devant un seul terme, CMP-1) |
+| [CMP-1](phaenomena/comparatio.md#regle) | *quam*, *atque* `mark` devant un seul terme (`obl:cmp`), ou `case` devant une proposition |
 | [CO-2](phaenomena/coordinatio.md#regle) | *-que*/*-ue* ou `CCONJ` hors de `cc` |
 | [COP-1](phaenomena/copula.md#regle) | *sum* non `AUX` |
+| [COP-2](phaenomena/copula.md#regle) | deux `cop` pour un même prédicat, au lieu de `cop:outer` et `cop` |
 | [COP-3](phaenomena/copula.md#regle) | `aux` ou `aux:pass` autre que *sum* |
 | [COP-4](phaenomena/copula.md#regle) | copule ou `AUX` autre que *sum* |
 | [DET-1](phaenomena/determinans.md#regle) | lemme de la liste des déterminants non `DET` |
@@ -26,12 +28,16 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 | [EX-8](phaenomena/extra.md#regle) | `dep` sur un mot non endommagé |
 | [FIX-1](phaenomena/fixed.md#regle) | `fixed` non contigu |
 | [FOC-1](phaenomena/focus.md#regle) | *solum*, *solummodo*, *tantummodo*, *dumtaxat*, *saltem* en `advmod` ou `discourse` |
-| [FOC-2](phaenomena/focus.md#regle) | *et*/*uel* « même » en `CCONJ` (*nec* « pas même » `advmod:neg` admis, NEG-5) |
+| [FOC-2](phaenomena/focus.md#regle) | *et*/*uel* « même » en `CCONJ` |
+| [GEN-11](phaenomena/principia.md#regle) | verbe ou prédicat qui a son propre sujet, en `xcomp` ou dans une relation de groupe nominal (`nsubj`, `obj`, `obl`, `nmod`) |
 | [GER-3](phaenomena/gerundium-gerundivum.md#regle) | préposition `case` d'un gérondif |
 | [LEM-5](phaenomena/lemmata.md#regle) | lemme non normalisé (*se*, *ac*, *nec*, *e*, *abs*, *nil*) |
 | [NEG-1](phaenomena/negatio.md#regle) | *non*/*haud* hors de `PART` `advmod:neg`, sauf négation promue (NEG-7 : *si non*) |
+| [NEG-5](phaenomena/negatio.md#regle) | *nec* « pas même » hors de `PART` `advmod:neg` |
+| [NOM-7](phaenomena/nomen.md#regle) | `appos` d'un prédicat verbal |
 | [NP-1](phaenomena/nomina.md#regle) | `flat:name` hors de `PROPN` |
 | [NUM-1](phaenomena/numeri.md#regle) | `nummod` sur un mot non `NUM` |
+| [NUM-5](phaenomena/numeri.md#regle) | chiffre romain ordinal non `ADJ`, ou cardinal `ADJ` |
 | [OBQ-2](phaenomena/obliqui.md#regle) | `iobj` |
 | [PAR-1](phaenomena/particulae.md#regle) | *ceterum* hors de `CCONJ` `cc` |
 | [PAR-2](phaenomena/particulae.md#regle) | *igitur*, *ergo*, *itaque* en `cc` ; connecteur de la liste non `PART` ; *uero* ni `PART` `discourse` ni `ADV` `advmod` |
@@ -40,10 +46,11 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 | [VOC-1](phaenomena/uocatiuus.md#regle) | `vocative` rattaché à un prédicat subordonné (`advcl`, `acl`, `csubj`) |
 | [VOC-3](phaenomena/uocatiuus.md#regle) | *o* non `INTJ` |
 | [SUB-3](phaenomena/substantiuum.md#regle) | pluriel d'un quantifiant lemmatisé au pluriel (*omnes*, *pauci*…) |
-| [PRE-1](phaenomena/praepositiones.md#regle) | `ADP` hors de `case`, ou `case` sur un mot non `ADP` |
+| [PRE-1](phaenomena/praepositiones.md#regle) | `ADP` hors de `case` et de `mark`, ou `case` sur un mot ni `ADP` ni `SCONJ` |
+| [PRE-7](phaenomena/praepositiones.md#regle) | préposition `case` d'une proposition (infinitif, relative autonome, participe dominant) |
 | [PTC-1](phaenomena/participium.md#regle) | participe en `amod` |
 | [IMP-6](phaenomena/impersonalia.md#regle) | relation `expl` |
-| inventaire | relation absente de la norme (`nsubj:outer`, `flat:gov`, `dislocated:csubj`…) |
+| inventaire | relation absente de la norme (`nmod:poss`, `flat:gov`, `dislocated:csubj`…) |
 | inventaire | dépendant d'un mot-outil (`case`, `mark`, `cc`, `cop`, `aux`, `punct`) |
 | [EX-6](phaenomena/extra.md#regle), [EX-7](phaenomena/extra.md#regle) | `PUNCT` sans `punct` ou l’inverse ; nombre de racines différent de 1 |
 
@@ -53,41 +60,50 @@ Le vérificateur contrôle la forme de l'arbre, l'inventaire des relations, les 
 
 | Règle | [CIRCSE](normes/circse.md) | [Perseus](normes/perseus.md) | [PROIEL](normes/proiel-ud.md) | [ITTB](normes/ittb.md) | [LLCT](normes/llct.md) | [UDante](normes/udante.md) |
 |---|---|---|---|---|---|---|
-| **Total** | **22,7 (661)** | **30,3 (884)** | **111,4 (22901)** | **31,4 (14157)** | **48,5 (11751)** | **31,6 (1753)** |
+| **Total** | **25,4 (738)** | **31,8 (929)** | **117,3 (24123)** | **33,4 (15036)** | **48,6 (11773)** | **31,2 (1733)** |
 | AG-3 | 3,9 (112) | — | 0,2 (34) | 0,1 (35) | — | 1,9 (105) |
 | AG-5 | — | — | 0,1 (14) | 0,0 (1) | — | 0,1 (4) |
 | CIR-1 | 0,2 (7) | 0,8 (24) | 1,0 (207) | 0,1 (32) | 0,0 (9) | 0,2 (11) |
+| CMP-1 | 0,1 (2) | — | — | — | — | 0,1 (3) |
+| CMP-6 | 0,2 (7) | 0,2 (7) | 0,4 (90) | 0,6 (282) | — | 0,2 (12) |
 | CO-2 | — | 0,1 (4) | 0,1 (15) | 2,6 (1164) | 0,7 (163) | 0,1 (3) |
 | COP-1 | — | 0,0 (1) | — | — | — | — |
+| COP-2 | 0,0 (1) | 0,0 (1) | 0,0 (6) | 0,0 (16) | — | 0,0 (2) |
 | COP-3 | — | — | 0,1 (12) | — | 0,1 (14) | — |
 | COP-4 | — | — | 0,1 (12) | — | 0,1 (14) | — |
-| DET-1 | 1,7 (49) | 8,0 (235) | 56,7 (11662) | 11,0 (4942) | 9,9 (2404) | 5,7 (315) |
-| DET-2 | 0,3 (9) | 1,4 (42) | 0,2 (44) | 0,0 (15) | 0,0 (6) | 0,3 (18) |
-| DET-3 | 4,2 (122) | 3,6 (104) | 1,9 (388) | 6,8 (3064) | 5,5 (1345) | 4,7 (263) |
-| DET-5 | 0,8 (24) | 0,1 (2) | 6,2 (1270) | 0,2 (83) | 23,2 (5622) | 0,3 (15) |
+| DET-1 | 1,8 (53) | 8,3 (242) | 57,4 (11801) | 11,0 (4946) | 10,1 (2453) | 5,7 (315) |
+| DET-2 | 0,3 (9) | 0,1 (4) | 0,1 (25) | 0,0 (9) | 0,0 (6) | 0,1 (8) |
+| DET-3 | 5,8 (168) | 4,1 (120) | 1,9 (390) | 6,8 (3076) | 5,3 (1286) | 4,9 (271) |
+| DET-5 | 0,8 (23) | 0,0 (1) | 6,2 (1267) | 0,2 (77) | 23,2 (5622) | 0,3 (15) |
 | EX-8 | — | — | 0,2 (48) | — | — | — |
 | FIX-1 | — | — | 0,0 (8) | 0,0 (2) | — | — |
 | FOC-1 | 0,1 (2) | 0,1 (3) | 0,2 (47) | 1,3 (565) | 0,0 (2) | 0,2 (11) |
-| FOC-2 | 1,1 (31) | 2,3 (67) | 0,0 (1) | 2,5 (1136) | 2,0 (495) | 1,4 (78) |
+| FOC-2 | 1,1 (31) | 1,8 (52) | 0,0 (1) | 2,5 (1136) | 2,0 (495) | 1,4 (76) |
+| GEN-11 | 0,4 (11) | 1,9 (56) | 3,9 (806) | 1,0 (430) | 0,1 (21) | 0,6 (36) |
 | GER-3 | — | — | 1,3 (262) | — | — | — |
+| INT-3 | 0,2 (6) | 0,1 (2) | 0,8 (162) | 0,1 (61) | — | 0,3 (14) |
 | INT-4 | 1,1 (31) | 0,2 (7) | — | — | — | — |
-| INT-5 | 0,0 (1) | 0,0 (1) | — | — | — | 0,1 (8) |
+| INT-5 | 0,0 (1) | 0,0 (1) | — | — | — | 0,1 (5) |
 | LEM-5 | 5,1 (147) | — | 4,9 (1012) | 1,8 (812) | 0,2 (50) | 0,8 (47) |
-| NEG-1 | 0,0 (1) | — | 13,3 (2735) | 0,2 (77) | — | 0,5 (25) |
+| NEG-1 | 0,0 (1) | — | 13,3 (2735) | 0,1 (36) | — | 0,2 (13) |
+| NEG-5 | — | 0,5 (15) | 0,5 (94) | 0,1 (40) | — | 0,1 (3) |
+| NOM-7 | — | 0,0 (1) | 0,1 (14) | 0,0 (2) | — | — |
 | NP-1 | 0,0 (1) | — | — | — | — | 0,1 (3) |
 | NUM-1 | — | — | — | — | — | 0,0 (1) |
 | OBQ-2 | 0,3 (8) | 0,1 (4) | — | 0,0 (6) | 0,1 (28) | 0,0 (1) |
+| OBQ-5 | — | — | 0,0 (4) | — | 0,0 (11) | — |
 | PAR-1 | 0,2 (7) | 0,3 (9) | — | 0,0 (1) | — | — |
 | PAR-2 | 0,5 (15) | 1,6 (46) | 23,8 (4890) | 4,1 (1826) | 0,9 (227) | 5,2 (291) |
-| PRE-1 | 0,2 (5) | 0,5 (14) | 0,4 (77) | 0,3 (119) | 2,4 (578) | 0,2 (12) |
+| PRE-1 | 0,2 (5) | 0,2 (7) | 0,4 (77) | 0,3 (117) | 2,4 (578) | 0,2 (10) |
+| PRE-7 | 0,0 (1) | 0,1 (3) | 0,1 (12) | 0,7 (297) | — | 0,1 (5) |
 | PTC-1 | 0,4 (12) | 7,4 (215) | 0,0 (7) | — | — | — |
 | SUB-3 | 0,3 (10) | 0,9 (25) | — | — | — | 0,0 (1) |
-| VOC-1 | 0,3 (8) | 0,3 (8) | — | 0,0 (1) | — | 0,1 (8) |
+| VOC-1 | 0,3 (8) | 0,3 (8) | — | 0,0 (1) | — | 0,1 (6) |
 | VOC-3 | 1,2 (36) | 0,3 (8) | — | 0,0 (4) | — | 0,4 (23) |
-| inventaire | 0,7 (20) | 0,2 (5) | 0,7 (153) | 0,6 (255) | 3,3 (792) | 8,6 (476) |
+| inventaire | 0,7 (20) | 0,1 (3) | 0,3 (68) | 0,1 (45) | 3,3 (792) | 7,3 (404) |
 | mots-outils | 0,1 (3) | 2,1 (60) | 0,0 (3) | 0,0 (17) | 0,0 (2) | 0,6 (34) |
 
-Les plus gros postes viennent de choix de catégorie (DET-1 : PROIEL et ITTB font de *is*, *ille*, *hic* des `PRON`) et de relations propres à un treebank (`nsubj:outer`, `flat:gov`). Pour convertir un treebank vers la norme, ce sont donc les premières corrections à automatiser.
+Les plus gros postes viennent de choix de catégorie (DET-1 : PROIEL et ITTB font de *is*, *ille*, *hic* des `PRON`) et de relations propres à un treebank (`nmod:poss`, `flat:gov`). Pour convertir un treebank vers la norme, ce sont donc les premières corrections à automatiser.
 
 ## Corpus de référence
 

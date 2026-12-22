@@ -14,7 +14,7 @@
 - **Scholastic Latin**: the most visible phenomenon is the accusative and infinitive as subject of an impersonal verb (*oportet*, *necesse est*). There the infinitive is `csubj` more often than `ccomp` (see the [page](../phaenomena/accusativus-cum-infinitivo.md)).
 - **Lemmas are lowercase and spelled with u/i**. XPOS holds the morphological code of R. Busa's *Index Thomisticus* (`C1|grn1|casD|gen2`). MISC adds `TraditionalMood` and `TraditionalTense`, the Latin names of moods and tenses.
 - **Gerund and gerundive** are rendered as `VerbForm=Part` with `Aspect=Prosp` and `Voice=Pass`, with no distinction between the two.
-- **Harmonisation subtypes**: `advcl:abs`, `advcl:pred`, `obl:arg`, `obl:agent`, `obl:lmod`, free relatives as `:relcl`, plus some subtypes of its own (`cop:outer`, `nsubj:outer`, `csubj:cleft`).
+- **Harmonisation subtypes**: `advcl:abs`, `advcl:pred`, `obl:arg`, `obl:agent`, `obl:lmod`, free relatives as `:relcl`, plus other subtypes: `cop:outer` and `nsubj:outer`, which the standard also uses ([COP-2](../phaenomena/copula.md#rule)), and `csubj:cleft`.
 - The *dev* and *test* splits are taken from the *Summa contra Gentiles*.
 
 ## References

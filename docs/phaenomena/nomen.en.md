@@ -42,7 +42,7 @@ UD gives `nmod` to every nominal dependent of a noun, and `appos` to the second 
 
     **NOM-6.** An adverb that modifies a noun, a quantifier or a number in a noun phrase (*non ita multi*, *circiter mille*, *paene omnes*, *sane pauci*) depends as `advmod` on the word it modifies: *multi*, *mille* ([PRE-4](praepositiones.md#rule)), *omnes*, *pauci*. An adjective is `amod`, a participle `acl` ([PTC-1](participium.md#rule)).
 
-    **NOM-7.** A clausal apposition is a noun phrase that comments on the whole preceding clause (*rem non difficilem*, *id quod*). It depends on that clause's predicate as `appos`. An autonomous relative clause in this role falls under [REL-2](relativa.md#rule).
+    **NOM-7.** A clausal apposition is a noun phrase that comments on a whole clause (*rem non difficilem*, *id quod non spero*). It depends on that clause's predicate as `advcl:pred`: it is a secondary predicate whose subject is the fact itself. `appos` links two nominals only (NOM-3). An autonomous relative clause in this role (*quod non spero*) is likewise `advcl:relcl` ([REL-2](relativa.md#rule)).
 
     **NOM-8.** *partim* is `ADV`, `advmod` of the predicate of each member (*partim in pompa, partim in acie*). Followed by a partitive genitive of which it names a part (*eorum partim … uoluerunt*), it heads the phrase ([NOM-2](nomen.md#rule)) and takes the relation of its function (`nsubj`). The genitive is its `nmod`.
 
@@ -68,7 +68,7 @@ UD gives `nmod` to every nominal dependent of a noun, and `appos` to the second 
     - non-restrictive apposition (§ 11.82);
     - apposition with an unexpressed first or second person (§ 11.86), hence NOM-5;
     - partitive apposition of measure nouns (§ 11.88);
-    - clausal apposition (§ 11.90), hence NOM-7.
+    - clausal apposition (§ 11.90), hence NOM-7. The standard departs from the name: UD restricts `appos` to two nominals, and a phrase that judges a fact is its predicate.
 - The order *urbs Roma* is by far the more common (over 150 to 1, § 11.81), but the order is free. So that the rule does not depend on meaning, NOM-3 always takes the first noun as head, as UD requires.
 - Adnominal arguments of verbal nouns (*amor patriae*, *amor in patriam*) are described in § 11.70–11.74. The ambiguity between secondary predicate and apposition is discussed in § 21.21.
 - UD defines `appos` as a noun that immediately follows another noun and defines or modifies it. The relation always goes from left to right. `nmod` covers every other nominal dependent of a noun.

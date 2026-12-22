@@ -17,7 +17,7 @@
     - with *esse* (*te felicem esse puto*), the clause is an AcI: *felicem* is the head and `ccomp`, *te* `nsubj`, *esse* `cop`;
     - with a perfect passive participle and no *esse* (*urbem captam puto*): still `obj` + `xcomp`.
 
-    **OC-5.** A complement introduced by *pro* or *tamquam* (*pro hoste habere*) is still `xcomp`, with *pro* as its `case`.
+    **OC-5.** A complement introduced by *pro* or *tamquam* (*pro hoste habere*, *tamquam patrem colit*) is still `xcomp`, with *pro* as its `case` and *tamquam* as its `mark`, as in [COR-2](correlatiuae.md#rule).
 
     **OC-6.** An object complement that is not in the accusative is also `xcomp` of the verb: predicative dative (*laudi ducere*, *uitio dare*, *ludibrio habere*, *odio habere*), genitive (*aliquid sui iuris facere*), adverb (*tepide habere*, *ita habere*) or ablative with *utor* (*eo amico utebatur*: *eo* `obl:arg`, *amico* `xcomp`). The dative of the person (*mihi*, *tibi*) keeps its relation (`obl:arg` or `obl`, [OBQ-2](obliqui.md#rule), [OBQ-3](obliqui.md#rule)).
 
