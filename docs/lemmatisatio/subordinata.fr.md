@@ -176,7 +176,7 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
 
     **LD-5. Noms tirés d'un adjectif ou d'un participe.** Un sous-lemme nom (*bonum*, *acceptum*, *subjectum*, *abortivum*) est le lemme d'un mot `NOUN` employé dans ce sens (LS-6). Un emploi substantivé occasionnel, sans entrée de nom, garde le lemme de l'adjectif (*boni viri* ⇒ *bonus* ; *bona* « les biens » ⇒ *bonum*).
 
-    **LD-6. Dérivés de noms propres.** L'adjectif (*Romanus*, `ADJ`), le nom d'habitants (*Abellani* ⇒ *Abellanus*, au singulier, LS-4) et le patronyme (*Abantiades*) ont chacun leur lemme, distinct du nom de lieu ou de personne de l'article (*Roma*, *Abella*, *Abas*). Quand l'adjectif et le nom de peuple ont la même graphie, le Vocabularium les distingue par l'identifiant (*Romanus* `ADJ` L061481, *Romanus* `PROPN` L061482).
+    **LD-6. Dérivés de noms propres.** L'adjectif (*Romanus*, `ADJ`), le nom d'habitants (*Germani* ⇒ *Germanus*, au singulier ; *Abellani* ⇒ *Abellani*, au pluriel, parce que la liste des peuples ne l'a pas : [LS-4](substantiua.md)) et le patronyme (*Abantiades*) ont chacun leur lemme, distinct du nom de lieu ou de personne de l'article (*Roma*, *Abella*, *Abas*). Quand l'adjectif et le nom de peuple ont la même graphie, le Vocabularium les distingue par l'identifiant (*Romanus* `ADJ` L061481, *Romanus* `PROPN` L061482).
 
     **LD-7. Doublons.** Un mot défini à la fois en sous-lemme et en article (*doctus*, *incitatus*) n'a qu'un lemme, celui du Vocabularium. L'autre vedette est un renvoi `doublon`. `LS=` donne la vedette principale.
 

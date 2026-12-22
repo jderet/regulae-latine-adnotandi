@@ -63,12 +63,12 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 23 | 27 |
 | [Lemmatisation · Noms propres](#lemmatisation-noms-propres) | 7 | 15 | 21 |
 | [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 22 | 30 |
-| [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 18 | 24 |
-| [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 27 | 31 |
+| [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 19 | 25 |
+| [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 28 | 32 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 34 | 37 |
-| **Total** | **396** | **838** | **1648** |
+| **Total** | **396** | **839** | **1650** |
 
-Sentences count the 833 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 834 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -6156,6 +6156,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lr-03b` *Gallicum bellum gessit*
     - *Gallicum* : `ADJ`, lemma *Gallicus*
     - *adjectif de nom propre : majuscule, son lemme, ADJ*
+- `ld-06d` *Abellani ueniunt*
+    - *Abellani* : `PROPN`, lemma *Abellani*
+    - *habitants absents de la liste des peuples : lemme au pluriel, comme le Vocabularium*
 
 #### LD-7
 
@@ -6256,6 +6259,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lem-03a` *Germani pugnant*
     - *Germani* : lemma *Germanus*
     - *peuple : lemme au singulier*
+- `ld-06d` *Abellani ueniunt*
+    - *Abellani* : lemma *Abellani*
+    - *habitants absents de la liste des peuples : lemme au pluriel, comme le Vocabularium*
 
 #### LS-5
 

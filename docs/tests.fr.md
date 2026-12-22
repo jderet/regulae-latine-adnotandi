@@ -61,12 +61,12 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 23 | 27 |
 | [Lemmatisation · Noms propres](#lemmatisation-noms-propres) | 7 | 15 | 21 |
 | [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 22 | 30 |
-| [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 18 | 24 |
-| [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 27 | 31 |
+| [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 19 | 25 |
+| [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 28 | 32 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 34 | 37 |
-| **Total** | **396** | **838** | **1648** |
+| **Total** | **396** | **839** | **1650** |
 
-Les phrases comptent les 833 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 834 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -6154,6 +6154,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `lr-03b` *Gallicum bellum gessit*
     - *Gallicum* : `ADJ`, lemme *Gallicus*
     - *adjectif de nom propre : majuscule, son lemme, ADJ*
+- `ld-06d` *Abellani ueniunt*
+    - *Abellani* : `PROPN`, lemme *Abellani*
+    - *habitants absents de la liste des peuples : lemme au pluriel, comme le Vocabularium*
 
 #### LD-7
 
@@ -6254,6 +6257,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `lem-03a` *Germani pugnant*
     - *Germani* : lemme *Germanus*
     - *peuple : lemme au singulier*
+- `ld-06d` *Abellani ueniunt*
+    - *Abellani* : lemme *Abellani*
+    - *habitants absents de la liste des peuples : lemme au pluriel, comme le Vocabularium*
 
 #### LS-5
 

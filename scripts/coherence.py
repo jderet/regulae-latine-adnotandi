@@ -3390,6 +3390,7 @@ VOISINES = {
     "λόγος": {"LEM-6": "λόγος X", "LE-1": "λόγος X"},
     "M.": {"LE-3": "Marcus", "LR-4": "Marcus", "LEM-6": "Marcus"},
     "Germani": {"LEM-3": "Germanus", "LS-4": "Germanus", "LD-6": "Germanus", "LR-3": "Germanus"},
+    "Abellani": {"LS-4": "Abellani", "LEM-3": "Abellani", "LD-6": "Abellanus > Abellani"},
     "Didonis": {"LEM-3": "Dido", "LR-2": "Dido"},
     "arma": {"LEM-3": "arma", "LS-3": "arma"},
     "pauci uenerunt": {"LS-3": "paucus DET", "LJ-2": "paucus DET", "LP-7": "paucus DET"},

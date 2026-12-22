@@ -7041,3 +7041,10 @@
 2	olet	oleo	VERB	_	_	0	root	_	_
 3	,	,	PUNCT	_	_	4	punct	_	_
 4	cancer	cancer	NOUN	_	_	1	appos	_	Proba=EX-4,ORD-1:D
+
+# sent_id = ld-06d
+# text = Abellani ueniunt
+# regles = LD-6, LS-4
+# note = habitants absents de la liste des peuples : lemme au pluriel, comme le Vocabularium
+1	Abellani	Abellani	PROPN	_	_	2	nsubj	_	Proba=LD-6:UL,LS-4:L
+2	ueniunt	venio	VERB	_	_	0	root	_	_

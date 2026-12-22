@@ -1486,7 +1486,7 @@ EXERCITIA.regles = {
  },
  "LD-6": {
   "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
-  "t": "Dérivés de noms propres. L'adjectif (*Romanus*, `ADJ`), le nom d'habitants (*Abellani* ⇒ *Abellanus*, au singulier, LS-4) et le patronyme (*Abantiades*) ont chacun leur lemme, distinct du nom de lieu ou de personne de l'article (*Roma*, *Abella*, *Abas*). Quand l'adjectif et le nom de peuple ont la même graphie, le Vocabularium les distingue par l'identifiant (*Romanus* `ADJ` L061481, *Romanus* `PROPN` L061482)."
+  "t": "Dérivés de noms propres. L'adjectif (*Romanus*, `ADJ`), le nom d'habitants (*Germani* ⇒ *Germanus*, au singulier ; *Abellani* ⇒ *Abellani*, au pluriel, parce que la liste des peuples ne l'a pas : LS-4) et le patronyme (*Abantiades*) ont chacun leur lemme, distinct du nom de lieu ou de personne de l'article (*Roma*, *Abella*, *Abas*). Quand l'adjectif et le nom de peuple ont la même graphie, le Vocabularium les…"
  },
  "LD-7": {
   "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",

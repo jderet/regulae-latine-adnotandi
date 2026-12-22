@@ -831,3 +831,4 @@ seg-02b	quocum uenis
 or-01e	tum Scipio: ueniam
 int-07d	nescio quem uideo
 ord-01d	is olet, cancer
+ld-06d	Abellani ueniunt
