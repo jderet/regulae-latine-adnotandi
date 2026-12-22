@@ -5,7 +5,7 @@
 ## Règle
 
 !!! abstract "Norme"
-    **OR-1.** Le discours direct dépend du verbe de parole en `ccomp:reported`, quelle que soit la place du verbe : avant le discours, après lui ou en incise. Ce verbe peut être *inquam*, *aio*, *dico*, *respondeo*, *clamo*, *exclamo*, *for*, *interrogo*, etc. La tête du discours est le prédicat de sa première proposition. Si le discours n'a pas de verbe, c'est le reste promu selon [ELL-1](ellipsis.md#regle). Exemples : *Ante hos sex menses male, ait, dixisti mihi* (*dixisti* `ccomp:reported` de *ait*), *Melibeus ait : « Tu… habebis ? »*.
+    **OR-1.** Le discours direct dépend du verbe de parole en `ccomp:reported`, quelle que soit la place du verbe : avant le discours, après lui ou en incise. Ce verbe peut être *inquam*, *aio*, *dico*, *respondeo*, *clamo*, *exclamo*, *for*, *interrogo*, etc. La tête du discours est le prédicat de sa première proposition. Si le verbe de parole lui-même manque (*Tum Scipio : « Atqui nactus es… »*), le reste promu (*Scipio*) est la racine selon [ELL-1](ellipsis.md#regle), et le discours en dépend en `parataxis` ([CO-5](coordinatio.md#regle)), et non en `orphan`. Si le discours n'a pas de verbe, sa tête est le reste promu selon [ELL-1](ellipsis.md#regle). Exemples : *Ante hos sex menses male, ait, dixisti mihi* (*dixisti* `ccomp:reported` de *ait*), *Melibeus ait : « Tu… habebis ? »*.
 
     **OR-2.** Avec un verbe de parole passif ou impersonnel (*dictum est*, *scriptum est*, *legitur*, *dicitur*), le discours direct est `csubj:reported`.
 
@@ -34,7 +34,7 @@
     - Le discours direct garde la forme d'une phrase indépendante : indicatif, impératif, vocatif, interjection, première et deuxième personnes du locuteur cité.
     - Une proposition à l'indicatif sans conjonction après *dico* est un discours direct.
 
-**Fondements.** Pinkster (II, § 14.25) distingue le discours direct, qu'il juge « not syntactically related » au verbe de parole, du discours indirect, qui en est l'objet. Il ajoute qu'un *hoc* peut préparer le discours direct (OR-5). Il décrit aussi le discours indirect libre, sans verbe introducteur (OR-6). Il traite à part l'emploi en parenthèse des verbes de perception, de pensée et de communication (*opinor*, *credo*, *quaeso* : II, § 22.46), qui sert à modaliser l'énoncé (OR-4). Il traite enfin les citations employées comme sujet ou objet (I, § 9.8 : OR-7). Il ne range pas *inquit* parmi ces parenthèses.
+**Fondements.** Pinkster (II, § 14.25) distingue le discours direct, qu'il juge « not syntactically related » au verbe de parole, du discours indirect, qui en est l'objet. Le discours n'est donc pas un reste de ce verbe quand il manque (*Tum Scipio : Atqui…*, Cic. *Rep.* 1.14, cité en II, § 19.67), d'où `parataxis`. Il ajoute qu'un *hoc* peut préparer le discours direct (OR-5). Il décrit aussi le discours indirect libre, sans verbe introducteur (OR-6). Il traite à part l'emploi en parenthèse des verbes de perception, de pensée et de communication (*opinor*, *credo*, *quaeso* : II, § 22.46), qui sert à modaliser l'énoncé (OR-4). Il traite enfin les citations employées comme sujet ou objet (I, § 9.8 : OR-7). Il ne range pas *inquit* parmi ces parenthèses.
 
 UD doit faire entrer le discours direct dans l'arbre. Deux pages donnent la règle :
 

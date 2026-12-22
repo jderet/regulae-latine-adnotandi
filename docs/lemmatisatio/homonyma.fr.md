@@ -20,7 +20,7 @@ Le Vocabularium compte 2 598 groupes d'homonymes : des lemmes de même graphie, 
 
     | Forme | Homonymes | Critère |
     |---|---|---|
-    | *malum*, *mali* | *malum* 1 « mal », *malum* 2 « pomme », *malus* 3 « mât » | sens |
+    | *malum*, *mali* | *malum* 1 « pomme », *malum* 2 « mal », *malus* 3 « mât » | sens |
     | *levis* | « léger », « lisse » | sens ; défaut « léger » s'il n'y a pas d'indice de surface |
     | *populus* | « peuple », « peuplier » (f.) | genre de l'accord, puis sens |
     | *liber* | « livre », « libre », *Liber* (Bacchus) | catégorie, majuscule, puis sens |

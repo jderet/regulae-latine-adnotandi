@@ -4977,24 +4977,24 @@
 # note = adverbe dérivé et ses degrés : lemme de l'adverbe au positif
 1	certe	certe	ADV	_	_	2	advmod	_	Proba=LD-3:L,LA-2:L
 2	punit	punio	VERB	_	_	0	root	_	_
-3	seuerissime	severe	ADV	_	Degree=Abs	2	advmod	_	Proba=LD-3:L
+3	seuerissime	severe	ADV	_	Degree=Sup	2	advmod	_	Proba=LD-3:L
 
 # sent_id = ld-04
-# text = praedicta causa ualet
+# text = aperta porta placet
 # regles = LD-4, LD-8, LJ-5
 # paire = ld-4
-# note = participe-adjectif ADJ « susdit » : son lemme
-1	praedicta	praedictus	ADJ	_	_	2	amod	_	Proba=LD-4:UL,LD-8:L
-2	causa	causa	NOUN	_	_	3	nsubj	_	_
-3	ualet	valeo	VERB	_	_	0	root	_	_
+# note = participe-adjectif ADJ par défaut dans la liste (test 6) : son lemme
+1	aperta	apertus	ADJ	_	_	2	amod	_	Proba=LD-4:UL,LD-8:L
+2	porta	porta	NOUN	_	_	3	nsubj	_	_
+3	placet	placeo	VERB	_	_	0	root	_	_
 
 # sent_id = ld-04b
-# text = res praedicta est
+# text = porta aperta est
 # regles = LD-4, LD-8
 # paire = ld-4
-# note = même mot en emploi verbal « annoncée » : lemme du verbe
-1	res	res	NOUN	_	_	2	nsubj:pass	_	_
-2	praedicta	praedico	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	Proba=LD-4:UL,LD-8:L
+# note = même mot dans un temps composé (test 2) : lemme du verbe
+1	porta	porta	NOUN	_	_	2	nsubj:pass	_	_
+2	aperta	aperio	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	Proba=LD-4:UL,LD-8:L
 3	est	sum	AUX	_	_	2	aux:pass	_	_
 
 # sent_id = ld-05
@@ -6320,11 +6320,11 @@
 1	causat	causo	VERB	_	_	0	root	_	DuCange=CAUSARE|Proba=LE-7:LM
 
 # sent_id = le-07c
-# text = suprascriptus locus
+# text = scabinus iudicat
 # regles = LE-7, LX-8
 # note = mot absent des deux lexiques : Doute=lemme_hors_vocabularium, pas de DuCange
-1	suprascriptus	suprascriptus	ADJ	_	_	2	amod	_	Doute=lemme_hors_vocabularium|Proba=LE-7:LM,LX-8:LM
-2	locus	locus	NOUN	_	_	0	root	_	_
+1	scabinus	scabinus	NOUN	_	_	2	nsubj	_	Doute=lemme_hors_vocabularium|Proba=LE-7:LM,LX-8:LM
+2	iudicat	judico	VERB	_	_	0	root	_	_
 
 # sent_id = lx-01b
 # text = negligit rem
@@ -6458,10 +6458,10 @@
 
 # sent_id = ut-04a
 # text = spero fore ut uincas
-# regles = UT-4
+# regles = UT-4, LEM-8
 # note = fore ut : fore tête et ccomp, la proposition en ut csubj (Pinkster I, § 7.73)
 1	spero	spero	VERB	_	_	0	root	_	_
-2	fore	sum	AUX	_	VerbForm=Inf	1	ccomp	_	Proba=UT-4:HDU
+2	fore	sum	AUX	_	VerbForm=Inf|Aspect=Prosp	1	ccomp	_	Proba=UT-4:HDU,LEM-8:F
 3	ut	ut	SCONJ	_	_	4	mark	_	_
 4	uincas	vinco	VERB	_	Mood=Sub	2	csubj	_	Proba=UT-4
 
@@ -6974,3 +6974,70 @@
 2	a	ab	ADP	_	_	3	case	_	_
 3	milite	miles	NOUN	_	_	4	obl:agent	_	_
 4	uidetur	video	VERB	_	Voice=Pass	0	root	_	Proba=LV-8:L,LEM-2:L
+
+# sent_id = ld-04c
+# text = praedicta causa ualet
+# regles = LD-4, FIX-5, LE-5
+# note = praedictus « susdit » : hors de la liste, VERB, lemme praedico, acl
+1	praedicta	praedico	VERB	_	VerbForm=Part|Voice=Pass	2	acl	_	Proba=LD-4:UL,FIX-5:DU
+2	causa	causa	NOUN	_	_	3	nsubj	_	_
+3	ualet	valeo	VERB	_	_	0	root	_	_
+
+# sent_id = le-05b
+# text = suprascriptus locus uenditur
+# regles = LE-5, FIX-5
+# note = suprascriptus : le Vocabularium n'a que le verbe suprascribo (test 1)
+1	suprascriptus	suprascribo	VERB	_	VerbForm=Part|Voice=Pass	2	acl	_	Proba=LE-5:UL,FIX-5:DU
+2	locus	locus	NOUN	_	_	3	nsubj:pass	_	_
+3	uenditur	vendo	VERB	_	Voice=Pass	0	root	_	_
+
+# sent_id = ld-04d
+# text = signa ostenduntur rerum futurarum
+# regles = LD-4, LV-2, PTC-1
+# note = res futurae : participe futur de sum en emploi attributif (Cic. nat. deor. 2.12 ; I, § 7.80, 11.43)
+1	signa	signum	NOUN	_	_	2	nsubj:pass	_	_
+2	ostenduntur	ostendo	VERB	_	Voice=Pass	0	root	_	_
+3	rerum	res	NOUN	_	_	1	nmod	_	_
+4	futurarum	sum	AUX	_	VerbForm=Part|Aspect=Prosp	3	acl	_	Proba=LD-4:UL,LV-2:L,PTC-1:D
+
+# sent_id = lp-06e
+# text = quoi dedisti
+# regles = LP-6, LP-5
+# note = quoi interrogatif (= cui) : lemme quis
+1	quoi	quis	PRON	_	Case=Dat	2	obl:arg	_	Proba=LP-6:L,LP-5:UL
+2	dedisti	do	VERB	_	_	0	root	_	_
+
+# sent_id = seg-02b
+# text = quocum uenis
+# regles = SEG-2, LP-5
+# note = quocum interrogatif : quis + cum
+1-2	quocum	_	_	_	_	_	_	_	_
+1	quo	quis	PRON	_	_	3	obl	_	Proba=SEG-2:L
+2	cum	cum	ADP	_	AdpType=Post	1	case	_	Proba=SEG-2
+3	uenis	venio	VERB	_	_	0	root	_	_
+
+# sent_id = or-01e
+# text = tum Scipio: ueniam
+# regles = OR-1, CO-5, ELL-1
+# note = verbe de parole absent : Scipio promu, le discours en parataxis (Cic. rep. 1.14 ; II, § 14.25, 19.67)
+1	tum	tum	ADV	_	_	2	orphan	_	Proba=ELL-1
+2	Scipio	Scipio	PROPN	_	_	0	root	_	Proba=ELL-1
+3	:	:	PUNCT	_	_	4	punct	_	_
+4	ueniam	venio	VERB	_	_	2	parataxis	_	Proba=OR-1,CO-5
+
+# sent_id = int-07d
+# text = nescio quem uideo
+# regles = INT-7, FIX-1
+# note = nescio quem : quis décliné dans l'expression figée (I, § 7.135)
+1	nescio	nescio	VERB	_	_	3	obj	_	Proba=INT-7,FIX-1:D
+2	quem	quis	PRON	_	Case=Acc	1	fixed	_	Proba=INT-7
+3	uideo	video	VERB	_	_	0	root	_	_
+
+# sent_id = ord-01d
+# text = is olet, cancer
+# regles = ORD-1, EX-4
+# note = queue : groupe hors de la proposition, après elle, appos (II, § 22.16)
+1	is	is	DET	_	_	2	nsubj	_	_
+2	olet	oleo	VERB	_	_	0	root	_	_
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	cancer	cancer	NOUN	_	_	1	appos	_	Proba=EX-4,ORD-1:D

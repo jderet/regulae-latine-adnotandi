@@ -44,7 +44,7 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
     - *e* → *ex* ; *a*, *abs* → *ab* ;
     - *nil* → *nihil* ;
     - *quis*, *quid* interrogatifs → *quis* ; le relatif → *qui* ;
-    - graphies archaïques ou tardives → lemme classique (*voltis* → *volo*, *quoi* → *qui*, *quom* → *cum*, *seo* → *sive*).
+    - graphies archaïques ou tardives → lemme classique (*voltis* → *volo*, *quoi* → *qui* relatif, *quis* interrogatif, *quom* → *cum*, *seo* → *sive*).
 
     **LEM-6.** Découpage et formes spéciales :
 
@@ -58,7 +58,7 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
 
     - `NOUN`, `PROPN` : `Case` (Nom, Gen, Dat, Acc, Abl, Voc, Loc), `Gender` (Masc, Fem, Neut), `Number` (Sing, Plur) ;
     - `ADJ` : en plus, `Degree` (Pos, Cmp, Sup) et, pour les nombres, `NumType` ([NUM-4](numeri.md#regle), [NUM-6](numeri.md#regle)) ;
-    - `DET`, `PRON` : `Case`, `Gender`, `Number` et `PronType` (Prs, Dem, Rel, Int, Ind, Tot, Neg, Emp pour *ipse*). On ajoute `Person` aux pronoms personnels, `Poss=Yes` aux possessifs, et `Reflex=Yes` à *sui* et à *suus* ;
+    - `DET`, `PRON` : `Case`, `Gender`, `Number` et `PronType` (Prs, Dem, Rel, Int, Ind, Tot, Neg, Emp pour *ipse*). On ajoute `Degree` aux quantifiants qui ont un degré (*plures*, *plurimi*, lemme *multus*), `Person` aux pronoms personnels, `Poss=Yes` aux possessifs, et `Reflex=Yes` à *sui* et à *suus* ;
     - `VERB`, `AUX` : `VerbForm` (Fin, Inf, Part, Ger, Gdv, Sup) ;
         - aux formes personnelles, `Mood` (Ind, Sub, Imp), `Tense`, `Aspect`, `Voice` (Act, Pass), `Person` et `Number` ;
         - aux participes et infinitifs, `Aspect` et `Voice` sans `Tense`, et en plus `Case`, `Gender` et `Number` pour les participes ;
@@ -81,7 +81,7 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
     | futur antérieur | Fut | Perf |
     | participe présent, infinitif présent | — | Imp |
     | participe parfait, infinitif parfait | — | Perf |
-    | participe futur, adjectif verbal | — | Prosp |
+    | participe futur, infinitif futur *fore*, adjectif verbal | — | Prosp |
 
     Les formes composées (*amatus est*) portent leurs traits sur chaque mot : le participe a `Aspect=Perf`, et *sum* a le temps de sa forme.
 

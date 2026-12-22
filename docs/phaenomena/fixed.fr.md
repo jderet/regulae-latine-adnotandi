@@ -12,7 +12,7 @@ La présente fiche donne le critère et la liste fermée.
 ## Règle
 
 !!! abstract "Norme"
-    **FIX-1.** `fixed` ne s'emploie que pour une suite de mots contigus qui remplit le rôle d'un seul mot grammatical (adverbe, subordonnant, préposition, connecteur, interjection), dont on ne peut ni fléchir, ni modifier, ni séparer les éléments. Le premier mot est la tête : il prend la relation de toute l'expression, et chacun des suivants en dépend directement en `fixed`, sans autre dépendant. Chaque mot garde sa catégorie et son lemme. Seule exception à la contiguïté : *-cumque*, *-libet* et *-uis* séparés de leur pronom ([ORD-5](ordo.md#regle)).
+    **FIX-1.** `fixed` ne s'emploie que pour une suite de mots contigus qui remplit le rôle d'un seul mot grammatical (adverbe, subordonnant, préposition, connecteur, interjection), dont on ne peut ni fléchir, ni modifier, ni séparer les éléments. Seule exception à l'absence de flexion : *nescio quis* et ses variantes, où *quis* se décline (*nescio quem*, [INT-7](interrogatio.md#regle)). Le premier mot est la tête : il prend la relation de toute l'expression, et chacun des suivants en dépend directement en `fixed`, sans autre dépendant. Chaque mot garde sa catégorie et son lemme. Seule exception à la contiguïté : *-cumque*, *-libet* et *-uis* séparés de leur pronom ([ORD-5](ordo.md#regle)).
 
     **FIX-2.** Liste fermée des expressions `fixed` :
 
@@ -25,7 +25,7 @@ La présente fiche donne le critère et la liste fermée.
     - doubles prépositions du latin tardif (*de inter*, *de sub*, *de post*, *in ante*) : la première préposition est la tête et `case` du nom, la seconde est `fixed` ;
     - *-cumque*, *-libet* et *-uis* séparés de leur pronom ou adverbe (*quae me cumque*) : [ORD-5](ordo.md#regle).
 
-    **FIX-3.** Ne sont pas `fixed` les suites dont un élément fléchit ou se laisse modifier. Elles reçoivent leur analyse ordinaire :
+    **FIX-3.** Ne sont pas `fixed` les suites dont un élément fléchit ou se laisse modifier (sauf *nescio quis*, FIX-1). Elles reçoivent leur analyse ordinaire :
 
     - noms composés (*res publica*, *rei publicae*, *ius iurandum*, *pater familias*, *senatus consultum*) : `amod` ou `nmod` ([NOM-1](nomen.md#regle)), et `acl` pour *iurandum*, qui est un adjectif verbal ([GER-6](gerundium-gerundivum.md#regle)) ;
     - corrélatif + subordonnant (*ita ut*, *ita quod*, *sic quod*, *eo quod*, *propterea quod*, *simul cum*, *tunc cum*, *statim ut*) : le corrélatif est `advmod` du prédicat principal, ou `advmod:tmod` si c'est un adverbe de temps (*simul*, *tunc*, *statim* : [LT-3](loca-tempora.md#regle)), le subordonnant `mark` de sa proposition ([CIR-4](circumstantiales.md#regle), [COR-8](correlatiuae.md#regle)) ;
@@ -40,7 +40,7 @@ La présente fiche donne le critère et la liste fermée.
     **FIX-5.** Formules des chartes :
 
     - *qui supra* « susdit » est une relative sans verbe ([ELL-1](ellipsis.md#regle)) : *qui* en est la tête, *supra* en dépend en `orphan`, et le groupe est `acl:relcl` du nom ;
-    - *iam dictus*, *supra dictus*, *praedictus* : le participe est `acl` du nom, et l'adverbe `advmod` du participe ;
+    - *iam dictus*, *supra dictus*, *praedictus*, *suprascriptus* : le participe est `VERB`, sous le lemme du verbe (*dico*, *praedico*, *suprascribo*), et `acl` du nom ([PTC-1](participium.md#regle)) : aucun n'est `ADJ` par défaut dans la liste de [PTC-5](participium.md#regle). L'adverbe écrit à part est `advmod` du participe ;
     - *qui fuit*, *qui uocatur* + nom : relative ordinaire.
 
 **Tests.**
@@ -48,7 +48,7 @@ La présente fiche donne le critère et la liste fermée.
 1. Figé ou analysable ? On fléchit le premier mot (*res publica* → *rei publicae*), on insère un mot (*quam ob causam rem*), ou on remplace un élément par un synonyme (*qua de re*). Si l'opération est possible, la suite n'est pas figée.
 2. Un mot ou deux ? Si la même expression s'écrit aussi en un seul mot dans les éditions (*quare*, *quemadmodum*, *postquam*, *etsi*, *nihilominus*, *mehercule*), elle est `fixed` quand elle est écrite en plusieurs mots.
 
-**Fondements.** Pinkster traite *quam ob rem* comme un adverbe relatif de cause, au même titre que *quare* et *cur* (II, § 18.39), d'où la première ligne de FIX-2 et le test 2. Les subordonnants composés en deux mots (*postea quam*, *simul ac*) sont décrits avec leur forme en un mot (§ 16.7–16.18). Les combinaisons nom + génitif ou nom + adjectif plus ou moins figées (*res publica*, *pater familias*) restent des groupes nominaux dont l'ordre et la flexion sont réguliers (§ 23.79 et tableau 23.11), d'où FIX-3. *quod* devant *si* ou *ubi* est un connecteur, issu du relatif de liaison : il ne peut pas se combiner avec *nam* ou *igitur* (§ 24.22), d'où FIX-4.
+**Fondements.** Pinkster refuse de décrire *nescio quis* comme une question indirecte : c'est une expression indéfinie, souvent imprimée en un mot, qui n'agit pas sur le mode (I, § 7.135), d'où l'exception de FIX-1. Il traite *quam ob rem* comme un adverbe relatif de cause, au même titre que *quare* et *cur* (II, § 18.39), d'où la première ligne de FIX-2 et le test 2. Les subordonnants composés en deux mots (*postea quam*, *simul ac*) sont décrits avec leur forme en un mot (§ 16.7–16.18). Les combinaisons nom + génitif ou nom + adjectif plus ou moins figées (*res publica*, *pater familias*) restent des groupes nominaux dont l'ordre et la flexion sont réguliers (§ 23.79 et tableau 23.11), d'où FIX-3. *quod* devant *si* ou *ubi* est un connecteur, issu du relatif de liaison : il ne peut pas se combiner avec *nam* ou *igitur* (§ 24.22), d'où FIX-4.
 
 UD réserve `fixed` aux expressions grammaticalisées, à la tête toujours en premier et sans dépendant interne. La norme adnotationes-latinae cite *quam ob rem* et *ne quidem*.
 

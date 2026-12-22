@@ -81,8 +81,8 @@ causat causo VERB 0 root _ DuCange=CAUSARE @LE-7:LM
 
 § le-07c LE-7 LX-8
 # note = mot absent des deux lexiques : Doute=lemme_hors_vocabularium, pas de DuCange
-suprascriptus suprascriptus ADJ 2 amod _ Doute=lemme_hors_vocabularium @LE-7:LM @LX-8:LM
-locus locus NOUN 0 root
+scabinus scabinus NOUN 2 nsubj _ Doute=lemme_hors_vocabularium @LE-7:LM @LX-8:LM
+iudicat judico VERB 0 root
 
 § lx-01b LX-1 LG-5
 # note = référence : lemme et identifiant du Vocabularium, quelle que soit la graphie du texte

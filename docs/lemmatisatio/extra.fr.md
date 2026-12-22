@@ -11,7 +11,7 @@
 
     **LE-4. Abréviations des manuscrits.** Les éditions diplomatiques (LLCT) : *dni* ⇒ *dominus*, *scs* ⇒ *sanctus*, *eps* ⇒ *episcopus*, *xps*, *xpc* ⇒ *Christus*, *ihs* ⇒ *Iesus*, `Abbr=Yes`.
 
-    **LE-5. Latin tardif et médiéval : formes nouvelles de mots classiques.** Une forme fléchie nouvelle d'un mot classique garde le lemme classique : *quicquid*, *nichil*, *michi* ⇒ LG ; *suprascriptus* « susdit » : `ADJ` si absent comme entrée (LX-8) ; *ipsus* ⇒ *ipse* ; métaplasmes de genre (*fructa*, *mare* m.) ⇒ lemme classique ; confusions de cas ⇒ lemme du mot (*de terra*, *de terram* ⇒ *terra*).
+    **LE-5. Latin tardif et médiéval : formes nouvelles de mots classiques.** Une forme fléchie nouvelle d'un mot classique garde le lemme classique : *quicquid*, *nichil*, *michi* ⇒ LG ; *suprascriptus* « susdit » ⇒ *suprascribo*, `VERB` (LD-4, test 1 : le Vocabularium n'a que le verbe) ; *ipsus* ⇒ *ipse* ; métaplasmes de genre (*fructa*, *mare* m.) ⇒ lemme classique ; confusions de cas ⇒ lemme du mot (*de terra*, *de terram* ⇒ *terra*).
 
     **LE-6. Mots nouveaux.** Un mot médiéval ou scolastique absent du Vocabularium (*petia*, *scabinus*, *curtis*, *intelligibilis*, *causo*, *sensitivus*, *quidditas*, *haecceitas*) : forme de citation reconstruite selon LX-8, graphie normalisée par LG-2 (v/j), sans `Lemme=`. S'il est attesté par le Du Cange (*petia*, *curtis*, *intelligibilis*, *causo*, *quidditas*), il porte `DuCange=` et pas de `Doute=` (LE-7, qui suit l'ordre de LX-2) ; sinon (*scabinus*, *sensitivus*, *haecceitas*), `Doute=lemme_hors_vocabularium`.
 
@@ -20,6 +20,6 @@
     - Si le mot y est, le lemme reste la forme de citation construite par LX-8 (*causo*, et non *causare*) : les vedettes du Du Cange sont en capitales, elles ne disent rien de u/v ni de i/j, et elles donnent les verbes à l'infinitif. On écrit en MISC `DuCange=` suivi de la vedette, sans virgule et avec le numéro d'exposant (`DuCange=PETIA`, `DuCange=CAUSARE`, `DuCange=LIBELLARIUS2`), et pas de `Doute=`. Si plusieurs vedettes ont la même clé, on prend la première dans l'ordre du dictionnaire.
     - Si le mot n'y est pas, il garde `Doute=lemme_hors_vocabularium` (LX-8).
 
-    Le Du Cange ne sert jamais pour un mot que le Vocabularium connaît (LX-2). Sur les six treebanks, il rattache 4 906 occurrences ; il en reste 20 443 hors des deux lexiques (*suprascriptus*, *scabinus*, noms germaniques).
+    Le Du Cange ne sert jamais pour un mot que le Vocabularium connaît (LX-2). Sur les six treebanks, il rattache 4 906 occurrences ; il en reste 20 443 hors des deux lexiques (*scabinus*, noms germaniques).
 
     **LE-8. Mot illisible ou lacune.** Un mot coupé par une lacune ou illisible (*[...]us*) : lemme `_`, `X`, `Doute=lacune`.

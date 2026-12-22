@@ -173,3 +173,53 @@ hostis hostis NOUN 4 nsubj:pass
 a ab ADP 3 case
 milite miles NOUN 4 obl:agent
 uidetur video VERB 0 root Voice=Pass @LV-8:L @LEM-2:L
+
+§ ld-04c LD-4 FIX-5 LE-5
+# note = praedictus « susdit » : hors de la liste, VERB, lemme praedico, acl
+praedicta praedico VERB 2 acl VerbForm=Part|Voice=Pass @LD-4:UL @FIX-5:DU
+causa causa NOUN 3 nsubj
+ualet valeo VERB 0 root
+
+§ le-05b LE-5 FIX-5
+# note = suprascriptus : le Vocabularium n'a que le verbe suprascribo (test 1)
+suprascriptus suprascribo VERB 2 acl VerbForm=Part|Voice=Pass @LE-5:UL @FIX-5:DU
+locus locus NOUN 3 nsubj:pass
+uenditur vendo VERB 0 root Voice=Pass
+
+§ ld-04d LD-4 LV-2 PTC-1
+# note = res futurae : participe futur de sum en emploi attributif (Cic. nat. deor. 2.12 ; I, § 7.80, 11.43)
+signa signum NOUN 2 nsubj:pass
+ostenduntur ostendo VERB 0 root Voice=Pass
+rerum res NOUN 1 nmod
+futurarum sum AUX 3 acl VerbForm=Part|Aspect=Prosp @LD-4:UL @LV-2:L @PTC-1:D
+
+§ lp-06e LP-6 LP-5
+# note = quoi interrogatif (= cui) : lemme quis
+quoi quis PRON 2 obl:arg Case=Dat @LP-6:L @LP-5:UL
+dedisti do VERB 0 root
+
+§ seg-02b SEG-2 LP-5
+# note = quocum interrogatif : quis + cum
+quo quis PRON 3 obl @SEG-2:L
+~cum cum ADP 1 case AdpType=Post @SEG-2:HD
+uenis venio VERB 0 root
+
+§ or-01e OR-1 CO-5 ELL-1
+# note = verbe de parole absent : Scipio promu, le discours en parataxis (Cic. rep. 1.14 ; II, § 14.25, 19.67)
+tum tum ADV 2 orphan @ELL-1:HD
+Scipio Scipio PROPN 0 root @ELL-1
+: : PUNCT 4 punct
+ueniam venio VERB 2 parataxis @OR-1:HD @CO-5:HD
+
+§ int-07d INT-7 FIX-1
+# note = nescio quem : quis décliné dans l'expression figée (I, § 7.135)
+nescio nescio VERB 3 obj @INT-7 @FIX-1:D
+quem quis PRON 1 fixed Case=Acc @INT-7
+uideo video VERB 0 root
+
+§ ord-01d ORD-1 EX-4
+# note = queue : groupe hors de la proposition, après elle, appos (II, § 22.16)
+is is DET 2 nsubj
+olet oleo VERB 0 root
+, , PUNCT 4 punct
+cancer cancer NOUN 1 appos @EX-4:HD @ORD-1:D

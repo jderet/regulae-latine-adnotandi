@@ -16,7 +16,7 @@
 
     **PRE-2.** A postposition gets the same analysis, with `AdpType=Post`: *tenus* (*Tauro tenus*), *uersus* (*Romam uersus*). A preposition placed after its complement keeps `Prep` (*quem contra*, *his de rebus*).
 
-    *cum* fused with a pronoun (*mecum*, *tecum*, *secum*, *nobiscum*, *uobiscum*, *quocum*, *quacum*, *quibuscum*) forms a multiword token, like the enclitics ([CO-3](coordinatio.md#rule)): *me* + *cum*. The pronoun carries the relation of the phrase, and *cum* is its `case` (`AdpType=Post`).
+    *cum* fused with a pronoun (*mecum*, *tecum*, *secum*, *nobiscum*, *uobiscum*, *quocum*, *quacum*, *quicum*, *quibuscum*) forms a multiword token, like the enclitics ([CO-3](coordinatio.md#rule)): *me* + *cum*. The pronoun carries the relation of the phrase, and *cum* is its `case` (`AdpType=Post`).
 
     **PRE-3.** *causa*, *gratia* and *fine* / *fini* ("for the sake of", "as far as") with a genitive remain `NOUN`. They take the relation of the phrase, usually `obl`, and the genitive depends on them as `nmod`: *honoris causa*, *huius rei gratia*.
 

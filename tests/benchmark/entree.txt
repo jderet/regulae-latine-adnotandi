@@ -583,8 +583,8 @@ seg-05b	quamquam pluit, uenit
 ld-01	docte scribit
 ld-02	maior est
 ld-03	certe punit seuerissime
-ld-04	praedicta causa ualet
-ld-04b	res praedicta est
+ld-04	aperta porta placet
+ld-04b	porta aperta est
 ld-05	summum bonum est
 ld-05b	boni laudantur
 ld-06	populus Romanus uincit
@@ -745,7 +745,7 @@ lh-05a	ora maritima nauigat
 lh-05b	oram soluit
 le-07a	petiam dedit
 le-07b	causat
-le-07c	suprascriptus locus
+le-07c	scabinus iudicat
 lx-01b	negligit rem
 lx-02b	minime placet
 obq-06a	multum ab hac consuetudine differunt
@@ -823,3 +823,11 @@ lp-04c	istuc uerbum audio
 ls-10d	sua sponte uenit
 np-06d	pridie Kalendas Ianuarias uenit
 lv-08d	hostis a milite uidetur
+ld-04c	praedicta causa ualet
+le-05b	suprascriptus locus uenditur
+ld-04d	signa ostenduntur rerum futurarum
+lp-06e	quoi dedisti
+seg-02b	quocum uenis
+or-01e	tum Scipio: ueniam
+int-07d	nescio quem uideo
+ord-01d	is olet, cancer

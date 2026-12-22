@@ -11,7 +11,7 @@
 
     - par exemple *arma*, *castra*, *divitiae*, *indutiae*, *insidiae*, *liberi* « enfants », *moenia*, *nuptiae*, *tenebrae*, *inferi*, *posteri*, *majores* « ancêtres » (LJ-6) ; avec majuscule, selon le Vocabularium : *Kalendae*, *Nonae*, *Idus*, *Superi* ;
     - *epulae* ⇒ *epulum* : le Vocabularium en fait une forme de genre-nombre d'*epulum*, et non une entrée propre ;
-    - *litterae* « lettre, missive ; lettres » ⇒ *littera* : le Vocabularium n'a qu'une entrée *littera*, donc *littera*. *castra* ⇒ *castra* (entrée propre), *castrum* « fort » est un autre lemme. *copiae* « troupes » ⇒ *copia* (une entrée). *aedes* « maison » ⇒ *aedes* (même entrée). *fines* « territoire » ⇒ *finis*. *pauci* « le petit nombre » ⇒ *paucus* `DET`, malgré l'entrée de nom du Vocabularium, comme tous les pluriels des quantifiants ([SUB-3](../phaenomena/substantiuum.md#regle)). *opera* « travail » f. sg. ⇒ *opera* ; *opera* n. pl. ⇒ *opus* 1 (LH).
+    - *litterae* « lettre, missive ; lettres » ⇒ *littera* : le Vocabularium n'a qu'une entrée *littera*, donc *littera*. *castra* ⇒ *castra* (entrée propre), *castrum* « fort » est un autre lemme. *copiae* « troupes » ⇒ *copia* (une entrée). *aedes* « maison » ⇒ *aedes* (même entrée). *fines* « territoire » ⇒ *finis*. *pauci* « le petit nombre » ⇒ *paucus* `DET`, malgré l'entrée de nom du Vocabularium, comme tous les pluriels des quantifiants ([SUB-3](../phaenomena/substantiuum.md#regle)). *opera* « travail » f. sg. ⇒ *opera* ; *opera* n. pl. ⇒ *opus*.
 
     Le critère est mécanique : le pluriel est le lemme **si et seulement si** le Vocabularium le publie au pluriel. Les tables du [lexique](lexicon/index.md) le disent pour chaque mot.
 

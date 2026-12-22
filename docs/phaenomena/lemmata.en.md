@@ -44,7 +44,7 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
     - *e* → *ex*; *a*, *abs* → *ab*;
     - *nil* → *nihil*;
     - interrogative *quis*, *quid* → *quis*; the relative → *qui*;
-    - archaic or Late spellings → the classical lemma (*voltis* → *volo*, *quoi* → *qui*, *quom* → *cum*, *seo* → *sive*).
+    - archaic or Late spellings → the classical lemma (*voltis* → *volo*, *quoi* → *qui* if relative, *quis* if interrogative, *quom* → *cum*, *seo* → *sive*).
 
     **LEM-6.** Splitting and special forms:
 
@@ -58,7 +58,7 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
 
     - `NOUN`, `PROPN`: `Case` (Nom, Gen, Dat, Acc, Abl, Voc, Loc), `Gender` (Masc, Fem, Neut), `Number` (Sing, Plur);
     - `ADJ`: in addition, `Degree` (Pos, Cmp, Sup), and `NumType` for numerals ([NUM-4](numeri.md#rule), [NUM-6](numeri.md#rule));
-    - `DET`, `PRON`: `Case`, `Gender`, `Number` and `PronType` (Prs, Dem, Rel, Int, Ind, Tot, Neg, and Emp for *ipse*). Add `Person` for personal pronouns, `Poss=Yes` for possessives, and `Reflex=Yes` for *sui* and *suus*;
+    - `DET`, `PRON`: `Case`, `Gender`, `Number` and `PronType` (Prs, Dem, Rel, Int, Ind, Tot, Neg, and Emp for *ipse*). Add `Degree` for quantifiers that have degree (*plures*, *plurimi*, lemma *multus*), `Person` for personal pronouns, `Poss=Yes` for possessives, and `Reflex=Yes` for *sui* and *suus*;
     - `VERB`, `AUX`: `VerbForm` (Fin, Inf, Part, Ger, Gdv, Sup);
         - finite forms add `Mood` (Ind, Sub, Imp), `Tense`, `Aspect`, `Voice` (Act, Pass), `Person` and `Number`;
         - participles and infinitives add `Aspect` and `Voice` with no `Tense`, and participles also add `Case`, `Gender` and `Number`;
@@ -81,7 +81,7 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
     | future perfect | Fut | Perf |
     | present participle, present infinitive | — | Imp |
     | perfect participle, perfect infinitive | — | Perf |
-    | future participle, gerundive | — | Prosp |
+    | future participle, future infinitive *fore*, gerundive | — | Prosp |
 
     In compound forms (*amatus est*), each word carries its own features: the participle has `Aspect=Perf`, and *sum* has the tense of its form.
 

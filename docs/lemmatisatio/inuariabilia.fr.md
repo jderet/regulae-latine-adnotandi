@@ -24,7 +24,7 @@
     **LI-3. Homonymes invariables.**
 
     - *cum* préposition et *cum* conjonction : même lemme *cum*, `Lemme=` de l'entrée qui correspond à l'emploi (`ADP` ⇒ *cum* 1, `SCONJ` ⇒ *cum* conjonction). L'enclitique de *mecum* est la préposition.
-    - *ne* adverbe, *ne* conjonction et *-ne* interrogatif : lemme *ne*, trois `Lemme=` différents ([NEG-3](../phaenomena/negatio.md#regle), [INT-2](../phaenomena/interrogatio.md#regle)) ; *nae* « certes » ⇒ *ne*, quatrième `Lemme=` (l'entrée d'interjection, dont le Vocabularium fait de *nae* une graphie), mais `PART` `discourse` comme *equidem* ([PAR-2](../phaenomena/particulae.md#regle)).
+    - *ne* adverbe, *ne* conjonction et *-ne* interrogatif : lemme *ne*, `Lemme=` de *ne* 1 pour l'adverbe et la conjonction, que le Vocabularium réunit, de *ne* 2 pour l'interrogatif ([NEG-3](../phaenomena/negatio.md#regle), [INT-2](../phaenomena/interrogatio.md#regle)) ; *nae* « certes » ⇒ *ne*, `Lemme=` de *ne* 3 (l'entrée d'interjection, dont le Vocabularium fait de *nae* une graphie), mais `PART` `discourse` comme *equidem* ([PAR-2](../phaenomena/particulae.md#regle)).
     - *ut* adverbe et conjonction : un lemme.
     - *quod* conjonction (`SCONJ`), *quod* connecteur (`PART`, [FIX-4](../phaenomena/fixed.md#regle)) : lemme *quod*, `Lemme=` de *quod* 1 (conjonction).
     - *quam* conjonction ou adverbe : *quam*. *quo*, *qua* adverbes ou conjonctions : leur entrée d'adverbe.

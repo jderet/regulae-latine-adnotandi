@@ -90,7 +90,7 @@ interpellem interpello VERB 0 root Mood=Sub @MOD-7
 § ut-04a UT-4
 # note = fore ut : fore tête et ccomp, la proposition en ut csubj (Pinkster I, § 7.73)
 spero spero VERB 0 root
-fore sum AUX 1 ccomp VerbForm=Inf @UT-4:HDU
+fore sum AUX 1 ccomp VerbForm=Inf|Aspect=Prosp @UT-4:HDU @LEM-8:F
 ut ut SCONJ 4 mark
 uincas vinco VERB 2 csubj Mood=Sub @UT-4
 

@@ -314,20 +314,20 @@ est sum AUX 1 cop
 # note = adverbe dérivé et ses degrés : lemme de l'adverbe au positif
 certe certe ADV 2 advmod @LD-3:L @LA-2:L
 punit punio VERB 0 root
-seuerissime severe ADV 2 advmod Degree=Abs @LD-3:L
+seuerissime severe ADV 2 advmod Degree=Sup @LD-3:L
 
 § ld-04 LD-4 LD-8 LJ-5
 # paire = ld-4
-# note = participe-adjectif ADJ « susdit » : son lemme
-praedicta praedictus ADJ 2 amod @LD-4:UL @LD-8:L
-causa causa NOUN 3 nsubj
-ualet valeo VERB 0 root
+# note = participe-adjectif ADJ par défaut dans la liste (test 6) : son lemme
+aperta apertus ADJ 2 amod @LD-4:UL @LD-8:L
+porta porta NOUN 3 nsubj
+placet placeo VERB 0 root
 
 § ld-04b LD-4 LD-8
 # paire = ld-4
-# note = même mot en emploi verbal « annoncée » : lemme du verbe
-res res NOUN 2 nsubj:pass
-praedicta praedico VERB 0 root VerbForm=Part|Voice=Pass @LD-4:UL @LD-8:L
+# note = même mot dans un temps composé (test 2) : lemme du verbe
+porta porta NOUN 2 nsubj:pass
+aperta aperio VERB 0 root VerbForm=Part|Voice=Pass @LD-4:UL @LD-8:L
 est sum AUX 2 aux:pass
 
 § ld-05 LD-5 LJ-6

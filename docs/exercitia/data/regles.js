@@ -178,7 +178,7 @@ EXERCITIA.regles = {
  },
  "CO-9": {
   "f": "Coordination par -que",
-  "t": "Un argument partagé par des prédicats coordonnés est noté dans la couche enrichie (colonne `DEPS`). Cela concerne `nsubj`, `nsubj:pass`, `csubj`, `obj`, `ccomp`, `xcomp` et `obl:arg`. L'arbre de base reste celui de CO-4. Dans `DEPS`, l'argument reçoit sa relation à chacun des conjoints qui le partagent (*bellum indixit aut intulit* : *bellum* a `obj` vers *indixit* et `obj` vers *intulit*). Un dépendant sans cette propagation est propre au premier conjoint. Dans une phrase où l'on propage, la colonne `DEPS` de chaque mot reprend sa tête et sa relation de base (`HEAD:DEPREL`), et les relations propagées s'y ajoutent. Dans les autres phrases, `DEPS` vaut `_`. Si le partage dépend de l'interprétation (*accepit panem et benedixit* : bénir le pain, ou bénir Dieu), c'est une ambiguïté du texte (AMB-1 à AMB-7). L'arbre de référence suit la lecture que choisit GEN-3, et à défaut ne propage pas. L'autre lecture est un arbre alternatif qui ne diffère de la référence que par la colonne `DEPS`. L'argument partagé porte `Doubt=Yes` dans les deux arbres. Les circonstants (`obl`, `advmod`, `advcl`) ne sont pas propagés."
+  "t": "Un argument partagé par des prédicats coordonnés est noté dans la couche enrichie (colonne `DEPS`). Cela concerne `nsubj`, `nsubj:pass`, `csubj`, `csubj:pass`, `obj`, `ccomp`, `xcomp` et `obl:arg`. L'arbre de base reste celui de CO-4. Dans `DEPS`, l'argument reçoit sa relation à chacun des conjoints qui le partagent (*bellum indixit aut intulit* : *bellum* a `obj` vers *indixit* et `obj` vers *intulit*). Un dépendant sans cette propagation est propre au premier conjoint. Dans une phrase où l'on propage, la colonne `DEPS` de chaque mot reprend sa tête et sa relation de base (`HEAD:DEPREL`), et les relations propagées s'y ajoutent. Dans les autres phrases, `DEPS` vaut `_`. Si le partage dépend de l'interprétation (*accepit panem et benedixit* : bénir le pain, ou bénir Dieu), c'est une ambiguïté du texte (AMB-1 à AMB-7). L'arbre de référence suit la lecture que choisit GEN-3, et à défaut ne propage pas. L'autre lecture est un arbre alternatif qui ne diffère de la référence que par la colonne `DEPS`. L'argument partagé porte `Doubt=Yes` dans les deux arbres. Les circonstants (`obl`, `advmod`, `advcl`) ne sont pas propagés."
  },
  "CO-10": {
   "f": "Coordination par -que",
@@ -490,7 +490,7 @@ EXERCITIA.regles = {
  },
  "OR-1": {
   "f": "Discours rapporté",
-  "t": "Le discours direct dépend du verbe de parole en `ccomp:reported`, quelle que soit la place du verbe : avant le discours, après lui ou en incise. Ce verbe peut être *inquam*, *aio*, *dico*, *respondeo*, *clamo*, *exclamo*, *for*, *interrogo*, etc. La tête du discours est le prédicat de sa première proposition. Si le discours n'a pas de verbe, c'est le reste promu selon ELL-1. Exemples : *Ante hos sex menses male, ait, dixisti mihi* (*dixisti* `ccomp:reported` de *ait*), *Melibeus ait : « Tu… habebis ? »*."
+  "t": "Le discours direct dépend du verbe de parole en `ccomp:reported`, quelle que soit la place du verbe : avant le discours, après lui ou en incise. Ce verbe peut être *inquam*, *aio*, *dico*, *respondeo*, *clamo*, *exclamo*, *for*, *interrogo*, etc. La tête du discours est le prédicat de sa première proposition. Si le verbe de parole lui-même manque (*Tum Scipio : « Atqui nactus es… »*), le reste promu (*Scipio*) est la racine selon ELL-1, et le discours en dépend en `parataxis` (CO-5), et non en `orphan`. Si le discours n'a pas de verbe, sa tête est le reste promu selon ELL-1. Exemples : *Ante hos sex menses male, ait, dixisti mihi* (*dixisti* `ccomp:reported` de *ait*), *Melibeus ait : « Tu… habebis ? »*."
  },
  "OR-2": {
   "f": "Discours rapporté",
@@ -662,7 +662,7 @@ EXERCITIA.regles = {
  },
  "PRE-2": {
   "f": "Prépositions",
-  "t": "Une postposition reçoit la même analyse, avec `AdpType=Post` : *tenus* (*Tauro tenus*), *uersus* (*Romam uersus*), et une préposition placée après son régime (*quem contra*, *his de rebus* restent `Prep`). *cum* soudé à un pronom (*mecum*, *tecum*, *secum*, *nobiscum*, *uobiscum*, *quocum*, *quacum*, *quibuscum*) forme un mot multi-tokens, comme les enclitiques (CO-3) : *me* + *cum*. Le pronom porte la relation du groupe, et *cum* est son `case` (`AdpType=Post`)."
+  "t": "Une postposition reçoit la même analyse, avec `AdpType=Post` : *tenus* (*Tauro tenus*), *uersus* (*Romam uersus*), et une préposition placée après son régime (*quem contra*, *his de rebus* restent `Prep`). *cum* soudé à un pronom (*mecum*, *tecum*, *secum*, *nobiscum*, *uobiscum*, *quocum*, *quacum*, *quicum*, *quibuscum*) forme un mot multi-tokens, comme les enclitiques (CO-3) : *me* + *cum*. Le pronom porte la relation du groupe, et *cum* est son `case` (`AdpType=Post`)."
  },
  "PRE-3": {
   "f": "Prépositions",
@@ -962,7 +962,7 @@ EXERCITIA.regles = {
  },
  "FIX-1": {
   "f": "Expressions figées et subordonnants composés",
-  "t": "`fixed` ne s'emploie que pour une suite de mots contigus qui remplit le rôle d'un seul mot grammatical (adverbe, subordonnant, préposition, connecteur, interjection), dont on ne peut ni fléchir, ni modifier, ni séparer les éléments. Le premier mot est la tête : il prend la relation de toute l'expression, et chacun des suivants en dépend directement en `fixed`, sans autre dépendant. Chaque mot garde sa catégorie et son lemme. Seule exception à la contiguïté : *-cumque*, *-libet* et *-uis* séparés de leur pronom (ORD-5)."
+  "t": "`fixed` ne s'emploie que pour une suite de mots contigus qui remplit le rôle d'un seul mot grammatical (adverbe, subordonnant, préposition, connecteur, interjection), dont on ne peut ni fléchir, ni modifier, ni séparer les éléments. Seule exception à l'absence de flexion : *nescio quis* et ses variantes, où *quis* se décline (*nescio quem*, INT-7). Le premier mot est la tête : il prend la relation de toute l'expression, et chacun des suivants en dépend directement en `fixed`, sans autre dépendant. Chaque mot garde sa catégorie et son lemme. Seule exception à la contiguïté : *-cumque*, *-libet* et *-uis* séparés de leur pronom (ORD-5)."
  },
  "FIX-2": {
   "f": "Expressions figées et subordonnants composés",
@@ -970,7 +970,7 @@ EXERCITIA.regles = {
  },
  "FIX-3": {
   "f": "Expressions figées et subordonnants composés",
-  "t": "Ne sont pas `fixed` les suites dont un élément fléchit ou se laisse modifier. Elles reçoivent leur analyse ordinaire :"
+  "t": "Ne sont pas `fixed` les suites dont un élément fléchit ou se laisse modifier (sauf *nescio quis*, FIX-1). Elles reçoivent leur analyse ordinaire :"
  },
  "FIX-4": {
   "f": "Expressions figées et subordonnants composés",
@@ -1106,7 +1106,7 @@ EXERCITIA.regles = {
  },
  "ORD-1": {
   "f": "Ordre des mots, hyperbate et tmèse",
-  "t": "La place d'un mot ne change jamais sa relation. Un même constituant reçoit la même analyse quel que soit l'ordre (*Caesar uicit* / *uicit Caesar*). Seules les règles qui le disent expressément tiennent compte de la place. Elle sert à trouver le mot dont on dépend : portée des focalisants (FOC-3), prédicat d'un connecteur (PAR-3) ou d'une interjection (VOC-3), ponctuation (EX-6). Elle sert aussi à choisir la tête entre des mots de même fonction : premier conjoint (CO-1, ELL-2), premier nom (NOM-3, NP-1), à rang égal, reste le plus à gauche (ELL-1), tête la plus proche (GEN-4). Dans aucun de ces cas la place ne change la relation."
+  "t": "La place d'un mot ne change jamais sa relation. Un même constituant reçoit la même analyse quel que soit l'ordre (*Caesar uicit* / *uicit Caesar*). Seules les règles qui le disent expressément tiennent compte de la place. Elle sert à trouver le mot dont on dépend : portée des focalisants (FOC-3), prédicat d'un connecteur (PAR-3) ou d'une interjection (VOC-3), ponctuation (EX-6). Elle sert aussi à choisir la tête entre des mots de même fonction : premier conjoint (CO-1, ELL-2), premier nom (NOM-3, NP-1), à rang égal, reste le plus à gauche (ELL-1), tête la plus proche (GEN-4). Dans aucun de ces cas la place ne change la relation. Seule exception : un groupe hors de la proposition est un thème s'il la précède (`dislocated`, EX-1), une queue s'il la suit (`appos`, EX-4). Pinkster les définit par leur place (II, § 22.14 et 22.16)."
  },
  "ORD-2": {
   "f": "Ordre des mots, hyperbate et tmèse",
@@ -1206,7 +1206,7 @@ EXERCITIA.regles = {
  },
  "LE-5": {
   "f": "Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif",
-  "t": "Latin tardif et médiéval : formes nouvelles de mots classiques. Une forme fléchie nouvelle d'un mot classique garde le lemme classique : *quicquid*, *nichil*, *michi* ⇒ LG ; *suprascriptus* « susdit » : `ADJ` si absent comme entrée (LX-8) ; *ipsus* ⇒ *ipse* ; métaplasmes de genre (*fructa*, *mare* m.) ⇒ lemme classique ; confusions de cas ⇒ lemme du mot (*de terra*, *de terram* ⇒ *terra*)."
+  "t": "Latin tardif et médiéval : formes nouvelles de mots classiques. Une forme fléchie nouvelle d'un mot classique garde le lemme classique : *quicquid*, *nichil*, *michi* ⇒ LG ; *suprascriptus* « susdit » ⇒ *suprascribo*, `VERB` (LD-4, test 1 : le Vocabularium n'a que le verbe) ; *ipsus* ⇒ *ipse* ; métaplasmes de genre (*fructa*, *mare* m.) ⇒ lemme classique ; confusions de cas ⇒ lemme du mot (*de terra*, *de terram*…"
  },
  "LE-6": {
   "f": "Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif",
@@ -1394,7 +1394,7 @@ EXERCITIA.regles = {
  },
  "LP-6": {
   "f": "Lemmatisation · Pronoms et déterminants",
-  "t": "Formes archaïques et tardives. *quoi*, *quoius* ⇒ *qui* ; *queis*, *quis* (dat./abl. pl.) ⇒ *qui* ; *quoiquoi* ⇒ *quisquis* ; *quicquid*, *quidquid* ⇒ *quisquis* ; *quicquam*, *quidquam* ⇒ *quisquam* ; *hisce*, *hice* ⇒ *hic* ; *eapse* ⇒ *ipse* (*ea* + *pse*) ; *ollus* ⇒ *ille*."
+  "t": "Formes archaïques et tardives. *quoi*, *quoius* (= *cui*, *cuius*) et *queis*, *quis* (dat./abl. pl.) ⇒ *qui* s'ils sont relatifs, *quis* s'ils sont interrogatifs ou indéfinis (LP-5) ; *quoiquoi* ⇒ *quisquis* ; *quicquid*, *quidquid* ⇒ *quisquis* ; *quicquam*, *quidquam* ⇒ *quisquam* ; *hisce*, *hice* ⇒ *hic* ; *eapse* ⇒ *ipse* (*ea* + *pse*) ; *ollus* ⇒ *ille*."
  },
  "LP-7": {
   "f": "Lemmatisation · Pronoms et déterminants",
@@ -1430,7 +1430,7 @@ EXERCITIA.regles = {
  },
  "LR-7": {
   "f": "Lemmatisation · Noms propres",
-  "t": "Nom propre ou nom commun. Un mot employé comme nom commun (*venus* « charme », *mars* « guerre » par métonymie : on garde le nom propre si le Vocabularium n'a pas d'entrée commune, ce qui est le cas de *Mars*) prend l'entrée commune et une minuscule. Une divinité personnifiée (*Fortuna*, *Victoria*, *Fides*) est `PROPN` avec majuscule quand elle agit, est invoquée ou reçoit un culte ; sinon c'est le nom commun…"
+  "t": "Nom propre ou nom commun. Un mot employé comme nom commun (*fortuna* « hasard ») prend l'entrée commune et une minuscule. Si le Vocabularium n'a pas d'entrée commune pour ce sens, on garde le nom propre : *Mars* « guerre », *Venus* « charme » (son entrée *venus* est un autre mot, « vente »). Une divinité personnifiée (*Fortuna*, *Victoria*, *Fides*) est `PROPN` avec majuscule quand elle agit, est invoquée ou…"
  },
  "SEG-1": {
   "f": "Lemmatisation · Segmentation",
@@ -1438,7 +1438,7 @@ EXERCITIA.regles = {
  },
  "SEG-2": {
   "f": "Lemmatisation · Segmentation",
-  "t": "Préposition postposée. *mecum*, *tecum*, *secum*, *nobiscum*, *vobiscum*, *quocum*, *quacum*, *quibuscum* : deux mots, *ego* / *tu* / *sui* / *nos* / *vos* / *qui* + *cum*. *quamobrem*, *quapropter*, *quemadmodum*, *quare*, *quomodo*, *postmodum*, *interea*, *praeterea*, *postea*, *antea* ne sont pas découpés : ils ont une entrée propre."
+  "t": "Préposition postposée. *mecum*, *tecum*, *secum*, *nobiscum*, *vobiscum*, *quocum*, *quacum*, *quicum*, *quibuscum* : deux mots, *ego* / *tu* / *sui* / *nos* / *vos* / *qui* + *cum* (*quis* + *cum* si le pronom est interrogatif ou suit *si*, *ne* : LP-5) ; *quicum* ⇒ *qui* + *cum*, avec l'ancien ablatif *qui*. *quamobrem*, *quapropter*, *quemadmodum*, *quare*, *quomodo*, *postmodum*, *interea*, *praeterea*,…"
  },
  "SEG-3": {
   "f": "Lemmatisation · Segmentation",
@@ -1478,7 +1478,7 @@ EXERCITIA.regles = {
  },
  "LD-4": {
   "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",
-  "t": "Participes-adjectifs. Un sous-lemme participe-adjectif (*abditus*, *praedictus*, *doctus*) est un lemme du lexique, mais un mot du texte ne le prend que s'il est `ADJ` selon LJ-5. En emploi verbal, le même mot prend le lemme du verbe (LV-5). La catégorie décide, jamais la place dans le dictionnaire : *praedicta* `ADJ` « susdite » ⇒ *praedictus* ; *praedicta* `VERB` « annoncée » ⇒ *praedico*."
+  "t": "Participes-adjectifs. Un sous-lemme participe-adjectif (*abditus*, *apertus*, *doctus*) est un lemme du lexique, mais un mot du texte ne le prend que s'il est `ADJ` selon LJ-5. En emploi verbal, le même mot prend le lemme du verbe (LV-5). La catégorie décide, jamais la place dans le dictionnaire : *aperta* `ADJ` « ouverte » (*aperta porta*) ⇒ *apertus* ; *aperta* `VERB` (*porta aperta est*) ⇒ *aperio*.…"
  },
  "LD-5": {
   "f": "Lemmatisation · Lemmes traités dans l'article d'un autre",

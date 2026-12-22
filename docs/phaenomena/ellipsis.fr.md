@@ -15,7 +15,7 @@
 
     **ELL-5.** Génitif d'un nom de divinité sans nom tête (*ad Dianae*, *a Vestae*, « au temple de ») : on ne restitue pas *aedem* ([GEN-7](principia.md#regle)). Le génitif est la tête du groupe et garde `Case=Gen`. Il prend la relation qu'aurait le nom absent (`obl:lmod` pour un lieu, [LT-1](loca-tempora.md#regle)), et la préposition est son `case`.
 
-**Tests.** Un mot n'est un reste que s'il dépendrait du verbe absent. Un dépendant d'un reste garde sa tête : dans *partem tributorum*, *tributorum* reste `nmod` de *partem*. Une conjonction de coordination (`cc`) se rattache au reste promu de son membre.
+**Tests.** Un mot n'est un reste que s'il dépendrait du verbe absent. Un discours direct n'en est pas un : il est `parataxis` du reste promu ([OR-1](oratio.md#regle)). Un dépendant d'un reste garde sa tête : dans *partem tributorum*, *tributorum* reste `nmod` de *partem*. Une conjonction de coordination (`cc`) se rattache au reste promu de son membre.
 
 **Fondements.** Ce sont les règles d'UD pour l'ellipse : promotion selon l'ordre de la hiérarchie des fonctions, `orphan` pour les autres restes. Pinkster (II, ch. 19) décrit la coordination comme la jonction de constituants de même niveau, dont le second peut être réduit. La norme ne recrée pas le verbe, comme le fait PROIEL dans son format d'origine. Elle ne garde pas non plus sa trace dans une étiquette, comme le suffixe `ExD` du LDT. UD exige un arbre sans nœud vide. Pinkster décrit les génitifs de noms de dieux employés sans le nom du temple, le plus souvent après une préposition (I, § 11.20 : *ubi ad Dianae veneris*), d'où ELL-5.
 

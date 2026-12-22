@@ -3808,15 +3808,15 @@
 3	seuerissime	_	_	_	_	_	_	_	_
 
 # sent_id = ld-04
-# text = praedicta causa ualet
-1	praedicta	_	_	_	_	_	_	_	_
-2	causa	_	_	_	_	_	_	_	_
-3	ualet	_	_	_	_	_	_	_	_
+# text = aperta porta placet
+1	aperta	_	_	_	_	_	_	_	_
+2	porta	_	_	_	_	_	_	_	_
+3	placet	_	_	_	_	_	_	_	_
 
 # sent_id = ld-04b
-# text = res praedicta est
-1	res	_	_	_	_	_	_	_	_
-2	praedicta	_	_	_	_	_	_	_	_
+# text = porta aperta est
+1	porta	_	_	_	_	_	_	_	_
+2	aperta	_	_	_	_	_	_	_	_
 3	est	_	_	_	_	_	_	_	_
 
 # sent_id = ld-05
@@ -4800,9 +4800,9 @@
 1	causat	_	_	_	_	_	_	_	_
 
 # sent_id = le-07c
-# text = suprascriptus locus
-1	suprascriptus	_	_	_	_	_	_	_	_
-2	locus	_	_	_	_	_	_	_	_
+# text = scabinus iudicat
+1	scabinus	_	_	_	_	_	_	_	_
+2	iudicat	_	_	_	_	_	_	_	_
 
 # sent_id = lx-01b
 # text = negligit rem
@@ -5296,3 +5296,54 @@
 2	a	_	_	_	_	_	_	_	_
 3	milite	_	_	_	_	_	_	_	_
 4	uidetur	_	_	_	_	_	_	_	_
+
+# sent_id = ld-04c
+# text = praedicta causa ualet
+1	praedicta	_	_	_	_	_	_	_	_
+2	causa	_	_	_	_	_	_	_	_
+3	ualet	_	_	_	_	_	_	_	_
+
+# sent_id = le-05b
+# text = suprascriptus locus uenditur
+1	suprascriptus	_	_	_	_	_	_	_	_
+2	locus	_	_	_	_	_	_	_	_
+3	uenditur	_	_	_	_	_	_	_	_
+
+# sent_id = ld-04d
+# text = signa ostenduntur rerum futurarum
+1	signa	_	_	_	_	_	_	_	_
+2	ostenduntur	_	_	_	_	_	_	_	_
+3	rerum	_	_	_	_	_	_	_	_
+4	futurarum	_	_	_	_	_	_	_	_
+
+# sent_id = lp-06e
+# text = quoi dedisti
+1	quoi	_	_	_	_	_	_	_	_
+2	dedisti	_	_	_	_	_	_	_	_
+
+# sent_id = seg-02b
+# text = quocum uenis
+1-2	quocum	_	_	_	_	_	_	_	_
+1	quo	_	_	_	_	_	_	_	_
+2	cum	_	_	_	_	_	_	_	_
+3	uenis	_	_	_	_	_	_	_	_
+
+# sent_id = or-01e
+# text = tum Scipio: ueniam
+1	tum	_	_	_	_	_	_	_	_
+2	Scipio	_	_	_	_	_	_	_	_
+3	:	_	_	_	_	_	_	_	_
+4	ueniam	_	_	_	_	_	_	_	_
+
+# sent_id = int-07d
+# text = nescio quem uideo
+1	nescio	_	_	_	_	_	_	_	_
+2	quem	_	_	_	_	_	_	_	_
+3	uideo	_	_	_	_	_	_	_	_
+
+# sent_id = ord-01d
+# text = is olet, cancer
+1	is	_	_	_	_	_	_	_	_
+2	olet	_	_	_	_	_	_	_	_
+3	,	_	_	_	_	_	_	_	_
+4	cancer	_	_	_	_	_	_	_	_

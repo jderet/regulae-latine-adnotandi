@@ -31,7 +31,7 @@ La norme cherche à donner **une seule analyse** à chaque construction, sans la
 
 ## Écarts avec la norme adnotationes-latinae
 
-La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur vingt-trois points (les dates sont dans les fiches). Tous sont validés, sauf celui de *quisquam*, *quisquis* et *nemo*, tiré de Pinkster le 22 décembre 2026 et encore à confirmer. Dix-neuf suivent Pinkster (*Oxford Latin Syntax* ; *On Latin Adverbs*, 1972), dont un (PAR-2) avec la majorité des treebanks. Un suit la page latine d'UD et CIRCSE (OR-1). Les trois derniers gardent une information que la norme laisse perdre (CO-9, AMB, SEG-8) :
+La plupart des règles reprennent la norme d'[adnotationes-latinae](normes/adnotationes.md), qui suit CIRCSE, ou en tranchent les questions ouvertes. Elles s'en écartent sur vingt-trois points (les dates sont dans les fiches). Tous ont été validés un par un, sauf celui de *quisquam*, *quisquis* et *nemo*, tranché le 22 décembre 2026 d'après Pinkster, qui atteste les deux emplois (I, § 11.27 ; II, § 18.33). Dix-neuf suivent Pinkster (*Oxford Latin Syntax* ; *On Latin Adverbs*, 1972), dont un (PAR-2) avec la majorité des treebanks. Un suit la page latine d'UD et CIRCSE (OR-1). Les trois derniers gardent une information que la norme laisse perdre (CO-9, AMB, SEG-8) :
 
 - **Participe apposé** ([PTC-2](phaenomena/participium.md#regle)) : rattaché au verbe en `advcl:pred`, et non au nom en `acl`.
 - **Ablatif sans préposition d'une force** et origine après *natus* ([AG-3, AG-4](phaenomena/agens.md#regle)) : `obl`, et non `obl:agent`.
@@ -81,7 +81,7 @@ The standard aims to give **a single analysis** to every construction, leaving t
 
 ## Departures from the adnotationes-latinae norm
 
-Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on twenty-three points (the dates are given on each page). All are validated except that of *quisquam*, *quisquis* and *nemo*, drawn from Pinkster on 22 December 2026 and still to be confirmed. Nineteen follow Pinkster (*Oxford Latin Syntax*; *On Latin Adverbs*, 1972), one of them (PAR-2) together with most treebanks. One follows UD's Latin page and CIRCSE (OR-1). The last three keep information that the standard lets drop (CO-9, AMB, SEG-8):
+Most rules restate the [adnotationes-latinae](normes/adnotationes.md) norm, which follows CIRCSE, or settle its open questions. They depart from it on twenty-three points (the dates are given on each page). All were validated one by one except that of *quisquam*, *quisquis* and *nemo*, settled on 22 December 2026 from Pinkster, who attests both uses (I, § 11.27; II, § 18.33). Nineteen follow Pinkster (*Oxford Latin Syntax*; *On Latin Adverbs*, 1972), one of them (PAR-2) together with most treebanks. One follows UD's Latin page and CIRCSE (OR-1). The last three keep information that the standard lets drop (CO-9, AMB, SEG-8):
 
 - **Appositive participle** ([PTC-2](phaenomena/participium.md#rule)): attached to the verb as `advcl:pred`, not to the noun as `acl`.
 - **Bare ablative of a force** and origin after *natus* ([AG-3, AG-4](phaenomena/agens.md#rule)): `obl`, not `obl:agent`.

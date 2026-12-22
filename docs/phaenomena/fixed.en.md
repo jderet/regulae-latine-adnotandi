@@ -12,7 +12,7 @@ This page gives the criterion and the closed list.
 ## Rule
 
 !!! abstract "Standard"
-    **FIX-1.** `fixed` is used only for a sequence of adjacent words that fills the role of a single grammatical word (adverb, subordinator, preposition, connective, interjection) and whose parts cannot be inflected, modified or separated. The first word is the head: it takes the relation of the whole expression, and each following word depends on it directly as `fixed`, with no other dependents. Each word keeps its own category and lemma. The only exception to adjacency: *-cumque*, *-libet* and *-uis* separated from their pronoun ([ORD-5](ordo.md#rule)).
+    **FIX-1.** `fixed` is used only for a sequence of adjacent words that fills the role of a single grammatical word (adverb, subordinator, preposition, connective, interjection) and whose parts cannot be inflected, modified or separated. The only exception to the lack of inflection is *nescio quis* and its variants, where *quis* declines (*nescio quem*, [INT-7](interrogatio.md#rule)). The first word is the head: it takes the relation of the whole expression, and each following word depends on it directly as `fixed`, with no other dependents. Each word keeps its own category and lemma. The only exception to adjacency: *-cumque*, *-libet* and *-uis* separated from their pronoun ([ORD-5](ordo.md#rule)).
 
     **FIX-2.** Closed list of `fixed` expressions:
 
@@ -25,7 +25,7 @@ This page gives the criterion and the closed list.
     - Late Latin double prepositions (*de inter*, *de sub*, *de post*, *in ante*): the first preposition is the head and `case` of the noun, and the second is `fixed`;
     - *-cumque*, *-libet* and *-uis* separated from their pronoun or adverb (*quae me cumque*): [ORD-5](ordo.md#rule).
 
-    **FIX-3.** Sequences with a part that inflects or can be modified are not `fixed`. They receive their ordinary analysis:
+    **FIX-3.** Sequences with a part that inflects or can be modified are not `fixed` (except *nescio quis*, FIX-1). They receive their ordinary analysis:
 
     - compound nouns (*res publica*, *rei publicae*, *ius iurandum*, *pater familias*, *senatus consultum*): `amod` or `nmod` ([NOM-1](nomen.md#rule)), and `acl` for *iurandum*, which is a gerundive ([GER-6](gerundium-gerundivum.md#rule));
     - correlative + subordinator (*ita ut*, *ita quod*, *sic quod*, *eo quod*, *propterea quod*, *simul cum*, *tunc cum*, *statim ut*): the correlative is `advmod` of the main predicate, or `advmod:tmod` if it is an adverb of time (*simul*, *tunc*, *statim*: [LT-3](loca-tempora.md#rule)), and the subordinator is `mark` of its clause ([CIR-4](circumstantiales.md#rule), [COR-8](correlatiuae.md#rule));
@@ -40,7 +40,7 @@ This page gives the criterion and the closed list.
     **FIX-5.** Charter formulas:
 
     - *qui supra* "aforesaid" is a verbless relative clause ([ELL-1](ellipsis.md#rule)): *qui* is its head, *supra* depends on it as `orphan`, and the group is `acl:relcl` of the noun;
-    - *iam dictus*, *supra dictus*, *praedictus*: the participle is `acl` of the noun, and the adverb is `advmod` of the participle;
+    - *iam dictus*, *supra dictus*, *praedictus*, *suprascriptus*: the participle is `VERB`, under the verb's lemma (*dico*, *praedico*, *suprascribo*), and `acl` of the noun ([PTC-1](participium.md#rule)): none of them is `ADJ` by default in the [PTC-5](participium.md#rule) list. An adverb written separately is `advmod` of the participle;
     - *qui fuit*, *qui uocatur* + noun: an ordinary relative clause.
 
 **Tests.**
@@ -50,6 +50,7 @@ This page gives the criterion and the closed list.
 
 **Grounds.**
 
+- Pinkster declines to describe *nescio quis* as an indirect question: it is an indefinite expression, often printed as one word, with no influence on the mood (I, § 7.135). Hence the exception in FIX-1.
 - Pinkster treats *quam ob rem* as a relative adverb of reason, like *quare* and *cur* (II, § 18.39). Hence the first line of FIX-2 and test 2.
 - Two-word compound subordinators (*postea quam*, *simul ac*) are described together with their one-word forms (§ 16.7–16.18).
 - More or less fixed noun + genitive or noun + adjective combinations (*res publica*, *pater familias*) remain noun phrases with regular order and inflection (§ 23.79 and Table 23.11). Hence FIX-3.

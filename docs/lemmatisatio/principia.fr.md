@@ -32,7 +32,7 @@ La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md
     - la casse du Vocabularium : majuscule initiale pour un nom propre, un adjectif de nom propre et les quelques noms que le Lewis & Short écrit avec majuscule (*Roma*, *Romanus*, *Kalendae*, *Nonae*, *Idus*, *Superi*), minuscules sinon ;
     - préfixes assimilés ou non selon la vedette de référence du Lewis & Short (*affero*, *adsum*, *impono*, *inlustris* ⇒ voir [Graphie](graphia.md)).
 
-    La graphie du texte n'entre jamais dans le lemme : *uoltis*, *quoi* et *intelligit* donnent *volo*, *qui* et *intellego*.
+    La graphie du texte n'entre jamais dans le lemme : *uoltis*, *quom* et *intelligit* donnent *volo*, *cum* et *intellego*.
 
     **LX-4. Recherche.** On cherche la forme de citation du mot (nominatif singulier, première personne de l'indicatif présent, masculin singulier, selon LV, LS, LJ) dans le Vocabularium. On la compare sur sa clé : sans quantités, en minuscules, *v* → *u*, *j* → *i*, sans ponctuation. Les candidats sont :
 
@@ -58,7 +58,7 @@ La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md
 
     **LX-8. Mots hors lexique.** Un mot qu'aucune règle ne rattache à une entrée reçoit :
 
-    - pour lemme, sa forme de citation construite selon LV, LS ou LJ, dans la graphie de LX-3 (*suprascriptus*, *scabinus*, *Hludowicus*) ;
+    - pour lemme, sa forme de citation construite selon LV, LS ou LJ, dans la graphie de LX-3 (*sensitivus*, *scabinus*, *Hludowicus*) ;
     - pas de `Lemme=` ;
     - `Doute=lemme_hors_vocabularium` en MISC.
 

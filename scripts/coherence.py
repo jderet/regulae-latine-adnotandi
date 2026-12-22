@@ -3307,6 +3307,204 @@ def regles_lex(ancienne):
         regle("LV-8", ("VIDETVR_LAETVS", "videor"), ("VIDETVR_A_MILITE", "video"))]
 
 
+# Règles voisines (22 décembre 2026) : toutes les règles que les autres familles ne nomment pas. Chaque ligne est une
+# construction ; chaque règle qui la vise y donne son verdict, transcrit de la fiche. Un verdict « a > b » est celui
+# du texte d'avant (a) puis d'après (b) la correction ; « - » : la règle ne disait rien. GEN-1 n'arbitre pas : deux
+# verdicts différents pour une même construction sont une contradiction, et une construction sans verdict est un trou.
+VOISINES = {
+    # propositions, discours
+    "Tum Scipio : « Atqui… » (discours)": {"ELL-1": "orphan > parataxis", "CO-5": "parataxis", "OR-1": "- > parataxis"},
+    "hoc respondit : « … » (discours)": {"OR-1": "ccomp:reported", "OR-5": "ccomp:reported"},
+    "dictum est : « … » (discours)": {"OR-2": "csubj:reported"},
+    "quae si fecisset, Pompeium iturum (infinitif)": {"OR-6": "racine", "ACI-5": "racine"},
+    "me miserum esse ! (infinitif)": {"MOD-4": "racine", "ACI-5": "racine"},
+    "Caesar reuerteretur (ordre, discours indirect)": {"OR-6": "racine", "MOD-6": "racine"},
+    "hoc ipsum « honeste » (citation sujet)": {"OR-7": "nsubj"},
+    "spero fore ut uincas (fore)": {"UT-4": "ccomp", "ACI-1": "ccomp"},
+    "spero fore ut uincas (uincas)": {"UT-4": "csubj", "IMP-1": "csubj"},
+    "rogo te quid facias (facias)": {"DA-5": "ccomp", "INT-5": "ccomp"},
+    "rogo te ut uenias (uenias)": {"DA-5": "ccomp", "UT-1": "ccomp"},
+    "te oportet ire (te)": {"IMP-2": "nsubj d'ire", "ACI-1": "nsubj d'ire"},
+    "licet mihi (mihi)": {"IMP-2": "obl:arg", "OBQ-1": "obl:arg"},
+    "aratoris interest (aratoris)": {"IMP-4": "obl:arg"},
+    "si… sin (seconde circonstancielle)": {"CIR-8": "conj", "CO-1": "conj"},
+    "cum uenisset (circonstancielle)": {"CIR-1": "advcl"},
+    "quid tum ? (quid)": {"INT-8": "racine", "ELL-1": "racine"},
+    "Petrus autem ad eam (Petrus)": {"SV-2": "racine", "ELL-1": "racine"},
+    "partem Sarmatae, partem Quadi imponunt (imponunt)": {"ELL-2": "conj", "CO-1": "conj"},
+    "ad Dianae uenit (Dianae)": {"ELL-5": "obl:lmod", "LT-1": "obl:lmod", "GEN-7": "obl:lmod"},
+    # expressions figées, ordre
+    "nescio quem uideo (quem)": {"INT-7": "fixed", "FIX-2": "fixed", "FIX-1": "non fixed > fixed", "FIX-3": "non fixed > fixed"},
+    "cancer ater, is olet (cancer)": {"EX-1": "dislocated", "ORD-1": "appos > dislocated"},
+    "is olet, cancer (cancer)": {"EX-4": "appos", "ORD-1": "appos"},
+    "Gallos uicit et Belgas (Belgas)": {"ORD-3": "conj", "CO-1": "conj"},
+    "magnum nobis attulit dolorem (magnum)": {"ORD-2": "amod"},
+    "inter enim iecta est (inter)": {"ORD-4": "ADV advmod", "SEG-6": "ADV advmod", "GEN-8": "ADV advmod"},
+    "quae me cumque uocant (cumque)": {"ORD-5": "PART fixed", "FIX-2": "PART fixed"},
+    "eum pater, eum mater (dittographie)": {"EX-9": "reparandum"},
+    "[...]us (mot mutilé)": {"EX-8": "X dep", "LE-8": "X dep"},
+    "cum autem uenisset, abiit (tête d'autem)": {"PAR-3": "abiit", "ORD-6": "abiit"},
+    # cas, prépositions, lieu
+    "milites flumen traducit (flumen)": {"DA-3": "obl:lmod", "LT-5": "obl:lmod"},
+    "in eo errore est (errore)": {"LT-6": "racine", "COP-1": "racine"},
+    "ex eo « par suite » (eo)": {"LT-4": "obl", "GEN-6": "obl"},
+    "pertinet ad rem (rem)": {"LT-4": "obl:arg", "OBQ-6": "obl:arg"},
+    "honoris causa uenit (causa)": {"PRE-3": "NOUN obl"},
+    "ad pugnandum uenit (ad)": {"GER-3": "mark"},
+    "post traditam epistulam (post)": {"PRE-7": "case"},
+    "inter ualere et aegrotare (inter)": {"PRE-7": "case"},
+    "de repente uenit (repente)": {"PRE-6": "ADV advmod:tmod", "LT-3": "ADV advmod:tmod"},
+    "delenda est Carthago (est)": {"GER-5": "aux:pass", "COP-3": "aux:pass"},
+    "quibus rebus cognitis (rebus)": {"ABS-5": "nsubj:pass", "ABS-2": "nsubj:pass"},
+    "solem ortum, abiit (accusatif absolu)": {"ABS-4": "advcl:abs", "ABS-1": "advcl:abs"},
+    "lauatur puer (puer)": {"MOD-5": "nsubj:pass", "LEM-9": "nsubj:pass"},
+    # noms
+    "Marcus Tullius (Tullius)": {"NP-1": "PROPN flat:name", "LR-4": "PROPN flat:name"},
+    "Marcus Marci filius (filius)": {"NP-2": "appos", "NOM-3": "appos"},
+    "rex Ptolemaeus (Ptolemaeus)": {"NP-4": "appos", "NOM-3": "appos"},
+    "Forum Iulii (Iulii)": {"NP-3": "nmod", "NOM-1": "nmod"},
+    "liber meus est (meus)": {"POS-2": "DET racine", "DET-5": "DET racine", "COP-1": "DET racine"},
+    "suos uidet (suos)": {"POS-4": "DET obj sous suus", "LP-3": "DET obj sous suus"},
+    # participes : catégorie, lemme
+    "praedicta causa (susdite)": {"FIX-5": "VERB praedico", "LD-4": "ADJ praedictus > VERB praedico",
+                                  "PTC-5": "VERB praedico", "LJ-5": "VERB praedico"},
+    "suprascriptus locus": {"LE-5": "ADJ suprascriptus > VERB suprascribo", "LD-4": "VERB suprascribo",
+                            "LX-8": "ADJ suprascriptus > -", "FIX-5": "- > VERB suprascribo"},
+    "res futurae": {"LV-2": "AUX sum", "LD-4": "VERB futurus > AUX sum", "COP-2": "AUX sum"},
+    "aperta porta (épithète)": {"LD-4": "ADJ apertus", "LJ-5": "ADJ apertus", "LD-8": "ADJ apertus"},
+    "porta aperta est": {"LD-4": "VERB aperio", "LV-5": "VERB aperio", "LJ-5": "VERB aperio", "LV-9": "VERB aperio"},
+    # lemmes
+    "quoi dedisti ? (interrogatif)": {"LP-6": "qui > quis", "LEM-5": "qui > quis", "LP-5": "quis", "LX-3": "qui > -"},
+    "quocum uenis ? (interrogatif)": {"SEG-2": "qui > quis", "LP-5": "quis"},
+    "secum (se)": {"SEG-2": "sui", "LP-2": "sui", "LEM-5": "sui"},
+    "nemo": {"LP-8": "nemo", "LP-5": "nemo"},
+    "certumst (st)": {"SEG-3": "sum", "LEM-2": "sum", "LEM-6": "sum", "LV-2": "sum"},
+    "respublica en un mot": {"SEG-7": "respublica", "SEG-5": "respublica"},
+    "res publica (publica)": {"SEG-7": "publicus", "FIX-3": "publicus"},
+    "maxime": {"LEM-4": "magnopere", "LA-4": "magnopere", "LX-2": "magnopere"},
+    "maior": {"LEM-4": "magnus", "LJ-3": "magnus", "LD-2": "magnus"},
+    "primus": {"LEM-4": "primus", "LN-2": "primus", "LJ-3": "primus"},
+    "certe": {"LA-2": "certe", "LD-3": "certe", "LEM-4": "certe"},
+    "similiter": {"LA-2": "similiter", "LD-3": "similiter"},
+    "XII": {"LEM-6": "XII", "LN-5": "XII", "NUM-5": "XII"},
+    "λόγος": {"LEM-6": "λόγος X", "LE-1": "λόγος X"},
+    "M.": {"LE-3": "Marcus", "LR-4": "Marcus", "LEM-6": "Marcus"},
+    "Germani": {"LEM-3": "Germanus", "LS-4": "Germanus", "LD-6": "Germanus", "LR-3": "Germanus"},
+    "Didonis": {"LEM-3": "Dido", "LR-2": "Dido"},
+    "arma": {"LEM-3": "arma", "LS-3": "arma"},
+    "pauci uenerunt": {"LS-3": "paucus DET", "LJ-2": "paucus DET", "LP-7": "paucus DET"},
+    "singuli": {"LN-3": "singuli", "LJ-1": "singuli", "LJ-2": "singuli"},
+    "deciens": {"LN-4": "decies", "LG-6": "decies"},
+    "maiores « ancêtres »": {"LJ-6": "majores", "LS-3": "majores"},
+    "uenio": {"LG-2": "venio", "LEM-1": "venio", "LX-3": "venio"},
+    "adficio": {"LG-3": "afficio", "LV-10": "afficio", "LX-3": "afficio"},
+    "ostium « porte »": {"LG-10": "ostium", "LH-4": "ostium"},
+    "michi": {"LG-6": "ego", "LG-7": "ego", "LE-5": "ego"},
+    "ac": {"LI-2": "atque", "LEM-5": "atque"},
+    "nil": {"LI-2": "nihil", "LP-8": "nihil", "LEM-5": "nihil"},
+    "itaque": {"LI-4": "itaque", "SEG-1": "itaque"},
+    "ossa": {"LH-3": "os (ossis)", "LG-10": "os (ossis)"},
+    "homonyme indécidable (fragment)": {"LH-6": "plus bas numéro", "AMB-7": "plus bas numéro", "LX-5": "plus bas numéro"},
+    "petia (Du Cange)": {"LE-6": "petia DuCange", "LE-7": "petia DuCange", "LX-8": "petia DuCange"},
+    "fit": {"LV-4": "fio", "LEM-2": "fio"},
+    "oditur, osurus": {"LV-6": "odi", "LV-1": "odi"},
+    "auditu percipere (auditu)": {"LS-7": "NOUN auditus", "SUP-5": "NOUN auditus", "LV-5": "NOUN auditus"},
+    # traits
+    "fore (Aspect)": {"LEM-8": "- > Prosp"},
+    "plures (Degree)": {"LEM-7": "interdit > Cmp", "LJ-3": "Cmp"},
+    "seuerissime (Degree)": {"LEM-7": "Sup", "LA-4": "Sup", "LD-3": "Sup"},
+    "csubj:pass partagé (DEPS)": {"CO-9": "- > propagé"},
+    # suite : lemmes, format et couches
+    "humana (« les choses humaines »)": {"LJ-4": "humanus", "LEM-4": "humanus"},
+    "Romanus (adjectif)": {"LJ-7": "Romanus", "LR-3": "Romanus", "LD-6": "Romanus"},
+    "uter": {"LJ-8": "uter DET", "DET-1": "uter DET", "LP-1": "uter DET"},
+    "cotidie": {"LA-1": "cottidie", "LG-6": "cottidie", "LX-4": "cottidie"},
+    "quare": {"LA-6": "quare", "SEG-2": "quare", "INT-1": "quare"},
+    "Sabaoth": {"LE-2": "Sabaoth X", "LS-10": "Sabaoth X"},
+    "ihs": {"LE-4": "Iesus", "LR-5": "Iesus"},
+    "expecto": {"LG-4": "exspecto", "LV-10": "exspecto", "LG-1": "exspecto"},
+    "celum": {"LG-5": "caelum", "LG-7": "caelum"},
+    "maxumus": {"LG-5": "magnus", "LJ-3": "magnus"},
+    "UENIT (casse)": {"LG-8": "venio", "LX-3": "venio"},
+    "mitarentur (faute)": {"LG-9": "Typo=Yes", "LEM-7": "Typo=Yes"},
+    "lemme de deux homonymes": {"LH-1": "même LEMMA", "AMB-7": "même LEMMA"},
+    "labor « travail »": {"LH-2": "labor 2", "LV-7": "labor 2", "LX-5": "labor 2"},
+    "malum, sens indécidable": {"LH-4": "malum mal > malum pomme", "LH-6": "malum pomme", "LH-5": "malum pomme"},
+    "nae « certes » (entrée)": {"LI-3": "4e entrée > ne 3", "LH-5": "ne 3"},
+    "Venus « charme »": {"LR-7": "venus > Venus", "LH-5": "Venus"},
+    "aduersum": {"LI-5": "adversus", "LI-1": "adversus"},
+    "mehercule": {"LI-6": "mehercle", "VOC-3": "mehercle"},
+    "uiginti quinque": {"LN-6": "deux lemmes", "NUM-3": "deux lemmes"},
+    "milia": {"LN-1": "mille", "LX-2": "mille"},
+    "tuli": {"LX-6": "fero", "LV-3": "fero"},
+    "même forme, même emploi": {"LX-9": "même lemme"},
+    "Iulia": {"LEM-3": "Iulia", "LR-2": "Iulia"},
+    "Caesar": {"LR-1": "Caesar", "LX-3": "Caesar"},
+    "Hludowicus": {"LR-6": "Hludowicus Doute", "LX-8": "Hludowicus Doute"},
+    "sis « s'il te plaît »": {"SEG-4": "ADV sis", "MOD-2": "ADV sis"},
+    "iamueterem (mots collés)": {"SEG-8": "deux tokens", "GEN-2": "deux tokens", "LG-9": "deux tokens"},
+    "docte": {"LD-1": "docte", "LD-3": "docte"},
+    "doctus (article et sous-lemme)": {"LD-7": "doctus", "LX-9": "doctus"},
+    "bona « les biens »": {"LD-5": "bonum NOUN", "LS-6": "bonum NOUN"},
+    "deum (génitif pluriel)": {"LS-1": "deus"},
+    "balteum": {"LS-2": "vedette du Vocabularium", "LX-1": "vedette du Vocabularium"},
+    "fili (vocatif)": {"LS-5": "filius", "LS-1": "filius"},
+    "puella": {"LS-8": "puella", "LD-2": "puella"},
+    "poesin": {"LS-9": "Variant=Greek", "LEM-7": "Variant=Greek"},
+    "dictito": {"LV-11": "dictito", "LV-10": "dictito"},
+    "uenit « est vendu »": {"LV-7": "veneo", "LV-3": "veneo", "LH-4": "veneo"},
+    "arbre alternatif": {"AMB-3": "fichier compagnon", "GEN-3": "fichier compagnon"},
+    "deux ambiguïtés indépendantes": {"AMB-4": "deux arbres"},
+    "seconde lecture de hic, plausible": {"AMB-5": "ouverte", "LH-4": "ouverte"},
+    "comptages": {"AMB-6": "référence seule"},
+    "uirumque (que)": {"CO-3": "découpé", "SEG-1": "découpé", "LEM-6": "découpé"},
+    "nutrit et fouet eam (tête d'eam)": {"CO-4": "nutrit", "GEN-4": "nutrit", "CO-9": "nutrit"},
+    "in urbe et extra (extra)": {"CO-10": "ADV conj", "PRE-4": "ADV conj"},
+    "deux-points avant le discours": {"OR-3": "un seul arbre", "EX-7": "un seul arbre"},
+    "mecum (cum)": {"PRE-2": "ADP case", "LEM-6": "ADP case", "LI-3": "ADP case"},
+    "thème (saillance)": {"GEN-9": "dislocated", "EX-1": "dislocated"},
+    "Romam (Usus)": {"US-2": "Dir", "US-4": "Dir"},
+    "mot-outil (Usus)": {"US-1": "rien"},
+    "lauor (Usus)": {"US-5": "Autocaus", "US-2": "Autocaus"},
+    # lecture
+    "circonstant entre principale et infinitive": {"GEN-4": "verbe subordonné"},
+    "argument douteux": {"GEN-5": "circonstant"},
+    "sous-type douteux": {"GEN-6": "relation de base"},
+    "lecture alternative (référence)": {"AMB-1": "GEN-3", "AMB-2": "GEN-3", "LH-4": "GEN-3", "CO-9": "GEN-3"},
+}
+
+
+def verdict_voi(v, ancienne):
+    avant, _, apres = v.partition(" > ")
+    v = avant if ancienne or not apres else apres
+    return None if v == "-" else v
+
+
+CtxVoi_N, CVOI_N = enum("CtxVoi_N", list(VOISINES))
+AnVoi_N, AVOI_N = enum("AnVoi_N", ["(sans autre règle)"] + sorted({verdict_voi(v, a) for d in VOISINES.values() for v in d.values() for a in (True, False)} - {None}))
+
+
+def voi_entree():
+    return dict(ctx=Const("ctx_voi", CtxVoi_N))
+
+
+def voi_sortie(s=""):
+    return dict(analyse=Const("an_voi" + s, AnVoi_N))
+
+
+def regles_voi(ancienne):
+    par_regle = {}
+    for c, d in VOISINES.items():
+        for nom, v in d.items():
+            v = verdict_voi(v, ancienne)
+            if v:
+                par_regle.setdefault(nom, []).append((c, v))
+
+    def regle(nom, paires):
+        return nom, lambda e, s: And([Implies(e["ctx"] == CVOI_N[c], s["analyse"] == AVOI_N[v]) for c, v in paires])
+    return [regle(n, p) for n, p in par_regle.items()]
+
+
 # familles du 22 décembre 2026 : nom, entrée, domaine, règles, sorties, clés non déterminées à signaler
 def famille_simple(nom, entree, domaine, regles, sorte, sortie, cle):
     def f(ancienne, n):
@@ -3323,6 +3521,7 @@ famille_qui = famille_simple("QUIN", qui_entree, lambda e: BoolVal(True), regles
 famille_gdv = famille_simple("GDV", gdv_entree, lambda e: BoolVal(True), regles_gdv, KV_N, gdv_sortie, "analyse")
 famille_lia = famille_simple("LIA", lia_entree, lambda e: BoolVal(True), regles_lia, AL_N, lia_sortie, "analyse")
 famille_mar = famille_simple("MAR", mar_entree, lambda e: BoolVal(True), regles_mar, AM_N, mar_sortie, "rel")
+famille_voi = famille_simple("VOI", voi_entree, lambda e: BoolVal(True), regles_voi, AVOI_N, voi_sortie, "analyse")
 famille_lex = famille_simple("LEX", lex_entree, lambda e: BoolVal(True), regles_lex, AX_N, lex_sortie, "analyse")
 famille_jux = famille_simple("JUX", jux_entree, jux_domaine, regles_jux, RJ_N, jux_sortie, "rel")
 
@@ -3358,8 +3557,26 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "gdv": "adjectif verbal accordé : dominant, épithète, prédicatif, argument (GER-2/4/6, FIX-3, PRD-1)",
             "lia": "relatif de liaison, quod attinet, nam et (REL-4, EX-2/7, CO-5, QQ-4, PAR-6, FOC-1)",
             "mar": "marges (VOC-4/5, SV-3, ORD-4, PRE-8, IMP-7, NOM-8, COR-9, CIR-7, NEG-8/9)",
+            "voi": "règles voisines : toutes celles que les autres familles ne nomment pas",
             "lex": "mots classés par plusieurs fiches (DET, SUB-3, LEM, LP, LS, LA, LN, NP-5, SEG-1, PAR-2, GEN-3)",
             "exemples": "phrases analysées de l'or et des exercices contre les listes et les règles"}
+
+
+def couverture():
+    """Règles des fiches qu'aucune famille ne nomme, et règles nommées qui n'existent pas dans VOISINES. Une règle
+    nommée a au moins un cas modélisé ; cela ne prouve pas que tous ses cas le sont."""
+    import re
+    racine = Path(__file__).resolve().parent.parent / "docs"
+    fiches = set()
+    for d in ("phaenomena", "lemmatisatio"):
+        for f in (racine / d).glob("*.fr.md"):
+            fiches |= set(re.findall(r"^    \*\*([A-Z]+-\d+)\.", f.read_text("utf-8"), re.M))
+    nommees = set()
+    for m in re.finditer(r"\b([A-Z]{2,4})-(\d+)((?:/\d+)*)(?: à (\d+))?", Path(__file__).read_text("utf-8")):
+        a = int(m[2])
+        nommees |= {f"{m[1]}-{a}"} | {f"{m[1]}-{x}" for x in m[3].split("/")[1:]}
+        nommees |= {f"{m[1]}-{k}" for k in range(a, int(m[4] or a) + 1)}
+    return sorted(fiches - nommees), sorted({r for d in VOISINES.values() for r in d} - fiches), len(fiches)
 
 
 def main():
@@ -3372,7 +3589,7 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples", "mes", "rc", "reg", "met", "quin", "jux", "gdv", "lia", "mar", "lex"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples", "mes", "rc", "reg", "met", "quin", "jux", "gdv", "lia", "mar", "lex", "voi"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
@@ -3382,9 +3599,15 @@ def main():
                       "conv": famille_conv, "listes": famille_listes, "or": famille_or, "exemples": famille_exemples,
                       "mes": famille_mes, "rc": famille_rc, "reg": famille_reg, "met": famille_met,
                       "quin": famille_qui, "jux": famille_jux, "gdv": famille_gdv,
-                      "lia": famille_lia, "mar": famille_mar, "lex": famille_lex}[f](ancienne, n)
+                      "lia": famille_lia, "mar": famille_mar, "lex": famille_lex, "voi": famille_voi}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
+    if len(noms) == len(FAMILLES):
+        absentes, inconnues, tout = couverture()
+        print(f"\nCouverture : {tout - len(absentes)}/{tout} règles nommées par au moins un modèle")
+        if absentes or inconnues:
+            print("  sans modèle :", ", ".join(absentes) or "-", "; inconnues :", ", ".join(inconnues) or "-")
+            total += len(absentes) + len(inconnues)
     print(f"\nTotal : {total}")
     return 1 if total and not ancienne else 0
 

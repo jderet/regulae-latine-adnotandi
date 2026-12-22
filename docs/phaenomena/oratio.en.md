@@ -5,7 +5,7 @@
 ## Rule
 
 !!! abstract "Standard"
-    **OR-1.** Direct speech depends on the verb of saying as `ccomp:reported`, wherever the verb stands: before the speech, after it, or inserted in it. The verb may be *inquam*, *aio*, *dico*, *respondeo*, *clamo*, *exclamo*, *for*, *interrogo*, and so on. The head of the speech is the predicate of its first clause. If the speech has no verb, the head is the remnant promoted by [ELL-1](ellipsis.md#rule). Examples: *Ante hos sex menses male, ait, dixisti mihi* (*dixisti* is `ccomp:reported` of *ait*); *Melibeus ait: «Tu… habebis?»*.
+    **OR-1.** Direct speech depends on the verb of saying as `ccomp:reported`, wherever the verb stands: before the speech, after it, or inserted in it. The verb may be *inquam*, *aio*, *dico*, *respondeo*, *clamo*, *exclamo*, *for*, *interrogo*, and so on. The head of the speech is the predicate of its first clause. If the verb of saying itself is missing (*Tum Scipio: «Atqui nactus es…»*), the promoted remnant (*Scipio*) is the root by [ELL-1](ellipsis.md#rule), and the speech depends on it as `parataxis` ([CO-5](coordinatio.md#rule)), not as `orphan`. If the speech has no verb, the head is the remnant promoted by [ELL-1](ellipsis.md#rule). Examples: *Ante hos sex menses male, ait, dixisti mihi* (*dixisti* is `ccomp:reported` of *ait*); *Melibeus ait: «Tu… habebis?»*.
 
     **OR-2.** With a passive or impersonal verb of saying (*dictum est*, *scriptum est*, *legitur*, *dicitur*), direct speech is `csubj:reported`.
 
@@ -34,7 +34,7 @@
     - Direct speech keeps the form of an independent sentence: indicative, imperative, vocative, interjection, first and second persons of the quoted speaker.
     - An indicative clause without a subordinator after *dico* is direct speech.
 
-**Grounds.** Pinkster (II, § 14.25) contrasts direct speech, which is "not syntactically related" to the verb of saying, with indirect speech, which is its object. He notes that *hoc* can announce direct speech (OR-5). He also describes free indirect speech, with no introducing verb (OR-6). He treats separately the parenthetical use of verbs of perception, cognition and communication (*opinor*, *credo*, *quaeso*: II, § 22.46), which serves to modulate the utterance (OR-4). He also covers quotations used as subject or object (I, § 9.8: OR-7). He does not list *inquit* among these parentheses.
+**Grounds.** Pinkster (II, § 14.25) contrasts direct speech, which is "not syntactically related" to the verb of saying, with indirect speech, which is its object. The speech is therefore not a remnant of that verb when it is missing (*Tum Scipio: Atqui…*, Cic. *Rep.* 1.14, quoted in II, § 19.67), hence `parataxis`. He notes that *hoc* can announce direct speech (OR-5). He also describes free indirect speech, with no introducing verb (OR-6). He treats separately the parenthetical use of verbs of perception, cognition and communication (*opinor*, *credo*, *quaeso*: II, § 22.46), which serves to modulate the utterance (OR-4). He also covers quotations used as subject or object (I, § 9.8: OR-7). He does not list *inquit* among these parentheses.
 
 UD must fit direct speech into the tree. Two pages give the rule:
 
