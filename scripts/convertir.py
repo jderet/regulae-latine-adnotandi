@@ -83,9 +83,11 @@ def corriger(mots):
         if lem in CONNECTEURS and r == "cc":
             fixer("upos", "PART", "PAR-2")
             fixer("rel", "discourse", "PAR-2")
+        if lem in PARTICULES and m["upos"] == "PART" and m["rel"].startswith("advmod"):
+            fixer("rel", "discourse", "PAR-2")
         if lem in PARTICULES and m["upos"] != "PART" and not (lem == "ergo" and m["rel"] in ("case", "fixed")):
             fixer("upos", "PART", "PAR-2")
-            if m["rel"] in ("advmod", "cc", "mark"):
+            if m["rel"].startswith("advmod") or m["rel"] in ("cc", "mark"):
                 fixer("rel", "discourse", "PAR-2")
         if lem == "uero" and m["upos"] == "ADV" and m["rel"] == "discourse":
             # PAR-2 : après un coordonnant ou un connecteur de la même proposition, adverbe ; sinon connecteur

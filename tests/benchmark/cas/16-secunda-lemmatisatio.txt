@@ -227,7 +227,7 @@ dedit do VERB 0 root
 
 § seg-03b SEG-3
 # note = prodélision necessest : necesse + st (sum)
-necesse necesse NOUN 0 root @SEG-3:S
+necesse necesse ADJ 0 root @SEG-3:S @GEN-8:U
 ~st sum AUX 1 cop @SEG-3:SL
 
 § seg-07b SEG-7

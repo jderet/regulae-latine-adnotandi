@@ -32,7 +32,7 @@ UD gives question particles no relation of their own, and the Latin treebanks tr
 
     **INT-4.** In an alternative question (*utrum… an…*, *-ne… an…*, *… an…*), the second member is `conj` of the first ([CO-1](coordinatio.md#rule)), and *an* is its coordinator, `CCONJ` `cc`. The same holds for *an* "or" between two terms outside a question (*duobus an tribus mensibus*). *utrum* or *-ne* in the first member stays `discourse` or `mark` of that member. *an* is the particle `PART` `discourse` (or `mark`) only when it opens a simple question, with no first member in the same sentence (*an amas?*).
 
-    *necne* "or not" is the reduced second member: it is `conj` of the first predicate, by [ELL-1](ellipsis.md#rule). *anne* and *annon* are treated like *an*, with *-ne* and *non* split off.
+    *necne* "or not" is the reduced second member: it is an adverb (`ADV`), `conj` of the first predicate, by [ELL-1](ellipsis.md#rule). *anne* and *annon* are treated like *an*, with *-ne* and *non* split off.
 
     **INT-5.** An indirect question is `ccomp` of the verb that governs it. It is `csubj` when it is the subject (*incertum est utrum…*), and `csubj:pass` after a passive verb (*quaeritur utrum…*).
 

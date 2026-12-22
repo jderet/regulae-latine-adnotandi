@@ -1943,11 +1943,21 @@ CATEGORIES = {   # mot : [(emploi, catégorie, règle)]
     "quam": [("second terme", "SCONJ", "CMP-1"), ("+ superlatif", "ADV", "CMP-7")],
     "ante": [("+ accusatif", "ADP", "PRE-4"), ("« auparavant »", "ADV", "PRE-4")],
     "neque": [("coordonnant", "CCONJ", "NEG-5"), ("« pas même »", "CCONJ", "NEG-5")],
+    "ubi": [("de lieu", "ADV", "CIR-3"), ("de temps", "SCONJ", "CIR-2")],
+    "quo": [("de lieu", "ADV", "CIR-3"), ("but", "SCONJ", "CIR-2")],
+    "quando": [("interrogatif", "ADV", "INT-1"), ("de temps", "SCONJ", "CIR-2")],
+    "quotiens": [("interrogatif", "ADV", "INT-1"), ("de temps", "SCONJ", "CIR-2")],
+    "quod": [("conjonction", "SCONJ", "QQ-1"), ("quod si", "PART", "FIX-4")],
+    "quin": [("subordonnant", "SCONJ", "QQ-5"), ("« pourquoi ne pas »", "ADV", "QQ-5")],
+    "quamuis": [("« bien que »", "SCONJ", "CIR-2"), ("de degré", "ADV", "CMP-7")],
+    "inter": [("+ accusatif", "ADP", "PRE-1"), ("tmèse", "ADV", "ORD-4")],
     "etiam": [("« aussi »", "ADV", "FOC-2"), ("après un coordonnant", "ADV", "PAR-7")],
 }
 CAT_NOMMES_GEN8 = ["uero", "ergo", "quam", "ante"]          # PAR-2, COR-5, PRE-4
 # depuis le 21 décembre : GEN-8 nomme aussi les coordonnants et subordonnants à plusieurs emplois
 CAT_NOMMES_CORRIGE = ["et", "uel", "tum", "cum", "ut", "modo", "atque", "licet"]
+# depuis le 22 décembre : et ceux que CIR-2, CIR-3, INT-1, CMP-7, QQ-5, FIX-4 et ORD-4 traitent selon l'emploi
+CAT_NOMMES_CORRIGE += ["ubi", "quo", "quando", "quotiens", "quamuis", "quin", "quod", "inter"]
 
 
 def famille_cat(ancienne, n):
@@ -2209,10 +2219,12 @@ def regles_listes(ancienne):
     fix3 = [r("FIX-3", ["ADV_ITA_UT"] + ([] if corrige else temps), "ADV", "advmod")]
     # CMP-1 : alius, aliter, idem, aeque, par, similis, contra ; ajoutés : perinde, proinde, pariter, secus
     cmp1 = ["AC_ALITER"] + (["AC_PERINDE", "AC_PROINDE", "AC_PARITER", "AC_SECUS"] if corrige else [])
-    # DET-1 ; ajoutés : uniuersus, totidem, que LP-7 et LP-4 rangent avec totus et tot
+    # DET-1 ; ajoutés par choix : uniuersus, totidem, que LP-7 et LP-4 rangent avec totus et tot (GEN-8 en faisait
+    # ADJ et NUM, d'après le Vocabularium)
     det1 = ["TOTUS", "TOT"] + (["VNIVERSVS", "TOTIDEM"] if corrige else [])
     return fix3 + [r("CIR-4", ["ADV_TUM_CUM"], "ADV", "advmod_tmod"), r("LT-3", ["ADV_TUM_CUM"] + temps, "ADV",
-                   "advmod_tmod"), r("CMP-1", cmp1, "SCONJ", "mark"), r("DET-1", det1, "DET", "det")]
+                   "advmod_tmod"), r("CMP-1", cmp1, "SCONJ", "mark"), r("DET-1", det1, "DET", "det")] + (
+        [] if corrige else [r("GEN-8", ["VNIVERSVS"], "ADJ", "amod"), r("GEN-8 (nombre)", ["TOTIDEM"], "NUM", "nummod")])
 
 
 def liste_de_regle(fiche, regle):
@@ -2250,6 +2262,74 @@ def famille_listes(ancienne, n):
             if not any(i == 1 for r, i, _ in verifier.verifier(phrase) if r == regle):
                 muets.append(f"{regle} : {mot} {upos} {rel}")
     return total + rapport_liste("LISTES, mots d'une liste que verifier.py ne contrôle pas", muets, n)
+
+
+# ============================================================================================ OR
+# Le corpus d'or contre GEN-8 et PAR-2. Pour chaque mot de l'or, Z3 cherche une catégorie permise : celle d'une fiche
+# qui nomme le mot, sinon celle du Vocabularium (GEN-8 ; LS-6 pour les adjectifs employés comme noms).
+VOCAB = Path(__file__).resolve().parent.parent.parent / "adnotationes-latinae" / "scripts" / "annotation" / "lemmes.tsv"
+OR_CONLLU = Path(__file__).resolve().parent.parent / "tests" / "benchmark" / "or.conllu"
+# catégorie qu'une fiche donne au mot en le nommant, à côté ou à la place de celle du Vocabularium
+NOMMES_OR = {
+    "ADV": {"ORD-4": "inter per", "PRE-4": "ad ante", "FOC-2": "et", "PAR-7": "etiam", "LA-3": "multum", "QQ-5": "quin",
+            "MOD-2": "sodes", "LD-9": "occulte"},
+    "ADP": {"PRE-4": "contra clam post usque", "PRE-1": "inter", "PAR-2": "ergo"},
+    "CCONJ": {"PAR-1": "ceterum", "CO-6": "cum tum", "NEG-5": "neque", "COR-5": "quam tam", "CO-2": "ue"},
+    "SCONJ": {"CMP-1": "atque quam", "CIR-2": "licet quotiens ubi", "FOC-4": "modo", "COR-1": "sicut tamquam uelut ut",
+              "NEG-3": "ne"},
+    "PART": {"ORD-5": "cumque", "NEG-1": "non haud ne", "FIX-4": "quod", "FOC-2": "quoque", "PAR-2": "uero",
+             "INT-3": "an"},
+    "INTJ": {"VOC-3": "ecce hercle"}, "NUM": {"DET-4": "unus", "NUM-1": "quingenti"}, "ADJ": {"NP-6": "aprilis", "GEN-8": "necesse"},
+    "VERB": {"COP-4": "fio", "LX-7": "aio"}, "AUX": {"COP-1": "sum"},
+}
+
+
+def categories_vocabularium():
+    cat = {}
+    if VOCAB.exists():
+        for l in VOCAB.read_text(encoding="utf-8").split("\n"):
+            c = l.split("\t")
+            if len(c) > 8 and not l.startswith("#"):
+                cat.setdefault(verifier.u_i(c[1]), set()).update(x.strip() for x in c[7].split(",") if x.strip())
+    return cat
+
+
+def famille_or(ancienne, n):
+    if ancienne:                                        # l'or n'a pas d'ancienne version
+        return 0
+    vocab = categories_vocabularium()
+    UposOr, UOR = enum("UposOr", ["NOUN", "PROPN", "PRON", "DET", "ADJ", "NUM", "VERB", "AUX", "ADV", "ADP", "SCONJ",
+                                  "CCONJ", "PART", "INTJ", "X", "PUNCT"])
+    listes = [("DET", "DET-1", verifier.DET), ("PRON", "DET-2", verifier.PRON), ("PRON", "DET-3", verifier.QU),
+              ("DET", "DET-3", verifier.QU), ("PART", "PAR-2", verifier.PARTICULES), ("PART", "INT-3", verifier.Q_PART)]
+    faux, muets, vus = [], [], set()
+    for meta, mots in verifier.phrases(OR_CONLLU):
+        for m in mots:
+            lem, up, rel = verifier.u_i(m["lemme"]), m["upos"], m["rel"]
+            sid = f"{meta['sent_id']} #{m['id']} {m['forme']}"
+            if lem in verifier.PARTICULES and up == "PART" and rel.startswith("advmod"):    # PAR-2 : jamais advmod
+                faux.append(f"{sid} : {up} {rel}, PAR-2 donne discourse")
+            permis = {(u, r) for u, d in NOMMES_OR.items() for r, ws in d.items() if lem in ws.split()}
+            permis |= {(u, r) for u, r, ws in listes if lem in ws}
+            permis |= {(u, "GEN-8") for u in vocab.get(lem, ())}
+            if lem not in vocab or not vocab[lem] or (lem, up) in vus:      # LX-8 : mot absent du Vocabularium
+                continue
+            vus.add((lem, up))
+            s, x = Solver(), Const("upos_or", UposOr)
+            s.set(unsat_core=True)
+            s.assert_and_track(Or(*[x == UOR[u] for u, _ in permis if u in UOR]),
+                               Bool("/".join(sorted({r for _, r in permis})) + " : " + ", ".join(sorted({u for u, _ in permis}))))
+            s.assert_and_track(x == UOR[up], Bool("or"))
+            if s.check() == unsat:
+                faux.append(f"{sid} : {up}, " + " ".join(str(c) for c in s.unsat_core() if str(c) != "or"))
+    if not vocab:
+        print("\nOR : Vocabularium introuvable, catégories non contrôlées")
+    for mot in sorted(verifier.PARTICULES):
+        phrase = [mot_c(1, mot, mot, "PART", 2, "advmod:emph"), mot_c(2, "uenit", "venio", "VERB", 0, "root")]
+        if not any(i == 1 for _, i, _ in verifier.verifier(phrase)):
+            muets.append(f"{mot} PART advmod:emph")
+    return (rapport_liste("OR, mots de l'or contraires à GEN-8 ou PAR-2", faux, n)
+            + rapport_liste("OR, PAR-2 (« jamais advmod ») que verifier.py ne contrôle pas", muets, n))
 
 
 # ============================================================================================ Recherche
@@ -2591,7 +2671,8 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "cat": "une catégorie par lemme (GEN-8)",
             "verif": "phrases minimales soumises à verifier.py (DET-3, INT-2, VOC-1, OR-1, OR-2)",
             "conv": "corrections de convertir.py sur des annotations presque conformes",
-            "listes": "accord des listes de mots d'une fiche à l'autre, et de verifier.py avec elles"}
+            "listes": "accord des listes de mots d'une fiche à l'autre, et de verifier.py avec elles",
+            "or": "catégories du corpus d'or contre GEN-8, LS-6 et PAR-2"}
 
 
 def main():
@@ -2604,14 +2685,14 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
                       "usus": famille_usus, "fix": famille_fix, "punct": famille_punct,
                       "pos": famille_pos, "foc": famille_foc, "sup": famille_sup,
                       "cat": famille_cat, "verif": famille_verif,
-                      "conv": famille_conv, "listes": famille_listes}[f](ancienne, n)
+                      "conv": famille_conv, "listes": famille_listes, "or": famille_or}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

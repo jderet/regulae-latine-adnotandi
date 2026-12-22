@@ -264,7 +264,7 @@ amas amo VERB 0 root
 § int-04c INT-4
 # note = necne : second membre réduit, conj du premier prédicat
 uenis venio VERB 0 root
-necne necne CCONJ 1 conj @INT-4
+necne necne ADV 1 conj @INT-4:HDU
 ? ? PUNCT 1 punct
 
 § int-05a INT-5

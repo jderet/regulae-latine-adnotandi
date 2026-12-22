@@ -57,6 +57,9 @@ cir-04 4 upos=CCONJ                    -> FOC-2 conv
 det-01l 1 upos=ADJ                     -> DET-1 conv
 det-01l 3 upos=NUM                     -> DET-1 conv
 det-03i 1 upos=DET                     -> DET-3 conv
+// PAR-2 : une particule n'est jamais advmod
+gen-01b 2 rel=advmod:emph              -> PAR-2 conv
+la-07 4 upos=ADV,rel=advmod:emph       -> PAR-2 conv
 // Réparations bornées : préposition-adverbe qui régit (PRE-4), neutre adverbial sous l'adjectif (LA-3), adjectif verbal en amod laissé à l'annotateur (GER-2)
 pre-04a 1 upos=ADV                     -> PRE-1 conv
 foc-01d 1 lemme=tantus                 -> DET-1 conv

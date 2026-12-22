@@ -6,7 +6,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 
 | Fiche | Règles | Phrases | Sondes |
 |---|---:|---:|---:|
-| [Principes de décision](#principes-de-decision) | 9 | 19 | 19 |
+| [Principes de décision](#principes-de-decision) | 9 | 20 | 20 |
 | [Ambiguïté du texte : arbres alternatifs](#ambiguite-du-texte-arbres-alternatifs) | 7 | 12 | 40 |
 | [Copule : *sum*](#copule-sum) | 4 | 29 | 51 |
 | [Ablatif absolu](#ablatif-absolu) | 5 | 13 | 25 |
@@ -32,7 +32,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
 | [Interrogation](#interrogation) | 10 | 33 | 50 |
 | [Négation](#negation) | 10 | 33 | 46 |
-| [Particules et connecteurs](#particules-et-connecteurs) | 7 | 21 | 32 |
+| [Particules et connecteurs](#particules-et-connecteurs) | 7 | 22 | 33 |
 | [Prépositions](#prepositions) | 8 | 31 | 39 |
 | [Groupe nominal](#groupe-nominal) | 8 | 24 | 29 |
 | [Vocatif et interjections](#vocatif-et-interjections) | 6 | 16 | 21 |
@@ -64,7 +64,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **800** | **1558** |
+| **Total** | **395** | **800** | **1560** |
 
 Les phrases comptent les 795 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
@@ -168,6 +168,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `gen-08b` *ante uenit*
     - *ante* : tête *uenit*, `advmod:tmod`, `ADV`
     - *préposition ou adverbe selon l'emploi : ante sans régime est ADV*
+- `seg-03b` *necessest*
+    - *necesse* : `ADJ`
+    - *prodélision necessest : necesse + st (sum)*
 
 #### GEN-9
 
@@ -2548,7 +2551,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *an* : tête *amas*, `discourse`, `PART`
     - *an seul ouvrant une question simple : PART discourse, non CCONJ*
 - `int-04c` *uenis necne?*
-    - *necne* : tête *uenis*, `conj`
+    - *necne* : tête *uenis*, `conj`, `ADV`
     - *necne : second membre réduit, conj du premier prédicat*
 
 #### INT-5
@@ -2864,6 +2867,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `par-03a` *cum autem uenisset, abiit*
     - *autem* : `PART`
     - *connecteur dans une subordonnée initiale : il dépend du prédicat principal*
+- `gen-01b` *ille quidem uenit*
+    - *quidem* : `discourse`
+    - *règle qui nomme le lemme contre règle de classe : quidem est PART (LA-7), non ADV comme les adverbes*
 
 #### PAR-3
 
@@ -6304,6 +6310,8 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `det-01l` *uniuersus populus totidem naues uidit* | 1 *uniuersus* | upos DET → ADJ | DET-1 | ✓ |
 | `det-01l` *uniuersus populus totidem naues uidit* | 3 *totidem* | upos DET → NUM | DET-1 | ✓ |
 | `det-03i` *ecquis uenit?* | 1 *ecquis* | upos PRON → DET | DET-3 | ✓ |
+| `gen-01b` *ille quidem uenit* | 2 *quidem* | rel discourse → advmod:emph | PAR-2 | ✓ |
+| `la-07` *haud scio immo quidem uidi* | 4 *quidem* | upos PART → ADV, rel discourse → advmod:emph | PAR-2 | ✓ |
 | `pre-04a` *ante lucem surrexit* | 1 *ante* | upos ADP → ADV | PRE-1 | ✓ |
 | `foc-01d` *tantum ualet* | 1 *tantum* | lemme tantum → tantus | DET-1 | ✓ |
 | `pre-04f` *clam patrem abiit* | 1 *clam* | upos ADP → ADV | PRE-1 | ✓ |

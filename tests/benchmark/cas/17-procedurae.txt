@@ -11,7 +11,7 @@ uenerunt venio VERB 0 root
 § gen-01b GEN-1 LA-7
 # note = règle qui nomme le lemme contre règle de classe : quidem est PART (LA-7), non ADV comme les adverbes
 ille ille DET 3 nsubj
-quidem quidem PART 3 advmod:emph @GEN-1:U
+quidem quidem PART 3 discourse @GEN-1:U @PAR-2:D
 uenit venio VERB 0 root
 
 § lx-01a LX-1 LG-5

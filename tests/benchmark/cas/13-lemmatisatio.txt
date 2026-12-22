@@ -403,7 +403,7 @@ rei res NOUN 0 root
 haud haud PART 2 advmod:neg Polarity=Neg @LA-7:L
 scio scio VERB 0 root
 immo immo ADV 5 advmod @LA-7:LU
-quidem quidem PART 5 advmod:emph @LA-7:LU
+quidem quidem PART 5 discourse @LA-7:LU
 uidi video VERB 2 parataxis
 
 § ln-07 LN-7

@@ -74,7 +74,7 @@ est sum AUX 1 aux:pass @GER-5
 
 § co-07b CO-7
 # note = précision sans verbe introduite par sed : conj:expl de la tête précisée
-ueteranos veteranus NOUN 3 obj
+ueteranos veteranus ADJ 3 obj
 tueri tueor VERB 3 xcomp VerbForm=Inf
 debeo debeo VERB 0 root
 , , PUNCT 6 punct
@@ -452,7 +452,7 @@ modo modo ADV 3 advmod:emph @FOC-5:HDU
 pueri puer NOUN 7 nsubj
 sed sed CCONJ 6 cc @FOC-5:HDU
 etiam etiam ADV 6 advmod:emph @FOC-5:DU @FOC-3:H
-senes senex NOUN 3 conj
+senes senex ADJ 3 conj
 uenerunt venio VERB 0 root
 
 § cn-03b CN-3

@@ -31,7 +31,7 @@ in in ADP 2 case
 deo deus NOUN 4 obl
 non non PART 4 advmod:neg Polarity=Neg @NEG-2
 sunt sum AUX 0 root
-accidentia accidens NOUN 4 nsubj
+accidentia accidens ADJ 4 nsubj
 
 § neg-03a NEG-3
 # paire = neg-3

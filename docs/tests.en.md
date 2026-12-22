@@ -8,7 +8,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 
 | Rule sheet | Rules | Sentences | Probes |
 |---|---:|---:|---:|
-| [Decision principles](#decision-principles) | 9 | 19 | 19 |
+| [Decision principles](#decision-principles) | 9 | 20 | 20 |
 | [Textual ambiguity: alternative trees](#textual-ambiguity-alternative-trees) | 7 | 12 | 40 |
 | [Copula: *sum*](#copula-sum) | 4 | 29 | 51 |
 | [Ablative absolute](#ablative-absolute) | 5 | 13 | 25 |
@@ -34,7 +34,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
 | [Questions](#questions) | 10 | 33 | 50 |
 | [Negation](#negation) | 10 | 33 | 46 |
-| [Particles and connectives](#particles-and-connectives) | 7 | 21 | 32 |
+| [Particles and connectives](#particles-and-connectives) | 7 | 22 | 33 |
 | [Prepositions](#prepositions) | 8 | 31 | 39 |
 | [The noun phrase](#the-noun-phrase) | 8 | 24 | 29 |
 | [Vocatives and interjections](#vocatives-and-interjections) | 6 | 16 | 21 |
@@ -66,7 +66,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **800** | **1558** |
+| **Total** | **395** | **800** | **1560** |
 
 Sentences count the 795 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
@@ -170,6 +170,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `gen-08b` *ante uenit*
     - *ante* : head *uenit*, `advmod:tmod`, `ADV`
     - *préposition ou adverbe selon l'emploi : ante sans régime est ADV*
+- `seg-03b` *necessest*
+    - *necesse* : `ADJ`
+    - *prodélision necessest : necesse + st (sum)*
 
 #### GEN-9
 
@@ -2550,7 +2553,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *an* : head *amas*, `discourse`, `PART`
     - *an seul ouvrant une question simple : PART discourse, non CCONJ*
 - `int-04c` *uenis necne?*
-    - *necne* : head *uenis*, `conj`
+    - *necne* : head *uenis*, `conj`, `ADV`
     - *necne : second membre réduit, conj du premier prédicat*
 
 #### INT-5
@@ -2866,6 +2869,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `par-03a` *cum autem uenisset, abiit*
     - *autem* : `PART`
     - *connecteur dans une subordonnée initiale : il dépend du prédicat principal*
+- `gen-01b` *ille quidem uenit*
+    - *quidem* : `discourse`
+    - *règle qui nomme le lemme contre règle de classe : quidem est PART (LA-7), non ADV comme les adverbes*
 
 #### PAR-3
 
@@ -6306,6 +6312,8 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `det-01l` *uniuersus populus totidem naues uidit* | 1 *uniuersus* | upos DET → ADJ | DET-1 | ✓ |
 | `det-01l` *uniuersus populus totidem naues uidit* | 3 *totidem* | upos DET → NUM | DET-1 | ✓ |
 | `det-03i` *ecquis uenit?* | 1 *ecquis* | upos PRON → DET | DET-3 | ✓ |
+| `gen-01b` *ille quidem uenit* | 2 *quidem* | rel discourse → advmod:emph | PAR-2 | ✓ |
+| `la-07` *haud scio immo quidem uidi* | 4 *quidem* | upos PART → ADV, rel discourse → advmod:emph | PAR-2 | ✓ |
 | `pre-04a` *ante lucem surrexit* | 1 *ante* | upos ADP → ADV | PRE-1 | ✓ |
 | `foc-01d` *tantum ualet* | 1 *tantum* | lemme tantum → tantus | DET-1 | ✓ |
 | `pre-04f` *clam patrem abiit* | 1 *clam* | upos ADP → ADV | PRE-1 | ✓ |

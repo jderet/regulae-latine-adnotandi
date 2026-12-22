@@ -210,7 +210,7 @@
 # note = sum existentiel : tête, toujours AUX ; un circonstant de temps n'est pas un prédicat
 1	fuit	sum	AUX	_	_	0	root	_	Proba=COP-2:HDU
 2	olim	olim	ADV	_	_	1	advmod:tmod	_	Proba=COP-2
-3	senex	senex	NOUN	_	_	1	nsubj	_	Proba=COP-2
+3	senex	senex	ADJ	_	_	1	nsubj	_	Proba=COP-2
 
 # sent_id = cop-02b
 # text = sunt qui dicant
@@ -2518,7 +2518,7 @@
 # regles = INT-4
 # note = necne : second membre réduit, conj du premier prédicat
 1	uenis	venio	VERB	_	_	0	root	_	_
-2	necne	necne	CCONJ	_	_	1	conj	_	Proba=INT-4
+2	necne	necne	ADV	_	_	1	conj	_	Proba=INT-4:HDU
 3	?	?	PUNCT	_	_	1	punct	_	_
 
 # sent_id = int-05a
@@ -2685,7 +2685,7 @@
 2	deo	deus	NOUN	_	_	4	obl	_	_
 3	non	non	PART	_	Polarity=Neg	4	advmod:neg	_	Proba=NEG-2
 4	sunt	sum	AUX	_	_	0	root	_	_
-5	accidentia	accidens	NOUN	_	_	4	nsubj	_	_
+5	accidentia	accidens	ADJ	_	_	4	nsubj	_	_
 
 # sent_id = neg-03a
 # text = ne timete
@@ -5061,7 +5061,7 @@
 1	haud	haud	PART	_	Polarity=Neg	2	advmod:neg	_	Proba=LA-7:L
 2	scio	scio	VERB	_	_	0	root	_	_
 3	immo	immo	ADV	_	_	5	advmod	_	Proba=LA-7:LU
-4	quidem	quidem	PART	_	_	5	advmod:emph	_	Proba=LA-7:LU
+4	quidem	quidem	PART	_	_	5	discourse	_	Proba=LA-7:LU
 5	uidi	video	VERB	_	_	2	parataxis	_	_
 
 # sent_id = ln-07
@@ -5221,7 +5221,7 @@
 # text = ueteranos tueri debeo, sed eos quibus sanitas est
 # regles = CO-7
 # note = précision sans verbe introduite par sed : conj:expl de la tête précisée
-1	ueteranos	veteranus	NOUN	_	_	3	obj	_	_
+1	ueteranos	veteranus	ADJ	_	_	3	obj	_	_
 2	tueri	tueor	VERB	_	VerbForm=Inf	3	xcomp	_	_
 3	debeo	debeo	VERB	_	_	0	root	_	_
 4	,	,	PUNCT	_	_	6	punct	_	_
@@ -5705,7 +5705,7 @@
 3	pueri	puer	NOUN	_	_	7	nsubj	_	_
 4	sed	sed	CCONJ	_	_	6	cc	_	Proba=FOC-5:HDU
 5	etiam	etiam	ADV	_	_	6	advmod:emph	_	Proba=FOC-5:DU,FOC-3:H
-6	senes	senex	NOUN	_	_	3	conj	_	_
+6	senes	senex	ADJ	_	_	3	conj	_	_
 7	uenerunt	venio	VERB	_	_	0	root	_	_
 
 # sent_id = cn-03b
@@ -6062,10 +6062,10 @@
 
 # sent_id = seg-03b
 # text = necessest
-# regles = SEG-3
+# regles = SEG-3, GEN-8
 # note = prodélision necessest : necesse + st (sum)
 1-2	necessest	_	_	_	_	_	_	_	_
-1	necesse	necesse	NOUN	_	_	0	root	_	Proba=SEG-3:S
+1	necesse	necesse	ADJ	_	_	0	root	_	Proba=SEG-3:S,GEN-8:U
 2	st	sum	AUX	_	_	1	cop	_	Proba=SEG-3:SL
 
 # sent_id = seg-07b
@@ -6187,10 +6187,10 @@
 
 # sent_id = gen-01b
 # text = ille quidem uenit
-# regles = GEN-1, LA-7
+# regles = GEN-1, LA-7, PAR-2
 # note = règle qui nomme le lemme contre règle de classe : quidem est PART (LA-7), non ADV comme les adverbes
 1	ille	ille	DET	_	_	3	nsubj	_	_
-2	quidem	quidem	PART	_	_	3	advmod:emph	_	Proba=GEN-1:U
+2	quidem	quidem	PART	_	_	3	discourse	_	Proba=GEN-1:U,PAR-2:D
 3	uenit	venio	VERB	_	_	0	root	_	_
 
 # sent_id = lx-01a

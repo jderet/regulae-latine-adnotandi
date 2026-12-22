@@ -281,6 +281,8 @@ def verifier(mots):
             E.append(("PAR-2", m["id"], f"{lem} cc"))
         elif lem in PARTICULES and up != "PART" and not (lem == "ergo" and up == "ADP" and r == "case"):
             E.append(("PAR-2", m["id"], f"{lem} {up}"))
+        elif lem in PARTICULES and r.startswith("advmod"):
+            E.append(("PAR-2", m["id"], f"{lem} {r}"))
         if lem == "uero" and (up, r) not in (("PART", "discourse"), ("ADV", "advmod"), ("ADV", "root")) and r != "fixed":
             E.append(("PAR-2", m["id"], f"uero {up} {r}"))
         if lem == "ceterum" and (up != "CCONJ" or r != "cc") and r not in ("fixed", "conj"):
