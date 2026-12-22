@@ -3377,6 +3377,8 @@ VOISINES = {
     "quoi dedisti ? (interrogatif)": {"LP-6": "qui > quis", "LEM-5": "qui > quis", "LP-5": "quis", "LX-3": "qui > -"},
     "quocum uenis ? (interrogatif)": {"SEG-2": "qui > quis", "LP-5": "quis"},
     "secum (se)": {"SEG-2": "sui", "LP-2": "sui", "LEM-5": "sui"},
+    "nemo homo (nemo)": {"NEG-6": "PRON > DET", "DET-3": "DET", "LP-5": "DET"},
+    "nemo uenit (nemo)": {"NEG-6": "PRON", "DET-3": "PRON", "LP-5": "PRON"},
     "nemo": {"LP-8": "nemo", "LP-5": "nemo"},
     "certumst (st)": {"SEG-3": "sum", "LEM-2": "sum", "LEM-6": "sum", "LV-2": "sum"},
     "respublica en un mot": {"SEG-7": "respublica", "SEG-5": "respublica"},

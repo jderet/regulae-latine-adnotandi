@@ -17,7 +17,7 @@
 
     **NEG-6.** Les mots négatifs gardent leur catégorie et leur fonction, avec le trait `PronType=Neg` :
 
-    - *nemo* et *nihil* sont `PRON` ;
+    - *nihil* est `PRON` ([DET-2](determinans.md#regle)) ; *nemo* est `PRON` seul et `DET` devant un nom (*nemo homo*, [DET-3](determinans.md#regle) ; Pinkster I, § 11.27) ;
     - *nullus* est `DET` ([DET-1](determinans.md#regle)) ;
     - *numquam* et *nondum* sont `ADV` `advmod:tmod` ;
     - *nusquam* est `ADV` `advmod:lmod` ;

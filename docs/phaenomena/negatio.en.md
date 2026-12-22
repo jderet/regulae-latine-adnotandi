@@ -34,7 +34,7 @@ UD gives negators the feature `Polarity=Neg`, and most Latin treebanks use the r
 
     **NEG-6.** Negative words keep their category and function, with the feature `PronType=Neg`:
 
-    - *nemo* and *nihil* are `PRON`;
+    - *nihil* is `PRON` ([DET-2](determinans.md#rule)); *nemo* is `PRON` on its own and `DET` with a noun (*nemo homo*, [DET-3](determinans.md#rule); Pinkster I, § 11.27);
     - *nullus* is `DET` ([DET-1](determinans.md#rule));
     - *numquam* and *nondum* are `ADV` `advmod:tmod`;
     - *nusquam* is `ADV` `advmod:lmod`;
