@@ -230,7 +230,7 @@ EXERCITIA.regles = {
  },
  "OBQ-5": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
-  "t": "Le prix et la valeur (*magni aestimo*, *uendo decem denariis*) sont `obl:arg` des verbes d'estimation, de prix et d'achat."
+  "t": "Le prix ou la valeur est `obl:arg` des verbes qui signifient coûter, valoir ou estimer (*magni aestimo*, *magno constat*, *minimo ualet*) : le verbe l'exige. Il est `obl` des verbes d'achat, de vente et de location (*emo*, *uendo*, *ueneo*, *loco*, *conduco* : *uendo decem denariis*, *magno emit*), qui ont un sens complet sans lui."
  },
  "OBQ-6": {
   "f": "Compléments régis à l'ablatif, au génitif et au datif",
@@ -378,7 +378,7 @@ EXERCITIA.regles = {
  },
  "CMP-6": {
   "f": "Comparaison : quam et ablatif de comparaison",
-  "t": "La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif. Elle n'est pas `obl:cmp`."
+  "t": "La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif. Elle n'est pas `obl:cmp`. C'est un neutre à l'ablatif, et non un adverbe : *multo*, *tanto* et *quanto* sont `DET` (*multus*, *tantus*, *quantus*, DET-1), *paulo*, *aliquanto* et *nimio* `ADJ` (*paulus*, *aliquantus*, *nimius*), *nihilo* `NOUN` (*nihilum*), comme *eo* et *quo* sont des formes de *is* et de *qui* (COR-7)."
  },
  "CMP-7": {
   "f": "Comparaison : quam et ablatif de comparaison",
@@ -430,7 +430,7 @@ EXERCITIA.regles = {
  },
  "LT-5": {
   "f": "Lieu et temps",
-  "t": "Ces sous-types s'appliquent aussi quand le lieu est exigé par le verbe (*eo Romam*, *habito Romae*, *uenio ex urbe*). La direction n'est jamais `obj`, même sans préposition, sauf après un composé de mouvement (LT-7)."
+  "t": "Ces sous-types s'appliquent aussi quand le lieu est exigé par le verbe (*eo Romam*, *habito Romae*, *uenio ex urbe*). La direction n'est jamais `obj`, même sans préposition, sauf après un composé de mouvement ou *peto* (LT-7)."
  },
  "LT-6": {
   "f": "Lieu et temps",
@@ -438,7 +438,7 @@ EXERCITIA.regles = {
  },
  "LT-7": {
   "f": "Lieu et temps",
-  "t": "Un verbe de mouvement composé d'un préverbe qui régit l'accusatif du lieu sans préposition (*adeo*, *aggredior*, *circumeo*, *exeo*, *ineo*, *ingredior*, *obeo*, *praetereo*, *subeo*, *transeo*, *transgredior*) a cet accusatif pour objet, `obj` : *domum adire*, *flumen transire*, *limen exire*. L'accusatif devient en effet le sujet du passif (*flumen transitur*). Si le verbe a aussi un objet déplacé (*milites flumen traducit*), on applique DA-3."
+  "t": "Un verbe de mouvement composé d'un préverbe qui régit l'accusatif du lieu sans préposition (*adeo*, *aggredior*, *circumeo*, *exeo*, *ineo*, *ingredior*, *obeo*, *praetereo*, *subeo*, *transeo*, *transgredior*) a cet accusatif pour objet, `obj` : *domum adire*, *flumen transire*, *limen exire*. L'accusatif devient en effet le sujet du passif (*flumen transitur*). Il en va de même de *peto* « gagner, chercher à atteindre », transitif : *Romam petiit*, *caelum petunt*. Si le verbe a aussi un objet déplacé (*milites flumen traducit*), on applique DA-3."
  },
  "US-1": {
   "f": "Emplois des cas et des constructions",
@@ -766,7 +766,7 @@ EXERCITIA.regles = {
  },
  "NUM-7": {
   "f": "Nombres",
-  "t": "Un nombre dans une mesure garde sa règle, et la mesure prend la relation que lui donne la fiche concernée : âge (*annos natus uiginti* : *annos* `obl` de *natus*), distance (*duo milia passuum abest* : *milia* `obl`), prix (*denariis ducentis* : `obl:arg` des verbes d'achat, OBQ-5)."
+  "t": "Un nombre dans une mesure garde sa règle, et la mesure prend la relation que lui donne la fiche concernée : âge (*annos natus uiginti* : *annos* `obl` de *natus*), distance (*duo milia passuum abest* : *milia* `obl`), prix (*denariis ducentis* : `obl` des verbes d'achat, `obl:arg` des verbes de coût, OBQ-5)."
  },
  "NP-1": {
   "f": "Noms propres et abréviations",
@@ -862,7 +862,7 @@ EXERCITIA.regles = {
  },
  "QQ-1": {
   "f": "Complétives en quod et quin",
-  "t": "Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que ») et après les verbes de sentiment et d'éloge ou de blâme (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*, *laudo*, *accuso*, *gratulor*)."
+  "t": "Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que ») et après les verbes de sentiment et d'éloge ou de blâme (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*, *laudo*, *accuso*, *gratulor*). La place de la proposition n'y change rien (*quod scribis, gaudeo* : `ccomp`). Mais si le verbe a déjà son objet (*laudo te quod uenisti*), la proposition dit la cause : `advcl` (QQ-4)."
  },
  "QQ-2": {
   "f": "Complétives en quod et quin",
@@ -874,7 +874,7 @@ EXERCITIA.regles = {
  },
  "QQ-4": {
   "f": "Complétives en quod et quin",
-  "t": "*quod* causal (« parce que ») est `advcl` (CIR-1). *quod* de relation en tête de phrase (« quant au fait que » : *quod scribis…*) est aussi `advcl` du prédicat principal. *quod* en tête d'une phrase sans principale (*quod nihil… praedicatur*, titre ou thèse) a sa proposition pour racine."
+  "t": "*quod* causal (« parce que ») est `advcl` (CIR-1). *quod* de relation en tête de phrase (« quant au fait que ») est aussi `advcl` du prédicat principal, quand celui-ci n'a pas de place pour la proposition (*quod scribis…, mihi mens integra est*). *quod* en tête d'une phrase sans principale (*quod nihil… praedicatur*, titre ou thèse) a sa proposition pour racine."
  },
  "QQ-5": {
   "f": "Complétives en quod et quin",

@@ -91,7 +91,7 @@ magni magnus ADJ 2 obl:arg Case=Gen Usus=Pret @US-6:M
 aestimat aestimo VERB 0 root
 
 § us-06b US-6 CMP-6
-# note = ablatif de mesure de la différence auprès d'un comparatif (Pinkster I, § 10.67)
+# note = ablatif de mesure de la différence auprès d'un comparatif (Pinkster I, § 10.61)
 multo multus DET 2 obl Case=Abl Usus=Mens @US-6:M
 melior bonus ADJ 0 root Degree=Cmp
 

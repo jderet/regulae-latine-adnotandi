@@ -101,6 +101,10 @@ ex-09b 1 rel=obj                       -> CO-2
 // Règles ajoutées après l'audit de Pinkster I
 det-01j 1 upos=ADJ                     -> DET-1 conv
 det-01k 1 upos=ADJ                     -> DET-1 conv
+cmp-06a 1 lemme=multo,upos=ADV           -> CMP-6 conv
+cmp-06b 1 lemme=paulo,upos=ADV           -> CMP-6 conv
+obq-05b 3 rel=obl:arg                    -> OBQ-5 conv
+par-05b 1 rel=obl:lmod                   -> LT-7 conv
 
 // Couche Usus
 us-02b 1 misc=Usus=Gladius                -> US-2

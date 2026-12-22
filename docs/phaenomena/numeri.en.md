@@ -40,7 +40,7 @@ The treebanks agree on simple cardinals (`NUM` `nummod`). They diverge on:
 
     - age: *annos natus uiginti*, where *annos* is `obl` of *natus*;
     - distance: *duo milia passuum abest*, where *milia* is `obl`;
-    - price: *denariis ducentis*, `obl:arg` of verbs of buying ([OBQ-5](obliqui.md#rule)).
+    - price: *denariis ducentis*, `obl` of verbs of buying, `obl:arg` of verbs of costing ([OBQ-5](obliqui.md#rule)).
 
 **Tests.**
 

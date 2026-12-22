@@ -51,7 +51,7 @@ from itertools import product
 from pathlib import Path
 
 try:
-    from z3 import EnumSort, Const, Bool, BoolVal, And, Or, Not, Implies, If, Sum, Solver, PbLe, PbEq, sat, unsat
+    from z3 import String, StringVal, EnumSort, Const, Bool, BoolVal, And, Or, Not, Implies, If, Sum, Solver, PbLe, PbEq, sat, unsat
 except ImportError:
     sys.exit("Ce script demande le solveur Z3 : pip install z3-solver")
 
@@ -787,7 +787,7 @@ def regles_prop(ancienne):
 # Un accusatif sans préposition, le verbe qui le régit et son rôle.
 ClasseA, CLA = enum("ClasseA", ["TRANSITIF", "INTRANSITIF", "MOUV_SIMPLE", "MOUV_COMPOSE", "DOCEO", "MONEO",
                                 "TRANS_CAUSATIF", "FACTITIF", "HABILLEMENT", "SENTIMENT", "ORDRE", "VOLONTE",
-                                "ADJECTIF"])
+                                "ADJECTIF", "PETO"])
 RoleA, RA = enum("RoleA", ["PATIENT", "PERSONNE", "CHOSE", "DIRECTION", "FRANCHI", "DUREE", "TEMPS_SANS_NUM",
                            "PARTIE", "VETEMENT", "NEUTRE_ADV", "OBJET_INTERNE", "ATTRIBUT", "SUJET_INF",
                            "EPROUVEUR", "PROLEPTIQUE"])
@@ -812,6 +812,7 @@ ROLES = {   # rôles possibles pour chaque classe de verbes
     "DOCEO": "PERSONNE CHOSE", "MONEO": "PERSONNE CHOSE", "TRANS_CAUSATIF": "PATIENT FRANCHI",
     "FACTITIF": "PATIENT ATTRIBUT", "HABILLEMENT": "VETEMENT PARTIE", "SENTIMENT": "EPROUVEUR",
     "ORDRE": "PATIENT SUJET_INF", "VOLONTE": "SUJET_INF", "ADJECTIF": "PARTIE NEUTRE_ADV",
+    "PETO": "DIRECTION",                       # Romam petiit, passivable
 }
 
 
@@ -829,7 +830,7 @@ def acc_domaine(e):
         e["devient_sujet"] == And(e["passif"], c != CLA["HABILLEMENT"],
                                   Or(r == RA["PATIENT"], And(c == CLA["DOCEO"], r == RA["PERSONNE"]),
                                      And(c == CLA["MONEO"], r == RA["PERSONNE"]),
-                                     And(c == CLA["MOUV_COMPOSE"], un(r, RA, ["DIRECTION", "FRANCHI"])))),
+                                     And(un(c, CLA, ["MOUV_COMPOSE", "PETO"]), un(r, RA, ["DIRECTION", "FRANCHI"])))),
     )
 
 
@@ -850,14 +851,16 @@ def regles_acc(corrige):
     def r_obq7(e, s):
         return Implies(ro(e, "OBJET_INTERNE"), s["rel"] == RLA["obj"])
 
+    composes = ["MOUV_COMPOSE"] + (["PETO"] if corrige else [])      # LT-7 nomme peto depuis le 22 décembre
+
     def r_lt(e, s):        # LT-1, LT-5 : la direction n'est jamais obj, sauf après un composé (LT-7) ; LT-2, test 3
-        return And(Implies(And(ro(e, "DIRECTION"), Not(cl(e, "MOUV_COMPOSE"))), s["rel"] == RLA["obl_lmod"]),
+        return And(Implies(And(ro(e, "DIRECTION"), Not(cl(e, *composes))), s["rel"] == RLA["obl_lmod"]),
                    Implies(ro(e, "DUREE"), s["rel"] == RLA["obl_tmod"]),
                    Implies(And(ro(e, "TEMPS_SANS_NUM"), cl(e, "TRANSITIF")), s["rel"] == RLA["obj"]),
                    Implies(And(ro(e, "TEMPS_SANS_NUM"), cl(e, "INTRANSITIF")), s["rel"] == RLA["obl_tmod"]))
 
     def r_lt7(e, s):       # LT-7 : composé de mouvement : obj, sujet au passif
-        c = And(cl(e, "MOUV_COMPOSE"), ro(e, "DIRECTION", "FRANCHI"))
+        c = And(cl(e, *composes), ro(e, "DIRECTION", "FRANCHI"))
         return And(Implies(And(c, actif(e)), s["rel"] == RLA["obj"]), Implies(And(c, e["passif"]),
                                                                               s["rel"] == RLA["nsubj_pass"]))
 
@@ -2332,6 +2335,105 @@ def famille_or(ancienne, n):
             + rapport_liste("OR, PAR-2 (« jamais advmod ») que verifier.py ne contrôle pas", muets, n))
 
 
+# ============================================================================================ EXEMPLES
+# Les phrases analysées de l'or et des exercices, contre les listes fermées des fiches de lemmatisation et contre les
+# règles qui nomment la construction. Chaque règle applicable et l'analyse écrite sont données à Z3 ensemble.
+RACINE = Path(__file__).resolve().parent.parent
+
+
+def phrases_exemples():
+    """(identifiant, mots) pour l'or, puis pour les analyses des exercices (champ s de docs/exercitia/data)."""
+    import re
+    for meta, mots in verifier.phrases(OR_CONLLU):
+        yield "or " + meta["sent_id"], mots
+    for f in sorted((RACINE / "docs" / "exercitia" / "data").glob("p*.js")):
+        for no, ligne in enumerate(f.read_text("utf-8").split("\n"), 1):
+            for m in re.finditer(r"\bs: '((?:[^'\\]|\\.)*)'", ligne):
+                champs = [x.split() for x in m[1].replace("\\'", "'").split(";")]
+                if all(len(c) >= 5 and c[3].isdigit() for c in champs):
+                    yield f"exercice {f.name[:3]}:{no}", [mot_c(i, c[0], c[1], c[2], int(c[3]), c[4])
+                                                         for i, c in enumerate(champs, 1)]
+
+
+def lemmes_fermes():
+    """{(catégorie, forme): (règle, lemme)} : tableau de LA-4 et impersonnels de LV-1, lus dans les fiches."""
+    import re
+    fermes = {}
+    adv = (RACINE / "docs" / "lemmatisatio" / "aduerbia.fr.md").read_text("utf-8")
+    bloc = adv.split("**LA-4.")[1].split("**LA-5.")[0]
+    for formes, lemme in re.findall(r"\| (\*[^|]+\*) \| \*(\w+)\* (?=\|)", bloc.replace(" | *", " | *")):
+        for f in re.findall(r"\*(\w+)\*", formes):
+            fermes["ADV", verifier.u_i(f)] = ("LA-4", verifier.u_i(lemme))
+    verba = (RACINE / "docs" / "lemmatisatio" / "verba.fr.md").read_text("utf-8")
+    imp = re.search(r"si c'est la vedette du Vocabularium \(([^)]*)\)", verba)[1]
+    for f in re.findall(r"\*(\w+)\*", imp):
+        fermes["VERB", verifier.u_i(f)] = ("LV-1", verifier.u_i(f))
+    return fermes
+
+
+SENTIMENT = set("gaudeo doleo laetor miror queror laudo accuso gratulor".split())       # QQ-1
+PRIX = {"obl": verifier.ACHAT, "obl:arg": set("aestimo consto sto ualeo".split())}        # OBQ-5
+TEMPS_ADV = set(("tum nunc iam mox postea antea prius deinde olim hodie semper cotidie saepe diu simul tunc statim"
+                 ).split())                                                              # LT-3, FIX-6
+
+
+def regles_exemple(m, mots):
+    """(règle, champ, valeurs permises) que les fiches donnent à ce mot dans cette phrase."""
+    lem, forme = verifier.u_i(m["lemme"]), verifier.u_i(m["forme"])
+    tete = next((x for x in mots if x["id"] == m["tete"]), None)
+    lt = verifier.u_i(tete["lemme"]) if tete else ""
+    ferme = lemmes_fermes.cache.get((m["upos"], forme))
+    if ferme:
+        yield ferme[0], "lemme", [ferme[1]]
+    if m["upos"] == "ADV" and lem in TEMPS_ADV and m["rel"].startswith("advmod"):
+        yield "LT-3 / FIX-6", "rel", ["advmod:tmod"]
+    for rel, verbes in PRIX.items():
+        if lt in verbes and m["rel"].startswith("obl") and lem in ("magnus", "paruus", "tantus", "quantus", "denarius"):
+            yield "OBQ-5", "rel", [rel]
+    if lt == "peto" and lem in ("roma", "caelum", "urbs"):
+        yield "LT-7", "rel", ["obj"]
+    if lt == "mitto" and m["rel"].startswith("nsubj") and forme.endswith("os"):
+        yield "OBQ-1", "rel", ["obj"]
+    quod = [x for x in mots if x["tete"] == m["id"] and verifier.u_i(x["lemme"]) == "quod" and x["rel"] == "mark"]
+    if quod and lt in SENTIMENT:
+        pris = any(x["tete"] == m["tete"] and x["rel"] == "obj" for x in mots)      # la place est déjà remplie
+        yield ("QQ-4", "rel", ["advcl"]) if pris else ("QQ-1", "rel", ["ccomp"])
+    if tete and verifier.mesure(m, tete) or forme in verifier.MESURE and m["rel"] == "obl":
+        yield "CMP-6", "upos", [verifier.MESURE[forme][1]]
+
+
+def famille_exemples(ancienne, n):
+    if ancienne:
+        return 0
+    lemmes_fermes.cache = lemmes_fermes()
+    faux, incomp, usques = [], [], {}
+    for sid, mots in phrases_exemples():
+        texte = " ".join(x["forme"] for x in mots)
+        for m in mots:
+            regles = list(regles_exemple(m, mots))
+            for champ in {c for _, c, _ in regles}:
+                ecrit = verifier.u_i(m["lemme"]) if champ == "lemme" else m[champ]
+                s, x = Solver(), String(champ)
+                s.set(unsat_core=True)
+                for r, c, permis in regles:
+                    if c == champ:
+                        s.assert_and_track(Or(*[x == StringVal(p) for p in permis]), Bool(f"{r} : {'/'.join(permis)}"))
+                if s.check() == unsat:              # les règles se contredisent entre elles
+                    incomp.append(f"{sid} {m['forme']} ({texte}) : " + " ; ".join(sorted(map(str, s.unsat_core()))))
+                    continue
+                s.assert_and_track(x == StringVal(ecrit), Bool("écrit"))
+                if s.check() == unsat:
+                    faux.append(f"{sid} {m['forme']} ({texte}) : {ecrit}, "
+                                + " ; ".join(str(c) for c in s.unsat_core() if str(c) != "écrit"))
+            if any(verifier.u_i(x["lemme"]) == "usque" and x["tete"] == m["id"] for x in mots) and m["upos"] == "NOUN":
+                usques.setdefault(m["rel"], []).append(f"{sid} {m['forme']}")
+    div = [f"{nom} : " + " ; ".join(f"{k} ({', '.join(v)})" for k, v in d.items()) for nom, d in
+           (("usque ad + nom", usques),) if len(d) > 1]
+    return (rapport_liste("EXEMPLES, règles qui se contredisent", incomp, n)
+            + rapport_liste("EXEMPLES, analyses contraires à une règle", faux, max(n, 12))
+            + rapport_liste("EXEMPLES, même construction analysée de deux façons", div, n))
+
+
 # ============================================================================================ Recherche
 def toutes_sorties(valeurs):
     noms = list(valeurs)
@@ -2672,7 +2774,8 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "verif": "phrases minimales soumises à verifier.py (DET-3, INT-2, VOC-1, OR-1, OR-2)",
             "conv": "corrections de convertir.py sur des annotations presque conformes",
             "listes": "accord des listes de mots d'une fiche à l'autre, et de verifier.py avec elles",
-            "or": "catégories du corpus d'or contre GEN-8, LS-6 et PAR-2"}
+            "or": "catégories du corpus d'or contre GEN-8, LS-6 et PAR-2",
+            "exemples": "phrases analysées de l'or et des exercices contre les listes et les règles"}
 
 
 def main():
@@ -2685,14 +2788,14 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
                       "usus": famille_usus, "fix": famille_fix, "punct": famille_punct,
                       "pos": famille_pos, "foc": famille_foc, "sup": famille_sup,
                       "cat": famille_cat, "verif": famille_verif,
-                      "conv": famille_conv, "listes": famille_listes, "or": famille_or}[f](ancienne, n)
+                      "conv": famille_conv, "listes": famille_listes, "or": famille_or, "exemples": famille_exemples}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

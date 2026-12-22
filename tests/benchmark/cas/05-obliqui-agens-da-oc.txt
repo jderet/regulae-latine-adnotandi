@@ -70,14 +70,15 @@ pecuniae pecunia NOUN 1 nmod @OBQ-4 @NOM-2
 habet habeo VERB 0 root
 
 § obq-05a OBQ-5
-# note = prix et valeur : obl:arg
+# note = valeur avec un verbe d'estimation : obl:arg
 magni magnus ADJ 2 obl:arg Case=Gen @OBQ-5
 aestimo aestimo VERB 0 root
 
 § obq-05b OBQ-5 NUM-7
+# note = prix avec un verbe de vente : satellite, obl (Pinkster I, § 10.56)
 uendo vendo VERB 0 root
 decem decem NUM 3 nummod NumType=Card
-denariis denarius NOUN 1 obl:arg @OBQ-5 @NUM-7
+denariis denarius NOUN 1 obl Case=Abl @OBQ-5 @NUM-7
 
 § ag-01 AG-1
 # note = a/ab + ablatif d'un passif désignant le sujet de l'actif : obl:agent

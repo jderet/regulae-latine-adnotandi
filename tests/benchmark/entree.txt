@@ -435,6 +435,7 @@ imp-07a	se torquet
 imp-07b	inter se amant
 imp-07c	sibi placet
 qq-01a	gaudeo quod uenisti
+qq-01c	quod scribis, gaudeo
 qq-01b	scio quia filius uenit
 qq-02a	accedit quod Caesar abest
 qq-02b	dicitur quod uenit
@@ -442,7 +443,7 @@ qq-03	hoc leue est quod sum nocens
 qq-03c	id ago ut ueniat
 qq-03d	illud scio, te errare
 qq-04a	laudo te quod uenisti
-qq-04b	quod scribis, gaudeo
+qq-04b	quod scribis, mihi mens integra est
 qq-05a	non dubito quin ueniat
 qq-05b	nemo est quin sciat
 qq-05c	numquam exit quin emat

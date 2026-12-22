@@ -12,14 +12,14 @@ import sys
 from collections import defaultdict
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
-from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, PARTICULES, PLURIELS_Q, QU, Q_PART, EMPHASE, u_i  # noqa: E402
+from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, PARTICULES, PLURIELS_Q, QU, Q_PART, EMPHASE, MESURE, ACHAT, mesure, u_i  # noqa: E402
 
 SOUS_TYPES = {"expl": None}
 # PRE-4 : mots tantôt préposition, tantôt adverbe ; en case, ils régissent le nom : ADP
 PREP_ADV = {"ante", "post", "contra", "circa", "circum", "prope", "iuxta", "supra", "infra", "intra", "extra", "ultra",
             "citra", "coram", "pone", "subter", "super", "propter", "praeter", "secundum", "usque", "clam", "palam"}
 # LA-3 : neutres et ablatifs figés pris comme adverbes, sous l'entrée d'adverbe (DA-9, LD-9 pour multum)
-ADV_FIGES = {"multum", "tantum", "quantum", "multo", "tanto", "quanto"}
+ADV_FIGES = {"multum", "tantum", "quantum"}
 
 
 def corriger(mots):
@@ -48,6 +48,16 @@ def corriger(mots):
             fixer("upos", "AUX", "COP-1")
         elif m["upos"] == "AUX":
             fixer("upos", "VERB", "COP-4")
+        if mesure(m, h) and (m["upos"] == "ADV" or r not in ("obl", "conj")):     # CMP-6 : ablatif de mesure
+            fixer("lemme", MESURE[forme][0], "CMP-6")
+            fixer("upos", MESURE[forme][1], "CMP-6")
+            fixer("rel", "obl", "CMP-6")
+            lem, r = u_i(m["lemme"]), "obl"
+        if not any(e["rel"] == "case" for e in enfants[m["id"]]) and h:
+            if r == "obl:arg" and u_i(h["lemme"]) in ACHAT and m["feats"].get("Case") in ("Abl", "Gen"):
+                fixer("rel", "obl", "OBQ-5")
+            if r == "obl:lmod" and u_i(h["lemme"]) == "peto" and m["feats"].get("Case", "Acc") == "Acc":
+                fixer("rel", "obj", "LT-7")
         if r != "fixed":
             if lem in DET and m["upos"] == "ADV" and lem != "hic":
                 if forme in ADV_FIGES:                  # multum ADV sous multus : le lemme est l'adverbe (LA-3)

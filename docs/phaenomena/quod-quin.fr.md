@@ -5,13 +5,13 @@
 ## Règle
 
 !!! abstract "Norme"
-    **QQ-1.** Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que ») et après les verbes de sentiment et d'éloge ou de blâme (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*, *laudo*, *accuso*, *gratulor*).
+    **QQ-1.** Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que ») et après les verbes de sentiment et d'éloge ou de blâme (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*, *laudo*, *accuso*, *gratulor*). La place de la proposition n'y change rien (*quod scribis, gaudeo* : `ccomp`). Mais si le verbe a déjà son objet (*laudo te quod uenisti*), la proposition dit la cause : `advcl` (QQ-4).
 
     **QQ-2.** Une proposition en *quod* qui est le sujet est `csubj` : *accedit quod*, *fit quod*, *bene accidit quod*, *apparet quod*, *constat quod*. Elle est `csubj:pass` après un verbe passif (*dicitur quod*, *non dicitur quod*).
 
     **QQ-3.** Une proposition en *quod* qui développe un pronom préparatoire ou un nom de fait (*hoc… quod*, *illud… quod*, *ex eo quod*, *in hoc quod*, *ea res quod*) dépend de ce pronom ou de ce nom en `acl`. Le pronom garde sa fonction : `nsubj`, `obj`, `obl`… Ainsi, dans *hoc leue est quod sum nocens*, *hoc* est `nsubj` de *leue*, et la proposition est `acl` de *hoc*. Cela vaut aussi pour les subordonnants composés de [CIR-5](circumstantiales.md#regle), et pour une proposition en *ut* ou *ne* ou une infinitive qui développe un pronom préparatoire (*hoc utile est, ut…*, *id ago ut…*, *illud scio, te errare*) : elle dépend du pronom en `acl`, et non du verbe en `ccomp` ou `csubj` ([UT-1](ut-completiva.md#regle), [ACI-1](accusativus-cum-infinitivo.md#regle)).
 
-    **QQ-4.** *quod* causal (« parce que ») est `advcl` ([CIR-1](circumstantiales.md#regle)). *quod* de relation en tête de phrase (« quant au fait que » : *quod scribis…*) est aussi `advcl` du prédicat principal. *quod* en tête d'une phrase sans principale (*quod nihil… praedicatur*, titre ou thèse) a sa proposition pour racine.
+    **QQ-4.** *quod* causal (« parce que ») est `advcl` ([CIR-1](circumstantiales.md#regle)). *quod* de relation en tête de phrase (« quant au fait que ») est aussi `advcl` du prédicat principal, quand celui-ci n'a pas de place pour la proposition (*quod scribis…, mihi mens integra est*). *quod* en tête d'une phrase sans principale (*quod nihil… praedicatur*, titre ou thèse) a sa proposition pour racine.
 
     **QQ-5.** *quin* :
 
@@ -26,11 +26,11 @@
 
 **Tests.**
 
-1. Argument ou circonstant ? On remplace la proposition par *hoc*. Si *gaudeo hoc*, *accedit hoc*, *praetereo hoc* conviennent, elle est argument (QQ-1, QQ-2). Si seul *ideo* convient (« pour cette raison »), elle est causale (QQ-4).
+1. Argument ou circonstant ? On remplace la proposition par *hoc*. Si *gaudeo hoc*, *accedit hoc*, *praetereo hoc* conviennent, elle est argument (QQ-1, QQ-2). Si seul *ideo* convient (« pour cette raison »), elle est causale (QQ-4). Le test échoue aussi quand la place de *hoc* est déjà prise (*laudo te*).
 2. `acl` ou argument ? Si un pronom ou un nom de la principale annonce la proposition (*hoc*, *illud*, *eo*, *res*), elle dépend de lui (QQ-3). Sinon elle dépend du verbe.
 3. Conjonction ou relatif ? On cherche dans la proposition un sujet ou un objet manquant. S'il manque et que *quod* peut le remplir, c'est un relatif.
 
-**Fondements.** Pinkster (II, § 15.4–15.44) étudie les propositions arguments déclaratives finies. Le tableau 15.1 donne *quod* comme subordonnant d'argument avec *accedit*, avec les verbes qui signifient « passer sous silence », avec les verbes de sentiment, de louange et de blâme, de perception et de communication (latin tardif), et avec les pronoms préparatoires (*hoc*, *illud*). De là viennent QQ-1 à QQ-3. Le même tableau donne *quin* après une principale niée (*non dubito*), d'où QQ-5. *quod* de relation (« quant à », § 16.38) et *quod* causal (§ 16.41) sont des satellites, et les subordonnants composés en *eo quod* sont décrits au § 16.84, d'où QQ-4. Le pronom préparatoire annonce la proposition (§ 14.16) : c'est lui qui a la fonction dans la principale, d'où `acl`.
+**Fondements.** Pinkster (II, § 15.4–15.44) étudie les propositions arguments déclaratives finies. Le tableau 15.1 donne *quod* comme subordonnant d'argument avec *accedit*, avec les verbes qui signifient « passer sous silence », avec les verbes de sentiment, de louange et de blâme, de perception et de communication (latin tardif), et avec les pronoms préparatoires (*hoc*, *illud*). De là viennent QQ-1 à QQ-3. Le même tableau donne *quin* après une principale niée (*non dubito*), d'où QQ-5. *quod* de relation (« quant à », § 16.38) et *quod* causal (§ 16.41) sont des satellites, et les subordonnants composés en *eo quod* sont décrits au § 16.84, d'où QQ-4. Un argument se reconnaît à ce que le verbe exige, non à sa place, et un complément est un satellite si un accusatif remplit déjà le rôle (I, § 4.3). Dans *Nam quod scribis te audire…, mihi uero mens integra est* (I, § 10.78), la principale est complète. Le pronom préparatoire annonce la proposition (§ 14.16) : c'est lui qui a la fonction dans la principale, d'où `acl`.
 
 UD donne `ccomp` et `csubj` aux propositions arguments et `acl` à la proposition qui modifie un nom ou un pronom. ITTB, le treebank qui a le plus de complétives en *quod*, emploie `csubj` (2 499), `acl` (1 214), `csubj:pass` (1 057) et `ccomp` (840).
 

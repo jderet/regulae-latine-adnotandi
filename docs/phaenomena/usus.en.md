@@ -22,7 +22,7 @@
     - `advmod:lmod`: *huc*, *illuc*, *istuc*, *quo*, *eo*, *intro*, *foras* → `Dir`; *hinc*, *illinc*, *inde*, *unde*, *undique*, *utrimque* → `Src`; *ibi*, *hic*, *illic*, *ubi*, *ubique*, *alibi*, *intus*, *foris* → `Loc`; *qua*, *hac*, *illac* → `Path`;
     - genitive `nmod` of a quantifier, an indefinite or interrogative pronoun, a numeral, *pars*, or genitive plural with a superlative (`obl` of the adjective, [NOM-2](nomen.md#rule)) → `Part`;
     - genitive of *magnus*, *paruus*, *tantus*, *quantus*, *plurimus*, *nihilum*, *floccus*… complementing a verb or predicate with *sum* → `Pret`;
-    - ablative of *multus*, *paulus*, *tantus*, *quantus*, *aliquantus*, *nihilum* (or the adverb *multo*, *paulo*…) with a comparative, or an ablative complementing adverbial *ante* / *post* (*multis post annis*) → `Mens`;
+    - ablative of *multus*, *paulus*, *tantus*, *quantus*, *aliquantus*, *nihilum* ([CMP-6](comparatio.md#rule)) with a comparative, or an ablative complementing adverbial *ante* / *post* (*multis post annis*) → `Mens`;
     - genitive of *animus* with an adjective or verb → `Resp`; genitive after *misereor*, *miseret*, *piget*, *pudet*, *paenitet*, *taedet* → `Caus`;
     - genitive or *de* + ablative after a judicial verb (*accuso*, *arguo*, *damno*, *condemno*, *absoluo*, *postulo*…) → `Crim`; *capitis*, *capite* → `Poena`.
 
@@ -45,7 +45,7 @@
 | `Instr` | means, instrument (*gladio*, *per exploratores*) | Abl | § 10.53–10.55 | AB-MEANS |
 | `Pret` | price, value (*magno emere*, *magni aestimare*) | Abl, Gen | § 10.56–10.60, § 4.32, § 4.65 | AB-PRICE, G-VALUE |
 | `Quant` | quantity (adjectival *multum*, *plurimum*) | Acc, Abl | § 10.62–10.65 | A-ADVERB |
-| `Mens` | degree, measure of difference (*multo maior*, *paulo ante*) | Abl | § 10.66–10.67 | AB-DEGDIF |
+| `Mens` | degree, measure of difference (*multo maior*, *paulo ante*) | Abl | § 10.61, § 10.66 | AB-DEGDIF |
 | `Benef` | beneficiary, interest (*sibi domum aedificat*) | Dat | § 10.69–10.71 | D-INTER |
 | `Assoc` | accompaniment (*cum amicis*, *sine te*) | — | § 10.72 | AB-ACCOMP |
 | `Circ` | accompanying circumstance (*magno cum periculo*, *silentio*) | Abl | § 10.74–10.76 | AB-ACCOMP |
@@ -80,7 +80,7 @@
 - Pinkster classifies adjuncts by their semantic function, not by their case (I, ch. 10): the same function is expressed by a bare case, a prepositional phrase or an adverb (*Romam*, *in urbem*, *huc*, § 10.7–10.10). US-2 renders this by keeping the value apart from the case.
 - He does the same for constituents of the noun phrase (ch. 11: possessive genitive, genitive of description, partitive, genitive of definition, arguments of verbal nouns) and for arguments of price, charge and penalty (§ 4.32, § 4.63–4.65).
 - He distinguishes the true passive from the decausative and autocausative passives, which do not allow an agent (§ 5.18–5.20); hence US-5.
-- The correspondences of US-6 take up the uses that Pinkster ties to a form: *in* + accusative and ablative (§ 10.9, § 10.5), *ab*, *ex*, *de* (§ 10.15), place adverbs (§ 10.6, § 10.10, § 10.16, § 10.25), the partitive after quantifiers, pronouns and superlatives (§ 11.51–11.54), genitives of price (§ 10.59, § 4.65), the ablative of measure with a comparative (§ 10.67), *animi* (§ 10.93), emotion verbs (§ 4.35, § 4.48), judicial verbs (§ 4.63–4.64). Positional *a fronte*, *a tergo* are excluded from `Src`, because *ab* there marks the side where something is, not the origin.
+- The correspondences of US-6 take up the uses that Pinkster ties to a form: *in* + accusative and ablative (§ 10.9, § 10.5), *ab*, *ex*, *de* (§ 10.15), place adverbs (§ 10.6, § 10.10, § 10.16, § 10.25), the partitive after quantifiers, pronouns and superlatives (§ 11.51–11.54), genitives of price (§ 10.59, § 4.65), the ablative of measure with a comparative (§ 10.61: *multo plus*), *animi* (§ 10.93), emotion verbs (§ 4.35, § 4.48), judicial verbs (§ 4.63–4.64). Positional *a fronte*, *a tergo* are excluded from `Src`, because *ab* there marks the side where something is, not the origin.
 - The Harrington tagset (Perseids, 2017) already records these uses for Latin, with school-grammar names (A-RESPECT, AB-MEANS, D-INTER…), but in a scheme of its own where the tag replaces the relation: "many of the terms for case usages or types of construction also describe the semantic force of the construction, not just the syntax". The `Usus` layer keeps the UD tree and adds the value beside it, like `LocFig=Yes` ([LT-4](loca-tempora.md#rule)).
 
 **Compared with adnotationes-latinae.** adnotationes-latinae has no layer of uses. `Usus` changes none of its analyses: the key is optional and only added to MISC.

@@ -985,16 +985,17 @@
 # sent_id = obq-05a
 # text = magni aestimo
 # regles = OBQ-5
-# note = prix et valeur : obl:arg
+# note = valeur avec un verbe d'estimation : obl:arg
 1	magni	magnus	ADJ	_	Case=Gen	2	obl:arg	_	Proba=OBQ-5
 2	aestimo	aestimo	VERB	_	_	0	root	_	_
 
 # sent_id = obq-05b
 # text = uendo decem denariis
 # regles = OBQ-5, NUM-7
+# note = prix avec un verbe de vente : satellite, obl (Pinkster I, § 10.56)
 1	uendo	vendo	VERB	_	_	0	root	_	_
 2	decem	decem	NUM	_	NumType=Card	3	nummod	_	_
-3	denariis	denarius	NOUN	_	_	1	obl:arg	_	Proba=OBQ-5,NUM-7
+3	denariis	denarius	NOUN	_	Case=Abl	1	obl	_	Proba=OBQ-5,NUM-7
 
 # sent_id = ag-01
 # text = a Caesare uicti sunt
@@ -1726,15 +1727,15 @@
 # text = multo maior est
 # regles = CMP-6
 # note = mesure de la différence : obl du comparatif, non obl:cmp
-1	multo	multus	DET	_	Case=Abl	2	obl	_	Proba=CMP-6
+1	multo	multus	DET	_	Case=Abl	2	obl	_	Proba=CMP-6:HDUL
 2	maior	magnus	ADJ	_	Degree=Cmp	0	root	_	_
 3	est	sum	AUX	_	_	2	cop	_	_
 
 # sent_id = cmp-06b
 # text = paulo ante uenit
-# regles = CMP-6, PRE-4, LA-3
-# note = paulo ante : ante adverbe de temps, paulo obl de ante
-1	paulo	paulo	ADV	_	_	2	obl	_	Proba=CMP-6,LA-3:L
+# regles = CMP-6, PRE-4
+# note = paulo ante : ante adverbe de temps, paulo (paulus, et non l'adverbe) obl de ante
+1	paulo	paulus	ADJ	_	Case=Abl	2	obl	_	Proba=CMP-6:HDUL
 2	ante	ante	ADV	_	_	3	advmod:tmod	_	Proba=PRE-4:HDU
 3	uenit	venio	VERB	_	_	0	root	_	_
 
@@ -2961,9 +2962,9 @@
 
 # sent_id = par-05b
 # text = Romam, scilicet urbem petiit
-# regles = PAR-5, SEG-4
+# regles = PAR-5, LT-7, SEG-4
 # note = scilicet : ADV advmod de la reformulation
-1	Romam	Roma	PROPN	_	_	5	obl:lmod	_	_
+1	Romam	Roma	PROPN	_	_	5	obj	_	Proba=LT-7
 2	,	,	PUNCT	_	_	4	punct	_	_
 3	scilicet	scilicet	ADV	_	_	4	advmod	_	Proba=PAR-5:HDU,SEG-4:SL
 4	urbem	urbs	NOUN	_	_	1	appos	_	Proba=PAR-5
@@ -3135,7 +3136,7 @@
 3	et	et	CCONJ	_	_	4	cc	_	_
 4	aegrotare	aegroto	VERB	_	VerbForm=Inf	2	conj	_	_
 5	multum	multum	ADV	_	_	6	advmod	_	_
-6	interest	intersum	VERB	_	_	0	root	_	_
+6	interest	interest	VERB	_	_	0	root	_	_
 
 # sent_id = pre-07b
 # text = ante quam uenit, abiit
@@ -3693,19 +3694,19 @@
 
 # sent_id = imp-04a
 # text = mea interest te uenire
-# regles = IMP-4
+# regles = IMP-4, LV-1
 # note = interest + possessif à l'ablatif féminin : obl:arg, DET
 1	mea	meus	DET	_	Case=Abl	2	obl:arg	_	Proba=IMP-4:HDU
-2	interest	intersum	VERB	_	_	0	root	_	_
+2	interest	interest	VERB	_	_	0	root	_	Proba=LV-1:L
 3	te	tu	PRON	_	_	4	nsubj	_	_
 4	uenire	venio	VERB	_	VerbForm=Inf	2	csubj	_	Proba=IMP-4
 
 # sent_id = imp-04b
 # text = aratoris interest
-# regles = IMP-4
+# regles = IMP-4, LV-1
 # note = personne au génitif : obl:arg
 1	aratoris	arator	NOUN	_	Case=Gen	2	obl:arg	_	Proba=IMP-4
-2	interest	intersum	VERB	_	_	0	root	_	_
+2	interest	interest	VERB	_	_	0	root	_	Proba=LV-1:L
 
 # sent_id = imp-05
 # text = pugnatum est acriter
@@ -3775,6 +3776,15 @@
 2	quod	quod	SCONJ	_	_	3	mark	_	Proba=QQ-1:HDU
 3	uenisti	venio	VERB	_	_	1	ccomp	_	Proba=QQ-1
 
+# sent_id = qq-01c
+# text = quod scribis, gaudeo
+# regles = QQ-1
+# note = proposition en tête, mais exigée par gaudeo : ccomp (Pinkster I, § 4.3, § 4.11)
+1	quod	quod	SCONJ	_	_	2	mark	_	_
+2	scribis	scribo	VERB	_	_	4	ccomp	_	Proba=QQ-1
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	gaudeo	gaudeo	VERB	_	_	0	root	_	_
+
 # sent_id = qq-01b
 # text = scio quia filius uenit
 # regles = QQ-1
@@ -3834,20 +3844,23 @@
 # sent_id = qq-04a
 # text = laudo te quod uenisti
 # regles = QQ-4
-# note = quod causal : advcl
+# note = l'objet te remplit déjà la place : quod causal, advcl
 1	laudo	laudo	VERB	_	_	0	root	_	_
 2	te	tu	PRON	_	_	1	obj	_	_
 3	quod	quod	SCONJ	_	_	4	mark	_	_
 4	uenisti	venio	VERB	_	_	1	advcl	_	Proba=QQ-4
 
 # sent_id = qq-04b
-# text = quod scribis, gaudeo
+# text = quod scribis, mihi mens integra est
 # regles = QQ-4
-# note = quod de relation en tête de phrase : advcl du prédicat principal
+# note = quod de relation en tête de phrase : la principale est complète, advcl (d'après Cic. Att. 3.13.2, Pinkster I, § 10.78)
 1	quod	quod	SCONJ	_	_	2	mark	_	_
-2	scribis	scribo	VERB	_	_	4	advcl	_	Proba=QQ-4
+2	scribis	scribo	VERB	_	_	6	advcl	_	Proba=QQ-4
 3	,	,	PUNCT	_	_	2	punct	_	_
-4	gaudeo	gaudeo	VERB	_	_	0	root	_	_
+4	mihi	ego	PRON	_	Case=Dat	6	obl	_	_
+5	mens	mens	NOUN	_	_	6	nsubj	_	_
+6	integra	integer	ADJ	_	_	0	root	_	_
+7	est	sum	AUX	_	_	6	cop	_	_
 
 # sent_id = qq-05a
 # text = non dubito quin ueniat
@@ -4141,9 +4154,9 @@
 
 # sent_id = sup-02
 # text = legatos mittunt auxilium rogatum
-# regles = SUP-2, LS-6
+# regles = SUP-2, LS-6, OBQ-1
 # note = les compléments du supin dépendent de lui
-1	legatos	legatus	NOUN	_	_	2	nsubj	_	Proba=LS-6:UL
+1	legatos	legatus	NOUN	_	_	2	obj	_	Proba=LS-6:UL,OBQ-1
 2	mittunt	mitto	VERB	_	_	0	root	_	_
 3	auxilium	auxilium	NOUN	_	_	4	obj	_	Proba=SUP-2
 4	rogatum	rogo	VERB	_	VerbForm=Sup|Case=Acc	2	advcl	_	Proba=SUP-2
@@ -4802,11 +4815,11 @@
 
 # sent_id = lv-07
 # text = fundus uenit magno
-# regles = LV-7
+# regles = LV-7, OBQ-5
 # note = venit « il est vendu » ⇒ veneo
 1	fundus	fundus	NOUN	_	_	2	nsubj	_	_
 2	uenit	veneo	VERB	_	_	0	root	_	Proba=LV-7:L
-3	magno	magnus	ADJ	_	_	2	obl	_	_
+3	magno	magnus	ADJ	_	Case=Abl	2	obl	_	Proba=OBQ-5
 
 # sent_id = lv-07b
 # text = auis uolat
@@ -6686,7 +6699,7 @@
 # sent_id = us-06b
 # text = multo melior
 # regles = US-6, CMP-6
-# note = ablatif de mesure de la différence auprès d'un comparatif (Pinkster I, § 10.67)
+# note = ablatif de mesure de la différence auprès d'un comparatif (Pinkster I, § 10.61)
 1	multo	multus	DET	_	Case=Abl	2	obl	_	Usus=Mens|Proba=US-6:M
 2	melior	bonus	ADJ	_	Degree=Cmp	0	root	_	_
 

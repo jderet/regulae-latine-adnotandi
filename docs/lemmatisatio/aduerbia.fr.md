@@ -12,17 +12,16 @@
     | Forme `ADV` | Lemme | Forme `ADV` | Lemme |
     |---|---|---|---|
     | *tantum* | *tantum* | *quantum* | *quantum* |
-    | *multum* | *multum* | *multo* | *multo* |
-    | *paulum* | *paulum* | *paulo* | *paulo* |
+    | *multum* | *multum* | *paulum* | *paulum* |
     | *primum* | *primum* | *primo* | *primo* |
     | *postremo* | *postremo* | *modo* | *modo* |
-    | *una* | *una* | *quanto*, *tanto* | *quanto*, *tanto* |
+    | *una* | *una* | *aliquantum* | *aliquantum* |
     | *verum*, *vero* | *verum*, *vero* | *facile* | *facile* |
     | *recens* | *recens* 2 (adverbe) | *forte* | *forte* |
     | *sponte* | *sponte* | *gratis* | *gratis* |
     | *domi*, *domum*, *domo* | *domus* (nom, `NOUN`, [LT-1](../phaenomena/loca-tempora.md#regle)) | *ruri*, *rus* | *rus* |
 
-    Si le mot n'est pas `ADV` mais le nom ou l'adjectif lui-même (*tantum argenti* : `DET`), il prend le lemme de l'adjectif (*tantus*).
+    Si le mot n'est pas `ADV` mais le nom ou l'adjectif lui-même (*tantum argenti* : `DET`), il prend le lemme de l'adjectif (*tantus*). C'est toujours le cas de l'ablatif de mesure *multo*, *paulo*, *tanto*, *quanto* (*multo maior*, *paulo ante* : lemmes *multus*, *paulus*, *tantus*, *quantus* ; [CMP-6](../phaenomena/comparatio.md#regle)), malgré les entrées d'adverbe du Vocabularium.
 
     **LA-4. Degrés des adverbes.** Le comparatif et le superlatif d'un adverbe ont le lemme de l'adverbe au positif ([LEM-4](../phaenomena/lemmata.md#regle)). Pinkster (1972, p. 70) rattache plutôt *prudentissime* au superlatif *prudentissimus*. La norme suit UD, qui fait du degré une flexion (`Degree`), comme pour l'adjectif (voir [LD-2](subordinata.md#4-regles)). Liste fermée :
 

@@ -33,14 +33,14 @@ piget pigeo VERB 0 root @LV-1:L
 § imp-04a IMP-4
 # note = interest + possessif à l'ablatif féminin : obl:arg, DET
 mea meus DET 2 obl:arg Case=Abl @IMP-4:HDU
-interest intersum VERB 0 root
+interest interest VERB 0 root @LV-1:L
 te tu PRON 4 nsubj
 uenire venio VERB 2 csubj VerbForm=Inf @IMP-4
 
 § imp-04b IMP-4
 # note = personne au génitif : obl:arg
 aratoris arator NOUN 2 obl:arg Case=Gen @IMP-4
-interest intersum VERB 0 root
+interest interest VERB 0 root @LV-1:L
 
 § imp-05 IMP-5
 # note = passif impersonnel : le participe tête, aux:pass, pas de sujet
@@ -92,6 +92,13 @@ gaudeo gaudeo VERB 0 root @LV-1:L
 quod quod SCONJ 3 mark @QQ-1:HDU
 uenisti venio VERB 1 ccomp @QQ-1
 
+§ qq-01c QQ-1
+# note = proposition en tête, mais exigée par gaudeo : ccomp (Pinkster I, § 4.3, § 4.11)
+quod quod SCONJ 2 mark
+scribis scribo VERB 4 ccomp @QQ-1
+, , PUNCT 2 punct
+gaudeo gaudeo VERB 0 root
+
 § qq-01b QQ-1
 # note = latin tardif : scio quia, ccomp
 scio scio VERB 0 root
@@ -137,18 +144,21 @@ te tu PRON 5 nsubj @ACI-1
 errare erro VERB 1 acl VerbForm=Inf @QQ-3
 
 § qq-04a QQ-4
-# note = quod causal : advcl
+# note = l'objet te remplit déjà la place : quod causal, advcl
 laudo laudo VERB 0 root
 te tu PRON 1 obj
 quod quod SCONJ 4 mark
 uenisti venio VERB 1 advcl @QQ-4
 
 § qq-04b QQ-4
-# note = quod de relation en tête de phrase : advcl du prédicat principal
+# note = quod de relation en tête de phrase : la principale est complète, advcl (d'après Cic. Att. 3.13.2, Pinkster I, § 10.78)
 quod quod SCONJ 2 mark
-scribis scribo VERB 4 advcl @QQ-4
+scribis scribo VERB 6 advcl @QQ-4
 , , PUNCT 2 punct
-gaudeo gaudeo VERB 0 root
+mihi ego PRON 6 obl Case=Dat
+mens mens NOUN 6 nsubj
+integra integer ADJ 0 root
+est sum AUX 6 cop
 
 § qq-05a QQ-5
 # note = quin après un verbe nié de doute : ccomp
@@ -380,7 +390,7 @@ uenit venio VERB 0 root
 
 § sup-02 SUP-2
 # note = les compléments du supin dépendent de lui
-legatos legatus NOUN 2 nsubj @LS-6:UL
+legatos legatus NOUN 2 obj @LS-6:UL @OBQ-1:HD
 mittunt mitto VERB 0 root
 auxilium auxilium NOUN 4 obj @SUP-2
 rogatum rogo VERB 2 advcl VerbForm=Sup|Case=Acc @SUP-2

@@ -241,7 +241,7 @@ uidi video VERB 0 root
 
 § par-05b PAR-5
 # note = scilicet : ADV advmod de la reformulation
-Romam Roma PROPN 5 obl:lmod
+Romam Roma PROPN 5 obj @LT-7
 , , PUNCT 4 punct
 scilicet scilicet ADV 4 advmod @PAR-5:HDU @SEG-4:SL
 urbem urbs NOUN 1 appos @PAR-5
@@ -372,7 +372,7 @@ ualere valeo VERB 6 obl VerbForm=Inf @PRE-7
 et et CCONJ 4 cc
 aegrotare aegroto VERB 2 conj VerbForm=Inf
 multum multum ADV 6 advmod
-interest intersum VERB 0 root
+interest interest VERB 0 root
 
 § pre-07b PRE-7 CIR-5
 # note = ante quam écrit en deux mots : subordonnant composé

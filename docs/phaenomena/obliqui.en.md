@@ -17,7 +17,7 @@
 
     **OBQ-4.** The complement that a two-place adjective requires is also `obl:arg`: *dignus*, *plenus*, *cupidus*, *similis*, *carus*, *aptus*, *memor*, *peritus*. The genitive of quantity (*satis pecuniae*) is `nmod`.
 
-    **OBQ-5.** Price and value (*magni aestimo*, *uendo decem denariis*) are `obl:arg` of verbs of valuing, costing and buying.
+    **OBQ-5.** The price or value is `obl:arg` of verbs meaning to cost, to be worth or to value (*magni aestimo*, *magno constat*, *minimo ualet*): the verb requires it. It is `obl` of verbs of buying, selling and hiring (*emo*, *uendo*, *ueneo*, *loco*, *conduco*: *uendo decem denariis*, *magno emit*), which are complete in meaning without it.
 
     **OBQ-6.** A prepositional phrase required by the verb is `obl:arg`, by the same test as OBQ-1. This covers the associative *cum* of verbs that need two participants (*coire cum*, *coniurare cum*, *communicare aliquid cum aliquo*), the *ab* of verbs of difference (*differre ab*, *dissentire ab*, *abhorrere ab*), and the other constructions that Lewis & Short or Latin-VALLEX give the verb (*pertinere ad*, *temperare a*). It also holds for a required figurative place (*pertinere ad*). A literal place, even when required, stays `obl:lmod` ([LT-5](loca-tempora.md#rule)).
 
@@ -39,6 +39,7 @@ Otherwise the complement is `obl`. A doubt between `obl:arg` and `obl` is settle
 - The subtype `obl:arg` is used by CIRCSE, PROIEL, ITTB and UDante.
 - Perseus uses `obj` for ablatives and genitives. This is a leftover of the LDT's `OBJ` relation, which did not distinguish cases, and the standard does not follow it.
 - Prepositional phrases are arguments for him just as cases are: associative *cum* (§ 4.38, table 4.8; with three places, § 4.69: *cum periculis nostris sua communicare*), the *ab* of verbs of difference (§ 4.39: *ab hac consuetudine differunt*), and other prepositions (§ 4.40, § 4.68–4.70); hence OBQ-6. He calls the accusatives of *turbas turbare* or *fraudem frausus sit* cognate objects (§ 4.21), and describes the transitive use of one-place verbs (§ 4.10: *fleo* + accusative); hence OBQ-7.
+- Price is for him an argument of verbs of costing, being worth and valuing (§ 4.32, § 4.65), but a satellite of verbs of buying, selling and hiring (§ 10.56: *emi uirginem triginta minis*); hence OBQ-5.
 
 **Compared with adnotationes-latinae.** The rule is the same (decision 21). It already gives `obl:arg` to prepositional arguments (*pertineo ad*), as OBQ-6 does. There is one **validated departure** (11 December 2026): complements of adjectives, which the norm left as `obl` or `nmod`, are `obl:arg` here (OBQ-4).
 

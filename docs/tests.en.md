@@ -17,7 +17,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Coordination with *-que*](#coordination-with-que) | 10 | 27 | 49 |
 | [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
 | [Verb ellipsis](#verb-ellipsis) | 5 | 13 | 24 |
-| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 7 | 22 | 22 |
+| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 7 | 24 | 24 |
 | [Participles](#participles) | 5 | 11 | 16 |
 | [Relative clauses](#relative-clauses) | 5 | 17 | 25 |
 | [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 4 | 14 | 19 |
@@ -27,7 +27,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Agent complement](#agent-complement) | 5 | 13 | 15 |
 | [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 20 | 33 |
 | [Object complement](#object-complement) | 7 | 16 | 25 |
-| [Place and time](#place-and-time) | 7 | 31 | 34 |
+| [Place and time](#place-and-time) | 7 | 32 | 35 |
 | [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 19 | 22 |
 | [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 35 | 51 |
 | [Reported speech](#reported-speech) | 7 | 17 | 24 |
@@ -42,7 +42,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 23 | 30 |
 | [The double accusative](#the-double-accusative) | 9 | 16 | 26 |
-| [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 15 | 21 |
+| [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 16 | 22 |
 | [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 19 | 42 |
 | [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 29 | 41 |
 | [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 18 | 32 |
@@ -53,7 +53,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Wishes, injunctions and the middle voice](#wishes-injunctions-and-the-middle-voice) | 7 | 16 | 20 |
 | [Word order, hyperbaton and tmesis](#word-order-hyperbaton-and-tmesis) | 6 | 12 | 15 |
 | [Lemmatisation · Adjectifs et participes](#lemmatisation-adjectifs-et-participes) | 8 | 18 | 20 |
-| [Lemmatisation · Adverbes](#lemmatisation-adverbes) | 7 | 22 | 26 |
+| [Lemmatisation · Adverbes](#lemmatisation-adverbes) | 7 | 21 | 25 |
 | [Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif](#lemmatisation-hors-lexique-mots-etrangers-abreviations-latin-tardif) | 8 | 17 | 19 |
 | [Lemmatisation · Graphie](#lemmatisation-graphie) | 10 | 28 | 35 |
 | [Lemmatisation · Homonymes](#lemmatisation-homonymes) | 6 | 13 | 13 |
@@ -65,10 +65,10 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 20 | 27 |
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
-| [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 30 | 33 |
-| **Total** | **395** | **800** | **1560** |
+| [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
+| **Total** | **395** | **801** | **1565** |
 
-Sentences count the 795 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 796 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -1063,6 +1063,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `obq-01e` *librum legit*
     - *librum* : head *legit*, `obj`
     - *seul l'objet à l'accusatif est obj*
+- `sup-02` *legatos mittunt auxilium rogatum*
+    - *legatos* : head *mittunt*, `obj`
+    - *les compléments du supin dépendent de lui*
 - `gen-05c` *hasta utitur*
     - *hasta* : head *utitur*, `obl:arg`
     - *utor régit l'ablatif : argument obl:arg*
@@ -1115,13 +1118,17 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### OBQ-5
 
-[OBQ-5](phaenomena/obliqui.md#rule): Price and value (*magni aestimo*, *uendo decem denariis*) are `obl:arg` of verbs of valuing, costing and buying.
+[OBQ-5](phaenomena/obliqui.md#rule): The price or value is `obl:arg` of verbs meaning to cost, to be worth or to value (*magni aestimo*, *magno constat*, *minimo ualet*): the verb requires it.
 
 - `obq-05a` *magni aestimo*
     - *magni* : head *aestimo*, `obl:arg`
-    - *prix et valeur : obl:arg*
+    - *valeur avec un verbe d'estimation : obl:arg*
 - `obq-05b` *uendo decem denariis*
-    - *denariis* : head *uendo*, `obl:arg`
+    - *denariis* : head *uendo*, `obl`
+    - *prix avec un verbe de vente : satellite, obl (Pinkster I, § 10.56)*
+- `lv-07` *fundus uenit magno*
+    - *magno* : head *uenit*, `obl`
+    - *venit « il est vendu » ⇒ veneo*
 
 #### OBQ-6
 
@@ -1728,11 +1735,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 [CMP-6](phaenomena/comparatio.md#rule): The measure of difference (*multo maior*, *paulo ante*, *eo magis*) is `obl` of the comparative, not `obl:cmp`.
 
 - `cmp-06a` *multo maior est*
-    - *multo* : head *maior*, `obl`
+    - *multo* : head *maior*, `obl`, `DET`, lemma *multus*
     - *mesure de la différence : obl du comparatif, non obl:cmp*
 - `cmp-06b` *paulo ante uenit*
-    - *paulo* : head *ante*, `obl`
-    - *paulo ante : ante adverbe de temps, paulo obl de ante*
+    - *paulo* : head *ante*, `obl`, `ADJ`, lemma *paulus*
+    - *paulo ante : ante adverbe de temps, paulo (paulus, et non l'adverbe) obl de ante*
 
 #### CMP-7
 
@@ -1974,6 +1981,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [LT-7](phaenomena/loca-tempora.md#rule): A compound verb of motion whose preverb governs the accusative of the place without a preposition (*adeo*, *aggredior*, *circumeo*, *exeo*, *ineo*, *ingredior*, *obeo*, *praetereo*, *subeo*, *transeo*, *transgredior*) takes that accusative as its object, `obj`: *domum adire*, *flumen transire*, *limen exire*.
 
+- `par-05b` *Romam, scilicet urbem petiit*
+    - *Romam* : head *petiit*, `obj`
+    - *scilicet : ADV advmod de la reformulation*
 - `lt-07a` *flumen transierunt*
     - *flumen* : head *transierunt*, `obj`
     - *composé de mouvement + accusatif du lieu : obj (Pinkster I, § 4.22)*
@@ -2070,7 +2080,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *génitif de prix : fixé par la forme (Pinkster I, § 4.65, § 10.59)*
 - `us-06b` *multo melior*
     - *multo* : MISC `Usus=Mens`
-    - *ablatif de mesure de la différence auprès d'un comparatif (Pinkster I, § 10.67)*
+    - *ablatif de mesure de la différence auprès d'un comparatif (Pinkster I, § 10.61)*
 - `us-06c` *misereor tui*
     - *tui* : MISC `Usus=Caus`
     - *génitif d'un verbe d'émotion : cause (Pinkster I, § 4.35)*
@@ -3005,7 +3015,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 - `cmp-06b` *paulo ante uenit*
     - *ante* : head *uenit*, `advmod:tmod`, `ADV`
-    - *paulo ante : ante adverbe de temps, paulo obl de ante*
+    - *paulo ante : ante adverbe de temps, paulo (paulus, et non l'adverbe) obl de ante*
 - `pre-04a` *ante lucem surrexit*
     - *ante* : head *lucem*, `case`, `ADP`
     - *ante qui régit un cas : ADP case*
@@ -3386,7 +3396,8 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 [NUM-7](phaenomena/numeri.md#rule): A number inside a measure keeps its own rule, and the measure takes the relation given by the relevant page:
 
 - `obq-05b` *uendo decem denariis*
-    - *denariis* : head *uendo*, `obl:arg`
+    - *denariis* : head *uendo*, `obl`
+    - *prix avec un verbe de vente : satellite, obl (Pinkster I, § 10.56)*
 - `num-02a` *duo milia passuum abest*
     - *milia* : head *abest*, `obl`
     - *milia : NUM tête, le multiplicateur nummod, la chose comptée nmod*
@@ -3723,6 +3734,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *quod* : head *uenisti*, `mark`, `SCONJ`
     - *uenisti* : head *gaudeo*, `ccomp`
     - *quod après un verbe de sentiment : ccomp, quod SCONJ mark*
+- `qq-01c` *quod scribis, gaudeo*
+    - *scribis* : head *gaudeo*, `ccomp`
+    - *proposition en tête, mais exigée par gaudeo : ccomp (Pinkster I, § 4.3, § 4.11)*
 - `qq-01b` *scio quia filius uenit*
     - *quia* : head *uenit*, `mark`, `SCONJ`
     - *uenit* : head *scio*, `ccomp`
@@ -3764,10 +3778,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 - `qq-04a` *laudo te quod uenisti*
     - *uenisti* : head *laudo*, `advcl`
-    - *quod causal : advcl*
-- `qq-04b` *quod scribis, gaudeo*
-    - *scribis* : head *gaudeo*, `advcl`
-    - *quod de relation en tête de phrase : advcl du prédicat principal*
+    - *l'objet te remplit déjà la place : quod causal, advcl*
+- `qq-04b` *quod scribis, mihi mens integra est*
+    - *scribis* : head *integra*, `advcl`
+    - *quod de relation en tête de phrase : la principale est complète, advcl (d'après Cic. Att. 3.13.2, Pinkster I, § 10.78)*
 
 #### QQ-5
 
@@ -4871,9 +4885,6 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [LA-3](lemmatisatio/aduerbia.md#regles): Cas figés pris comme adverbes
 
-- `cmp-06b` *paulo ante uenit*
-    - *paulo* : lemma *paulo*
-    - *paulo ante : ante adverbe de temps, paulo obl de ante*
 - `fix-03c` *una cum amicis uenit*
     - *una* : lemma *una*
     - *una cum : una ADV advmod du nom régi par cum*
@@ -6116,6 +6127,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `imp-03b` *hoc me piget*
     - *piget* : lemma *pigeo*
     - *cause pronom neutre : nsubj*
+- `imp-04a` *mea interest te uenire*
+    - *interest* : lemma *interest*
+    - *interest + possessif à l'ablatif féminin : obl:arg, DET*
+- `imp-04b` *aratoris interest*
+    - *interest* : lemma *interest*
+    - *personne au génitif : obl:arg*
 - `imp-06` *pluit*
     - *pluit* : lemma *pluo*
     - *verbe météorologique : pas de sujet, pas d'expl*
@@ -6343,6 +6360,10 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `ex-09b` *et et Marcus uenit* | 1 *et* | rel reparandum → obj | CO-2 |  |
 | `det-01j` *ambo consules uenerunt* | 1 *ambo* | upos DET → ADJ | DET-1 | ✓ |
 | `det-01k` *alterutram partem elige* | 1 *alterutram* | upos DET → ADJ | DET-1 | ✓ |
+| `cmp-06a` *multo maior est* | 1 *multo* | lemme multus → multo, upos DET → ADV | CMP-6 | ✓ |
+| `cmp-06b` *paulo ante uenit* | 1 *paulo* | lemme paulus → paulo, upos ADJ → ADV | CMP-6 | ✓ |
+| `obq-05b` *uendo decem denariis* | 3 *denariis* | rel obl → obl:arg | OBQ-5 | ✓ |
+| `par-05b` *Romam, scilicet urbem petiit* | 1 *Romam* | rel obj → obl:lmod | LT-7 | ✓ |
 | `us-02b` *gladio hostem occidit* | 1 *gladio* | misc Usus=Instr → Usus=Gladius | US-2 |  |
 | `us-02b` *gladio hostem occidit* | 2 *hostem* | misc _ → Usus=Instr | US-3 |  |
 | `us-02a` *huc uenit* | 1 *huc* | misc Usus=Dir → Usus=Temp | US-4 |  |

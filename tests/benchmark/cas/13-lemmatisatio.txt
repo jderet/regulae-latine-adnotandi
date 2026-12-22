@@ -219,7 +219,7 @@ est sum AUX 1 aux:pass
 # note = venit « il est vendu » ⇒ veneo
 fundus fundus NOUN 2 nsubj
 uenit veneo VERB 0 root @LV-7:L
-magno magnus ADJ 2 obl
+magno magnus ADJ 2 obl Case=Abl @OBQ-5
 
 § lv-07b LV-7
 # note = volare ⇒ volo 2 (même LEMMA volo)

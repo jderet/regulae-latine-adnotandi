@@ -82,13 +82,13 @@ tu tu PRON 1 obl:cmp @CMP-5 @CMP-2
 
 § cmp-06a CMP-6
 # note = mesure de la différence : obl du comparatif, non obl:cmp
-multo multus DET 2 obl Case=Abl @CMP-6
+multo multus DET 2 obl Case=Abl @CMP-6:HDUL
 maior magnus ADJ 0 root Degree=Cmp
 est sum AUX 2 cop
 
 § cmp-06b CMP-6 PRE-4
-# note = paulo ante : ante adverbe de temps, paulo obl de ante
-paulo paulo ADV 2 obl @CMP-6 @LA-3:L
+# note = paulo ante : ante adverbe de temps, paulo (paulus, et non l'adverbe) obl de ante
+paulo paulus ADJ 2 obl Case=Abl @CMP-6:HDUL
 ante ante ADV 3 advmod:tmod @PRE-4:HDU
 uenit venio VERB 0 root
 

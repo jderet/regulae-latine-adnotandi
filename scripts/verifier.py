@@ -86,6 +86,11 @@ USUS_PRET = {"magnus", "paruus", "tantus", "quantus", "multus", "plurimus", "nih
              "as", "hilum", "naucum", "teruncius"}
 USUS_MENS = {"multus", "paulus", "tantus", "quantus", "aliquantus", "nihilum", "nihil"}
 USUS_MENS_ADV = {"multo", "paulo", "tanto", "quanto", "aliquanto", "nihilo"}
+# CMP-6 : ablatif de mesure, forme : (lemme, catégorie)
+MESURE = {"multo": ("multus", "DET"), "tanto": ("tantus", "DET"), "quanto": ("quantus", "DET"),
+          "paulo": ("paulus", "ADJ"), "aliquanto": ("aliquantus", "ADJ"), "nimio": ("nimius", "ADJ"),
+          "nihilo": ("nihilum", "NOUN")}
+ACHAT = {"emo", "uendo", "ueneo", "loco", "conduco"}      # OBQ-5 : le prix y est un satellite
 USUS_EMOTION = {"misereor", "miseret", "miseresco", "piget", "pudet", "paenitet", "taedet"}
 USUS_JUDICIAIRE = {"accuso", "arguo", "insimulo", "damno", "condemno", "absoluo", "postulo", "coarguo", "conuinco",
                    "multo"}
@@ -219,6 +224,12 @@ def phrases(chemin):
         yield meta, mots
 
 
+def mesure(m, h):
+    """CMP-6 : multo, paulo, tanto… auprès d'un comparatif, ou de ante et post adverbes."""
+    return bool(h) and u_i(m["forme"]) in MESURE and m["rel"].split(":")[0] in ("obl", "advmod") \
+        and (h["feats"].get("Degree") == "Cmp" or (u_i(h["lemme"]) in ("ante", "post") and h["upos"] == "ADV"))
+
+
 def verifier(mots):
     """Renvoie la liste (règle, id du mot, message) des écarts de la phrase."""
     E = []
@@ -240,6 +251,13 @@ def verifier(mots):
             for e in enfants[m["id"]]:
                 if e["rel"] not in DEP_FEUILLES:
                     E.append(("mots-outils", e["id"], f"dépend d'un {r} en {e['rel']}"))
+        if mesure(m, h) and (up == "ADV" or r not in ("obl", "conj")):
+            E.append(("CMP-6", m["id"], f"mesure {forme} {up} {r}"))
+        sans_prep = not any(e["rel"] == "case" for e in enfants[m["id"]])
+        if r == "obl:arg" and h and u_i(h["lemme"]) in ACHAT and m["feats"].get("Case") in ("Abl", "Gen") and sans_prep:
+            E.append(("OBQ-5", m["id"], f"prix {r} de {h['lemme']}"))
+        if r == "obl:lmod" and h and u_i(h["lemme"]) == "peto" and m["feats"].get("Case", "Acc") == "Acc" and sans_prep:
+            E.append(("LT-7", m["id"], f"{forme} {r} de peto"))
         if (up == "PUNCT") != (r == "punct"):
             E.append(("EX-6", m["id"], f"{up} {r}"))
         if r == "dep" and up != "X":
