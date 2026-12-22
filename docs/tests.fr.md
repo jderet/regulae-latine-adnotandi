@@ -11,11 +11,11 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Copule : *sum*](#copule-sum) | 4 | 29 | 51 |
 | [Ablatif absolu](#ablatif-absolu) | 5 | 13 | 25 |
 | [Proposition infinitive](#proposition-infinitive) | 5 | 19 | 33 |
-| [Gérondif et adjectif verbal](#gerondif-et-adjectif-verbal) | 5 | 11 | 26 |
+| [Gérondif et adjectif verbal](#gerondif-et-adjectif-verbal) | 6 | 15 | 33 |
 | [Coordination par *-que*](#coordination-par-que) | 10 | 27 | 49 |
 | [Proposition sans verbe](#proposition-sans-verbe) | 3 | 8 | 13 |
 | [Ellipse du verbe](#ellipse-du-verbe) | 5 | 13 | 24 |
-| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 7 | 25 | 25 |
+| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 7 | 26 | 26 |
 | [Participe](#participe) | 5 | 11 | 16 |
 | [Proposition relative](#proposition-relative) | 5 | 20 | 31 |
 | [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 4 | 14 | 19 |
@@ -60,13 +60,13 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Principes et procédure](#lemmatisation-principes-et-procedure) | 9 | 21 | 22 |
 | [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 20 | 23 |
 | [Lemmatisation · Noms propres](#lemmatisation-noms-propres) | 7 | 15 | 21 |
-| [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 20 | 27 |
+| [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 21 | 28 |
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **395** | **815** | **1588** |
+| **Total** | **396** | **819** | **1597** |
 
-Les phrases comptent les 810 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 814 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -679,6 +679,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *legibus* : tête *scribundis*, `nsubj:pass`
     - *scribundis* : tête *decemuiri*, `acl`
     - *datif : l'adjectif verbal est tête*
+- `ger-04d` *agris colendis praeest*
+    - *agris* : tête *colendis*, `nsubj:pass`
+    - *argument au datif : xcomp, mais le nom reste le sujet de l'adjectif verbal (Cic. Dom. 20 ; II, § 15.141)*
 
 #### GER-3
 
@@ -723,6 +726,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `gen-01a` *auxilii petendi causa uenerunt*
     - *petendi* : tête *causa*, `acl`
     - *règle de la construction contre règle générale : GER-4 (acl de causa) l'emporte sur le nmod de PRE-3*
+- `ger-04d` *agris colendis praeest*
+    - *colendis* : tête *praeest*, `xcomp`
+    - *argument au datif : xcomp, mais le nom reste le sujet de l'adjectif verbal (Cic. Dom. 20 ; II, § 15.141)*
 
 #### GER-5
 
@@ -737,6 +743,22 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *eundum* : racine, `VERB`
     - *est* : tête *eundum*, `aux:pass`
     - *périphrase obligative impersonnelle : l'adjectif verbal tête, sum aux:pass, pas de sujet*
+
+#### GER-6
+
+[GER-6](phaenomena/gerundium-gerundivum.md#regle) : Dans deux emplois, l'adjectif verbal accordé n'est pas la tête du groupe : le nom garde sa relation dans la phrase.
+
+- `ger-06a` *libros legendos misit*
+    - *libros* : tête *misit*, `obj`
+    - *legendos* : tête *misit*, `advcl:pred`
+    - *adjectif verbal prédicatif : advcl:pred du verbe, le nom reste obj (II, § 21.9)*
+- `ger-06b` *uirum laudandum uidi*
+    - *uirum* : tête *uidi*, `obj`
+    - *laudandum* : tête *uirum*, `acl`
+    - *adjectif verbal épithète, au sens de « digne de » : acl du nom (I, § 11.44)*
+- `ger-06c` *res publica mihi traditur sustinenda*
+    - *sustinenda* : tête *traditur*, `advcl:pred`
+    - *au passif, l'adjectif verbal prédicatif s'accorde avec le sujet (Cic. Mur. 3 ; II, § 21.9)*
 
 ### Coordination par *-que*
 
@@ -1081,6 +1103,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `obq-02b` *litteras amico misit*
     - *amico* : tête *misit*, `obl:arg`
     - *datif du destinataire de mitto : obl:arg, jamais iobj*
+- `ger-06c` *res publica mihi traditur sustinenda*
+    - *mihi* : tête *traditur*, `obl:arg`
+    - *au passif, l'adjectif verbal prédicatif s'accorde avec le sujet (Cic. Mur. 3 ; II, § 21.9)*
 
 #### OBQ-3
 
@@ -5914,6 +5939,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *ius* : lemme *jus*, non découpé
     - *iurandum* : lemme *juro*, non découpé
     - *ius iurandum en deux mots : jus + juro*
+- `ger-06c` *res publica mihi traditur sustinenda*
+    - *publica* : lemme *publicus*, non découpé
+    - *au passif, l'adjectif verbal prédicatif s'accorde avec le sujet (Cic. Mur. 3 ; II, § 21.9)*
 
 #### SEG-8
 

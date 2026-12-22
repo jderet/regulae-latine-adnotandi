@@ -808,3 +808,7 @@ imp-06c	imbri lapidauit
 qq-05e	fieri non potest quin ueniat
 qq-05f	nihil praetermisi quin scribam
 int-03c	utrumne uirum malis?
+ger-04d	agris colendis praeest
+ger-06a	libros legendos misit
+ger-06b	uirum laudandum uidi
+ger-06c	res publica mihi traditur sustinenda

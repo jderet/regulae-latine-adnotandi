@@ -13,11 +13,11 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Copula: *sum*](#copula-sum) | 4 | 29 | 51 |
 | [Ablative absolute](#ablative-absolute) | 5 | 13 | 25 |
 | [Accusative and infinitive](#accusative-and-infinitive) | 5 | 19 | 33 |
-| [Gerund and gerundive](#gerund-and-gerundive) | 5 | 11 | 26 |
+| [Gerund and gerundive](#gerund-and-gerundive) | 6 | 15 | 33 |
 | [Coordination with *-que*](#coordination-with-que) | 10 | 27 | 49 |
 | [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
 | [Verb ellipsis](#verb-ellipsis) | 5 | 13 | 24 |
-| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 7 | 25 | 25 |
+| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 7 | 26 | 26 |
 | [Participles](#participles) | 5 | 11 | 16 |
 | [Relative clauses](#relative-clauses) | 5 | 20 | 31 |
 | [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 4 | 14 | 19 |
@@ -62,13 +62,13 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Principes et procédure](#lemmatisation-principes-et-procedure) | 9 | 21 | 22 |
 | [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 20 | 23 |
 | [Lemmatisation · Noms propres](#lemmatisation-noms-propres) | 7 | 15 | 21 |
-| [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 20 | 27 |
+| [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 21 | 28 |
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **395** | **815** | **1588** |
+| **Total** | **396** | **819** | **1597** |
 
-Sentences count the 810 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 814 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -681,6 +681,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *legibus* : head *scribundis*, `nsubj:pass`
     - *scribundis* : head *decemuiri*, `acl`
     - *datif : l'adjectif verbal est tête*
+- `ger-04d` *agris colendis praeest*
+    - *agris* : head *colendis*, `nsubj:pass`
+    - *argument au datif : xcomp, mais le nom reste le sujet de l'adjectif verbal (Cic. Dom. 20 ; II, § 15.141)*
 
 #### GER-3
 
@@ -725,6 +728,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `gen-01a` *auxilii petendi causa uenerunt*
     - *petendi* : head *causa*, `acl`
     - *règle de la construction contre règle générale : GER-4 (acl de causa) l'emporte sur le nmod de PRE-3*
+- `ger-04d` *agris colendis praeest*
+    - *colendis* : head *praeest*, `xcomp`
+    - *argument au datif : xcomp, mais le nom reste le sujet de l'adjectif verbal (Cic. Dom. 20 ; II, § 15.141)*
 
 #### GER-5
 
@@ -739,6 +745,22 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *eundum* : root, `VERB`
     - *est* : head *eundum*, `aux:pass`
     - *périphrase obligative impersonnelle : l'adjectif verbal tête, sum aux:pass, pas de sujet*
+
+#### GER-6
+
+[GER-6](phaenomena/gerundium-gerundivum.md#rule): In two uses the agreeing gerundive is not the head of the group: the noun keeps its relation in the sentence.
+
+- `ger-06a` *libros legendos misit*
+    - *libros* : head *misit*, `obj`
+    - *legendos* : head *misit*, `advcl:pred`
+    - *adjectif verbal prédicatif : advcl:pred du verbe, le nom reste obj (II, § 21.9)*
+- `ger-06b` *uirum laudandum uidi*
+    - *uirum* : head *uidi*, `obj`
+    - *laudandum* : head *uirum*, `acl`
+    - *adjectif verbal épithète, au sens de « digne de » : acl du nom (I, § 11.44)*
+- `ger-06c` *res publica mihi traditur sustinenda*
+    - *sustinenda* : head *traditur*, `advcl:pred`
+    - *au passif, l'adjectif verbal prédicatif s'accorde avec le sujet (Cic. Mur. 3 ; II, § 21.9)*
 
 ### Coordination with *-que*
 
@@ -1083,6 +1105,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `obq-02b` *litteras amico misit*
     - *amico* : head *misit*, `obl:arg`
     - *datif du destinataire de mitto : obl:arg, jamais iobj*
+- `ger-06c` *res publica mihi traditur sustinenda*
+    - *mihi* : head *traditur*, `obl:arg`
+    - *au passif, l'adjectif verbal prédicatif s'accorde avec le sujet (Cic. Mur. 3 ; II, § 21.9)*
 
 #### OBQ-3
 
@@ -5916,6 +5941,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *ius* : lemma *jus*, not split
     - *iurandum* : lemma *juro*, not split
     - *ius iurandum en deux mots : jus + juro*
+- `ger-06c` *res publica mihi traditur sustinenda*
+    - *publica* : lemma *publicus*, not split
+    - *au passif, l'adjectif verbal prédicatif s'accorde avec le sujet (Cic. Mur. 3 ; II, § 21.9)*
 
 #### SEG-8
 

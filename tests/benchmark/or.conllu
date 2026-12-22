@@ -6845,3 +6845,39 @@
 2	uirum	vir	NOUN	_	_	3	obj	_	_
 3	malis	malo	VERB	_	Mood=Sub	0	root	_	_
 4	?	?	PUNCT	_	_	3	punct	_	_
+
+# sent_id = ger-04d
+# text = agris colendis praeest
+# regles = GER-4, GER-2
+# note = argument au datif : xcomp, mais le nom reste le sujet de l'adjectif verbal (Cic. Dom. 20 ; II, § 15.141)
+1	agris	ager	NOUN	_	Case=Dat	2	nsubj:pass	_	Proba=GER-2
+2	colendis	colo	VERB	_	VerbForm=Gdv|Case=Dat	3	xcomp	_	Proba=GER-4
+3	praeest	praesum	VERB	_	_	0	root	_	_
+
+# sent_id = ger-06a
+# text = libros legendos misit
+# regles = GER-6, PRD-1
+# paire = ger-6
+# note = adjectif verbal prédicatif : advcl:pred du verbe, le nom reste obj (II, § 21.9)
+1	libros	liber	NOUN	_	_	3	obj	_	Proba=GER-6
+2	legendos	lego	VERB	_	VerbForm=Gdv|Case=Acc	3	advcl:pred	_	Proba=GER-6
+3	misit	mitto	VERB	_	_	0	root	_	_
+
+# sent_id = ger-06b
+# text = uirum laudandum uidi
+# regles = GER-6, PTC-1
+# paire = ger-6
+# note = adjectif verbal épithète, au sens de « digne de » : acl du nom (I, § 11.44)
+1	uirum	vir	NOUN	_	_	3	obj	_	Proba=GER-6
+2	laudandum	laudo	VERB	_	VerbForm=Gdv|Case=Acc	1	acl	_	Proba=GER-6
+3	uidi	video	VERB	_	_	0	root	_	_
+
+# sent_id = ger-06c
+# text = res publica mihi traditur sustinenda
+# regles = GER-6, OBQ-2, SEG-7
+# note = au passif, l'adjectif verbal prédicatif s'accorde avec le sujet (Cic. Mur. 3 ; II, § 21.9)
+1	res	res	NOUN	_	_	4	nsubj:pass	_	_
+2	publica	publicus	ADJ	_	_	1	amod	_	Proba=SEG-7:SL
+3	mihi	ego	PRON	_	_	4	obl:arg	_	Proba=OBQ-2
+4	traditur	trado	VERB	_	Voice=Pass	0	root	_	_
+5	sustinenda	sustineo	VERB	_	VerbForm=Gdv|Case=Nom	4	advcl:pred	_	Proba=GER-6

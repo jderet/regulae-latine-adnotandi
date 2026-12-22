@@ -74,3 +74,31 @@ utrumne utrumne PART 3 discourse @INT-3:HDU
 uirum vir NOUN 3 obj
 malis malo VERB 0 root Mood=Sub
 ? ? PUNCT 3 punct
+
+§ ger-04d GER-4 GER-2
+# note = argument au datif : xcomp, mais le nom reste le sujet de l'adjectif verbal (Cic. Dom. 20 ; II, § 15.141)
+agris ager NOUN 2 nsubj:pass Case=Dat @GER-2
+colendis colo VERB 3 xcomp VerbForm=Gdv|Case=Dat @GER-4
+praeest praesum VERB 0 root
+
+§ ger-06a GER-6 PRD-1
+# paire = ger-6
+# note = adjectif verbal prédicatif : advcl:pred du verbe, le nom reste obj (II, § 21.9)
+libros liber NOUN 3 obj @GER-6
+legendos lego VERB 3 advcl:pred VerbForm=Gdv|Case=Acc @GER-6
+misit mitto VERB 0 root
+
+§ ger-06b GER-6 PTC-1
+# paire = ger-6
+# note = adjectif verbal épithète, au sens de « digne de » : acl du nom (I, § 11.44)
+uirum vir NOUN 3 obj @GER-6
+laudandum laudo VERB 1 acl VerbForm=Gdv|Case=Acc @GER-6
+uidi video VERB 0 root
+
+§ ger-06c GER-6 OBQ-2
+# note = au passif, l'adjectif verbal prédicatif s'accorde avec le sujet (Cic. Mur. 3 ; II, § 21.9)
+res res NOUN 4 nsubj:pass
+publica publicus ADJ 1 amod @SEG-7:SL
+mihi ego PRON 4 obl:arg @OBQ-2
+traditur trado VERB 0 root Voice=Pass
+sustinenda sustineo VERB 4 advcl:pred VerbForm=Gdv|Case=Nom @GER-6

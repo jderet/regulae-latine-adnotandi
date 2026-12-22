@@ -102,10 +102,11 @@ Aucun écart ne reste en attente de validation.
 | Règle | Énoncé |
 |---|---|
 | [GER-1](phaenomena/gerundium-gerundivum.md#regle) | Gérondif et adjectif verbal sont `VERB`, sous le lemme du verbe. Le gérondif a `VerbForm=Ger`, l'adjectif verbal `VerbForm=Gdv`. |
-| [GER-2](phaenomena/gerundium-gerundivum.md#regle) | L'adjectif verbal accordé à un nom forme une proposition « dominante » dont il est la tête (*ad pacem petendam* : *petendam* tête). Le nom est son sujet en `nsubj:pass`. Il en va de même au génitif (*pacis petendae causa*) et au datif. Il en va autrement quand le groupe est l'argument d'un verbe (*curo pontem faciendum*) : le nom est alors l'objet du verbe (GER-4). Dans *ab urbe condita*, le participe parfait est traité de même ([PTC-3](phaenomena/participium.md#regle)). |
+| [GER-2](phaenomena/gerundium-gerundivum.md#regle) | L'adjectif verbal accordé à un nom forme une proposition « dominante » dont il est la tête (*ad pacem petendam* : *petendam* tête). Le nom est son sujet en `nsubj:pass`. Il en va de même au génitif (*pacis petendae causa*) et au datif. Il en va autrement quand le nom est lui-même l'objet du verbe (*curo pontem faciendum* : GER-4), et quand l'adjectif verbal est épithète ou prédicatif (*uir laudandus*, *libros legendos misit* : GER-6). Dans *ab urbe condita*, le participe parfait est traité de même ([PTC-3](phaenomena/participium.md#regle)). |
 | [GER-3](phaenomena/gerundium-gerundivum.md#regle) | Une préposition qui introduit un gérondif ou un adjectif verbal (*ad*, *in*, *de*, *ob*) est `mark` de la forme en *-nd-*. Le gérondif garde ses compléments verbaux (*ad pugnandum*, *cupiditas agros uastandi* : *agros* `obj`). |
 | [GER-4](phaenomena/gerundium-gerundivum.md#regle) | Relation du groupe dans la phrase : |
 | [GER-5](phaenomena/gerundium-gerundivum.md#regle) | Périphrase obligative (*delenda est Carthago*) : l'adjectif verbal est tête, *sum* est `aux:pass` ([COP-3](phaenomena/copula.md#regle)). Le datif d'agent est `obl:agent` ([AG-2](phaenomena/agens.md#regle)). |
+| [GER-6](phaenomena/gerundium-gerundivum.md#regle) | Dans deux emplois, l'adjectif verbal accordé n'est pas la tête du groupe : le nom garde sa relation dans la phrase. |
 
 ### [Coordination par *-que*](phaenomena/coordinatio.md#regle)
 

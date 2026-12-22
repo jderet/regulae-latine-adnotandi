@@ -7,7 +7,7 @@
 !!! abstract "Standard"
     **GER-1.** The gerund and the gerundive are `VERB`, with the verb's lemma. The gerund has `VerbForm=Ger`, the gerundive `VerbForm=Gdv`.
 
-    **GER-2.** A gerundive agreeing with a noun forms a "dominant" clause headed by the gerundive (*ad pacem petendam*: *petendam* is the head). The noun is its subject, `nsubj:pass`. The same holds in the genitive (*pacis petendae causa*) and in the dative. It is otherwise when the group is an argument of a verb (*curo pontem faciendum*): the noun is then the object of the verb (GER-4). *ab urbe condita* is treated alike for the participle ([PTC-3](participium.md#rule)).
+    **GER-2.** A gerundive agreeing with a noun forms a "dominant" clause headed by the gerundive (*ad pacem petendam*: *petendam* is the head). The noun is its subject, `nsubj:pass`. The same holds in the genitive (*pacis petendae causa*) and in the dative. It is otherwise when the noun is itself the object of the verb (*curo pontem faciendum*: GER-4), and when the gerundive is attributive or predicative (*uir laudandus*, *libros legendos misit*: GER-6). *ab urbe condita* is treated alike for the participle ([PTC-3](participium.md#rule)).
 
     **GER-3.** A preposition introducing a gerund or gerundive (*ad*, *in*, *de*, *ob*) is `mark` of the *-nd-* form. The gerund keeps its verbal dependents (*ad pugnandum*; *cupiditas agros uastandi*: *agros* `obj`).
 
@@ -16,15 +16,29 @@
     - adjunct of a verb (purpose, means): `advcl`;
     - complement of a noun (*ars dicendi*, *causa*): `acl`;
     - complement of an adjective (*cupidus uidendi*): `xcomp`;
-    - argument of a verb (*curo pontem faciendum*): `xcomp`, with the verb's object as `obj`.
+    - object of *curo*, *loco*, or *do* "give to be done" (*curo pontem faciendum*): `xcomp`, with the noun as `obj` of the verb;
+    - another argument of a verb, in the genitive, dative or ablative or with a preposition (*agris colendis praeest*, *studet armis componendis*): also `xcomp`, but the noun is not the verb's object: it stays `nsubj:pass` of the gerundive (GER-2);
+    - genitive predicate with *sum* (*quae res euertendae rei publicae solent esse*): the gerundive is the head, like any predicate ([COP-1](copula.md#rule)), and *rei publicae* is its `nsubj:pass`.
 
     **GER-5.** In the obligative periphrasis (*delenda est Carthago*), the gerundive is the head and *sum* is `aux:pass` ([COP-3](copula.md#rule)). The dative of agent is `obl:agent` ([AG-2](agens.md#rule)).
 
+    **GER-6.** In two uses the agreeing gerundive is not the head of the group: the noun keeps its relation in the sentence.
+
+    - Attribute, meaning "worthy of, that must be" (*facta miranda*, *uir laudandus*, *pudendis uulneribus*, *ius iurandum*): `acl` of the noun, like the attributive participle ([PTC-1](participium.md#rule)). It stays `VERB`, never `amod`.
+    - Predicative, with the object of a verb such as *do*, *trado*, *mitto*, *relinquo*, *accipio*, *suscipio*, *conduco*, *rogo*, *habeo* (*libros legendos misit*, *filium adoptandum dedit*, *agrum colendum habebat*), or with the subject in the passive (*res publica mihi traditur sustinenda*): `advcl:pred` of the verb, like any secondary predicate ([PRD-1](praedicatiuum.md#rule)).
+
 **Tests.** Gerund or gerundive? A neuter singular form with no agreeing noun is a gerund. A form agreeing with a noun is a gerundive.
+
+Attribute or dominant? If the gerundive can be replaced by an adjective in *-bilis* (*laudandus* → *laudabilis*), it is an attribute (GER-6). If it translates as an action noun (*ad pacem petendam* "for the seeking of peace"), it is dominant (GER-2).
+
+Object of *curo* or predicative? If the thing results from the action of the gerundive, or the verb means "have done" (*pontem faciendum curat*: the bridge does not exist yet), it is `xcomp` (GER-4). If the thing already exists and the verb gives, sends or receives it (*filium adoptandum dedit*), it is `advcl:pred` (GER-6).
 
 **Grounds.**
 
 - Pinkster (II, § 14.14; § 15.135–15.142) describes "dominant" gerundial and gerundival clauses. In these clauses the gerundive is the predicate and the noun its subject, like *ab urbe condita* for the participle (§ 15.132). He sets them apart from a noun phrase with an attribute.
+- In § 15.141 he gives the gerundival clause as a dative argument (*bello gerendo M. Catonem praefecisti*, Cic. *Dom.* 20) and as a genitive predicate (ex. i, Cic. *Ver.* 2.132). He limits its use as object to *curo*, *do* and *loco*, whose object is mostly the result of the action ("effected"), and contrasts it with the secondary predicate, whose object exists beforehand ("affected").
+- That secondary predicate is described in § 21.9: *do*, *mitto*, *rogo*, *suscipio*, and *habeo* (*agrum colendum habebat*, Ter. *Ph.* 364–365). It agrees with the object, or with the subject in the passive (Cic. *Mur.* 3). A secondary predicate depends on the verb (PRD-1), hence `advcl:pred`.
+- The attributive use is described in I, § 11.44: the gerundive almost always comes from a verb of evaluation (*contemnendus*, *laudandus*, *mirandus*, but not *aedificandus*) and means the same as an adjective in *-bilis*. The set phrase *ius iurandum* follows the same analysis.
 - He lists *laudandus sum* among the auxiliary uses of *sum* (I, § 4.93).
 - UD attaches a word that introduces a clause as `mark`, even when it is a preposition.
 - The `Ger` / `Gdv` distinction is that of both native formats, CIRCSE and PROIEL.

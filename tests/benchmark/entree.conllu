@@ -5199,3 +5199,29 @@
 2	uirum	_	_	_	_	_	_	_	_
 3	malis	_	_	_	_	_	_	_	_
 4	?	_	_	_	_	_	_	_	_
+
+# sent_id = ger-04d
+# text = agris colendis praeest
+1	agris	_	_	_	_	_	_	_	_
+2	colendis	_	_	_	_	_	_	_	_
+3	praeest	_	_	_	_	_	_	_	_
+
+# sent_id = ger-06a
+# text = libros legendos misit
+1	libros	_	_	_	_	_	_	_	_
+2	legendos	_	_	_	_	_	_	_	_
+3	misit	_	_	_	_	_	_	_	_
+
+# sent_id = ger-06b
+# text = uirum laudandum uidi
+1	uirum	_	_	_	_	_	_	_	_
+2	laudandum	_	_	_	_	_	_	_	_
+3	uidi	_	_	_	_	_	_	_	_
+
+# sent_id = ger-06c
+# text = res publica mihi traditur sustinenda
+1	res	_	_	_	_	_	_	_	_
+2	publica	_	_	_	_	_	_	_	_
+3	mihi	_	_	_	_	_	_	_	_
+4	traditur	_	_	_	_	_	_	_	_
+5	sustinenda	_	_	_	_	_	_	_	_

@@ -2545,6 +2545,32 @@ def mots_listes():
             ("PAR-2", "ADV", "advmod", ital(liste_de_regle("particulae", "PAR-2").split(", et *uero*")[0]))]
 
 
+def lemmes_cites():
+    """Lemmes que les fiches de lemmatisation donnent après une flèche, contre la forme de citation qu'une autre règle
+    impose à la même forme : *seipsum* => *se* + *ipse* contredit LP-2, qui donne *sui* à *se*."""
+    import re
+    ital = lambda t: re.findall(r"\*([a-zA-Z]+)\*", t)
+    simples, decoupes = {}, []
+    for f in sorted((Path(__file__).resolve().parent.parent / "docs" / "lemmatisatio").glob("*.fr.md")):
+        if f.stem.split(".")[0] in ("status-quaestionis", "dissensus", "index", "lila"):
+            continue
+        regle = "?"
+        for l in f.read_text(encoding="utf-8").split("\n"):
+            m = re.match(r"\s*\*\*([A-Z]+-\d+)", l)
+            regle = m[1] if m else regle
+            m = re.match(r"\s*\| (\*.*?) \| (\*[a-z]+\*) *(\(.*?\))? *\|$", l)     # tables de LP-2 et de LI-2
+            if m and regle in ("LP-2", "LI-2"):
+                for x in ital(re.sub(r"\([^)]*\)", "", m[1])):
+                    simples.setdefault(verifier.u_i(x), {}).setdefault(verifier.u_i(ital(m[2])[0]), regle)
+            for m in re.finditer(r"\*([a-zA-Z]+)\*(?: \([^)]*\))? ⇒ (\*[a-zA-Z]+\*(?: \+ \*[a-zA-Z]+\*)+)", l):
+                decoupes.append((regle, m[1], ital(m[2])))
+    faux = [f"{r} : {forme} ⇒ … {x} …, mais {r2} donne à {x} le lemme {lem}"
+            for r, forme, xs in decoupes for x in xs for lem, r2 in simples.get(verifier.u_i(x), {}).items()
+            if lem != verifier.u_i(x)]
+    faux += [f"{x} : {' et '.join(f'{lem} ({r})' for lem, r in d.items())}" for x, d in simples.items() if len(d) > 1]
+    return faux, len(decoupes)
+
+
 def famille_listes(ancienne, n):
     total = famille("LISTES", listes_entree, lambda e: BoolVal(True), regles_listes(ancienne), dict(upos=ULS, rel=RLS),
                     listes_sortie, ["upos", "rel"], lambda v: str(v["config"]), n)
@@ -2556,6 +2582,7 @@ def famille_listes(ancienne, n):
             phrase = [mot_c(1, mot, mot, upos, 2, rel), mot_c(2, "homo", "homo", "NOUN", 0, "root")]
             if not any(i == 1 for r, i, _ in verifier.verifier(phrase) if r == regle):
                 muets.append(f"{regle} : {mot} {upos} {rel}")
+    total += rapport_liste("LISTES, lemmes cités après une flèche", lemmes_cites()[0], n)
     return total + rapport_liste("LISTES, mots d'une liste que verifier.py ne contrôle pas", muets, n)
 
 
@@ -3046,6 +3073,72 @@ def famille_mots(ancienne, n):
                    ["upos", "rel"], decrire_mots, n)
 
 
+# ============================================================================================ GDV
+# L'adjectif verbal accordé à un nom, d'après Pinkster (I, § 11.44 ; II, § 14.14, 15.141, 21.9). La sortie dit la
+# relation de l'adjectif verbal et si le nom est son sujet ou garde sa place dans la phrase.
+CtxV_N, CV_N = enum("CtxV_N", ["AD_PACEM_PETENDAM", "PACIS_PETENDAE_CAUSA", "CUPIDUS_VRBIS_VIDENDAE",
+                               "PONTEM_FACIENDVM_CVRAT", "AGRIS_COLENDIS_PRAEEST", "LIBROS_LEGENDOS_MISIT",
+                               "VIR_LAVDANDVS", "IVS_IVRANDVM", "EVERTENDAE_REI_PVBLICAE_EST"])
+RelV_N, RV_N = enum("RelV_N", ["advcl", "acl", "xcomp", "advcl_pred", "amod", "tete"])
+NomV_N, NV_N = enum("NomV_N", ["nsubj_pass", "obj_du_verbe", "sa_place"])
+# relation et place se décident ensemble : une seule sortie, le couple
+CoupleV_N, KV_N = enum("CoupleV_N", [f"{a}__{b}" for a in RV_N for b in NV_N])
+
+
+def gdv_entree():
+    return dict(ctx=Const("ctx_v", CtxV_N))
+
+
+def gdv_sortie(s=""):
+    return dict(analyse=Const("analyse_v" + s, CoupleV_N))
+
+
+def regles_gdv(ancienne):
+    def c(e, *cs):
+        return un(e["ctx"], CV_N, cs)
+
+    def rel(s, *rs):
+        return un(s["analyse"], KV_N, [f"{a}__{b}" for a in rs for b in NV_N])
+
+    def nom(s, *ns):
+        return un(s["analyse"], KV_N, [f"{a}__{b}" for a in RV_N for b in ns])
+
+    def r_ger2(e, s):      # « accordé à un nom » : tête, sauf argument d'un verbe ; depuis le 22 décembre, sauf GER-6
+        hors = ["PONTEM_FACIENDVM_CVRAT"] + (["AGRIS_COLENDIS_PRAEEST"] if ancienne
+                                             else ["LIBROS_LEGENDOS_MISIT", "VIR_LAVDANDVS", "IVS_IVRANDVM"])
+        return Implies(Not(c(e, *hors)), nom(s, "nsubj_pass"))
+
+    def r_ger4(e, s):
+        arg = c(e, "PONTEM_FACIENDVM_CVRAT", "AGRIS_COLENDIS_PRAEEST")
+        r = And(Implies(c(e, "AD_PACEM_PETENDAM"), rel(s, "advcl")), Implies(c(e, "PACIS_PETENDAE_CAUSA"), rel(s, "acl")),
+                Implies(Or(arg, c(e, "CUPIDUS_VRBIS_VIDENDAE")), rel(s, "xcomp")))
+        if ancienne:       # « argument d'un verbe : xcomp, avec l'objet du verbe en obj », quel que soit le cas
+            return And(r, Implies(arg, nom(s, "obj_du_verbe")))
+        return And(r, Implies(c(e, "PONTEM_FACIENDVM_CVRAT"), nom(s, "obj_du_verbe")))
+
+    def r_ger6(e, s):
+        return And(Implies(c(e, "VIR_LAVDANDVS", "IVS_IVRANDVM"), And(rel(s, "acl"), nom(s, "sa_place"))),
+                   Implies(c(e, "LIBROS_LEGENDOS_MISIT"), And(rel(s, "advcl_pred"), nom(s, "sa_place"))))
+
+    def r_obl(e, s):       # GEN-5, OBQ-1 : obj est à l'accusatif ; agris n'est pas l'objet de praeest
+        return Implies(c(e, "AGRIS_COLENDIS_PRAEEST"), Not(nom(s, "obj_du_verbe")))
+
+    def r_prd1(e, s):      # PRD-1 : le prédicat secondaire dépend du verbe en advcl:pred
+        return Implies(c(e, "LIBROS_LEGENDOS_MISIT"), rel(s, "advcl_pred"))
+
+    def r_ptc1(e, s):      # PTC-1, GER-1 : un VERB n'est jamais amod
+        return Not(rel(s, "amod"))
+
+    def r_fix3(e, s):      # FIX-3 : ius iurandum, amod ou nmod ; depuis le 22 décembre, acl
+        return Implies(c(e, "IVS_IVRANDVM"), rel(s, "amod") if ancienne else rel(s, "acl"))
+
+    def r_cop1(e, s):      # COP-1 : l'attribut est la tête
+        return Implies(c(e, "EVERTENDAE_REI_PVBLICAE_EST"), rel(s, "tete"))
+
+    return [("GER-2", r_ger2), ("GER-4", r_ger4), ("OBQ-1", r_obl), ("PRD-1", r_prd1), ("PTC-1", r_ptc1),
+            ("FIX-3", r_fix3), ("COP-1", r_cop1)] + ([] if ancienne else [("GER-6", r_ger6)])
+
+
 # familles du 22 décembre 2026 : nom, entrée, domaine, règles, sorties, clés non déterminées à signaler
 def famille_simple(nom, entree, domaine, regles, sorte, sortie, cle):
     def f(ancienne, n):
@@ -3059,6 +3152,7 @@ famille_rc = famille_simple("REL", rc_entree, rc_domaine, regles_rc, RRC_N, rc_s
 famille_reg = famille_simple("REG", reg_entree, reg_domaine, regles_reg, RG_N, reg_sortie, "chose")
 famille_met = famille_simple("MET", met_entree, lambda e: BoolVal(True), regles_met, RT_N, met_sortie, "rel")
 famille_qui = famille_simple("QUIN", qui_entree, lambda e: BoolVal(True), regles_qui, RQ_N, qui_sortie, "rel")
+famille_gdv = famille_simple("GDV", gdv_entree, lambda e: BoolVal(True), regles_gdv, KV_N, gdv_sortie, "analyse")
 famille_jux = famille_simple("JUX", jux_entree, jux_domaine, regles_jux, RJ_N, jux_sortie, "rel")
 
 
@@ -3090,6 +3184,7 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "met": "verbes météorologiques (IMP-6, OBQ-1)",
             "quin": "quin après une principale niée (QQ-5, IMP-1)",
             "jux": "termes juxtaposés ou coordonnés (CO-1/2/5/7/8, NOM-3, PAR-5, EX-4, VOC-2)",
+            "gdv": "adjectif verbal accordé : dominant, épithète, prédicatif, argument (GER-2/4/6, FIX-3, PRD-1)",
             "exemples": "phrases analysées de l'or et des exercices contre les listes et les règles"}
 
 
@@ -3103,7 +3198,7 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples", "mes", "rc", "reg", "met", "quin", "jux"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples", "mes", "rc", "reg", "met", "quin", "jux", "gdv"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
@@ -3112,7 +3207,7 @@ def main():
                       "cat": famille_cat, "verif": famille_verif,
                       "conv": famille_conv, "listes": famille_listes, "or": famille_or, "exemples": famille_exemples,
                       "mes": famille_mes, "rc": famille_rc, "reg": famille_reg, "met": famille_met,
-                      "quin": famille_qui, "jux": famille_jux}[f](ancienne, n)
+                      "quin": famille_qui, "jux": famille_jux, "gdv": famille_gdv}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

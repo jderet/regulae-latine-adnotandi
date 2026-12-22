@@ -126,7 +126,7 @@ EXERCITIA.regles = {
  },
  "GER-2": {
   "f": "Gérondif et adjectif verbal",
-  "t": "L'adjectif verbal accordé à un nom forme une proposition « dominante » dont il est la tête (*ad pacem petendam* : *petendam* tête). Le nom est son sujet en `nsubj:pass`. Il en va de même au génitif (*pacis petendae causa*) et au datif. Il en va autrement quand le groupe est l'argument d'un verbe (*curo pontem faciendum*) : le nom est alors l'objet du verbe (GER-4). Dans *ab urbe condita*, le participe parfait est traité de même (PTC-3)."
+  "t": "L'adjectif verbal accordé à un nom forme une proposition « dominante » dont il est la tête (*ad pacem petendam* : *petendam* tête). Le nom est son sujet en `nsubj:pass`. Il en va de même au génitif (*pacis petendae causa*) et au datif. Il en va autrement quand le nom est lui-même l'objet du verbe (*curo pontem faciendum* : GER-4), et quand l'adjectif verbal est épithète ou prédicatif (*uir laudandus*, *libros legendos misit* : GER-6). Dans *ab urbe condita*, le participe parfait est traité de même (PTC-3)."
  },
  "GER-3": {
   "f": "Gérondif et adjectif verbal",
@@ -139,6 +139,10 @@ EXERCITIA.regles = {
  "GER-5": {
   "f": "Gérondif et adjectif verbal",
   "t": "Périphrase obligative (*delenda est Carthago*) : l'adjectif verbal est tête, *sum* est `aux:pass` (COP-3). Le datif d'agent est `obl:agent` (AG-2)."
+ },
+ "GER-6": {
+  "f": "Gérondif et adjectif verbal",
+  "t": "Dans deux emplois, l'adjectif verbal accordé n'est pas la tête du groupe : le nom garde sa relation dans la phrase."
  },
  "CO-1": {
   "f": "Coordination par -que",
@@ -1378,7 +1382,7 @@ EXERCITIA.regles = {
  },
  "LP-3": {
   "f": "Lemmatisation · Pronoms et déterminants",
-  "t": "Possessifs. *meus* (aussi *mi* vocatif), *tuus*, *suus*, *noster*, *vester* (*voster*), *cuius, a, um* adjectif possessif archaïque (*cuium pecus*) ⇒ *cujus* 1 ; *cuius* génitif de *qui* ou *quis* ⇒ *qui* ou *quis* (LP-5). *nostri* génitif du pronom (« de nous ») ⇒ *nos* ; *nostri* nominatif pluriel de l'adjectif ⇒ *noster*. Un possessif seul (*sui* « les siens ») garde *suus* (POS-4)."
+  "t": "Possessifs. *meus* (aussi *mi* vocatif), *tuus*, *suus*, *noster*, *vester* (*voster*), *cuius, a, um* adjectif possessif archaïque ⇒ *cujus* 1 s'il est interrogatif (*cuium pecus ?* « à qui ce troupeau ? »), *cujus* 2 s'il est relatif ; *cuius* génitif de *qui* ou *quis* ⇒ *qui* ou *quis* (LP-5). *nostri* génitif du pronom (« de nous ») ⇒ *nos* ; *nostri* nominatif pluriel de l'adjectif ⇒ *noster*. Un possessif…"
  },
  "LP-4": {
   "f": "Lemmatisation · Pronoms et déterminants",
@@ -1446,7 +1450,7 @@ EXERCITIA.regles = {
  },
  "SEG-5": {
   "f": "Lemmatisation · Segmentation",
-  "t": "Composés soudés par l'édition. Une soudure qui n'est pas un mot du Vocabularium est découpée, et chaque partie a son lemme : *egoipse* ⇒ *ego* + *ipse* ; *seipsum* ⇒ *se* + *ipse* ; *nosmetipsi* ⇒ *nos* + *ipse* ; *inquantum* ⇒ *in* + *quantum* ; *idest* ⇒ *id* + *est*. Un composé que le Vocabularium a (*quamquam*, *etiamsi*, *quantumvis*, *nihilominus*, *respublica* ⇒ voir SEG-7) reste un mot."
+  "t": "Composés soudés par l'édition. Une soudure qui n'est pas un mot du Vocabularium est découpée, et chaque partie a son lemme : *egoipse* ⇒ *ego* + *ipse* ; *seipsum* ⇒ *sui* + *ipse* ; *nosmetipsi* ⇒ *nos* + *ipse* ; *inquantum* ⇒ *in* + *quantus* (LA-3) ; *idest* ⇒ *is* + *sum*. Un composé que le Vocabularium a (*quamquam*, *etiamsi*, *quantumvis*, *nihilominus*, *respublica* ⇒ voir SEG-7) reste un mot."
  },
  "SEG-6": {
   "f": "Lemmatisation · Segmentation",
@@ -1454,7 +1458,7 @@ EXERCITIA.regles = {
  },
  "SEG-7": {
   "f": "Lemmatisation · Segmentation",
-  "t": "*res publica*, *jus jurandum*. Écrits en deux mots, deux lemmes (*res* + *publicus*, *jus* + *juro*). Écrits en un mot (*respublica*, *jusjurandum*) : un mot, lemme *respublica* (entrée du Vocabularium) ; *jusjurandum* ⇒ vedette du Vocabularium, sinon découpé."
+  "t": "*res publica*, *jus jurandum*. Écrits en deux mots, deux lemmes (*res* + *publicus*, *jus* + *juro*). Écrits en un mot (*respublica*, *jusjurandum*) : un mot, lemme *respublica* (entrée du Vocabularium) ; *jusjurandum* ⇒ *jusjurandum* (entrée du Vocabularium)."
  },
  "SEG-8": {
   "f": "Lemmatisation · Segmentation",

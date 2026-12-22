@@ -2,7 +2,7 @@
 EXERCITIA.part({
   id: 'fnv', num: 11, titre: 'Participes, ablatif absolu, gérondif, supin',
   resume: 'participe apposé et dominant, ablatif absolu (advcl:abs), gérondif et adjectif verbal (Ger / Gdv, mark, nsubj:pass), supin.',
-  regles: ['PTC-1…5', 'ABS-1…5', 'GER-1…5', 'SUP-1…5'],
+  regles: ['PTC-1…5', 'ABS-1…5', 'GER-1…6', 'SUP-1…5'],
   intro: `Les formes nominales du verbe sont des **verbes** (\`VERB\`, lemme du verbe) qui gardent leurs compléments verbaux. Elles forment des propositions réduites : la forme verbale en est la tête, et le nom qui s'y rapporte en est souvent le **sujet**.`,
   sections: [
     {
@@ -45,7 +45,8 @@ Le participe garde ses compléments verbaux (objet, agent…).`,
       lecon: `- Gérondif et adjectif verbal sont \`VERB\`, lemme du verbe ; \`VerbForm=Ger\` pour le gérondif, \`VerbForm=Gdv\` pour l'adjectif verbal (GER-1). **Test** : neutre singulier sans nom accordé → gérondif ; accordé à un nom → adjectif verbal.
 - L'adjectif verbal **accordé** est la **tête** de sa proposition, et le nom est son sujet \`nsubj:pass\` : *ad pacem petendam* (GER-2).
 - La préposition (*ad*, *in*, *de*, *ob*) est \`mark\` de la forme en *-nd-* (GER-3). Le gérondif garde ses compléments (*agros uastandi* : *agros* \`obj\`).
-- Relation du groupe (GER-4) : circonstant (but, moyen) → \`advcl\` ; complément d'un nom (*ars dicendi*, *causa*) → \`acl\` ; complément d'un adjectif (*cupidus*) → \`xcomp\` ; argument d'un verbe (*curo pontem faciendum*) → \`xcomp\`, et le nom est alors \`obj\` du verbe.
+- Relation du groupe (GER-4) : circonstant (but, moyen) → \`advcl\` ; complément d'un nom (*ars dicendi*, *causa*) → \`acl\` ; complément d'un adjectif (*cupidus*) → \`xcomp\` ; objet de *curo*, *loco* (*curo pontem faciendum*) → \`xcomp\`, et le nom est alors \`obj\` du verbe.
+- Épithète au sens de « digne de » (*uir laudandus*) : \`acl\` du nom ; prédicatif auprès de l'objet de *do*, *mitto*, *trado*… (*libros legendos misit*) : \`advcl:pred\` du verbe (GER-6).
 - Périphrase obligative : adjectif verbal tête, *sum* \`aux:pass\`, datif d'agent \`obl:agent\` (GER-5).`,
       ex: [
         { s: 'ars ars NOUN 3 nsubj; dicendi dico VERB 1 acl Case=Gen|VerbForm=Ger; difficilis difficilis ADJ 0 root; est sum AUX 3 cop', fr: 'L\'art de parler est difficile.', ask: [['rel', 2, ['nmod', 'amod', 'xcomp']], ['upos', 2]], n: { 2: 'Gérondif complément d\'un nom : `acl` (GER-4). `VERB`, `VerbForm=Ger` (GER-1).' }, r: 'GER-1 GER-4' },
@@ -56,6 +57,8 @@ Le participe garde ses compléments verbaux (objet, agent…).`,
         { s: 'pacis pax NOUN 2 nsubj:pass; petendae peto VERB 3 acl; causa causa NOUN 4 obl; uenerunt venio VERB 0 root', fr: 'Ils sont venus pour demander la paix.', ask: [['rel', 2, ['nmod', 'advcl', 'xcomp']], ['head', 1]], n: { 2: 'Complément du nom *causa* : `acl` (GER-4, PRE-3).', 1: '`nsubj:pass` de l\'adjectif verbal (GER-2).' }, r: 'GER-4 GER-2' },
         { s: 'Caesar Caesar PROPN 4 nsubj; pontem pons NOUN 4 obj; faciendum facio VERB 4 xcomp; curat curo VERB 0 root', fr: 'César fait construire un pont.', ask: [['rel', 2, ['nsubj:pass', 'nmod', 'obl']], ['rel', 3, ['acl', 'advcl', 'amod']]], n: { 2: 'Argument d\'un verbe (*curo*) : le nom est `obj` du verbe (GER-4).', 3: 'L\'adjectif verbal : `xcomp` (GER-4).' }, r: 'GER-4' },
         { s: 'ad ad ADP 3 mark; pacem pax NOUN 3 nsubj:pass; petendam peto VERB 5 advcl; legatos legatus NOUN 5 obj; miserunt mitto VERB 0 root', fr: 'Ils envoyèrent des ambassadeurs pour demander la paix.', ask: [['err', 1, 3, 'case']], e: 'Devant une forme en *-nd-*, la préposition introduit une proposition : `mark`, non `case` (GER-3).', r: 'GER-3' },
+        { s: 'Marcus Marcus PROPN 4 nsubj; libros liber NOUN 4 obj; legendos lego VERB 4 advcl:pred; misit mitto VERB 0 root', fr: 'Marcus a envoyé des livres à lire.', ask: [['rel', 2, ['nsubj:pass', 'nmod', 'obl']], ['rel', 3, ['xcomp', 'acl', 'amod']]], n: { 2: 'Les livres existent et sont envoyés : le nom reste `obj` du verbe (GER-6).', 3: 'Adjectif verbal prédicatif : `advcl:pred` du verbe (GER-6, PRD-1).' }, r: 'GER-6' },
+        { s: 'uirum vir NOUN 3 obj; laudandum laudo VERB 1 acl; uidi video VERB 0 root', fr: 'J\'ai vu un homme digne d\'éloge.', ask: [['rel', 2, ['amod', 'xcomp', 'advcl']], ['upos', 2]], n: { 2: 'On peut dire *laudabilem* : épithète, donc `acl` du nom, et `VERB`, jamais `amod` (GER-6, PTC-1).' }, r: 'GER-6 PTC-1' },
         { t: 'tri', q: 'Gérondif (`Ger`) ou adjectif verbal (`Gdv`) ?', cats: ['`Ger`', '`Gdv`'], l: [['ars *dicendi*', 0], ['ad pacem *petendam*', 1], ['ad *pugnandum*', 0], ['urbis *uidendae*', 1], ['agros *uastandi*', 0], ['Carthago *delenda* est', 1], ['*legendo* discimus', 0], ['pontem *faciendum* curat', 1]], e: 'Neutre singulier sans nom accordé : gérondif, même avec un objet (*agros uastandi*). Accordé à un nom : adjectif verbal (test de GER).', r: 'GER-1' },
       ]
     },

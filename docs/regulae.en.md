@@ -102,10 +102,11 @@ No departure is still awaiting validation.
 | Rule | Statement |
 |---|---|
 | [GER-1](phaenomena/gerundium-gerundivum.md#rule) | The gerund and the gerundive are `VERB`, with the verb's lemma. The gerund has `VerbForm=Ger`, the gerundive `VerbForm=Gdv`. |
-| [GER-2](phaenomena/gerundium-gerundivum.md#rule) | A gerundive agreeing with a noun forms a "dominant" clause headed by the gerundive (*ad pacem petendam*: *petendam* is the head). The noun is its subject, `nsubj:pass`. The same holds in the genitive (*pacis petendae causa*) and in the dative. It is otherwise when the group is an argument of a verb (*curo pontem faciendum*): the noun is then the object of the verb (GER-4). *ab urbe condita* is treated alike for the participle ([PTC-3](phaenomena/participium.md#rule)). |
+| [GER-2](phaenomena/gerundium-gerundivum.md#rule) | A gerundive agreeing with a noun forms a "dominant" clause headed by the gerundive (*ad pacem petendam*: *petendam* is the head). The noun is its subject, `nsubj:pass`. The same holds in the genitive (*pacis petendae causa*) and in the dative. It is otherwise when the noun is itself the object of the verb (*curo pontem faciendum*: GER-4), and when the gerundive is attributive or predicative (*uir laudandus*, *libros legendos misit*: GER-6). *ab urbe condita* is treated alike for the participle ([PTC-3](phaenomena/participium.md#rule)). |
 | [GER-3](phaenomena/gerundium-gerundivum.md#rule) | A preposition introducing a gerund or gerundive (*ad*, *in*, *de*, *ob*) is `mark` of the *-nd-* form. The gerund keeps its verbal dependents (*ad pugnandum*; *cupiditas agros uastandi*: *agros* `obj`). |
 | [GER-4](phaenomena/gerundium-gerundivum.md#rule) | The relation of the group in the sentence: |
 | [GER-5](phaenomena/gerundium-gerundivum.md#rule) | In the obligative periphrasis (*delenda est Carthago*), the gerundive is the head and *sum* is `aux:pass` ([COP-3](phaenomena/copula.md#rule)). The dative of agent is `obl:agent` ([AG-2](phaenomena/agens.md#rule)). |
+| [GER-6](phaenomena/gerundium-gerundivum.md#rule) | In two uses the agreeing gerundive is not the head of the group: the noun keeps its relation in the sentence. |
 
 ### [Coordination with *-que*](phaenomena/coordinatio.md#rule)
 
