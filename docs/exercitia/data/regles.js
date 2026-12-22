@@ -1570,7 +1570,7 @@ EXERCITIA.regles = {
  },
  "LV-8": {
   "f": "Lemmatisation · Verbes",
-  "t": "Voix et lemme. Un verbe actif employé au passif garde son lemme actif (*amatur* ⇒ *amo*). Un déponent garde son lemme passif à toutes ses formes, actives comprises (*sequens*, *secuturus* ⇒ *sequor*). Un verbe que le Vocabularium donne à la fois actif et déponent (*assentio* / *assentior*, *reverto* / *revertor*, *fabrico* / *fabricor*) a le seul lemme que publie le Vocabularium, quelle que soit la voix de la…"
+  "t": "Voix et lemme. Un verbe actif employé au passif garde son lemme actif (*amatur* ⇒ *amo*). Seule exception : *videor* « sembler » est un autre verbe, lemme *videor* (LEM-2), avec un sujet `nsubj` (ACI-4) ; au sens d'« être vu », c'est le passif de *video* (`nsubj:pass`). Un déponent garde son lemme passif à toutes ses formes, actives comprises (*sequens*, *secuturus* ⇒ *sequor*). Un verbe que le Vocabularium donne…"
  },
  "LV-9": {
   "f": "Lemmatisation · Verbes",

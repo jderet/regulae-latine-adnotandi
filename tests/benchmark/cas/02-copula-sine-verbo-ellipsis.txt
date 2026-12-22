@@ -130,7 +130,7 @@ fit fio VERB 0 root @COP-4:HDUL
 § cop-04b COP-4 PRD-2
 # note = uideor : verbe plein, attribut xcomp
 Marcus Marcus PROPN 2 nsubj
-uidetur video VERB 0 root Voice=Pass @COP-4:UL
+uidetur videor VERB 0 root Voice=Pass @COP-4:U @LEM-2:L
 sapiens sapiens ADJ 2 xcomp @COP-4 @PRD-2
 
 § cop-04c COP-4 PRD-2

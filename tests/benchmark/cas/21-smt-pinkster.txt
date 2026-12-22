@@ -166,3 +166,10 @@ pridie pridie ADV 4 advmod:tmod @NP-6
 Kalendas Kalendae PROPN 1 obl Case=Acc @NP-6
 Ianuarias Januarius ADJ 2 amod @NP-6
 uenit venio VERB 0 root
+
+§ lv-08d LV-8 LEM-2
+# note = uideor « être vu », avec un agent : vrai passif, lemme video, nsubj:pass
+hostis hostis NOUN 4 nsubj:pass
+a ab ADP 3 case
+milite miles NOUN 4 obl:agent
+uidetur video VERB 0 root Voice=Pass @LV-8:L @LEM-2:L

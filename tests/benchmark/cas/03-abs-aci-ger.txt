@@ -170,7 +170,7 @@ fuisse sum AUX 3 cop VerbForm=Inf
 § aci-04b ACI-4
 # note = uidetur + infinitif : nominatif nsubj, infinitif xcomp
 Marcus Marcus PROPN 2 nsubj @ACI-4
-uidetur video VERB 0 root Voice=Pass
+uidetur videor VERB 0 root Voice=Pass
 errasse erro VERB 2 xcomp VerbForm=Inf @ACI-4
 
 § aci-05 ACI-5

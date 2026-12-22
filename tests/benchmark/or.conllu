@@ -259,10 +259,10 @@
 
 # sent_id = cop-04b
 # text = Marcus uidetur sapiens
-# regles = COP-4, PRD-2
+# regles = COP-4, PRD-2, LEM-2
 # note = uideor : verbe plein, attribut xcomp
 1	Marcus	Marcus	PROPN	_	_	2	nsubj	_	_
-2	uidetur	video	VERB	_	Voice=Pass	0	root	_	Proba=COP-4:UL
+2	uidetur	videor	VERB	_	Voice=Pass	0	root	_	Proba=COP-4:U,LEM-2:L
 3	sapiens	sapiens	ADJ	_	_	2	xcomp	_	Proba=COP-4,PRD-2
 
 # sent_id = cop-04c
@@ -632,7 +632,7 @@
 # regles = ACI-4
 # note = uidetur + infinitif : nominatif nsubj, infinitif xcomp
 1	Marcus	Marcus	PROPN	_	_	2	nsubj	_	Proba=ACI-4
-2	uidetur	video	VERB	_	Voice=Pass	0	root	_	_
+2	uidetur	videor	VERB	_	Voice=Pass	0	root	_	_
 3	errasse	erro	VERB	_	VerbForm=Inf	2	xcomp	_	Proba=ACI-4
 
 # sent_id = aci-05
@@ -6965,3 +6965,12 @@
 2	Kalendas	Kalendae	PROPN	_	Case=Acc	1	obl	_	Proba=NP-6
 3	Ianuarias	Januarius	ADJ	_	_	2	amod	_	Proba=NP-6
 4	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = lv-08d
+# text = hostis a milite uidetur
+# regles = LV-8, LEM-2
+# note = uideor « être vu », avec un agent : vrai passif, lemme video, nsubj:pass
+1	hostis	hostis	NOUN	_	_	4	nsubj:pass	_	_
+2	a	ab	ADP	_	_	3	case	_	_
+3	milite	miles	NOUN	_	_	4	obl:agent	_	_
+4	uidetur	video	VERB	_	Voice=Pass	0	root	_	Proba=LV-8:L,LEM-2:L

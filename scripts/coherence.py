@@ -3253,10 +3253,10 @@ def regles_mar(ancienne):
 LEX_CONFIGS = ["NEMO_HOMO", "CVIQVAM_HOMINI", "QVOQVO_MODO", "QVISNAM_MODVS", "ALIQVOT_NAVES", "COMPLVRES_SEVL",
                "ISTVC_VERBVM", "HVIVSCE", "SVA_SPONTE", "MANE_VENIT", "NAE_STVLTVS", "TERTIA_PARS", "TERTIA_SEVL",
                "HIC_SEVL", "VTER_SEVL", "MVLTVM_SEVL", "SC", "QVIRITES", "OPORTET", "LEVIS_SANS_INDICE",
-               "QVANTVSCVMQVE_SEVL"]
+               "QVANTVSCVMQVE_SEVL", "VIDETVR_LAETVS", "VIDETVR_A_MILITE"]
 CtxX_N, CX_N = enum("CtxX_N", LEX_CONFIGS)
 AnX_N, AX_N = enum("AnX_N", ["DET", "PRON", "ADJ", "NUM", "NOUN", "PROPN", "ADV", "PART", "INTJ", "decoupe",
-                             "un_mot", "singulier", "pluriel", "pers_1", "pers_3", "defaut_du_lemme", "plus_basse"])
+                             "un_mot", "singulier", "pluriel", "pers_1", "pers_3", "defaut_du_lemme", "plus_basse", "videor", "video"])
 
 
 def lex_entree():
@@ -3272,7 +3272,7 @@ def regles_lex(ancienne):
         return nom, lambda e, s: And([Implies(e["ctx"] == CX_N[c], s["analyse"] == AX_N[a]) for c, a in paires])
 
     communes = [regle("LX-1", ("HVIVSCE", "un_mot")), regle("LS-4", ("QVIRITES", "pluriel")),
-                regle("LV-1", ("OPORTET", "pers_3")), regle("NUM-4", ("TERTIA_PARS", "ADJ")),
+                regle("LV-1", ("OPORTET", "pers_3")), regle("LEM-2 (uideor)", ("VIDETVR_LAETVS", "videor")), regle("NUM-4", ("TERTIA_PARS", "ADJ")),
                 regle("SUB-1", ("TERTIA_SEVL", "NOUN")), regle("AMB-2", ("LEVIS_SANS_INDICE", "defaut_du_lemme")),
                 regle("LP-4", ("HVIVSCE", "un_mot")), regle("DET-5 (une épithète det est DET)", ("NEMO_HOMO", "DET"),
                       ("CVIQVAM_HOMINI", "DET"), ("QVOQVO_MODO", "DET"), ("SVA_SPONTE", "NOUN"))]
@@ -3290,7 +3290,8 @@ def regles_lex(ancienne):
             regle("SEG-1", ("HVIVSCE", "decoupe")), regle("LA-3", ("SVA_SPONTE", "ADV")), regle("LA-7", ("NAE_STVLTVS", "ADV")),
             regle("LN-7", ("TERTIA_PARS", "NOUN")), regle("NP-5", ("SC", "PROPN")), regle("LE-3", ("SC", "NOUN")),
             regle("LEM-3", ("QVIRITES", "singulier")), regle("LEM-2", ("OPORTET", "pers_1")),
-            regle("GEN-3", ("LEVIS_SANS_INDICE", "plus_basse"))]
+            regle("GEN-3", ("LEVIS_SANS_INDICE", "plus_basse")),
+            regle("LV-8", ("VIDETVR_LAETVS", "video"), ("VIDETVR_A_MILITE", "video"))]
     return communes + [
         regle("DET-3", ("NEMO_HOMO", "DET"), ("CVIQVAM_HOMINI", "DET"), ("QVOQVO_MODO", "DET"), ("QVISNAM_MODVS", "DET")),
         regle("DET-1", ("ALIQVOT_NAVES", "DET"), ("COMPLVRES_SEVL", "DET"), ("ISTVC_VERBVM", "DET"), ("HIC_SEVL", "DET"),
@@ -3302,7 +3303,8 @@ def regles_lex(ancienne):
         regle("GEN-8", ("MANE_VENIT", "ADV")), regle("PAR-2", ("NAE_STVLTVS", "PART")), regle("LA-7", ("NAE_STVLTVS", "PART")),
         regle("LN-7", ("TERTIA_PARS", "ADJ"), ("TERTIA_SEVL", "NOUN")), regle("NP-5", ("SC", "NOUN")),
         regle("LE-3", ("SC", "NOUN")), regle("LEM-3", ("QVIRITES", "pluriel")), regle("LEM-2", ("OPORTET", "pers_3")),
-        regle("GEN-3", ("LEVIS_SANS_INDICE", "defaut_du_lemme"))]
+        regle("GEN-3", ("LEVIS_SANS_INDICE", "defaut_du_lemme")),
+        regle("LV-8", ("VIDETVR_LAETVS", "videor"), ("VIDETVR_A_MILITE", "video"))]
 
 
 # familles du 22 décembre 2026 : nom, entrée, domaine, règles, sorties, clés non déterminées à signaler

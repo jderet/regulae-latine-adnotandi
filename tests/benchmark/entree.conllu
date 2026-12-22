@@ -5289,3 +5289,10 @@
 2	Kalendas	_	_	_	_	_	_	_	_
 3	Ianuarias	_	_	_	_	_	_	_	_
 4	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = lv-08d
+# text = hostis a milite uidetur
+1	hostis	_	_	_	_	_	_	_	_
+2	a	_	_	_	_	_	_	_	_
+3	milite	_	_	_	_	_	_	_	_
+4	uidetur	_	_	_	_	_	_	_	_

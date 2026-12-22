@@ -46,7 +46,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 18 | 32 |
 | [Supin](#supin) | 5 | 9 | 17 |
 | [Adverbes focalisants](#adverbes-focalisants) | 5 | 18 | 33 |
-| [Lemmes et traits morphologiques](#lemmes-et-traits-morphologiques) | 9 | 27 | 35 |
+| [Lemmes et traits morphologiques](#lemmes-et-traits-morphologiques) | 9 | 29 | 37 |
 | [Propositions compléments de nom et d'adjectif](#propositions-complements-de-nom-et-dadjectif) | 5 | 12 | 14 |
 | [Souhaits, injonctions et voix moyenne](#souhaits-injonctions-et-voix-moyenne) | 7 | 16 | 20 |
 | [Ordre des mots, hyperbate et tmèse](#ordre-des-mots-hyperbate-et-tmese) | 6 | 12 | 15 |
@@ -63,10 +63,10 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 21 | 28 |
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 27 | 31 |
-| [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **396** | **829** | **1624** |
+| [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 33 | 36 |
+| **Total** | **396** | **830** | **1627** |
 
-Les phrases comptent les 824 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 825 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -439,7 +439,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *fit* : racine, `VERB`, lemme *fio*
     - *fio n'est pas copule : verbe plein, attribut xcomp*
 - `cop-04b` *Marcus uidetur sapiens*
-    - *uidetur* : `VERB`, lemme *video*
+    - *uidetur* : `VERB`
     - *sapiens* : tête *uidetur*, `xcomp`
     - *uideor : verbe plein, attribut xcomp*
 - `cop-04c` *animus manet tranquillus*
@@ -4557,6 +4557,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 [LEM-2](phaenomena/lemmata.md#regle) : Verbes :
 
+- `cop-04b` *Marcus uidetur sapiens*
+    - *uidetur* : lemme *videor*
+    - *uideor : verbe plein, attribut xcomp*
 - `or-01a` *uenio, inquit, Romam*
     - *inquit* : lemme *inquam*
     - *inquit en incise : le discours dépend de lui en ccomp:reported ; inquit est la racine*
@@ -4566,6 +4569,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `lem-02c` *fert onus*
     - *fert* : lemme *fero*
     - *verbe irrégulier : fero*
+- `lv-08d` *hostis a milite uidetur*
+    - *uidetur* : lemme *video*
+    - *uideor « être vu », avec un agent : vrai passif, lemme video, nsubj:pass*
 
 #### LEM-3
 
@@ -6390,6 +6396,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `lem-02b` *hortatur nos*
     - *hortatur* : lemme *hortor*
     - *verbe : première personne du présent ; déponent sous sa forme passive*
+- `lv-08d` *hostis a milite uidetur*
+    - *uidetur* : lemme *video*
+    - *uideor « être vu », avec un agent : vrai passif, lemme video, nsubj:pass*
 
 #### LV-9
 

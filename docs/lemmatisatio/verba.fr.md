@@ -15,7 +15,7 @@
 
     - Toutes les formes de « être » ont pour lemme *sum* : *es*, *est*, *sunt*, *eram*, *ero*, *fui*, *esse*, *fore*, *futurus*, *siem*, *siet*, *escit*, *forem*, *foret* ; les formes prodélidées *-st*, *'st*, *-s* (*certumst*, *dictust*, *opust* ⇒ *certum* + *st*) ; *ens* participe (« étant », avec un attribut ou un complément). *ens* substantif scolastique « l'étant » (*ens et unum convertuntur*) est `NOUN`, lemme *ens* (entrée propre du Vocabularium).
     - L'infinitif substantivé *esse* (ITTB : « l'être ») garde le lemme *sum*.
-    - Les composés ont leur propre lemme : *possum* (aussi *potis sum*, *pote est* en deux mots, voir LV-9), *absum*, *adsum*, *desum*, *insum*, *intersum*, *obsum*, *praesum*, *prosum* (*prodest*), *subsum*, *supersum*.
+    - Les composés ont leur propre lemme : *possum* (mais *potis sum*, *pote est*, en deux mots, gardent deux lemmes, LV-9), *absum*, *adsum*, *desum*, *insum*, *intersum*, *obsum*, *praesum*, *prosum* (*prodest*), *subsum*, *supersum*.
 
     **LV-3. Verbes irréguliers.** *eo* et ses composés (*abeo*, *redeo*, *pereo*, *veneo* « être vendu », distinct de *venio*), *fero* et ses composés (*affero*, *aufero*, *confero*, *differo*, *effero*, *infero*, *offero*, *perfero*, *profero*, *refero*, *suffero*, *tollo* avec *sustuli*, *sublatus*), *volo*, *nolo*, *malo*, *fio*, *edo* 1 « manger » (*est*, *esse* « il mange », « manger » ; voir LH-4), distinct de *edo* 2 « publier », *do* et ses composés en *-do* (*addo*, *condo*, *reddo*… 3e conjugaison : lemmes distincts de *do*).
 
@@ -51,7 +51,7 @@
     | *labor* | *labor* 1 verbe dép., *labor* 2 nom | catégorie |
     | *cedo* | *cedo* 1 « céder », *cedo* 2 « donne ! » (impératif défectif) | *cedo* impératif, sans complément de lieu ⇒ *cedo* 2 |
 
-    **LV-8. Voix et lemme.** Un verbe actif employé au passif garde son lemme actif (*amatur* ⇒ *amo*). Un déponent garde son lemme passif à toutes ses formes, actives comprises (*sequens*, *secuturus* ⇒ *sequor*). Un verbe que le Vocabularium donne à la fois actif et déponent (*assentio* / *assentior*, *reverto* / *revertor*, *fabrico* / *fabricor*) a le seul lemme que publie le Vocabularium, quelle que soit la voix de la forme : *revertitur*, *revertit* ⇒ *reverto* ; *assentit*, *assentior* ⇒ *assentior* ; *fabricatur* ⇒ *fabrico*. La forme non publiée est un renvoi (voir [Graphies](lexicon/graphiae.md)).
+    **LV-8. Voix et lemme.** Un verbe actif employé au passif garde son lemme actif (*amatur* ⇒ *amo*). Seule exception : *videor* « sembler » est un autre verbe, lemme *videor* ([LEM-2](../phaenomena/lemmata.md#regle)), avec un sujet `nsubj` ([ACI-4](../phaenomena/accusativus-cum-infinitivo.md#regle)) ; au sens d'« être vu », c'est le passif de *video* (`nsubj:pass`). Un déponent garde son lemme passif à toutes ses formes, actives comprises (*sequens*, *secuturus* ⇒ *sequor*). Un verbe que le Vocabularium donne à la fois actif et déponent (*assentio* / *assentior*, *reverto* / *revertor*, *fabrico* / *fabricor*) a le seul lemme que publie le Vocabularium, quelle que soit la voix de la forme : *revertitur*, *revertit* ⇒ *reverto* ; *assentit*, *assentior* ⇒ *assentior* ; *fabricatur* ⇒ *fabrico*. La forme non publiée est un renvoi (voir [Graphies](lexicon/graphiae.md)).
 
     **LV-9. Périphrases.** Chaque mot d'une périphrase garde son lemme : *amaturus sum* ⇒ *amo* + *sum* ; *amatum iri* ⇒ *amo* + *eo* ; *opus est* ⇒ *opus* + *sum* ; *necesse est* ⇒ *necesse* + *sum* ; *potis est* ⇒ *potis* + *sum* ; *pote est* ⇒ *pote* + *sum*. *potest* en un mot ⇒ *possum*.
 

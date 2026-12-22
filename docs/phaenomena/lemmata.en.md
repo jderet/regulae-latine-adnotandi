@@ -20,7 +20,7 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
 
     - the lemma is the first person singular present indicative, active (*dico*), or passive in form for deponents (*sequor*); an impersonal verb keeps the third person if that is the Vocabularium's headword (*oportet*, *licet*, [LV-1](../lemmatisatio/verba.md));
     - every form of "to be" has the lemma *sum*, including the *st* split off *certumst*;
-    - *possum*, *fio*, *nolo* and *malo* have their own lemma, and so does *videor* "seem" (adnotationes-latinae standard);
+    - *possum*, *fio*, *nolo* and *malo* have their own lemma, and so does *videor* "seem" (adnotationes-latinae standard; Pinkster treats it as a copular and near-auxiliary verb, I, § 4.97–4.98), but "be seen", a true passive, is *video*;
     - participles, gerunds, gerundives and supines take the verb's lemma, except lexicalised participles ([PTC-5](participium.md#rule)).
 
     **LEM-3.** Nouns:

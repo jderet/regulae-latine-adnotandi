@@ -20,7 +20,7 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
 
     - lemme à la première personne du singulier de l'indicatif présent, à l'actif (*dico*) ou à la forme passive pour les déponents (*sequor*) ; un impersonnel garde la troisième personne si c'est la vedette du Vocabularium (*oportet*, *licet*, [LV-1](../lemmatisatio/verba.md)) ;
     - toutes les formes d'« être » ont pour lemme *sum*, y compris *st* détaché de *certumst* ;
-    - *possum*, *fio*, *nolo* et *malo* ont leur propre lemme ; *videor* « sembler » aussi (norme adnotationes-latinae) ;
+    - *possum*, *fio*, *nolo* et *malo* ont leur propre lemme ; *videor* « sembler » aussi (norme adnotationes-latinae ; Pinkster en fait un verbe copulatif et un quasi-auxiliaire, I, § 4.97–4.98), mais « être vu », vrai passif, est *video* ;
     - participes, gérondifs, adjectifs verbaux et supins ont le lemme du verbe, sauf les participes lexicalisés ([PTC-5](participium.md#regle)).
 
     **LEM-3.** Noms :

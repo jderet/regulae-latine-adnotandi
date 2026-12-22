@@ -48,7 +48,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 18 | 32 |
 | [The supine](#the-supine) | 5 | 9 | 17 |
 | [Focus adverbs](#focus-adverbs) | 5 | 18 | 33 |
-| [Lemmas and morphological features](#lemmas-and-morphological-features) | 9 | 27 | 35 |
+| [Lemmas and morphological features](#lemmas-and-morphological-features) | 9 | 29 | 37 |
 | [Noun and adjective complement clauses](#noun-and-adjective-complement-clauses) | 5 | 12 | 14 |
 | [Wishes, injunctions and the middle voice](#wishes-injunctions-and-the-middle-voice) | 7 | 16 | 20 |
 | [Word order, hyperbaton and tmesis](#word-order-hyperbaton-and-tmesis) | 6 | 12 | 15 |
@@ -65,10 +65,10 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 21 | 28 |
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 27 | 31 |
-| [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **396** | **829** | **1624** |
+| [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 33 | 36 |
+| **Total** | **396** | **830** | **1627** |
 
-Sentences count the 824 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 825 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -441,7 +441,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *fit* : root, `VERB`, lemma *fio*
     - *fio n'est pas copule : verbe plein, attribut xcomp*
 - `cop-04b` *Marcus uidetur sapiens*
-    - *uidetur* : `VERB`, lemma *video*
+    - *uidetur* : `VERB`
     - *sapiens* : head *uidetur*, `xcomp`
     - *uideor : verbe plein, attribut xcomp*
 - `cop-04c` *animus manet tranquillus*
@@ -4559,6 +4559,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 [LEM-2](phaenomena/lemmata.md#rule): Verbs:
 
+- `cop-04b` *Marcus uidetur sapiens*
+    - *uidetur* : lemma *videor*
+    - *uideor : verbe plein, attribut xcomp*
 - `or-01a` *uenio, inquit, Romam*
     - *inquit* : lemma *inquam*
     - *inquit en incise : le discours dépend de lui en ccomp:reported ; inquit est la racine*
@@ -4568,6 +4571,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lem-02c` *fert onus*
     - *fert* : lemma *fero*
     - *verbe irrégulier : fero*
+- `lv-08d` *hostis a milite uidetur*
+    - *uidetur* : lemma *video*
+    - *uideor « être vu », avec un agent : vrai passif, lemme video, nsubj:pass*
 
 #### LEM-3
 
@@ -6392,6 +6398,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lem-02b` *hortatur nos*
     - *hortatur* : lemma *hortor*
     - *verbe : première personne du présent ; déponent sous sa forme passive*
+- `lv-08d` *hostis a milite uidetur*
+    - *uidetur* : lemma *video*
+    - *uideor « être vu », avec un agent : vrai passif, lemme video, nsubj:pass*
 
 #### LV-9
 

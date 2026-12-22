@@ -822,3 +822,4 @@ det-01n	aliquot naues uenerunt
 lp-04c	istuc uerbum audio
 ls-10d	sua sponte uenit
 np-06d	pridie Kalendas Ianuarias uenit
+lv-08d	hostis a milite uidetur
