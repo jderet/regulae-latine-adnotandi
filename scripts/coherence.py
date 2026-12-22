@@ -85,7 +85,10 @@ LEXEMES = {
     "quilibet": "iq op",              # quidlibet / quodlibet
     "quiuis": "iq op",                # quiduis / quoduis
     "ego": "", "nihil": "",
-    "quisquam": "iq",                 # quicquam, sans forme déterminative (ullus)
+    "quisquam": "iq op",              # cuiquam homini (§ 11.27)
+    "quisquis": "iq re op",           # quoquo modo (II, § 18.33)
+    "nemo": "op",                     # nemo homo (§ 11.27)
+    "aliquot": "", "complures": "", "qualiscumque": "iq re",
     "quis_qui": "it re iq op",        # quis / qui, quid / quod
     "aliquis": "iq op",               # aliquid / aliquod
     "quispiam": "iq op",              # quippiam / quodpiam
@@ -94,7 +97,7 @@ LEXEMES = {
 # Listes de la norme avant le 15 décembre 2026, pour --ancienne
 ANCIENNES = {"DET": {"hic", "ipse", "uter", "qualis", "quantus", "quicumque", "quidam", "quisque", "unusquisque",
                      "quilibet", "quiuis"},
-             "PRON": {"ego", "nihil", "quisquam"},
+             "PRON": {"ego", "nihil", "quisquam", "nemo"},
              "QU": {"qui", "quis", "aliquis", "quispiam"}}
 
 Lex, LX = enum("Lex", list(LEXEMES))
@@ -2542,7 +2545,8 @@ def mots_listes():
             ("DET-2", "NOUN", "nsubj", [x for x in ital(re.sub(r"\([^)]*\)", "", liste_de_regle("determinans", "DET-2"))) if x != "quicquam"]),
             ("DET-3", "DET", "nsubj", ital(det3)),
             ("INT-3", "ADV", "advmod", ital(liste_de_regle("interrogatio", "INT-3").split(" et *an*")[0])),
-            ("PAR-2", "ADV", "advmod", ital(liste_de_regle("particulae", "PAR-2").split(", et *uero*")[0]))]
+            ("PAR-2", "ADV", "advmod", [x for x in ital(liste_de_regle("particulae", "PAR-2").split(", et *uero*")[0])
+                                         if x not in ("ne", "nae")])]      # ne : homonymes ; nae est contrôlé sur la forme
 
 
 def lemmes_cites():
@@ -2593,7 +2597,7 @@ VOCAB = Path(__file__).resolve().parent.parent.parent / "adnotationes-latinae" /
 OR_CONLLU = Path(__file__).resolve().parent.parent / "tests" / "benchmark" / "or.conllu"
 # catégorie qu'une fiche donne au mot en le nommant, à côté ou à la place de celle du Vocabularium
 NOMMES_OR = {
-    "ADV": {"ORD-4": "inter per", "PRE-4": "ad ante", "FOC-2": "et", "PAR-7": "etiam", "LA-3": "multum", "QQ-5": "quin",
+    "ADV": {"ORD-4": "inter per", "PRE-4": "ad ante", "FOC-2": "et", "PAR-7": "etiam", "LA-3": "multum mane", "QQ-5": "quin",
             "MOD-2": "sodes", "LD-9": "occulte"},
     "ADP": {"PRE-4": "contra clam post usque", "PRE-1": "inter", "PAR-2": "ergo"},
     "CCONJ": {"PAR-1": "ceterum", "CO-6": "cum tum", "NEG-5": "neque", "COR-5": "quam tam", "CO-2": "ue"},
@@ -3242,6 +3246,65 @@ def regles_mar(ancienne):
             ("MOD-3", regle(("CAVE_FACIAS", "ccomp"))), ("ACI-2", regle(("NOLI_INFINITIF", "xcomp")))]
 
 
+# ============================================================================================ LEX
+# Mots que plusieurs fiches classent : listes de DET, lemmatisation, nombres, abréviations, lecture par défaut. La
+# sortie est « catégorie et lemme » en une étiquette. Le Vocabularium n'est suivi (GEN-8) que si aucune fiche ne nomme
+# le mot ; ses catégories sont recopiées ici.
+LEX_CONFIGS = ["NEMO_HOMO", "CVIQVAM_HOMINI", "QVOQVO_MODO", "QVISNAM_MODVS", "ALIQVOT_NAVES", "COMPLVRES_SEVL",
+               "ISTVC_VERBVM", "HVIVSCE", "SVA_SPONTE", "MANE_VENIT", "NAE_STVLTVS", "TERTIA_PARS", "TERTIA_SEVL",
+               "HIC_SEVL", "VTER_SEVL", "MVLTVM_SEVL", "SC", "QVIRITES", "OPORTET", "LEVIS_SANS_INDICE",
+               "QVANTVSCVMQVE_SEVL"]
+CtxX_N, CX_N = enum("CtxX_N", LEX_CONFIGS)
+AnX_N, AX_N = enum("AnX_N", ["DET", "PRON", "ADJ", "NUM", "NOUN", "PROPN", "ADV", "PART", "INTJ", "decoupe",
+                             "un_mot", "singulier", "pluriel", "pers_1", "pers_3", "defaut_du_lemme", "plus_basse"])
+
+
+def lex_entree():
+    return dict(ctx=Const("ctx_lex", CtxX_N))
+
+
+def lex_sortie(s=""):
+    return dict(analyse=Const("an_lex" + s, AnX_N))
+
+
+def regles_lex(ancienne):
+    def regle(nom, *paires):
+        return nom, lambda e, s: And([Implies(e["ctx"] == CX_N[c], s["analyse"] == AX_N[a]) for c, a in paires])
+
+    communes = [regle("LX-1", ("HVIVSCE", "un_mot")), regle("LS-4", ("QVIRITES", "pluriel")),
+                regle("LV-1", ("OPORTET", "pers_3")), regle("NUM-4", ("TERTIA_PARS", "ADJ")),
+                regle("SUB-1", ("TERTIA_SEVL", "NOUN")), regle("AMB-2", ("LEVIS_SANS_INDICE", "defaut_du_lemme")),
+                regle("LP-4", ("HVIVSCE", "un_mot")), regle("DET-5 (une épithète det est DET)", ("NEMO_HOMO", "DET"),
+                      ("CVIQVAM_HOMINI", "DET"), ("QVOQVO_MODO", "DET"), ("SVA_SPONTE", "NOUN"))]
+    if ancienne:
+        return communes + [
+            regle("DET-2", ("NEMO_HOMO", "PRON"), ("CVIQVAM_HOMINI", "PRON")),
+            regle("GEN-8", ("QVOQVO_MODO", "PRON"), ("QVISNAM_MODVS", "PRON"), ("ALIQVOT_NAVES", "NUM"),
+                  ("ISTVC_VERBVM", "PRON"), ("QVANTVSCVMQVE_SEVL", "ADJ"), ("MANE_VENIT", "NOUN"),
+                  ("NAE_STVLTVS", "INTJ")),
+            regle("DET, test des lemmes hors liste", ("ALIQVOT_NAVES", "ADJ"), ("ISTVC_VERBVM", "DET"),
+                  ("QVANTVSCVMQVE_SEVL", "ADJ")),
+            regle("DET-1", ("HIC_SEVL", "DET"), ("VTER_SEVL", "DET"), ("MVLTVM_SEVL", "DET")),
+            regle("SUB-3 (pluriels des quantifiants)", ("COMPLVRES_SEVL", "DET")), regle("LS-6", ("COMPLVRES_SEVL", "NOUN")),
+            regle("LH-4", ("HIC_SEVL", "PRON")), regle("LP-5", ("VTER_SEVL", "PRON")), regle("LD-9", ("MVLTVM_SEVL", "NOUN")),
+            regle("SEG-1", ("HVIVSCE", "decoupe")), regle("LA-3", ("SVA_SPONTE", "ADV")), regle("LA-7", ("NAE_STVLTVS", "ADV")),
+            regle("LN-7", ("TERTIA_PARS", "NOUN")), regle("NP-5", ("SC", "PROPN")), regle("LE-3", ("SC", "NOUN")),
+            regle("LEM-3", ("QVIRITES", "singulier")), regle("LEM-2", ("OPORTET", "pers_1")),
+            regle("GEN-3", ("LEVIS_SANS_INDICE", "plus_basse"))]
+    return communes + [
+        regle("DET-3", ("NEMO_HOMO", "DET"), ("CVIQVAM_HOMINI", "DET"), ("QVOQVO_MODO", "DET"), ("QVISNAM_MODVS", "DET")),
+        regle("DET-1", ("ALIQVOT_NAVES", "DET"), ("COMPLVRES_SEVL", "DET"), ("ISTVC_VERBVM", "DET"), ("HIC_SEVL", "DET"),
+              ("VTER_SEVL", "DET"), ("MVLTVM_SEVL", "DET"), ("QVANTVSCVMQVE_SEVL", "DET")),
+        regle("SUB-3", ("COMPLVRES_SEVL", "DET"), ("MVLTVM_SEVL", "DET")), regle("LH-4", ("HIC_SEVL", "DET")),
+        regle("LP-5", ("NEMO_HOMO", "DET"), ("CVIQVAM_HOMINI", "DET"), ("QVOQVO_MODO", "DET"), ("VTER_SEVL", "DET"),
+              ("QVISNAM_MODVS", "DET")), regle("LD-9", ("MVLTVM_SEVL", "DET")), regle("SEG-1", ("HVIVSCE", "un_mot")),
+        regle("LS-10", ("SVA_SPONTE", "NOUN"), ("MANE_VENIT", "ADV")), regle("LA-3", ("MANE_VENIT", "ADV")),
+        regle("GEN-8", ("MANE_VENIT", "ADV")), regle("PAR-2", ("NAE_STVLTVS", "PART")), regle("LA-7", ("NAE_STVLTVS", "PART")),
+        regle("LN-7", ("TERTIA_PARS", "ADJ"), ("TERTIA_SEVL", "NOUN")), regle("NP-5", ("SC", "NOUN")),
+        regle("LE-3", ("SC", "NOUN")), regle("LEM-3", ("QVIRITES", "pluriel")), regle("LEM-2", ("OPORTET", "pers_3")),
+        regle("GEN-3", ("LEVIS_SANS_INDICE", "defaut_du_lemme"))]
+
+
 # familles du 22 décembre 2026 : nom, entrée, domaine, règles, sorties, clés non déterminées à signaler
 def famille_simple(nom, entree, domaine, regles, sorte, sortie, cle):
     def f(ancienne, n):
@@ -3258,6 +3321,7 @@ famille_qui = famille_simple("QUIN", qui_entree, lambda e: BoolVal(True), regles
 famille_gdv = famille_simple("GDV", gdv_entree, lambda e: BoolVal(True), regles_gdv, KV_N, gdv_sortie, "analyse")
 famille_lia = famille_simple("LIA", lia_entree, lambda e: BoolVal(True), regles_lia, AL_N, lia_sortie, "analyse")
 famille_mar = famille_simple("MAR", mar_entree, lambda e: BoolVal(True), regles_mar, AM_N, mar_sortie, "rel")
+famille_lex = famille_simple("LEX", lex_entree, lambda e: BoolVal(True), regles_lex, AX_N, lex_sortie, "analyse")
 famille_jux = famille_simple("JUX", jux_entree, jux_domaine, regles_jux, RJ_N, jux_sortie, "rel")
 
 
@@ -3292,6 +3356,7 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "gdv": "adjectif verbal accordé : dominant, épithète, prédicatif, argument (GER-2/4/6, FIX-3, PRD-1)",
             "lia": "relatif de liaison, quod attinet, nam et (REL-4, EX-2/7, CO-5, QQ-4, PAR-6, FOC-1)",
             "mar": "marges (VOC-4/5, SV-3, ORD-4, PRE-8, IMP-7, NOM-8, COR-9, CIR-7, NEG-8/9)",
+            "lex": "mots classés par plusieurs fiches (DET, SUB-3, LEM, LP, LS, LA, LN, NP-5, SEG-1, PAR-2, GEN-3)",
             "exemples": "phrases analysées de l'or et des exercices contre les listes et les règles"}
 
 
@@ -3305,7 +3370,7 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples", "mes", "rc", "reg", "met", "quin", "jux", "gdv", "lia", "mar"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples", "mes", "rc", "reg", "met", "quin", "jux", "gdv", "lia", "mar", "lex"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
@@ -3315,7 +3380,7 @@ def main():
                       "conv": famille_conv, "listes": famille_listes, "or": famille_or, "exemples": famille_exemples,
                       "mes": famille_mes, "rc": famille_rc, "reg": famille_reg, "met": famille_met,
                       "quin": famille_qui, "jux": famille_jux, "gdv": famille_gdv,
-                      "lia": famille_lia, "mar": famille_mar}[f](ancienne, n)
+                      "lia": famille_lia, "mar": famille_mar, "lex": famille_lex}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

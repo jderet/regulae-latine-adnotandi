@@ -124,3 +124,45 @@ uenit venio VERB 0 root
 ecce ecce INTJ 3 discourse @VOC-4
 tibi tu PRON 3 obl Case=Dat @VOC-4 @OBQ-3
 Sebosus Sebosus PROPN 0 root @VOC-4
+
+§ det-03j DET-3 DET-5
+# note = nemo épithète : DET det, comme quis homo (I, § 11.27)
+nemo nemo DET 2 det @DET-3:U @DET-5:D
+homo homo NOUN 3 nsubj
+uenit venio VERB 0 root
+
+§ det-03k DET-3 LP-5
+# note = quisquis épithète : DET (II, § 18.33)
+quoquo quisquis DET 2 det @DET-3:U @LP-5:L
+modo modus NOUN 3 obl
+fecit facio VERB 0 root
+
+§ det-01m DET-1 SUB-3
+# note = complures seul : DET, quantifiant (I, § 9.24), jamais NOUN
+complures complures DET 2 nsubj @DET-1:U @SUB-3:U
+uenerunt venio VERB 0 root
+
+§ det-01n DET-1
+# note = aliquot : DET, quantifiant (I, § 9.24, 11.27), non NUM
+aliquot aliquot DET 2 det @DET-1:U
+naues navis NOUN 3 nsubj
+uenerunt venio VERB 0 root
+
+§ lp-04c LP-4 DET-1
+# note = istuc : forme d'iste, non un autre lemme (I, § 3.4)
+istuc iste DET 2 det @LP-4:L @DET-1:U
+uerbum verbum NOUN 3 obj
+audio audio VERB 0 root
+
+§ ls-10d LS-10
+# note = sua sponte : sponte nom, sua son déterminant (I, § 11.30)
+sua suus DET 2 det
+sponte sponte NOUN 3 obl @LS-10:UL
+uenit venio VERB 0 root
+
+§ np-06d NP-6
+# note = pridie : adverbe qui régit le nom du jour (Cic. Catil. 1.15 ; I, § 12.24)
+pridie pridie ADV 4 advmod:tmod @NP-6
+Kalendas Kalendae PROPN 1 obl Case=Acc @NP-6
+Ianuarias Januarius ADJ 2 amod @NP-6
+uenit venio VERB 0 root

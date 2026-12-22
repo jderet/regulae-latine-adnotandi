@@ -24,7 +24,7 @@ le-01b 1 lemme=sum,upos=VERB           -> COP-1
 ld-04 1 upos=VERB                      -> PTC-1
 lj-08 1 upos=ADJ                       -> DET-1 conv
 ld-09b 3 upos=ADJ                      -> DET-1 conv
-lp-01 1 upos=DET                       -> DET-2 conv
+lp-01 1 upos=DET                       -> DET-3 conv
 abs-05 1 upos=PRON                     -> DET-3 conv
 det-03b 1 upos=PRON                    -> DET-3 conv
 det-01h 3 lemme=aliqui                 -> DET-3 conv

@@ -22,12 +22,13 @@ UD attaches the parts of a proper name with no internal structure as `flat:name`
 
     **NP-4.** A common noun joined to a proper name (*Pontio Pilato praesidi*, *Andrea clerico*, *rex Ptolemaeus*) falls under apposition ([NOM-3](nomen.md#rule)). Two people named in a row, with or without a conjunction (*Castorem Pollucemque*), are coordinated: `conj` ([CO-1](coordinatio.md#rule)).
 
-    **NP-5.** An abbreviated word (*M.*, *C.*, *Cn.*, *Kal.*, *Id.*, *Non.*, *a. d.*, *cos.*, *cap.*, *S.P.Q.R.*) keeps its written form in FORM, full stop included. It receives the lemma, category and features of the full word, plus `Abbr=Yes`, and the relation that word would receive. A multiword initialism written as one token (*S.P.Q.R.*) is a single `PROPN` token, not split.
+    **NP-5.** An abbreviated word (*M.*, *C.*, *Cn.*, *Kal.*, *Id.*, *Non.*, *a. d.*, *cos.*, *cap.*, *S.P.Q.R.*) keeps its written form in FORM, full stop included. It receives the lemma, category and features of the full word, plus `Abbr=Yes`, and the relation that word would receive. A multiword initialism written as one token (*S.P.Q.R.*) is a single token, not split: `PROPN` if it names an entity (*S.P.Q.R.*), `NOUN` otherwise (*S.C.* "decree of the senate").
 
     **NP-6.** Dates:
 
     - *Kalendis Ianuariis*, *Idibus Martiis*: the day noun is `obl:tmod` of the verb, and the month name, an adjective, is its `amod`;
     - *ante diem tertium Kalendas Apriles* (*a. d. III Kal. Apr.*): *diem* is `obl:tmod` of the verb, *ante* is its `case`, *tertium* (or *III*) its `amod` ([NUM-5](numeri.md#rule)), *Kalendas* its `nmod`, and *Apriles* `amod` of *Kalendas*;
+    - *pridie Kalendas Ianuarias*, *postridie Idus*: *pridie* is an adverb, `ADV` `advmod:tmod` of the verb ([LT-3](loca-tempora.md#rule)), and the day noun it governs is its `obl`;
     - a consular date (*M. Messala M. Pisone consulibus*) is an ablative absolute ([ABS-1](ablativus-absolutus.md#rule)): *consulibus* is the `advcl:abs` head, and the consuls' names are its `nsubj`, coordinated with each other.
 
 **Tests.**
@@ -39,6 +40,7 @@ UD attaches the parts of a proper name with no internal structure as `flat:name`
 
 - Pinkster describes proper names within the noun phrase (I, ch. 11) and the combinations of nouns that look like appositions (§ 11.81, § 11.89).
 - A proper name and a noun of office form a restrictive apposition (§ 11.81). Hence NP-4.
+- In *pridie Kalendas Ianuarias* he takes *pridie* as an adverb governing a noun phrase, not a preposition, since it is normally used without a case form; he finds the accusative *Kalendas* hard to explain, there as in *ante diem tertium Kalendas* (I, § 12.24).
 - UD provides `flat:name` for multiword person names, headed on the left, and ordinary syntactic analysis for names with internal structure. It provides `Abbr=Yes` for abbreviations, whose written form is kept.
 - The treebanks that annotate the most compound names use `flat:name`: PROIEL 452 same-case cases out of 480, Perseus 17 out of 17.
 

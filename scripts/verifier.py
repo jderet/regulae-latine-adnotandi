@@ -27,11 +27,12 @@ DET = {"hic", "ille", "iste", "ipse", "idem", "is", "omnis", "totus", "cunctus",
        "ceterus", "reliquus", "nullus", "ullus", "uter", "uterque", "neuter", "quicumque",
        "multus", "paucus", "tantus", "talis", "quantus", "qualis", "tot", "quot", "meus", "tuus", "suus",
        "noster", "uester", "nonnullus", "plerusque", "ambo", "alteruter", "uterlibet", "uteruis",
-       "uniuersus", "totidem"}
-PRON = {"ego", "tu", "nos", "uos", "sui", "quisquam", "nemo", "nihil"}
+       "uniuersus", "totidem", "aliquot", "complures", "qualiscumque", "quantuscumque", "quotcumque", "quotquot",
+       "utercumque"}
+PRON = {"ego", "tu", "nos", "uos", "sui", "nihil", "nonnihil"}
 # DET-3 : un mot, un lemme ; PRON seul, DET avec un nom
 QU = {"qui", "quis", "aliquis", "quispiam", "quidam", "quisque", "unusquisque", "quilibet", "quiuis", "ecquis",
-      "numquis"}
+      "numquis", "quisnam", "quisquis", "quisquam", "nemo", "nonnemo"}
 LEMMES_QU = {"aliqui": "aliquis", "ecqui": "ecquis"}
 # SUB-3 : pluriels substantivés des quantifiants, sous le singulier
 PLURIELS_Q = {"omnes": "omnis", "omnia": "omnis", "cuncti": "cunctus", "cuncta": "cunctus", "multi": "multus",
@@ -303,6 +304,8 @@ def verifier(mots):
             E.append(("PAR-2", m["id"], f"{lem} {up}"))
         elif lem in PARTICULES and r.startswith("advmod"):
             E.append(("PAR-2", m["id"], f"{lem} {r}"))
+        if forme.lower() == "nae" and up not in ("PART", "X"):            # nae « certes », comme equidem
+            E.append(("PAR-2", m["id"], f"nae {up}"))
         if lem == "uero" and (up, r) not in (("PART", "discourse"), ("ADV", "advmod"), ("ADV", "root")) and r != "fixed":
             E.append(("PAR-2", m["id"], f"uero {up} {r}"))
         if lem == "ceterum" and (up != "CCONJ" or r != "cc") and r not in ("fixed", "conj"):

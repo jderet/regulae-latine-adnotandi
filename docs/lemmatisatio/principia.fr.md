@@ -54,7 +54,7 @@ La catégorie (UPOS) et les traits relèvent des [fiches](../phaenomena/index.md
 
     **LX-6. Un mot, une entrée.** Toutes les formes d'un paradigme reçoivent le même lemme et le même `Lemme=`, y compris les formes supplétives, archaïques, syncopées ou fautives : *tuli*, *latus* → *fero* ; *siet* → *sum* ; *amasti* → *amo* ; *duim* → *do*. Deux mots qui ne diffèrent que par la graphie ont un seul lemme (*tento* / *tempto*). Deux mots qui diffèrent par le sens ou par la flexion en ont deux, même si les dictionnaires les impriment dans le même article (*tempus* « temps » et *tempus* « tempe »).
 
-    **LX-7. Lemme et catégorie.** Le lemme est déterminé par le Vocabularium, l'UPOS par les fiches. Quand la nature notée par le Vocabularium contredit la catégorie que les fiches imposent (*nemo*, noté nom, est `PRON` par [DET-2](../phaenomena/determinans.md#regle) ; *aio*, noté participe-adjectif, est `VERB`), on garde le lemme et l'identifiant du Vocabularium et l'UPOS des fiches. L'écart est un défaut du Vocabularium, à signaler à ses mainteneurs, et non une raison de changer de lemme.
+    **LX-7. Lemme et catégorie.** Le lemme est déterminé par le Vocabularium, l'UPOS par les fiches. Quand la nature notée par le Vocabularium contredit la catégorie que les fiches imposent (*nemo*, noté nom, est `PRON` ou `DET` par [DET-3](../phaenomena/determinans.md#regle) ; *mane*, noté nom, est `ADV` ([LS-10](substantiua.md)) ; *aio*, noté participe-adjectif, est `VERB`), on garde le lemme et l'identifiant du Vocabularium et l'UPOS des fiches. L'écart est un défaut du Vocabularium, à signaler à ses mainteneurs, et non une raison de changer de lemme.
 
     **LX-8. Mots hors lexique.** Un mot qu'aucune règle ne rattache à une entrée reçoit :
 

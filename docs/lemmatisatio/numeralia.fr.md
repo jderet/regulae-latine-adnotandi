@@ -13,6 +13,6 @@
 
     **LN-5. Chiffres.** Un nombre écrit en chiffres romains (*XII*, *III*, *iii*) ou arabes (*12*) a sa forme pour lemme, telle qu'écrite, avec `NumForm=Roman` pour les chiffres romains et la valeur en MISC (`NumValue=12`) (décision 53). On ne le remplace jamais par le nombre en lettres (PROIEL : *III* ⇒ *tres*). Un chiffre romain suivi d'une abréviation ordinale reste un seul mot.
 
-    **LN-6. Composés.** Un nombre composé écrit en plusieurs mots (*viginti quinque*, *duodeviginti*) : chaque mot a son lemme ; écrit en un mot (*duodeviginti*, *undeviginti*), lemme = la vedette du Vocabularium.
+    **LN-6. Composés.** Un nombre composé écrit en plusieurs mots (*viginti quinque*) : chaque mot a son lemme ; écrit en un mot (*duodeviginti*, *undeviginti*), lemme = la vedette du Vocabularium.
 
-    **LN-7. Fractions et nombres nominaux.** *dimidium*, *tertia* (pars), *as*, *semis*, *bes*, *triens*, *quadrans* : noms, lemme du Vocabularium.
+    **LN-7. Fractions et nombres nominaux.** *dimidium*, *tertia* « le tiers » (sans *pars* ; *tertia pars* : `ADJ`, [NUM-4](../phaenomena/numeri.md#regle)), *as*, *semis*, *bes*, *triens*, *quadrans* : noms, lemme du Vocabularium.

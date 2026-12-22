@@ -815,3 +815,10 @@ ger-06c	res publica mihi traditur sustinenda
 rel-04b	Caesar uenit; quem uidi.
 par-06c	nam et Caesar uenit
 voc-04c	ecce tibi Sebosus
+det-03j	nemo homo uenit
+det-03k	quoquo modo fecit
+det-01m	complures uenerunt
+det-01n	aliquot naues uenerunt
+lp-04c	istuc uerbum audio
+ls-10d	sua sponte uenit
+np-06d	pridie Kalendas Ianuarias uenit

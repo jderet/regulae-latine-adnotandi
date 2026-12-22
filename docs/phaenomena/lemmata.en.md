@@ -18,7 +18,7 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
 
     **LEM-2.** Verbs:
 
-    - the lemma is the first person singular present indicative, active (*dico*), or passive in form for deponents (*sequor*);
+    - the lemma is the first person singular present indicative, active (*dico*), or passive in form for deponents (*sequor*); an impersonal verb keeps the third person if that is the Vocabularium's headword (*oportet*, *licet*, [LV-1](../lemmatisatio/verba.md));
     - every form of "to be" has the lemma *sum*, including the *st* split off *certumst*;
     - *possum*, *fio*, *nolo* and *malo* have their own lemma, and so does *videor* "seem" (adnotationes-latinae standard);
     - participles, gerunds, gerundives and supines take the verb's lemma, except lexicalised participles ([PTC-5](participium.md#rule)).
@@ -26,7 +26,7 @@ This page settles the lemma and the feature set. It takes the lemma conventions 
     **LEM-3.** Nouns:
 
     - the lemma is the nominative singular, or the plural for *pluralia tantum* (*arma*, *castra*, *tenebrae*);
-    - peoples take the singular (*Germanus*, not *Germani*);
+    - peoples take the singular (*Germanus*, not *Germani*), except those missing from the list of peoples, kept as the Vocabularium publishes them (*Quirites*, [LS-4](../lemmatisatio/substantiua.md));
     - a proper name keeps the nominative of its own declension, Greek included (*Dido*, *Giton*); a woman's name is its own lemma (*Iulia*, not *Iulius*);
     - a nominalised adjective follows [SUB-1](substantiuum.md#rule).
 

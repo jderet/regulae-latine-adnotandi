@@ -20,24 +20,24 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Proposition relative](#proposition-relative) | 5 | 21 | 33 |
 | [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 4 | 14 | 19 |
 | [Adjectif prédicatif](#adjectif-predicatif) | 3 | 11 | 11 |
-| [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 10 | 10 |
+| [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 11 | 11 |
 | [Génitif possessif : *eius*, *illius*](#genitif-possessif-eius-illius) | 4 | 11 | 13 |
 | [Complément d'agent](#complement-dagent) | 5 | 13 | 15 |
 | [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 22 | 35 |
 | [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
-| [Lieu et temps](#lieu-et-temps) | 7 | 38 | 41 |
+| [Lieu et temps](#lieu-et-temps) | 7 | 39 | 42 |
 | [Emplois des cas et des constructions](#emplois-des-cas-et-des-constructions) | 6 | 19 | 22 |
-| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 35 | 51 |
+| [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 40 | 57 |
 | [Discours rapporté](#discours-rapporte) | 7 | 17 | 24 |
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
 | [Interrogation](#interrogation) | 10 | 34 | 51 |
 | [Négation](#negation) | 10 | 33 | 46 |
-| [Particules et connecteurs](#particules-et-connecteurs) | 7 | 23 | 35 |
+| [Particules et connecteurs](#particules-et-connecteurs) | 7 | 24 | 36 |
 | [Prépositions](#prepositions) | 8 | 31 | 39 |
 | [Groupe nominal](#groupe-nominal) | 8 | 24 | 29 |
 | [Vocatif et interjections](#vocatif-et-interjections) | 6 | 17 | 24 |
 | [Nombres](#nombres) | 7 | 16 | 23 |
-| [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 15 | 25 |
+| [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 16 | 28 |
 | [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 25 | 32 |
 | [Double accusatif](#double-accusatif) | 9 | 18 | 28 |
 | [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 20 | 27 |
@@ -58,15 +58,15 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Prépositions, conjonctions, particules, interjections](#lemmatisation-prepositions-conjonctions-particules-interjections) | 6 | 15 | 18 |
 | [Lemmatisation · Nombres](#lemmatisation-nombres) | 7 | 15 | 17 |
 | [Lemmatisation · Principes et procédure](#lemmatisation-principes-et-procedure) | 9 | 21 | 22 |
-| [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 20 | 23 |
+| [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 22 | 25 |
 | [Lemmatisation · Noms propres](#lemmatisation-noms-propres) | 7 | 15 | 21 |
 | [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 21 | 28 |
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
-| [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
+| [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 27 | 31 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **396** | **822** | **1609** |
+| **Total** | **396** | **829** | **1624** |
 
-Les phrases comptent les 817 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 824 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -1526,7 +1526,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### SUB-3
 
-[SUB-3](phaenomena/substantiuum.md#regle) : Les pluriels substantivés des quantifiants de [DET-1](phaenomena/determinans.md#regle) sont `DET`, sous le lemme du singulier, même quand le Lewis & Short ou le Vocabularium leur donne une entrée de nom (exception à SUB-1 et à [LS-3](lemmatisatio/substantiua.md)) : *omnes*, *omnia* ⇒ *omnis* ; *cuncti*, *cuncta* ⇒ *cunctus* ; *multi*, *multa* ⇒ *multus* ; *pauci*, *pauca* ⇒ *paucus* ; *ceteri*, *cetera* ⇒ *ceterus* ; *reliqui* ⇒ *reliquus* ; *plerique* ⇒ *plerusque* ; *nonnulli* ⇒ *nonnullus*.
+[SUB-3](phaenomena/substantiuum.md#regle) : Les pluriels substantivés des quantifiants de [DET-1](phaenomena/determinans.md#regle) sont `DET`, sous le lemme du singulier, même quand le Lewis & Short ou le Vocabularium leur donne une entrée de nom (exception à SUB-1 et à [LS-3](lemmatisatio/substantiua.md)) : *omnes*, *omnia* ⇒ *omnis* ; *cuncti*, *cuncta* ⇒ *cunctus* ; *multi*, *multa* ⇒ *multus* ; *pauci*, *pauca* ⇒ *paucus* ; *ceteri*, *cetera* ⇒ *ceterus* ; *reliqui* ⇒ *reliquus* ; *plerique* ⇒ *plerusque* ; *nonnulli* ⇒ *nonnullus* ; *complures* et *aliquot*, sans singulier, gardent leur forme.
 
 - `sub-03a` *omnia uidit*
     - *omnia* : `DET`, lemme *omnis*
@@ -1542,6 +1542,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `sub-03e` *omnes uenerunt*
     - *omnes* : `DET`, lemme *omnis*
     - *omnes « tout le monde » : DET sous omnis, malgré l'entrée de nom du Vocabularium*
+- `det-01m` *complures uenerunt*
+    - *complures* : `DET`
+    - *complures seul : DET, quantifiant (I, § 9.24), jamais NOUN*
 
 ### Génitif possessif : *eius*, *illius*
 
@@ -2006,6 +2009,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cor-07b` *quanto diutius manet, tanto magis timet*
     - *diutius* : tête *manet*, `advmod:tmod`
     - *quanto… tanto : quanto obl de sa proposition advcl:cmp, tanto obl du comparatif*
+- `ls-10b` *mane uenit*
+    - *mane* : `advmod:tmod`
+    - *mane : adverbe de temps, bien que noté nom au Vocabularium (I, § 3.4)*
 
 #### LT-4
 
@@ -2223,15 +2229,22 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `det-01k` *alterutram partem elige*
     - *alterutram* : `DET`
     - *alteruter : DET, comme uter (Pinkster I, § 11.116)*
+- `det-01m` *complures uenerunt*
+    - *complures* : `DET`
+    - *complures seul : DET, quantifiant (I, § 9.24), jamais NOUN*
+- `det-01n` *aliquot naues uenerunt*
+    - *aliquot* : `DET`
+    - *aliquot : DET, quantifiant (I, § 9.24, 11.27), non NUM*
+- `lp-04c` *istuc uerbum audio*
+    - *istuc* : `DET`
+    - *istuc : forme d'iste, non un autre lemme (I, § 3.4)*
 
 #### DET-2
 
-[DET-2](phaenomena/determinans.md#regle) : Les pronoms qui ne s'emploient que seuls sont `PRON` : *ego*, *tu*, *nos*, *uos*, *sui*, *quisquam* / *quicquam* (son déterminant est *ullus*), *nemo*, *nihil*.
+[DET-2](phaenomena/determinans.md#regle) : Les pronoms qui ne s'emploient que seuls sont `PRON` : *ego*, *tu*, *nos*, *uos*, *sui*, *nihil*, *nonnihil*.
 
 - `det-02` *ego nemini quicquam credo*
     - *ego* : `PRON`
-    - *nemini* : `PRON`, lemme *nemo*
-    - *quicquam* : `PRON`, lemme *quisquam*
     - *pronoms : PRON*
 - `det-02b` *nihil uidit*
     - *nihil* : `PRON`
@@ -2239,7 +2252,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### DET-3
 
-[DET-3](phaenomena/determinans.md#regle) : L'interrogatif, le relatif et les indéfinis en *qu-* : *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* et *quiuis*, ainsi que les interrogatifs indéfinis *ecquis* (*ecqui*) et *numquis* ([INT-3](phaenomena/interrogatio.md#regle)), qui gardent leur lemme.
+[DET-3](phaenomena/determinans.md#regle) : L'interrogatif, le relatif et les indéfinis en *qu-* : *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* et *quiuis*, ainsi que les interrogatifs indéfinis *ecquis* (*ecqui*) et *numquis* ([INT-3](phaenomena/interrogatio.md#regle)), l'interrogatif renforcé *quisnam* (*quinam*), le relatif indéfini *quisquis*, *quisquam* (*quicquam*), *nemo* et *nonnemo*, qui gardent leur lemme.
 
 - `abs-05` *quibus rebus cognitis Caesar profectus est*
     - *quibus* : tête *rebus*, `det`, `DET`
@@ -2257,6 +2270,10 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *cuique* : `DET`
     - *aliqua* : `DET`, lemme *aliquis*
     - *quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
+- `det-02` *ego nemini quicquam credo*
+    - *nemini* : `PRON`, lemme *nemo*
+    - *quicquam* : `PRON`, lemme *quisquam*
+    - *pronoms : PRON*
 - `det-02c` *aliquis uenit*
     - *aliquis* : `PRON`, lemme *aliquis*
     - *aliquis employé seul : PRON*
@@ -2293,6 +2310,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cor-09b` *quasi quidam uenit*
     - *quidam* : `PRON`
     - *quasi « pour ainsi dire » : ADV advmod du mot modifié ; quidam seul : PRON*
+- `det-03j` *nemo homo uenit*
+    - *nemo* : `DET`
+    - *nemo épithète : DET det, comme quis homo (I, § 11.27)*
+- `det-03k` *quoquo modo fecit*
+    - *quoquo* : `DET`
+    - *quisquis épithète : DET (II, § 18.33)*
 
 #### DET-4
 
@@ -2326,6 +2349,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `det-05` *liber meus est*
     - *meus* : racine
     - *DET attribut : tête de la proposition*
+- `det-03j` *nemo homo uenit*
+    - *nemo* : `det`
+    - *nemo épithète : DET det, comme quis homo (I, § 11.27)*
 
 ### Discours rapporté
 
@@ -2931,7 +2957,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### PAR-2
 
-[PAR-2](phaenomena/particulae.md#regle) : Les connecteurs et les particules d'interaction sont `PART` et dépendent en `discourse` (PAR-3) : *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, et *uero* connecteur.
+[PAR-2](phaenomena/particulae.md#regle) : Les connecteurs et les particules d'interaction sont `PART` et dépendent en `discourse` (PAR-3) : *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, *ne* (*nae*) « certes », et *uero* connecteur.
 
 - `par-02a` *nam Caesar uenit*
     - *nam* : tête *uenit*, `discourse`, `PART`
@@ -2960,6 +2986,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `par-03a` *cum autem uenisset, abiit*
     - *autem* : `PART`
     - *connecteur dans une subordonnée initiale : il dépend du prédicat principal*
+- `li-03` *nae stultus es*
+    - *nae* : `PART`
+    - *nae « certes » ⇒ ne ; PART comme equidem (I, § 6.2)*
 - `gen-01b` *ille quidem uenit*
     - *quidem* : `discourse`
     - *règle qui nomme le lemme contre règle de classe : quidem est PART (LA-7), non ADV comme les adverbes*
@@ -3582,6 +3611,11 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *Kal.* : tête *d.*, `nmod`
     - *Apr.* : tête *Kal.*, `amod`
     - *a. d. III Kal. Apr. : diem obl:tmod, ante case, III amod, Kalendas nmod, Apriles amod de Kalendas*
+- `np-06d` *pridie Kalendas Ianuarias uenit*
+    - *pridie* : tête *uenit*, `advmod:tmod`
+    - *Kalendas* : tête *pridie*, `obl`
+    - *Ianuarias* : tête *Kalendas*, `amod`
+    - *pridie : adverbe qui régit le nom du jour (Cic. Catil. 1.15 ; I, § 12.24)*
 
 ### Verbes impersonnels et réfléchi
 
@@ -5431,7 +5465,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *cum* : `SCONJ`, lemme *cum*
 - `li-03` *nae stultus es*
     - *nae* : lemme *ne*
-    - *nae « certes » ⇒ ne*
+    - *nae « certes » ⇒ ne ; PART comme equidem (I, § 6.2)*
 
 #### LI-4
 
@@ -5721,6 +5755,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *particule -ce : lemme du démonstratif ; tot indéclinable*
 - `lp-04b` *tot homines*
     - *tot* : lemme *tot*
+- `lp-04c` *istuc uerbum audio*
+    - *istuc* : lemme *iste*
+    - *istuc : forme d'iste, non un autre lemme (I, § 3.4)*
 
 #### LP-5
 
@@ -5741,6 +5778,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `det-03d` *qui uocat?*
     - *qui* : lemme *quis*
     - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
+- `det-03k` *quoquo modo fecit*
+    - *quoquo* : lemme *quisquis*
+    - *quisquis épithète : DET (II, § 18.33)*
 
 #### LP-6
 
@@ -6225,8 +6265,11 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *instar* : lemme *instar*
     - *nom indéclinable : sa forme pour lemme*
 - `ls-10b` *mane uenit*
-    - *mane* : lemme *mane*
-    - *nom indéclinable : mane*
+    - *mane* : `ADV`, lemme *mane*
+    - *mane : adverbe de temps, bien que noté nom au Vocabularium (I, § 3.4)*
+- `ls-10d` *sua sponte uenit*
+    - *sponte* : `NOUN`, lemme *sponte*
+    - *sua sponte : sponte nom, sua son déterminant (I, § 11.30)*
 
 ### Lemmatisation · Verbes
 
@@ -6421,7 +6464,7 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `ld-04` *praedicta causa ualet* | 1 *praedicta* | upos ADJ → VERB | PTC-1 |  |
 | `lj-08` *totius urbis* | 1 *totius* | upos DET → ADJ | DET-1 | ✓ |
 | `ld-09b` *multum potest multum* | 3 *multum* | upos DET → ADJ | DET-1 | ✓ |
-| `lp-01` *neminem uidi* | 1 *neminem* | upos PRON → DET | DET-2 | ✓ |
+| `lp-01` *neminem uidi* | 1 *neminem* | upos PRON → DET | DET-3 | ✓ |
 | `abs-05` *quibus rebus cognitis Caesar profectus est* | 1 *quibus* | upos DET → PRON | DET-3 | ✓ |
 | `det-03b` *quis homo uenit?* | 1 *quis* | upos DET → PRON | DET-3 | ✓ |
 | `det-01h` *cuique homini aliqua uirtus est* | 3 *aliqua* | lemme aliquis → aliqui | DET-3 | ✓ |

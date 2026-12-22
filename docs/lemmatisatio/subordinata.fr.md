@@ -187,7 +187,7 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
     - **Fondu dans un nom ou un adjectif.** *occulte* n'est qu'une vedette de *occultum* `NOUN` (L048233). Le mot reçoit alors le lemme construit *occulte* (LX-8), sans identifiant et avec `Doute=lemme_hors_vocabularium`. Il en va de même de ses degrés (*occultius*, *occultissime* ⇒ *occulte*).
     - **Publié au superlatif.** L'adverbe *multum* n'a pas d'entrée propre : le Vocabularium le range sous *plurimum* (L054792, sur la foi du Georges). Le lemme est le positif *multum* (LA-4, LD-2), avec l'identifiant de cette entrée.
 
-    Ces défauts ne changent pas le lemme d'un nom. Un `NOUN` n'est jamais lemmatisé sous un adverbe : *multum* « beaucoup de choses » ⇒ *multus* (LD-5). En revanche, *noctu* reste sous *nocte*, parce que le Vocabularium en fait une graphie de *nocte* (LG).
+    Ces défauts ne changent pas le lemme d'un nom. Un nom ou un déterminant n'est jamais lemmatisé sous un adverbe : *multum* « beaucoup de choses » ⇒ *multus*, `DET` ([SUB-3](../phaenomena/substantiuum.md#regle)). En revanche, *noctu* reste sous *nocte*, parce que le Vocabularium en fait une graphie de *nocte* (LG).
 
 ## 5. Tests
 

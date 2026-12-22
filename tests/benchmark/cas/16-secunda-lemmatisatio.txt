@@ -159,7 +159,7 @@ transierunt transeo VERB 0 root
 quadrantem quadrans NOUN 2 obj @LN-7:UL
 soluit solvo VERB 0 root
 
-§ lx-07b LX-7 DET-2
+§ lx-07b LX-7 DET-3
 # note = nemo : lemme du Vocabularium (noté nom), UPOS PRON imposée par la fiche
 nemo nemo PRON 2 nsubj @LX-7:UL
 uenit venio VERB 0 root
@@ -294,9 +294,9 @@ claudit claudo VERB 0 root
 Aenean Aeneas PROPN 2 obj Variant=Greek @LS-9:LF
 uidit video VERB 0 root
 
-§ ls-10b LS-10
-# note = nom indéclinable : mane
-mane mane NOUN 2 obl:tmod @LS-10:L
+§ ls-10b LS-10 LT-3
+# note = mane : adverbe de temps, bien que noté nom au Vocabularium (I, § 3.4)
+mane mane ADV 2 advmod:tmod @LS-10:UL @LT-3:D
 uenit venio VERB 0 root
 
 § lv-09b LV-9

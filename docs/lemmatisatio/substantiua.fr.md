@@ -19,7 +19,7 @@
 
     **LS-5. Noms en *-ius*, *-ium*.** Le génitif en *-i* (*consili*, *ingeni*) et le vocatif en *-i* (*fili*) ont le lemme en *-ius* / *-ium*.
 
-    **LS-6. Noms issus d'adjectifs ou de participes.** Un adjectif ou un participe employé comme nom est `NOUN` sous un lemme de nom **si et seulement si** le Vocabularium a pour ce sens une entrée de nom ([SUB-1](../phaenomena/substantiuum.md#regle)) : *amicus*, *inimicus*, *vicinus*, *socius*, *familiaris*, *dextera*, *sinistra*, *bonum*, *malum*, *verum*, *factum*, *dictum*, *mandatum*, *legatus*, *praefectus*, *natus* « fils » (*natus* 2), *fera*, *Superi*, *mortalis* 2, *juvenis* 2, *complures* 2. Sinon le mot garde la catégorie et le lemme de l'adjectif ou du verbe (*fortes*, *miseri*, *Romani* ⇒ LR-3). Les pluriels des quantifiants font exception : *omnes*, *omnia*, *multi*, *pauci*, *pauca*, *nonnulli* ont une entrée de nom, mais sont `DET` sous le singulier ([SUB-3](../phaenomena/substantiuum.md#regle)).
+    **LS-6. Noms issus d'adjectifs ou de participes.** Un adjectif ou un participe employé comme nom est `NOUN` sous un lemme de nom **si et seulement si** le Vocabularium a pour ce sens une entrée de nom ([SUB-1](../phaenomena/substantiuum.md#regle)) : *amicus*, *inimicus*, *vicinus*, *socius*, *familiaris*, *dextera*, *sinistra*, *bonum*, *malum*, *verum*, *factum*, *dictum*, *mandatum*, *legatus*, *praefectus*, *natus* « fils » (*natus* 2), *fera*, *Superi*, *mortalis* 2, *juvenis* 2. Sinon le mot garde la catégorie et le lemme de l'adjectif ou du verbe (*fortes*, *miseri*, *Romani* ⇒ LR-3). Les pluriels des quantifiants font exception : *omnes*, *omnia*, *multi*, *pauci*, *pauca*, *nonnulli*, *complures* ont une entrée de nom, mais sont `DET` sous le singulier ([SUB-3](../phaenomena/substantiuum.md#regle)).
 
     **LS-7. Noms verbaux.** Les noms d'action ou d'agent ont leur propre lemme (*lectio*, *lector*, *auditus*, *cursus*, *motus*). Une forme en *-u* / *-um* est le supin `VERB` sauf dans les cas de [SUP-5](../phaenomena/supinum.md#regle).
 
@@ -27,7 +27,7 @@
 
     **LS-9. Noms grecs.** Un nom grec latinisé a le lemme du Vocabularium (finale latine ou grecque selon la vedette : *rhombos* ⇒ *rhombus*, *atomos* ⇒ *atomum* ; *poesis*, *Musa*). Les formes à flexion grecque (*poesin*, *aera*, *Aenean*) ont le même lemme, avec `Variant=Greek` sur la forme seulement ([décision 49](../normes/adnotationes.md)). Un mot écrit en alphabet grec relève de LE-1.
 
-    **LS-10. Noms indéclinables.** Un nom indéclinable a sa forme pour lemme : *fas*, *nefas*, *instar*, *mane*, *pondo*, *nihil* (LP-8) ; les noms hébreux de la Vulgate (*manna*, *pascha*, *sabbatum*) ⇒ vedette du Vocabularium, sinon LE-2.
+    **LS-10. Noms indéclinables.** Un nom indéclinable a sa forme pour lemme : *fas*, *nefas*, *instar*, *pondo*, *sponte*, *nihil* (LP-8, mais `PRON`) ; *sponte* est toujours `NOUN`, `obl` du verbe, avec ou sans possessif (*sua sponte* : *sua* `det`) : Pinkster y lit *suus* au sens de *proprius*, qui le remplace en latin tardif (*sponte propria*, I, § 11.30) ; *mane* n'est pas un nom, mais un adverbe (« *the indeclinable adverb mane* », I, § 3.4), même modifié (*mane nouum*) : `ADV` `advmod:tmod` ; les noms hébreux de la Vulgate (*manna*, *pascha*, *sabbatum*) ⇒ vedette du Vocabularium, sinon LE-2.
 
 ## Tests
 

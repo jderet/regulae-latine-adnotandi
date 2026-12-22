@@ -21,7 +21,7 @@ Le lemme des pronoms et des déterminants est fixé par des listes fermées (LX-
 
     **LP-3. Possessifs.** *meus* (aussi *mi* vocatif), *tuus*, *suus*, *noster*, *vester* (*voster*), *cuius, a, um* adjectif possessif archaïque ⇒ *cujus* 1 s'il est interrogatif (*cuium pecus ?* « à qui ce troupeau ? »), *cujus* 2 s'il est relatif ; *cuius* génitif de *qui* ou *quis* ⇒ *qui* ou *quis* (LP-5). *nostri* génitif du pronom (« de nous ») ⇒ *nos* ; *nostri* nominatif pluriel de l'adjectif ⇒ *noster*. Un possessif seul (*sui* « les siens ») garde *suus* ([POS-4](../phaenomena/possessiuus.md#regle)).
 
-    **LP-4. Démonstratifs, anaphoriques, identité.** *hic* (*hice*, *haec*, *hoc*, *huiusce*), *iste*, *ille* (*olle*), *is*, *idem*, *ipse* (*ipsus*, *ipsissimus*), *talis*, *tantus*, *tot* (indéclinable : lemme *tot*), *totidem*. Les formes à particule *-ce*, *-c*, *-met* gardent le lemme du démonstratif : *huiusce* ⇒ *hic*, *eccum*, *eccam*, *eccillum* ⇒ *ecce* (un mot ; le Vocabularium en fait des formes d'*ecce*). Les composés scolastiques écrits en un mot (*egoipse*, *seipsum*, *nosmetipsi*) sont découpés (SEG-5) : *seipsum* ⇒ *sui* + *ipse*.
+    **LP-4. Démonstratifs, anaphoriques, identité.** *hic* (*hice*, *haec*, *hoc*, *huiusce*), *iste*, *ille* (*olle*), *is*, *idem*, *ipse* (*ipsus*, *ipsissimus*), *talis*, *tantus*, *tot* (indéclinable : lemme *tot*), *totidem*. Les formes à particule *-ce*, *-c*, *-met* gardent le lemme du démonstratif : *huiusce* ⇒ *hic*, *istic*, *istaec*, *istuc* ⇒ *iste*, *illic*, *illaec*, *illuc* pronoms ⇒ *ille* (Pinkster appelle *istuc* un déterminant, I, § 3.4 ; les adverbes *istic*, *illic* « là » gardent leur lemme), *eccum*, *eccam*, *eccillum* ⇒ *ecce* (un mot ; le Vocabularium en fait des formes d'*ecce*). Les composés scolastiques écrits en un mot (*egoipse*, *seipsum*, *nosmetipsi*) sont découpés (SEG-5) : *seipsum* ⇒ *sui* + *ipse*.
 
     **LP-5. Interrogatif, indéfinis en *qu-*, relatif : un mot, un lemme.** Le lemme est celui du mot, et non de l'emploi ni de la forme ([DET-3](../phaenomena/determinans.md#regle)). La catégorie, elle, suit l'emploi : `PRON` seul, `DET` accordé à un nom.
 
@@ -31,12 +31,15 @@ Le lemme des pronoms et des déterminants est fixé par des listes fermées (LX-
     | interrogatif | *quis* | *quis venit?*, *quid vis?*, *qui vocat?*, *qui sunt?* | *quis homo?*, *qui vir?*, *quod facinus?*, *quae mater?* |
     | indéfini après *si*, *nisi*, *ne*, *num* | *quis* | *si quis*, *ne quid* | *si qua res*, *ne quis tumultus* |
     | indéfini « quelque, quelqu'un » | *aliquis* | *aliquis*, *aliquid* | *aliqua res*, *aliquod tempus* |
-    | « quelqu'un » | *quisquam*, *quispiam* | *quisquam*, *quispiam* | *ullus*, *quispiam* (*quodpiam*) |
+    | « quelqu'un » | *quisquam*, *quispiam* | *quisquam*, *quispiam* | *quisquam* (*cuiquam homini*), *quispiam* (*quodpiam*) |
     | « chacun » | *quisque* | *quisque* | *quisque* (*unusquisque* ⇒ *unusquisque*) |
     | « un certain » | *quidam* | *quidam* | *quidam* |
-    | « quiconque » | *quicumque*, *quisquis* | *quisquis* | *quicumque* |
+    | « quiconque » | *quisquis* | *quisquis* | *quisquis* (*quoquo modo*) |
+    | « quiconque » | *quicumque* | — (`DET` même seul, [DET-1](../phaenomena/determinans.md#regle)) | *quicumque* |
+    | « qui donc ? » | *quisnam* (*quinam*) | *quisnam* | *quisnam* |
+    | « personne » | *nemo* | *nemo* | *nemo* (*nemo homo*) |
     | « n'importe lequel » | *quivis*, *quilibet* | *quivis*, *quilibet* | *quivis*, *quilibet* |
-    | « lequel des deux » | *uter* | *uter* | *uter* |
+    | « lequel des deux » | *uter* | — (`DET` même seul, [DET-1](../phaenomena/determinans.md#regle)) | *uter* |
 
     Les formes communes (*quae*, *quod*, *quo*, *cui*, *quem*…) prennent le lemme du mot : *quis* si elles posent une question ou forment l'indéfini après *si*, *qui* si elles sont relatives. Le trait `PronType` (`Int`, `Ind`, `Rel`) note ce choix. *quid* adverbe « pourquoi » (`ADV`) ⇒ *quis*. *qui* adverbe « comment » (`ADV`, *qui fit ut*) ⇒ *qui* 2. *quod* conjonction (`SCONJ`) et *quod* connecteur (`PART`, *quod si*, [FIX-4](../phaenomena/fixed.md#regle)) ⇒ *quod* 1 (entrée de conjonction). *quo*, *qua*, *quam* adverbes ou conjonctions ont leur propre entrée (LI-3).
 

@@ -5247,3 +5247,45 @@
 1	ecce	_	_	_	_	_	_	_	_
 2	tibi	_	_	_	_	_	_	_	_
 3	Sebosus	_	_	_	_	_	_	_	_
+
+# sent_id = det-03j
+# text = nemo homo uenit
+1	nemo	_	_	_	_	_	_	_	_
+2	homo	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = det-03k
+# text = quoquo modo fecit
+1	quoquo	_	_	_	_	_	_	_	_
+2	modo	_	_	_	_	_	_	_	_
+3	fecit	_	_	_	_	_	_	_	_
+
+# sent_id = det-01m
+# text = complures uenerunt
+1	complures	_	_	_	_	_	_	_	_
+2	uenerunt	_	_	_	_	_	_	_	_
+
+# sent_id = det-01n
+# text = aliquot naues uenerunt
+1	aliquot	_	_	_	_	_	_	_	_
+2	naues	_	_	_	_	_	_	_	_
+3	uenerunt	_	_	_	_	_	_	_	_
+
+# sent_id = lp-04c
+# text = istuc uerbum audio
+1	istuc	_	_	_	_	_	_	_	_
+2	uerbum	_	_	_	_	_	_	_	_
+3	audio	_	_	_	_	_	_	_	_
+
+# sent_id = ls-10d
+# text = sua sponte uenit
+1	sua	_	_	_	_	_	_	_	_
+2	sponte	_	_	_	_	_	_	_	_
+3	uenit	_	_	_	_	_	_	_	_
+
+# sent_id = np-06d
+# text = pridie Kalendas Ianuarias uenit
+1	pridie	_	_	_	_	_	_	_	_
+2	Kalendas	_	_	_	_	_	_	_	_
+3	Ianuarias	_	_	_	_	_	_	_	_
+4	uenit	_	_	_	_	_	_	_	_

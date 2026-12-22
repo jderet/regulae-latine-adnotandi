@@ -10,7 +10,7 @@ EXERCITIA.regles = {
  },
  "GEN-3": {
   "f": "Principes de décision",
-  "t": "Lecture. Quand le texte admet plusieurs analyses de sens différent (ambiguïté réelle, et non hésitation de l'annotateur), on suit la traduction de référence du corpus. S'il n'y en a pas, on choisit la lecture que donnent les commentaires usuels. Sinon, on applique GEN-4 à GEN-7. On signale le cas par `Doubt=Yes` dans MISC (la `NOTE doute` d'adnotationes-latinae). L'arbre ainsi choisi est l'arbre de référence, et chaque autre lecture est gardée comme arbre alternatif dans un fichier compagnon (AMB-1 à AMB-7)."
+  "t": "Lecture. Quand le texte admet plusieurs analyses de sens différent (ambiguïté réelle, et non hésitation de l'annotateur), on suit la traduction de référence du corpus. S'il n'y en a pas, on choisit la lecture que donnent les commentaires usuels. Sinon, on prend le choix par défaut que donne la fiche ou le lemme concernés (LH-4), et, s'il n'y en a pas, on applique GEN-4 à GEN-7. On signale le cas par `Doubt=Yes` dans MISC (la `NOTE doute` d'adnotationes-latinae). L'arbre ainsi choisi est l'arbre de référence, et chaque autre lecture est gardée comme arbre alternatif dans un fichier compagnon (AMB-1 à AMB-7)."
  },
  "GEN-4": {
   "f": "Principes de décision",
@@ -30,7 +30,7 @@ EXERCITIA.regles = {
  },
  "GEN-8": {
   "f": "Principes de décision",
-  "t": "Catégorie et lemme. Les listes fermées des fiches décident d'abord (DET-1, LEM-5). À défaut, on suit l'entrée du Vocabularium qui correspond au sens du passage (LEM-1, SUB-1). En règle générale, la catégorie dépend du lemme, et non de l'emploi. Les fiches nomment elles-mêmes les mots dont la catégorie suit l'emploi : les mots tantôt préposition, tantôt adverbe (PRE-4), l'interrogatif, les indéfinis en *qu-* et le relatif (DET-3), *an* (INT-4), *uero* et *ergo* (PAR-2), *tam* et *quam* (COR-5), les participes lexicalisés (PTC-5), et les coordonnants et subordonnants à plusieurs emplois : *et* et *uel* « aussi, même » `ADV` (FOC-2), *cum* et *tum* `CCONJ` dans *cum… tum* (CO-6), *ut* exclamatif `ADV` (INT-9), *modo* « pourvu que » `SCONJ` (FOC-4), *atque* `SCONJ` après un mot d'identité ou de différence (CMP-1), *licet* « bien que » `SCONJ` (CIR-2), *ubi*, *quo*, *quando* et *quotiens* `SCONJ` quand ils introduisent une circonstancielle, `ADV` ailleurs (CIR-2, CIR-3, INT-1), *quamuis* et *quamlibet* `ADV` de degré (CMP-7), *quin* « pourquoi ne… pas » `ADV` (QQ-5), *quod* `PART` dans *quod si* (FIX-4). Un préverbe séparé de son verbe est `ADV` (ORD-4). *necesse* est `ADJ`, bien que le Vocabularium le note nom."
+  "t": "Catégorie et lemme. Les listes fermées des fiches décident d'abord (DET-1, LEM-5). À défaut, on suit l'entrée du Vocabularium qui correspond au sens du passage (LEM-1, SUB-1). En règle générale, la catégorie dépend du lemme, et non de l'emploi. Les fiches nomment elles-mêmes les mots dont la catégorie suit l'emploi : les mots tantôt préposition, tantôt adverbe (PRE-4), l'interrogatif, les indéfinis en *qu-* et le relatif (DET-3), *an* (INT-4), *uero* et *ergo* (PAR-2), *tam* et *quam* (COR-5), les participes lexicalisés (PTC-5), et les coordonnants et subordonnants à plusieurs emplois : *et* et *uel* « aussi, même » `ADV` (FOC-2), *cum* et *tum* `CCONJ` dans *cum… tum* (CO-6), *ut* exclamatif `ADV` (INT-9), *modo* « pourvu que » `SCONJ` (FOC-4), *atque* `SCONJ` après un mot d'identité ou de différence (CMP-1), *licet* « bien que » `SCONJ` (CIR-2), *ubi*, *quo*, *quando* et *quotiens* `SCONJ` quand ils introduisent une circonstancielle, `ADV` ailleurs (CIR-2, CIR-3, INT-1), *quamuis* et *quamlibet* `ADV` de degré (CMP-7), *quin* « pourquoi ne… pas » `ADV` (QQ-5), *quod* `PART` dans *quod si* (FIX-4). Un préverbe séparé de son verbe est `ADV` (ORD-4). *necesse* est `ADJ` et *mane* `ADV`, bien que le Vocabularium les note noms."
  },
  "GEN-9": {
   "f": "Principes de décision",
@@ -322,7 +322,7 @@ EXERCITIA.regles = {
  },
  "SUB-3": {
   "f": "Adjectif et participe substantivés",
-  "t": "Les pluriels substantivés des quantifiants de DET-1 sont `DET`, sous le lemme du singulier, même quand le Lewis & Short ou le Vocabularium leur donne une entrée de nom (exception à SUB-1 et à LS-3) : *omnes*, *omnia* ⇒ *omnis* ; *cuncti*, *cuncta* ⇒ *cunctus* ; *multi*, *multa* ⇒ *multus* ; *pauci*, *pauca* ⇒ *paucus* ; *ceteri*, *cetera* ⇒ *ceterus* ; *reliqui* ⇒ *reliquus* ; *plerique* ⇒ *plerusque* ; *nonnulli* ⇒ *nonnullus*. Ils ne sont jamais `NOUN`. Les homographes sans rapport de sens gardent leur entrée : *multa* « amende » (`NOUN`), *ceterum* « du reste », coordonnant `CCONJ` (PAR-1)."
+  "t": "Les pluriels substantivés des quantifiants de DET-1 sont `DET`, sous le lemme du singulier, même quand le Lewis & Short ou le Vocabularium leur donne une entrée de nom (exception à SUB-1 et à LS-3) : *omnes*, *omnia* ⇒ *omnis* ; *cuncti*, *cuncta* ⇒ *cunctus* ; *multi*, *multa* ⇒ *multus* ; *pauci*, *pauca* ⇒ *paucus* ; *ceteri*, *cetera* ⇒ *ceterus* ; *reliqui* ⇒ *reliquus* ; *plerique* ⇒ *plerusque* ; *nonnulli* ⇒ *nonnullus* ; *complures* et *aliquot*, sans singulier, gardent leur forme. Ils ne sont jamais `NOUN`. Les homographes sans rapport de sens gardent leur entrée : *multa* « amende » (`NOUN`), *ceterum* « du reste », coordonnant `CCONJ` (PAR-1)."
  },
  "POS-1": {
   "f": "Génitif possessif : eius, illius",
@@ -470,15 +470,15 @@ EXERCITIA.regles = {
  },
  "DET-1": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
-  "t": "Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. Seuls les mots de DET-3 font exception (*quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet*, *quiuis*, *ecquis*, *numquis*) : les autres interrogatifs, relatifs et indéfinis de la liste (*uter*, *qualis*, *quantus*, *quot*, *quicumque*) suivent DET-1. Ces lexèmes sont :"
+  "t": "Pour les lexèmes qui s'emploient aussi bien seuls qu'avec un nom, la catégorie dépend du lemme, non de l'emploi : ils sont `DET` dans les deux emplois. Seuls les mots de DET-3 font exception (*quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet*, *quiuis*, *ecquis*, *numquis*, *quisnam*, *quisquis*, *quisquam*, *nemo*, *nonnemo*) : les autres interrogatifs, relatifs et indéfinis de la liste (*uter*, *qualis*, *quantus*, *quot*, *quicumque*) suivent DET-1. Ces lexèmes sont :"
  },
  "DET-2": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
-  "t": "Les pronoms qui ne s'emploient que seuls sont `PRON` : *ego*, *tu*, *nos*, *uos*, *sui*, *quisquam* / *quicquam* (son déterminant est *ullus*), *nemo*, *nihil*."
+  "t": "Les pronoms qui ne s'emploient que seuls sont `PRON` : *ego*, *tu*, *nos*, *uos*, *sui*, *nihil*, *nonnihil*."
  },
  "DET-3": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
-  "t": "L'interrogatif, le relatif et les indéfinis en *qu-* : *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* et *quiuis*, ainsi que les interrogatifs indéfinis *ecquis* (*ecqui*) et *numquis* (INT-3), qui gardent leur lemme. La liste est fermée. Le paradigme de ces mots oppose une forme autonome à une forme déterminative : *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*, *quiddam* / *quoddam*, *quidque* / *quodque*, *quidlibet* / *quodlibet*, *quiduis* / *quoduis*. On les annote ainsi :"
+  "t": "L'interrogatif, le relatif et les indéfinis en *qu-* : *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* et *quiuis*, ainsi que les interrogatifs indéfinis *ecquis* (*ecqui*) et *numquis* (INT-3), l'interrogatif renforcé *quisnam* (*quinam*), le relatif indéfini *quisquis*, *quisquam* (*quicquam*), *nemo* et *nonnemo*, qui gardent leur lemme. La liste est fermée. Le paradigme de la plupart de ces mots oppose une forme autonome à une forme déterminative : *quis* / *qui* (*uir*), *quid* / *quod* (*facinus*), *aliquis* / *aliqui*, *aliquid* / *aliquod*, *quippiam* / *quodpiam*, *quiddam* / *quoddam*, *quidque* / *quodque*, *quidlibet* / *quodlibet*, *quiduis* / *quoduis*. On les annote ainsi :"
  },
  "DET-4": {
   "f": "Déterminants et pronoms : hic, ille, is, omnis",
@@ -634,7 +634,7 @@ EXERCITIA.regles = {
  },
  "PAR-2": {
   "f": "Particules et connecteurs",
-  "t": "Les connecteurs et les particules d'interaction sont `PART` et dépendent en `discourse` (PAR-3) : *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, et *uero* connecteur. Ils ne sont jamais `cc` ni `advmod`. *uerum* « mais » est un coordonnant (PAR-1). Trois mots ont aussi un autre emploi :"
+  "t": "Les connecteurs et les particules d'interaction sont `PART` et dépendent en `discourse` (PAR-3) : *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, *ne* (*nae*) « certes », et *uero* connecteur. Ils ne sont jamais `cc` ni `advmod`. *uerum* « mais » est un coordonnant (PAR-1). Trois mots ont aussi un autre emploi :"
  },
  "PAR-3": {
   "f": "Particules et connecteurs",
@@ -758,7 +758,7 @@ EXERCITIA.regles = {
  },
  "NUM-4": {
   "f": "Nombres",
-  "t": "Les ordinaux (*primus*, *secundus*… *millesimus*) sont `ADJ`, avec le trait `NumType=Ord`. Ils dépendent du nom en `amod`, ou prennent leur fonction quand ils sont seuls (SUB-2) : *ad sextum dicendum*, *sextum* est `obl`. Un ordinal composé (*uicesimus sextus*) suit NUM-3 : le premier mot est la tête, les suivants sont `flat`. Les formes adverbiales *primum*, *primo*, *secundo*, *tertio*, *postremo* (« premièrement ») sont `ADV` `advmod`."
+  "t": "Les ordinaux (*primus*, *secundus*… *millesimus*) sont `ADJ`, avec le trait `NumType=Ord`. Ils dépendent du nom en `amod`, ou prennent leur fonction quand ils sont seuls (SUB-2) : *ad sextum dicendum*, *sextum* est `obl`. Seule exception : la fraction ou l'impôt nommés sans *pars* (*tertia* « le tiers », *decuma* « la dîme »), qui ont une entrée de nom, sont `NOUN` (SUB-1) ; dans *tertia pars*, *tertia* est `ADJ` `amod`. Un ordinal composé (*uicesimus sextus*) suit NUM-3 : le premier mot est la tête, les suivants sont `flat`. Les formes adverbiales *primum*, *primo*, *secundo*, *tertio*, *postremo* (« premièrement ») sont `ADV` `advmod`."
  },
  "NUM-5": {
   "f": "Nombres",
@@ -790,7 +790,7 @@ EXERCITIA.regles = {
  },
  "NP-5": {
   "f": "Noms propres et abréviations",
-  "t": "Un mot abrégé (*M.*, *C.*, *Cn.*, *Kal.*, *Id.*, *Non.*, *a. d.*, *cos.*, *cap.*, *S.P.Q.R.*) garde dans FORM la forme écrite, point compris. Il reçoit le lemme, la catégorie et les traits du mot complet, plus `Abbr=Yes`, et la relation que recevrait ce mot. Un sigle de plusieurs mots écrit en un token (*S.P.Q.R.*) est un seul token `PROPN`, sans découpage."
+  "t": "Un mot abrégé (*M.*, *C.*, *Cn.*, *Kal.*, *Id.*, *Non.*, *a. d.*, *cos.*, *cap.*, *S.P.Q.R.*) garde dans FORM la forme écrite, point compris. Il reçoit le lemme, la catégorie et les traits du mot complet, plus `Abbr=Yes`, et la relation que recevrait ce mot. Un sigle de plusieurs mots écrit en un token (*S.P.Q.R.*) est un seul token, sans découpage : `PROPN` s'il nomme une entité (*S.P.Q.R.*), `NOUN` sinon (*S.C.* « sénatus-consulte »)."
  },
  "NP-6": {
   "f": "Noms propres et abréviations",
@@ -1186,7 +1186,7 @@ EXERCITIA.regles = {
  },
  "LA-7": {
   "f": "Lemmatisation · Adverbes",
-  "t": "Adverbes de négation et d'affirmation. *non*, *haud*, *ne* (adverbe, NEG-3 ; tous trois `PART` par NEG-1), *nequaquam*, *neutiquam*, *minime* (⇒ *parum*, LA-4), *immo*, *etiam*, *sane*, *nae* « certes » (⇒ *ne* interjection, LI-3), *quidem* (`PART`)."
+  "t": "Adverbes de négation et d'affirmation. *non*, *haud*, *ne* (adverbe, NEG-3 ; tous trois `PART` par NEG-1), *nequaquam*, *neutiquam*, *minime* (⇒ *parum*, LA-4), *immo*, *etiam*, *sane*, *nae* « certes » (⇒ *ne*, LI-3) et *quidem* (tous deux `PART`, PAR-2)."
  },
  "LE-1": {
   "f": "Lemmatisation · Hors lexique : mots étrangers, abréviations, latin tardif",
@@ -1298,11 +1298,11 @@ EXERCITIA.regles = {
  },
  "LI-4": {
   "f": "Lemmatisation · Prépositions, conjonctions, particules, interjections",
-  "t": "Coordonnants et connecteurs composés. *itaque* (un mot, décision 38), *namque*, *atque*, *neque*, *etenim*, *quoque*, *quidem*, *equidem*, *igitur*, *ergo*, *enim*, *autem*, *tamen*, *verum*, *vero*, *sed*, *at*, *ast*, *aut*, *vel*. *itaque* n'est jamais lemmatisé *ita* (Perseus). Les enclitiques *-que*, *-ve*, *-ne*, *-ce* relèvent de SEG-1."
+  "t": "Coordonnants et connecteurs composés. *itaque* (un mot, décision 38), *namque*, *atque*, *neque*, *etenim*, *quoque*, *quidem*, *equidem*, *igitur*, *ergo*, *enim*, *autem*, *tamen*, *verum*, *vero*, *sed*, *at*, *ast*, *aut*, *vel*. *itaque* n'est jamais lemmatisé *ita* (Perseus). Les enclitiques *-que*, *-ve*, *-ne* relèvent de SEG-1."
  },
  "LI-5": {
   "f": "Lemmatisation · Prépositions, conjonctions, particules, interjections",
-  "t": "Prépositions. Lemme = forme, graphie de référence (*apud*, *adversus* / *adversum* ⇒ *adversus*, *erga*, *penes*, *tenus*, *usque*). *de*, *in*, *sub*, *super*, *pro*, *prae* : chacun son lemme. Une préposition postposée (*mecum*, *quamobrem*) suit SEG-2."
+  "t": "Prépositions. Lemme = forme, graphie de référence (*apud*, *adversus* / *adversum* ⇒ *adversus*, *erga*, *penes*, *tenus*, *usque*). *de*, *in*, *sub*, *super*, *pro*, *prae* : chacun son lemme. Une préposition postposée (*mecum*) suit SEG-2."
  },
  "LI-6": {
   "f": "Lemmatisation · Prépositions, conjonctions, particules, interjections",
@@ -1330,11 +1330,11 @@ EXERCITIA.regles = {
  },
  "LN-6": {
   "f": "Lemmatisation · Nombres",
-  "t": "Composés. Un nombre composé écrit en plusieurs mots (*viginti quinque*, *duodeviginti*) : chaque mot a son lemme ; écrit en un mot (*duodeviginti*, *undeviginti*), lemme = la vedette du Vocabularium."
+  "t": "Composés. Un nombre composé écrit en plusieurs mots (*viginti quinque*) : chaque mot a son lemme ; écrit en un mot (*duodeviginti*, *undeviginti*), lemme = la vedette du Vocabularium."
  },
  "LN-7": {
   "f": "Lemmatisation · Nombres",
-  "t": "Fractions et nombres nominaux. *dimidium*, *tertia* (pars), *as*, *semis*, *bes*, *triens*, *quadrans* : noms, lemme du Vocabularium."
+  "t": "Fractions et nombres nominaux. *dimidium*, *tertia* « le tiers » (sans *pars* ; *tertia pars* : `ADJ`, NUM-4), *as*, *semis*, *bes*, *triens*, *quadrans* : noms, lemme du Vocabularium."
  },
  "LX-1": {
   "f": "Lemmatisation · Principes et procédure",
@@ -1362,7 +1362,7 @@ EXERCITIA.regles = {
  },
  "LX-7": {
   "f": "Lemmatisation · Principes et procédure",
-  "t": "Lemme et catégorie. Le lemme est déterminé par le Vocabularium, l'UPOS par les fiches. Quand la nature notée par le Vocabularium contredit la catégorie que les fiches imposent (*nemo*, noté nom, est `PRON` par DET-2 ; *aio*, noté participe-adjectif, est `VERB`), on garde le lemme et l'identifiant du Vocabularium et l'UPOS des fiches. L'écart est un défaut du Vocabularium, à signaler à ses mainteneurs, et non une…"
+  "t": "Lemme et catégorie. Le lemme est déterminé par le Vocabularium, l'UPOS par les fiches. Quand la nature notée par le Vocabularium contredit la catégorie que les fiches imposent (*nemo*, noté nom, est `PRON` ou `DET` par DET-3 ; *mane*, noté nom, est `ADV` (LS-10) ; *aio*, noté participe-adjectif, est `VERB`), on garde le lemme et l'identifiant du Vocabularium et l'UPOS des fiches. L'écart est un défaut du…"
  },
  "LX-8": {
   "f": "Lemmatisation · Principes et procédure",
@@ -1386,7 +1386,7 @@ EXERCITIA.regles = {
  },
  "LP-4": {
   "f": "Lemmatisation · Pronoms et déterminants",
-  "t": "Démonstratifs, anaphoriques, identité. *hic* (*hice*, *haec*, *hoc*, *huiusce*), *iste*, *ille* (*olle*), *is*, *idem*, *ipse* (*ipsus*, *ipsissimus*), *talis*, *tantus*, *tot* (indéclinable : lemme *tot*), *totidem*. Les formes à particule *-ce*, *-c*, *-met* gardent le lemme du démonstratif : *huiusce* ⇒ *hic*, *eccum*, *eccam*, *eccillum* ⇒ *ecce* (un mot ; le Vocabularium en fait des formes d'*ecce*). Les…"
+  "t": "Démonstratifs, anaphoriques, identité. *hic* (*hice*, *haec*, *hoc*, *huiusce*), *iste*, *ille* (*olle*), *is*, *idem*, *ipse* (*ipsus*, *ipsissimus*), *talis*, *tantus*, *tot* (indéclinable : lemme *tot*), *totidem*. Les formes à particule *-ce*, *-c*, *-met* gardent le lemme du démonstratif : *huiusce* ⇒ *hic*, *istic*, *istaec*, *istuc* ⇒ *iste*, *illic*, *illaec*, *illuc* pronoms ⇒ *ille* (Pinkster appelle…"
  },
  "LP-5": {
   "f": "Lemmatisation · Pronoms et déterminants",
@@ -1434,7 +1434,7 @@ EXERCITIA.regles = {
  },
  "SEG-1": {
   "f": "Lemmatisation · Segmentation",
-  "t": "Enclitiques. *-que*, *-ve*, *-ne* (interrogatif), *-ce* démonstratif non lexicalisé sont des mots à part, dans un mot multi-tokens (CO-3, INT-2) : lemmes *que*, *ve*, *ne*. Ne sont pas découpés les mots où la finale fait partie du lemme : *itaque*, *namque*, *atque*, *neque*, *quoque*, *quisque*, *uterque*, *ubique*, *undique*, *plerique*, *denique*, *utique*, *quinque*, *usque*, *absque*, *cumque* ; *-ne* de…"
+  "t": "Enclitiques. *-que*, *-ve*, *-ne* (interrogatif) sont des mots à part, dans un mot multi-tokens (CO-3, INT-2) : lemmes *que*, *ve*, *ne*. Le *-ce* des démonstratifs (*huiusce*, *hisce*) n'est pas découpé : il fait partie de la forme (LP-4). Ne sont pas découpés les mots où la finale fait partie du lemme : *itaque*, *namque*, *atque*, *neque*, *quoque*, *quisque*, *uterque*, *ubique*, *undique*, *plerique*,…"
  },
  "SEG-2": {
   "f": "Lemmatisation · Segmentation",
@@ -1538,7 +1538,7 @@ EXERCITIA.regles = {
  },
  "LS-10": {
   "f": "Lemmatisation · Noms communs",
-  "t": "Noms indéclinables. Un nom indéclinable a sa forme pour lemme : *fas*, *nefas*, *instar*, *mane*, *pondo*, *nihil* (LP-8) ; les noms hébreux de la Vulgate (*manna*, *pascha*, *sabbatum*) ⇒ vedette du Vocabularium, sinon LE-2."
+  "t": "Noms indéclinables. Un nom indéclinable a sa forme pour lemme : *fas*, *nefas*, *instar*, *pondo*, *sponte*, *nihil* (LP-8, mais `PRON`) ; *sponte* est toujours `NOUN`, `obl` du verbe, avec ou sans possessif (*sua sponte* : *sua* `det`) : Pinkster y lit *suus* au sens de *proprius*, qui le remplace en latin tardif (*sponte propria*, I, § 11.30) ; *mane* n'est pas un nom, mais un adverbe (« *the indeclinable…"
  },
  "LV-1": {
   "f": "Lemmatisation · Verbes",

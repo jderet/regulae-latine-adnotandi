@@ -22,24 +22,24 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Relative clauses](#relative-clauses) | 5 | 21 | 33 |
 | [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 4 | 14 | 19 |
 | [Predicative adjectives](#predicative-adjectives) | 3 | 11 | 11 |
-| [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 10 | 10 |
+| [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 11 | 11 |
 | [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 11 | 13 |
 | [Agent complement](#agent-complement) | 5 | 13 | 15 |
 | [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 22 | 35 |
 | [Object complement](#object-complement) | 7 | 16 | 25 |
-| [Place and time](#place-and-time) | 7 | 38 | 41 |
+| [Place and time](#place-and-time) | 7 | 39 | 42 |
 | [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 19 | 22 |
-| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 35 | 51 |
+| [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 40 | 57 |
 | [Reported speech](#reported-speech) | 7 | 17 | 24 |
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
 | [Questions](#questions) | 10 | 34 | 51 |
 | [Negation](#negation) | 10 | 33 | 46 |
-| [Particles and connectives](#particles-and-connectives) | 7 | 23 | 35 |
+| [Particles and connectives](#particles-and-connectives) | 7 | 24 | 36 |
 | [Prepositions](#prepositions) | 8 | 31 | 39 |
 | [The noun phrase](#the-noun-phrase) | 8 | 24 | 29 |
 | [Vocatives and interjections](#vocatives-and-interjections) | 6 | 17 | 24 |
 | [Numbers](#numbers) | 7 | 16 | 23 |
-| [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
+| [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 16 | 28 |
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 25 | 32 |
 | [The double accusative](#the-double-accusative) | 9 | 18 | 28 |
 | [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 20 | 27 |
@@ -60,15 +60,15 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Prépositions, conjonctions, particules, interjections](#lemmatisation-prepositions-conjonctions-particules-interjections) | 6 | 15 | 18 |
 | [Lemmatisation · Nombres](#lemmatisation-nombres) | 7 | 15 | 17 |
 | [Lemmatisation · Principes et procédure](#lemmatisation-principes-et-procedure) | 9 | 21 | 22 |
-| [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 20 | 23 |
+| [Lemmatisation · Pronoms et déterminants](#lemmatisation-pronoms-et-determinants) | 8 | 22 | 25 |
 | [Lemmatisation · Noms propres](#lemmatisation-noms-propres) | 7 | 15 | 21 |
 | [Lemmatisation · Segmentation](#lemmatisation-segmentation) | 8 | 21 | 28 |
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
-| [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
+| [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 27 | 31 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **396** | **822** | **1609** |
+| **Total** | **396** | **829** | **1624** |
 
-Sentences count the 817 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 824 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -1528,7 +1528,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### SUB-3
 
-[SUB-3](phaenomena/substantiuum.md#rule): Substantival plurals of the quantifiers of [DET-1](phaenomena/determinans.md#rule) are `DET`, under the lemma of the singular, even when Lewis & Short or the Vocabularium gives them a noun entry (an exception to SUB-1 and to [LS-3](lemmatisatio/substantiua.md)): *omnes*, *omnia* ⇒ *omnis*; *cuncti*, *cuncta* ⇒ *cunctus*; *multi*, *multa* ⇒ *multus*; *pauci*, *pauca* ⇒ *paucus*; *ceteri*, *cetera* ⇒ *ceterus*; *reliqui* ⇒ *reliquus*; *plerique* ⇒ *plerusque*; *nonnulli* ⇒ *nonnullus*.
+[SUB-3](phaenomena/substantiuum.md#rule): Substantival plurals of the quantifiers of [DET-1](phaenomena/determinans.md#rule) are `DET`, under the lemma of the singular, even when Lewis & Short or the Vocabularium gives them a noun entry (an exception to SUB-1 and to [LS-3](lemmatisatio/substantiua.md)): *omnes*, *omnia* ⇒ *omnis*; *cuncti*, *cuncta* ⇒ *cunctus*; *multi*, *multa* ⇒ *multus*; *pauci*, *pauca* ⇒ *paucus*; *ceteri*, *cetera* ⇒ *ceterus*; *reliqui* ⇒ *reliquus*; *plerique* ⇒ *plerusque*; *nonnulli* ⇒ *nonnullus*; *complures* and *aliquot*, which have no singular, keep their form.
 
 - `sub-03a` *omnia uidit*
     - *omnia* : `DET`, lemma *omnis*
@@ -1544,6 +1544,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `sub-03e` *omnes uenerunt*
     - *omnes* : `DET`, lemma *omnis*
     - *omnes « tout le monde » : DET sous omnis, malgré l'entrée de nom du Vocabularium*
+- `det-01m` *complures uenerunt*
+    - *complures* : `DET`
+    - *complures seul : DET, quantifiant (I, § 9.24), jamais NOUN*
 
 ### Possessive genitive: *eius*, *illius*
 
@@ -2008,6 +2011,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cor-07b` *quanto diutius manet, tanto magis timet*
     - *diutius* : head *manet*, `advmod:tmod`
     - *quanto… tanto : quanto obl de sa proposition advcl:cmp, tanto obl du comparatif*
+- `ls-10b` *mane uenit*
+    - *mane* : `advmod:tmod`
+    - *mane : adverbe de temps, bien que noté nom au Vocabularium (I, § 3.4)*
 
 #### LT-4
 
@@ -2225,15 +2231,22 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-01k` *alterutram partem elige*
     - *alterutram* : `DET`
     - *alteruter : DET, comme uter (Pinkster I, § 11.116)*
+- `det-01m` *complures uenerunt*
+    - *complures* : `DET`
+    - *complures seul : DET, quantifiant (I, § 9.24), jamais NOUN*
+- `det-01n` *aliquot naues uenerunt*
+    - *aliquot* : `DET`
+    - *aliquot : DET, quantifiant (I, § 9.24, 11.27), non NUM*
+- `lp-04c` *istuc uerbum audio*
+    - *istuc* : `DET`
+    - *istuc : forme d'iste, non un autre lemme (I, § 3.4)*
 
 #### DET-2
 
-[DET-2](phaenomena/determinans.md#rule): Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *quisquam* / *quicquam* (its determiner is *ullus*), *nemo*, *nihil*.
+[DET-2](phaenomena/determinans.md#rule): Pronouns that only stand alone are `PRON`: *ego*, *tu*, *nos*, *uos*, *sui*, *nihil*, *nonnihil*.
 
 - `det-02` *ego nemini quicquam credo*
     - *ego* : `PRON`
-    - *nemini* : `PRON`, lemma *nemo*
-    - *quicquam* : `PRON`, lemma *quisquam*
     - *pronoms : PRON*
 - `det-02b` *nihil uidit*
     - *nihil* : `PRON`
@@ -2241,7 +2254,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### DET-3
 
-[DET-3](phaenomena/determinans.md#rule): The interrogative, the relative and the *qu-* indefinites: *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* and *quiuis*, along with the interrogative indefinites *ecquis* (*ecqui*) and *numquis* ([INT-3](phaenomena/interrogatio.md#rule)), which keep their lemma.
+[DET-3](phaenomena/determinans.md#rule): The interrogative, the relative and the *qu-* indefinites: *quis*, *qui*, *aliquis*, *quispiam*, *quidam*, *quisque*, *unusquisque*, *quilibet* and *quiuis*, along with the interrogative indefinites *ecquis* (*ecqui*) and *numquis* ([INT-3](phaenomena/interrogatio.md#rule)), the reinforced interrogative *quisnam* (*quinam*), the indefinite relative *quisquis*, *quisquam* (*quicquam*), *nemo* and *nonnemo*, which keep their lemma.
 
 - `abs-05` *quibus rebus cognitis Caesar profectus est*
     - *quibus* : head *rebus*, `det`, `DET`
@@ -2259,6 +2272,10 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *cuique* : `DET`
     - *aliqua* : `DET`, lemma *aliquis*
     - *quisque et aliquis épithètes : DET ; aliqua sous le lemme aliquis ; datif de possession prédicat*
+- `det-02` *ego nemini quicquam credo*
+    - *nemini* : `PRON`, lemma *nemo*
+    - *quicquam* : `PRON`, lemma *quisquam*
+    - *pronoms : PRON*
 - `det-02c` *aliquis uenit*
     - *aliquis* : `PRON`, lemma *aliquis*
     - *aliquis employé seul : PRON*
@@ -2295,6 +2312,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cor-09b` *quasi quidam uenit*
     - *quidam* : `PRON`
     - *quasi « pour ainsi dire » : ADV advmod du mot modifié ; quidam seul : PRON*
+- `det-03j` *nemo homo uenit*
+    - *nemo* : `DET`
+    - *nemo épithète : DET det, comme quis homo (I, § 11.27)*
+- `det-03k` *quoquo modo fecit*
+    - *quoquo* : `DET`
+    - *quisquis épithète : DET (II, § 18.33)*
 
 #### DET-4
 
@@ -2328,6 +2351,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-05` *liber meus est*
     - *meus* : root
     - *DET attribut : tête de la proposition*
+- `det-03j` *nemo homo uenit*
+    - *nemo* : `det`
+    - *nemo épithète : DET det, comme quis homo (I, § 11.27)*
 
 ### Reported speech
 
@@ -2933,7 +2959,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### PAR-2
 
-[PAR-2](phaenomena/particulae.md#rule): Connectives and interactional particles are `PART` and depend as `discourse` (PAR-3): *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, and connective *uero*.
+[PAR-2](phaenomena/particulae.md#rule): Connectives and interactional particles are `PART` and depend as `discourse` (PAR-3): *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, *ne* (*nae*) "indeed", and connective *uero*.
 
 - `par-02a` *nam Caesar uenit*
     - *nam* : head *uenit*, `discourse`, `PART`
@@ -2962,6 +2988,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `par-03a` *cum autem uenisset, abiit*
     - *autem* : `PART`
     - *connecteur dans une subordonnée initiale : il dépend du prédicat principal*
+- `li-03` *nae stultus es*
+    - *nae* : `PART`
+    - *nae « certes » ⇒ ne ; PART comme equidem (I, § 6.2)*
 - `gen-01b` *ille quidem uenit*
     - *quidem* : `discourse`
     - *règle qui nomme le lemme contre règle de classe : quidem est PART (LA-7), non ADV comme les adverbes*
@@ -3584,6 +3613,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *Kal.* : head *d.*, `nmod`
     - *Apr.* : head *Kal.*, `amod`
     - *a. d. III Kal. Apr. : diem obl:tmod, ante case, III amod, Kalendas nmod, Apriles amod de Kalendas*
+- `np-06d` *pridie Kalendas Ianuarias uenit*
+    - *pridie* : head *uenit*, `advmod:tmod`
+    - *Kalendas* : head *pridie*, `obl`
+    - *Ianuarias* : head *Kalendas*, `amod`
+    - *pridie : adverbe qui régit le nom du jour (Cic. Catil. 1.15 ; I, § 12.24)*
 
 ### Impersonal verbs and the reflexive
 
@@ -5433,7 +5467,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *cum* : `SCONJ`, lemma *cum*
 - `li-03` *nae stultus es*
     - *nae* : lemma *ne*
-    - *nae « certes » ⇒ ne*
+    - *nae « certes » ⇒ ne ; PART comme equidem (I, § 6.2)*
 
 #### LI-4
 
@@ -5723,6 +5757,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *particule -ce : lemme du démonstratif ; tot indéclinable*
 - `lp-04b` *tot homines*
     - *tot* : lemma *tot*
+- `lp-04c` *istuc uerbum audio*
+    - *istuc* : lemma *iste*
+    - *istuc : forme d'iste, non un autre lemme (I, § 3.4)*
 
 #### LP-5
 
@@ -5743,6 +5780,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `det-03d` *qui uocat?*
     - *qui* : lemma *quis*
     - *qui interrogatif employé seul (Ergasilum qui uocat?, Pl. Capt. 833) : PRON, lemme quis*
+- `det-03k` *quoquo modo fecit*
+    - *quoquo* : lemma *quisquis*
+    - *quisquis épithète : DET (II, § 18.33)*
 
 #### LP-6
 
@@ -6227,8 +6267,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *instar* : lemma *instar*
     - *nom indéclinable : sa forme pour lemme*
 - `ls-10b` *mane uenit*
-    - *mane* : lemma *mane*
-    - *nom indéclinable : mane*
+    - *mane* : `ADV`, lemma *mane*
+    - *mane : adverbe de temps, bien que noté nom au Vocabularium (I, § 3.4)*
+- `ls-10d` *sua sponte uenit*
+    - *sponte* : `NOUN`, lemma *sponte*
+    - *sua sponte : sponte nom, sua son déterminant (I, § 11.30)*
 
 ### Lemmatisation · Verbes
 
@@ -6423,7 +6466,7 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `ld-04` *praedicta causa ualet* | 1 *praedicta* | upos ADJ → VERB | PTC-1 |  |
 | `lj-08` *totius urbis* | 1 *totius* | upos DET → ADJ | DET-1 | ✓ |
 | `ld-09b` *multum potest multum* | 3 *multum* | upos DET → ADJ | DET-1 | ✓ |
-| `lp-01` *neminem uidi* | 1 *neminem* | upos PRON → DET | DET-2 | ✓ |
+| `lp-01` *neminem uidi* | 1 *neminem* | upos PRON → DET | DET-3 | ✓ |
 | `abs-05` *quibus rebus cognitis Caesar profectus est* | 1 *quibus* | upos DET → PRON | DET-3 | ✓ |
 | `det-03b` *quis homo uenit?* | 1 *quis* | upos DET → PRON | DET-3 | ✓ |
 | `det-01h` *cuique homini aliqua uirtus est* | 3 *aliqua* | lemme aliquis → aliqui | DET-3 | ✓ |

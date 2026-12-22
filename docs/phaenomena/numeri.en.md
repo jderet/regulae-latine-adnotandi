@@ -23,7 +23,7 @@ The treebanks agree on simple cardinals (`NUM` `nummod`). They diverge on:
 
     The head of the number carries the relation of the phrase (`nummod` of the counted noun, or the function).
 
-    **NUM-4.** Ordinals (*primus*, *secundus*… *millesimus*) are `ADJ`, with the feature `NumType=Ord`. They depend on the noun as `amod`, or take their function when used alone ([SUB-2](substantiuum.md#rule)): in *ad sextum dicendum*, *sextum* is `obl`.
+    **NUM-4.** Ordinals (*primus*, *secundus*… *millesimus*) are `ADJ`, with the feature `NumType=Ord`. They depend on the noun as `amod`, or take their function when used alone ([SUB-2](substantiuum.md#rule)): in *ad sextum dicendum*, *sextum* is `obl`. One exception: a fraction or tax named without *pars* (*tertia* "a third", *decuma* "the tithe"), which has a noun entry, is `NOUN` ([SUB-1](substantiuum.md#rule)); in *tertia pars*, *tertia* is `ADJ` `amod`.
 
     A compound ordinal (*uicesimus sextus*) follows NUM-3: the first word is the head, the others are `flat`. The adverbial forms *primum*, *primo*, *secundo*, *tertio*, *postremo* ("firstly") are `ADV` `advmod`.
 

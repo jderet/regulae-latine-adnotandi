@@ -2071,11 +2071,11 @@
 
 # sent_id = det-02
 # text = ego nemini quicquam credo
-# regles = DET-2, LP-8, LP-6
+# regles = DET-2, DET-3, LP-8, LP-6
 # note = pronoms : PRON
 1	ego	ego	PRON	_	_	4	nsubj	_	Proba=DET-2:U
-2	nemini	nemo	PRON	_	Case=Dat	4	obl:arg	_	Proba=DET-2:UL,LP-8:L
-3	quicquam	quisquam	PRON	_	_	4	obj	_	Proba=DET-2:UL,LP-6:L
+2	nemini	nemo	PRON	_	Case=Dat	4	obl:arg	_	Proba=DET-3:UL,LP-8:L
+3	quicquam	quisquam	PRON	_	_	4	obj	_	Proba=DET-3:UL,LP-6:L
 4	credo	credo	VERB	_	_	0	root	_	_
 
 # sent_id = det-02b
@@ -4780,9 +4780,9 @@
 
 # sent_id = li-03
 # text = nae stultus es
-# regles = LI-3
-# note = nae « certes » ⇒ ne
-1	nae	ne	INTJ	_	_	2	discourse	_	Proba=LI-3:L
+# regles = LI-3, PAR-2
+# note = nae « certes » ⇒ ne ; PART comme equidem (I, § 6.2)
+1	nae	ne	PART	_	_	2	discourse	_	Proba=LI-3:L,PAR-2:U
 2	stultus	stultus	ADJ	_	_	0	root	_	_
 3	es	sum	AUX	_	_	2	cop	_	_
 
@@ -6011,7 +6011,7 @@
 
 # sent_id = lx-07b
 # text = nemo uenit
-# regles = LX-7, DET-2
+# regles = LX-7, DET-3
 # note = nemo : lemme du Vocabularium (noté nom), UPOS PRON imposée par la fiche
 1	nemo	nemo	PRON	_	_	2	nsubj	_	Proba=LX-7:UL
 2	uenit	venio	VERB	_	_	0	root	_	_
@@ -6193,9 +6193,9 @@
 
 # sent_id = ls-10b
 # text = mane uenit
-# regles = LS-10
-# note = nom indéclinable : mane
-1	mane	mane	NOUN	_	_	2	obl:tmod	_	Proba=LS-10:L
+# regles = LS-10, LT-3
+# note = mane : adverbe de temps, bien que noté nom au Vocabularium (I, § 3.4)
+1	mane	mane	ADV	_	_	2	advmod:tmod	_	Proba=LS-10:UL,LT-3:D
 2	uenit	venio	VERB	_	_	0	root	_	_
 
 # sent_id = lv-09b
@@ -6909,3 +6909,59 @@
 1	ecce	ecce	INTJ	_	_	3	discourse	_	Proba=VOC-4
 2	tibi	tu	PRON	_	Case=Dat	3	obl	_	Proba=VOC-4,OBQ-3
 3	Sebosus	Sebosus	PROPN	_	_	0	root	_	Proba=VOC-4
+
+# sent_id = det-03j
+# text = nemo homo uenit
+# regles = DET-3, DET-5
+# note = nemo épithète : DET det, comme quis homo (I, § 11.27)
+1	nemo	nemo	DET	_	_	2	det	_	Proba=DET-3:U,DET-5:D
+2	homo	homo	NOUN	_	_	3	nsubj	_	_
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = det-03k
+# text = quoquo modo fecit
+# regles = DET-3, LP-5
+# note = quisquis épithète : DET (II, § 18.33)
+1	quoquo	quisquis	DET	_	_	2	det	_	Proba=DET-3:U,LP-5:L
+2	modo	modus	NOUN	_	_	3	obl	_	_
+3	fecit	facio	VERB	_	_	0	root	_	_
+
+# sent_id = det-01m
+# text = complures uenerunt
+# regles = DET-1, SUB-3
+# note = complures seul : DET, quantifiant (I, § 9.24), jamais NOUN
+1	complures	complures	DET	_	_	2	nsubj	_	Proba=DET-1:U,SUB-3:U
+2	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = det-01n
+# text = aliquot naues uenerunt
+# regles = DET-1
+# note = aliquot : DET, quantifiant (I, § 9.24, 11.27), non NUM
+1	aliquot	aliquot	DET	_	_	2	det	_	Proba=DET-1:U
+2	naues	navis	NOUN	_	_	3	nsubj	_	_
+3	uenerunt	venio	VERB	_	_	0	root	_	_
+
+# sent_id = lp-04c
+# text = istuc uerbum audio
+# regles = LP-4, DET-1
+# note = istuc : forme d'iste, non un autre lemme (I, § 3.4)
+1	istuc	iste	DET	_	_	2	det	_	Proba=LP-4:L,DET-1:U
+2	uerbum	verbum	NOUN	_	_	3	obj	_	_
+3	audio	audio	VERB	_	_	0	root	_	_
+
+# sent_id = ls-10d
+# text = sua sponte uenit
+# regles = LS-10
+# note = sua sponte : sponte nom, sua son déterminant (I, § 11.30)
+1	sua	suus	DET	_	_	2	det	_	_
+2	sponte	sponte	NOUN	_	_	3	obl	_	Proba=LS-10:UL
+3	uenit	venio	VERB	_	_	0	root	_	_
+
+# sent_id = np-06d
+# text = pridie Kalendas Ianuarias uenit
+# regles = NP-6
+# note = pridie : adverbe qui régit le nom du jour (Cic. Catil. 1.15 ; I, § 12.24)
+1	pridie	pridie	ADV	_	_	4	advmod:tmod	_	Proba=NP-6
+2	Kalendas	Kalendae	PROPN	_	Case=Acc	1	obl	_	Proba=NP-6
+3	Ianuarias	Januarius	ADJ	_	_	2	amod	_	Proba=NP-6
+4	uenit	venio	VERB	_	_	0	root	_	_

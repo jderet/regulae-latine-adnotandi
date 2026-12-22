@@ -18,7 +18,7 @@
     | *una* | *una* | *aliquantum* | *aliquantum* |
     | *verum*, *vero* | *verum*, *vero* | *facile* | *facile* |
     | *recens* | *recens* 2 (adverbe) | *forte* | *forte* |
-    | *sponte* | *sponte* | *gratis* | *gratis* |
+    | *mane* | *mane* | *gratis* | *gratis* |
     | *domi*, *domum*, *domo* | *domus* (nom, `NOUN`, [LT-1](../phaenomena/loca-tempora.md#regle)) | *ruri*, *rus* | *rus* |
 
     Si le mot n'est pas `ADV` mais le nom ou l'adjectif lui-même (*tantum argenti* : `DET`), il prend le lemme de l'adjectif (*tantus*). C'est toujours le cas de l'ablatif de mesure *multo*, *paulo*, *tanto*, *quanto* (*multo maior*, *paulo ante* : lemmes *multus*, *paulus*, *tantus*, *quantus* ; [CMP-6](../phaenomena/comparatio.md#regle)), malgré les entrées d'adverbe du Vocabularium.
@@ -44,7 +44,7 @@
 
     **LA-6. Adverbes interrogatifs et relatifs.** *cur*, *quare* (un mot, lemme *quare*), *quamobrem*, *quemadmodum*, *quomodo*, *ubi*, *unde*, *quo*, *qua*, *quando*, *quotiens*, *quam* : chacun son lemme. *quare* n'est jamais lemmatisé *qua* (PROIEL : *qua* ⇒ *quare*, erreur).
 
-    **LA-7. Adverbes de négation et d'affirmation.** *non*, *haud*, *ne* (adverbe, [NEG-3](../phaenomena/negatio.md#regle) ; tous trois `PART` par [NEG-1](../phaenomena/negatio.md#regle)), *nequaquam*, *neutiquam*, *minime* (⇒ *parum*, LA-4), *immo*, *etiam*, *sane*, *nae* « certes » (⇒ *ne* interjection, LI-3), *quidem* (`PART`).
+    **LA-7. Adverbes de négation et d'affirmation.** *non*, *haud*, *ne* (adverbe, [NEG-3](../phaenomena/negatio.md#regle) ; tous trois `PART` par [NEG-1](../phaenomena/negatio.md#regle)), *nequaquam*, *neutiquam*, *minime* (⇒ *parum*, LA-4), *immo*, *etiam*, *sane*, *nae* « certes » (⇒ *ne*, LI-3) et *quidem* (tous deux `PART`, [PAR-2](../phaenomena/particulae.md#regle)).
 
 ## Par rapport aux treebanks
 

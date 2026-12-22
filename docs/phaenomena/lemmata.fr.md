@@ -18,7 +18,7 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
 
     **LEM-2.** Verbes :
 
-    - lemme à la première personne du singulier de l'indicatif présent, à l'actif (*dico*) ou à la forme passive pour les déponents (*sequor*) ;
+    - lemme à la première personne du singulier de l'indicatif présent, à l'actif (*dico*) ou à la forme passive pour les déponents (*sequor*) ; un impersonnel garde la troisième personne si c'est la vedette du Vocabularium (*oportet*, *licet*, [LV-1](../lemmatisatio/verba.md)) ;
     - toutes les formes d'« être » ont pour lemme *sum*, y compris *st* détaché de *certumst* ;
     - *possum*, *fio*, *nolo* et *malo* ont leur propre lemme ; *videor* « sembler » aussi (norme adnotationes-latinae) ;
     - participes, gérondifs, adjectifs verbaux et supins ont le lemme du verbe, sauf les participes lexicalisés ([PTC-5](participium.md#regle)).
@@ -26,7 +26,7 @@ La présente fiche fixe le lemme et le jeu de traits. Les règles de lemme sont 
     **LEM-3.** Noms :
 
     - lemme au nominatif singulier, au pluriel pour les *pluralia tantum* (*arma*, *castra*, *tenebrae*) ;
-    - les peuples prennent le singulier (*Germanus*, non *Germani*) ;
+    - les peuples prennent le singulier (*Germanus*, non *Germani*), sauf ceux que la liste des peuples n'a pas, gardés comme le Vocabularium les publie (*Quirites*, [LS-4](../lemmatisatio/substantiua.md)) ;
     - un nom propre garde le nominatif de sa propre déclinaison, grecque comprise (*Dido*, *Giton*) ; un nom de femme est son propre lemme (*Iulia*, non *Iulius*) ;
     - un adjectif substantivé suit [SUB-1](substantiuum.md#regle).
 

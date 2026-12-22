@@ -344,11 +344,11 @@ aliqua aliquis DET 4 det @DET-3:UL @LP-5:L
 uirtus virtus NOUN 2 nsubj
 est sum AUX 2 cop
 
-§ det-02 DET-2
+§ det-02 DET-2 DET-3
 # note = pronoms : PRON
 ego ego PRON 4 nsubj @DET-2:U
-nemini nemo PRON 4 obl:arg Case=Dat @DET-2:UL @LP-8:L
-quicquam quisquam PRON 4 obj @DET-2:UL @LP-6:L
+nemini nemo PRON 4 obl:arg Case=Dat @DET-3:UL @LP-8:L
+quicquam quisquam PRON 4 obj @DET-3:UL @LP-6:L
 credo credo VERB 0 root
 
 § det-02b DET-2 NEG-6

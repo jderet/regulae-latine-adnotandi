@@ -172,9 +172,9 @@ uti ut SCONJ 3 mark @LI-2:L
 ante ante ADV 3 advmod:tmod
 dixi dico VERB 0 root
 
-§ li-03 LI-3
-# note = nae « certes » ⇒ ne
-nae ne INTJ 2 discourse @LI-3:L
+§ li-03 LI-3 PAR-2
+# note = nae « certes » ⇒ ne ; PART comme equidem (I, § 6.2)
+nae ne PART 2 discourse @LI-3:L @PAR-2:U
 stultus stultus ADJ 0 root
 es sum AUX 2 cop
 

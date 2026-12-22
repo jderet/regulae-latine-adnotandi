@@ -17,7 +17,7 @@ UD gives `cc` to coordinators, `discourse` to particles that play no role in the
 !!! abstract "Standard"
     **PAR-1.** Coordinators keep their analysis when they link two sentences: *et*, *-que*, *atque*, *ac*, *nec*, *neque*, *aut*, *uel*, *sed*, *at*, *ast*, *atqui*, *uerum* and *ceterum* ("but", "for the rest"). They are `CCONJ` and depend as `cc` on the predicate of the clause they introduce ([CO-2](coordinatio.md#rule)). At the start of a sentence, that predicate is the root.
 
-    **PAR-2.** Connectives and interactional particles are `PART` and depend as `discourse` (PAR-3): *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, and connective *uero*. They are never `cc` or `advmod`. *uerum* "but" is a coordinator (PAR-1). Three words also have another use:
+    **PAR-2.** Connectives and interactional particles are `PART` and depend as `discourse` (PAR-3): *nam*, *namque*, *enim*, *etenim*, *autem*, *igitur*, *itaque*, *ergo*, *quippe*, *nempe*, *quidem*, *equidem*, *ne* (*nae*) "indeed", and connective *uero*. They are never `cc` or `advmod`. *uerum* "but" is a coordinator (PAR-1). Three words also have another use:
 
     - *uero* is the adverb `ADV` `advmod` "truly" when it is not a connective: when it forms an answer or an affirmation on its own, with or without *immo*, *ita*, *hercle* (*uero*, *immo uero*, *ita uero*), and whenever it follows a coordinator or a connective in the same clause (*sed uero*, *at uero*, *et uero*, *an uero*). Elsewhere, postposed, it is the connective `PART` `discourse`;
     - *ergo* + genitive "because of" (*illius ergo*) is the postposition `ADP` `case` of the genitive;
