@@ -118,3 +118,4 @@ us-01 2 misc=Usus=Loc                     -> US-6
 us-02d 2 misc=Usus=Desc                   -> US-6
 us-06a 1 misc=Usus=Desc                   -> US-6
 us-06e 1 misc=Usus=Crim                   -> US-6
+int-03c 1 upos=ADV                        -> INT-3 conv

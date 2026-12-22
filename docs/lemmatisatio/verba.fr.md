@@ -25,7 +25,7 @@
 
     - un participe lexicalisé employé comme adjectif (LJ-5) ;
     - un participe ou un adjectif verbal employé comme nom, quand le Vocabularium a une entrée de nom (LS-6 : *factum*, *dictum*, *mandatum*, *legatus*, *praefectus*, *agenda* au sens de « choses à faire » ⇒ *ago* sinon) ;
-    - le nom verbal en *-us*, *-ūs* employé comme nom (*auditu percipere*, *natu maior* : `NOUN`, lemme *auditus*, *natus* 2 ; [SUP-5](../phaenomena/supinum.md#regle)).
+    - le nom verbal en *-us*, *-ūs* employé comme nom (*auditu percipere*, *natu maior* : `NOUN`, lemme *auditus*, *natus* 3 ; [SUP-5](../phaenomena/supinum.md#regle)).
 
     **LV-6. Parfaits à sens de présent et verbes à radical double.** *novi*, *noram*, *nosse* ⇒ *nosco* ; *cognovi* ⇒ *cognosco* ; *consuevi* ⇒ *consuesco* ; *memini* ⇒ *memini* ; *odi*, *osurus* ⇒ *odi* ; *coepi*, *coeptus* ⇒ *coepio* ; *sustuli* ⇒ *tollo* (et non *suffero*) ; *tetuli* ⇒ *fero* ; *pepigi* ⇒ *pango* ; *fefelli* ⇒ *fallo*.
 

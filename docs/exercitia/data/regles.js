@@ -158,7 +158,7 @@ EXERCITIA.regles = {
  },
  "CO-5": {
   "f": "Coordination par -que",
-  "t": "Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction et d'être sur le même plan (*ueni, uidi, uici*). Deux propositions indépendantes juxtaposées sans rapport de série sont `parataxis` : incise, explication ou justification (le lien se rendrait par *nam* ou *enim*, non par *et*), discours direct introduit sans verbe. La relation adversative (*nolo uictimas; agninis placari uolo*), qu'on rendrait par *sed* ou *at*, reste `conj`."
+  "t": "Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction, d'être sur le même plan et de ne pas désigner la même chose (*ueni, uidi, uici*). Deux noms au même cas qui désignent la même entité sont une apposition (NOM-3). Deux propositions indépendantes juxtaposées sans rapport de série sont `parataxis` : incise, explication ou justification (le lien se rendrait par *nam* ou *enim*, non par *et*), discours direct introduit sans verbe. La relation adversative (*nolo uictimas; agninis placari uolo*), qu'on rendrait par *sed* ou *at*, reste `conj`."
  },
  "CO-6": {
   "f": "Coordination par -que",
@@ -166,7 +166,7 @@ EXERCITIA.regles = {
  },
  "CO-7": {
   "f": "Coordination par -que",
-  "t": "Coordination épitactique, c'est-à-dire une précision ajoutée par un coordonnant sans conjoint correspondant dans ce qui précède (*multa euenient, et merito meo* ; *prohibiti estis, et prohibiti summa cum iniuria* ; *ueteranos tueri debeo, sed eos quibus sanitas est* ; *idque*, *et quidem*). La précision dépend de la tête de ce qu'elle précise en `conj:expl`, et le coordonnant est son `cc` (norme adnotationes-latinae). Si la précision n'a pas de verbe, son premier reste est la tête selon ELL-1. La reformulation par *id est*, *scilicet*, *uidelicet* relève de PAR-5."
+  "t": "Coordination épitactique, c'est-à-dire une précision ajoutée par un coordonnant sans conjoint correspondant dans ce qui précède (*multa euenient, et merito meo* ; *prohibiti estis, et prohibiti summa cum iniuria* ; *ueteranos tueri debeo, sed eos quibus sanitas est* ; *idque*, *et quidem*). La précision dépend de la tête de ce qu'elle précise en `conj:expl`, et le coordonnant est son `cc` (norme adnotationes-latinae). Si la précision n'a pas de verbe, son premier reste est la tête selon ELL-1. Sans coordonnant, il n'y a pas de coordination épitactique : la précision est `appos` si elle est nominale (NOM-3), `parataxis` si c'est une proposition (CO-5). La reformulation par *id est*, *scilicet*, *uidelicet* relève de PAR-5."
  },
  "CO-8": {
   "f": "Coordination par -que",
@@ -262,7 +262,7 @@ EXERCITIA.regles = {
  },
  "REL-1": {
   "f": "Proposition relative",
-  "t": "Une relative qui a un antécédent dépend de lui en `acl:relcl`. Un démonstratif corrélatif (*is qui*, *id quod*) est un antécédent."
+  "t": "Une relative qui a un antécédent dépend de lui en `acl:relcl`. Un démonstratif corrélatif (*is qui*, *id quod*) est un antécédent. Exception : la relative finale (REL-2)."
  },
  "REL-2": {
   "f": "Proposition relative",
@@ -314,7 +314,7 @@ EXERCITIA.regles = {
  },
  "SUB-2": {
   "f": "Adjectif et participe substantivés",
-  "t": "Sinon, il garde la catégorie (`ADJ`, `VERB` ou `DET`) et le lemme de l'adjectif ou du verbe. Il prend la relation de sa fonction (`nsubj`, `obj`, `obl`…) : *fortes fortuna adiuuat*, *mortales*, *omnia*."
+  "t": "Sinon, il garde la catégorie (`ADJ`, `VERB` ou `DET`) et le lemme de l'adjectif ou du verbe. Il prend la relation de sa fonction (`nsubj`, `obj`, `obl`…) : *fortes fortuna adiuuat*, *miseri*, *omnia*."
  },
  "SUB-3": {
   "f": "Adjectif et participe substantivés",
@@ -414,11 +414,11 @@ EXERCITIA.regles = {
  },
  "LT-1": {
   "f": "Lieu et temps",
-  "t": "Un complément de lieu au sens propre est `obl:lmod`, avec ou sans préposition : situation (*in Italia*), direction (*in urbem*, *Romam*, *domum*, *rus*), origine (*ex urbe*, *Roma*, *domo*), passage (*per agros*, *ea uia*). Le locatif (*Romae*, *domi*, *ruri*, *humi*) est aussi `obl:lmod`, avec `Case=Loc`."
+  "t": "Un complément de lieu au sens propre est `obl:lmod`, avec ou sans préposition : situation (*in Italia*), direction (*in urbem*, *Romam*, *domum*, *rus*), origine (*ex urbe*, *Roma*, *domo*), passage (*per agros*, *ea uia*), étendue (*mille passus ambulat*, *duo milia passuum abest*). Le locatif (*Romae*, *domi*, *ruri*, *humi*) est aussi `obl:lmod`, avec `Case=Loc`."
  },
  "LT-2": {
   "f": "Lieu et temps",
-  "t": "Un complément de temps est `obl:tmod`, avec ou sans préposition : date (*eo die*, *hieme*, *in tempore*), durée (*tres annos*, *per triennium*), délai (*paucis diebus*)."
+  "t": "Un complément de temps est `obl:tmod`, avec ou sans préposition : date (*eo die*, *hieme*, *in tempore*), durée (*tres annos*, *per triennium*), délai (*paucis diebus*). L'âge est une durée : *annos uiginti natus*, *annos* `obl:tmod` de *natus*."
  },
  "LT-3": {
   "f": "Lieu et temps",
@@ -430,7 +430,7 @@ EXERCITIA.regles = {
  },
  "LT-5": {
   "f": "Lieu et temps",
-  "t": "Ces sous-types s'appliquent aussi quand le lieu est exigé par le verbe (*eo Romam*, *habito Romae*, *uenio ex urbe*). La direction n'est jamais `obj`, même sans préposition, sauf après un composé de mouvement ou *peto* (LT-7)."
+  "t": "Ces sous-types s'appliquent aussi quand le lieu est exigé par le verbe (*eo Romam*, *habito Romae*, *uenio ex urbe*, *duo milia passuum abest*) ou par un adjectif de dimension (*fossa pedes decem lata* : *pedes* `obl:lmod` de *lata*). La mesure d'une différence auprès d'un comparatif reste `obl` (*pede altior*, *paulo ante* : CMP-6). La direction n'est jamais `obj`, même sans préposition, sauf après un composé de mouvement ou *peto* (LT-7)."
  },
  "LT-6": {
   "f": "Lieu et temps",
@@ -554,7 +554,7 @@ EXERCITIA.regles = {
  },
  "INT-3": {
   "f": "Interrogation",
-  "t": "Les particules interrogatives *num*, *nonne*, *numquid*, *ecquid*, *utrum* et *an* sont `PART`. Seul *an* qui relie deux membres est un coordonnant `CCONJ` (INT-4). Elles dépendent du prédicat de la proposition qu'elles mettent en question :"
+  "t": "Les particules interrogatives *num*, *nonne*, *numquid*, *ecquid*, *utrum*, *utrumne* et *an* sont `PART`. Seul *an* qui relie deux membres est un coordonnant `CCONJ` (INT-4). Elles dépendent du prédicat de la proposition qu'elles mettent en question :"
  },
  "INT-4": {
   "f": "Interrogation",
@@ -766,7 +766,7 @@ EXERCITIA.regles = {
  },
  "NUM-7": {
   "f": "Nombres",
-  "t": "Un nombre dans une mesure garde sa règle, et la mesure prend la relation que lui donne la fiche concernée : âge (*annos natus uiginti* : *annos* `obl` de *natus*), distance (*duo milia passuum abest* : *milia* `obl`), prix (*denariis ducentis* : `obl` des verbes d'achat, `obl:arg` des verbes de coût, OBQ-5)."
+  "t": "Un nombre dans une mesure garde sa règle, et la mesure prend la relation que lui donne la fiche concernée : âge (*annos natus uiginti* : *annos* `obl:tmod` de *natus*, LT-2), distance (*duo milia passuum abest* : *milia* `obl:lmod`, LT-1), prix (*denariis ducentis* : `obl` des verbes d'achat, `obl:arg` des verbes de coût, OBQ-5)."
  },
  "NP-1": {
   "f": "Noms propres et abréviations",
@@ -814,7 +814,7 @@ EXERCITIA.regles = {
  },
  "IMP-6": {
   "f": "Verbes impersonnels et réfléchi",
-  "t": "Les verbes météorologiques (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) n'ont pas de sujet. On n'ajoute jamais de sujet explétif, et la relation `expl` n'est pas employée en latin."
+  "t": "Les verbes météorologiques (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) n'ont d'ordinaire pas de sujet. Un nom au nominatif, s'il y en a un, est `nsubj` (*pluit nimbus*, *dies illucescit*) ; ce qui tombe est `obj` à l'accusatif (*sanguinem pluit*) et `obl` à l'ablatif (*imbri lapidauit*). On n'ajoute jamais de sujet explétif, et la relation `expl` n'est pas employée en latin."
  },
  "IMP-7": {
   "f": "Verbes impersonnels et réfléchi",
@@ -822,15 +822,15 @@ EXERCITIA.regles = {
  },
  "IMP-8": {
   "f": "Verbes impersonnels et réfléchi",
-  "t": "*est* impersonnel (« il est possible, il est permis, c'est un fait que ») + infinitif ou proposition (*scire est*, *est ut*) : *est* est la tête (`AUX`, COP-2), et l'infinitif ou la proposition est son `csubj` (IMP-1). *habet* impersonnel (*bene habet* « c'est bien ») est `VERB` sans sujet. En latin tardif, *habet* « il y a » (et *facit*) prend un accusatif : il est `obj`, sauf s'il est une étendue de lieu ou de temps (`obl:lmod`, `obl:tmod`, LT-5)."
+  "t": "*est* impersonnel (« il est possible, il est permis, c'est un fait que ») + infinitif ou proposition (*scire est*, *est ut*) : *est* est la tête (`AUX`, COP-2), et l'infinitif ou la proposition est son `csubj` (IMP-1). *habet* impersonnel (*bene habet* « c'est bien ») est `VERB` sans sujet. En latin tardif, *habet* « il y a » (et *facit*) prend un accusatif : il est `obj`, sauf s'il est une étendue de lieu ou de temps (`obl:lmod`, `obl:tmod`, LT-1, LT-2)."
  },
  "DA-1": {
   "f": "Double accusatif",
-  "t": "Avec les verbes d'enseignement et de demande (*doceo*, *edoceo*, *dedoceo*, *rogo*, *interrogo*, *oro*, *posco*, *reposco*, *flagito*, *postulo*, *celo*), la personne est `obj` : c'est l'accusatif qui devient sujet au passif (*doceor*, *rogatus sum*). La chose enseignée, demandée ou cachée est `obl:arg`, qu'elle soit un nom (*sapientiam*, *modium tritici*) ou un pronom neutre (*quicquam*, *hoc*, *id*)."
+  "t": "Avec les verbes d'enseignement et de demande (*doceo*, *edoceo*, *dedoceo*, *rogo*, *interrogo*, *perrogo*, *consulo*, *percontor*, *oro*, *posco*, *reposco*, *exposco*, *flagito*, *postulo*, *celo*), la personne à l'accusatif est `obj` : c'est l'accusatif qui devient sujet au passif (*doceor*, *rogatus sum*). La chose enseignée, demandée ou cachée est `obl:arg`, qu'elle soit un nom (*sapientiam*, *modium tritici*) ou un pronom neutre (*quicquam*, *hoc*, *id*). Si la personne n'est pas à l'accusatif, qu'elle soit absente (*artem docet*) ou au tour prépositionnel (*nummos ab eo poscit* : *eo* `obl:arg`, OBQ-6), la chose est le seul accusatif du verbe : elle est `obj` (OBQ-1), et `nsubj:pass` au passif (*consulatus petitur*)."
  },
  "DA-2": {
   "f": "Double accusatif",
-  "t": "Avec *moneo*, *admoneo*, *hortor*, *cogo* et un pronom ou adjectif neutre (*hoc te moneo*, *id cogit*, *pauca te hortor*), la personne est `obj` et le neutre `obl:arg`, comme en DA-1."
+  "t": "Avec *moneo*, *admoneo*, *hortor*, *cogo* et un pronom ou adjectif neutre (*hoc te moneo*, *id te cogit*, *pauca te hortor*), la personne est `obj` et le neutre `obl:arg`, comme en DA-1. Sans la personne, le neutre est `obj`."
  },
  "DA-3": {
   "f": "Double accusatif",
@@ -862,7 +862,7 @@ EXERCITIA.regles = {
  },
  "QQ-1": {
   "f": "Complétives en quod et quin",
-  "t": "Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que ») après les verbes de sentiment (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*) et après les verbes d'éloge, de blâme, de félicitation et de remerciement (*laudo*, *uitupero*, *accuso*, *obiurgo*, *excuso*, *gratulor*, *gratias ago*). La place de la proposition n'y change rien (*quod scribis, gaudeo* : `ccomp`). La personne louée ou blâmée non plus, qu'elle soit objet, datif ou sujet du passif : *laudo te quod uenisti*, *gratulor tibi quod uenisti*, *laudor quod ueni* ont une proposition `ccomp`, car elle dit le contenu de l'éloge. Après *damno* et *condemno*, la proposition dit la raison : `advcl` (QQ-4)."
+  "t": "Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que »), après les verbes de sentiment (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*) et après les verbes d'éloge, de blâme, de félicitation et de remerciement (*laudo*, *uitupero*, *accuso*, *obiurgo*, *excuso*, *gratulor*, *gratias ago*). La place de la proposition n'y change rien (*quod scribis, gaudeo* : `ccomp`). La personne louée ou blâmée non plus, qu'elle soit objet, datif ou sujet du passif : *laudo te quod uenisti*, *gratulor tibi quod uenisti*, *laudor quod ueni* ont une proposition `ccomp`, car elle dit le contenu de l'éloge. Après *damno* et *condemno*, la proposition dit la raison : `advcl` (QQ-4)."
  },
  "QQ-2": {
   "f": "Complétives en quod et quin",

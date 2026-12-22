@@ -17,9 +17,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Coordination with *-que*](#coordination-with-que) | 10 | 27 | 49 |
 | [Verbless clauses](#verbless-clauses) | 3 | 8 | 13 |
 | [Verb ellipsis](#verb-ellipsis) | 5 | 13 | 24 |
-| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 7 | 24 | 24 |
+| [Governed ablative, genitive and dative](#governed-ablative-genitive-and-dative) | 7 | 25 | 25 |
 | [Participles](#participles) | 5 | 11 | 16 |
-| [Relative clauses](#relative-clauses) | 5 | 17 | 25 |
+| [Relative clauses](#relative-clauses) | 5 | 20 | 31 |
 | [Completive *ut* and *ne* clauses](#completive-ut-and-ne-clauses) | 4 | 14 | 19 |
 | [Predicative adjectives](#predicative-adjectives) | 3 | 11 | 11 |
 | [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 10 | 10 |
@@ -27,12 +27,12 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Agent complement](#agent-complement) | 5 | 13 | 15 |
 | [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 22 | 35 |
 | [Object complement](#object-complement) | 7 | 16 | 25 |
-| [Place and time](#place-and-time) | 7 | 32 | 35 |
+| [Place and time](#place-and-time) | 7 | 38 | 41 |
 | [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 19 | 22 |
 | [Determiners and pronouns: *hic*, *ille*, *is*, *omnis*](#determiners-and-pronouns-hic-ille-is-omnis) | 5 | 35 | 51 |
 | [Reported speech](#reported-speech) | 7 | 17 | 24 |
 | [Adverbial clauses](#adverbial-clauses) | 8 | 21 | 42 |
-| [Questions](#questions) | 10 | 33 | 50 |
+| [Questions](#questions) | 10 | 34 | 51 |
 | [Negation](#negation) | 10 | 33 | 46 |
 | [Particles and connectives](#particles-and-connectives) | 7 | 22 | 33 |
 | [Prepositions](#prepositions) | 8 | 31 | 39 |
@@ -40,9 +40,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Vocatives and interjections](#vocatives-and-interjections) | 6 | 16 | 21 |
 | [Numbers](#numbers) | 7 | 16 | 23 |
 | [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
-| [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 23 | 30 |
-| [The double accusative](#the-double-accusative) | 9 | 16 | 26 |
-| [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 17 | 23 |
+| [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 25 | 32 |
+| [The double accusative](#the-double-accusative) | 9 | 18 | 28 |
+| [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 19 | 25 |
 | [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 19 | 42 |
 | [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 29 | 41 |
 | [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 18 | 32 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **395** | **804** | **1568** |
+| **Total** | **395** | **815** | **1588** |
 
-Sentences count the 799 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 810 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -829,7 +829,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### CO-5
 
-[CO-5](phaenomena/coordinatio.md#rule): Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function and stand on the same level (*ueni, uidi, uici*).
+[CO-5](phaenomena/coordinatio.md#rule): Conjuncts set side by side without a conjunction are also `conj`, provided they have the same function, stand on the same level and do not refer to the same thing (*ueni, uidi, uici*).
 
 - `co-05a` *ueni, uidi, uici*
     - *uidi* : head *ueni*, `conj`
@@ -1140,6 +1140,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `obq-06b` *sua cum sociis communicant*
     - *sociis* : head *communicant*, `obl:arg`
     - *cum associatif d'un verbe à trois places : obl:arg (Pinkster I, § 4.69)*
+- `da-01c` *nummos ab eo poscit*
+    - *eo* : head *poscit*, `obl:arg`
+    - *la personne au tour prépositionnel : la chose est obj (I, § 4.72)*
 
 #### OBQ-7
 
@@ -1266,6 +1269,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cn-03` *dignus est qui imperet*
     - *imperet* : head *dignus*, `ccomp:relcl`
     - *relative sans antécédent complément d'un adjectif : ccomp:relcl*
+- `rel-02f` *legatos misit qui pacem peterent*
+    - *peterent* : head *misit*, `advcl:relcl`
+    - *relative finale : advcl:relcl du verbe, même avec un nom exprimé (II, § 18.16)*
+- `rel-02g` *argentum resolui cui debeo*
+    - *debeo* : head *resolui*, `ccomp:relcl`
+    - *relative autonome, argument au datif : ccomp:relcl (Pl. Men. 929 : resolui argentum quoi debeo)*
+- `rel-02h` *quod non spero, deseror*
+    - *spero* : head *deseror*, `advcl:relcl`
+    - *relative qui commente toute la proposition : advcl:relcl de son prédicat (II, § 18.27)*
 
 #### REL-3
 
@@ -1292,6 +1304,15 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `rel-04` *quem cum uidisset, fugit*
     - *quem* : head *uidisset*, `obj`
     - *relatif de liaison en tête de phrase : sa proposition est la racine, il garde sa fonction*
+- `rel-02f` *legatos misit qui pacem peterent*
+    - *qui* : head *peterent*, `nsubj`
+    - *relative finale : advcl:relcl du verbe, même avec un nom exprimé (II, § 18.16)*
+- `rel-02g` *argentum resolui cui debeo*
+    - *cui* : head *debeo*, `obl:arg`
+    - *relative autonome, argument au datif : ccomp:relcl (Pl. Men. 929 : resolui argentum quoi debeo)*
+- `rel-02h` *quod non spero, deseror*
+    - *quod* : head *spero*, `obj`
+    - *relative qui commente toute la proposition : advcl:relcl de son prédicat (II, § 18.27)*
 
 #### REL-4
 
@@ -1894,6 +1915,18 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lt-01f` *e castris eruperunt*
     - *castris* : head *eruperunt*, `obl:lmod`
     - *ex urbe, e préposition : lemme ex*
+- `num-02a` *duo milia passuum abest*
+    - *milia* : head *abest*, `obl:lmod`
+    - *milia : NUM tête, le multiplicateur nummod, la chose comptée nmod*
+- `num-02b` *mille passus ambulauit*
+    - *passus* : head *ambulauit*, `obl:lmod`
+    - *mille au singulier : nummod du nom*
+- `num-02c` *mille passuum ambulauit*
+    - *mille* : head *ambulauit*, `obl:lmod`
+    - *mille + génitif : mille tête du groupe, le génitif nmod*
+- `num-05b` *milia passuum XX abest*
+    - *milia* : head *abest*, `obl:lmod`
+    - *chiffre romain cardinal : nummod*
 
 #### LT-2
 
@@ -1914,6 +1947,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lt-02d` *paucis diebus redibit*
     - *diebus* : head *redibit*, `obl:tmod`
     - *délai*
+- `num-07` *annos natus uiginti*
+    - *annos* : head *natus*, `obl:tmod`
+    - *âge : durée, annos obl:tmod de natus*
 
 #### LT-3
 
@@ -1954,7 +1990,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### LT-5
 
-[LT-5](phaenomena/loca-tempora.md#rule): These subtypes also apply when the verb requires the place (*eo Romam*, *habito Romae*, *uenio ex urbe*).
+[LT-5](phaenomena/loca-tempora.md#rule): These subtypes also apply when the place is required by the verb (*eo Romam*, *habito Romae*, *uenio ex urbe*, *duo milia passuum abest*) or by an adjective of dimension (*fossa pedes decem lata*: *pedes* `obl:lmod` of *lata*).
 
 - `da-03` *milites flumen traducit*
     - *flumen* : head *traducit*, `obl:lmod`
@@ -1971,6 +2007,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `lt-05` *Romae habito*
     - *Romae* : head *habito*, `obl:lmod`
     - *lieu exigé (habito) : obl:lmod*
+- `lt-05b` *fossa pedes decem lata est*
+    - *pedes* : head *lata*, `obl:lmod`
+    - *étendue exigée par un adjectif de dimension : obl:lmod (I, § 4.104)*
 
 #### LT-6
 
@@ -2533,7 +2572,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### INT-3
 
-[INT-3](phaenomena/interrogatio.md#rule): The question particles *num*, *nonne*, *numquid*, *ecquid*, *utrum* and *an* are `PART`.
+[INT-3](phaenomena/interrogatio.md#rule): The question particles *num*, *nonne*, *numquid*, *ecquid*, *utrum*, *utrumne* ("one particle", Pinkster I, § 6.20) and *an* are `PART`.
 
 - `det-03h` *ecquis homo uenit?*
     - *ecquis* : `DET`
@@ -2555,6 +2594,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `or-02d` *ait: num uenis?*
     - *num* : head *uenis*, `discourse`, `PART`
     - *question directe dans un discours direct : num reste discourse, la question n'est pas indirecte*
+- `int-03c` *utrumne uirum malis?*
+    - *utrumne* : head *malis*, `discourse`, `PART`
+    - *utrumne, une seule particule (I, § 6.20 ; Cic. Inv. 1.51)*
 
 #### INT-4
 
@@ -3336,14 +3378,14 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 - `num-02a` *duo milia passuum abest*
     - *duo* : head *milia*, `nummod`
-    - *milia* : head *abest*, `obl`, `NUM`, lemma *mille*
+    - *milia* : head *abest*, `obl:lmod`, `NUM`, lemma *mille*
     - *passuum* : head *milia*, `nmod`
     - *milia : NUM tête, le multiplicateur nummod, la chose comptée nmod*
 - `num-02b` *mille passus ambulauit*
     - *mille* : head *passus*, `nummod`, `NUM`
     - *mille au singulier : nummod du nom*
 - `num-02c` *mille passuum ambulauit*
-    - *mille* : head *ambulauit*, `obl`, `NUM`
+    - *mille* : head *ambulauit*, `obl:lmod`, `NUM`
     - *passuum* : head *mille*, `nmod`
     - *mille + génitif : mille tête du groupe, le génitif nmod*
 
@@ -3405,11 +3447,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *denariis* : head *uendo*, `obl`
     - *prix avec un verbe de vente : satellite, obl (Pinkster I, § 10.56)*
 - `num-02a` *duo milia passuum abest*
-    - *milia* : head *abest*, `obl`
+    - *milia* : head *abest*, `obl:lmod`
     - *milia : NUM tête, le multiplicateur nummod, la chose comptée nmod*
 - `num-07` *annos natus uiginti*
-    - *annos* : head *natus*, `obl`
-    - *âge : annos obl de natus*
+    - *annos* : head *natus*, `obl:tmod`
+    - *âge : durée, annos obl:tmod de natus*
 
 ### Proper names and abbreviations
 
@@ -3585,7 +3627,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### IMP-6
 
-[IMP-6](phaenomena/impersonalia.md#rule): Weather verbs (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) have no subject.
+[IMP-6](phaenomena/impersonalia.md#rule): Weather verbs (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) normally have no subject.
 
 - `cir-01b` *dixit se abiturum si pluisset*
     - *pluisset* : head *abiturum*, `advcl`
@@ -3593,6 +3635,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `imp-06` *pluit*
     - *pluit* : root
     - *verbe météorologique : pas de sujet, pas d'expl*
+- `imp-06b` *pluit nimbus*
+    - *nimbus* : head *pluit*, `nsubj`
+    - *sujet au nominatif d'un verbe météorologique : nsubj (I, § 4.90)*
+- `imp-06c` *imbri lapidauit*
+    - *imbri* : head *lapidauit*, `obl`
+    - *ce qui tombe, à l'ablatif : obl (Liv. 43.13.4)*
 
 #### IMP-7
 
@@ -3629,7 +3677,7 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### DA-1
 
-[DA-1](phaenomena/accusatiuus-duplex.md#rule): With verbs of teaching and asking (*doceo*, *edoceo*, *dedoceo*, *rogo*, *interrogo*, *oro*, *posco*, *reposco*, *flagito*, *postulo*, *celo*), the person is `obj`: it is the accusative that becomes subject in the passive (*doceor*, *rogatus sum*).
+[DA-1](phaenomena/accusatiuus-duplex.md#rule): With verbs of teaching and asking (*doceo*, *edoceo*, *dedoceo*, *rogo*, *interrogo*, *perrogo*, *consulo*, *percontor*, *oro*, *posco*, *reposco*, *exposco*, *flagito*, *postulo*, *celo*), the person in the accusative is `obj`: it is the accusative that becomes subject in the passive (*doceor*, *rogatus sum*).
 
 - `da-01a` *magister pueros grammaticam docet*
     - *pueros* : head *docet*, `obj`
@@ -3639,10 +3687,16 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
     - *id* : head *rogo*, `obl:arg`
     - *te* : head *rogo*, `obj`
     - *rogo + pronom neutre : obl:arg*
+- `da-01c` *nummos ab eo poscit*
+    - *nummos* : head *poscit*, `obj`
+    - *la personne au tour prépositionnel : la chose est obj (I, § 4.72)*
+- `da-01d` *consulatus petitur*
+    - *consulatus* : head *petitur*, `nsubj:pass`
+    - *la chose seule, au passif : nsubj:pass (consulatus petebatur, non rogabatur, Cic. Phil. 2.76)*
 
 #### DA-2
 
-[DA-2](phaenomena/accusatiuus-duplex.md#rule): With *moneo*, *admoneo*, *hortor*, *cogo* and a neuter pronoun or adjective (*hoc te moneo*, *id cogit*, *pauca te hortor*), the person is `obj` and the neuter is `obl:arg`, as in DA-1.
+[DA-2](phaenomena/accusatiuus-duplex.md#rule): With *moneo*, *admoneo*, *hortor*, *cogo* and a neuter pronoun or adjective (*hoc te moneo*, *id te cogit*, *pauca te hortor*), the person is `obj` and the neuter is `obl:arg`, as in DA-1.
 
 - `da-02` *hoc te moneo*
     - *hoc* : head *moneo*, `obl:arg`
@@ -3809,6 +3863,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `qq-05d` *quin uenis?*
     - *quin* : head *uenis*, `advmod`, `ADV`
     - *quin « pourquoi ne… pas » : ADV advmod*
+- `qq-05e` *fieri non potest quin ueniat*
+    - *ueniat* : head *potest*, `csubj`
+    - *quin après un impersonnel nié : csubj (II, § 15.38)*
+- `qq-05f` *nihil praetermisi quin scribam*
+    - *scribam* : head *praetermisi*, `ccomp`
+    - *quin après un verbe nié d'omission, pronom nié objet : ccomp*
 
 #### QQ-6
 
@@ -6384,6 +6444,7 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `us-02d` *pars militum fugit* | 2 *militum* | misc Usus=Part → Usus=Desc | US-6 |  |
 | `us-06a` *magni aestimat* | 1 *magni* | misc Usus=Pret → Usus=Desc | US-6 |  |
 | `us-06e` *capitis damnatus est* | 1 *capitis* | misc Usus=Poena → Usus=Crim | US-6 |  |
+| `int-03c` *utrumne uirum malis?* | 1 *utrumne* | upos PART → ADV | INT-3 | ✓ |
 
 ## Checks on the gold corpus
 

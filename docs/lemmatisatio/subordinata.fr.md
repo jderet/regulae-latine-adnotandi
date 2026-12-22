@@ -155,7 +155,7 @@ Reste le participe, seul cas où un même mot du texte relève de l'un ou de l'a
 
     1. **Entrée.** Le Vocabularium n'a pas d'entrée d'adjectif ou de participe-adjectif pour cette graphie ⇒ `VERB`, lemme du verbe.
     2. **Forme verbale.** Le participe forme un temps composé ou une périphrase avec *sum* (*amatus est*, *amaturus erat*), ou il est le prédicat d'un ablatif absolu (*urbe capta*). C'est aussi le cas d'un participe futur en *-urus* ou d'un adjectif verbal en *-ndus* ⇒ `VERB`. L'exception est *futurus* « à venir », employé comme épithète (*res futurae*) : il a son entrée et passe au test 5.
-    3. **Valence verbale.** Le participe a un dépendant que seul le verbe peut avoir : objet direct (`obj`), objet indirect (`iobj`), complément d'agent (`obl:agent`), complétive (`ccomp`, `xcomp`) ou complément oblique régi par le verbe ⇒ `VERB` (*homines rem publicam amantes* ⇒ *amo*).
+    3. **Valence verbale.** Le participe a un dépendant que seul le verbe peut avoir : objet direct (`obj`), datif du destinataire (`obl:arg`, [OBQ-2](../phaenomena/obliqui.md#regle)), complément d'agent (`obl:agent`), complétive (`ccomp`, `xcomp`) ou complément oblique régi par le verbe ⇒ `VERB` (*homines rem publicam amantes* ⇒ *amo*).
     4. **Degré.** Le mot est au comparatif ou au superlatif (*doctior*, *notissimus*, *apertius*) ⇒ `ADJ`. Un verbe n'a pas de degré : le degré est une flexion d'adjectif.
     5. **Coordination.** Le mot est coordonné à un adjectif qui n'est pas un participe (*doctus et prudens*, *tacitus ac tristis*) ⇒ `ADJ`.
     6. **Liste fermée.** Aucun des tests 2 à 5 ne s'applique. On prend la catégorie par défaut que donne la [liste des participes-adjectifs](#7-liste-fermee-des-participes-adjectifs) (§ 7) :

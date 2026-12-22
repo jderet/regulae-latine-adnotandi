@@ -10,17 +10,18 @@
     - position (*in Italia*);
     - direction (*in urbem*, *Romam*, *domum*, *rus*);
     - origin (*ex urbe*, *Roma*, *domo*);
-    - route (*per agros*, *ea uia*).
+    - route (*per agros*, *ea uia*);
+    - extent (*mille passus ambulat*, *duo milia passuum abest*).
 
     The locative (*Romae*, *domi*, *ruri*, *humi*) is also `obl:lmod`, with `Case=Loc`.
 
-    **LT-2.** A time expression is `obl:tmod`, with or without a preposition: point in time (*eo die*, *hieme*, *in tempore*), duration (*tres annos*, *per triennium*), time within which (*paucis diebus*).
+    **LT-2.** A time expression is `obl:tmod`, with or without a preposition: point in time (*eo die*, *hieme*, *in tempore*), duration (*tres annos*, *per triennium*), time within which (*paucis diebus*). Age is a duration: *annos uiginti natus*, *annos* `obl:tmod` of *natus*.
 
     **LT-3.** Place adverbs (*ibi*, *hic*, *illuc*, *inde*, *ubi*) are `advmod:lmod`. Time adverbs are `advmod:tmod`: any adverb that places the action in time, measures its duration or gives its frequency, in the positive as in the comparative (*tum*, *nunc*, *iam*, *mox*, *postea*, *antea*, *prius*, *ante*, *post*, *deinde*, *olim*, *hodie*, *semper*, *cotidie*, *saepe*, *diu*, *diutius*, *saepius*). *primum*, *primo* "firstly", which mark an order, remain `advmod` ([NUM-4](numeri.md#rule)).
 
     **LT-4.** A figurative place (*in eo errore*; *ex eo* meaning "as a result") is `obl`, with `LocFig=Yes` in MISC. If the verb requires it (*pertinere ad*), it is `obl:arg` ([OBQ-6](obliqui.md#rule)), with the same feature.
 
-    **LT-5.** These subtypes also apply when the verb requires the place (*eo Romam*, *habito Romae*, *uenio ex urbe*). Direction is never `obj`, even without a preposition, except after a compound verb of motion or *peto* (LT-7).
+    **LT-5.** These subtypes also apply when the place is required by the verb (*eo Romam*, *habito Romae*, *uenio ex urbe*, *duo milia passuum abest*) or by an adjective of dimension (*fossa pedes decem lata*: *pedes* `obl:lmod` of *lata*). The measure of a difference with a comparative stays `obl` (*pede altior*, *paulo ante*: [CMP-6](comparatio.md#rule)). Direction is never `obj`, even without a preposition, except after a compound verb of motion or *peto* (LT-7).
 
     **LT-6.** A place or time that is the predicate of *sum* heads the clause ([COP-1](copula.md#rule)). It therefore has no `obl` relation.
 
@@ -38,6 +39,8 @@
 - Direction and origin can be arguments (§ 10.7; I, § 4.41–4.45).
 - The bare accusative of *domus*, *rus* and town names marks direction (§ 10.8, § 10.17). The locative marks position (§ 10.4).
 - The ablative marks time (§ 10.28), the accusative extent (§ 10.32).
+- Extent of space answers *quam longe?* and belongs to the place expressions (§ 10.18–10.19). *absum* and *disto* require it (§ 4.84), and so "normally" do *altus*, *latus*, *longus*, *crassus*, with the same means as at clause level (§ 4.104). Pinkster hesitates to call it an argument of the adjective ("perhaps", § 11.92). LT-5 gives the place subtype whether the complement is required or not, so the question need not be settled.
+- Extent of time answers *quam diu?* and measures a duration or the distance between two events (§ 10.31). Age, the distance from birth, falls under it.
 - Nothing in Pinkster makes *Romam* an object: direction without a preposition has the same function as *in urbem*.
 - The subtypes `obl:lmod`, `obl:tmod`, `advmod:lmod` and `advmod:tmod` are UD's for Latin. CIRCSE, UDante and ITTB use them.
 - Compound verbs of motion that govern the accusative are another matter (*quam urbem adisti*, *limen exirem*): they can be passivized (I, § 4.22), so the accusative is their object; hence LT-7. *peto* "to go after, to make for" likewise has an object (I, § 4.3) and can be passivized (*consulatus petebatur*). It takes the bare accusative of any noun (*orientem petit*), whereas direction without a preposition is mostly limited to town names, *domus* and *rus* (§ 10.8). The treebanks agree: the bare accusative of *transeo*, *adeo*, *praetereo*, *ineo* or *exeo* is `obj` 83 times in PROIEL, 54 in ITTB, 27 in CIRCSE and 24 in Perseus and in UDante; only LLCT makes it `obl` (13 times).

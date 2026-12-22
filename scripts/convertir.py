@@ -12,7 +12,7 @@ import sys
 from collections import defaultdict
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
-from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, PARTICULES, PLURIELS_Q, QU, Q_PART, EMPHASE, MESURE, ACHAT, mesure, u_i  # noqa: E402
+from verifier import RELATIONS, DET, PRON, LEMMES, CONNECTEURS, PARTICULES, PLURIELS_Q, QU, Q_PART, Q_SEULES, EMPHASE, MESURE, ACHAT, mesure, u_i  # noqa: E402
 
 SOUS_TYPES = {"expl": None}
 # PRE-4 : mots tantôt préposition, tantôt adverbe ; en case, ils régissent le nom : ADP
@@ -118,6 +118,8 @@ def corriger(mots):
                 fixer("rel", "discourse", "VOC-3")
         if lem in EMPHASE and m["upos"] == "ADV" and m["rel"] in ("advmod", "discourse"):
             fixer("rel", "advmod:emph", "FOC-1")
+        if lem in Q_SEULES and m["upos"] == "ADV":
+            fixer("upos", "PART", "INT-3")
         if lem in Q_PART and m["upos"] == "PART" and m["rel"] == "discourse" and h \
                 and h["rel"].split(":")[0] in ("ccomp", "csubj") and not h["rel"].endswith(":reported"):
             fixer("rel", "mark", "INT-5")

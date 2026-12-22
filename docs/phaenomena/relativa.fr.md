@@ -5,13 +5,16 @@
 ## Règle
 
 !!! abstract "Norme"
-    **REL-1.** Une relative qui a un antécédent dépend de lui en `acl:relcl`. Un démonstratif corrélatif (*is qui*, *id quod*) est un antécédent.
+    **REL-1.** Une relative qui a un antécédent dépend de lui en `acl:relcl`. Un démonstratif corrélatif (*is qui*, *id quod*) est un antécédent. Exception : la relative finale (REL-2).
 
     **REL-2.** Une relative sans antécédent (relative « autonome ») prend la relation de sa fonction dans la phrase, suivie du sous-type `:relcl` :
 
     - sujet : `csubj:relcl` (*qui bene amat, bene castigat*) ;
     - objet : `ccomp:relcl` (*quae mente agitaui, audistis*) ;
+    - argument au datif, au génitif ou à l'ablatif : `ccomp:relcl` aussi (*resolui argentum cui debeo*) ;
     - complément circonstanciel : `advcl:relcl` ;
+    - prédicat secondaire (relative dite finale) : `advcl:relcl` du verbe, même si le nom auquel renvoie le relatif est exprimé (*legatos misit qui pacem peterent* : *peterent* dépend de *misit*), comme en [PRD-1](praedicatiuum.md#regle) ;
+    - apposition à toute une proposition : `advcl:relcl` du prédicat de cette proposition (*quod non spero*, *quod caput est*). Avec un pronom (*id quod non spero*), *id* est `appos` ([NOM-7](nomen.md#regle)) et la relative `acl:relcl` de *id* (REL-1) ;
     - attribut d'un verbe copulatif ou de l'objet : `xcomp:relcl` (*fio quod es*). Avec *sum*, la relative attribut n'est pas un prédicat de [COP-1](copula.md#regle) : *sum* est la tête, et la relative en dépend en `xcomp:relcl` (*hoc est quod uolo* ; [COP-2](copula.md#regle)) ;
     - complément d'un nom : `acl:relcl` ;
     - complément d'un adjectif (*dignus qui imperet*) : `ccomp:relcl` ([CN-3](complementa.md#regle)).
@@ -29,8 +32,9 @@
     - le subjonctif après un verbe de question, de savoir ou de dire indique une interrogative (REL-5) ;
     - l'indicatif indique une relative (REL-2) ;
     - les formes propres à l'interrogatif (*quis*, *quid*, *uter*) indiquent toujours une interrogative.
+3. Relative finale ou relative épithète ? La relative finale est au subjonctif, dépend d'un verbe d'action (*mitto*, *do*, *relinquo*, *deligo*, *uenio*, *arcesso*) et dit à quoi sert l'action : on peut remplacer *qui* par *ut is* (REL-2). Si la relative dit de quelle personne ou de quelle chose on parle, elle est `acl:relcl` (REL-1).
 
-**Fondements.** Pinkster (II, ch. 18) distingue la relative adnominale (§ 18.3–18.14), la relative autonome, qui remplit les mêmes fonctions qu'un groupe nominal, sujet, objet ou circonstant (§ 18.15–18.16), et la liaison relative, qui relie des phrases indépendantes (§ 18.28). Il reconnaît que la frontière entre liaison et relative finale n'est pas toujours sûre (§ 18.28). La norme s'en remet donc à la ponctuation de l'édition. Pour la relative et l'interrogative indirecte, Pinkster (II, § 15.61) donne le mode et la forme du pronom comme indices. UD permet le sous-type `:relcl` sur les relations de proposition. CIRCSE, ITTB, UDante et LLCT l'emploient pour la relative autonome.
+**Fondements.** Pinkster (II, ch. 18) distingue la relative adnominale (§ 18.3–18.14), la relative autonome, qui remplit les mêmes fonctions qu'un groupe nominal, sujet, objet ou circonstant (§ 18.15–18.16), et la liaison relative, qui relie des phrases indépendantes (§ 18.28). Au § 18.16, il donne aussi la relative autonome comme troisième argument, au datif ou à l'ablatif (ex. c, *resolui argentum quoi debeo*, Pl. *Men.* 929 ; ex. n), et comme prédicat secondaire : c'est la relative « de but », dont le sujet renvoie à un argument de la principale, même nommé (*legatos qui istum laudarent miserit*, Cic. *Ver.* 2.13). Il oppose cette relative à la relative épithète (§ 18.16, ex. ae ; § 18.26). Un prédicat secondaire dépend du verbe (PRD-1), d'où `advcl:relcl`. La relative qui commente toute une proposition est une « apposition de proposition » (§ 18.27 : *quod imperatum est*, *quod caput est*, *id quod non spero*). `appos` relie des groupes nominaux ; pour une relative qui modifie une proposition, UD a `advcl:relcl`. Il reconnaît que la frontière entre liaison et relative finale n'est pas toujours sûre (§ 18.28). La norme s'en remet donc à la ponctuation de l'édition. Pour la relative et l'interrogative indirecte, Pinkster (II, § 15.61) donne le mode et la forme du pronom comme indices. UD permet le sous-type `:relcl` sur les relations de proposition. CIRCSE, ITTB, UDante et LLCT l'emploient pour la relative autonome.
 
 **Par rapport à adnotationes-latinae.** La norme est la même (décision 30). Elle y ajoute les tests de la liaison et de l'interrogative.
 

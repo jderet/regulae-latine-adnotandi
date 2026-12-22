@@ -7,7 +7,7 @@
 !!! abstract "Norme"
     **SUB-1.** Un adjectif ou un participe employé comme nom est `NOUN`, sous le lemme du nom, si le Vocabularium a pour ce sens une entrée de nom ([LS-6](../lemmatisatio/substantiua.md)). Une entrée tirée d'un simple renvoi du Lewis & Short suffit (*mălum, i, v. malus*). C'est le cas de *malum*, *bonum*, *fera*, *iussum*, *mandatum*, *natus* « fils », *amicus*, *uicinus*, *superi*.
 
-    **SUB-2.** Sinon, il garde la catégorie (`ADJ`, `VERB` ou `DET`) et le lemme de l'adjectif ou du verbe. Il prend la relation de sa fonction (`nsubj`, `obj`, `obl`…) : *fortes fortuna adiuuat*, *mortales*, *omnia*.
+    **SUB-2.** Sinon, il garde la catégorie (`ADJ`, `VERB` ou `DET`) et le lemme de l'adjectif ou du verbe. Il prend la relation de sa fonction (`nsubj`, `obj`, `obl`…) : *fortes fortuna adiuuat*, *miseri*, *omnia*.
 
     **SUB-3.** Les pluriels substantivés des quantifiants de [DET-1](determinans.md#regle) sont `DET`, sous le lemme du singulier, même quand le Lewis & Short ou le Vocabularium leur donne une entrée de nom (exception à SUB-1 et à [LS-3](../lemmatisatio/substantiua.md)) : *omnes*, *omnia* ⇒ *omnis* ; *cuncti*, *cuncta* ⇒ *cunctus* ; *multi*, *multa* ⇒ *multus* ; *pauci*, *pauca* ⇒ *paucus* ; *ceteri*, *cetera* ⇒ *ceterus* ; *reliqui* ⇒ *reliquus* ; *plerique* ⇒ *plerusque* ; *nonnulli* ⇒ *nonnullus*. Ils ne sont jamais `NOUN`. Les homographes sans rapport de sens gardent leur entrée : *multa* « amende » (`NOUN`), *ceterum* « du reste », coordonnant `CCONJ` ([PAR-1](particulae.md#regle)).
 

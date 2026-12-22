@@ -19,7 +19,13 @@ Familles (toutes par défaut) :
   ell      ellipse : ELL, CMP-2/3, COR-2, CIR-6, NEG-7 ;
   intj     interjections et formules : VOC-3 à 6, MOD-1 à 3, OR-4 ;
   num      nombres : NUM, DET-4, PRE-4, NOM-6 ;
-  ag       agent et compléments voisins : AG, OBQ, IMP-5.
+  ag       agent et compléments voisins : AG, OBQ, IMP-5 ;
+  mes      étendue d'espace et de temps : LT-1/2/5, NUM-7, IMP-8, OBQ-4, CMP-6 ;
+  rc       fonction de la relative : REL-1/2, PRD-1, NOM-7, CN-3 ;
+  reg      verbes d'enseignement et de demande : DA-1/2/4, OBQ-1 ;
+  met      verbes météorologiques : IMP-6 ;
+  quin     quin après une principale niée : QQ-5, IMP-1 ;
+  jux      termes juxtaposés ou coordonnés : CO-1/2/5/7/8, NOM-3, PAR-5.
 
 Le modèle ne représente pas des phrases entières mais des configurations : pour DET, un mot (lexème, emploi,
 fonction, accord) et ce que la norme doit lui donner (catégorie, relation, lemme) ; pour COP, une proposition
@@ -41,7 +47,7 @@ linguistiques des lexèmes (interrogatif, relatif, opposition quid / quod) sont 
 
 --ancienne encode le texte des fiches avant les corrections du 15 décembre 2026 (commit 2ae8497 pour DET et
 COP, fa9842a pour ptc, dat et par), du 20 décembre 2026 (prop, cmp, adv, neg, ell, num, ag, usus) et du 21 décembre 2026 (fix,
-punct, pos, foc, sup, cat ; verif juge verifier.py, qui n'a pas de version ancienne), lu à la lettre (acc, mots, pred et intj n'ont pas changé) : le solveur y retrouve les contradictions qui ont
+punct, pos, foc, sup, cat) et du 22 décembre 2026 (mes, rc, reg, met, quin, jux ; verif juge verifier.py, qui n'a pas de version ancienne), lu à la lettre (acc, mots, pred et intj n'ont pas changé) : le solveur y retrouve les contradictions qui ont
 motivé les corrections. Code de sortie :
 1 si la norme actuelle présente une contradiction, un trou ou un désaccord. La priorité de GEN-1 est
 appliquée : l'ablatif absolu et le substantivé ont leur règle propre.
@@ -1925,6 +1931,291 @@ def regles_sup(ancienne):
     return [("SUP-2", r_sup2), ("SUP-3", r_sup3), ("SUP-5", r_sup5)]
 
 
+# ============================================================================================ MES
+# Une étendue sans préposition, d'espace ou de temps, et le mot dont elle dépend.
+NatM_N, NMS_N = enum("NatM_N", ["ESPACE", "TEMPS"])
+TeteM_N, TMS_N = enum("TeteM_N", ["VERBE", "VERBE_EXIGE", "HABET", "ADJ_DIMENSION", "NATUS", "COMPARATIF"])
+RelM_N, RMS_N = enum("RelM_N", ["obl", "obl_arg", "obl_lmod", "obl_tmod"])
+
+
+def mes_entree():
+    return dict(nature=Const("nature_m", NatM_N), tete=Const("tete_m", TeteM_N))
+
+
+def mes_sortie(s=""):
+    return dict(rel=Const("rel_m" + s, RelM_N))
+
+
+def mes_domaine(e):
+    return And(Implies(e["tete"] == TMS_N["ADJ_DIMENSION"], e["nature"] == NMS_N["ESPACE"]),   # altus, latus, longus
+               Implies(e["tete"] == TMS_N["NATUS"], e["nature"] == NMS_N["TEMPS"]))            # annos natus
+
+
+def regles_mes(ancienne):
+    corrige = not ancienne
+
+    def te(e, *ts):
+        return un(e["tete"], TMS_N, ts)
+
+    def esp(e):
+        return e["nature"] == NMS_N["ESPACE"]
+
+    def r_lt2(e, s):       # LT-2, test 3 : l'accusatif de temps avec un numéral est obl:tmod ; ancien texte lu avec
+        # GEN-1 : la mesure d'une différence a sa règle (CMP-6), le nouveau texte le dit
+        return Implies(And(Not(esp(e)), Not(te(e, "COMPARATIF"))), s["rel"] == RMS_N["obl_tmod"])
+
+    def r_lt1(e, s):       # LT-1, depuis le 22 décembre : l'étendue d'espace, exigée ou non, est obl:lmod
+        return (Implies(And(esp(e), Not(te(e, "COMPARATIF"))), s["rel"] == RMS_N["obl_lmod"]) if corrige
+                else BoolVal(True))
+
+    def r_lt5(e, s):       # LT-5 : ces sous-types valent aussi quand le lieu est exigé par le verbe
+        return Implies(And(esp(e), te(e, "VERBE_EXIGE")), s["rel"] == RMS_N["obl_lmod"])
+
+    def r_imp8(e, s):      # IMP-8 : habet « il y a » + étendue de lieu ou de temps
+        return Implies(te(e, "HABET"), s["rel"] == If(esp(e), RMS_N["obl_lmod"], RMS_N["obl_tmod"]))
+
+    def r_num7(e, s):      # NUM-7 : « distance (duo milia passuum abest : obl) », « âge : annos obl de natus » ;
+        # depuis le 22 décembre, renvoie à LT-1 et LT-2
+        if corrige:
+            return BoolVal(True)
+        return And(Implies(te(e, "NATUS"), s["rel"] == RMS_N["obl"]),
+                   Implies(And(esp(e), te(e, "VERBE", "VERBE_EXIGE")), s["rel"] == RMS_N["obl"]))
+
+    def r_obq4(e, s):      # OBQ-4 : le complément exigé par un adjectif est obl:arg ; un lieu garde obl:lmod
+        return Implies(And(te(e, "ADJ_DIMENSION"), BoolVal(not corrige)), s["rel"] == RMS_N["obl_arg"])
+
+    def r_cmp6(e, s):
+        return Implies(te(e, "COMPARATIF"), s["rel"] == RMS_N["obl"])
+
+    return [("LT-1", r_lt1), ("LT-2", r_lt2), ("LT-5", r_lt5), ("IMP-8", r_imp8), ("NUM-7", r_num7),
+            ("OBQ-4", r_obq4), ("CMP-6", r_cmp6)]
+
+
+# ============================================================================================ REL
+# Une relative : ce qu'elle fait dans la phrase, et si un nom ou un pronom la porte.
+FoncR_N, FRR_N = enum("FoncR_N", ["SUJET", "OBJET", "ARG_OBLIQUE", "CIRCONSTANT", "ATTRIBUT", "PRED_SECOND",
+                            "APPOS_PROPOSITION", "COMPL_NOM", "COMPL_ADJ", "RESTREINT_NOM"])
+RelRc_N, RRC_N = enum("RelRc_N", ["csubj_relcl", "ccomp_relcl", "advcl_relcl", "xcomp_relcl", "acl_relcl"])
+
+
+def rc_entree():
+    # nom : un nom ou un pronom exprimé auquel le relatif renvoie (legatos qui peterent, id quod non spero)
+    return dict(fonction=Const("fonction_r", FoncR_N), nom=Bool("nom_exprime"))
+
+
+def rc_sortie(s=""):
+    return dict(rel=Const("rel_r" + s, RelRc_N))
+
+
+def rc_domaine(e):
+    return And(Implies(e["nom"], un(e["fonction"], FRR_N, ["PRED_SECOND", "APPOS_PROPOSITION", "RESTREINT_NOM"])),
+               Implies(e["fonction"] == FRR_N["RESTREINT_NOM"], e["nom"]))
+
+
+def regles_rc(ancienne):
+    corrige = not ancienne
+
+    def fo(e, *fs):
+        return un(e["fonction"], FRR_N, fs)
+
+    def r_rel1(e, s):      # REL-1 : a un antécédent : acl:relcl ; depuis le 22 décembre, sauf la relative finale
+        cond = And(e["nom"], Not(fo(e, "PRED_SECOND"))) if corrige else e["nom"]
+        return Implies(cond, s["rel"] == RRC_N["acl_relcl"])
+
+    def r_rel2(e, s):      # REL-2 : sans antécédent, relation de la fonction
+        libre = Not(e["nom"])
+        r = And(Implies(fo(e, "SUJET"), s["rel"] == RRC_N["csubj_relcl"]),
+                Implies(fo(e, "OBJET", "COMPL_ADJ"), s["rel"] == RRC_N["ccomp_relcl"]),
+                Implies(fo(e, "CIRCONSTANT"), s["rel"] == RRC_N["advcl_relcl"]),
+                Implies(fo(e, "ATTRIBUT"), s["rel"] == RRC_N["xcomp_relcl"]),
+                Implies(fo(e, "COMPL_NOM"), s["rel"] == RRC_N["acl_relcl"]))
+        if corrige:
+            r = And(r, Implies(fo(e, "ARG_OBLIQUE"), s["rel"] == RRC_N["ccomp_relcl"]),
+                    Implies(And(libre, fo(e, "APPOS_PROPOSITION")), s["rel"] == RRC_N["advcl_relcl"]),
+                    Implies(fo(e, "PRED_SECOND"), s["rel"] == RRC_N["advcl_relcl"]))
+        return r
+
+    def r_prd1(e, s):      # PRD-1 : le prédicat secondaire dépend du verbe, « jamais du nom »
+        return Implies(fo(e, "PRED_SECOND"), s["rel"] == RRC_N["advcl_relcl"] if corrige
+                       else s["rel"] != RRC_N["acl_relcl"])
+
+    return [("REL-1", r_rel1), ("REL-2", r_rel2), ("PRD-1", r_prd1)]
+
+
+# ============================================================================================ REG
+# Verbes à deux accusatifs : la chose et la personne, exprimées ou non, à l'actif et au passif.
+ClasseG_N, CLG_N = enum("ClasseG_N", ["DOCEO_ROGO", "MONEO_COGO"])
+PersG_N, PG_N = enum("PersG_N", ["ACC", "AB_ABLATIF", "ABSENTE"])
+RelG_N, RG_N = enum("RelG_N", ["obj", "obl_arg", "nsubj_pass"])
+
+
+def reg_entree():
+    # passif_chose : consulatus petitur, l'accusatif de chose est devenu sujet
+    return dict(classe=Const("classe_g", ClasseG_N), personne=Const("personne_g", PersG_N), passif=Bool("passif_g"))
+
+
+def reg_sortie(s=""):
+    return dict(chose=Const("chose_g" + s, RelG_N))
+
+
+def reg_domaine(e):
+    return Implies(e["personne"] == PG_N["AB_ABLATIF"], e["classe"] == CLG_N["DOCEO_ROGO"])
+
+
+def regles_reg(ancienne):
+    corrige = not ancienne
+
+    def r_da(e, s):        # DA-1, DA-2 : la chose est obl:arg ; depuis le 22 décembre : à côté de la personne à
+        # l'accusatif, ou devenue sujet du passif (DA-4)
+        cond = e["personne"] == PG_N["ACC"] if corrige else BoolVal(True)
+        return Implies(cond, s["chose"] == RG_N["obl_arg"])
+
+    def r_obq1(e, s):      # OBQ-1 : l'accusatif seul du verbe est son objet
+        return Implies(And(e["personne"] != PG_N["ACC"], Not(e["passif"])), s["chose"] == RG_N["obj"])
+
+    def r_da4(e, s):       # l'ancien objet est sujet du passif
+        return Implies(And(e["personne"] != PG_N["ACC"], e["passif"]), s["chose"] == RG_N["nsubj_pass"])
+
+    return [("DA-1/2", r_da), ("OBQ-1", r_obq1), ("DA-4", r_da4)]
+
+
+# ============================================================================================ MET
+# Verbes météorologiques : ce qui tombe, au nominatif, à l'accusatif ou à l'ablatif.
+CasT_N, CT_N = enum("CasT_N", ["NOM", "ACC", "ABL"])
+RelT_N, RT_N = enum("RelT_N", ["nsubj", "obj", "obl"])
+
+
+def met_entree():
+    return dict(cas=Const("cas_t", CasT_N))
+
+
+def met_sortie(s=""):
+    return dict(rel=Const("rel_t" + s, RelT_N))
+
+
+def regles_met(ancienne):
+    def r_imp6(e, s):      # IMP-6 : « n'ont pas de sujet » ; depuis le 22 décembre, sujet, objet et ablatif possibles
+        if ancienne:
+            return s["rel"] != RT_N["nsubj"]
+        return And(Implies(e["cas"] == CT_N["NOM"], s["rel"] == RT_N["nsubj"]),
+                   Implies(e["cas"] == CT_N["ABL"], s["rel"] == RT_N["obl"]))
+
+    def r_nom(e, s):       # le nominatif accordé avec le verbe en est le sujet
+        return Implies(e["cas"] == CT_N["NOM"], s["rel"] == RT_N["nsubj"])
+
+    def r_obq1(e, s):
+        return And(Implies(e["cas"] == CT_N["ACC"], s["rel"] == RT_N["obj"]),
+                   Implies(e["cas"] == CT_N["ABL"], s["rel"] == RT_N["obl"]))
+
+    return [("IMP-6", r_imp6), ("sujet au nominatif", r_nom), ("OBQ-1", r_obq1)]
+
+
+# ============================================================================================ QUI
+# quin après une principale niée.
+CtxQ_N, CQ_N = enum("CtxQ_N", ["DOUTE_VERBE", "DOUTE_IMPERSONNEL", "EMPECHEMENT", "EMPECHEMENT_PRON_OBJET",
+                         "EMPECHEMENT_IMPERSONNEL", "ABEST", "PRON_NIE_EST", "SANS_QUE"])
+RelQ_N, RQ_N = enum("RelQ_N", ["ccomp", "csubj", "acl", "advcl"])
+
+
+def qui_entree():
+    return dict(ctx=Const("ctx_q", CtxQ_N))
+
+
+def qui_sortie(s=""):
+    return dict(rel=Const("rel_q" + s, RelQ_N))
+
+
+def regles_qui(ancienne):
+    corrige = not ancienne
+
+    def c(e, *cs):
+        return un(e["ctx"], CQ_N, cs)
+
+    def r_doute(e, s):
+        return And(Implies(c(e, "DOUTE_VERBE"), s["rel"] == RQ_N["ccomp"]),
+                   Implies(c(e, "DOUTE_IMPERSONNEL"), s["rel"] == RQ_N["csubj"]))
+
+    def r_emp(e, s):       # « après un verbe nié d'empêchement ou d'abstention » : ccomp, sans l'impersonnel
+        perso = ["EMPECHEMENT", "EMPECHEMENT_PRON_OBJET"] + ([] if corrige else ["EMPECHEMENT_IMPERSONNEL"])
+        r = Implies(c(e, *perso), s["rel"] == RQ_N["ccomp"])
+        return And(r, Implies(c(e, "EMPECHEMENT_IMPERSONNEL", "ABEST"), s["rel"] == RQ_N["csubj"])) if corrige else r
+
+    def r_imp1(e, s):      # IMP-1 : la proposition d'un impersonnel est csubj (fieri non potest quin)
+        return Implies(c(e, "EMPECHEMENT_IMPERSONNEL"), s["rel"] == RQ_N["csubj"])
+
+    def r_pron(e, s):      # « après un pronom nié » : acl ; depuis le 22 décembre, sujet de sum (nemo est quin)
+        cs = ["PRON_NIE_EST"] + ([] if corrige else ["EMPECHEMENT_PRON_OBJET"])
+        return Implies(c(e, *cs), s["rel"] == RQ_N["acl"])
+
+    def r_sans(e, s):
+        return Implies(c(e, "SANS_QUE"), s["rel"] == RQ_N["advcl"])
+
+    return [("QQ-5 doute", r_doute), ("QQ-5 empêchement", r_emp), ("IMP-1", r_imp1), ("QQ-5 pronom", r_pron),
+            ("QQ-5 sans que", r_sans)]
+
+
+# ============================================================================================ JUX
+# Deux termes qui se suivent : coordination, apposition, reformulation, répétition, parenthèse.
+RelJ_N, RJ_N = enum("RelJ_N", ["conj", "conj_expl", "appos", "parataxis", "flat_redup"])
+
+
+def jux_entree():
+    # proposition : les deux termes sont des propositions, sinon des groupes nominaux de même fonction et de même cas ;
+    # repete : le même mot, à la suite, sans rien d'autre ; precise : ajoute une précision au premier terme, sans en
+    # être le pendant ; explique : le lien se rendrait par nam ou enim
+    return dict(coord=Bool("coordonnant"), proposition=Bool("proposition"), meme_referent=Bool("meme_referent"),
+                repete=Bool("repete"), precise=Bool("precise"), explique=Bool("explique"),
+                marqueur=Bool("id_est_scilicet"))
+
+
+def jux_sortie(s=""):
+    return dict(rel=Const("rel_j" + s, RelJ_N))
+
+
+def jux_domaine(e):
+    return And(Implies(e["marqueur"], And(Not(e["coord"]), e["meme_referent"], Not(e["repete"]))),
+               Implies(e["repete"], And(e["meme_referent"], Not(e["precise"]), Not(e["explique"]))),
+               Implies(e["explique"], And(e["proposition"], Not(e["coord"]), Not(e["precise"]))),
+               Implies(And(e["proposition"], e["meme_referent"]), Or(e["marqueur"], e["repete"], e["precise"])),
+               Implies(And(e["precise"], Not(e["coord"])), e["meme_referent"]),
+               # deux noms coordonnés désignent deux choses, sauf s'ils sont une précision (sed eos) ou une répétition
+               Implies(And(e["coord"], e["meme_referent"]), Or(e["precise"], e["repete"])))
+
+
+def regles_jux(ancienne):
+    corrige = not ancienne
+
+    def r_co2(e, s):       # CO-1, CO-2 : avec un coordonnant, conj ; CO-7 est la règle propre de la précision (GEN-1)
+        return Implies(And(e["coord"], Not(e["precise"])), s["rel"] == RJ_N["conj"])
+
+    def r_co5(e, s):       # CO-5 : juxtaposés « de même fonction et sur le même plan » : conj ; depuis le 22 décembre,
+        # s'ils ne désignent pas la même chose ; proposition explicative : parataxis
+        jux = And(Not(e["coord"]), Not(e["explique"]), Not(e["marqueur"]), Not(e["repete"]))
+        if corrige:
+            jux = And(jux, Not(e["meme_referent"]))
+        return And(Implies(jux, s["rel"] == RJ_N["conj"]), Implies(e["explique"], s["rel"] == RJ_N["parataxis"]))
+
+    def r_co7(e, s):       # CO-7 : précision ajoutée par un coordonnant ; depuis le 22 décembre : sans coordonnant, la
+        # précision nominale est appos (NOM-3), la proposition parataxis (EX-5)
+        r = Implies(And(e["precise"], e["coord"]), s["rel"] == RJ_N["conj_expl"])
+        if corrige:
+            r = And(r, Implies(And(e["precise"], Not(e["coord"]), e["proposition"]), s["rel"] == RJ_N["parataxis"]))
+        return r
+
+    def r_co8(e, s):
+        return Implies(And(e["repete"], Not(e["coord"])), s["rel"] == RJ_N["flat_redup"])
+
+    def r_nom3(e, s):      # NOM-3, VOC-2, EX-4 : deux noms au même cas qui désignent la même entité, sans conjonction
+        return Implies(And(Not(e["proposition"]), e["meme_referent"], Not(e["coord"]), Not(e["repete"])),
+                       s["rel"] == RJ_N["appos"])
+
+    def r_par5(e, s):
+        return Implies(e["marqueur"], s["rel"] == If(e["proposition"], RJ_N["parataxis"], RJ_N["appos"]))
+
+    return [("CO-1/2", r_co2), ("CO-5", r_co5), ("CO-7", r_co7), ("CO-8", r_co8), ("NOM-3", r_nom3),
+            ("PAR-5", r_par5)]
+
+
 # ============================================================================================ CAT
 # GEN-8 : « En règle générale, la catégorie dépend du lemme, et non de l'emploi. Les fiches nomment elles-mêmes les
 # mots dont la catégorie suit l'emploi » (PRE-4, DET-3, INT-4, PAR-2, COR-5, PTC-5). Pour chaque mot qui n'a
@@ -2250,6 +2541,7 @@ def mots_listes():
     return [("DET-1", "ADJ", "amod", ital(det1)),
             ("DET-2", "NOUN", "nsubj", [x for x in ital(re.sub(r"\([^)]*\)", "", liste_de_regle("determinans", "DET-2"))) if x != "quicquam"]),
             ("DET-3", "DET", "nsubj", ital(det3)),
+            ("INT-3", "ADV", "advmod", ital(liste_de_regle("interrogatio", "INT-3").split(" et *an*")[0])),
             ("PAR-2", "ADV", "advmod", ital(liste_de_regle("particulae", "PAR-2").split(", et *uero*")[0]))]
 
 
@@ -2754,6 +3046,22 @@ def famille_mots(ancienne, n):
                    ["upos", "rel"], decrire_mots, n)
 
 
+# familles du 22 décembre 2026 : nom, entrée, domaine, règles, sorties, clés non déterminées à signaler
+def famille_simple(nom, entree, domaine, regles, sorte, sortie, cle):
+    def f(ancienne, n):
+        return famille(nom, entree, domaine, regles(ancienne), {cle: sorte}, sortie, [cle],
+                       lambda v: " ".join(f"{k}={x}" for k, x in v.items()), n)
+    return f
+
+
+famille_mes = famille_simple("MES", mes_entree, mes_domaine, regles_mes, RMS_N, mes_sortie, "rel")
+famille_rc = famille_simple("REL", rc_entree, rc_domaine, regles_rc, RRC_N, rc_sortie, "rel")
+famille_reg = famille_simple("REG", reg_entree, reg_domaine, regles_reg, RG_N, reg_sortie, "chose")
+famille_met = famille_simple("MET", met_entree, lambda e: BoolVal(True), regles_met, RT_N, met_sortie, "rel")
+famille_qui = famille_simple("QUIN", qui_entree, lambda e: BoolVal(True), regles_qui, RQ_N, qui_sortie, "rel")
+famille_jux = famille_simple("JUX", jux_entree, jux_domaine, regles_jux, RJ_N, jux_sortie, "rel")
+
+
 FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, ABS, GER, SUB)",
             "dat": "datif (OBQ, AG-2, IMP-5, COP-1, VOC-5)", "par": "coordonnants et particules (CO, PAR, NEG, FOC)",
             "prop": "propositions subordonnées (ACI, UT, QQ, INT-5, REL-2/5, CN, IMP-1, MOD-3, OR)",
@@ -2776,6 +3084,12 @@ FAMILLES = {"det-cop": "DET et COP", "ptc": "participe et formes en -nd- (PTC, A
             "conv": "corrections de convertir.py sur des annotations presque conformes",
             "listes": "accord des listes de mots d'une fiche à l'autre, et de verifier.py avec elles",
             "or": "catégories du corpus d'or contre GEN-8, LS-6 et PAR-2",
+            "mes": "étendue d'espace et de temps (LT-1/2/5, NUM-7, IMP-8, OBQ-4, CMP-6)",
+            "rc": "fonction de la relative (REL-1/2, PRD-1, NOM-7, CN-3)",
+            "reg": "verbes d'enseignement et de demande (DA-1/2/4, OBQ-1)",
+            "met": "verbes météorologiques (IMP-6, OBQ-1)",
+            "quin": "quin après une principale niée (QQ-5, IMP-1)",
+            "jux": "termes juxtaposés ou coordonnés (CO-1/2/5/7/8, NOM-3, PAR-5, EX-4, VOC-2)",
             "exemples": "phrases analysées de l'or et des exercices contre les listes et les règles"}
 
 
@@ -2789,14 +3103,16 @@ def main():
         print(f"\n=== {FAMILLES[f]}")
         if f == "det-cop":
             total += famille_det_cop(ancienne, n)
-        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples"):
+        elif f in ("prop", "acc", "mots", "cmp", "pred", "adv", "neg", "ell", "intj", "num", "ag", "usus", "fix", "punct", "pos", "foc", "sup", "cat", "verif", "conv", "listes", "or", "exemples", "mes", "rc", "reg", "met", "quin", "jux"):
             total += {"prop": famille_prop, "acc": famille_acc, "mots": famille_mots, "cmp": famille_cmp,
                       "pred": famille_pred, "adv": famille_adv, "neg": famille_neg, "ell": famille_ell,
                       "intj": famille_intj, "num": famille_num, "ag": famille_ag,
                       "usus": famille_usus, "fix": famille_fix, "punct": famille_punct,
                       "pos": famille_pos, "foc": famille_foc, "sup": famille_sup,
                       "cat": famille_cat, "verif": famille_verif,
-                      "conv": famille_conv, "listes": famille_listes, "or": famille_or, "exemples": famille_exemples}[f](ancienne, n)
+                      "conv": famille_conv, "listes": famille_listes, "or": famille_or, "exemples": famille_exemples,
+                      "mes": famille_mes, "rc": famille_rc, "reg": famille_reg, "met": famille_met,
+                      "quin": famille_qui, "jux": famille_jux}[f](ancienne, n)
         else:
             total += {"ptc": famille_ptc, "dat": famille_dat, "par": famille_par}[f](ancienne, n)
     print(f"\nTotal : {total}")

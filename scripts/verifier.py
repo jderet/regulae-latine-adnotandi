@@ -43,7 +43,9 @@ CONNECTEURS = {"igitur", "ergo", "itaque"}
 # FOC-1 : particules exclusives et particularisantes sans autre emploi, toujours advmod:emph
 EMPHASE = {"solum", "solummodo", "tantummodo", "dumtaxat", "saltem"}
 # INT-3, INT-5 : particules interrogatives
-Q_PART = {"ne", "num", "utrum", "an", "anne", "nonne", "numquid", "ecquid"}
+Q_PART = {"ne", "num", "utrum", "an", "anne", "nonne", "numquid", "ecquid", "utrumne"}
+# INT-3 : particules qui n'ont pas d'autre emploi, toujours PART
+Q_SEULES = {"num", "utrum", "nonne", "numquid", "ecquid", "utrumne"}
 # PAR-2, PAR-7 : connecteurs et particules d'interaction, toujours PART
 PARTICULES = {"nam", "namque", "enim", "etenim", "autem", "igitur", "itaque", "ergo", "quippe", "nempe", "quidem",
               "equidem"}
@@ -316,6 +318,8 @@ def verifier(mots):
             E.append(("VOC-1", m["id"], f"vocative d'un {h['rel']}"))
         # INT-5 : particule interrogative en tête d'une question indirecte (ccomp, csubj) : mark
         # (le discours direct, ccomp:reported ou csubj:reported, reste une question directe : INT-2, OR-1)
+        if lem in Q_SEULES and up != "PART":
+            E.append(("INT-3", m["id"], f"{lem} {up} (attendu PART)"))
         if lem in Q_PART and up == "PART" and r == "discourse" and h and h["rel"].split(":")[0] in ("ccomp", "csubj") \
                 and not h["rel"].endswith(":reported"):
             E.append(("INT-5", m["id"], f"{lem} discourse dans une question indirecte"))

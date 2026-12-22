@@ -41,7 +41,7 @@ UD gives `cc` to coordinators, `discourse` to particles that play no role in the
     **PAR-7.** Particles (`PART`). An invariable word that is neither a preposition (`ADP`), nor a coordinator (`CCONJ`), nor a subordinator (`SCONJ`), nor an interjection (`INTJ`) is `PART` if it is not part of the content of its clause: it has a fixed place (first, second, or right after its scope), it never hosts an enclitic (*-ne*, *-que*), it never forms an answer on its own, and it can be neither negated nor questioned. Otherwise it is `ADV` (*tamen*, *contra*, *ideo*, *certe*, *profecto*, *etiam*, *solum*). This rule adds no word beyond the closed lists of the pages, which are, for the whole standard:
 
     - negation: *non*, *haud*, adverbial *ne* ([NEG-1](negatio.md#rule));
-    - questions: *-ne* ([INT-2](interrogatio.md#rule)), *num*, *nonne*, *numquid*, *ecquid*, *utrum*, and *an* when it opens a simple question ([INT-3](interrogatio.md#rule));
+    - questions: *-ne* ([INT-2](interrogatio.md#rule)), *num*, *nonne*, *numquid*, *ecquid*, *utrum*, *utrumne*, and *an* when it opens a simple question ([INT-3](interrogatio.md#rule));
     - connectives and interactional particles: the list in PAR-2;
     - emphasis: *quoque* ([FOC-2](focus.md#rule));
     - connective *quod* (*quod si*, [FIX-4](fixed.md#rule));

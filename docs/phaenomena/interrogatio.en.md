@@ -23,7 +23,7 @@ UD gives question particles no relation of their own, and the Latin treebanks tr
 
     **INT-2.** The enclitic *-ne* is a token separate from its host, within a multiword token (*potesne* → *potes* + *ne*), like *-que* ([CO-3](coordinatio.md#rule)). Its lemma is *ne*, it is `PART`, and it depends on the predicate of its clause, not on its host. It is `discourse` in a direct question and `mark` in an indirect question (INT-5).
 
-    **INT-3.** The question particles *num*, *nonne*, *numquid*, *ecquid*, *utrum* and *an* are `PART`. Only *an* linking two members is a coordinator, `CCONJ` (INT-4). They depend on the predicate of the clause they question:
+    **INT-3.** The question particles *num*, *nonne*, *numquid*, *ecquid*, *utrum*, *utrumne* ("one particle", Pinkster I, § 6.20) and *an* are `PART`. Only *an* linking two members is a coordinator, `CCONJ` (INT-4). They depend on the predicate of the clause they question:
 
     - in a direct question: `discourse`;
     - in an indirect question: `mark` (INT-5).

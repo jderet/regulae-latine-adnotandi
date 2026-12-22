@@ -38,8 +38,8 @@ The treebanks agree on simple cardinals (`NUM` `nummod`). They diverge on:
 
     **NUM-7.** A number inside a measure keeps its own rule, and the measure takes the relation given by the relevant page:
 
-    - age: *annos natus uiginti*, where *annos* is `obl` of *natus*;
-    - distance: *duo milia passuum abest*, where *milia* is `obl`;
+    - age: *annos natus uiginti*, where *annos* is `obl:tmod` of *natus* ([LT-2](loca-tempora.md#rule));
+    - distance: *duo milia passuum abest*, where *milia* is `obl:lmod` ([LT-1](loca-tempora.md#rule));
     - price: *denariis ducentis*, `obl` of verbs of buying, `obl:arg` of verbs of costing ([OBQ-5](obliqui.md#rule)).
 
 **Tests.**

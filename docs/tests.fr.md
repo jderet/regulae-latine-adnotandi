@@ -15,9 +15,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Coordination par *-que*](#coordination-par-que) | 10 | 27 | 49 |
 | [Proposition sans verbe](#proposition-sans-verbe) | 3 | 8 | 13 |
 | [Ellipse du verbe](#ellipse-du-verbe) | 5 | 13 | 24 |
-| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 7 | 24 | 24 |
+| [Compléments régis à l'ablatif, au génitif et au datif](#complements-regis-a-lablatif-au-genitif-et-au-datif) | 7 | 25 | 25 |
 | [Participe](#participe) | 5 | 11 | 16 |
-| [Proposition relative](#proposition-relative) | 5 | 17 | 25 |
+| [Proposition relative](#proposition-relative) | 5 | 20 | 31 |
 | [Complétive en *ut* et *ne*](#completive-en-ut-et-ne) | 4 | 14 | 19 |
 | [Adjectif prédicatif](#adjectif-predicatif) | 3 | 11 | 11 |
 | [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 10 | 10 |
@@ -25,12 +25,12 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Complément d'agent](#complement-dagent) | 5 | 13 | 15 |
 | [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 22 | 35 |
 | [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
-| [Lieu et temps](#lieu-et-temps) | 7 | 32 | 35 |
+| [Lieu et temps](#lieu-et-temps) | 7 | 38 | 41 |
 | [Emplois des cas et des constructions](#emplois-des-cas-et-des-constructions) | 6 | 19 | 22 |
 | [Déterminants et pronoms : *hic*, *ille*, *is*, *omnis*](#determinants-et-pronoms-hic-ille-is-omnis) | 5 | 35 | 51 |
 | [Discours rapporté](#discours-rapporte) | 7 | 17 | 24 |
 | [Subordonnées circonstancielles](#subordonnees-circonstancielles) | 8 | 21 | 42 |
-| [Interrogation](#interrogation) | 10 | 33 | 50 |
+| [Interrogation](#interrogation) | 10 | 34 | 51 |
 | [Négation](#negation) | 10 | 33 | 46 |
 | [Particules et connecteurs](#particules-et-connecteurs) | 7 | 22 | 33 |
 | [Prépositions](#prepositions) | 8 | 31 | 39 |
@@ -38,9 +38,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Vocatif et interjections](#vocatif-et-interjections) | 6 | 16 | 21 |
 | [Nombres](#nombres) | 7 | 16 | 23 |
 | [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 15 | 25 |
-| [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 23 | 30 |
-| [Double accusatif](#double-accusatif) | 9 | 16 | 26 |
-| [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 17 | 23 |
+| [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 25 | 32 |
+| [Double accusatif](#double-accusatif) | 9 | 18 | 28 |
+| [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 19 | 25 |
 | [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 19 | 42 |
 | [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 29 | 41 |
 | [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 18 | 32 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **395** | **804** | **1568** |
+| **Total** | **395** | **815** | **1588** |
 
-Les phrases comptent les 799 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 810 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -827,7 +827,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### CO-5
 
-[CO-5](phaenomena/coordinatio.md#regle) : Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction et d'être sur le même plan (*ueni, uidi, uici*).
+[CO-5](phaenomena/coordinatio.md#regle) : Les conjoints juxtaposés sans conjonction sont aussi `conj`, à condition d'avoir la même fonction, d'être sur le même plan et de ne pas désigner la même chose (*ueni, uidi, uici*).
 
 - `co-05a` *ueni, uidi, uici*
     - *uidi* : tête *ueni*, `conj`
@@ -1138,6 +1138,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `obq-06b` *sua cum sociis communicant*
     - *sociis* : tête *communicant*, `obl:arg`
     - *cum associatif d'un verbe à trois places : obl:arg (Pinkster I, § 4.69)*
+- `da-01c` *nummos ab eo poscit*
+    - *eo* : tête *poscit*, `obl:arg`
+    - *la personne au tour prépositionnel : la chose est obj (I, § 4.72)*
 
 #### OBQ-7
 
@@ -1264,6 +1267,15 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cn-03` *dignus est qui imperet*
     - *imperet* : tête *dignus*, `ccomp:relcl`
     - *relative sans antécédent complément d'un adjectif : ccomp:relcl*
+- `rel-02f` *legatos misit qui pacem peterent*
+    - *peterent* : tête *misit*, `advcl:relcl`
+    - *relative finale : advcl:relcl du verbe, même avec un nom exprimé (II, § 18.16)*
+- `rel-02g` *argentum resolui cui debeo*
+    - *debeo* : tête *resolui*, `ccomp:relcl`
+    - *relative autonome, argument au datif : ccomp:relcl (Pl. Men. 929 : resolui argentum quoi debeo)*
+- `rel-02h` *quod non spero, deseror*
+    - *spero* : tête *deseror*, `advcl:relcl`
+    - *relative qui commente toute la proposition : advcl:relcl de son prédicat (II, § 18.27)*
 
 #### REL-3
 
@@ -1290,6 +1302,15 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `rel-04` *quem cum uidisset, fugit*
     - *quem* : tête *uidisset*, `obj`
     - *relatif de liaison en tête de phrase : sa proposition est la racine, il garde sa fonction*
+- `rel-02f` *legatos misit qui pacem peterent*
+    - *qui* : tête *peterent*, `nsubj`
+    - *relative finale : advcl:relcl du verbe, même avec un nom exprimé (II, § 18.16)*
+- `rel-02g` *argentum resolui cui debeo*
+    - *cui* : tête *debeo*, `obl:arg`
+    - *relative autonome, argument au datif : ccomp:relcl (Pl. Men. 929 : resolui argentum quoi debeo)*
+- `rel-02h` *quod non spero, deseror*
+    - *quod* : tête *spero*, `obj`
+    - *relative qui commente toute la proposition : advcl:relcl de son prédicat (II, § 18.27)*
 
 #### REL-4
 
@@ -1860,7 +1881,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### LT-1
 
-[LT-1](phaenomena/loca-tempora.md#regle) : Un complément de lieu au sens propre est `obl:lmod`, avec ou sans préposition : situation (*in Italia*), direction (*in urbem*, *Romam*, *domum*, *rus*), origine (*ex urbe*, *Roma*, *domo*), passage (*per agros*, *ea uia*).
+[LT-1](phaenomena/loca-tempora.md#regle) : Un complément de lieu au sens propre est `obl:lmod`, avec ou sans préposition : situation (*in Italia*), direction (*in urbem*, *Romam*, *domum*, *rus*), origine (*ex urbe*, *Roma*, *domo*), passage (*per agros*, *ea uia*), étendue (*mille passus ambulat*, *duo milia passuum abest*).
 
 - `cop-01k` *Caesar Romae consul erat*
     - *Romae* : tête *consul*, `obl:lmod`
@@ -1892,6 +1913,18 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `lt-01f` *e castris eruperunt*
     - *castris* : tête *eruperunt*, `obl:lmod`
     - *ex urbe, e préposition : lemme ex*
+- `num-02a` *duo milia passuum abest*
+    - *milia* : tête *abest*, `obl:lmod`
+    - *milia : NUM tête, le multiplicateur nummod, la chose comptée nmod*
+- `num-02b` *mille passus ambulauit*
+    - *passus* : tête *ambulauit*, `obl:lmod`
+    - *mille au singulier : nummod du nom*
+- `num-02c` *mille passuum ambulauit*
+    - *mille* : tête *ambulauit*, `obl:lmod`
+    - *mille + génitif : mille tête du groupe, le génitif nmod*
+- `num-05b` *milia passuum XX abest*
+    - *milia* : tête *abest*, `obl:lmod`
+    - *chiffre romain cardinal : nummod*
 
 #### LT-2
 
@@ -1912,6 +1945,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `lt-02d` *paucis diebus redibit*
     - *diebus* : tête *redibit*, `obl:tmod`
     - *délai*
+- `num-07` *annos natus uiginti*
+    - *annos* : tête *natus*, `obl:tmod`
+    - *âge : durée, annos obl:tmod de natus*
 
 #### LT-3
 
@@ -1952,7 +1988,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### LT-5
 
-[LT-5](phaenomena/loca-tempora.md#regle) : Ces sous-types s'appliquent aussi quand le lieu est exigé par le verbe (*eo Romam*, *habito Romae*, *uenio ex urbe*).
+[LT-5](phaenomena/loca-tempora.md#regle) : Ces sous-types s'appliquent aussi quand le lieu est exigé par le verbe (*eo Romam*, *habito Romae*, *uenio ex urbe*, *duo milia passuum abest*) ou par un adjectif de dimension (*fossa pedes decem lata* : *pedes* `obl:lmod` de *lata*).
 
 - `da-03` *milites flumen traducit*
     - *flumen* : tête *traducit*, `obl:lmod`
@@ -1969,6 +2005,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `lt-05` *Romae habito*
     - *Romae* : tête *habito*, `obl:lmod`
     - *lieu exigé (habito) : obl:lmod*
+- `lt-05b` *fossa pedes decem lata est*
+    - *pedes* : tête *lata*, `obl:lmod`
+    - *étendue exigée par un adjectif de dimension : obl:lmod (I, § 4.104)*
 
 #### LT-6
 
@@ -2531,7 +2570,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### INT-3
 
-[INT-3](phaenomena/interrogatio.md#regle) : Les particules interrogatives *num*, *nonne*, *numquid*, *ecquid*, *utrum* et *an* sont `PART`.
+[INT-3](phaenomena/interrogatio.md#regle) : Les particules interrogatives *num*, *nonne*, *numquid*, *ecquid*, *utrum*, *utrumne* et *an* sont `PART`.
 
 - `det-03h` *ecquis homo uenit?*
     - *ecquis* : `DET`
@@ -2553,6 +2592,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `or-02d` *ait: num uenis?*
     - *num* : tête *uenis*, `discourse`, `PART`
     - *question directe dans un discours direct : num reste discourse, la question n'est pas indirecte*
+- `int-03c` *utrumne uirum malis?*
+    - *utrumne* : tête *malis*, `discourse`, `PART`
+    - *utrumne, une seule particule (I, § 6.20 ; Cic. Inv. 1.51)*
 
 #### INT-4
 
@@ -3334,14 +3376,14 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 - `num-02a` *duo milia passuum abest*
     - *duo* : tête *milia*, `nummod`
-    - *milia* : tête *abest*, `obl`, `NUM`, lemme *mille*
+    - *milia* : tête *abest*, `obl:lmod`, `NUM`, lemme *mille*
     - *passuum* : tête *milia*, `nmod`
     - *milia : NUM tête, le multiplicateur nummod, la chose comptée nmod*
 - `num-02b` *mille passus ambulauit*
     - *mille* : tête *passus*, `nummod`, `NUM`
     - *mille au singulier : nummod du nom*
 - `num-02c` *mille passuum ambulauit*
-    - *mille* : tête *ambulauit*, `obl`, `NUM`
+    - *mille* : tête *ambulauit*, `obl:lmod`, `NUM`
     - *passuum* : tête *mille*, `nmod`
     - *mille + génitif : mille tête du groupe, le génitif nmod*
 
@@ -3397,17 +3439,17 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### NUM-7
 
-[NUM-7](phaenomena/numeri.md#regle) : Un nombre dans une mesure garde sa règle, et la mesure prend la relation que lui donne la fiche concernée : âge (*annos natus uiginti* : *annos* `obl` de *natus*), distance (*duo milia passuum abest* : *milia* `obl`), prix (*denariis ducentis* : `obl` des verbes d'achat, `obl:arg` des verbes de coût, [OBQ-5](phaenomena/obliqui.md#regle)).
+[NUM-7](phaenomena/numeri.md#regle) : Un nombre dans une mesure garde sa règle, et la mesure prend la relation que lui donne la fiche concernée : âge (*annos natus uiginti* : *annos* `obl:tmod` de *natus*, [LT-2](phaenomena/loca-tempora.md#regle)), distance (*duo milia passuum abest* : *milia* `obl:lmod`, [LT-1](phaenomena/loca-tempora.md#regle)), prix (*denariis ducentis* : `obl` des verbes d'achat, `obl:arg` des verbes de coût, [OBQ-5](phaenomena/obliqui.md#regle)).
 
 - `obq-05b` *uendo decem denariis*
     - *denariis* : tête *uendo*, `obl`
     - *prix avec un verbe de vente : satellite, obl (Pinkster I, § 10.56)*
 - `num-02a` *duo milia passuum abest*
-    - *milia* : tête *abest*, `obl`
+    - *milia* : tête *abest*, `obl:lmod`
     - *milia : NUM tête, le multiplicateur nummod, la chose comptée nmod*
 - `num-07` *annos natus uiginti*
-    - *annos* : tête *natus*, `obl`
-    - *âge : annos obl de natus*
+    - *annos* : tête *natus*, `obl:tmod`
+    - *âge : durée, annos obl:tmod de natus*
 
 ### Noms propres et abréviations
 
@@ -3583,7 +3625,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### IMP-6
 
-[IMP-6](phaenomena/impersonalia.md#regle) : Les verbes météorologiques (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) n'ont pas de sujet.
+[IMP-6](phaenomena/impersonalia.md#regle) : Les verbes météorologiques (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) n'ont d'ordinaire pas de sujet.
 
 - `cir-01b` *dixit se abiturum si pluisset*
     - *pluisset* : tête *abiturum*, `advcl`
@@ -3591,6 +3633,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `imp-06` *pluit*
     - *pluit* : racine
     - *verbe météorologique : pas de sujet, pas d'expl*
+- `imp-06b` *pluit nimbus*
+    - *nimbus* : tête *pluit*, `nsubj`
+    - *sujet au nominatif d'un verbe météorologique : nsubj (I, § 4.90)*
+- `imp-06c` *imbri lapidauit*
+    - *imbri* : tête *lapidauit*, `obl`
+    - *ce qui tombe, à l'ablatif : obl (Liv. 43.13.4)*
 
 #### IMP-7
 
@@ -3627,7 +3675,7 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### DA-1
 
-[DA-1](phaenomena/accusatiuus-duplex.md#regle) : Avec les verbes d'enseignement et de demande (*doceo*, *edoceo*, *dedoceo*, *rogo*, *interrogo*, *oro*, *posco*, *reposco*, *flagito*, *postulo*, *celo*), la personne est `obj` : c'est l'accusatif qui devient sujet au passif (*doceor*, *rogatus sum*).
+[DA-1](phaenomena/accusatiuus-duplex.md#regle) : Avec les verbes d'enseignement et de demande (*doceo*, *edoceo*, *dedoceo*, *rogo*, *interrogo*, *perrogo*, *consulo*, *percontor*, *oro*, *posco*, *reposco*, *exposco*, *flagito*, *postulo*, *celo*), la personne à l'accusatif est `obj` : c'est l'accusatif qui devient sujet au passif (*doceor*, *rogatus sum*).
 
 - `da-01a` *magister pueros grammaticam docet*
     - *pueros* : tête *docet*, `obj`
@@ -3637,10 +3685,16 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
     - *id* : tête *rogo*, `obl:arg`
     - *te* : tête *rogo*, `obj`
     - *rogo + pronom neutre : obl:arg*
+- `da-01c` *nummos ab eo poscit*
+    - *nummos* : tête *poscit*, `obj`
+    - *la personne au tour prépositionnel : la chose est obj (I, § 4.72)*
+- `da-01d` *consulatus petitur*
+    - *consulatus* : tête *petitur*, `nsubj:pass`
+    - *la chose seule, au passif : nsubj:pass (consulatus petebatur, non rogabatur, Cic. Phil. 2.76)*
 
 #### DA-2
 
-[DA-2](phaenomena/accusatiuus-duplex.md#regle) : Avec *moneo*, *admoneo*, *hortor*, *cogo* et un pronom ou adjectif neutre (*hoc te moneo*, *id cogit*, *pauca te hortor*), la personne est `obj` et le neutre `obl:arg`, comme en DA-1.
+[DA-2](phaenomena/accusatiuus-duplex.md#regle) : Avec *moneo*, *admoneo*, *hortor*, *cogo* et un pronom ou adjectif neutre (*hoc te moneo*, *id te cogit*, *pauca te hortor*), la personne est `obj` et le neutre `obl:arg`, comme en DA-1.
 
 - `da-02` *hoc te moneo*
     - *hoc* : tête *moneo*, `obl:arg`
@@ -3807,6 +3861,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `qq-05d` *quin uenis?*
     - *quin* : tête *uenis*, `advmod`, `ADV`
     - *quin « pourquoi ne… pas » : ADV advmod*
+- `qq-05e` *fieri non potest quin ueniat*
+    - *ueniat* : tête *potest*, `csubj`
+    - *quin après un impersonnel nié : csubj (II, § 15.38)*
+- `qq-05f` *nihil praetermisi quin scribam*
+    - *scribam* : tête *praetermisi*, `ccomp`
+    - *quin après un verbe nié d'omission, pronom nié objet : ccomp*
 
 #### QQ-6
 
@@ -6382,6 +6442,7 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `us-02d` *pars militum fugit* | 2 *militum* | misc Usus=Part → Usus=Desc | US-6 |  |
 | `us-06a` *magni aestimat* | 1 *magni* | misc Usus=Pret → Usus=Desc | US-6 |  |
 | `us-06e` *capitis damnatus est* | 1 *capitis* | misc Usus=Poena → Usus=Crim | US-6 |  |
+| `int-03c` *utrumne uirum malis?* | 1 *utrumne* | upos PART → ADV | INT-3 | ✓ |
 
 ## Contrôles du corpus d'or
 

@@ -5,12 +5,15 @@
 ## Rule
 
 !!! abstract "Standard"
-    **REL-1.** A relative clause with an antecedent depends on it as `acl:relcl`. A correlative demonstrative (*is qui*, *id quod*) counts as an antecedent.
+    **REL-1.** A relative clause with an antecedent depends on it as `acl:relcl`. A correlative demonstrative (*is qui*, *id quod*) counts as an antecedent. Exception: the relative clause of purpose (REL-2).
 
     **REL-2.** A relative clause without an antecedent (an "autonomous" relative) takes the relation of its function in the sentence, with the subtype `:relcl`:
 
     - subject: `csubj:relcl` (*qui bene amat, bene castigat*);
     - object: `ccomp:relcl` (*quae mente agitaui, audistis*);
+    - argument in the dative, genitive or ablative: also `ccomp:relcl` (*resolui argentum cui debeo*);
+    - secondary predicate (the relative clause of purpose): `advcl:relcl` of the verb, even when the noun the relative refers to is expressed (*legatos misit qui pacem peterent*: *peterent* depends on *misit*), as in [PRD-1](praedicatiuum.md#rule);
+    - apposition to a whole clause: `advcl:relcl` of that clause's predicate (*quod non spero*, *quod caput est*). With a pronoun (*id quod non spero*), *id* is `appos` ([NOM-7](nomen.md#rule)) and the relative is `acl:relcl` of *id* (REL-1);
     - adjunct: `advcl:relcl`;
     - complement of a copular verb, or object complement: `xcomp:relcl` (*fio quod es*). With *sum*, a relative subject complement is not a predicate under [COP-1](copula.md#rule): *sum* is the head, and the relative depends on it as `xcomp:relcl` (*hoc est quod uolo*; [COP-2](copula.md#rule));
     - complement of a noun: `acl:relcl`;
@@ -29,9 +32,12 @@
     - The subjunctive after a verb of asking, knowing or saying points to an indirect question (REL-5).
     - The indicative points to a relative clause (REL-2).
     - Forms that only the interrogative has (*quis*, *quid*, *uter*) always mark an indirect question.
+3. Relative clause of purpose or adnominal relative? The clause of purpose is in the subjunctive, depends on a verb of action (*mitto*, *do*, *relinquo*, *deligo*, *uenio*, *arcesso*) and says what the action is for: *qui* can be replaced by *ut is* (REL-2). If the clause says which person or thing is meant, it is `acl:relcl` (REL-1).
 
 **Grounds.**
 
+- Pinkster (II, § 18.16) also gives the autonomous relative as a third argument in the dative or ablative (ex. c, *resolui argentum quoi debeo*, Pl. *Men.* 929; ex. n), and as a secondary predicate: the clause "of purpose", whose subject refers to an argument of the main clause, even a named one (*legatos qui istum laudarent miserit*, Cic. *Ver.* 2.13). He sets it apart from the adnominal relative (§ 18.16, ex. ae; § 18.26). A secondary predicate depends on the verb (PRD-1), hence `advcl:relcl`.
+- A relative that comments on a whole clause is a "clausal apposition" (§ 18.27: *quod imperatum est*, *quod caput est*, *id quod non spero*). `appos` links noun phrases; for a relative that modifies a clause, UD has `advcl:relcl`.
 - Pinkster (II, ch. 18) distinguishes three types:
     - adnominal relative clauses (§ 18.3–18.14);
     - autonomous relative clauses, which fill the same functions as noun phrases: subject, object, adjunct (§ 18.15–18.16);

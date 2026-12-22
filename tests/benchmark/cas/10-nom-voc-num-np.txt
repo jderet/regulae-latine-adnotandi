@@ -212,22 +212,22 @@ uenerunt venio VERB 0 root
 tres tres NUM 2 nsubj NumType=Card @NUM-1:HDU
 uenerunt venio VERB 0 root
 
-§ num-02a NUM-2 NUM-7
+§ num-02a NUM-2 NUM-7 LT-1
 # note = milia : NUM tête, le multiplicateur nummod, la chose comptée nmod
 duo duo NUM 2 nummod NumType=Card @NUM-2
-milia mille NUM 4 obl NumType=Card @NUM-2:HDUL @NUM-7 @LN-1:L
+milia mille NUM 4 obl:lmod NumType=Card @NUM-2:HDUL @NUM-7 @LT-1 @LN-1:L
 passuum passus NOUN 2 nmod @NUM-2
 abest absum VERB 0 root
 
-§ num-02b NUM-2
+§ num-02b NUM-2 LT-1
 # note = mille au singulier : nummod du nom
 mille mille NUM 2 nummod NumType=Card @NUM-2:HDU
-passus passus NOUN 3 obl
+passus passus NOUN 3 obl:lmod @LT-1
 ambulauit ambulo VERB 0 root
 
-§ num-02c NUM-2
+§ num-02c NUM-2 LT-1
 # note = mille + génitif : mille tête du groupe, le génitif nmod
-mille mille NUM 3 obl NumType=Card @NUM-2:HDU
+mille mille NUM 3 obl:lmod NumType=Card @NUM-2:HDU @LT-1
 passuum passus NOUN 1 nmod @NUM-2
 ambulauit ambulo VERB 0 root
 
@@ -263,9 +263,9 @@ legio legio NOUN 3 nsubj
 X X NUM 1 amod NumForm=Roman|NumType=Ord NumValue=10 @NUM-5:HDUFM @LN-5:LFM
 uenit venio VERB 0 root
 
-§ num-05b NUM-5
+§ num-05b NUM-5 LT-1
 # note = chiffre romain cardinal : nummod
-milia mille NUM 4 obl NumType=Card
+milia mille NUM 4 obl:lmod NumType=Card @LT-1
 passuum passus NOUN 1 nmod
 XX XX NUM 1 nummod NumForm=Roman|NumType=Card NumValue=20 @NUM-5:HDUFM
 abest absum VERB 0 root
@@ -281,9 +281,9 @@ dedit do VERB 0 root
 bis bis ADV 2 advmod NumType=Mult @NUM-6:HDUF @LN-4:L
 uenit venio VERB 0 root
 
-§ num-07 NUM-7
-# note = âge : annos obl de natus
-annos annus NOUN 2 obl @NUM-7
+§ num-07 NUM-7 LT-2
+# note = âge : durée, annos obl:tmod de natus
+annos annus NOUN 2 obl:tmod @NUM-7 @LT-2
 natus nascor VERB 0 root VerbForm=Part
 uiginti viginti NUM 1 nummod NumType=Card
 

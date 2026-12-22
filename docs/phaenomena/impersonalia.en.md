@@ -27,7 +27,7 @@ UD attaches a subject clause as `csubj`. The treebanks diverge:
 
     **IMP-5.** Impersonal passive (*pugnatum est*, *itur*, *uentum est*, *mihi persuasum est*, *dictum est*): the participle is the head, *est* is `aux:pass`, and there is no subject. A clause depending on the verb (*dictum est quod…*, *persuasum est ut…*) is `csubj:pass`. A dative required by the verb is `obl:arg` ([OBQ-1](obliqui.md#rule): *mihi persuasum est*). The dative of agent is `obl:agent` ([AG-2](agens.md#rule): *mihi deliberatum est*), and a free dative `obl` ([OBQ-3](obliqui.md#rule)).
 
-    **IMP-6.** Weather verbs (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) have no subject. An expletive subject is never added, and the relation `expl` is not used in Latin.
+    **IMP-6.** Weather verbs (*pluit*, *tonat*, *ningit*, *lucescit*, *uesperascit*) normally have no subject. A noun in the nominative, if there is one, is `nsubj` (*pluit nimbus*, *dies illucescit*); what falls is `obj` in the accusative (*sanguinem pluit*) and `obl` in the ablative (*imbri lapidauit*). An expletive subject is never added, and the relation `expl` is not used in Latin.
 
     **IMP-7.** The reflexive *sui* / *sibi* / *se* is `PRON`, with `Reflex=Yes`. It always takes the relation of its function:
 
@@ -38,7 +38,7 @@ UD attaches a subject clause as `csubj`. The treebanks diverge:
 
     It is never `expl`, even with a middle meaning (*se mouere*, *se recipere*). *inter se* "mutually" is `obl`. The possessive *suus* is `DET` with `Reflex=Yes` ([POS-2](possessiuus.md#rule)).
 
-    **IMP-8.** Impersonal *est* ("it is possible, it is allowed, it is the case that") + infinitive or clause (*scire est*, *est ut*): *est* is the head (`AUX`, [COP-2](copula.md#rule)), and the infinitive or clause is its `csubj` (IMP-1). Impersonal *habet* (*bene habet* "that's good") is `VERB` with no subject. In Late Latin, *habet* "there is" (and *facit*) takes an accusative: it is `obj`, unless it is an extent of space or time (`obl:lmod`, `obl:tmod`, [LT-5](loca-tempora.md#rule)).
+    **IMP-8.** Impersonal *est* ("it is possible, it is allowed, it is the case that") + infinitive or clause (*scire est*, *est ut*): *est* is the head (`AUX`, [COP-2](copula.md#rule)), and the infinitive or clause is its `csubj` (IMP-1). Impersonal *habet* (*bene habet* "that's good") is `VERB` with no subject. In Late Latin, *habet* "there is" (and *facit*) takes an accusative: it is `obj`, unless it is an extent of space or time (`obl:lmod`, `obl:tmod`, [LT-1, LT-2](loca-tempora.md#rule)).
 
 **Tests.**
 
@@ -51,7 +51,7 @@ UD attaches a subject clause as `csubj`. The treebanks diverge:
 - Two-place *licet* has a dative experiencer, coreferential with the subject of the infinitive (§ 4.14). Hence IMP-2.
 - Verbs of feeling have the experiencer in the accusative and the cause in the genitive or as a subject clause (§ 4.48). Hence IMP-3.
 - *interest* and *refert* have the person in the genitive, or the possessive in the feminine ablative (§ 4.49). Hence IMP-4.
-- Verbs with no argument, such as *pluit*, are described in § 4.90, and the impersonal passive in § 5.21.
+- Verbs with no argument, such as *pluit*, are described in § 4.90. Pinkster also finds an explicit subject there (*pluit … nimbus*, Col. 10.364), and the substance in the accusative or, more often, in the ablative (*imbri lapidauit*, Liv. 43.13.4), hence IMP-6. He describes the impersonal passive in § 5.21.
 - UD defines `csubj` for a subject clause, and reserves `expl` for languages with an empty subject. Latin has none.
 - Four treebanks out of six use `csubj` under *licet* and *oportet* (CIRCSE, Perseus, LLCT, UDante).
 - He also describes existential *est* with an infinitive or a clause as subject (§ 4.15: *scire est*), and impersonal *habet* (§ 4.16: *bene habet*; in Late Latin, *habet* and *facit* as "one-place verbs with an accusative argument", close to the *sujet réel* of French *il y a*); hence IMP-8.

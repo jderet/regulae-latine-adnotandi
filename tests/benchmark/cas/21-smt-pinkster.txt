@@ -1,0 +1,76 @@
+// Cas ajoutés avec les familles mes, rc, reg, met, quin et jux de scripts/coherence.py, d'après Pinkster.
+
+§ lt-05b LT-5
+# note = étendue exigée par un adjectif de dimension : obl:lmod (I, § 4.104)
+fossa fossa NOUN 4 nsubj
+pedes pes NOUN 4 obl:lmod @LT-5
+decem decem NUM 2 nummod NumType=Card
+lata latus ADJ 0 root
+est sum AUX 4 cop
+
+§ da-01c DA-1 OBQ-6
+# note = la personne au tour prépositionnel : la chose est obj (I, § 4.72)
+nummos nummus NOUN 4 obj @DA-1
+ab ab ADP 3 case
+eo is DET 4 obl:arg @OBQ-6
+poscit posco VERB 0 root
+
+§ da-01d DA-1
+# note = la chose seule, au passif : nsubj:pass (consulatus petebatur, non rogabatur, Cic. Phil. 2.76)
+consulatus consulatus NOUN 2 nsubj:pass @DA-1
+petitur peto VERB 0 root
+
+§ rel-02f REL-2 PRD-1
+# note = relative finale : advcl:relcl du verbe, même avec un nom exprimé (II, § 18.16)
+legatos legatus NOUN 2 obj
+misit mitto VERB 0 root
+qui qui PRON 5 nsubj @REL-3
+pacem pax NOUN 5 obj
+peterent peto VERB 2 advcl:relcl Mood=Sub @REL-2
+
+§ rel-02g REL-2
+# note = relative autonome, argument au datif : ccomp:relcl (Pl. Men. 929 : resolui argentum quoi debeo)
+argentum argentum NOUN 2 obj
+resolui resolvo VERB 0 root
+cui qui PRON 4 obl:arg @REL-3
+debeo debeo VERB 2 ccomp:relcl @REL-2
+
+§ rel-02h REL-2 EX-6
+# note = relative qui commente toute la proposition : advcl:relcl de son prédicat (II, § 18.27)
+quod qui PRON 3 obj @REL-3
+non non PART 3 advmod:neg
+spero spero VERB 5 advcl:relcl @REL-2
+, , PUNCT 3 punct
+deseror desero VERB 0 root
+
+§ imp-06b IMP-6
+# note = sujet au nominatif d'un verbe météorologique : nsubj (I, § 4.90)
+pluit pluo VERB 0 root
+nimbus nimbus NOUN 1 nsubj @IMP-6
+
+§ imp-06c IMP-6
+# note = ce qui tombe, à l'ablatif : obl (Liv. 43.13.4)
+imbri imber NOUN 2 obl @IMP-6
+lapidauit lapido VERB 0 root
+
+§ qq-05e QQ-5 IMP-1
+# note = quin après un impersonnel nié : csubj (II, § 15.38)
+fieri fio VERB 3 xcomp
+non non PART 3 advmod:neg
+potest possum VERB 0 root
+quin quin SCONJ 5 mark
+ueniat venio VERB 3 csubj Mood=Sub @QQ-5
+
+§ qq-05f QQ-5
+# note = quin après un verbe nié d'omission, pronom nié objet : ccomp
+nihil nihil PRON 2 obj
+praetermisi praetermitto VERB 0 root
+quin quin SCONJ 4 mark
+scribam scribo VERB 2 ccomp Mood=Sub @QQ-5
+
+§ int-03c INT-3
+# note = utrumne, une seule particule (I, § 6.20 ; Cic. Inv. 1.51)
+utrumne utrumne PART 3 discourse @INT-3:HDU
+uirum vir NOUN 3 obj
+malis malo VERB 0 root Mood=Sub
+? ? PUNCT 3 punct

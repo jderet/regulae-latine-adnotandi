@@ -3470,26 +3470,26 @@
 
 # sent_id = num-02a
 # text = duo milia passuum abest
-# regles = NUM-2, NUM-7, LN-1
+# regles = NUM-2, NUM-7, LT-1, LN-1
 # note = milia : NUM tête, le multiplicateur nummod, la chose comptée nmod
 1	duo	duo	NUM	_	NumType=Card	2	nummod	_	Proba=NUM-2
-2	milia	mille	NUM	_	NumType=Card	4	obl	_	Proba=NUM-2:HDUL,NUM-7,LN-1:L
+2	milia	mille	NUM	_	NumType=Card	4	obl:lmod	_	Proba=NUM-2:HDUL,NUM-7,LT-1,LN-1:L
 3	passuum	passus	NOUN	_	_	2	nmod	_	Proba=NUM-2
 4	abest	absum	VERB	_	_	0	root	_	_
 
 # sent_id = num-02b
 # text = mille passus ambulauit
-# regles = NUM-2
+# regles = NUM-2, LT-1
 # note = mille au singulier : nummod du nom
 1	mille	mille	NUM	_	NumType=Card	2	nummod	_	Proba=NUM-2:HDU
-2	passus	passus	NOUN	_	_	3	obl	_	_
+2	passus	passus	NOUN	_	_	3	obl:lmod	_	Proba=LT-1
 3	ambulauit	ambulo	VERB	_	_	0	root	_	_
 
 # sent_id = num-02c
 # text = mille passuum ambulauit
-# regles = NUM-2
+# regles = NUM-2, LT-1
 # note = mille + génitif : mille tête du groupe, le génitif nmod
-1	mille	mille	NUM	_	NumType=Card	3	obl	_	Proba=NUM-2:HDU
+1	mille	mille	NUM	_	NumType=Card	3	obl:lmod	_	Proba=NUM-2:HDU,LT-1
 2	passuum	passus	NOUN	_	_	1	nmod	_	Proba=NUM-2
 3	ambulauit	ambulo	VERB	_	_	0	root	_	_
 
@@ -3537,9 +3537,9 @@
 
 # sent_id = num-05b
 # text = milia passuum XX abest
-# regles = NUM-5
+# regles = NUM-5, LT-1
 # note = chiffre romain cardinal : nummod
-1	milia	mille	NUM	_	NumType=Card	4	obl	_	_
+1	milia	mille	NUM	_	NumType=Card	4	obl:lmod	_	Proba=LT-1
 2	passuum	passus	NOUN	_	_	1	nmod	_	_
 3	XX	XX	NUM	_	NumForm=Roman|NumType=Card	1	nummod	_	NumValue=20|Proba=NUM-5:HDUFM
 4	abest	absum	VERB	_	_	0	root	_	_
@@ -3561,9 +3561,9 @@
 
 # sent_id = num-07
 # text = annos natus uiginti
-# regles = NUM-7
-# note = âge : annos obl de natus
-1	annos	annus	NOUN	_	_	2	obl	_	Proba=NUM-7
+# regles = NUM-7, LT-2
+# note = âge : durée, annos obl:tmod de natus
+1	annos	annus	NOUN	_	_	2	obl:tmod	_	Proba=NUM-7,LT-2
 2	natus	nascor	VERB	_	VerbForm=Part	0	root	_	_
 3	uiginti	viginti	NUM	_	NumType=Card	1	nummod	_	_
 
@@ -6748,3 +6748,100 @@
 1	capitis	caput	NOUN	_	Case=Gen	2	obl:arg	_	Usus=Poena|Proba=US-6:M
 2	damnatus	damno	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
 3	est	sum	AUX	_	_	2	aux:pass	_	_
+
+# sent_id = lt-05b
+# text = fossa pedes decem lata est
+# regles = LT-5
+# note = étendue exigée par un adjectif de dimension : obl:lmod (I, § 4.104)
+1	fossa	fossa	NOUN	_	_	4	nsubj	_	_
+2	pedes	pes	NOUN	_	_	4	obl:lmod	_	Proba=LT-5
+3	decem	decem	NUM	_	NumType=Card	2	nummod	_	_
+4	lata	latus	ADJ	_	_	0	root	_	_
+5	est	sum	AUX	_	_	4	cop	_	_
+
+# sent_id = da-01c
+# text = nummos ab eo poscit
+# regles = DA-1, OBQ-6
+# note = la personne au tour prépositionnel : la chose est obj (I, § 4.72)
+1	nummos	nummus	NOUN	_	_	4	obj	_	Proba=DA-1
+2	ab	ab	ADP	_	_	3	case	_	_
+3	eo	is	DET	_	_	4	obl:arg	_	Proba=OBQ-6
+4	poscit	posco	VERB	_	_	0	root	_	_
+
+# sent_id = da-01d
+# text = consulatus petitur
+# regles = DA-1
+# note = la chose seule, au passif : nsubj:pass (consulatus petebatur, non rogabatur, Cic. Phil. 2.76)
+1	consulatus	consulatus	NOUN	_	_	2	nsubj:pass	_	Proba=DA-1
+2	petitur	peto	VERB	_	_	0	root	_	_
+
+# sent_id = rel-02f
+# text = legatos misit qui pacem peterent
+# regles = REL-2, PRD-1, REL-3
+# note = relative finale : advcl:relcl du verbe, même avec un nom exprimé (II, § 18.16)
+1	legatos	legatus	NOUN	_	_	2	obj	_	_
+2	misit	mitto	VERB	_	_	0	root	_	_
+3	qui	qui	PRON	_	_	5	nsubj	_	Proba=REL-3
+4	pacem	pax	NOUN	_	_	5	obj	_	_
+5	peterent	peto	VERB	_	Mood=Sub	2	advcl:relcl	_	Proba=REL-2
+
+# sent_id = rel-02g
+# text = argentum resolui cui debeo
+# regles = REL-2, REL-3
+# note = relative autonome, argument au datif : ccomp:relcl (Pl. Men. 929 : resolui argentum quoi debeo)
+1	argentum	argentum	NOUN	_	_	2	obj	_	_
+2	resolui	resolvo	VERB	_	_	0	root	_	_
+3	cui	qui	PRON	_	_	4	obl:arg	_	Proba=REL-3
+4	debeo	debeo	VERB	_	_	2	ccomp:relcl	_	Proba=REL-2
+
+# sent_id = rel-02h
+# text = quod non spero, deseror
+# regles = REL-2, EX-6, REL-3
+# note = relative qui commente toute la proposition : advcl:relcl de son prédicat (II, § 18.27)
+1	quod	qui	PRON	_	_	3	obj	_	Proba=REL-3
+2	non	non	PART	_	_	3	advmod:neg	_	_
+3	spero	spero	VERB	_	_	5	advcl:relcl	_	Proba=REL-2
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	deseror	desero	VERB	_	_	0	root	_	_
+
+# sent_id = imp-06b
+# text = pluit nimbus
+# regles = IMP-6
+# note = sujet au nominatif d'un verbe météorologique : nsubj (I, § 4.90)
+1	pluit	pluo	VERB	_	_	0	root	_	_
+2	nimbus	nimbus	NOUN	_	_	1	nsubj	_	Proba=IMP-6
+
+# sent_id = imp-06c
+# text = imbri lapidauit
+# regles = IMP-6
+# note = ce qui tombe, à l'ablatif : obl (Liv. 43.13.4)
+1	imbri	imber	NOUN	_	_	2	obl	_	Proba=IMP-6
+2	lapidauit	lapido	VERB	_	_	0	root	_	_
+
+# sent_id = qq-05e
+# text = fieri non potest quin ueniat
+# regles = QQ-5, IMP-1
+# note = quin après un impersonnel nié : csubj (II, § 15.38)
+1	fieri	fio	VERB	_	_	3	xcomp	_	_
+2	non	non	PART	_	_	3	advmod:neg	_	_
+3	potest	possum	VERB	_	_	0	root	_	_
+4	quin	quin	SCONJ	_	_	5	mark	_	_
+5	ueniat	venio	VERB	_	Mood=Sub	3	csubj	_	Proba=QQ-5
+
+# sent_id = qq-05f
+# text = nihil praetermisi quin scribam
+# regles = QQ-5
+# note = quin après un verbe nié d'omission, pronom nié objet : ccomp
+1	nihil	nihil	PRON	_	_	2	obj	_	_
+2	praetermisi	praetermitto	VERB	_	_	0	root	_	_
+3	quin	quin	SCONJ	_	_	4	mark	_	_
+4	scribam	scribo	VERB	_	Mood=Sub	2	ccomp	_	Proba=QQ-5
+
+# sent_id = int-03c
+# text = utrumne uirum malis?
+# regles = INT-3
+# note = utrumne, une seule particule (I, § 6.20 ; Cic. Inv. 1.51)
+1	utrumne	utrumne	PART	_	_	3	discourse	_	Proba=INT-3:HDU
+2	uirum	vir	NOUN	_	_	3	obj	_	_
+3	malis	malo	VERB	_	Mood=Sub	0	root	_	_
+4	?	?	PUNCT	_	_	3	punct	_	_

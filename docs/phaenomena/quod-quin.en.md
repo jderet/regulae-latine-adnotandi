@@ -30,9 +30,10 @@ UD attaches an argument clause as `ccomp` or `csubj`, and a clause that explains
     **QQ-5.** *quin*:
 
     - after a negated verb of doubting (*non dubito*, *quis dubitat*, *non est dubium*), its clause is `ccomp` (or `csubj` if the verb is impersonal);
-    - after a negated verb of hindering or refraining (*non possum quin*, *non me teneo quin*, *nihil praetermisi quin*), it is also `ccomp`;
+    - after a negated verb of hindering or refraining (*non possum quin*, *non me teneo quin*, *nihil praetermisi quin*), it is also `ccomp`, even if a negated pronoun is the object of the verb;
+    - after a negated impersonal (*fieri non potest quin*, *haud multum abest quin*), it is `csubj` ([IMP-1](impersonalia.md#rule));
     - after a negated main clause meaning "without" (*numquam… quin*), it is `advcl`;
-    - after a negated pronoun (*nemo est quin sciat*, *nihil est quin*), it is `acl` of the pronoun.
+    - after a negated pronoun that is the subject of *sum* (*nemo est quin sciat*, *nihil est quin*), it is `acl` of the pronoun.
 
     *quin* "why not" and *quin etiam* "what is more" are adverbs (`ADV` `advmod`), not subordinators. *quominus* falls under [UT-1](ut-completiva.md#rule).
 
@@ -54,7 +55,7 @@ UD attaches an argument clause as `ccomp` or `csubj`, and a clause that explains
     - preparatory pronouns (*hoc*, *illud*).
 
     Hence QQ-1 to QQ-3.
-- The same table gives *quin* after a negated main clause (*non dubito*). Hence QQ-5.
+- The same table gives *quin* after a negated main clause (*non dubito*). Hence QQ-5. § 15.38 counts among these arguments the *quin* clause of *abest* (*haud procul afuit quin*) and that of *non possum*, *facere non possum* and *fieri non potest*; the two impersonals have the clause as their subject (IMP-1). *numquam accedo quin* is a result clause, a satellite (§ 16.54), hence `advcl`. Pinkster adds *nemo est quin sciat* to it, but notes a case where this *quin* is coordinated with a relative clause (Var. *R.* 2.4.2); the standard keeps `acl` of the pronoun, as for *nemo est qui*.
 - *quod* of respect ("as to", § 16.38) and causal *quod* (§ 16.41) are satellites, and compound subordinators with *eo quod* are described in § 16.84. Hence QQ-4. An argument is recognised by what the verb requires, not by its position (I, § 4.3). In *Nam quod scribis te audire…, mihi uero mens integra est* (I, § 10.78), the main clause is complete.
 - Verbs of praising, blaming, congratulating and thanking can have three arguments, including the person and the content (II, § 15.10: *Accusat eos quod eius modi de se sermones habuerint*). Pinkster grants that content and reason are sometimes hard to tell apart, and notes that *gratias ago quod* is debated; this standard keeps `ccomp` for the whole class. After *damno* and *condemno* he prefers the reason.
 - The preparatory pronoun announces the clause (§ 14.16): it is the pronoun that has the function in the main clause. Hence `acl`.

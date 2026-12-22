@@ -13,9 +13,9 @@ Our rule [OBQ-2](obliqui.md#rule) excludes `iobj` in Latin. This page therefore 
 ## Rule
 
 !!! abstract "Standard"
-    **DA-1.** With verbs of teaching and asking (*doceo*, *edoceo*, *dedoceo*, *rogo*, *interrogo*, *oro*, *posco*, *reposco*, *flagito*, *postulo*, *celo*), the person is `obj`: it is the accusative that becomes subject in the passive (*doceor*, *rogatus sum*). The thing taught, asked for or concealed is `obl:arg`, whether it is a noun (*sapientiam*, *modium tritici*) or a neuter pronoun (*quicquam*, *hoc*, *id*).
+    **DA-1.** With verbs of teaching and asking (*doceo*, *edoceo*, *dedoceo*, *rogo*, *interrogo*, *perrogo*, *consulo*, *percontor*, *oro*, *posco*, *reposco*, *exposco*, *flagito*, *postulo*, *celo*), the person in the accusative is `obj`: it is the accusative that becomes subject in the passive (*doceor*, *rogatus sum*). The thing taught, asked for or concealed is `obl:arg`, whether it is a noun (*sapientiam*, *modium tritici*) or a neuter pronoun (*quicquam*, *hoc*, *id*). If the person is not in the accusative, whether absent (*artem docet*) or in a prepositional phrase (*nummos ab eo poscit*: *eo* `obl:arg`, [OBQ-6](obliqui.md#rule)), the thing is the verb's only accusative: it is `obj` ([OBQ-1](obliqui.md#rule)), and `nsubj:pass` in the passive (*consulatus petitur*).
 
-    **DA-2.** With *moneo*, *admoneo*, *hortor*, *cogo* and a neuter pronoun or adjective (*hoc te moneo*, *id cogit*, *pauca te hortor*), the person is `obj` and the neuter is `obl:arg`, as in DA-1.
+    **DA-2.** With *moneo*, *admoneo*, *hortor*, *cogo* and a neuter pronoun or adjective (*hoc te moneo*, *id te cogit*, *pauca te hortor*), the person is `obj` and the neuter is `obl:arg`, as in DA-1. Without the person, the neuter is `obj`.
 
     **DA-3.** With compounds of *trans*, *circum*, *praeter* (*traduco*, *traicio*, *transporto*, *circumduco*, *transmitto*), the thing moved is `obj`, and the place crossed or gone round is `obl:lmod` ([LT-1](loca-tempora.md#rule), [LT-5](loca-tempora.md#rule)): *milites flumen traducit*.
 
@@ -45,7 +45,7 @@ Our rule [OBQ-2](obliqui.md#rule) excludes `iobj` in Latin. This page therefore 
 
 - Pinkster (I, § 4.71–4.79) distinguishes verbs of teaching and asking (§ 4.72–4.74) from "bitransitivised" preverb compounds (§ 4.78). He also describes neuter pronouns in the accusative (§ 4.76).
 - In both classes, only the second argument (the person, or the thing moved) can become subject of the passive, and the third stays in the accusative (§ 4.71). This criterion is the basis of DA-1, DA-3 and test 1.
-- Pinkster calls the person "the object" (§ 4.72).
+- Pinkster calls the person "the object" (§ 4.72). When only the thing is expressed, however, it is the "single object constituent" and becomes the passive subject (§ 4.72, ex. h: *cum consulatus petebatur, non rogabatur*, Cic. *Phil.* 2.76); so too in the two-place uses of *doceo* (§ 4.74, ex. b). *perrogo*, *consulo* and *percontor* are added from § 4.73.
 - Verbs whose two accusatives both become nominatives in the passive are a different type (§ 4.87). Hence DA-6.
 - UD allows only one `obj` per predicate and reserves `iobj` for a second bare object. Our rule OBQ-2 does not use `iobj` in Latin, so the third argument takes the relation of the other non-object arguments, `obl:arg` ([OBQ-1](obliqui.md#rule)).
 - Pinkster files the accusative of respect among respect adjuncts (I, § 10.92: *tremit artus*), including with a passive participle, whose status is "much disputed" (§ 5.7); hence DA-7. With verbs of dressing, by contrast, he speaks of an autocausative passive "governing an accusative object" (§ 5.20: *indutus*); hence DA-8. He treats neuter accusatives as manner adjuncts (§ 10.45, "inner objects" or "adverbial accusatives") or quantity adjuncts (§ 10.63: *multum*, *plurimum*); hence DA-9. The treebanks make *multum*, *plurimum* and *nimium* `ADV` `advmod` (PROIEL 31 times for *multum*).

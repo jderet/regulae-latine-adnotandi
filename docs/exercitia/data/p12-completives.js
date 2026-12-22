@@ -48,7 +48,7 @@ L'**accusatif est le sujet de l'infinitif** : \`nsubj\`, ou \`nsubj:pass\` si l'
 - **Sentiment** (*pudet*, *paenitet*, *taedet*) : la personne à l'accusatif est \`obj\`, la cause au génitif \`obl:arg\` (IMP-3).
 - *interest* / *refert* : la personne (*mea*, génitif) est \`obl:arg\` ; la chose qui importe est \`csubj\` (IMP-4).
 - **Passif impersonnel** (*pugnatum est*, *itur*) : participe tête, *est* \`aux:pass\`, **pas de sujet** (IMP-5).
-- **Météorologiques** (*pluit*) : pas de sujet ; \`expl\` n'est jamais employé (IMP-6).`,
+- **Météorologiques** (*pluit*) : d'ordinaire pas de sujet (mais *pluit nimbus* : \`nsubj\`) ; \`expl\` n'est jamais employé (IMP-6).`,
       ex: [
         { s: 'te tu PRON 3 nsubj; oportet oportet VERB 0 root; ire eo VERB 2 csubj', fr: 'Il faut que tu partes.', ask: [['head', 1], ['rel', 1, ['obj', 'obl:arg', 'expl']]], n: { 1: 'L\'accusatif est le sujet de l\'infinitif (IMP-2).', 3: 'L\'infinitif est le sujet d\'*oportet* : `csubj` (IMP-1).' }, r: 'IMP-1 IMP-2' },
         { s: 'licet licet VERB 0 root; mihi ego PRON 1 obl:arg Case=Dat|Number=Sing|Person=1|PronType=Prs; abire abeo VERB 1 csubj', fr: 'Il m\'est permis de partir.', ask: [['rel', 2, ['obl', 'nsubj', 'iobj']], ['rel', 3, ['xcomp', 'ccomp', 'advcl']]], n: { 2: 'Datif de *licet* : `obl:arg` (IMP-2).', 3: 'Sujet de l\'impersonnel : `csubj` (IMP-1).' }, r: 'IMP-1 IMP-2' },
@@ -56,7 +56,7 @@ L'**accusatif est le sujet de l'infinitif** : \`nsubj\`, ou \`nsubj:pass\` si l'
         { s: 'mea meus DET 2 obl:arg; interest interest VERB 0 root; te tu PRON 4 nsubj; uenire venio VERB 2 csubj', fr: 'Il m\'importe que tu viennes.', ask: [['upos', 1], ['rel', 1, ['det', 'nsubj', 'obl']]], n: { 1: 'Le possessif à l\'ablatif féminin reste `DET` ; il est `obl:arg` (IMP-4).', 4: 'La chose qui importe, une proposition : `csubj` (IMP-4).' }, r: 'IMP-4' },
         { s: 'acriter acriter ADV 2 advmod; pugnatum pugno VERB 0 root; est sum AUX 2 aux:pass', fr: 'On combattit avec acharnement.', ask: [['rel', 3, ['cop', 'aux', 'root']], ['head', 1]], n: { 3: 'Passif impersonnel : participe tête, *est* `aux:pass`, sans sujet (IMP-5).', 1: 'L\'adverbe de manière dépend du participe, tête de la proposition.' }, r: 'IMP-5' },
         { s: 'heri heri ADV 2 advmod:tmod; pluit pluo VERB 0 root', fr: 'Il a plu hier.', ask: [['head', 1]], n: { 1: 'Verbe météorologique sans sujet, ni explétif (IMP-6).' }, r: 'IMP-6' },
-        { t: 'vf', q: 'Dans *pluit*, on ajoute un sujet explétif `expl`, comme le *il* du français.', a: false, e: 'Jamais : les verbes météorologiques n\'ont pas de sujet, et `expl` n\'est pas employé en latin (IMP-6).', r: 'IMP-6' },
+        { t: 'vf', q: 'Dans *pluit*, on ajoute un sujet explétif `expl`, comme le *il* du français.', a: false, e: 'Jamais : *pluit* seul n\'a pas de sujet, et `expl` n\'est pas employé en latin (IMP-6).', r: 'IMP-6' },
       ]
     },
     {

@@ -5124,3 +5124,78 @@
 1	capitis	_	_	_	_	_	_	_	_
 2	damnatus	_	_	_	_	_	_	_	_
 3	est	_	_	_	_	_	_	_	_
+
+# sent_id = lt-05b
+# text = fossa pedes decem lata est
+1	fossa	_	_	_	_	_	_	_	_
+2	pedes	_	_	_	_	_	_	_	_
+3	decem	_	_	_	_	_	_	_	_
+4	lata	_	_	_	_	_	_	_	_
+5	est	_	_	_	_	_	_	_	_
+
+# sent_id = da-01c
+# text = nummos ab eo poscit
+1	nummos	_	_	_	_	_	_	_	_
+2	ab	_	_	_	_	_	_	_	_
+3	eo	_	_	_	_	_	_	_	_
+4	poscit	_	_	_	_	_	_	_	_
+
+# sent_id = da-01d
+# text = consulatus petitur
+1	consulatus	_	_	_	_	_	_	_	_
+2	petitur	_	_	_	_	_	_	_	_
+
+# sent_id = rel-02f
+# text = legatos misit qui pacem peterent
+1	legatos	_	_	_	_	_	_	_	_
+2	misit	_	_	_	_	_	_	_	_
+3	qui	_	_	_	_	_	_	_	_
+4	pacem	_	_	_	_	_	_	_	_
+5	peterent	_	_	_	_	_	_	_	_
+
+# sent_id = rel-02g
+# text = argentum resolui cui debeo
+1	argentum	_	_	_	_	_	_	_	_
+2	resolui	_	_	_	_	_	_	_	_
+3	cui	_	_	_	_	_	_	_	_
+4	debeo	_	_	_	_	_	_	_	_
+
+# sent_id = rel-02h
+# text = quod non spero, deseror
+1	quod	_	_	_	_	_	_	_	_
+2	non	_	_	_	_	_	_	_	_
+3	spero	_	_	_	_	_	_	_	_
+4	,	_	_	_	_	_	_	_	_
+5	deseror	_	_	_	_	_	_	_	_
+
+# sent_id = imp-06b
+# text = pluit nimbus
+1	pluit	_	_	_	_	_	_	_	_
+2	nimbus	_	_	_	_	_	_	_	_
+
+# sent_id = imp-06c
+# text = imbri lapidauit
+1	imbri	_	_	_	_	_	_	_	_
+2	lapidauit	_	_	_	_	_	_	_	_
+
+# sent_id = qq-05e
+# text = fieri non potest quin ueniat
+1	fieri	_	_	_	_	_	_	_	_
+2	non	_	_	_	_	_	_	_	_
+3	potest	_	_	_	_	_	_	_	_
+4	quin	_	_	_	_	_	_	_	_
+5	ueniat	_	_	_	_	_	_	_	_
+
+# sent_id = qq-05f
+# text = nihil praetermisi quin scribam
+1	nihil	_	_	_	_	_	_	_	_
+2	praetermisi	_	_	_	_	_	_	_	_
+3	quin	_	_	_	_	_	_	_	_
+4	scribam	_	_	_	_	_	_	_	_
+
+# sent_id = int-03c
+# text = utrumne uirum malis?
+1	utrumne	_	_	_	_	_	_	_	_
+2	uirum	_	_	_	_	_	_	_	_
+3	malis	_	_	_	_	_	_	_	_
+4	?	_	_	_	_	_	_	_	_
