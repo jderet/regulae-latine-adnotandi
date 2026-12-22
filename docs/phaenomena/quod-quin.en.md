@@ -14,9 +14,10 @@ UD attaches an argument clause as `ccomp` or `csubj`, and a clause that explains
 
     - verbs of saying, knowing and seeing (Late Latin: *dico quod*, *scio quia*);
     - *praetereo*, *mitto*, *omitto* ("I pass over the fact that");
-    - verbs of feeling and of praising or blaming (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*, *laudo*, *accuso*, *gratulor*).
+    - verbs of feeling (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*);
+    - verbs of praising, blaming, congratulating and thanking (*laudo*, *uitupero*, *accuso*, *obiurgo*, *excuso*, *gratulor*, *gratias ago*).
 
-    The position of the clause makes no difference (*quod scribis, gaudeo*: `ccomp`). But if the verb already has its object (*laudo te quod uenisti*), the clause gives the cause: `advcl` (QQ-4).
+    The position of the clause makes no difference (*quod scribis, gaudeo*: `ccomp`). Nor does the person praised or blamed, whether object, dative or subject of the passive: in *laudo te quod uenisti*, *gratulor tibi quod uenisti* and *laudor quod ueni* the clause is `ccomp`, because it gives the content of the praise. After *damno* and *condemno*, the clause gives the reason: `advcl` (QQ-4).
 
     **QQ-2.** A *quod* clause that is the subject is `csubj`: *accedit quod*, *fit quod*, *bene accidit quod*, *apparet quod*, *constat quod*. After a passive verb (*dicitur quod*, *non dicitur quod*), it is `csubj:pass`.
 
@@ -24,7 +25,7 @@ UD attaches an argument clause as `ccomp` or `csubj`, and a clause that explains
 
     So in *hoc leue est quod sum nocens*, *hoc* is `nsubj` of *leue*, and the clause is `acl` of *hoc*. This also applies to the compound subordinators of [CIR-5](circumstantiales.md#rule).
 
-    **QQ-4.** Causal *quod* ("because") is `advcl` ([CIR-1](circumstantiales.md#rule)). *quod* of respect at the start of a sentence ("as to the fact that") is also `advcl` of the main predicate, when that predicate has no slot for the clause (*quod scribis…, mihi mens integra est*). *quod* at the start of a sentence with no main clause (*quod nihil… praedicatur*, a heading or thesis) makes its clause the root.
+    **QQ-4.** Causal *quod* ("because") is `advcl` ([CIR-1](circumstantiales.md#rule)), including after *damno* and *condemno* (*damnatus est quod…*). *quod* of respect at the start of a sentence ("as to the fact that") is also `advcl` of the main predicate, when that predicate has no slot for the clause (*quod scribis…, mihi mens integra est*). *quod* at the start of a sentence with no main clause (*quod nihil… praedicatur*, a heading or thesis) makes its clause the root.
 
     **QQ-5.** *quin*:
 
@@ -39,7 +40,7 @@ UD attaches an argument clause as `ccomp` or `csubj`, and a clause that explains
 
 **Tests.**
 
-1. Argument or adjunct? Replace the clause with *hoc*. If *gaudeo hoc*, *accedit hoc*, *praetereo hoc* work, it is an argument (QQ-1, QQ-2). If only *ideo* ("for that reason") works, it is causal (QQ-4). The test also fails when the slot of *hoc* is already filled (*laudo te*).
+1. Argument or adjunct? Replace the clause with *hoc*. If *gaudeo hoc*, *accedit hoc*, *praetereo hoc* work, it is an argument (QQ-1, QQ-2). If only *ideo* ("for that reason") works, it is causal (QQ-4). With a verb of praising or blaming, the person does not fill the slot of the clause: *laudo te quod uenisti* is still `ccomp` (QQ-1).
 2. `acl` or argument? If a pronoun or noun in the main clause announces the clause (*hoc*, *illud*, *eo*, *res*), the clause depends on it (QQ-3). Otherwise it depends on the verb.
 3. Conjunction or relative? Look for a missing subject or object in the clause. If one is missing and *quod* can fill it, it is a relative.
 
@@ -54,7 +55,8 @@ UD attaches an argument clause as `ccomp` or `csubj`, and a clause that explains
 
     Hence QQ-1 to QQ-3.
 - The same table gives *quin* after a negated main clause (*non dubito*). Hence QQ-5.
-- *quod* of respect ("as to", § 16.38) and causal *quod* (§ 16.41) are satellites, and compound subordinators with *eo quod* are described in § 16.84. Hence QQ-4. An argument is recognised by what the verb requires, not by its position, and a complement is a satellite if an accusative already fills the role (I, § 4.3). In *Nam quod scribis te audire…, mihi uero mens integra est* (I, § 10.78), the main clause is complete.
+- *quod* of respect ("as to", § 16.38) and causal *quod* (§ 16.41) are satellites, and compound subordinators with *eo quod* are described in § 16.84. Hence QQ-4. An argument is recognised by what the verb requires, not by its position (I, § 4.3). In *Nam quod scribis te audire…, mihi uero mens integra est* (I, § 10.78), the main clause is complete.
+- Verbs of praising, blaming, congratulating and thanking can have three arguments, including the person and the content (II, § 15.10: *Accusat eos quod eius modi de se sermones habuerint*). Pinkster grants that content and reason are sometimes hard to tell apart, and notes that *gratias ago quod* is debated; this standard keeps `ccomp` for the whole class. After *damno* and *condemno* he prefers the reason.
 - The preparatory pronoun announces the clause (§ 14.16): it is the pronoun that has the function in the main clause. Hence `acl`.
 - UD gives `ccomp` and `csubj` to argument clauses, and `acl` to a clause that modifies a noun or pronoun.
 - ITTB, the treebank with the most *quod* complement clauses, uses `csubj` (2,499), `acl` (1,214), `csubj:pass` (1,057) and `ccomp` (840).

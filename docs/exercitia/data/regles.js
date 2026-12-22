@@ -378,7 +378,7 @@ EXERCITIA.regles = {
  },
  "CMP-6": {
   "f": "Comparaison : quam et ablatif de comparaison",
-  "t": "La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif. Elle n'est pas `obl:cmp`. C'est un neutre à l'ablatif, et non un adverbe : *multo*, *tanto* et *quanto* sont `DET` (*multus*, *tantus*, *quantus*, DET-1), *paulo*, *aliquanto* et *nimio* `ADJ` (*paulus*, *aliquantus*, *nimius*), *nihilo* `NOUN` (*nihilum*), comme *eo* et *quo* sont des formes de *is* et de *qui* (COR-7)."
+  "t": "La mesure de la différence (*multo maior*, *paulo ante*, *eo magis*) est `obl` du comparatif. Elle n'est pas `obl:cmp`. C'est un neutre à l'ablatif, et non un adverbe : *multo*, *tanto* et *quanto* sont `DET` (*multus*, *tantus*, *quantus*, DET-1), *paulo*, *aliquanto* et *nimio* `ADJ` (*paulus*, *aliquantus*, *nimius*), *nihilo* `NOUN` (*nihilum*), comme *eo* et *quo* sont des formes de *is* et de *qui* (COR-7). Elle peut aussi dépendre de *malo* et de *praesto* (*multo malo*, *multo praestat*). Mais *longe* et l'accusatif figé *multum*, *aliquantum*, *paulum* sont des adverbes, `ADV` `advmod` (*longe melior*, *multum maior*, LA-3)."
  },
  "CMP-7": {
   "f": "Comparaison : quam et ablatif de comparaison",
@@ -862,7 +862,7 @@ EXERCITIA.regles = {
  },
  "QQ-1": {
   "f": "Complétives en quod et quin",
-  "t": "Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que ») et après les verbes de sentiment et d'éloge ou de blâme (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*, *laudo*, *accuso*, *gratulor*). La place de la proposition n'y change rien (*quod scribis, gaudeo* : `ccomp`). Mais si le verbe a déjà son objet (*laudo te quod uenisti*), la proposition dit la cause : `advcl` (QQ-4)."
+  "t": "Une proposition en *quod*, *quia* ou *quoniam* qui est l'objet du verbe est `ccomp`, et son subordonnant `SCONJ` `mark`. C'est le cas après les verbes de dire, savoir, voir (latin tardif : *dico quod*, *scio quia*), après *praetereo*, *mitto*, *omitto* (« je passe sur le fait que ») après les verbes de sentiment (*gaudeo*, *doleo*, *laetor*, *miror*, *queror*) et après les verbes d'éloge, de blâme, de félicitation et de remerciement (*laudo*, *uitupero*, *accuso*, *obiurgo*, *excuso*, *gratulor*, *gratias ago*). La place de la proposition n'y change rien (*quod scribis, gaudeo* : `ccomp`). La personne louée ou blâmée non plus, qu'elle soit objet, datif ou sujet du passif : *laudo te quod uenisti*, *gratulor tibi quod uenisti*, *laudor quod ueni* ont une proposition `ccomp`, car elle dit le contenu de l'éloge. Après *damno* et *condemno*, la proposition dit la raison : `advcl` (QQ-4)."
  },
  "QQ-2": {
   "f": "Complétives en quod et quin",
@@ -874,7 +874,7 @@ EXERCITIA.regles = {
  },
  "QQ-4": {
   "f": "Complétives en quod et quin",
-  "t": "*quod* causal (« parce que ») est `advcl` (CIR-1). *quod* de relation en tête de phrase (« quant au fait que ») est aussi `advcl` du prédicat principal, quand celui-ci n'a pas de place pour la proposition (*quod scribis…, mihi mens integra est*). *quod* en tête d'une phrase sans principale (*quod nihil… praedicatur*, titre ou thèse) a sa proposition pour racine."
+  "t": "*quod* causal (« parce que ») est `advcl` (CIR-1), y compris après *damno* et *condemno* (*damnatus est quod…*). *quod* de relation en tête de phrase (« quant au fait que ») est aussi `advcl` du prédicat principal, quand celui-ci n'a pas de place pour la proposition (*quod scribis…, mihi mens integra est*). *quod* en tête d'une phrase sans principale (*quod nihil… praedicatur*, titre ou thèse) a sa proposition pour racine."
  },
  "QQ-5": {
   "f": "Complétives en quod et quin",

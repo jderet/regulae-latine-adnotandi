@@ -23,7 +23,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Adjectif et participe substantivés](#adjectif-et-participe-substantives) | 3 | 10 | 10 |
 | [Génitif possessif : *eius*, *illius*](#genitif-possessif-eius-illius) | 4 | 11 | 13 |
 | [Complément d'agent](#complement-dagent) | 5 | 13 | 15 |
-| [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 20 | 33 |
+| [Comparaison : *quam* et ablatif de comparaison](#comparaison-quam-et-ablatif-de-comparaison) | 7 | 22 | 35 |
 | [Attribut de l'objet](#attribut-de-lobjet) | 7 | 16 | 25 |
 | [Lieu et temps](#lieu-et-temps) | 7 | 32 | 35 |
 | [Emplois des cas et des constructions](#emplois-des-cas-et-des-constructions) | 6 | 19 | 22 |
@@ -40,7 +40,7 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Noms propres et abréviations](#noms-propres-et-abreviations) | 6 | 15 | 25 |
 | [Verbes impersonnels et réfléchi](#verbes-impersonnels-et-reflechi) | 8 | 23 | 30 |
 | [Double accusatif](#double-accusatif) | 9 | 16 | 26 |
-| [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 16 | 22 |
+| [Complétives en *quod* et *quin*](#completives-en-quod-et-quin) | 6 | 17 | 23 |
 | [Corrélatives et comparatives de manière](#correlatives-et-comparatives-de-maniere) | 9 | 19 | 42 |
 | [Dislocation, parenthèse, ponctuation et racine](#dislocation-parenthese-ponctuation-et-racine) | 9 | 29 | 41 |
 | [Expressions figées et subordonnants composés](#expressions-figees-et-subordonnants-composes) | 5 | 18 | 32 |
@@ -64,9 +64,9 @@ Cette page décrit chaque test du [banc d'essai](benchmark.md) : pour chaque rè
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **395** | **801** | **1565** |
+| **Total** | **395** | **804** | **1568** |
 
-Les phrases comptent les 796 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
+Les phrases comptent les 799 phrases d'or et leurs 5 arbres alternatifs ; une phrase qui sonde plusieurs règles figure sous chacune.
 
 ## Lire une entrée
 
@@ -1738,6 +1738,12 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `cmp-06b` *paulo ante uenit*
     - *paulo* : tête *ante*, `obl`, `ADJ`, lemme *paulus*
     - *paulo ante : ante adverbe de temps, paulo (paulus, et non l'adverbe) obl de ante*
+- `cmp-06c` *multo malo*
+    - *multo* : tête *malo*, `obl`, `DET`, lemme *multus*
+    - *la mesure dépend de malo (Pinkster II, § 20.10)*
+- `cmp-06d` *longe melior est*
+    - *longe* : tête *melior*, `advmod`, `ADV`, lemme *longe*
+    - *longe est un adverbe : advmod (Pinkster II, § 20.10)*
 
 #### CMP-7
 
@@ -3735,6 +3741,9 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 - `qq-01c` *quod scribis, gaudeo*
     - *scribis* : tête *gaudeo*, `ccomp`
     - *proposition en tête, mais exigée par gaudeo : ccomp (Pinkster I, § 4.3, § 4.11)*
+- `qq-01d` *laudo te quod uenisti*
+    - *uenisti* : tête *laudo*, `ccomp`
+    - *la personne louée est objet, la proposition dit le contenu de l'éloge : ccomp (Pinkster II, § 15.10)*
 - `qq-01b` *scio quia filius uenit*
     - *quia* : tête *uenit*, `mark`, `SCONJ`
     - *uenit* : tête *scio*, `ccomp`
@@ -3772,11 +3781,11 @@ Chaque test est une phrase minimale, avec son identifiant. Sous elle, chaque mot
 
 #### QQ-4
 
-[QQ-4](phaenomena/quod-quin.md#regle) : *quod* causal (« parce que ») est `advcl` ([CIR-1](phaenomena/circumstantiales.md#regle)).
+[QQ-4](phaenomena/quod-quin.md#regle) : *quod* causal (« parce que ») est `advcl` ([CIR-1](phaenomena/circumstantiales.md#regle)), y compris après *damno* et *condemno* (*damnatus est quod…*).
 
-- `qq-04a` *laudo te quod uenisti*
-    - *uenisti* : tête *laudo*, `advcl`
-    - *l'objet te remplit déjà la place : quod causal, advcl*
+- `qq-04a` *damno te quod uenisti*
+    - *uenisti* : tête *damno*, `advcl`
+    - *après damno, la proposition dit la raison : advcl (Pinkster II, § 15.10)*
 - `qq-04b` *quod scribis, mihi mens integra est*
     - *scribis* : tête *integra*, `advcl`
     - *quod de relation en tête de phrase : la principale est complète, advcl (d'après Cic. Att. 3.13.2, Pinkster I, § 10.78)*
@@ -6360,6 +6369,7 @@ Chaque ligne altère un mot d'une phrase d'or. `verifier.py` doit signaler la r�
 | `det-01k` *alterutram partem elige* | 1 *alterutram* | upos DET → ADJ | DET-1 | ✓ |
 | `cmp-06a` *multo maior est* | 1 *multo* | lemme multus → multo, upos DET → ADV | CMP-6 | ✓ |
 | `cmp-06b` *paulo ante uenit* | 1 *paulo* | lemme paulus → paulo, upos ADJ → ADV | CMP-6 | ✓ |
+| `cmp-06c` *multo malo* | 1 *multo* | lemme multus → multo, upos DET → ADV | CMP-6 | ✓ |
 | `obq-05b` *uendo decem denariis* | 3 *denariis* | rel obl → obl:arg | OBQ-5 | ✓ |
 | `par-05b` *Romam, scilicet urbem petiit* | 1 *Romam* | rel obj → obl:lmod | LT-7 | ✓ |
 | `us-02b` *gladio hostem occidit* | 1 *gladio* | misc Usus=Instr → Usus=Gladius | US-2 |  |

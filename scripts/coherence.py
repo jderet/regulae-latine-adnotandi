@@ -2371,7 +2371,7 @@ def lemmes_fermes():
     return fermes
 
 
-SENTIMENT = set("gaudeo doleo laetor miror queror laudo accuso gratulor".split())       # QQ-1
+SENTIMENT = set("gaudeo doleo laetor miror queror laudo uitupero accuso obiurgo excuso gratulor".split())       # QQ-1
 PRIX = {"obl": verifier.ACHAT, "obl:arg": set("aestimo consto sto ualeo".split())}        # OBQ-5
 TEMPS_ADV = set(("tum nunc iam mox postea antea prius deinde olim hodie semper cotidie saepe diu simul tunc statim"
                  ).split())                                                              # LT-3, FIX-6
@@ -2395,9 +2395,10 @@ def regles_exemple(m, mots):
     if lt == "mitto" and m["rel"].startswith("nsubj") and forme.endswith("os"):
         yield "OBQ-1", "rel", ["obj"]
     quod = [x for x in mots if x["tete"] == m["id"] and verifier.u_i(x["lemme"]) == "quod" and x["rel"] == "mark"]
-    if quod and lt in SENTIMENT:
-        pris = any(x["tete"] == m["tete"] and x["rel"] == "obj" for x in mots)      # la place est déjà remplie
-        yield ("QQ-4", "rel", ["advcl"]) if pris else ("QQ-1", "rel", ["ccomp"])
+    if quod and lt in SENTIMENT:      # la personne louée ou blâmée n'y change rien (Pinkster II, § 15.10)
+        yield "QQ-1", "rel", ["ccomp"]
+    if quod and lt in ("damno", "condemno"):
+        yield "QQ-4", "rel", ["advcl"]
     if tete and verifier.mesure(m, tete) or forme in verifier.MESURE and m["rel"] == "obl":
         yield "CMP-6", "upos", [verifier.MESURE[forme][1]]
 

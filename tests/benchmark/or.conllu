@@ -1739,6 +1739,21 @@
 2	ante	ante	ADV	_	_	3	advmod:tmod	_	Proba=PRE-4:HDU
 3	uenit	venio	VERB	_	_	0	root	_	_
 
+# sent_id = cmp-06c
+# text = multo malo
+# regles = CMP-6
+# note = la mesure dépend de malo (Pinkster II, § 20.10)
+1	multo	multus	DET	_	Case=Abl	2	obl	_	Proba=CMP-6:HDUL
+2	malo	malo	VERB	_	_	0	root	_	_
+
+# sent_id = cmp-06d
+# text = longe melior est
+# regles = CMP-6
+# note = longe est un adverbe : advmod (Pinkster II, § 20.10)
+1	longe	longe	ADV	_	_	2	advmod	_	Proba=CMP-6:HDUL
+2	melior	bonus	ADJ	_	Degree=Cmp	0	root	_	_
+3	est	sum	AUX	_	_	2	cop	_	_
+
 # sent_id = cor-01
 # text = ut sementem feceris, ita metes
 # regles = COR-1, COR-3, CIR-4
@@ -3785,6 +3800,15 @@
 3	,	,	PUNCT	_	_	2	punct	_	_
 4	gaudeo	gaudeo	VERB	_	_	0	root	_	_
 
+# sent_id = qq-01d
+# text = laudo te quod uenisti
+# regles = QQ-1
+# note = la personne louée est objet, la proposition dit le contenu de l'éloge : ccomp (Pinkster II, § 15.10)
+1	laudo	laudo	VERB	_	_	0	root	_	_
+2	te	tu	PRON	_	_	1	obj	_	_
+3	quod	quod	SCONJ	_	_	4	mark	_	_
+4	uenisti	venio	VERB	_	_	1	ccomp	_	Proba=QQ-1
+
 # sent_id = qq-01b
 # text = scio quia filius uenit
 # regles = QQ-1
@@ -3842,10 +3866,10 @@
 5	errare	erro	VERB	_	VerbForm=Inf	1	acl	_	Proba=QQ-3
 
 # sent_id = qq-04a
-# text = laudo te quod uenisti
+# text = damno te quod uenisti
 # regles = QQ-4
-# note = l'objet te remplit déjà la place : quod causal, advcl
-1	laudo	laudo	VERB	_	_	0	root	_	_
+# note = après damno, la proposition dit la raison : advcl (Pinkster II, § 15.10)
+1	damno	damno	VERB	_	_	0	root	_	_
 2	te	tu	PRON	_	_	1	obj	_	_
 3	quod	quod	SCONJ	_	_	4	mark	_	_
 4	uenisti	venio	VERB	_	_	1	advcl	_	Proba=QQ-4

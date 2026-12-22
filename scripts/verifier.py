@@ -225,9 +225,9 @@ def phrases(chemin):
 
 
 def mesure(m, h):
-    """CMP-6 : multo, paulo, tanto… auprès d'un comparatif, ou de ante et post adverbes."""
+    """CMP-6 : multo, paulo, tanto… auprès d'un comparatif, de malo et praesto, ou de ante et post adverbes."""
     return bool(h) and u_i(m["forme"]) in MESURE and m["rel"].split(":")[0] in ("obl", "advmod") \
-        and (h["feats"].get("Degree") == "Cmp" or (u_i(h["lemme"]) in ("ante", "post") and h["upos"] == "ADV"))
+        and (h["feats"].get("Degree") == "Cmp" or u_i(h["lemme"]) in ("malo", "praesto") and h["upos"] == "VERB" or (u_i(h["lemme"]) in ("ante", "post") and h["upos"] == "ADV"))
 
 
 def verifier(mots):

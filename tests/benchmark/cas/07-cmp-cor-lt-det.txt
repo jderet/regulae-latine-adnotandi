@@ -92,6 +92,17 @@ paulo paulus ADJ 2 obl Case=Abl @CMP-6:HDUL
 ante ante ADV 3 advmod:tmod @PRE-4:HDU
 uenit venio VERB 0 root
 
+§ cmp-06c CMP-6
+# note = la mesure dépend de malo (Pinkster II, § 20.10)
+multo multus DET 2 obl Case=Abl @CMP-6:HDUL
+malo malo VERB 0 root
+
+§ cmp-06d CMP-6
+# note = longe est un adverbe : advmod (Pinkster II, § 20.10)
+longe longe ADV 2 advmod @CMP-6:HDUL
+melior bonus ADJ 0 root Degree=Cmp
+est sum AUX 2 cop
+
 § cor-01 COR-1 COR-3 CIR-4
 # note = ut… ita : la comparative advcl:cmp du prédicat principal, ita advmod du même prédicat
 ut ut SCONJ 3 mark @COR-1:HDU

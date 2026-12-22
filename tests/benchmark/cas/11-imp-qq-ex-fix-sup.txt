@@ -99,6 +99,13 @@ scribis scribo VERB 4 ccomp @QQ-1
 , , PUNCT 2 punct
 gaudeo gaudeo VERB 0 root
 
+§ qq-01d QQ-1
+# note = la personne louée est objet, la proposition dit le contenu de l'éloge : ccomp (Pinkster II, § 15.10)
+laudo laudo VERB 0 root
+te tu PRON 1 obj
+quod quod SCONJ 4 mark
+uenisti venio VERB 1 ccomp @QQ-1
+
 § qq-01b QQ-1
 # note = latin tardif : scio quia, ccomp
 scio scio VERB 0 root
@@ -144,8 +151,8 @@ te tu PRON 5 nsubj @ACI-1
 errare erro VERB 1 acl VerbForm=Inf @QQ-3
 
 § qq-04a QQ-4
-# note = l'objet te remplit déjà la place : quod causal, advcl
-laudo laudo VERB 0 root
+# note = après damno, la proposition dit la raison : advcl (Pinkster II, § 15.10)
+damno damno VERB 0 root
 te tu PRON 1 obj
 quod quod SCONJ 4 mark
 uenisti venio VERB 1 advcl @QQ-4

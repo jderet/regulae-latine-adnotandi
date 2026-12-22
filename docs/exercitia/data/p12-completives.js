@@ -75,7 +75,7 @@ Une finale ou consécutive **non requise** est \`advcl\` (UT-2, partie 14). Une 
     },
     {
       titre: 'Complétives en quod et quin',
-      lecon: `- *quod* **objet** (après *gaudeo*, *doleo*, *laudo*, *mitto*… ou, en latin tardif, *dico quod*) : \`ccomp\` ; *quod* est \`SCONJ\` \`mark\` (QQ-1).
+      lecon: `- *quod* **objet** (après *gaudeo*, *doleo*, *laudo (te)*, *mitto*… ou, en latin tardif, *dico quod*) : \`ccomp\` ; *quod* est \`SCONJ\` \`mark\` (QQ-1).
 - *quod* **sujet** (*accedit quod*, *fit quod*) : \`csubj\` (QQ-2).
 - *quod* qui **développe un pronom** (*hoc… quod*) : \`acl\` du pronom, qui garde sa fonction (QQ-3).
 - *quod* causal « parce que » : \`advcl\` (QQ-4, partie 14).
@@ -86,7 +86,7 @@ Une finale ou consécutive **non requise** est \`advcl\` (UT-2, partie 14). Une 
         { s: 'accedit accedo VERB 0 root; quod quod SCONJ 4 mark; Marcus Marcus PROPN 4 nsubj; abest absum VERB 1 csubj', fr: 'À cela s\'ajoute que Marcus est absent.', ask: [['rel', 4, ['ccomp', 'advcl', 'nsubj']]], n: { 4: 'La proposition est le sujet d\'*accedit* : `csubj` (QQ-2).' }, r: 'QQ-2' },
         { s: 'hoc hic DET 2 obj; laudo laudo VERB 0 root; quod quod SCONJ 4 mark; uenisti venio VERB 1 acl', fr: 'Je loue ceci, que tu sois venu.', ask: [['head', 4], ['rel', 1, ['det', 'nsubj', 'expl']]], n: { 4: 'La proposition développe le pronom *hoc* : `acl` du pronom (QQ-3).', 1: 'Le pronom garde sa fonction : `obj` (QQ-3).' }, r: 'QQ-3' },
         { s: 'non non PART 2 advmod:neg; dubito dubito VERB 0 root; quin quin SCONJ 4 mark; uenturus venio VERB 2 ccomp; sit sum AUX 4 aux', fr: 'Je ne doute pas qu\'il viendra.', ask: [['rel', 4, ['advcl', 'acl', 'obj']], ['upos', 3]], n: { 4: 'Après un verbe nié de doute : `ccomp` (QQ-5).', 3: '*quin* subordonnant : `SCONJ` `mark`.', 5: 'Futur périphrastique : `aux` (COP-3).' }, r: 'QQ-5 COP-3' },
-        { t: 'tri', q: 'Relation de la proposition en *quod* :', cats: ['`ccomp`', '`csubj`', '`acl`', '`advcl`'], l: [['gaudeo *quod uenisti*', 0], ['accedit *quod abest*', 1], ['hoc laudo *quod uenisti*', 2], ['abiit *quod aeger erat* « parce qu\'il était malade »', 3], ['doleo *quod abes*', 0], ['accidit *quod aberat* « il se trouva qu\'il était absent »', 1], ['ex eo *quod*… (« du fait que »)', 2]], e: 'Objet d\'un verbe de sentiment : `ccomp` (QQ-1). Sujet : `csubj` (QQ-2). Développe un pronom : `acl` (QQ-3). Cause : `advcl` (QQ-4).', r: 'QQ-1 QQ-2 QQ-3 QQ-4' },
+        { t: 'tri', q: 'Relation de la proposition en *quod* :', cats: ['`ccomp`', '`csubj`', '`acl`', '`advcl`'], l: [['gaudeo *quod uenisti*', 0], ['accedit *quod abest*', 1], ['hoc laudo *quod uenisti*', 2], ['abiit *quod aeger erat* « parce qu\'il était malade »', 3], ['doleo *quod abes*', 0], ['laudo te *quod uenisti*', 0], ['accidit *quod aberat* « il se trouva qu\'il était absent »', 1], ['ex eo *quod*… (« du fait que »)', 2]], e: 'Objet d\'un verbe de sentiment ou d\'éloge : `ccomp`, même si la personne est déjà objet (QQ-1). Sujet : `csubj` (QQ-2). Développe un pronom : `acl` (QQ-3). Cause : `advcl` (QQ-4).', r: 'QQ-1 QQ-2 QQ-3 QQ-4' },
       ]
     },
     {

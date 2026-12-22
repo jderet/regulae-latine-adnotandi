@@ -1336,6 +1336,17 @@
 2	ante	_	_	_	_	_	_	_	_
 3	uenit	_	_	_	_	_	_	_	_
 
+# sent_id = cmp-06c
+# text = multo malo
+1	multo	_	_	_	_	_	_	_	_
+2	malo	_	_	_	_	_	_	_	_
+
+# sent_id = cmp-06d
+# text = longe melior est
+1	longe	_	_	_	_	_	_	_	_
+2	melior	_	_	_	_	_	_	_	_
+3	est	_	_	_	_	_	_	_	_
+
 # sent_id = cor-01
 # text = ut sementem feceris, ita metes
 1	ut	_	_	_	_	_	_	_	_
@@ -2899,6 +2910,13 @@
 3	,	_	_	_	_	_	_	_	_
 4	gaudeo	_	_	_	_	_	_	_	_
 
+# sent_id = qq-01d
+# text = laudo te quod uenisti
+1	laudo	_	_	_	_	_	_	_	_
+2	te	_	_	_	_	_	_	_	_
+3	quod	_	_	_	_	_	_	_	_
+4	uenisti	_	_	_	_	_	_	_	_
+
 # sent_id = qq-01b
 # text = scio quia filius uenit
 1	scio	_	_	_	_	_	_	_	_
@@ -2944,8 +2962,8 @@
 5	errare	_	_	_	_	_	_	_	_
 
 # sent_id = qq-04a
-# text = laudo te quod uenisti
-1	laudo	_	_	_	_	_	_	_	_
+# text = damno te quod uenisti
+1	damno	_	_	_	_	_	_	_	_
 2	te	_	_	_	_	_	_	_	_
 3	quod	_	_	_	_	_	_	_	_
 4	uenisti	_	_	_	_	_	_	_	_

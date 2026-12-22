@@ -25,7 +25,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Adjectives and participles used as nouns](#adjectives-and-participles-used-as-nouns) | 3 | 10 | 10 |
 | [Possessive genitive: *eius*, *illius*](#possessive-genitive-eius-illius) | 4 | 11 | 13 |
 | [Agent complement](#agent-complement) | 5 | 13 | 15 |
-| [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 20 | 33 |
+| [Comparison: *quam* and the ablative of comparison](#comparison-quam-and-the-ablative-of-comparison) | 7 | 22 | 35 |
 | [Object complement](#object-complement) | 7 | 16 | 25 |
 | [Place and time](#place-and-time) | 7 | 32 | 35 |
 | [Uses of cases and constructions](#uses-of-cases-and-constructions) | 6 | 19 | 22 |
@@ -42,7 +42,7 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Proper names and abbreviations](#proper-names-and-abbreviations) | 6 | 15 | 25 |
 | [Impersonal verbs and the reflexive](#impersonal-verbs-and-the-reflexive) | 8 | 23 | 30 |
 | [The double accusative](#the-double-accusative) | 9 | 16 | 26 |
-| [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 16 | 22 |
+| [*quod* and *quin* complement clauses](#quod-and-quin-complement-clauses) | 6 | 17 | 23 |
 | [Correlatives and comparatives of manner](#correlatives-and-comparatives-of-manner) | 9 | 19 | 42 |
 | [Dislocation, parenthesis, punctuation and root](#dislocation-parenthesis-punctuation-and-root) | 9 | 29 | 41 |
 | [Fixed expressions and compound subordinators](#fixed-expressions-and-compound-subordinators) | 5 | 18 | 32 |
@@ -66,9 +66,9 @@ Rule summaries of the lemmatisation chapters, case notes and alternative reading
 | [Lemmatisation · Lemmes traités dans l'article d'un autre](#lemmatisation-lemmes-traites-dans-larticle-dun-autre) | 9 | 16 | 22 |
 | [Lemmatisation · Noms communs](#lemmatisation-noms-communs) | 10 | 26 | 30 |
 | [Lemmatisation · Verbes](#lemmatisation-verbes) | 11 | 32 | 35 |
-| **Total** | **395** | **801** | **1565** |
+| **Total** | **395** | **804** | **1568** |
 
-Sentences count the 796 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
+Sentences count the 799 gold sentences and their 5 alternative trees; a sentence that probes several rules is listed under each.
 
 ## Reading an entry
 
@@ -1740,6 +1740,12 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `cmp-06b` *paulo ante uenit*
     - *paulo* : head *ante*, `obl`, `ADJ`, lemma *paulus*
     - *paulo ante : ante adverbe de temps, paulo (paulus, et non l'adverbe) obl de ante*
+- `cmp-06c` *multo malo*
+    - *multo* : head *malo*, `obl`, `DET`, lemma *multus*
+    - *la mesure dépend de malo (Pinkster II, § 20.10)*
+- `cmp-06d` *longe melior est*
+    - *longe* : head *melior*, `advmod`, `ADV`, lemma *longe*
+    - *longe est un adverbe : advmod (Pinkster II, § 20.10)*
 
 #### CMP-7
 
@@ -3737,6 +3743,9 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 - `qq-01c` *quod scribis, gaudeo*
     - *scribis* : head *gaudeo*, `ccomp`
     - *proposition en tête, mais exigée par gaudeo : ccomp (Pinkster I, § 4.3, § 4.11)*
+- `qq-01d` *laudo te quod uenisti*
+    - *uenisti* : head *laudo*, `ccomp`
+    - *la personne louée est objet, la proposition dit le contenu de l'éloge : ccomp (Pinkster II, § 15.10)*
 - `qq-01b` *scio quia filius uenit*
     - *quia* : head *uenit*, `mark`, `SCONJ`
     - *uenit* : head *scio*, `ccomp`
@@ -3774,11 +3783,11 @@ Each test is a minimal sentence with its identifier. Below it, each probed word 
 
 #### QQ-4
 
-[QQ-4](phaenomena/quod-quin.md#rule): Causal *quod* ("because") is `advcl` ([CIR-1](phaenomena/circumstantiales.md#rule)).
+[QQ-4](phaenomena/quod-quin.md#rule): Causal *quod* ("because") is `advcl` ([CIR-1](phaenomena/circumstantiales.md#rule)), including after *damno* and *condemno* (*damnatus est quod…*).
 
-- `qq-04a` *laudo te quod uenisti*
-    - *uenisti* : head *laudo*, `advcl`
-    - *l'objet te remplit déjà la place : quod causal, advcl*
+- `qq-04a` *damno te quod uenisti*
+    - *uenisti* : head *damno*, `advcl`
+    - *après damno, la proposition dit la raison : advcl (Pinkster II, § 15.10)*
 - `qq-04b` *quod scribis, mihi mens integra est*
     - *scribis* : head *integra*, `advcl`
     - *quod de relation en tête de phrase : la principale est complète, advcl (d'après Cic. Att. 3.13.2, Pinkster I, § 10.78)*
@@ -6362,6 +6371,7 @@ Each line alters one word of a gold sentence. `verifier.py` must report the expe
 | `det-01k` *alterutram partem elige* | 1 *alterutram* | upos DET → ADJ | DET-1 | ✓ |
 | `cmp-06a` *multo maior est* | 1 *multo* | lemme multus → multo, upos DET → ADV | CMP-6 | ✓ |
 | `cmp-06b` *paulo ante uenit* | 1 *paulo* | lemme paulus → paulo, upos ADJ → ADV | CMP-6 | ✓ |
+| `cmp-06c` *multo malo* | 1 *multo* | lemme multus → multo, upos DET → ADV | CMP-6 | ✓ |
 | `obq-05b` *uendo decem denariis* | 3 *denariis* | rel obl → obl:arg | OBQ-5 | ✓ |
 | `par-05b` *Romam, scilicet urbem petiit* | 1 *Romam* | rel obj → obl:lmod | LT-7 | ✓ |
 | `us-02b` *gladio hostem occidit* | 1 *gladio* | misc Usus=Instr → Usus=Gladius | US-2 |  |
