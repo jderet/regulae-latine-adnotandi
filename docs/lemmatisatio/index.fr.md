@@ -59,5 +59,5 @@ Points que les décisions d'adnotationes-latinae ne tranchaient pas, arrêtés p
     - un superlatif que le Vocabularium donne en lemme est rattaché à son positif (LJ-3 : *novissimus* ⇒ *novus*) ;
     - un adverbe que le Vocabularium fond dans un nom garde sa forme (LD-9 : *occulte*, et non *occultum*) ;
     - un adverbe publié au superlatif est cité au positif (LD-9 : *multum*, et non *plurimum*) ;
-    - un nom n'est jamais lemmatisé sous un adverbe (*multum* `NOUN` ⇒ *multus*) ;
+    - un nom ou un déterminant n'est jamais lemmatisé sous un adverbe (LD-9 : *multum* « beaucoup de choses », `DET` ⇒ *multus*) ;
     - le participe se tranche sans jugement de sens : sept tests formels, puis une liste fermée de 617 participes-adjectifs tirée de l'usage du LASLA (LD-4).

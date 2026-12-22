@@ -12,7 +12,7 @@ EXERCITIA.part({
 - *nē* adverbe (défense : *ne feceris*) est \`PART\` \`advmod:neg\` ; *nē* qui introduit une subordonnée est \`SCONJ\` \`mark\` ; même lemme *ne* (NEG-3).
 - *ne… quidem* : *ne* (\`advmod:neg\`) et *quidem* (\`discourse\`) dépendent tous deux du mot encadré (NEG-4).
 - *nec*, *neque* : \`CCONJ\` \`Polarity=Neg\`, \`cc\` (NEG-5).
-- Mots négatifs : *nemo*, *nihil* \`PRON\` ; *nullus* \`DET\` ; *numquam* \`advmod:tmod\` ; *nusquam* \`advmod:lmod\` ; *nihil* adverbial (« en rien ») \`obl\` (NEG-6).
+- Mots négatifs : *nihil* \`PRON\` ; *nemo* \`PRON\` seul, \`DET\` devant un nom (*nemo homo*, DET-3) ; *nullus* \`DET\` ; *numquam* \`advmod:tmod\` ; *nusquam* \`advmod:lmod\` ; *nihil* adverbial (« en rien ») \`obl\` (NEG-6).
 - Une négation seule (*an non ?*) est le reste promu (NEG-7). Plusieurs négations : chacune son analyse (NEG-8).`,
       ex: [
         { s: 'Marcus Marcus PROPN 3 nsubj; non non PART 3 advmod:neg Polarity=Neg; uenit venio VERB 0 root', fr: 'Marcus n\'est pas venu.', ask: [['upos', 2], ['head', 2]], n: { 2: 'Négation de proposition : `PART` `advmod:neg` du prédicat, `Polarity=Neg` (NEG-1, NEG-2).' }, r: 'NEG-1 NEG-2' },
